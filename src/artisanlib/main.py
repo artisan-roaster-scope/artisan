@@ -389,7 +389,15 @@ class Artisan(QtSingleApplication):
                 file_suffix = qfile.suffix()
 
                 if file_suffix == 'alog':
-                    modifiers = QApplication.keyboardModifiers()
+                    if platform.system() == 'Windows':
+                        modifiers = QApplication.queryKeyboardModifiers()
+                        # log when there is a phantom ALT modifier
+                        _modifiers = QApplication.keyboardModifiers()
+                        if (_modifiers & Qt.KeyboardModifier.AltModifier
+                                and not modifiers & Qt.KeyboardModifier.AltModifier):
+                            _log.debug('***** Caught a phantom ALT')
+                    else:
+                        modifiers = QApplication.keyboardModifiers()
                     if aw.comparator is not None:
                         # add Artisan profile to the comparator selection
                         aw.comparatorAddProfileSignal.emit(filename)
@@ -28282,6 +28290,9 @@ def main() -> None:
             elif file_suffix == 'athm':
                 # load Artisan settings on double-click on *.athm file
                 appWindow.loadSettings(fn=argv_file,reset=False)
+        # artisan was started without any arguments
+        elif app.isRunning() and app.isRunningViewer() and platform.system() == 'Windows':
+            sys.exit(0)
         else:
             # we try to reload the last loaded profile or background
             if appWindow.lastLoadedProfile:

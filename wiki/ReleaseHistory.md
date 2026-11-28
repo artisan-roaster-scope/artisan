@@ -19,6 +19,9 @@ v5.0.1
   - prevents clearing of extra devices data on theme loading
   - prevents default theme to adjust axis limits
   - fixes memory leak in BLE scanning ([bleak PR #20406](https://github.com/hbldh/bleak/pull/2040#issuecomment-6660071329))
+  - prevents opening more than two artisan instances on Windows
+  - fixes auto open of Viewer on Windows when 'Open completed roasts in viewer' is enabled
+  - prevents double click in Comparator from occasionally sending profile as background when the Alt key is not held down on Windows
 
 ----
 v5.0.0 (Nov 5, 2026)

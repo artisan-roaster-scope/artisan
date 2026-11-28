@@ -7785,7 +7785,10 @@ class tgraphcanvas(QObject):
             try:
                 fileURL = QUrl.fromLocalFile(self.aw.curFile)
                 fileURL.setQuery('background') # open the file URL without raising the app to the foreground
-                self.aw.app.sendmessage2ArtisanViewerSignal.emit(fileURL.toString())
+                if platform.system() == 'Windows':
+                    self.aw.app.sendMessage2ArtisanInstance(fileURL.toString(),self.aw.app._viewer_id) # pylint: disable=protected-access
+                else:
+                    self.aw.app.sendmessage2ArtisanViewerSignal.emit(fileURL.toString())
             except Exception as e: # pylint: disable=broad-except
                 _log.exception(e)
 
