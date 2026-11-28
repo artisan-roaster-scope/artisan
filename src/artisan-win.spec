@@ -129,7 +129,7 @@ logging.info("** QT_TRANSL: %s",QT_TRANSL)
 ###################################
 # Pyinstaller core
 ###################################
-hiddenimports_list=['charset_normalizer.md__mypyc', # part of requests 2.28.2 # see https://github.com/pyinstaller/pyinstaller-hooks-contrib/issues/534
+hiddenimports_list=[#'charset_normalizer.md__mypyc', # part of requests 2.28.2 # see https://github.com/pyinstaller/pyinstaller-hooks-contrib/issues/534
                             'matplotlib.backends.backend_pdf',
                             'matplotlib.backends.backend_svg',
                             'scipy.spatial.transform._rotation_groups',
@@ -155,6 +155,10 @@ if sys.version_info >= (3, 15):
         (os.path.join(sys.base_prefix, 'abi3t-compat', 'python3t.dll'), '.')
     )
 
+# eliminate the no backend warning by letting pyinstaller find libusb_package's copy of libusb-1.0dll
+import libusb_package
+os.environ['PATH'] = os.path.dirname(libusb_package.__file__) + os.pathsep + os.environ['PATH']
+
 block_cipher = None
 
 a = Analysis(['artisan.py'],
@@ -164,13 +168,20 @@ a = Analysis(['artisan.py'],
              hookspath=[],
              runtime_hooks=[r'pyinstaller_hooks\rthooks\pyi_rth_mplconfig.py'], # overwrites default MPL runtime hook which keeps loading font cache from (new) temp directory
              additional_hooks_dir=[],
-             excludes=['tkinter', 'mypy', 'hypothesis', 'tornado', 'pkg_resources', 'setuptools', 'curses', 'matplotlib.tests', 'numpy.tests',
-                'scipy.tests', 'numpy.lib.tests', 'numpy.ma.tests', 'numpy.matrixlib.tests', 'numpy.polynomial.tests', 'numpy.random.tests',
-                'numpy.testing.tests', 'numpy.typing.tests', 'scipy._lib.tests', 'scipy.constants.tests', 'scipy.datasets.tests', 'scipy.fft.tests',
-                'scipy.fftpack.tests', 'scipy.integrate._ivp.tests', 'scipy.interpolate.tests', 'scipy.io._harwell_boeing.tests', 'scipy.io.arff.tests',
-                'scipy.io.matlab.tests', 'scipy.io.tests', 'scipy.linalg.tests', 'scipy.ndimage.tests', 'scipy.odr.tests', 'scipy.optimize.tests',
-                'scipy.signal.tests', 'scipy.sparse.linalg._isolve.tests', 'scipy.sparse.linalg.tests', 'scipy.sparse.tests', 'scipy.spatial.tests',
-                'scipy.spatial.transform.tests', 'scipy.special.tests', 'scipy.stats.tests'],
+             excludes=[
+                # unneeded
+                'tkinter', 'mypy', 'hypothesis', 'tornado', 'pkg_resources', 'setuptools', 'curses', 'yaml', 'pytest', '_pytest',
+                # tests
+                'matplotlib.tests', 'numpy.tests', 'scipy.tests', 'numpy.lib.tests', 'numpy.ma.tests', 'numpy.matrixlib.tests',
+                'numpy.polynomial.tests', 'numpy.random.tests', 'numpy.testing.tests', 'numpy.typing.tests', 'scipy._lib.tests',
+                'scipy.constants.tests', 'scipy.datasets.tests', 'scipy.fft.tests', 'scipy.fftpack.tests', 'scipy.integrate._ivp.tests',
+                'scipy.interpolate.tests', 'scipy.io._harwell_boeing.tests', 'scipy.io.arff.tests', 'scipy.io.matlab.tests',
+                'scipy.io.tests', 'scipy.linalg.tests', 'scipy.ndimage.tests', 'scipy.odr.tests', 'scipy.optimize.tests',
+                'scipy.signal.tests', 'scipy.sparse.linalg._isolve.tests', 'scipy.sparse.linalg.tests', 'scipy.sparse.tests',
+                'scipy.spatial.tests', 'scipy.spatial.transform.tests', 'scipy.special.tests', 'scipy.stats.tests',
+                # suppress warnings about unused and excess from hooks
+                'scipy.special._cdflib', 'pycparser.lextab', 'pycparser.yacctab', 'serial.tools.list_ports_osx', 'importlib_resources.trees'
+                ],
              hiddenimports=hiddenimports_list,
              win_no_prefer_redirects=False,
              win_private_assemblies=False,
@@ -422,6 +433,13 @@ for dp in [
     r'_internal\matplotlib\mpl-data\sample_data',
     ]:
     remove_dir(f'{TARGET}{dp}', True)
+
+if sys.version_info >= (3, 15):  # for future versions of Python review the installed version of these dlls
+    for dll in [
+        r'_internal\libcrypto-3-x64.dll',
+        r'_internal\libssl-3-x64.dll',
+        ]:
+        del_file(f'{TARGET}{dll}', False)
 
 
 ###################################
