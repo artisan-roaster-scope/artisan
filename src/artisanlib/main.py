@@ -391,11 +391,6 @@ class Artisan(QtSingleApplication):
                 if file_suffix == 'alog':
                     if platform.system() == 'Windows':
                         modifiers = QApplication.queryKeyboardModifiers()
-                        # log when there is a phantom ALT modifier
-                        _modifiers = QApplication.keyboardModifiers()
-                        if (_modifiers & Qt.KeyboardModifier.AltModifier
-                                and not modifiers & Qt.KeyboardModifier.AltModifier):
-                            _log.debug('***** Caught a phantom ALT')
                     else:
                         modifiers = QApplication.keyboardModifiers()
                     if aw.comparator is not None:
