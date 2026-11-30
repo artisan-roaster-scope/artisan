@@ -77,7 +77,7 @@ if ERRORLEVEL 1 (echo ** Failed in pylupdate6pro.py & exit /b 1) else (echo ** S
 
 echo ************* lrelease **************
 cd translations
-set LRELEASE_PATH=..\..\QtLinguist\
+if not exist "%LRELEASE_PATH%\lrelease.exe" (echo ** Error: Cannot find lrelease.exe in %LRELEASE_PATH% & exit /b 1)
 %LRELEASE_PATH%\lrelease.exe -version
 for /r %%a IN (*.ts) DO (
     %LRELEASE_PATH%\lrelease.exe %%~a
