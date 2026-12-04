@@ -45,7 +45,7 @@ block_cipher = None
 
 # current version
 VERSION = artisanlib.__version__
-LICENSE = 'GNU General Public License (GPL)'
+LICENSE = 'GNU Affero General Public License (GPL)'
 
 try:
     PYTHON_V = os.environ["PYTHON_V"]

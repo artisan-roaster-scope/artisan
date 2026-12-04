@@ -17,7 +17,6 @@
 ;
 ; You should have received a copy of the GNU Affero General Public License
 ; along with this program.  If not, see <https://www.gnu.org/licenses/>.
-; the GNU General Public License for more details.
 ;
 ; AUTHOR
 ; Dave Baxter, Marko Luther 2026
