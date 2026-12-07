@@ -56,7 +56,6 @@ def ensure_roastlog_isolation() -> Generator[None]:
         'artisanlib.util',
         'artisanlib.atypes',
         'PyQt6.QtCore',
-        'PyQt5.QtCore',
     ]
 
     for module_name in modules_to_preserve:
@@ -101,8 +100,6 @@ class TestRoastLogModuleImport:
             {
                 'PyQt6.QtCore': Mock(),
                 'PyQt6.QtGui': Mock(),
-                'PyQt5.QtCore': Mock(),
-                'PyQt5.QtGui': Mock(),
             },
         ), patch(
             'artisanlib.util.encodeLocal'
@@ -124,8 +121,6 @@ class TestRoastLogModuleImport:
             {
                 'PyQt6.QtCore': Mock(),
                 'PyQt6.QtGui': Mock(),
-                'PyQt5.QtCore': Mock(),
-                'PyQt5.QtGui': Mock(),
             },
         ), patch(
             'artisanlib.util.encodeLocal'

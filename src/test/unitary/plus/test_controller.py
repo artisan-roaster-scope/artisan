@@ -14,8 +14,6 @@ original_functions: dict[str, Any] = {}
 modules_to_isolate = [
     'PyQt6.QtCore',
     'PyQt6.QtWidgets',
-    'PyQt5.QtCore',
-    'PyQt5.QtWidgets',
     'artisanlib.main',
     'plus.config',
     'plus.connection',
@@ -150,7 +148,6 @@ class MockQt:
 
 
 # Import the controller module with targeted patches
-# Only patch PyQt6 since PyQt5 is not installed and should be ignored
 with patch('PyQt6.QtCore.QSemaphore', MockQSemaphore), patch(
     'PyQt6.QtCore.QTimer', MockQTimer
 ), patch('PyQt6.QtCore.Qt', MockQt), patch(

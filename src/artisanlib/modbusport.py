@@ -473,6 +473,8 @@ class modbusport:
 
     async def read_active_registers_async(self) -> None:
         error_disconnect = False # set to True if a serious error requiring a disconnect was detected
+        # a request that fails (after its retries) still fire the remaining requests
+        failed:list[str] = []
         try:
             assert self._client is not None
             self.clearReadingsCache()
@@ -506,7 +508,8 @@ class modbusport:
                                         _log.debug('retry')
                                     else:
                                         res = None
-                                        raise Exception('Exception response') # pylint: disable=broad-exception-raised
+                                        failed.append(f'device {device_id} register {register}')
+                                        break
                                 else:
                                     break
 
@@ -518,17 +521,15 @@ class modbusport:
                                     ser_str = f'MODBUS readActiveregisters : {self.formatMS(tx,time.time())}ms => {self.host}:{self.port} || Device = {device_id} || Register = {register} || Code = {code} || Rx# = {len(res.registers)}'
                                 _log.debug(ser_str)
                                 self.aw.addserial(ser_str)
-
                             if res is not None and hasattr(res, 'registers'):
-                                self.clearCommError()
                                 self.cacheReadings(code, device_id, register, res.registers)
-
+            if failed:
+                raise Exception('no valid response from ' + ', '.join(failed)) # pylint: disable=broad-exception-raised
+            self.clearCommError() # only a pass without failures counts as resumed communication
         except Exception as ex: # pylint: disable=broad-except
             _log.debug(ex)
             self.disconnectOnError()
-#            _, _, exc_tb = sys.exc_info()
-#            self.aw.qmc.adderror((QApplication.translate("Error Message","Modbus Error:") + " readSingleRegister() {0}").format(str(ex)),getattr(exc_tb, 'tb_lineno', '?'))
-            self.aw.qmc.adderror(QApplication.translate('Error Message','Modbus Communication Error'))
+            self.aw.qmc.adderror(QApplication.translate('Error Message','Modbus Communication Error') + (f" ({', '.join(failed)})" if failed else ''))
             if error_disconnect:
                 self.commError = self.commError + 1
 

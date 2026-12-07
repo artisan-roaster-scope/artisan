@@ -25,14 +25,12 @@
 # AUTHOR
 # Marko Luther, 2024
 
-__lazy_modules__ = { 'asyncio' }
 
-import asyncio
 import logging
 from collections.abc import Callable
 from typing import override, Final
 
-from artisanlib.async_comm import AsyncComm
+from artisanlib.async_comm import AsyncComm, PeekableStream
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
 
@@ -85,7 +83,7 @@ class Mugma(AsyncComm):
 
     # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
     @override
-    async def read_msg(self, stream: asyncio.StreamReader) -> None:
+    async def read_msg(self, stream: PeekableStream) -> None:
         # read line
         try:
             data:bytes = await stream.readline()

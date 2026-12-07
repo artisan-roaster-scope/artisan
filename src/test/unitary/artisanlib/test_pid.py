@@ -847,7 +847,7 @@ class TestPIDDutyControl:
         with patch('time.time', return_value=1000.0):
             pid.update(50.0)
 
-        # Update with insufficient time difference (< 0.2s)
+        # Update with insufficient time difference (< 0.05s)
         with patch('time.time', return_value=1000.1):
             pid.update(60.0)
 

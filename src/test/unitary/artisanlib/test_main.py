@@ -32,10 +32,10 @@ if qt_needs_restoration:
 
     # Remove all Qt-related and artisanlib modules
     modules_to_remove = []
-    qt_modules_to_check = {'PyQt6', 'PyQt5', 'sip'}
+    qt_modules_to_check = {'PyQt6', 'sip'}
     for module_name in list(sys.modules.keys()):
         if (
-            module_name.startswith(('PyQt6.', 'PyQt5.', 'artisanlib.', 'plus.'))
+            module_name.startswith(('PyQt6.', 'artisanlib.', 'plus.'))
             or module_name in qt_modules_to_check
         ):
             modules_to_remove.append(module_name)
@@ -157,7 +157,6 @@ def ensure_main_qt_isolation() -> Generator[None]:
 
 
 # Set up QApplication before importing artisanlib modules
-# Use PyQt6 only as requested (ignore PyQt5)
 try:
     from PyQt6.QtCore import QLocale, QSettings, Qt, QTime
     from PyQt6.QtGui import QColor

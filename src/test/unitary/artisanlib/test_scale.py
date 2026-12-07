@@ -26,7 +26,7 @@ if qt_mocked:
     additional_qt_modules = [
         module
         for module in sys.modules
-        if module.startswith(('PyQt6.', 'PyQt5.'))
+        if module.startswith('PyQt6.')
         or module == 'sip'
         and hasattr(sys.modules.get(module, {}), '_mock_name')
     ]

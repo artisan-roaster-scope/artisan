@@ -114,8 +114,3 @@ gridthickness=1
 xgrid=120
 ygrid=50
 zgrid=5
-
-[Axis]
-legendloc=4
-temp_grid=false
-time_grid=false

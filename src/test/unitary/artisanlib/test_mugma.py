@@ -156,7 +156,7 @@ class TestMugmaImplementationDetails:
         assert 'def resetReadings(self) -> None:' in source_content
 
         # Test that async read method is defined
-        assert 'async def read_msg(self, stream: asyncio.StreamReader) -> None:' in source_content
+        assert 'async def read_msg(self, stream: PeekableStream) -> None:' in source_content
 
     def test_mugma_data_processing_from_source_inspection(self) -> None:
         """Test Mugma data processing by inspecting the actual source code."""

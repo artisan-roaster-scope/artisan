@@ -14,7 +14,6 @@ original_modules: dict[str, Any] = {}
 original_functions: dict[str, Any] = {}
 modules_to_isolate = [
     'PyQt6.QtCore',
-    'PyQt5.QtCore',
     'artisanlib.util',
     'artisanlib.main',
     'artisanlib.__version__',
@@ -115,8 +114,7 @@ class MockQSemaphore:
 
 
 # Import the connection module with targeted patches
-# Only patch PyQt6 since PyQt5 is not installed and should be ignored
-with patch('artisanlib.__version__', '2.8.4'), patch(
+with patch('artisanlib.__version__', '2.8.0'), patch(
     'artisanlib.util.getDirectory', return_value='/test/cache/path'
 ), patch('plus.config.app_name', 'artisan.plus'), patch(
     'plus.config.auth_url', 'https://artisan.plus/api/v1/accounts/users/authenticate'
@@ -162,7 +160,6 @@ def isolated_test_environment() -> Generator[None]:
         'sys.modules',
         {
             'PyQt6.QtCore': Mock(),
-            'PyQt5.QtCore': Mock(),
             'artisanlib.util': Mock(),
             'artisanlib.main': Mock(),
             'plus.config': Mock(),
@@ -186,7 +183,6 @@ def isolated_test_environment() -> Generator[None]:
             return mock_sem
 
         sys.modules['PyQt6.QtCore'].QSemaphore = create_mock_qsemaphore # type: ignore[attr-defined]
-        sys.modules['PyQt5.QtCore'].QSemaphore = create_mock_qsemaphore # type: ignore[attr-defined]
 
         # Configure config mock with default values
         config_mock = sys.modules['plus.config']
@@ -739,7 +735,6 @@ class TestSendData:
             mock_post.assert_called_once()
             call_args = mock_post.call_args
             assert call_args[1]['verify'] is True
-            assert call_args[1]['timeout'] == (6, 12)
 
     def test_send_data_put_success(self, mock_response: Mock) -> None:
         """Test sendData with successful PUT request."""

@@ -104,38 +104,48 @@ sys.modules['artisanlib.util'].is_int_list = Mock(return_value=True) # type: ign
 sys.modules['artisanlib.util'].is_float_list = Mock(return_value=True) # type: ignore[attr-defined]
 sys.modules['artisanlib.util'].render_weight = Mock(return_value='1.0 kg') # type: ignore[attr-defined]
 
+def _pyqt_slot(*_args: Any, **_kwargs: Any) -> Any:
+    def decorator(func: Any) -> Any:
+        return func
+    return decorator
+
+sys.modules['PyQt6.QtCore'].pyqtSlot = _pyqt_slot  # type: ignore[attr-defined]
+
+
+class MockQSemaphore:
+    def __init__(self, resources: int = 1) -> None:
+        self.resources = resources
+        self._acquired = 0
+        self.acquire = Mock(side_effect=self._acquire)
+        self.release = Mock(side_effect=self._release)
+        self.available = Mock(side_effect=self._available)
+        self.tryAcquire = Mock(side_effect=self._try_acquire)
+
+    def _acquire(self, n: int = 1) -> bool:
+        self._acquired += n
+        return True
+
+    def _release(self, n: int = 1) -> None:
+        self._acquired -= n
+
+    def _available(self) -> int:
+        return max(0, self.resources - self._acquired)
+
+    def _try_acquire(self, n: int = 1, timeout: int = 0) -> bool:
+        del timeout
+        return self._acquire(n)
+
+sys.modules['PyQt6.QtCore'].QSemaphore = MockQSemaphore  # type: ignore[attr-defined]
+
+
 # Import the stock module after setting up mocks
+sys.modules.pop('plus.stock', None)
 from plus import stock
 
 # ============================================================================
 # ENHANCED MOCK CLASSES
 # ============================================================================
 
-
-class MockQSemaphore:
-    """Enhanced mock for QSemaphore with proper method signatures."""
-
-    def __init__(self, resources: int = 1) -> None:
-        """Initialize mock semaphore."""
-        self.resources = resources
-        self._acquired = 0
-        # Create Mock objects for method call tracking
-        self.acquire = Mock(side_effect=self._acquire)
-        self.release = Mock(side_effect=self._release)
-        self.available = Mock(side_effect=self._available)
-
-    def _acquire(self, n: int = 1) -> bool:
-        """Internal acquire method."""
-        self._acquired += n
-        return True
-
-    def _release(self, n: int = 1) -> None:
-        """Internal release method."""
-        self._acquired -= n
-
-    def _available(self) -> int:
-        """Internal available method."""
-        return max(0, self.resources - self._acquired)
 
 
 class MockQThread:
@@ -169,6 +179,11 @@ class MockQObject:
 # SESSION-LEVEL ISOLATION FIXTURES
 # ============================================================================
 
+@pytest.fixture(autouse=True)
+def default_stock_semaphore() -> Generator[MockQSemaphore]:
+    sem = MockQSemaphore()
+    with patch.object(stock, 'stock_semaphore', sem):
+        yield sem
 
 @pytest.fixture(scope='session', autouse=True)
 def ensure_stock_isolation() -> Generator[None]:
@@ -220,6 +235,14 @@ def cleanup_stock_mocks() -> Generator[None]:
     # Additional cleanup for any test-specific patches
     # This ensures no stock test state leaks to other test modules
 
+import plus
+
+@pytest.fixture(autouse=True)
+def bind_plus_stock() -> Generator[None]:
+    """Make dotted-path patches like 'plus.stock.load' target this file's `stock` module."""
+    with patch.dict(sys.modules, {'plus.stock': stock}), \
+         patch.object(plus, 'stock', stock, create=True):
+        yield
 
 @pytest.fixture(autouse=True)
 def reset_stock_state() -> Generator[None]:
@@ -1197,12 +1220,12 @@ class TestCoffeeLabelGeneration:
         """Test coffee label with normal order (origin first)."""
         # Arrange
         # Mock QApplication.translate to return the origin as-is
-        sys.modules['PyQt6.QtWidgets'].QApplication = Mock()  # type: ignore[attr-defined]
-        sys.modules['PyQt6.QtWidgets'].QApplication.translate = Mock(return_value='Ethiopia')  # ty: ignore
 
-        with patch('plus.stock.coffee_label_normal_order', True), patch(
-            'plus.stock.duplicate_coffee_origin_labels', set()
-        ):
+        qapp = Mock()
+        qapp.translate = Mock(return_value='Ethiopia')
+        with patch.object(stock, 'QApplication', qapp), \
+             patch('plus.stock.coffee_label_normal_order', True), \
+             patch('plus.stock.duplicate_coffee_origin_labels', set()):
 
             # Act
             result = stock.coffeeLabel(sample_coffee)

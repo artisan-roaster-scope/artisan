@@ -11,6 +11,7 @@ v5.0.1
 * CHANGES
   - Revise Slovak translation ([PR #2255](../../../pull/2255)) contributed by [Patrik Cevela](https://github.com/pcevela))
   - refreshes Santoker machine setups to reflect features of newer models
+  - libusb updated to v1.0.30 on macOS and Linux and v1.0.30.1 on Windows
 
 * FIXES
   - fixes Svietz SRM machine setup quantifier range (min was 0, but should have been 20)
@@ -61,6 +62,8 @@ v5.0.0 (Nov 5, 2026)
   - fixes the image export of profiles with very long titles that could result in compressed time axis ([Discussion #2231](../../../discussions/2231))
   - fixes random crashes of v4.2 on latest macOS versions (26.7.2 and 27.2) caused by issues in the bundled Qt 6.11.0 version ([Issue #2245](../../../issues/2245) and [Issue #2246](../../../issues/2246))
 
+**NOTE:**
+_This is the last version supporting macOS 13 on Intel hardware_
 
 ----
 v4.2.0 (Jun 30, 2026)
@@ -160,8 +163,6 @@ v4.0.0 (Jan 28, 2026)
 v3.4.0 (Oct 31, 2025)
 ------------------
 
-Last version featuring legacy builds supporting macOS 10.13+, Window 8, as well as last version supporting RPi OS bookworm.
-
 * ADDITIONS
   - adds tooltip to phases widget in Comparator displaying 2nd and 3rd phase bean temperatures (or RoR if ALT/Option key is pressed) limits ([Issue #1906](../../../issues/1906))
   - adds support for [Kraffe](https://docs.artisan.tools/desktop/machines/kraffe/) shop roasters
@@ -236,12 +237,15 @@ Last version featuring legacy builds supporting macOS 10.13+, Window 8, as well 
   - adds additional margin to cupping spider graph to prevent clipping in full screen mode
   - fixes a build issue on Linux ([Issue #2003](../../../issues/2003))
 
+**NOTE:**
+_This is the last version featuring legacy builds supporting macOS 10.13+, Window 8, as well as last version supporting RPi OS bookworm._
+
+
 
 ----
 v3.2.0 (June 23, 2025)
 ------------------
 
-Last version supporting macOS 12, Ubuntu 22.04 and RedHat 8.4 (glibc 2.3.5).
 
 * ADDITIONS
   - adds [batch manager](https://docs.artisan.tools/web-platform/features/batch-manager)
@@ -268,6 +272,9 @@ Last version supporting macOS 12, Ubuntu 22.04 and RedHat 8.4 (glibc 2.3.5).
   - hardens event name substitution on background load ([Issue #1863](../../../issues/1863))
   - prevents smoothing extra device curves using rate of rise symbolic variables
   - deactivates processing of event state flag returned from Kaleido machines to trigger events like CHARGE and DROP in artisan ([Issue #1851](../../../issues/1851))
+
+**NOTE:**
+_This is the last version supporting macOS 12, Ubuntu 22.04 and RedHat 8.4 (glibc 2.3.5)._
 
 
 
@@ -616,8 +623,6 @@ v2.10.0 (November 28, 2023)
 v2.8.4 (June 21, 2023)
 ------------------
 
-Last version supporting macOS 11, but newer legacy builds still support macOS 10.13 and newer.
-
 * ADDITIONS
   - adds official support for [Kaleido]([https://www.kaleido-roaster.com/](https://docs.artisan.tools/desktop/machines/kaleido/)) Network, Serial and Legacy protocols
   - adds experimental support for [IKAWA HOME/PRO]([https://www.ikawacoffee.com/](https://docs.artisan.tools/desktop/machines/ikawa/))
@@ -688,12 +693,13 @@ Last version supporting macOS 11, but newer legacy builds still support macOS 10
   - removes support for original *.txt profile format of artisan scope v0.4.0 (2011) and earlier
   - Aillio imports until a proper export is provided
 
+**NOTE:**
+_This is the last version supporting macOS 11, but newer legacy builds still support macOS 10.13 and newer._
+
 
 ----
 v2.8.2 (December 21, 2022)
 ------------------
-
-Last version supporting macOS 10.15, but legacy builds of v2.8 still supports macOS 10.13+.
 
 * NEW FEATURES
   - adds [Sivetz fluid bed roasting machines](https://docs.artisan.tools/desktop/machines/sivetz/) support
@@ -738,6 +744,9 @@ Last version supporting macOS 10.15, but legacy builds of v2.8 still supports ma
   - fixes regression which crashed the Fuji PXR PID dialog ([Issue #1054](../../../issues/1054))
 * REMOVALS
    - drops builds for RPi Buster
+
+**NOTE:**
+_This is the last version supporting macOS 10.15, but legacy builds of v2.8 still supports macOS 10.13+._
 
 
 ----
@@ -908,8 +917,6 @@ v2.6.0 (March 11, 2022)
 v2.4.6 (July 30, 2021)
 ------------------
 
-Last version supporting Windows 8, but legacy build of v2.6.0 supports Windows 8.
-
 * NEW FEATURES
   - adds [energy and CO2 calculator](https://artisan-roasterscope.blogspot.com/2021/07/tracking-energy-consumption-co2.html)
   - adds a flag "Show Full" to the Curve and Background dialog to control of foreground and background curves before CHARGE and after DROP (keyboard shortcuts `i` and `o`)
@@ -985,11 +992,13 @@ Last version supporting Windows 8, but legacy build of v2.6.0 supports Windows 8
   - correctly open profiles with spaces in the file path per double-click under Linux
   - fixes an unhandled exception in the quantifiers dialog box ([Issue #607](../../../issues/607))
 
+**NOTE:**
+_This is the last version supporting Windows 8, but legacy build of v2.6.0 supports Windows 8._
+
+
 ----
 v2.4.4 (December 14, 2020)
 ------------------
-
-Last version supporting Raspbian Stretch.
 
 * NEW FEATURES
   - adds machine setups for the PLC equipped machines from [Nordic](https://docs.artisan.tools/desktop/machines/nordic/), [Fabrica Roasters](https://docs.artisan.tools/desktop/machines/fabrica/) and [MCR Series in C](https://docs.artisan.tools/desktop/machines/mcr/)
@@ -1045,12 +1054,13 @@ Richard Rodrigues](https://github.com/rich1n))
   - applies Delta BT auto axis computation also to Web Ranking reports
 
 
+**NOTE:**
+_This is the last version supporting Raspbian Stretch._
 
 ----
 v2.4.2 (October 2, 2020)
 ------------------
 
-Last version supporting macOS 10.13 and 10.14; note that legacy builds of v2.6.0 and v2.8.0 again supports those systems-
 
 * NEW FEATURES
   - extended machine support
@@ -1112,6 +1122,9 @@ Last version supporting macOS 10.13 and 10.14; note that legacy builds of v2.6.0
   - prevents saving NaN annotation and flag coordinates in profiles ([Issue #505](../../../issues/505))
   - fixes Transposer crash ([Issue #506](../../../issues/506))
   - fixes palette loading from .apal files
+
+**NOTE:**
+_This is the last version supporting macOS 10.13 and 10.14; note that later legacy builds of v2.6.0 and v2.8.0 again supports those systems_
 
 
 ----
@@ -1763,8 +1776,8 @@ v1.2.0 (December 21, 2017)
   - fixes PID background-follow mode messing up at the end of the background profile
   - fixes Fuji PXR set p-i-d and set Ramp/Soaks
 
-**NOTE**
-_This is the last version supporting supporting Mac OS X 10.12 and Linux glibc 2.17_
+**NOTE:**
+_This is the last version supporting supporting macOS 10.12 and Linux glibc 2.17_
 
 ----
 v1.1.0 (June 10, 2017)
@@ -1805,8 +1818,8 @@ v1.1.0 (June 10, 2017)
    * fixes a Fuji MODBUS decoding issue on Python3
 
 
-**NOTE**
-_This is the last version supporting supporting Mac OS X 10.9, Windows XP/7 and 32bit OS versions_
+**NOTE:**
+_This is the last version supporting supporting macOS 10.9, Windows XP/7 and 32bit OS versions_
 
 ----
 v1.0.0 (February 24, 2017)
@@ -1876,8 +1889,8 @@ v1.0.0 (February 24, 2017)
    * fixes hang on RESET serial action
    * fixes Phidgets remote access on Python 3
 
-**NOTE**
-_This is the last version supporting Mac OS X 10.7 and 10.9_
+**NOTE:**
+_This is the last version supporting macOS 10.7 and 10.9_
 
 ----
 v0.9.9 (March 14, 2016)
@@ -1919,8 +1932,8 @@ v0.9.9 (March 14, 2016)
    * ensures that alarms are sorted based on alarm numbers on opening the dialog
    * fixed volume increase calculation
 
-**NOTE**
-_This is the last version supporting Mac OS X 10.7 and 10.8_
+**NOTE:**
+_This is the last version supporting macOS 10.7 and 10.8_
 
 ----
 v0.9.8 (October 21, 2015)
@@ -1998,8 +2011,8 @@ v0.9.5 (July 6, 2015)
   * fixed a redraw bug introduced in v0.9.4
 
 
-**Note**
-_This is the last version supporting the Windows Celeron platform and Mac OS X 10.6 (Intel only)_
+**NOTE:**
+_This is the last version supporting the Windows Celeron platform and macOS 10.6 (Intel only)_
 
 ----
 v0.9.4 (June 6, 2015)
@@ -2398,8 +2411,8 @@ v0.5.6 (November 8, 2012)
 * added support for Voltcraft K201 and fixed CENTER 301
 * bug fixes
 
-**NOTE**
-_This is the last version supporting Mac OS X 10.4 and 10.5 (on Intel and PCC)_
+**NOTE:**
+_This is the last version supporting macOS 10.4 and 10.5 (on Intel and PCC)_
 
 ----
 v0.5.5 (September 28, 2011)

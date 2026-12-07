@@ -57,6 +57,9 @@ class wsport:
                     'command_node', 'data_node', 'pushMessage_node', 'request_data_command', 'charge_message', 'drop_message', 'addEvent_message', 'event_node',
                     'DRY_node', 'FCs_node', 'FCe_node', 'SCs_node', 'SCe_node', 'STARTonCHARGE', 'OFFonDROP', 'open_event', 'pending_events' ]
 
+    MAX_QUEUE_SIZE:Final[int] = 20 # max write buffer (number of payloads not bytes!)
+    QUEUE_PUT_TIMEOUT:Final[float] = 0.01 # write buffer put timeout on full queue in seconds
+
     def __init__(self, aw:'ApplicationWindow') -> None:
         self.aw = aw
 
@@ -292,7 +295,7 @@ class wsport:
                     try:
                         self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} connected').format('WebSocket'),True,None)
                         if self._write_queue is None:
-                            self._write_queue = asyncio.Queue()
+                            self._write_queue = asyncio.Queue(self.MAX_QUEUE_SIZE)
                         consumer_task = asyncio.create_task(self.consumer_handler(websocket))
                         producer_task = asyncio.create_task(self.producer_handler(websocket))
                         done, pending = await asyncio.wait(
@@ -370,6 +373,15 @@ class wsport:
             self._thread = None
         self._write_queue = None
 
+    async def write_queue_put_timeout(self, data:str) -> None:
+        try:
+            # timeout queue.put which blocks on full queue to prevent stacking, as long as processing is faster than QUEUE_PUT_TIMEOUT
+            if self._write_queue is not None:
+#                await asyncio.wait_for(self._write_queue.put(data), timeout=self.QUEUE_PUT_TIMEOUT)
+                self._write_queue.put_nowait(data)
+        except Exception as e: # pylint: disable=broad-except
+            _log.error(e)
+
 #    # takes a request as dict to be send as JSON
 #    # and returns a dict generated from the JSON response
 #    # or None on exception or if block=False
@@ -387,7 +399,7 @@ class wsport:
                     if block:
                         future = asyncio.run_coroutine_threadsafe(self.registerRequest(message_id), self._loop)
                         e = future.result()
-                        asyncio.run_coroutine_threadsafe(self._write_queue.put(json_req), self._loop)
+                        asyncio.run_coroutine_threadsafe(self.write_queue_put_timeout(json_req), self._loop)
                         if self.aw.seriallogflag:
                             self.aw.addserial(f'wsport send() blocking: {json_req}')
                         with contextlib.suppress(asyncio.TimeoutError):
@@ -400,7 +412,7 @@ class wsport:
                             self.aw.addserial(f'wsport send() timeout: {message_id}')
                         self.removeRequestResponse(message_id)
                         return None # timeout
-                    asyncio.run_coroutine_threadsafe(self._write_queue.put(json_req), self._loop)
+                    asyncio.run_coroutine_threadsafe(self.write_queue_put_timeout(json_req), self._loop)
                     if self.aw.seriallogflag:
                         self.aw.addserial(f'wsport send() non-blocking: {json_req}')
                 return None

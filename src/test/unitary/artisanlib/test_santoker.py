@@ -228,7 +228,7 @@ class TestSantokerImplementationDetails:
         # Test that communication methods are defined
         assert 'def register_reading(self, target:bytes, data:bytes) -> None:' in source_content
         assert (
-            'async def read_msg(self, stream: asyncio.StreamReader|IteratorReader) -> None:'
+            'async def read_msg(self, stream: PeekableStream) -> None:'
             in source_content
         )
         assert 'def create_msg(self, target:bytes, value: int) -> bytes:' in source_content

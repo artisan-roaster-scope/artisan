@@ -35,7 +35,7 @@ from collections.abc import Callable
 from typing import override, Final
 
 from artisanlib.atypes import SerialSettings
-from artisanlib.async_comm import AsyncComm
+from artisanlib.async_comm import AsyncComm, PeekableStream
 
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -59,6 +59,7 @@ class Hottop(AsyncComm):
                 disconnected_handler:Callable[[], None]|None = None) -> None:
 
         super().__init__(host, port, serial, connected_handler, disconnected_handler)
+
 
         # current readings
         self._bt:float = -1         # bean temperature in °C
@@ -94,43 +95,55 @@ class Hottop(AsyncComm):
 
     # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
     @override
-    async def read_msg(self, stream: asyncio.StreamReader) -> None:
-        # look for the first header byte
+    async def read_msg(self, stream: PeekableStream) -> None:
         message = bytearray()
-        await stream.readuntil(self.HEADER[0:1])
-        # check for the second header byte
-        if await stream.readexactly(1) != self.HEADER[1:2]:
-            return
-        message.extend(self.HEADER)
-        # read the remainder of the message
-        message_body = await stream.readexactly(34)
-        message.extend(message_body)
-        if self.valid_message(message):
-            if self._logging:
-                _log.info('valid message received: %s', message)
-            #VERSION = int(message[4])               # => 1 (first released version)
-            self._heater = message[10]
-            self._fan = message[11]
-            self._main_fan = message[12] * 10   # machine returns 0-10
-            self._et = message[23] * 256 + message[24]
-            self._bt = message[25] * 256 + message[26]
-            self._solenoid = message[16]
-            self._drum_motor = message[17]
-            self._cooling_motor = message[18]
-            #CHAFF_TRAY = int(message[19])
-            if self._control_active:
-                # safety cut
-                if self.BTcutoff <= self._bt:
-                    self._set_heater = 0
-                    #self._set_fan = 10
-                    self._set_main_fan = 10
-                    self._set_solenoid = 1
-                    self._set_drum_motor = 1
-                    self._set_cooling_motor = 1
-                if time.time() > self._last_write + self.SEND_INTERVAL:
-                    self.send_control()
-        elif self._logging:
-            _log.info('invalid message received: %s', message)
+        # Discard pre-header noise automatically while scanning for the first header byte
+        await stream.readuntil(self.HEADER[0:1], discard_before=True)
+        stream.commit()
+        try:
+            # check for the second header byte
+            if await stream.readexactly(1) != self.HEADER[1:2]:
+                stream.rewind()
+                return
+            message.extend(self.HEADER)
+            # read the remainder of the message
+            message_body = await stream.readexactly(34)
+            message.extend(message_body)
+            if self.valid_message(message):
+                if self._logging:
+                    _log.info('valid message received: %s', message)
+                #VERSION = int(message[4])               # => 1 (first released version) # (typically 0xB0 or 0x01 depending on direction/firmware)
+                #
+                self._heater = message[10]
+                self._fan = message[11]
+                self._main_fan = message[12] * 10   # machine returns 0-10
+                self._et = message[23] * 256 + message[24]
+                self._bt = message[25] * 256 + message[26]
+                self._solenoid = message[16]
+                self._drum_motor = message[17]
+                self._cooling_motor = message[18]
+                #CHAFF_TRAY = int(message[19])
+                if self._control_active:
+                    # safety cut
+                    if self.BTcutoff <= self._bt:
+                        self._set_heater = 0
+                        #self._set_fan = 100
+                        self._set_main_fan = 100
+                        self._set_solenoid = 1
+                        self._set_drum_motor = 1
+                        self._set_cooling_motor = 1
+                    if time.time() > self._last_write + self.SEND_INTERVAL:
+                        self.send_control()
+            elif self._logging:
+                _log.info('invalid message received: %s', message)
+            stream.rewind()
+        except asyncio.IncompleteReadError:
+            stream.rewind()
+#            raise
+
+
+# variant that preserves overlapping frames
+
 
     @override
     def reset_readings(self) -> None:

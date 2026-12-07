@@ -17,7 +17,7 @@ module contamination and ensure proper mock state management following SDET
 best practices.
 
 ISOLATION STRATEGY:
-1. **Module-Level Qt Mocking**: Mock all Qt dependencies (PyQt5/PyQt6, sip)
+1. **Module-Level Qt Mocking**: Mock all Qt dependencies PyQt6, sip)
    BEFORE importing any artisanlib modules to prevent Qt initialization issues
 
 2. **Custom Mock Classes**:
@@ -113,18 +113,12 @@ mock_modules = {
     'PyQt6.QtWidgets': Mock(),
     'PyQt6.QtGui': Mock(),
     'PyQt6.sip': Mock(),
-    'PyQt5': Mock(),
-    'PyQt5.QtCore': Mock(),
-    'PyQt5.QtWidgets': Mock(),
-    'PyQt5.QtGui': Mock(),
     'sip': Mock(),
 }
 
 # Configure Qt mocks with proper classes
 mock_modules['PyQt6.QtCore'].QSemaphore = MockQSemaphore
 mock_modules['PyQt6.QtWidgets'].QApplication = MockQApplication
-mock_modules['PyQt5.QtCore'].QSemaphore = MockQSemaphore
-mock_modules['PyQt5.QtWidgets'].QApplication = MockQApplication
 
 # ============================================================================
 # ISOLATED MODULE IMPORT WITH PROPER CLEANUP
@@ -143,10 +137,6 @@ def _import_modbus_with_mocks() -> tuple[Any, Any, Any, Any]: # pyrefly: ignore[
         'PyQt6.QtWidgets',
         'PyQt6.QtGui',
         'PyQt6.sip',
-        'PyQt5',
-        'PyQt5.QtCore',
-        'PyQt5.QtWidgets',
-        'PyQt5.QtGui',
         'sip',
     ]
 
@@ -162,10 +152,6 @@ def _import_modbus_with_mocks() -> tuple[Any, Any, Any, Any]: # pyrefly: ignore[
             'PyQt6.QtWidgets': Mock(),
             'PyQt6.QtGui': Mock(),
             'PyQt6.sip': Mock(),
-            'PyQt5': Mock(),
-            'PyQt5.QtCore': Mock(),
-            'PyQt5.QtWidgets': Mock(),
-            'PyQt5.QtGui': Mock(),
             'sip': Mock(),
         }
 
@@ -174,10 +160,6 @@ def _import_modbus_with_mocks() -> tuple[Any, Any, Any, Any]: # pyrefly: ignore[
         mock_modules_local['PyQt6.QtCore'].QStandardPaths = MockQStandardPaths
         mock_modules_local['PyQt6.QtCore'].QCoreApplication = Mock()
         mock_modules_local['PyQt6.QtWidgets'].QApplication = MockQApplication
-        mock_modules_local['PyQt5.QtCore'].QSemaphore = MockQSemaphore
-        mock_modules_local['PyQt5.QtCore'].QStandardPaths = MockQStandardPaths
-        mock_modules_local['PyQt5.QtCore'].QCoreApplication = Mock()
-        mock_modules_local['PyQt5.QtWidgets'].QApplication = MockQApplication
 
         # Force override any existing Qt modules
         for module_name, mock_module in mock_modules_local.items():

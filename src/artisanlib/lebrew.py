@@ -39,7 +39,7 @@ from typing import override, Final, TYPE_CHECKING
 if TYPE_CHECKING:
     from bleak.backends.characteristic import BleakGATTCharacteristic  # pylint: disable=unused-import
 
-from artisanlib.async_comm import AsyncIterable, IteratorReader
+from artisanlib.async_comm import AsyncIterable, IteratorReader, PeekableStream
 from artisanlib.ble_port import ClientBLE
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -51,15 +51,18 @@ class Lebrew_RoastSeeNEXT_BLE(ClientBLE):
     LEBREW_RoastSeeNEXT_NOTIFY_UUID:Final[str] = '0000bb01-0000-1000-8000-00805f9b34fb' # 'bb01'
     LEBREW_RoastSeeNEXT_WRITE_UUID:Final[str] = '0000bb01-0000-1000-8000-00805f9b34fb' # 'bb01'
 
+    MAX_QUEUE_SIZE:Final[int] = 50 # max read buffer (number of payloads not bytes!)
+#    QUEUE_PUT_TIMEOUT:Final[float] = 0.01 # read buffer put timeout on full queue in seconds
+
     def __init__(self,
-                    read_msg:Callable[[asyncio.StreamReader|IteratorReader], Awaitable[None]],
+                    read_msg:Callable[[PeekableStream], Awaitable[None]],
                     connected_handler:Callable[[], None]|None = None,
                     disconnected_handler:Callable[[], None]|None = None):
         super().__init__()
 
         # Protocol parser variables
         self._read_queue : asyncio.Queue[bytes]|None = None
-        self._read_msg:Callable[[asyncio.StreamReader|IteratorReader], Awaitable[None]] = read_msg
+        self._read_msg:Callable[[PeekableStream], Awaitable[None]] = read_msg
 
         # handlers
         self._connected_handler = connected_handler
@@ -69,12 +72,21 @@ class Lebrew_RoastSeeNEXT_BLE(ClientBLE):
         self.add_notify(self.LEBREW_RoastSeeNEXT_NOTIFY_UUID, self.notify_callback)
         self.add_write(self.LEBREW_RoastSeeNEXT_UUID, self.LEBREW_RoastSeeNEXT_WRITE_UUID)
 
+    async def read_queue_put_timeout(self, data:bytes) -> None:
+        try:
+            # timeout queue.put which blocks on full queue to prevent stacking, as long as processing is faster than QUEUE_PUT_TIMEOUT
+            if self._read_queue is not None:
+#                await asyncio.wait_for(self._read_queue.put(data), timeout=self.QUEUE_PUT_TIMEOUT)
+                self._read_queue.put_nowait(data)
+        except Exception as e: # pylint: disable=broad-except
+            _log.error(e)
+
     def notify_callback(self, _sender:'BleakGATTCharacteristic', data:bytearray) -> None:
+#        if self._logging:
+#            _log.debug('notify: %s => %s', self._read_queue.qsize(), data)
         if hasattr(self, '_async_loop_thread') and self._async_loop_thread is not None and self._read_queue is not None:
-            if self._logging:
-                _log.debug('notify: %s => %s', self._read_queue.qsize(), data)
             asyncio.run_coroutine_threadsafe(
-                    self._read_queue.put(bytes(data)),
+                    self.read_queue_put_timeout(bytes(data)),
                     self._async_loop_thread.loop)
 
     @override
@@ -88,10 +100,16 @@ class Lebrew_RoastSeeNEXT_BLE(ClientBLE):
             self._disconnected_handler()
 
     async def reader(self) -> None:
-        self._read_queue = asyncio.Queue(maxsize=200) # queue needs to be started in the current async event loop!
-        stream = IteratorReader(AsyncIterable(self._read_queue))
+        self._read_queue = asyncio.Queue(maxsize=self.MAX_QUEUE_SIZE) # queue needs to be started in the current async event loop!
+        raw_stream = IteratorReader(AsyncIterable(self._read_queue))
+        stream = PeekableStream(raw_stream, max_buffer=4096)
         while True:
-            await self._read_msg(stream)
+            try:
+                await self._read_msg(stream)
+            except asyncio.LimitOverrunError:
+                if self._logging:
+                    _log.warning('Stream buffer limit exceeded; flushing buffer')
+                stream.clear()
 
     @override
     def on_start(self) -> None:
@@ -228,12 +246,15 @@ class Lebrew_RoastSeeNEXT:
 #        # register readings
 #        self.register_reading(data[:-len(self.SEPARATOR)]) # self.SEPARATOR is included in readuntil result and need to be removed
 
-    async def read_msg(self, stream: asyncio.StreamReader|IteratorReader) -> None:
+    async def read_msg(self, stream: PeekableStream) -> None:
+        # Discard pre-header noise automatically while scanning for the first header byte
+        await stream.readuntil(self.HEADER[0:1], discard_before=True)
+        stream.commit()
         try:
-            await stream.readuntil(self.HEADER[0:1])
             # check for the second header byte
             snd_byte = await stream.readexactly(1)
             if snd_byte != self.HEADER[1:2]:
+                stream.rewind()
                 return
             data_len = await stream.readexactly(1)
             data = await stream.readexactly(data_len[0])
@@ -244,22 +265,28 @@ class Lebrew_RoastSeeNEXT:
             if self._verify_crc and crc != calculated_crc:
                 if self._logging:
                     _log.debug('CRC error')
+                stream.rewind()
                 return
             tail = await stream.readexactly(2)
             if tail != self.TAIL:
+                stream.rewind()
                 return
 
             self.register_reading(data)
 
         except Exception as e: # pylint: disable=broad-except
             _log.exception(e)
+            stream.rewind()
 
     def send_msg(self, message:bytes) -> None:
         if hasattr(self, '_ble_client') and self._ble_client is not None:
             # send via BLE
             if self._logging:
                 _log.debug('send_msg(%s)',message)
-            self._ble_client.send(message, response=True)
+            try:
+                self._ble_client.send(message, response=True)
+            except TimeoutError:
+                pass
 
     def start(self, connect_timeout:float=3) -> None:
         if self._ble_client is not None and not self._ble_client_started:

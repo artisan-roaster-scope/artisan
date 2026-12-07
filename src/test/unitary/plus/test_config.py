@@ -12,7 +12,6 @@ original_modules: dict[str, Any] = {}
 original_functions: dict[str, Any] = {}
 modules_to_isolate = [
     'PyQt6.QtCore',
-    'PyQt5.QtCore',
     'plus.connection',
     'plus.controller',
     'plus.util',

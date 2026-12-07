@@ -648,7 +648,7 @@ class tgraphcanvas(QObject):
 
         # Area Under Curve (AUC)
         self.AUCbegin:int = 1 # counting begins after 0: CHARGE, 1: TP (default), 2: DE, 3: FCs
-        self.AUCbase:float = 212 # base temperature above which the area is calculated (default 212F/110C)
+        self.AUCbase:float = 212 # base temperature above which the area is calculated (default 212F/100C)
         self.AUCbaseFlag:bool = False # if True, base AUC is taken from BT at AUCbegin event
         self.AUCtarget:int = 640 # target AUC for prediction
         self.AUCbackground:float = -1 # AUC of background profile or -1 if none loaded
@@ -1569,7 +1569,7 @@ class tgraphcanvas(QObject):
         self.alarmcond: list[int] = []      # 0 = falls below; 1 = rises above; 2 = equal; 3 not equal
         # alarmstate is set to 'not triggered' on reset(). This is needed so that the user does not have to turn the alarms ON next roast after alarm being used once.
         self.alarmstate: list[int] = []   # <idx>=triggered, -1=not triggered.
-        self.alarmsource: list[int] = []    # -3=None, -2=DeltaET, -1=DeltaBT, 0=ET , 1=BT, 2=extratemp1[0], 3=extratemp2[0], 4=extratemp2[1],....
+        self.alarmsource: list[int] = []    # -3=None, -2=DeltaET, -1=DeltaBT, 0=ET , 1=BT, 2=extratemp1[0], 3=extratemp2[0], 4=extratemp1[1],....
         self.alarmtemperature: list[float] = []  # set temperature number (example 500; can be negative)
         self.alarmaction: list[int] = []         # -1 = no action; 0 = open a window;
                                     # 1 = call program with a filepath equal to alarmstring;
@@ -4334,7 +4334,7 @@ class tgraphcanvas(QObject):
                 pdtime = timex[-1] - timex[-n]
                 if pdtime > 0:
 
-# old (asymmetric):
+# old (asymmetric; pRoR without abs might be positive and RoR without abs might be negative; covered by abs):
 #                    pRoR = abs(pdtemp/pdtime)
 #                    dtemp = tempx[-1] - temp
 #                    dtime = timex[-1] - time
@@ -4353,8 +4353,10 @@ class tgraphcanvas(QObject):
 
 # new (symmetric and more conservative):
                         RoR = dtemp/dtime
-                        if (pRoR + dRoR_limit) < RoR < (pRoR - dRoR_limit):
+                        if (pRoR + dRoR_limit) < RoR or RoR < (pRoR - dRoR_limit):
+                            # either above the previous RoR (pRoR) + limit or below pRoR minus the limit
                             wrong_reading = 2
+
 
             #########################
             # c) handle outliers if it could be detected
@@ -4390,7 +4392,7 @@ class tgraphcanvas(QObject):
     # to linear time based on tx and the current sampling interval
     # -1 and None values are skipped/ignored
     def decay_average(self, tx_in:list[float], temp_in:Sequence[float|None], decay_weights:list[int]|None) -> float:
-        if decay_weights is None or len(decay_weights)<2 or len(tx_in) != len(temp_in):
+        if decay_weights is None or len(decay_weights)<2 or len(tx_in) != len(temp_in) or sum(decay_weights) <= 0:
             if len(temp_in)>0 and temp_in[-1] is not None:
                 return temp_in[-1] # pyrefly: ignore[bad-return]
             return -1
@@ -6323,7 +6325,7 @@ class tgraphcanvas(QObject):
                                 # (NOTE: the event slider does not need to be visible any longer)
                                 if (self.backgroundPlaybackEvents and event_type < 4 and
                                         self.specialeventplayback[event_type] and # only replay event types activated for replay
-                                        (str(self.etypesf(event_type) == self.Betypesf(event_type))) and
+                                        (self.etypesf(event_type) == self.Betypesf(event_type)) and
                                         len(self.backgroundEvalues)>i):
                                     slider_events[event_type] = self.eventsInternal2ExternalValue(self.backgroundEvalues[i]) # add to dict (later overwrite earlier slider moves!)
 
@@ -6572,11 +6574,11 @@ class tgraphcanvas(QObject):
 
                     if self.l_ETprojection is not None:
                         if (len(self.ctemp1) > 0 and self.ctemp1[-1] is not None and self.ctemp1[-1] != -1 and not math.isnan(self.ctemp1[-1]) and
-                                len(self.unfiltereddelta1_pure)>delta_interval_BT and
+                                len(self.unfiltereddelta1_pure)>delta_interval_ET and
                                 self.unfiltereddelta1_pure[-1] and
                                 self.unfiltereddelta1_pure[-1]>0 and
-                                self.unfiltereddelta1_pure[-delta_interval_BT] and
-                                self.unfiltereddelta1_pure[-delta_interval_BT]>0):
+                                self.unfiltereddelta1_pure[-delta_interval_ET] and
+                                self.unfiltereddelta1_pure[-delta_interval_ET]>0):
 
                             deltadelta_secsec = (((self.unfiltereddelta1_pure[-1] - self.unfiltereddelta1_pure[-delta_interval_ET])/60) /
                                     (self.timex[-1] - self.timex[-delta_interval_ET])) # linear ET RoRoR   C/sec/sec
@@ -19017,7 +19019,7 @@ class tgraphcanvas(QObject):
     def designer_create_sv_command(self) -> None:
         self.clean_old_pid_commands()
         for i in range(len(self.timeindex)-1):
-            command = 'SETSV::{self.temp1[self.timeindex[i+1]]:.1f}'
+            command = f'SETSV::{self.temp1[self.timeindex[i+1]]:.1f}'
             if i > 0 and self.timeindex[i]:
                 self.addEvent(
                     self.timeindex[i],

@@ -25,9 +25,6 @@
 # AUTHOR
 # Marko Luther, 2024
 
-__lazy_modules__ = { 'asyncio' }
-
-import asyncio
 import logging
 import numpy as np
 
@@ -43,7 +40,7 @@ if TYPE_CHECKING:
     from bleak.backends.characteristic import BleakGATTCharacteristic  # pylint: disable=unused-import
 
 
-from artisanlib.async_comm import AsyncComm
+from artisanlib.async_comm import AsyncComm, PeekableStream
 from artisanlib.ble_port import ClientBLE
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -94,7 +91,7 @@ class ColorTrack(AsyncComm):
 
     # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
     @override
-    async def read_msg(self, stream: asyncio.StreamReader) -> None:
+    async def read_msg(self, stream: PeekableStream) -> None:
         line = await stream.readline()
         if self._logging:
             _log.debug('received: %s',line)

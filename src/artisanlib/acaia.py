@@ -42,7 +42,7 @@ if TYPE_CHECKING:
 from PyQt6.QtCore import pyqtSignal, pyqtSlot
 
 from artisanlib.ble_port import ClientBLE
-from artisanlib.async_comm import AsyncComm, AsyncIterable, IteratorReader
+from artisanlib.async_comm import AsyncComm, AsyncIterable, IteratorReader, PeekableStream
 from artisanlib.scale import Scale, STATE_ACTION
 from artisanlib.util import float2float, round_base
 from artisanlib.atypes import SerialSettings
@@ -334,7 +334,7 @@ class AcaiaProtocol:
             'stable_only', 'decimals', 'heartbeat_frequency', 'scale_class', 'id_sent',
             'info_msg_received', 'device_identified', 'fast_notifications_sent', 'slow_notifications_sent',
             'stable_weight', 'battery', 'isp_version', 'firmware', 'unit', 'max_weight', 'readability',
-            'repeatability', 'auto_off_timer', 'has_leds' ]
+            'repeatability', 'auto_off_timer', 'has_leds', '_rx_buf' ]
 
     def __init__(self,
             send:Callable[[bytes], None],
@@ -345,6 +345,8 @@ class AcaiaProtocol:
             stable_only:bool=False, # if True only stable weight readings are reported by weight_changed_signal
             decimals:int=1) -> None: # number of significant decimals (0, 1, ..) of the weight signal
         super().__init__()
+
+        self._rx_buf:bytearray = bytearray() # internal read buffer
 
         # handlers
         self._send = send
@@ -402,7 +404,7 @@ class AcaiaProtocol:
         return self.readability
 
     def get_repeatability(self) -> float:
-        return self.readability
+        return self.repeatability
 
     def get_heartbeat_frequency(self) -> int:
         return self.heartbeat_frequency
@@ -1222,32 +1224,44 @@ class AcaiaProtocol:
     # 6 data:       d[4:10]  = b'\x02\x14\x02<\x14\x00'
     # 2 crc:        d[10:12] = b'\x00W\x18'  # calculated over "data_len+data"
 
-
-    async def read_msg(self, stream: asyncio.StreamReader|IteratorReader) -> None:
-        await stream.readuntil(HEADER1)
-        if await stream.readexactly(1) == HEADER2:
-            cmd = int.from_bytes(await stream.readexactly(1), 'big')
-            if cmd in {CMD.SYSTEM_SA, CMD.INFO_A, CMD.STATUS_A, CMD.EVENT_SA}:
-                dl = await stream.readexactly(1)
-                data_len:int = int.from_bytes(dl, 'big')
-                data = await stream.readexactly(data_len - 1)
-                crc = await stream.readexactly(2)
-                data = dl+data
-                if crc == self.crc(data):
-                    self.parse_data(cmd, data)
-                else:
+    async def read_msg(self, stream: PeekableStream) -> None:
+        # Discard pre-header noise automatically while scanning for the first header byte
+        await stream.readuntil(HEADER1, discard_before=True)
+        stream.commit()
+        try:
+            if await stream.readexactly(1) == HEADER2:
+                cmd = int.from_bytes(await stream.readexactly(1), 'big')
+                if cmd in {CMD.SYSTEM_SA, CMD.INFO_A, CMD.STATUS_A, CMD.EVENT_SA}:
+                    dl = await stream.readexactly(1)
+                    data_len:int = int.from_bytes(dl, 'big')
+                    data = await stream.readexactly(data_len - 1)
+                    crc = await stream.readexactly(2)
+                    data = dl+data
+                    if crc == self.crc(data):
+                        self.parse_data(cmd, data)
+                        return
                     _log.debug('CRC error: %s <- %s',self.crc(data),data)
+            stream.rewind()
+            return
+        except asyncio.IncompleteReadError:
+            stream.rewind()
+#            raise
 
-    async def parser(self, stream:asyncio.StreamReader|IteratorReader) -> None:
+    async def parser(self, stream:PeekableStream) -> None:
         while True:
             try:
                 await self.read_msg(stream)
+            except asyncio.LimitOverrunError:
+                if self._logging:
+                    _log.warning('Stream buffer limit exceeded; flushing buffer')
+                stream.clear()
             except Exception as e:  # pylint: disable=broad-except
                 _log.error(e)
 
 
-
 class AcaiaBLE(ClientBLE): # pyright: ignore [reportGeneralTypeIssues] # Argument to class must be a base class
+
+    MAX_QUEUE_SIZE:Final[int] = 50 # max read buffer (number of payloads not bytes!)
 
     weight_changed_signal = pyqtSignal(float, bool) # delivers new weight in g with decimals for accurate conversion, and flag indicating stable readings
     weight_error_signal = pyqtSignal(str) # signals a weight error reported by the connected scale
@@ -1344,13 +1358,21 @@ class AcaiaBLE(ClientBLE): # pyright: ignore [reportGeneralTypeIssues] # Argumen
 
     ###
 
+    async def read_queue_put_nowait(self, data:bytes) -> None:
+        try:
+            # put_nowait to prevent stacking as queue.put blocks on full queue
+            if self._read_queue is not None:
+                self._read_queue.put_nowait(data)
+        except Exception as e: # pylint: disable=broad-except
+            _log.error(e)
+
     def notify_callback(self, _sender:'BleakGATTCharacteristic', data:bytearray) -> None:
+#        if self._logging:
+#            _log.debug('received: %s',data)
         if hasattr(self, '_async_loop_thread') and self._async_loop_thread is not None and self._read_queue is not None:
             asyncio.run_coroutine_threadsafe(
-                    self._read_queue.put(bytes(data)),
+                    self.read_queue_put_nowait(bytes(data)),
                     self._async_loop_thread.loop)
-#            if self._logging:
-#                _log.debug('received: %s',data)
 
     def send_signal(self, action:STATE_ACTION) -> None:
         self.protocol.send_signal(action)
@@ -1368,8 +1390,8 @@ class AcaiaBLE(ClientBLE): # pyright: ignore [reportGeneralTypeIssues] # Argumen
     ###
 
     async def reader(self) -> None:
-        self._read_queue = asyncio.Queue(maxsize=200) # queue needs to be started in the current async event loop!
-        stream = IteratorReader(AsyncIterable(self._read_queue))
+        self._read_queue = asyncio.Queue(maxsize=self.MAX_QUEUE_SIZE) # queue needs to be started in the current async event loop!
+        stream = PeekableStream(IteratorReader(AsyncIterable(self._read_queue)))
         await self.protocol.parser(stream)
 
 
@@ -1443,7 +1465,7 @@ class AcaiaAsync(AsyncComm):
         self.protocol.reset_parser()
 
     @override
-    async def read_msg(self, stream: asyncio.StreamReader) -> None:
+    async def read_msg(self, stream: PeekableStream) -> None:
         await self.protocol.read_msg(stream)
 
     ###

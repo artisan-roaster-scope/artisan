@@ -830,7 +830,7 @@ class TestHottopAsyncMessageReading:
                 # Assert - Safety cutoff should be activated
                 assert hottop._bt == 256  # Temperature was read
                 assert hottop._set_heater == 0  # Heater turned off
-                assert hottop._set_main_fan == 10  # Main fan at max
+                assert hottop._set_main_fan == 100  # Main fan at max
                 assert hottop._set_solenoid == 1  # Solenoid opened
                 assert hottop._set_drum_motor == 1  # Drum motor on
                 assert hottop._set_cooling_motor == 1  # Cooling motor on

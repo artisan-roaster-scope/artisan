@@ -16,7 +16,7 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 [General]
-roastertype_setup=CMS-6-30
+roastertype_setup=Coffee Machines Sale CMS-6-30
 roastersize_setup_default=6
 
 [Device]

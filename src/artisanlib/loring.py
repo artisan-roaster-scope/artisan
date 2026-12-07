@@ -110,7 +110,7 @@ def extractProfileLoringCSV(file:str,
                     if last_sampling is None:
                         last_sampling = time
                     else:
-                        sampling_interval = ((sampling_interval * (i)) + (time - last_sampling)) / i+1
+                        sampling_interval = ((sampling_interval * i) + (time - last_sampling)) / (i+1)
                         last_sampling = time
 
                     if 'RoastingOnOff' in item:

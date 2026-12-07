@@ -1580,7 +1580,7 @@ def about_dialog(parent:QWidget, aw:'ApplicationWindow') -> None:
     logoLayout.addWidget(logo)
     logoLayout.addSpacing(20)
 
-    version = f'v{__version__} {(__build__ if __build__ != '0' else '')}{(f' ({__revision__})' if __revision__ != '' else '')}'
+    version = f'v{__version__} {(__build__ if __build__ != '0' else '')}{(f' ({__revision__})' if __revision__ != '' else '')}' # type:ignore[reportUnnecessaryComparison, unused-ignore]
     version_label = QLabel(f'{application_viewer_name} version' if aw.app.artisanviewerMode else version)
     version_label.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
     version_label.setStyleSheet('QLabel { color: #ffffff; font-size: 16px; }')

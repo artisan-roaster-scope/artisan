@@ -174,15 +174,95 @@ class IteratorReader:
         return b''
 
     # returns only the data incl. the final separator
-    async def readuntil(self, separator:bytes = b'\n') -> bytes:
+    async def readuntil(self, separator: bytes = b'\n') -> bytes:
         res = b''
         if len(separator) != 0:
             while True:
                 next_char = await self.readexactly(len(separator))
                 res += next_char
-                if next_char == separator:
+                if next_char == separator or len(next_char) < len(separator):
                     break
         return res
+
+
+class PeekableStream:
+    """Wraps a StreamReader/IteratorReader with rewind support and a bounded buffer."""
+    def __init__(
+        self,
+        stream: asyncio.StreamReader | IteratorReader,
+        max_buffer: int = 4096,
+    ) -> None:
+        self._stream = stream
+        self._buffer = bytearray()
+        self._pos = 0
+        self._max_buffer = max_buffer
+
+    def _check_limit(self, additional: int = 0) -> None:
+        if len(self._buffer) + additional > self._max_buffer:
+            raise asyncio.LimitOverrunError(
+                'Buffer exceeded maximum size', len(self._buffer)
+            )
+
+    async def _fill(self, n: int) -> None:
+        needed = (self._pos + n) - len(self._buffer)
+        if needed > 0:
+            self._check_limit(needed)
+            chunk = await self._stream.readexactly(needed)
+            self._buffer.extend(chunk)
+
+    async def readexactly(self, n: int) -> bytes:
+        await self._fill(n)
+        res = bytes(self._buffer[self._pos : self._pos + n])
+        self._pos += n
+        return res
+
+    async def readuntil(self, separator: bytes, discard_before: bool = False) -> bytes:
+        sep_len = len(separator)
+        start = self._pos
+        while True:
+            idx = self._buffer.find(separator, self._pos)
+            if idx != -1:
+                end = idx + sep_len
+                res = bytes(self._buffer[start:end])
+                self._pos = end
+                return res
+
+            keep = sep_len - 1
+            if discard_before and len(self._buffer) > keep:
+                del self._buffer[: len(self._buffer) - keep]
+                self._pos = 0
+                start = 0
+            else:
+                self._pos = max(self._pos, len(self._buffer) - keep)
+                self._check_limit(1)
+
+            chunk = await self._stream.readexactly(1)
+            self._buffer.extend(chunk)
+
+    async def readline(self) -> bytes:
+        """Read one line ending with b'\\n', or remaining bytes if EOF is reached."""
+        start = self._pos
+        try:
+            return await self.readuntil(b'\n')
+        except asyncio.IncompleteReadError:
+            res = bytes(self._buffer[start:])
+            self._pos = len(self._buffer)
+            return res
+
+    def commit(self) -> None:
+        """Discard consumed bytes once a valid frame is confirmed."""
+        del self._buffer[:self._pos]
+        self._pos = 0
+
+    def rewind(self) -> None:
+        """Reset read pointer back to the start of the uncommitted buffer."""
+        self._pos = 0
+
+    def clear(self) -> None:
+        """Flush the buffer completely (useful after a LimitOverrunError)."""
+        self._buffer.clear()
+        self._pos = 0
+
 
 
 # clone from pymodbus/serialtransport.py extended by parameter 'do_not_open' (default False) which prevents opening the created serial port if set to True
@@ -293,6 +373,10 @@ class AsyncComm:
                     '_host', '_port', '_serial', '_connected_handler', '_disconnected_handler',
                     '_verify_crc', '_logging', '_send_timeout' ]
 
+
+    MAX_QUEUE_SIZE:Final[int] = 20 # max write buffer (number of payloads not bytes!)
+#    QUEUE_PUT_TIMEOUT:Final[float] = 0.01 # write buffer put timeout on full queue in seconds
+
     def __init__(self, host:str = '127.0.0.1', port:int = 8080, serial:'SerialSettings|None' = None,
                 connected_handler:Callable[[], None]|None = None,
                 disconnected_handler:Callable[[], None]|None = None,
@@ -375,7 +459,7 @@ class AsyncComm:
     def reset_readings(self) -> None:
         pass
 
-    async def read_msg(self, stream: asyncio.StreamReader) -> None:
+    async def read_msg(self, stream: PeekableStream) -> None:
         pass
 
 
@@ -383,14 +467,21 @@ class AsyncComm:
 
     async def handle_reads(self, reader: asyncio.StreamReader) -> None:
         try:
-            with suppress(asyncio.CancelledError):
-                while not reader.at_eof():
-                    await self.read_msg(reader)
-        except SerialException as e:
-            # we raise serial exceptions to trigger a disconnect/reconnect immediately
-            raise e
-        except Exception as e: # pylint: disable=broad-except
+            with suppress(asyncio.CancelledError, asyncio.IncompleteReadError):
+                peekable_stream = PeekableStream(reader)
+                while not getattr(reader, 'at_eof', lambda: False)():
+                    try:
+                        await self.read_msg(peekable_stream)
+                    except asyncio.LimitOverrunError:
+                        if self._logging:
+                            _log.warning('Stream buffer limit exceeded; flushing buffer')
+                        peekable_stream.clear()
+        except SerialException:
+            # Re-raise serial exceptions to trigger a disconnect/reconnect immediately
+            raise
+        except Exception as e:  # pylint: disable=broad-except
             _log.error(e)
+
 
     # writes
 
@@ -447,7 +538,7 @@ class AsyncComm:
                 # Wait for 2 seconds, then raise TimeoutError
                 reader, writer = await asyncio.wait_for(connect, timeout=connect_timeout)
                 if writer is not None: # pyright:ignore[reportUnnecessaryComparison] # reader is of type asyncio.streams.StreamReader and thus never None
-                    self._write_queue = asyncio.Queue()
+                    self._write_queue = asyncio.Queue(maxsize=self.MAX_QUEUE_SIZE)
                     write_handler = asyncio.create_task(self.handle_writes(writer, self._write_queue))
                     read_handler = asyncio.create_task(self.handle_reads(reader))
                     self._ACK_received = asyncio.Event()
@@ -502,9 +593,18 @@ class AsyncComm:
                         _log.error('exception 3: %s', e)
             await asyncio.sleep(1)
 
+    async def write_queue_put_timeout(self, data:bytes) -> None:
+        try:
+            # timeout queue.put which blocks on full queue to prevent stacking, as long as processing is faster than QUEUE_PUT_TIMEOUT
+            if self._write_queue is not None:
+#                await asyncio.wait_for(self._write_queue.put(data), timeout=self.QUEUE_PUT_TIMEOUT)
+                self._write_queue.put_nowait(data)
+        except Exception as e: # pylint: disable=broad-except
+            _log.error(e)
+
     def send(self, message:bytes) -> None:
         if self._asyncLoopThread is not None and self._write_queue is not None:
-            asyncio.run_coroutine_threadsafe(self._write_queue.put(message), self._asyncLoopThread.loop)
+            asyncio.run_coroutine_threadsafe(self.write_queue_put_timeout(message), self._asyncLoopThread.loop)
 
 
     def release_write_error_sem(self) -> None:

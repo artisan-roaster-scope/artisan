@@ -54,6 +54,8 @@ _log = logging.getLogger(__name__)
 ## prevents overlapping scan-connects that can lead to crashes
 class BLE:
 
+    WRITE_TIMEOUT:Final[float] = 0.3 # in seconds
+
     _scan_and_connect_lock:asyncio.Lock = asyncio.Lock()
     _terminate_scan_event = asyncio.Event()
     _asyncLoopThread:AsyncLoopThread|None = None
@@ -177,8 +179,8 @@ class BLE:
                     return True
                 fut = asyncio.run_coroutine_threadsafe(_do_chunked_write(), self._asyncLoopThread.loop)
                 try:
-                    # Add a 5 second timeout to avoid a complete crash in the event of hardware failure.
-                    return fut.result(timeout=5.0)
+                    # Add a WRITE_TIMEOUT (0.3 second) to avoid a complete crash in the event of hardware failure.
+                    return fut.result(timeout=self.WRITE_TIMEOUT)
                 except TimeoutError:
                     _log.error('BLE timeout')
                     fut.cancel()
@@ -461,7 +463,10 @@ class ClientBLE(QObject):
                 else:
                     _log.debug('send failed. Characteristic %s not registered for write for service %s', write_characteristic, self._connected_service_uuid)
             else:
-                return ble.write(self._ble_client, wc, message, response, chunk)
+                try:
+                    return ble.write(self._ble_client, wc, message, response, chunk)
+                except TimeoutError:
+                    return False
         return False
 
     def read(self, read_characteristic:str|None = None, timeout:float|None = None) -> bytes|None:

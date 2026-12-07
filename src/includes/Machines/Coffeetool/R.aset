@@ -18,7 +18,7 @@
 [General]
 Delay=2000
 Oversampling=false
-roastertype_setup=Coffeetool
+roastertype_setup=Coffeetool R
 
 [CurveStyles]
 BTlinestyle=-

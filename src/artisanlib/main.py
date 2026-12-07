@@ -5633,6 +5633,7 @@ class ApplicationWindow(QMainWindow):
                         artisan_confirmation_dialog(self, self, QApplication.translate('Message','Warning'), message, True)
                     else:
                         res = True
+                        self.qmc.machinesetup = action.text()
                         no_config = True # no further configurations required
                 elif not no_config and action.data()[1] == 'ROEST' and self.qmc.device:
                     no_config = True # no further configurations required
@@ -5662,6 +5663,7 @@ class ApplicationWindow(QMainWindow):
                             self.qmc.batchcounter = max(0, roest_machine['next_batch_number'] - 1)
                         if 'elevation' in roest_machine:
                             self.qmc.elevation = roest_machine['elevation']
+                        self.qmc.machinesetup = action.text()
                         res = True
                     else:
                         res = False
@@ -6812,8 +6814,9 @@ class ApplicationWindow(QMainWindow):
                 # first order the events table
                 self.orderEvents(lock=False)
                 # second detect the minimum time span between two events (could be equal to the sampling rate)
-                min_span:float|None = None
+                min_span:int|None = None
                 last_event_idx:int|None = None # index of last event analyzed
+                # computes min_span (the smallest distance in sampling steps between events) for this event type
                 for i, se in enumerate(self.qmc.specialevents):
                     if self.qmc.specialeventstype[i] == tp and last_event_idx is not None:
                         time_diff = se - self.qmc.specialevents[last_event_idx]
@@ -6821,7 +6824,8 @@ class ApplicationWindow(QMainWindow):
                             min_span = time_diff
                     last_event_idx = i
                 if min_span is not None:
-                    min_span = min(1.0, min_span,self.qmc.delay/1000 * 3)
+#                    min_span = min(1.0, min_span,self.qmc.delay/1000 * 3) # mixes index and time arguments!?
+                    min_span = max(1, min(3, min_span))
                     indexes_to_be_removed:list[int] = []
                     last_event_idx = None # index of last event analyzed
                     last_index_not_removed:int|None = None
@@ -7885,7 +7889,7 @@ class ApplicationWindow(QMainWindow):
                 window_width = self.width()
                 fmtstr = '%.1f' if self.qmc.LCDdecimalplaces else '%.0f'
                 tx = self.qmc.timex[-1]
-                if self.qmc.timeindex[0]:
+                if self.qmc.timeindex[0] != -1:
                     chrg = self.qmc.timex[self.qmc.timeindex[0]]
                 else:
                     chrg = 0
@@ -8618,8 +8622,10 @@ class ApplicationWindow(QMainWindow):
         if self.qmc.flagstart:
             value = self.qmc.eventsExternal2InternalValue(self.eventslidervalues[n])
             description = str(float2float(self.calcSliderSendValue(n),2)).rstrip('0').rstrip('.') + self.eventsliderunits[n]
-            self.qmc.EventRecordAction(extraevent = 1,eventtype=n,eventvalue=value,eventdescription=description)
-        self.fireslideraction(n)
+#            self.qmc.EventRecordAction(extraevent = 1,eventtype=n,eventvalue=value,eventdescription=description)
+            self.qmc.eventRecordActionSignal.emit(n,value,description,True) # using signal not to block UI
+#        self.fireslideraction(n)
+        self.fireslideractionSignal.emit(n) # using signal not to block UI
 
     @staticmethod
     def sliderLCD() -> MyQLCDNumber:
@@ -16887,8 +16893,10 @@ class ApplicationWindow(QMainWindow):
                 roasted_defects_weight = float2float(convertWeight(self.qmc.roasted_defects_weight, weight_units.index(self.qmc.weight[2]),0),1) # in g
             computedProfile['roast_defects_weight'] = roasted_defects_weight
             if weightin != 0.0:
-                res_weight = (weightin - self.qmc.roasted_defects_weight if weightout == 0 else weightout - self.qmc.roasted_defects_weight)
-                computedProfile['total_yield'] = float2float(convertWeight(res_weight,weight_units.index(self.qmc.weight[2]),0),1) # in g
+                # weightin/weightout in g
+                defects_weight = convertWeight(self.qmc.roasted_defects_weight, weight_units.index(self.qmc.weight[2]),0) # in g
+                res_weight = (weightin - defects_weight if weightout == 0 else weightout - defects_weight) # in g
+                computedProfile['total_yield'] = float2float(res_weight,1) # in g
                 total_loss = self.weight_loss(weightin,res_weight)
                 if total_loss:
                     computedProfile['total_loss'] = float2float(total_loss, self.percent_decimals)
@@ -27018,7 +27026,7 @@ class ApplicationWindow(QMainWindow):
                 self.eventsliders == len(palette[9]) == len(palette[10]) == len(palette[11]) == len(palette[12]) and
                 self.eventsliders == len(palette[13]) == len(palette[14]) == len(palette[15]) == len(palette[16]) and
                 self.eventsliders == len(palette[17]) == len(palette[18]) == len(palette[19]) == len(palette[20]) and
-                self.eventsliders == len(palette[21]) == len(palette[23]) == len(palette[23]) == len(palette[24]) and
+                self.eventsliders == len(palette[21]) == len(palette[22]) == len(palette[23]) == len(palette[24]) and
                 self.eventsliders == len(palette[26]) == len(palette[27]))
 
     #restores a palette number to current buttons
@@ -28285,9 +28293,6 @@ def main() -> None:
             elif file_suffix == 'athm':
                 # load Artisan settings on double-click on *.athm file
                 appWindow.loadSettings(fn=argv_file,reset=False)
-        # artisan was started without any arguments
-        elif app.isRunning() and app.isRunningViewer() and platform.system() == 'Windows':
-            sys.exit(0)
         else:
             # we try to reload the last loaded profile or background
             if appWindow.lastLoadedProfile:

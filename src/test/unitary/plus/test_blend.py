@@ -15,9 +15,6 @@ modules_to_isolate = [
     'PyQt6.QtCore',
     'PyQt6.QtWidgets',
     'PyQt6.QtGui',
-    'PyQt5.QtCore',
-    'PyQt5.QtWidgets',
-    'PyQt5.QtGui',
     'artisanlib.util',
     'artisanlib.dialogs',
     'artisanlib.widgets',
@@ -112,7 +109,6 @@ import pytest
 # and avoid global module mocking that can interfere with other tests
 
 # Import the blend module with targeted patches
-# Only patch PyQt6 since PyQt5 is not installed and should be ignored
 with patch('artisanlib.util.comma2dot', side_effect=lambda x: x), patch(
     'artisanlib.util.float2floatWeightVolume', side_effect=lambda x: x
 ), patch('artisanlib.dialogs.ArtisanDialog', Mock), patch(

@@ -2936,11 +2936,11 @@ class serialport:
                     elif r[index+11] == 10: # 10="\x0a"
                         ts1 = s1
                         s1 = s2
-                        s2 = s2-s1
+                        s2 = s2 - ts1
                     elif r[index+11] == 138: # 138="\x8a"
                         ts1 = s1
                         s1 = s2
-                        s2 = s1 + s2
+                        s2 = ts1 + s2
                     elif r[index+11] in {66, 194}:  # 66="\x42" and 194="\xc2"
                         s1 = s2
                         s2 = -1.

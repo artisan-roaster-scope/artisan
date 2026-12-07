@@ -15,9 +15,6 @@ modules_to_isolate = [
     'PyQt6.QtCore',
     'PyQt6.QtWidgets',
     'PyQt6.QtGui',
-    'PyQt5.QtCore',
-    'PyQt5.QtWidgets',
-    'PyQt5.QtGui',
     'artisanlib.main',
     'artisanlib.dialogs',
     'plus.config',
@@ -169,7 +166,6 @@ class MockArtisanDialog:
 
 
 # Import the login module with targeted patches
-# Only patch PyQt6 since PyQt5 is not installed and should be ignored
 class MockQLabel:
     def __init__(self, *_args: Any) -> None:
         self.setOpenExternalLinks = Mock()

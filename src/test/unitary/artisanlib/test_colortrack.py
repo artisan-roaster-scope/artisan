@@ -53,7 +53,6 @@ def ensure_colortrack_isolation() -> Generator[None]:
         'artisanlib.ble_port',
         'artisanlib.filters',
         'PyQt6.QtCore',
-        'PyQt5.QtCore',
     ]
 
     for module_name in modules_to_preserve:
@@ -96,7 +95,7 @@ class TestColorTrackModuleImport:
         ), patch('artisanlib.filters.LiveMean'), patch('artisanlib.filters.LiveMedian'), patch(
             'logging.getLogger'
         ), patch.dict(
-            'sys.modules', {'PyQt6.QtCore': Mock(), 'PyQt5.QtCore': Mock()}
+            'sys.modules', {'PyQt6.QtCore': Mock()}
         ):
 
             from artisanlib import colortrack
@@ -111,7 +110,7 @@ class TestColorTrackModuleImport:
         ), patch('artisanlib.filters.LiveMean'), patch('artisanlib.filters.LiveMedian'), patch(
             'logging.getLogger'
         ), patch.dict(
-            'sys.modules', {'PyQt6.QtCore': Mock(), 'PyQt5.QtCore': Mock()}
+            'sys.modules', {'PyQt6.QtCore': Mock()}
         ):
 
             from artisanlib.colortrack import ColorTrack, ColorTrackBLE
@@ -198,7 +197,7 @@ class TestColorTrackImplementationDetails:
         # Test that ColorTrack methods are defined in the source
         assert 'def getColor(self) -> float:' in source_content
         assert 'def register_reading(self, value:float) -> None:' in source_content
-        assert 'async def read_msg(self, stream: asyncio.StreamReader) -> None:' in source_content
+        assert 'async def read_msg(self, stream: PeekableStream) -> None:' in source_content
 
         # Test that ColorTrackBLE methods are defined in the source
         assert 'def getColor(self) -> tuple[float, float]:' in source_content

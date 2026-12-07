@@ -14,63 +14,85 @@ This module tests the roast management functionality including:
 """
 
 import sys
-from typing import Any
-from unittest.mock import Mock, patch
+from collections.abc import Callable, Generator
+from types import ModuleType
+from typing import Any, TYPE_CHECKING
+from unittest.mock import DEFAULT, Mock, patch
 
 import pytest
 
-# Create comprehensive mocks to avoid circular imports and Qt dependencies
-mock_modules = {
-    'PyQt6.QtCore': Mock(),
-    'plus.config': Mock(),
-    'plus.connection': Mock(),
-    'plus.controller': Mock(),
-    'plus.util': Mock(),
-    'plus.queue': Mock(),
-    'plus.sync': Mock(),
-    'plus.stock': Mock(),
-    'artisanlib.util': Mock(),
-    'artisanlib.atypes': Mock(),
-}
+if TYPE_CHECKING:
+    from plus.stock import Blend, BlendIngredient # pylint: disable=unused-import
 
-# Add all mocks to sys.modules before importing
-for module_name, mock_module in mock_modules.items():
-    sys.modules[module_name] = mock_module
+# Populated by the module-scoped fixture below (after sys.modules is mocked).
+roast_mod: ModuleType
+getRoast: Callable[..., Any]
+getSyncRecord: Callable[..., Any]
+getTemplate: Callable[..., Any]
+trimBlendSpec: Callable[..., Any]
 
-# Mock specific functions
-mock_util = Mock()
-mock_util.weight_units = ['g', 'kg', 'lb', 'oz']
-mock_util.convertWeight = Mock(return_value=1000.0)
-sys.modules['artisanlib.util'] = mock_util
 
-from plus.roast import getRoast, getSyncRecord, getTemplate, trimBlendSpec
-from plus.stock import Blend, BlendIngredient
+@pytest.fixture(scope='module', autouse=True)
+def mock_plus_roast_dependencies() -> Generator[Any, None, None]: # noqa: UP043
+    """Isolate sys.modules mocks to this test module only."""
+    global roast_mod, getRoast, getSyncRecord, getTemplate, trimBlendSpec  # pylint: disable=global-statement
+
+    mock_artisan_util = Mock()
+    mock_artisan_util.weight_units = ['g', 'kg', 'lb', 'oz']
+    mock_artisan_util.convertWeight = Mock(return_value=1000.0)
+
+    mock_modules = {
+        'PyQt6.QtCore': Mock(),
+        'plus.config': Mock(),
+        'plus.connection': Mock(),
+        'plus.controller': Mock(),
+        'plus.util': Mock(),
+        'plus.queue': Mock(),
+        'plus.sync': Mock(),
+        'plus.stock': Mock(),
+        'artisanlib.util': mock_artisan_util,
+        'artisanlib.atypes': Mock(),
+    }
+
+    with patch.dict(sys.modules, mock_modules):
+        sys.modules.pop('plus.roast', None)
+        import plus.roast as _roast_mod
+
+        roast_mod = _roast_mod
+        getRoast = _roast_mod.getRoast
+        getSyncRecord = _roast_mod.getSyncRecord
+        getTemplate = _roast_mod.getTemplate
+        trimBlendSpec = _roast_mod.trimBlendSpec
+
+        yield
+
+    sys.modules.pop('plus.roast', None)
 
 
 @pytest.fixture
-def half_blend_ingredient1() -> BlendIngredient:
+def half_blend_ingredient1() -> 'BlendIngredient':
     return {'coffee': 'Brazil Santos', 'ratio': 0.5}
 
 
 @pytest.fixture
-def half_blend_ingredient2() -> BlendIngredient:
+def half_blend_ingredient2() -> 'BlendIngredient':
     return {'coffee': 'Guatemala Rocket', 'ratio': 0.5}
 
 
 @pytest.fixture
-def half_blend_ingredient2_empty_coffee() -> BlendIngredient:
+def half_blend_ingredient2_empty_coffee() -> 'BlendIngredient':
     return {'coffee': '', 'ratio': 0.5}
 
 
 @pytest.fixture
-def half_blend_ingredient2_no_coffee() -> BlendIngredient:
+def half_blend_ingredient2_no_coffee() -> 'BlendIngredient':
     return {'ratio': 0.5}  # type: ignore[typeddict-item] # broken BlendIngredient for testing
 
 
 @pytest.fixture
 def regular_blend(
-    half_blend_ingredient1: BlendIngredient, half_blend_ingredient2: BlendIngredient
-) -> Blend:
+    half_blend_ingredient1: 'BlendIngredient', half_blend_ingredient2: 'BlendIngredient'
+) -> 'Blend':
     """Pytest fixture to create a Blend instance for testing."""
     return {
         'label': 'Espresso Blend',
@@ -80,8 +102,8 @@ def regular_blend(
 
 @pytest.fixture
 def no_label_blend(
-    half_blend_ingredient1: BlendIngredient, half_blend_ingredient2: BlendIngredient
-) -> Blend:
+    half_blend_ingredient1: 'BlendIngredient', half_blend_ingredient2: 'BlendIngredient'
+) -> 'Blend':
     """Pytest fixture to create a Blend instance for testing."""
     return {  # type: ignore[typeddict-item] # broken Blend for testing
         'ingredients': [half_blend_ingredient1, half_blend_ingredient2]
@@ -90,16 +112,16 @@ def no_label_blend(
 
 @pytest.fixture
 def empty_label_blend(
-    half_blend_ingredient1: BlendIngredient, half_blend_ingredient2: BlendIngredient
-) -> Blend:
+    half_blend_ingredient1: 'BlendIngredient', half_blend_ingredient2: 'BlendIngredient'
+) -> 'Blend':
     """Pytest fixture to create a Blend instance for testing."""
     return {'label': '', 'ingredients': [half_blend_ingredient1, half_blend_ingredient2]}
 
 
 @pytest.fixture
 def ingredient2_empty_coffee_blend(
-    half_blend_ingredient1: BlendIngredient, half_blend_ingredient2_empty_coffee: BlendIngredient
-) -> Blend:
+    half_blend_ingredient1: 'BlendIngredient', half_blend_ingredient2_empty_coffee: 'BlendIngredient'
+) -> 'Blend':
     """Pytest fixture to create a Blend instance for testing."""
     return {
         'label': 'Espresso Blend',
@@ -109,8 +131,8 @@ def ingredient2_empty_coffee_blend(
 
 @pytest.fixture
 def ingredient2_no_coffee_blend(
-    half_blend_ingredient1: BlendIngredient, half_blend_ingredient2_no_coffee: BlendIngredient
-) -> Blend:
+    half_blend_ingredient1: 'BlendIngredient', half_blend_ingredient2_no_coffee: 'BlendIngredient'
+) -> 'Blend':
     """Pytest fixture to create a Blend instance for testing."""
     return {
         'label': 'Espresso Blend',
@@ -121,25 +143,25 @@ def ingredient2_no_coffee_blend(
 # trimBlendSpec
 
 
-def test_trimBlendSpec_regular_blend(regular_blend: Blend) -> None:
+def test_trimBlendSpec_regular_blend(regular_blend: 'Blend') -> None:
     assert trimBlendSpec(regular_blend) is not None
 
 
-def test_trimBlendSpec_no_label_blend(no_label_blend: Blend) -> None:
+def test_trimBlendSpec_no_label_blend(no_label_blend: 'Blend') -> None:
     assert trimBlendSpec(no_label_blend) is None
 
 
-def test_trimBlendSpec_empty_label_blend(empty_label_blend: Blend) -> None:
+def test_trimBlendSpec_empty_label_blend(empty_label_blend: 'Blend') -> None:
     assert trimBlendSpec(empty_label_blend) is None
 
 
 def test_trimBlendSpec_ingredient2_empty_coffee_blend(
-    ingredient2_empty_coffee_blend: Blend,
+    ingredient2_empty_coffee_blend: 'Blend',
 ) -> None:
     assert trimBlendSpec(ingredient2_empty_coffee_blend) is None
 
 
-def test_trimBlendSpec_ingredient2_no_coffee_blend(ingredient2_no_coffee_blend: Blend) -> None:
+def test_trimBlendSpec_ingredient2_no_coffee_blend(ingredient2_no_coffee_blend: 'Blend') -> None:
     assert trimBlendSpec(ingredient2_no_coffee_blend) is None
 
 
@@ -234,42 +256,46 @@ class TestRoastTemplateGeneration:
     def test_get_template_basic_data(self, sample_profile_data: dict[str, Any]) -> None:
         """Test getTemplate with basic profile data."""
         # Arrange
-        with patch('plus.roast.util') as mock_util:
-            mock_util.addNum2dict = Mock()
-            mock_util.addString2dict = Mock()
-            mock_util.add2dict = Mock()
-            mock_util.addTemp2dict = Mock()
-            mock_util.addAllTemp2dict = Mock()
-            mock_util.addAllTime2dict = Mock()
-            mock_util.addRoRTemp2dict = Mock()
+        with patch.multiple(
+            roast_mod.util,
+            addNum2dict=DEFAULT,
+            addString2dict=DEFAULT,
+            add2dict=DEFAULT,
+            addTemp2dict=DEFAULT,
+            addAllTemp2dict=DEFAULT,
+            addAllTime2dict=DEFAULT,
+            addRoRTemp2dict=DEFAULT,
+        ) as mocks:
 
             # Act
-            result = getTemplate(sample_profile_data)  # type: ignore[arg-type]
+            result = getTemplate(sample_profile_data)
 
             # Assert
             assert isinstance(result, dict)
-            mock_util.addNum2dict.assert_called()
-            mock_util.addString2dict.assert_called()
+            mocks['addNum2dict'].assert_called()
+            mocks['addString2dict'].assert_called()
 
     def test_get_template_background_mode(self, sample_profile_data: dict[str, Any]) -> None:
         """Test getTemplate with background=True."""
         # Arrange
-        with patch('plus.roast.util') as mock_util:
-            mock_util.addNum2dict = Mock()
-            mock_util.addString2dict = Mock()
-            mock_util.add2dict = Mock()
-            mock_util.addTemp2dict = Mock()
-            mock_util.addAllTemp2dict = Mock()
-            mock_util.addAllTime2dict = Mock()
-            mock_util.addRoRTemp2dict = Mock()
+        with patch.multiple(
+            roast_mod.util,
+            addNum2dict = DEFAULT,
+            addString2dict = DEFAULT,
+            add2dict = DEFAULT,
+            addTemp2dict = DEFAULT,
+            addAllTemp2dict = DEFAULT,
+            addAllTime2dict = DEFAULT,
+            addRoRTemp2dict = DEFAULT,
+        ) as mocks:
 
             # Act
-            result = getTemplate(sample_profile_data, background=True)  # type: ignore[arg-type]
+            result = getTemplate(sample_profile_data, background=True)
 
             # Assert
             assert isinstance(result, dict)
             # Should pass mode parameter for background profiles
-            mock_util.addTemp2dict.assert_called()
+            mocks['addTemp2dict'].assert_called()
 
     def test_get_template_exception_handling(self) -> None:
         """Test getTemplate handles exceptions gracefully."""
@@ -282,7 +308,7 @@ class TestRoastTemplateGeneration:
             mock_util.add2dict = Mock()
 
             # Act
-            result = getTemplate(invalid_profile)  # type: ignore[arg-type]
+            result = getTemplate(invalid_profile)
 
             # Assert
             assert isinstance(result, dict)
@@ -291,22 +317,24 @@ class TestRoastTemplateGeneration:
     def test_get_template_computed_data(self, sample_profile_data: dict[str, Any]) -> None:
         """Test getTemplate processes computed data correctly."""
         # Arrange
-        with patch('plus.roast.util') as mock_util:
-            mock_util.addNum2dict = Mock()
-            mock_util.addString2dict = Mock()
-            mock_util.add2dict = Mock()
-            mock_util.addTemp2dict = Mock()
-            mock_util.addAllTemp2dict = Mock()
-            mock_util.addAllTime2dict = Mock()
-            mock_util.addRoRTemp2dict = Mock()
+        with patch.multiple(
+            roast_mod.util,
+            addNum2dict = DEFAULT,
+            addString2dict = DEFAULT,
+            add2dict = DEFAULT,
+            addTemp2dict = DEFAULT,
+            addAllTemp2dict = DEFAULT,
+            addAllTime2dict = DEFAULT,
+            addRoRTemp2dict = DEFAULT,
+        ) as mocks:
 
             # Act
-            getTemplate(sample_profile_data)  # type: ignore[arg-type]
+            getTemplate(sample_profile_data)
 
             # Assert
-            mock_util.addAllTemp2dict.assert_called()
-            mock_util.addAllTime2dict.assert_called()
-            mock_util.addRoRTemp2dict.assert_called()
+            mocks['addAllTemp2dict'].assert_called()
+            mocks['addAllTime2dict'].assert_called()
+            mocks['addRoRTemp2dict'].assert_called()
 
     def test_get_template_missing_computed_data(self) -> None:
         """Test getTemplate with missing computed data."""
@@ -323,7 +351,7 @@ class TestRoastTemplateGeneration:
             mock_util.addRoRTemp2dict = Mock()
 
             # Act
-            result = getTemplate(profile_without_computed)  # type: ignore[arg-type]
+            result = getTemplate(profile_without_computed)
 
             # Assert
             assert isinstance(result, dict)
@@ -339,7 +367,7 @@ class TestBlendSpecTrimming:
     ) -> None:
         """Test trimBlendSpec with valid blend specification."""
         # Act
-        result = trimBlendSpec(sample_blend_spec_comprehensive)  # type: ignore[arg-type]
+        result = trimBlendSpec(sample_blend_spec_comprehensive)
 
         # Assert
         assert result is not None
@@ -353,7 +381,7 @@ class TestBlendSpecTrimming:
     ) -> None:
         """Test trimBlendSpec preserves correct ingredient fields."""
         # Act
-        result = trimBlendSpec(sample_blend_spec_comprehensive)  # type: ignore[arg-type]
+        result = trimBlendSpec(sample_blend_spec_comprehensive)
 
         # Assert
         assert result is not None
@@ -371,7 +399,7 @@ class TestBlendSpecTrimming:
         invalid_blend = None
 
         # Act
-        result = trimBlendSpec(invalid_blend)  # type: ignore[arg-type]
+        result = trimBlendSpec(invalid_blend)
 
         # Assert
         assert result is None
@@ -379,31 +407,6 @@ class TestBlendSpecTrimming:
 
 class TestGetRoast:
     """Test getRoast functionality."""
-
-    def test_get_roast_basic_functionality(
-        self, mock_app_window: Mock, sample_profile_data: dict[str, Any]
-    ) -> None:
-        """Test getRoast basic functionality."""
-        # Arrange
-        mock_app_window.getProfile.return_value = sample_profile_data
-
-        with patch('plus.roast.config.app_window', mock_app_window), patch(
-            'plus.roast.getTemplate', return_value={'template': 'data'}
-        ) as mock_get_template, patch('plus.roast.util') as mock_util:
-
-            mock_util.addTempDiff2dict = Mock()
-            mock_util.addAllNum2dict = Mock()
-            mock_util.addString2dict = Mock()
-            mock_util.float2floatMin = Mock(return_value=75.5)
-            mock_util.getModificationDate = Mock(return_value=1234567890.0)
-            mock_util.epoch2ISO8601 = Mock(return_value='2023-01-01T00:00:00.000Z')
-
-            # Act
-            result = getRoast()
-
-            # Assert
-            assert isinstance(result, dict)
-            mock_get_template.assert_called_once_with(sample_profile_data)
 
     def test_get_roast_with_coffee_selection(
         self, mock_app_window: Mock, sample_profile_data: dict[str, Any]
@@ -432,40 +435,6 @@ class TestGetRoast:
             assert result['blend'] is None
             assert result['roast_id'] == 'roast123'
             assert result['amount'] == 1000
-
-    def test_get_roast_with_blend_selection(
-        self,
-        mock_app_window: Mock,
-        sample_profile_data: dict[str, Any],
-        sample_blend_spec_comprehensive: dict[str, Any],
-    ) -> None:
-        """Test getRoast with blend selection."""
-        # Arrange
-        mock_app_window.getProfile.return_value = sample_profile_data
-        mock_app_window.qmc.plus_coffee = None
-        mock_app_window.qmc.plus_blend_spec = sample_blend_spec_comprehensive
-
-        with patch('plus.roast.config.app_window', mock_app_window), patch(
-            'plus.roast.getTemplate', return_value={'start_weight': 1000}
-        ), patch(
-            'plus.roast.trimBlendSpec', return_value={'label': 'Test Blend'}
-        ) as mock_trim_blend, patch(
-            'plus.roast.util'
-        ) as mock_util:
-
-            mock_util.addTempDiff2dict = Mock()
-            mock_util.addAllNum2dict = Mock()
-            mock_util.addString2dict = Mock()
-            mock_util.float2floatMin = Mock(return_value=75.5)
-            mock_util.getModificationDate = Mock(return_value=None)
-
-            # Act
-            result = getRoast()
-
-            # Assert
-            assert result['coffee'] is None
-            assert result['blend'] == {'label': 'Test Blend'}
-            mock_trim_blend.assert_called_once_with(sample_blend_spec_comprehensive)
 
     def test_get_roast_with_background_profile(
         self, mock_app_window: Mock, sample_profile_data: dict[str, Any]

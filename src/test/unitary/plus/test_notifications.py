@@ -14,7 +14,6 @@ original_modules: dict[str, Any] = {}
 original_functions: dict[str, Any] = {}
 modules_to_isolate = [
     'PyQt6.QtCore',
-    'PyQt5.QtCore',
     'artisanlib.main',
     'artisanlib.notifications',
     'plus.config',
@@ -121,7 +120,6 @@ class MockQApplication:
 # Mock the modules before importing to avoid import-time issues
 mock_modules = {
     'PyQt6.QtCore': Mock(),
-    'PyQt5.QtCore': Mock(),
     'artisanlib.main': Mock(),
     'artisanlib.notifications': Mock(),
     'plus.config': Mock(),
@@ -138,10 +136,6 @@ for module_name, mock_module in mock_modules.items():
 sys.modules['PyQt6.QtCore'].QSemaphore = MockQSemaphore # type: ignore[attr-defined]
 sys.modules['PyQt6.QtCore'].QTimer = MockQTimer # type: ignore[attr-defined]
 sys.modules['PyQt6.QtCore'].pyqtSlot = Mock(side_effect=lambda *_args, **_kwargs: lambda f: f) # type: ignore[attr-defined]
-
-sys.modules['PyQt5.QtCore'].QSemaphore = MockQSemaphore # type: ignore[attr-defined]
-sys.modules['PyQt5.QtCore'].QTimer = MockQTimer # type: ignore[attr-defined]
-sys.modules['PyQt5.QtCore'].pyqtSlot = Mock(side_effect=lambda *_args, **_kwargs: lambda f: f) # type: ignore[attr-defined]
 
 sys.modules['artisanlib.notifications'].ntype2NotificationType = Mock(return_value='PLUS_SYSTEM') # type: ignore[attr-defined]
 

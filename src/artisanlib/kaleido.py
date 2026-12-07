@@ -64,6 +64,9 @@ class KaleidoPort:
             '_send_timeout', '_read_timeout', '_ping_retry_delay', '_reconnect_delay', 'send_button_timeout', '_single_await_var_prefix',
             '_state', '_pending_requests', '_logging' ]
 
+    MAX_QUEUE_SIZE:Final[int] = 20 # max write buffer (number of payloads not bytes!)
+#    QUEUE_PUT_TIMEOUT:Final[float] = 0.01 # read buffer put timeout on full queue in seconds
+
     def __init__(self) -> None:
         # internals
         self._asyncLoopThread: AsyncLoopThread|None     = None  # the asyncio AsyncLoopThread object
@@ -306,7 +309,7 @@ class KaleidoPort:
                     done: set[asyncio.Task[Any]] = set()
                     pending: set[asyncio.Task[Any]] = set()
                     try:
-                        self._write_queue = asyncio.Queue()
+                        self._write_queue = asyncio.Queue(self.MAX_QUEUE_SIZE)
                         await asyncio.wait_for(self.ws_initialize(websocket, mode), timeout=self._init_timeout)
                         SN:str|int|float|None = await self.get_state_async('SN')
                         _log.debug('connected (%s)', SN)
@@ -460,7 +463,7 @@ class KaleidoPort:
                 reader, writer = await asyncio.wait_for(connect, timeout=self._open_timeout)
 
                 if writer is not None: # pyright:ignore[reportUnnecessaryComparison] # reader is never None!
-                    self._write_queue = asyncio.Queue()
+                    self._write_queue = asyncio.Queue(self.MAX_QUEUE_SIZE)
                     await asyncio.wait_for(self.serial_initialize(reader, writer, mode), timeout=self._init_timeout)
 
                     _log.debug('connected')
@@ -542,21 +545,32 @@ class KaleidoPort:
                 pass
         return f'{{[{tag} {value_encoded}]}}\n'
 
+    async def write_queue_put_timeout(self, message:str) -> None:
+        try:
+            # timeout queue.put which blocks on full queue to prevent stacking, as long as processing is faster than QUEUE_PUT_TIMEOUT
+            if self._write_queue is not None:
+#                await asyncio.wait_for(self._write_queue.put(message), timeout=self.QUEUE_PUT_TIMEOUT)
+                self._write_queue.put_nowait(message)
+        except Exception as e: # pylint: disable=broad-except
+            _log.error(e)
+
     def send_msg(self, target:str, value:str|None = None, timeout:float|None = None) -> None:
-        send_timeout = self._send_timeout
-        if timeout is not None:
-            send_timeout = timeout
+        del timeout # a timeout for writing to a queue is a bit useless
+#        send_timeout = self._send_timeout
+#        if timeout is not None:
+#            send_timeout = timeout
         if self._asyncLoopThread is not None:
             msg = self.create_msg(target, value)
-            if self._write_queue is not None:
-                future = asyncio.run_coroutine_threadsafe(self._write_queue.put(msg), self._asyncLoopThread.loop)
-                try:
-                    future.result(send_timeout)
-                except TimeoutError:
-                    # the coroutine took too long, cancelling the task...
-                    future.cancel()
-                except Exception as ex: # pylint: disable=broad-except
-                    _log.error(ex)
+#            if self._write_queue is not None:
+#                future = asyncio.run_coroutine_threadsafe(self._write_queue.put(msg), self._asyncLoopThread.loop)
+#                try:
+#                    future.result(send_timeout)
+#                except TimeoutError:
+#                    # the coroutine took too long, cancelling the task...
+#                    future.cancel()
+#                except Exception as ex: # pylint: disable=broad-except
+#                    _log.error(ex)
+            asyncio.run_coroutine_threadsafe(self.write_queue_put_timeout(msg), self._asyncLoopThread.loop)
 
     # adds message to write queue and awaits new data for var
     async def write_await(self, message:str, var:str, await_var:str, timeout:float|None = None) -> str|None:
@@ -565,15 +579,20 @@ class KaleidoPort:
             send_timeout = timeout
         if self._write_queue is None:
             return None
-        task = await self.add_request(await_var)
-        await self._write_queue.put(message)
-        # await a response containing a new value for var with timeout
         try:
-            await asyncio.wait_for(task.wait(), send_timeout)
-            return str(await self.get_state_async(var))
-        except TimeoutError:
-            if self._logging:
-                _log.info('write_await timeout (msg=%s, timeout:%s, send_timeout:%s)',message.strip(),timeout,send_timeout)
+            task = await self.add_request(await_var)
+#            await self._write_queue.put(message)
+            self._write_queue.put_nowait(message)
+            # await a response containing a new value for var with timeout
+            try:
+                await asyncio.wait_for(task.wait(), send_timeout)
+                return str(await self.get_state_async(var))
+            except TimeoutError:
+                if self._logging:
+                    _log.info('write_await timeout (msg=%s, timeout:%s, send_timeout:%s)',message.strip(),timeout,send_timeout)
+        except Exception as e: # pylint: disable=broad-except
+            # if self.write_queue is full, the put_nowait() fails with QueueFull
+            _log.error(e)
         return None
 
 

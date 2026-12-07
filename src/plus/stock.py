@@ -654,7 +654,7 @@ def coffee2beans(c:Coffee) -> str:
         pass
     varietals = ''
     try:
-        if 'variatals' in c and len(c['varietals']) > 0:
+        if 'varietals' in c and len(c['varietals']) > 0:
             vs = [
                 v.strip()
                 for v in c['varietals']
