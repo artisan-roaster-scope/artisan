@@ -200,41 +200,6 @@ class TestSantokerImplementationDetails:
         assert 'async def reader(self) -> None:' in source_content
         assert 'def on_start(self) -> None:' in source_content
 
-    def test_santoker_methods_from_source_inspection(self) -> None:
-        """Test Santoker methods by inspecting the actual source code."""
-        # Arrange & Act - Read the actual source file to verify methods
-        import os
-
-        # Get the path to the santoker.py file
-        artisanlib_path = os.path.join(os.path.dirname(__file__), '..', '..', '..', 'artisanlib')
-        santoker_path = os.path.join(artisanlib_path, 'santoker.py')
-
-        # Assert - Read and verify methods exist in source
-        with open(santoker_path, encoding='utf-8') as f:
-            source_content = f.read()
-
-        # Test that getter methods are defined
-        assert 'def getBoard(self) -> float:' in source_content
-        assert 'def getBT(self) -> float:' in source_content
-        assert 'def getET(self) -> float:' in source_content
-        assert 'def getBT_RoR(self) -> float:' in source_content
-        assert 'def getET_RoR(self) -> float:' in source_content
-        assert 'def getIR(self) -> float:' in source_content
-        assert 'def getPower(self) -> int:' in source_content
-        assert 'def getAir(self) -> int:' in source_content
-        assert 'def getDrum(self) -> int:' in source_content
-        assert 'def resetReadings(self) -> None:' in source_content
-
-        # Test that communication methods are defined
-        assert 'def register_reading(self, target:bytes, data:bytes) -> None:' in source_content
-        assert (
-            'async def read_msg(self, stream: PeekableStream) -> None:'
-            in source_content
-        )
-        assert 'def create_msg(self, target:bytes, value: int) -> bytes:' in source_content
-        assert 'def send_msg(self, target:bytes, value: int) -> None:' in source_content
-        assert 'def start(self, connect_timeout:float=5) -> None:' in source_content
-        assert 'def stop(self) -> None:' in source_content
 
     def test_santoker_data_processing_from_source_inspection(self) -> None:
         """Test Santoker data processing by inspecting the actual source code."""

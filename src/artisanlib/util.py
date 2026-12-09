@@ -1296,7 +1296,7 @@ def arrayRoR(tx:'npt.NDArray[numpy.double]', temp:'npt.NDArray[numpy.double]', w
     with warnings.catch_warnings():
         # suppress warning if time difference is 0 which leads to a div by zero resulting in a warning and an inf value
         warnings.simplefilter('ignore')
-        return (temp[wsize:] - temp[:-wsize]) / ((tx[wsize:] - tx[:-wsize])/60.)
+        return (temp[wsize:] - temp[:-wsize]) / ((tx[wsize:] - tx[:-wsize])/60.) # zuban:ignore
 
 # returns deltas and linearized timex;  both results can be None
 # timex: the time array
@@ -1407,7 +1407,7 @@ def computeDeltas(
         # cut out the part after DROP and before CHARGE and remove values beyond the RoRlimit
         return [
             float(d) if ((roast_start_idx <= i <= roast_end_idx) and (d is not None and (not limit_ror or
-                ror_limit_min < d < ror_limit_max)))
+                ror_limit_min < float(d) < ror_limit_max)))
             else None
             for i,d in enumerate(delta1)
         ], timex_lin

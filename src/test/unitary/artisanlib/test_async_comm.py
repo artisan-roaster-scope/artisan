@@ -124,72 +124,6 @@ class TestIteratorReader:
     """Test IteratorReader class for reading from async iterators."""
 
     @pytest.mark.asyncio
-    async def test_init_stores_chunks_and_initializes_backlog(self) -> None:
-        """Test that IteratorReader initializes correctly."""
-
-        async def mock_chunks() -> AsyncGenerator[bytes]:
-            yield b'test'
-
-        reader = IteratorReader(mock_chunks())
-        assert reader._backlog == b''
-
-    @pytest.mark.asyncio
-    async def test_read_until_end_returns_all_content(self) -> None:
-        """Test _read_until_end returns all available content."""
-
-        async def mock_chunks() -> AsyncGenerator[bytes]:
-            yield b'chunk1'
-            yield b'chunk2'
-            yield b'chunk3'
-
-        reader = IteratorReader(mock_chunks())
-        result = await reader._read_until_end()
-
-        assert result == b'chunk1chunk2chunk3'
-        assert reader._backlog == b''
-
-    @pytest.mark.asyncio
-    async def test_read_until_end_includes_backlog(self) -> None:
-        """Test _read_until_end includes existing backlog."""
-
-        async def mock_chunks() -> AsyncGenerator[bytes]:
-            yield b'new_chunk'
-
-        reader = IteratorReader(mock_chunks())
-        reader._backlog = b'existing_'
-
-        result = await reader._read_until_end()
-        assert result == b'existing_new_chunk'
-
-    @pytest.mark.asyncio
-    async def test_read_chunk_returns_exact_size(self) -> None:
-        """Test _read_chunk returns exactly the requested size."""
-
-        async def mock_chunks() -> AsyncGenerator[bytes]:
-            yield b'1234567890'
-
-        reader = IteratorReader(mock_chunks())
-        result = await reader._read_chunk(5)
-
-        assert result == b'12345'
-        assert reader._backlog == b'67890'
-
-    @pytest.mark.asyncio
-    async def test_read_chunk_handles_multiple_chunks(self) -> None:
-        """Test _read_chunk can read across multiple chunks."""
-
-        async def mock_chunks() -> AsyncGenerator[bytes]:
-            yield b'123'
-            yield b'456'
-            yield b'789'
-
-        reader = IteratorReader(mock_chunks())
-        result = await reader._read_chunk(7)
-
-        assert result == b'1234567'
-        assert reader._backlog == b'89'
-
-    @pytest.mark.asyncio
     async def test_readexactly_with_positive_size(self) -> None:
         """Test readexactly with positive size calls _read_chunk."""
 
@@ -200,18 +134,6 @@ class TestIteratorReader:
         result = await reader.readexactly(4)
 
         assert result == b'test'
-
-    @pytest.mark.asyncio
-    async def test_readexactly_with_minus_one_reads_all(self) -> None:
-        """Test readexactly with -1 reads all content."""
-
-        async def mock_chunks() -> AsyncGenerator[bytes]:
-            yield b'all_content'
-
-        reader = IteratorReader(mock_chunks())
-        result = await reader.readexactly(-1)
-
-        assert result == b'all_content'
 
     @pytest.mark.asyncio
     async def test_readexactly_with_zero_returns_empty(self) -> None:
@@ -240,18 +162,6 @@ class TestIteratorReader:
 
         assert result == b'ab\n'
 
-    @pytest.mark.asyncio
-    async def test_readuntil_with_empty_separator_returns_immediately(self) -> None:
-        """Test readuntil with empty separator returns immediately."""
-
-        async def mock_chunks() -> AsyncGenerator[bytes]:
-            yield b'test'
-
-        reader = IteratorReader(mock_chunks())
-        result = await reader.readuntil(b'')
-
-        assert result == b''
-
 
 class TestAsyncComm:
     """Test AsyncComm class for async communication management."""
@@ -265,7 +175,6 @@ class TestAsyncComm:
         assert comm._serial is None
         assert comm._connected_handler is None
         assert comm._disconnected_handler is None
-        assert comm._verify_crc is True
         assert comm._logging is False
         assert comm._running is False
         assert comm._asyncLoopThread is None
@@ -304,15 +213,6 @@ class TestAsyncComm:
         assert comm._connected_handler == mock_connected
         assert comm._disconnected_handler == mock_disconnected
 
-    def test_setVerifyCRC(self) -> None:
-        """Test setVerifyCRC method."""
-        comm = AsyncComm()
-
-        comm.setVerifyCRC(False)
-        assert comm._verify_crc is False
-
-        comm.setVerifyCRC(True)
-        assert comm._verify_crc is True
 
     def test_setLogging(self) -> None:
         """Test setLogging method."""

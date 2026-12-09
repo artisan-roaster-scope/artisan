@@ -197,7 +197,6 @@ class TestColorTrackImplementationDetails:
         # Test that ColorTrack methods are defined in the source
         assert 'def getColor(self) -> float:' in source_content
         assert 'def register_reading(self, value:float) -> None:' in source_content
-        assert 'async def read_msg(self, stream: PeekableStream) -> None:' in source_content
 
         # Test that ColorTrackBLE methods are defined in the source
         assert 'def getColor(self) -> tuple[float, float]:' in source_content

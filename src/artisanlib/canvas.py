@@ -6218,7 +6218,7 @@ class tgraphcanvas(QObject):
                     for flag, flag_aid in zip(self.specialeventplayback,self.specialeventplaybackaid, strict=True)] # those event types not activated for event replay are considered done already
 
                 # the next variables is used to realize ramping event replay
-                ramps:list[int|None] = [None,None,None,None]  # holds the time or temp ramp value to be applied per event type, calculated from last replayed event and the succeeding event
+                ramps:list[float|None] = [None,None,None,None]  # holds the time or temp ramp value to be applied per event type, calculated from last replayed event and the succeeding event
 
                 slider_events:dict[int,int] = {} # keep event type value pairs to move sliders (but only once per slider and per interval!)
                 next_byTemp_checked:list[bool] = [False,False,False,False] # we take care to reply events by temperature in order; if the next event cannot be triggered by-temp we prevent to trigger the but next as is likely to trigger as we assume always increasing temperatures; but not the next in the row!
@@ -6956,7 +6956,7 @@ class tgraphcanvas(QObject):
                             body = mathexpression[i+3:end_idx]
                             val = -1
                             try:
-                                absolute_index = eval(body[:eval_limit],{'__builtins__':None},mathdictionary) # pylint: disable=eval-used
+                                absolute_index:int = int(eval(body[:eval_limit],{'__builtins__':None},mathdictionary)) # pylint: disable=eval-used
                                 if absolute_index > -1:
                                     if nint == 1: #ET
                                         val = sample_temp1[absolute_index]
@@ -7309,7 +7309,7 @@ class tgraphcanvas(QObject):
                                     body = mathexpression[i+3:end_idx]
                                     fval = -1
                                     try:
-                                        absolute_index = eval(body[:eval_limit],{'__builtins__':None},mathdictionary)  # pylint: disable=eval-used
+                                        absolute_index = int(eval(body[:eval_limit],{'__builtins__':None},mathdictionary))  # pylint: disable=eval-used
                                         if absolute_index > -1:
                                             if nint == 1: #ET
                                                 fval = self.temp1B[absolute_index]
@@ -13532,7 +13532,7 @@ class tgraphcanvas(QObject):
             arr = numpy.array(fill_gaps(arr, math.ceil(len(arr)*(pct_invalid_samples))))
 
             # Replace rightmost -1's, if any, with last valid value from the left
-            last_valid = -1
+            last_valid = -1.
             for i in range(1, len(arr), 1):
                 if arr[i] != -1:
                     last_valid = arr[i]
@@ -17702,7 +17702,7 @@ class tgraphcanvas(QObject):
         except Exception as e: # pylint: disable=broad-except
             _log.exception('Spline fitting failed: %s',e)
             # Fall back to simple uniform sampling if spline fitting fails
-            indices = numpy.linspace(0, len(time_data)-1, num_nodes, dtype=int)
+            indices = numpy.linspace(0, len(time_data)-1, num_nodes, dtype=numpy.int32)
             return ([float(time_data[i]) for i in indices],
                     [float(temp1_data[i]) for i in indices],
                     [float(temp2_data[i]) for i in indices])

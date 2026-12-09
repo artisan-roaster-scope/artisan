@@ -4939,7 +4939,7 @@ class ApplicationWindow(QMainWindow):
                                 s = f' {sign} {s}'
                             s = f'x^{i}{s}' if v == 1 else f'{v:.4f}*x^{i}{s}'
                         s = s.rstrip('0').rstrip('.')
-                        sign = '-' if fiti < 0 else '+'
+                        sign = '-' if float(fiti) < 0 else '+'
                 if sign == '-':
                     s = sign + s
             except Exception as e: # pylint: disable=broad-except
@@ -7090,9 +7090,9 @@ class ApplicationWindow(QMainWindow):
             ror_min_delta = float('nan'),
             segmentresultstr = ''
         )
-        mask = numpy.empty(0)
-        fitRoR = '--'  #not a type issue, prettytable accepts text or number
-        RoR_FCs_act = '--'  #not a type issue, prettytable accepts text or number
+        mask = numpy.empty(0, dtype=numpy.int64)
+        fitRoR:str = '--'  #not a type issue, prettytable accepts text or number
+        RoR_FCs_act:str = '--'  #not a type issue, prettytable accepts text or number
         mse_BT = float('nan')
         mse_deltaBT = float('nan')
         rmse_BT = float('nan')
@@ -7174,7 +7174,7 @@ class ApplicationWindow(QMainWindow):
                     RoR_FCs_act_float = self.qmc.delta2[self.qmc.timeindex[2]]
                     try:
                         fcs_idx = self.qmc.timeindex[2]-analysis_start
-                        RoR_FCs_delta = f'{RoR_FCs_act_float - np_dbtb[fcs_idx]:.2f}'
+                        RoR_FCs_delta = f'{RoR_FCs_act_float - np_dbtb[fcs_idx]:.2f}' # type:ignore[operator]
                     except Exception: # pylint: disable=broad-except
                         RoR_FCs_delta = str(float('nan'))
                     RoR_FCs_act = f'{RoR_FCs_act_float:.2f}'
@@ -7302,8 +7302,7 @@ class ApplicationWindow(QMainWindow):
 
                 # fit RoR in C/min/min
                 if exp == 2:
-                    fitRoR = 60*(np_dbtb[-1] - np_dbtb[0]) / (self.qmc.timex[timeindexs_all[-1]] - self.qmc.timex[timeindexs_all[0]])
-                    fitRoR = f'{fitRoR:.2f}'
+                    fitRoR = f'{60*(np_dbtb[-1] - np_dbtb[0]) / (self.qmc.timex[timeindexs_all[-1]] - self.qmc.timex[timeindexs_all[0]]):.2f}'
             else:
                 # there is no background
                 pass
@@ -7470,7 +7469,7 @@ class ApplicationWindow(QMainWindow):
                     # all readings that are masked in the one or the other array are ignored and do not contribute in the following
                     RMSE_et = numpy.sqrt(numpy.mean(numpy.square(np_et_masked - interp_np_etb_masked))) # pyright:ignore[reportUnknownArgumentType]
 
-                    if RMSE_et is not None and numpy.isnan(RMSE_et):
+                    if numpy.isnan(RMSE_et):
                         RMSE_et = None
                 except Exception: # pylint: disable=broad-except
                     # numpy.interp and numpy.sqrt fail with "array of sample points is empty" on empty input
@@ -7495,7 +7494,7 @@ class ApplicationWindow(QMainWindow):
                     # all readings that are masked in the one or the other array are ignored and do not contribute in the following
                     RMSE_bt = numpy.sqrt(numpy.mean(numpy.square(np_bt_masked - interp_np_btb_masked))) # pyright:ignore[reportUnknownArgumentType]
 
-                    if RMSE_bt is not None and numpy.isnan(RMSE_bt):
+                    if numpy.isnan(RMSE_bt):
                         RMSE_bt = None
                 except Exception: # pylint: disable=broad-except
                     # numpy.interp and numpy.sqrt fail with "array of sample points is empty" on empty input
@@ -24468,7 +24467,7 @@ class ApplicationWindow(QMainWindow):
                                 roots = [r for r in numpy.roots([ror/2.0,bt - tbase,self.qmc.AUCvalue-target]) if r > 0]
                                 if len(roots) > 0:
                                     ts = self.qmc.timeclock.elapsed()/1000.
-                                    self.qmc.AUCguideTime = ts + roots[0]*60 # takes the first positive root and calculates the time in seconds until the target AUC is reached
+                                    self.qmc.AUCguideTime = ts + float(roots[0])*60 # takes the first positive root and calculates the time in seconds until the target AUC is reached
                                 if self.qmc.l_AUCguide is not None:
                                     if 0 < self.qmc.AUCguideTime < self.qmc.endofx:
                                         self.qmc.l_AUCguide.set_xdata([self.qmc.AUCguideTime])

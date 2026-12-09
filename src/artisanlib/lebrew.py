@@ -25,7 +25,7 @@
 # AUTHOR
 # Marko Luther, 2025
 
-__lazy_modules__ = { 'asyncio', 'pymodbus.framer.rtu' }
+__lazy_modules__ = { 're', 'asyncio', 'pymodbus.framer.rtu' }
 
 import re
 import time
@@ -33,13 +33,13 @@ import asyncio
 import logging
 import struct
 from pymodbus.framer.rtu import FramerRTU
-from collections.abc import Callable, Awaitable
+from collections.abc import Callable
 from typing import override, Final, TYPE_CHECKING
 
 if TYPE_CHECKING:
     from bleak.backends.characteristic import BleakGATTCharacteristic  # pylint: disable=unused-import
 
-from artisanlib.async_comm import AsyncIterable, IteratorReader, PeekableStream
+from artisanlib.async_comm import AsyncComm, AsyncIterable, IteratorReader, FrameExtractor, NEED_MORE, BAD
 from artisanlib.ble_port import ClientBLE
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -55,14 +55,18 @@ class Lebrew_RoastSeeNEXT_BLE(ClientBLE):
 #    QUEUE_PUT_TIMEOUT:Final[float] = 0.01 # read buffer put timeout on full queue in seconds
 
     def __init__(self,
-                    read_msg:Callable[[PeekableStream], Awaitable[None]],
+                    frame_extractor:FrameExtractor,
+                    handle_frame:Callable[[bytes],None],
+                    idle_timeout:float = 0.5,
                     connected_handler:Callable[[], None]|None = None,
                     disconnected_handler:Callable[[], None]|None = None):
         super().__init__()
 
         # Protocol parser variables
         self._read_queue : asyncio.Queue[bytes]|None = None
-        self._read_msg:Callable[[PeekableStream], Awaitable[None]] = read_msg
+        self._extractor: FrameExtractor = frame_extractor
+        self._handle_frame = handle_frame
+        self._idle_timeout: float = idle_timeout
 
         # handlers
         self._connected_handler = connected_handler
@@ -101,15 +105,24 @@ class Lebrew_RoastSeeNEXT_BLE(ClientBLE):
 
     async def reader(self) -> None:
         self._read_queue = asyncio.Queue(maxsize=self.MAX_QUEUE_SIZE) # queue needs to be started in the current async event loop!
-        raw_stream = IteratorReader(AsyncIterable(self._read_queue))
-        stream = PeekableStream(raw_stream, max_buffer=4096)
+        stream = IteratorReader(AsyncIterable(self._read_queue))
         while True:
             try:
-                await self._read_msg(stream)
-            except asyncio.LimitOverrunError:
-                if self._logging:
-                    _log.warning('Stream buffer limit exceeded; flushing buffer')
-                stream.clear()
+                if self._extractor.pending:
+                    chunk = await asyncio.wait_for(stream.read(4096), self._idle_timeout)
+                else:
+                    chunk = await stream.read(4096)
+                frames = self._extractor.feed(chunk) if chunk else []
+            except TimeoutError:
+                frames, chunk = self._extractor.resync(), b'x'   # stalled on a false header; not EOF
+            if not chunk:
+                return                                     # EOF => read task ends => reconnect
+            for frame in frames:
+                try:
+                    self._handle_frame(frame)
+                except Exception:  # pylint: disable=broad-except
+                    _log.exception('error handling frame')  # a handler bug must not drop the link
+            await asyncio.sleep(0)
 
     @override
     def on_start(self) -> None:
@@ -121,24 +134,28 @@ class Lebrew_RoastSeeNEXT_BLE(ClientBLE):
 
 
 
-class Lebrew_RoastSeeNEXT:
+class Lebrew_RoastSeeNEXT(AsyncComm):
 
 #    SEPARATOR:Final[bytes] = b'\x00'
     HEADER:Final[bytes] = b'\xAA\x55'
     TAIL:Final[bytes] = b'\x53\x42'
+    FRAME_OVERHEAD:Final[int] = 7    # header(2) + len(1) + crc(2) + tail(2)
+    MIN_DATA:Final[int] = 4
+    MAX_DATA:Final[int] = 25
 
-    __slots__ = [ '_connected_handler', '_disconnected_handler', '_ble_client', '_ble_client_started',
-        '_payload_pattern', '_agtron', '_crack', '_RoR', '_FoR', '_distance', '_time', '_yellow', '_logging',
-        '_verify_crc' ]
+    __slots__ = [ '_ble_client', '_ble_client_started', '_payload_pattern', '_agtron', '_crack',
+            '_RoR', '_FoR', '_distance', '_time', '_yellow'  ]
 
     def __init__(self,
                     connected_handler:Callable[[], None]|None = None,
                     disconnected_handler:Callable[[], None]|None = None) -> None:
 
+        super().__init__(connected_handler=connected_handler, disconnected_handler=disconnected_handler)
+
         self._connected_handler = connected_handler
         self._disconnected_handler = disconnected_handler
         self._ble_client:Lebrew_RoastSeeNEXT_BLE|None = \
-                Lebrew_RoastSeeNEXT_BLE(self.read_msg, self.connected_handler, self.disconnected_handler)
+                Lebrew_RoastSeeNEXT_BLE(self.make_extractor(), self.handle_frame, 0.5, self.connected_handler, self.disconnected_handler)
         self._ble_client_started:bool = False
         self._payload_pattern:re.Pattern[str] = re.compile(r'[^0-9,.]')
 
@@ -150,10 +167,6 @@ class Lebrew_RoastSeeNEXT:
         self._distance:float = -1
         self._time:float = -1
         self._yellow:float = 0
-
-        # configuration
-        self._logging = False         # if True device communication is logged
-        self._verify_crc:bool = True  # if True the CRC of incoming messages is verified
 
     # handlers
 
@@ -196,15 +209,17 @@ class Lebrew_RoastSeeNEXT:
 
     # config
 
-    def setLogging(self, b:bool) -> None:
-        self._logging = b
-
     def client_started(self) -> bool:
         return self._ble_client_started
 
 
     # message decoder
 
+    # 0:2 header | 2 data_len | 3:3+dl data | 3+dl:5+dl crc | 5+dl:7+dl tail
+    # total = data_len + 7
+    # CRC is computed over data_len + data = buf[2:3+dl]
+
+# old firmware version:
 #    def register_reading(self, data:bytes) -> None:
 #        if self._logging:
 #            _log.debug('register_reading(%s)',data)
@@ -238,45 +253,74 @@ class Lebrew_RoastSeeNEXT:
         except Exception as e: # pylint: disable=broad-except
             _log.exception(e)
 
-    # asyncio read implementation
 
-#    # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
+
+    def probe_frame(self, buf: bytearray) -> int:
+        """buf starts with the 2-byte header."""
+        n = len(buf)
+        if n < 3:
+            return NEED_MORE
+        data_len = buf[2]
+        if data_len < self.MIN_DATA or data_len > self.MAX_DATA:
+            return BAD
+        total = data_len + self.FRAME_OVERHEAD
+        if n < total:
+            return NEED_MORE
+        # the cheap tail check comes first, so the CRC is only computed for plausible frames
+        if bytes(buf[5 + data_len:total]) != self.TAIL:
+            return BAD
+        calculated = FramerRTU.compute_CRC(bytes(buf[2:3 + data_len]))
+        if calculated != int.from_bytes(buf[3 + data_len:5 + data_len], 'big'):
+            if self._logging:
+                _log.debug('CRC error')
+            return BAD
+        return total
+
+    @override
+    def make_extractor(self) -> FrameExtractor:
+        return FrameExtractor((self.HEADER,), self.probe_frame)
+
+    @override
+    def handle_frame(self, frame: bytes) -> None:
+        data_len = frame[2]
+        self.register_reading(frame[3:3 + data_len])
+
+#    # asyncio read implementation
+#
+## old firmware:
+##    # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
+##    async def read_msg(self, stream: asyncio.StreamReader|IteratorReader) -> None:
+##        data = await stream.readuntil(self.SEPARATOR)
+##        # register readings
+##        self.register_reading(data[:-len(self.SEPARATOR)]) # self.SEPARATOR is included in readuntil result and need to be removed
+#
 #    async def read_msg(self, stream: asyncio.StreamReader|IteratorReader) -> None:
-#        data = await stream.readuntil(self.SEPARATOR)
-#        # register readings
-#        self.register_reading(data[:-len(self.SEPARATOR)]) # self.SEPARATOR is included in readuntil result and need to be removed
+#        # Discard pre-header noise automatically while scanning for the first header byte
+#        await stream.readuntil(self.HEADER[0:1])
+#        try:
+#            # check for the second header byte
+#            snd_byte = await stream.readexactly(1)
+#            if snd_byte != self.HEADER[1:2]:
+#                return
+#            data_len = await stream.readexactly(1)
+#            data = await stream.readexactly(data_len[0])
+#
+#            # CRC calculated over data
+#            calculated_crc = FramerRTU.compute_CRC(data_len + data).to_bytes(2, 'big')
+#            crc = await stream.readexactly(2)
+#            if crc != calculated_crc:
+#                if self._logging:
+#                    _log.debug('CRC error')
+#                return
+#            tail = await stream.readexactly(2)
+#            if tail != self.TAIL:
+#                return
+#
+#            self.register_reading(data)
+#
+#        except Exception as e: # pylint: disable=broad-except
+#            _log.exception(e)
 
-    async def read_msg(self, stream: PeekableStream) -> None:
-        # Discard pre-header noise automatically while scanning for the first header byte
-        await stream.readuntil(self.HEADER[0:1], discard_before=True)
-        stream.commit()
-        try:
-            # check for the second header byte
-            snd_byte = await stream.readexactly(1)
-            if snd_byte != self.HEADER[1:2]:
-                stream.rewind()
-                return
-            data_len = await stream.readexactly(1)
-            data = await stream.readexactly(data_len[0])
-
-            # CRC calculated over data
-            calculated_crc = FramerRTU.compute_CRC(data_len + data).to_bytes(2, 'big')
-            crc = await stream.readexactly(2)
-            if self._verify_crc and crc != calculated_crc:
-                if self._logging:
-                    _log.debug('CRC error')
-                stream.rewind()
-                return
-            tail = await stream.readexactly(2)
-            if tail != self.TAIL:
-                stream.rewind()
-                return
-
-            self.register_reading(data)
-
-        except Exception as e: # pylint: disable=broad-except
-            _log.exception(e)
-            stream.rewind()
 
     def send_msg(self, message:bytes) -> None:
         if hasattr(self, '_ble_client') and self._ble_client is not None:
@@ -287,13 +331,14 @@ class Lebrew_RoastSeeNEXT:
                 self._ble_client.send(message, response=True)
             except TimeoutError:
                 pass
-
+    @override
     def start(self, connect_timeout:float=3) -> None:
         if self._ble_client is not None and not self._ble_client_started:
             self._ble_client_started = True
             self._ble_client.setLogging(self._logging)
             self._ble_client.start(case_sensitive=False, scan_timeout=5, connect_timeout=connect_timeout)
 
+    @override
     def stop(self) -> None:
         if self._ble_client is not None:
             self.stop_measuring()

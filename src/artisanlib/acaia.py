@@ -42,7 +42,7 @@ if TYPE_CHECKING:
 from PyQt6.QtCore import pyqtSignal, pyqtSlot
 
 from artisanlib.ble_port import ClientBLE
-from artisanlib.async_comm import AsyncComm, AsyncIterable, IteratorReader, PeekableStream
+from artisanlib.async_comm import AsyncComm, AsyncIterable, IteratorReader
 from artisanlib.scale import Scale, STATE_ACTION
 from artisanlib.util import float2float, round_base
 from artisanlib.atypes import SerialSettings
@@ -298,6 +298,10 @@ SERIAL_TIMEOUT:Final[float] = 0.1  # short read timeout so the thread can poll-a
 # Acaia message constants
 HEADER1:Final[bytes]      = b'\xef'
 HEADER2:Final[bytes]      = b'\xdd'
+HEADER = HEADER1 + HEADER2
+VALID_CMDS = frozenset({CMD.SYSTEM_SA, CMD.INFO_A, CMD.STATUS_A, CMD.EVENT_SA})
+MAX_DATA_LEN = 255  # or protocol-specific
+FRAME_OVERHEAD = 5   # header(2) + cmd(1) + crc(2); data_len covers its own byte
 
 HEARTBEAT_FREQUENCY:Final[int] = 5 # send the heartbeat every 5 sec
 PERIOD_AWAITING_INFO_A_AFTER_CONNECT:Final[float] = 3.0 # should be shorter than heartbeat to prevent a disconnect
@@ -326,6 +330,65 @@ CYAN:Final[Color] = (0,255,255)
 ORANGE:Final[Color] = (255,128,0)
 BROWN:Final[Color] = (255,60,0)
 
+class FrameExtractor:
+    """feed() bytes in, complete CRC-valid (cmd, data) frames out."""
+
+    def __init__(self, crc_func: Callable[[bytes], bytes]) -> None:
+        self._crc = crc_func
+        self._buf = bytearray()
+
+    @property
+    def pending(self) -> bool:
+        return bool(self._buf)
+
+    def feed(self, chunk: bytes) -> list[tuple[int, bytes]]:
+        self._buf.extend(chunk)
+        return self._drain()
+
+    def resync(self) -> list[tuple[int, bytes]]:
+        """Call after an idle timeout: abandon the current candidate header."""
+        del self._buf[:1]
+        return self._drain()
+
+    def _drain(self) -> list[tuple[int, bytes]]:
+        frames = []
+        while (frame := self._extract()) is not None:
+            frames.append(frame)
+        return frames
+
+    def _extract(self) -> tuple[int, bytes] | None:
+        buf = self._buf
+        while True:
+            idx = buf.find(HEADER)
+            if idx == -1:
+                # keep only a possibly split header (last byte could be HEADER1)
+                del buf[:max(0, len(buf) - (len(HEADER) - 1))]
+                return None
+            if idx:
+                del buf[:idx]
+
+            if len(buf) < 4:
+                return None
+
+            cmd, data_len = buf[2], buf[3]
+            if cmd not in VALID_CMDS or not 1 <= data_len <= MAX_DATA_LEN:
+                del buf[:1]
+                continue
+
+            total = data_len + FRAME_OVERHEAD
+            if len(buf) < total:
+                return None
+
+            data = bytes(buf[3:3 + data_len])          # data_len + data
+            crc = bytes(buf[3 + data_len:total])
+            expected = self._crc(data)
+            if crc != expected:
+                _log.debug('CRC error: %s <- %s', expected, data)
+                del buf[:1]
+                continue
+
+            del buf[:total]
+            return cmd, data
 
 class AcaiaProtocol:
 
@@ -334,7 +397,7 @@ class AcaiaProtocol:
             'stable_only', 'decimals', 'heartbeat_frequency', 'scale_class', 'id_sent',
             'info_msg_received', 'device_identified', 'fast_notifications_sent', 'slow_notifications_sent',
             'stable_weight', 'battery', 'isp_version', 'firmware', 'unit', 'max_weight', 'readability',
-            'repeatability', 'auto_off_timer', 'has_leds', '_rx_buf' ]
+            'repeatability', 'auto_off_timer', 'has_leds', 'extractor' ]
 
     def __init__(self,
             send:Callable[[bytes], None],
@@ -346,7 +409,7 @@ class AcaiaProtocol:
             decimals:int=1) -> None: # number of significant decimals (0, 1, ..) of the weight signal
         super().__init__()
 
-        self._rx_buf:bytearray = bytearray() # internal read buffer
+        self.extractor = FrameExtractor(self.crc)
 
         # handlers
         self._send = send
@@ -1224,39 +1287,35 @@ class AcaiaProtocol:
     # 6 data:       d[4:10]  = b'\x02\x14\x02<\x14\x00'
     # 2 crc:        d[10:12] = b'\x00W\x18'  # calculated over "data_len+data"
 
-    async def read_msg(self, stream: PeekableStream) -> None:
-        # Discard pre-header noise automatically while scanning for the first header byte
-        await stream.readuntil(HEADER1, discard_before=True)
-        stream.commit()
-        try:
-            if await stream.readexactly(1) == HEADER2:
-                cmd = int.from_bytes(await stream.readexactly(1), 'big')
-                if cmd in {CMD.SYSTEM_SA, CMD.INFO_A, CMD.STATUS_A, CMD.EVENT_SA}:
-                    dl = await stream.readexactly(1)
-                    data_len:int = int.from_bytes(dl, 'big')
-                    data = await stream.readexactly(data_len - 1)
-                    crc = await stream.readexactly(2)
-                    data = dl+data
-                    if crc == self.crc(data):
-                        self.parse_data(cmd, data)
-                        return
-                    _log.debug('CRC error: %s <- %s',self.crc(data),data)
-            stream.rewind()
-            return
-        except asyncio.IncompleteReadError:
-            stream.rewind()
-#            raise
 
-    async def parser(self, stream:PeekableStream) -> None:
-        while True:
+    async def read_msg(self, stream: asyncio.StreamReader | IteratorReader,
+                idle_timeout: float | None = None) -> None:
+        try:
+            if idle_timeout is not None and self.extractor.pending:
+                chunk = await asyncio.wait_for(stream.read(4096), idle_timeout)
+            else:
+                chunk = await stream.read(4096)
+            frames = self.extractor.feed(chunk) if chunk else []
+        except TimeoutError:
+            frames = self.extractor.resync()
+            chunk = b'x'                               # not EOF
+        if not chunk:
+            _log.info('Stream closed')
+            return
+
+        for cmd, data in frames:
             try:
-                await self.read_msg(stream)
-            except asyncio.LimitOverrunError:
-                if self._logging:
-                    _log.warning('Stream buffer limit exceeded; flushing buffer')
-                stream.clear()
-            except Exception as e:  # pylint: disable=broad-except
-                _log.error(e)
+                self.parse_data(cmd, data)
+            except Exception:                          # pylint: disable=broad-except
+                _log.exception('Error parsing cmd %s', cmd)
+
+    async def parser(self, stream: asyncio.StreamReader | IteratorReader,
+                     idle_timeout: float | None = None) -> None:
+        while True:
+            await self.read_msg(stream, idle_timeout)
+            await asyncio.sleep(0)                         # stay cooperative with fast/sync
+
+
 
 
 class AcaiaBLE(ClientBLE): # pyright: ignore [reportGeneralTypeIssues] # Argument to class must be a base class
@@ -1391,8 +1450,7 @@ class AcaiaBLE(ClientBLE): # pyright: ignore [reportGeneralTypeIssues] # Argumen
 
     async def reader(self) -> None:
         self._read_queue = asyncio.Queue(maxsize=self.MAX_QUEUE_SIZE) # queue needs to be started in the current async event loop!
-        stream = PeekableStream(IteratorReader(AsyncIterable(self._read_queue)))
-        await self.protocol.parser(stream)
+        await self.protocol.parser(IteratorReader(AsyncIterable(self._read_queue)))
 
 
     ### ClientBLE interface
@@ -1465,7 +1523,7 @@ class AcaiaAsync(AsyncComm):
         self.protocol.reset_parser()
 
     @override
-    async def read_msg(self, stream: PeekableStream) -> None:
+    async def read_msg(self, stream: asyncio.StreamReader | IteratorReader) -> None:
         await self.protocol.read_msg(stream)
 
     ###

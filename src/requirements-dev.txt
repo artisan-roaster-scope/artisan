@@ -40,7 +40,7 @@ pytest-cov==7.1.0
 pytest-asyncio==1.5.0
 pytest-mock==3.17.0
 pytest-datadir==1.9.0
-hypothesis>=6.170.32
+hypothesis>=6.170.35
 coverage>=7.18.0
 coverage-badge==1.1.2
 codespell==2.4.3
@@ -48,4 +48,4 @@ codespell==2.4.3
 async_timeout==5.0.1
 cycler==0.12.1
 scipy-stubs==1.18.1.1
-prek==0.6.0
+prek==0.6.1

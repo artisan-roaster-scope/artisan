@@ -28,9 +28,12 @@
 
 import logging
 from collections.abc import Callable
-from typing import override, Final
+from typing import override, Final, TYPE_CHECKING
 
-from artisanlib.async_comm import AsyncComm, PeekableStream
+if TYPE_CHECKING:
+    import asyncio
+
+from artisanlib.async_comm import AsyncComm
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
 
@@ -83,7 +86,7 @@ class Mugma(AsyncComm):
 
     # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
     @override
-    async def read_msg(self, stream: PeekableStream) -> None:
+    async def read_msg(self, stream: 'asyncio.StreamReader') -> None:
         # read line
         try:
             data:bytes = await stream.readline()

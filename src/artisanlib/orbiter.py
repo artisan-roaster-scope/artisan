@@ -25,11 +25,9 @@
 # AUTHOR
 # Marko Luther, 2026
 
-__lazy_modules__ = { 'asyncio' }
 
 import io
 import os
-import asyncio
 import logging
 import time as libtime
 
@@ -43,7 +41,7 @@ if TYPE_CHECKING:
     from artisanlib.main import ApplicationWindow # pylint: disable=unused-import
     from artisanlib.atypes import SerialSettings, ComputedProfileInformation # pylint: disable=unused-import
 
-from artisanlib.async_comm import AsyncComm, PeekableStream
+from artisanlib.async_comm import AsyncComm, FrameExtractor, BAD, NEED_MORE
 from artisanlib.atypes import ProfileData
 from artisanlib.util import (replace_duplicates, encodeLocalStrict, encodeLocal, decodeLocalStrict, weight_units,
     convertWeight, fromFtoCstrict, events_internal_to_external_value, to_ascii)
@@ -78,7 +76,10 @@ class Orbiter(AsyncComm):
     BT_CUTOFF_TEMP:Final[int] = 250 # on BT temperatures beyond this temperature limit (in C) the heater power is set to zero
     HEADER:Final[bytes] = b'\xFF\xFF'
     EVENT:Final[bytes] = b'\x00'
-    CMD_SYNC:Final[bytes] = b'\x00'
+    FRAME_LEN:Final[int] = 28
+    CMD_SYNC_SEND:Final[bytes] = b'\x00'
+    CMD_SYNC:Final[int] = 0
+    CMD_INIT:Final[int] = 1
 
     WRITE_ERRORS_WITHOUT_DISCONNECT:Final[int] = 1
 
@@ -196,6 +197,9 @@ class Orbiter(AsyncComm):
 
     # message decoder
 
+    # 0:2 header | 2 cmd | 3:28 data (25 bytes) | CRC = data[24] = frame[27]
+    # CRC is computed over cmd + data[:24] = frame[2:27]
+
     def register_reading(self, target:bytes, data:bytes) -> None:
         pass
 
@@ -207,98 +211,157 @@ class Orbiter(AsyncComm):
         mask = 1 << offset
         return (b & mask) != 0
 
-    # asyncio read implementation
+    def probe_frame(self, buf: bytearray) -> int:
+        """buf starts with the 2-byte header. Both known commands are 28 bytes."""
+        n = len(buf)
+        if n >= 3 and buf[2] not in (self.CMD_SYNC, self.CMD_INIT):
+            return BAD                              # unknown cmd: reject without waiting
+        if n < self.FRAME_LEN:
+            return NEED_MORE
+        calculated = compute_crc(bytes(buf[2:27]))
+        if calculated != buf[27]:
+            if self._logging:
+                _log.debug('Orbiter CRC failed: %s != %s', calculated, buf[27])
+            return BAD
+        return self.FRAME_LEN
 
-    # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
     @override
-    async def read_msg(self, stream: PeekableStream) -> None:
-        # Discard pre-header noise automatically while scanning for the first header byte
-        await stream.readuntil(self.HEADER[0:1], discard_before=True)
-        stream.commit()
-        try:
-            # check for the second header byte
-            if await stream.readexactly(1) == self.HEADER[1:2]:
-                cmd = await stream.readexactly(1)
-                if cmd[0] == 0: # sync data ACK (total 28 bytes)
-                    if self._logging:
-                        _log.debug('Orbiter CMD sync data')
-                    data = await stream.readexactly(25)
-                    if self._logging:
-                        _log.debug('Orbiter data: %s', data)
-                    # check CRC
-                    try:
-                        if compute_crc(cmd[0:1] + data[:24]) == data[24]:
-                            dashboard_state = data[3:5]
-                            dashboard_state_low = dashboard_state[0]
-                            #
-                            self.isRoaster_Cooling = self.test_bit(dashboard_state_low, 3)
-#                            if self.isRoaster_Cooling:
-#                                _log.debug("isRoaster_Cooling")
-#                            else:
-#                                _log.debug("NOT isRoaster_Cooling")
-                            #
-                            self.isRoaster_Roasting = self.test_bit(dashboard_state_low, 2)
-#                            if self.isRoaster_Roasting:
-#                                _log.debug("isRoaster_Roasting")
-#                            else:
-#                                _log.debug("NOT isRoaster_Roasting")
-                            #
-                            self._BT = int.from_bytes(data[7:9], 'little', signed=True)
-                            self._DT = int.from_bytes(data[9:11], 'little', signed=True)
-                            self._IT = int.from_bytes(data[11:13], 'little', signed=True)
-                            self._ET = int.from_bytes(data[13:15], 'little', signed=True)
-                            self._RoR = int.from_bytes(data[15:17], 'little', signed=True) / 4.
-                            self._air = int.from_bytes(data[17:19], 'little', signed=True)
-                            self._heater = data[19]
-                            self._drum = data[20]
-                            self._damper = data[21]
-                            self._sound = data[22]
-                            self._master_control = data[23]
-                            self.acknowledge_received()
-                        else:
-                            stream.rewind()
-                            _log.debug('Orbiter CRC failed: %s != %s', compute_crc(cmd[0:1] + data[:24]), data[24])
-                    except Exception as e: # pylint: disable=broad-except
-                        _log.exception(e)
-                        stream.rewind()
-                elif cmd[0] == 1: # init ack (total 28 bytes)
-                    if self._logging:
-                        _log.debug('Orbiter CMD init ack')
-                    data = await stream.readexactly(25)
-                    if self._logging:
-                        _log.debug('Orbiter ack init data: %s', data)
-                    # check CRC
-                    try:
-                        if compute_crc(cmd[0:1] + data[:24]) == data[24]:
-                            self._SERIAL = data[1:8].decode('ascii')
-                            self._FW_VERSION = data[8:15].decode('ascii')
-                            self._PCB_VERSION = data[15]
-                            self._DASHBOARD_STATUS = data[17:19]
-                            self._MODEL = data[19:21].decode('ascii')
-                            self._MODEL_NUM = data[21]
-                            self._sound = data[22]
-                            self._master_control = data[23]
-                            _log.debug("Orbiter SERIAL: '%s'", self._SERIAL)
-                            _log.debug("Orbiter FW_VERSION: '%s'", self._FW_VERSION)
-                            _log.debug('Orbiter PCB_VERSION: %s', self._PCB_VERSION)
-                            _log.debug('Orbiter DASHBOARD_STATUS: %s', self._DASHBOARD_STATUS)
-                            _log.debug('Orbiter MODEL: %s', self._MODEL)
-                            _log.debug('Orbiter MODEL_NUM: %s', self._MODEL_NUM)
-                            _log.debug('Orbiter _sound: %s', self._sound)
-                            _log.debug('Orbiter _master_control: %s', self._master_control)
-                            self.acknowledge_received()
-                        else:
-                            stream.rewind()
-                            _log.debug('Orbiter CRC failed: %s != %s', compute_crc(cmd[0:1] + data[:24]), data[24])
-                    except Exception as e: # pylint: disable=broad-except
-                        _log.exception(e)
-                        stream.rewind()
-                else:
-                    stream.rewind()
-            else:
-                stream.rewind()
-        except asyncio.IncompleteReadError:
-            stream.rewind()
+    def make_extractor(self) -> FrameExtractor:
+        return FrameExtractor((self.HEADER,), self.probe_frame)
+
+
+    def _handle_init(self, data: bytes) -> None:
+        # decode first, assign after, so a bad ASCII field can't leave half-updated state
+        serial = data[1:8].decode('ascii')
+        fw_version = data[8:15].decode('ascii')
+        model = data[19:21].decode('ascii')
+        self._SERIAL = serial
+        self._FW_VERSION = fw_version
+        self._PCB_VERSION = data[15]
+        self._DASHBOARD_STATUS = data[17:19]
+        self._MODEL = model
+        self._MODEL_NUM = data[21]
+        self._sound = data[22]
+        self._master_control = data[23]
+        _log.debug("Orbiter SERIAL: '%s', FW_VERSION: '%s', PCB_VERSION: %s, DASHBOARD_STATUS: %s, "
+                   "MODEL: '%s', MODEL_NUM: %s, sound: %s, master_control: %s",
+                   serial, fw_version, self._PCB_VERSION, self._DASHBOARD_STATUS,
+                   model, self._MODEL_NUM, self._sound, self._master_control)
+
+    def _handle_sync(self, data: bytes) -> None:
+        dashboard_state_low = data[3]
+        self.isRoaster_Cooling = self.test_bit(dashboard_state_low, 3)
+        self.isRoaster_Roasting = self.test_bit(dashboard_state_low, 2)
+        self._BT = int.from_bytes(data[7:9], 'little', signed=True)
+        self._DT = int.from_bytes(data[9:11], 'little', signed=True)
+        self._IT = int.from_bytes(data[11:13], 'little', signed=True)
+        self._ET = int.from_bytes(data[13:15], 'little', signed=True)
+        self._RoR = int.from_bytes(data[15:17], 'little', signed=True) / 4.
+        self._air = int.from_bytes(data[17:19], 'little', signed=True)
+        self._heater = data[19]
+        self._drum = data[20]
+        self._damper = data[21]
+        self._sound = data[22]
+        self._master_control = data[23]
+
+    @override
+    def handle_frame(self, frame: bytes) -> None:
+        cmd = frame[2]
+        data = frame[3:]                            # 25 bytes, same indexing as before
+        if self._logging:
+            _log.debug('Orbiter CMD %s, data: %s', 'sync' if cmd == self.CMD_SYNC else 'init ack', data)
+        if cmd == self.CMD_SYNC:
+            self._handle_sync(data)
+        else:
+            self._handle_init(data)
+#        self.acknowledge_received() # schedules a coroutine with run_coroutine_threadsafe even though we are already on the loop thread
+        if self._ACK_received is not None:
+            self._ACK_received.set()
+
+
+#    # asyncio read implementation
+#
+#    # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
+#    @override
+#    async def read_msg(self, stream: asyncio.StreamReader) -> None:
+#        # Discard pre-header noise automatically while scanning for the first header byte
+#        await stream.readuntil(self.HEADER[0:1])
+#        try:
+#            # check for the second header byte
+#            if await stream.readexactly(1) == self.HEADER[1:2]:
+#                cmd = await stream.readexactly(1)
+#                if cmd[0] == 0: # sync data ACK (total 28 bytes)
+#                    if self._logging:
+#                        _log.debug('Orbiter CMD sync data')
+#                    data = await stream.readexactly(25)
+#                    if self._logging:
+#                        _log.debug('Orbiter data: %s', data)
+#                    # check CRC
+#                    try:
+#                        if compute_crc(cmd[0:1] + data[:24]) == data[24]:
+#                            dashboard_state = data[3:5]
+#                            dashboard_state_low = dashboard_state[0]
+#                            #
+#                            self.isRoaster_Cooling = self.test_bit(dashboard_state_low, 3)
+##                            if self.isRoaster_Cooling:
+##                                _log.debug("isRoaster_Cooling")
+##                            else:
+##                                _log.debug("NOT isRoaster_Cooling")
+#                            #
+#                            self.isRoaster_Roasting = self.test_bit(dashboard_state_low, 2)
+##                            if self.isRoaster_Roasting:
+##                                _log.debug("isRoaster_Roasting")
+##                            else:
+##                                _log.debug("NOT isRoaster_Roasting")
+#                            #
+#                            self._BT = int.from_bytes(data[7:9], 'little', signed=True)
+#                            self._DT = int.from_bytes(data[9:11], 'little', signed=True)
+#                            self._IT = int.from_bytes(data[11:13], 'little', signed=True)
+#                            self._ET = int.from_bytes(data[13:15], 'little', signed=True)
+#                            self._RoR = int.from_bytes(data[15:17], 'little', signed=True) / 4.
+#                            self._air = int.from_bytes(data[17:19], 'little', signed=True)
+#                            self._heater = data[19]
+#                            self._drum = data[20]
+#                            self._damper = data[21]
+#                            self._sound = data[22]
+#                            self._master_control = data[23]
+#                            self.acknowledge_received()
+#                        else:
+#                            _log.debug('Orbiter CRC failed: %s != %s', compute_crc(cmd[0:1] + data[:24]), data[24])
+#                    except Exception as e: # pylint: disable=broad-except
+#                        _log.exception(e)
+#                elif cmd[0] == 1: # init ack (total 28 bytes)
+#                    if self._logging:
+#                        _log.debug('Orbiter CMD init ack')
+#                    data = await stream.readexactly(25)
+#                    if self._logging:
+#                        _log.debug('Orbiter ack init data: %s', data)
+#                    # check CRC
+#                    try:
+#                        if compute_crc(cmd[0:1] + data[:24]) == data[24]:
+#                            self._SERIAL = data[1:8].decode('ascii')
+#                            self._FW_VERSION = data[8:15].decode('ascii')
+#                            self._PCB_VERSION = data[15]
+#                            self._DASHBOARD_STATUS = data[17:19]
+#                            self._MODEL = data[19:21].decode('ascii')
+#                            self._MODEL_NUM = data[21]
+#                            self._sound = data[22]
+#                            self._master_control = data[23]
+#                            _log.debug("Orbiter SERIAL: '%s'", self._SERIAL)
+#                            _log.debug("Orbiter FW_VERSION: '%s'", self._FW_VERSION)
+#                            _log.debug('Orbiter PCB_VERSION: %s', self._PCB_VERSION)
+#                            _log.debug('Orbiter DASHBOARD_STATUS: %s', self._DASHBOARD_STATUS)
+#                            _log.debug('Orbiter MODEL: %s', self._MODEL)
+#                            _log.debug('Orbiter MODEL_NUM: %s', self._MODEL_NUM)
+#                            _log.debug('Orbiter _sound: %s', self._sound)
+#                            _log.debug('Orbiter _master_control: %s', self._master_control)
+#                            self.acknowledge_received()
+#                        else:
+#                            _log.debug('Orbiter CRC failed: %s != %s', compute_crc(cmd[0:1] + data[:24]), data[24])
+#                    except Exception as e: # pylint: disable=broad-except
+#                        _log.exception(e)
+#        except asyncio.IncompleteReadError as e:
+#            _log.error(e)
 
     # send message interface
 
@@ -323,7 +386,7 @@ class Orbiter(AsyncComm):
     #
 
     def send_sync_await(self, time:int) -> bool:
-        return self.send_msg_await(self.CMD_SYNC, time=time)
+        return self.send_msg_await(self.CMD_SYNC_SEND, time=time)
 
     #
 

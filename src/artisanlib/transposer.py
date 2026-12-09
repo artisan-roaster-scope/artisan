@@ -685,9 +685,9 @@ class profileTransformatorDlg(ArtisanDialog):
                     fit:npt.NDArray[numpy.float64]|None = fits[i+1]
                     profileTime = self.profileTimes[i]
                     if fit is not None and profileTime is not None:
-                        res.append(numpy.poly1d(fit)(profileTime))
+                        res.append(float(numpy.poly1d(fit)(profileTime)))
                     else:
-                        res.append(0)
+                        res.append(0.)
         else:
             with warnings.catch_warnings():
                 warnings.filterwarnings('error')
@@ -696,9 +696,9 @@ class profileTransformatorDlg(ArtisanDialog):
                     for i in range(4):
                         profileTime = self.profileTimes[i]
                         if fit_fuc is not None and profileTime is not None:
-                            res.append(fit_fuc(profileTime))
+                            res.append(float(fit_fuc(profileTime)))
                         else:
-                            res.append(0)
+                            res.append(0.)
 #                except numpy.exceptions.RankWarning:
 #                    pass
                 except Exception: # pylint: disable=broad-except
@@ -901,12 +901,12 @@ class profileTransformatorDlg(ArtisanDialog):
                             # set a simple offset only as there is no previous nor next fit
                             fits[i] = numpy.array([1,targets_i - sources_i])
                         else:
-                            fits[i] = numpy.array([1,0])
+                            fits[i] = numpy.array([1,0], dtype=numpy.float64)
                     else:
                         sources_next = sources[next_idx]
                         targets_next = targets[next_idx]
                         if sources_i is None or targets_i is None or sources_next is None or targets_next is None:
-                            fits[i] = numpy.array([1,0])
+                            fits[i] = numpy.array([1,0], dtype=numpy.float64)
                         else:
                             fits[i] = numpy.polyfit([sources_i, sources_next], [targets_i, targets_next] ,1)
                     # if this is the first fit, we copy it to all previous positions
@@ -923,7 +923,7 @@ class profileTransformatorDlg(ArtisanDialog):
         offset = self.forgroundOffset()
         res_timex = []
         if offset == 0 or fits[0] is None:
-            new_offset = 0
+            new_offset = 0.
         else:
             new_offset = numpy.poly1d(fits[0])(offset)
         for i, _ in enumerate(timex):

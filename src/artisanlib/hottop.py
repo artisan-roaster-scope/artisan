@@ -25,17 +25,14 @@
 # AUTHOR
 # Marko Luther, 2023
 
-__lazy_modules__ = { 'asyncio' }
-
 import time
 import logging
-import asyncio
 
 from collections.abc import Callable
 from typing import override, Final
 
 from artisanlib.atypes import SerialSettings
-from artisanlib.async_comm import AsyncComm, PeekableStream
+from artisanlib.async_comm import AsyncComm, FrameExtractor, NEED_MORE, BAD
 
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -43,6 +40,7 @@ _log: Final[logging.Logger] = logging.getLogger(__name__)
 
 class Hottop(AsyncComm):
     HEADER:Final[bytes] = b'\xa5\x96' # 165, 150
+    FRAME_LEN:Final[int] = 36
 
     SEND_INTERVAL:Final[float] = 0.3 # in seconds (should be larger than >100ms and <1s; if machine does not receive anything within 1s it ejects the beans)
 
@@ -85,64 +83,45 @@ class Hottop(AsyncComm):
 
     # message encoder/decoder
 
-    def valid_message(self, message:bytearray) -> bool:
-        return (len(message) == 36 and
-            self.HEADER[0:2] == bytes(message[0:2]) and
-            (not self._verify_crc or message[35] == sum(c for c in message[:35]) & 0xFF))
+    def probe_frame(self, buf: bytearray) -> int:
+        """buf starts with the 2-byte header. Frames are a fixed 36 bytes."""
+        if len(buf) < self.FRAME_LEN:
+            return NEED_MORE
+        if buf[35] != sum(buf[:35]) & 0xFF:
+            if self._logging:
+                _log.debug('invalid message received: %s', bytes(buf[:self.FRAME_LEN]))
+            return BAD
+        return self.FRAME_LEN
 
-
-    # asyncio read implementation
-
-    # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
     @override
-    async def read_msg(self, stream: PeekableStream) -> None:
-        message = bytearray()
-        # Discard pre-header noise automatically while scanning for the first header byte
-        await stream.readuntil(self.HEADER[0:1], discard_before=True)
-        stream.commit()
-        try:
-            # check for the second header byte
-            if await stream.readexactly(1) != self.HEADER[1:2]:
-                stream.rewind()
-                return
-            message.extend(self.HEADER)
-            # read the remainder of the message
-            message_body = await stream.readexactly(34)
-            message.extend(message_body)
-            if self.valid_message(message):
-                if self._logging:
-                    _log.info('valid message received: %s', message)
-                #VERSION = int(message[4])               # => 1 (first released version) # (typically 0xB0 or 0x01 depending on direction/firmware)
-                #
-                self._heater = message[10]
-                self._fan = message[11]
-                self._main_fan = message[12] * 10   # machine returns 0-10
-                self._et = message[23] * 256 + message[24]
-                self._bt = message[25] * 256 + message[26]
-                self._solenoid = message[16]
-                self._drum_motor = message[17]
-                self._cooling_motor = message[18]
-                #CHAFF_TRAY = int(message[19])
-                if self._control_active:
-                    # safety cut
-                    if self.BTcutoff <= self._bt:
-                        self._set_heater = 0
-                        #self._set_fan = 100
-                        self._set_main_fan = 100
-                        self._set_solenoid = 1
-                        self._set_drum_motor = 1
-                        self._set_cooling_motor = 1
-                    if time.time() > self._last_write + self.SEND_INTERVAL:
-                        self.send_control()
-            elif self._logging:
-                _log.info('invalid message received: %s', message)
-            stream.rewind()
-        except asyncio.IncompleteReadError:
-            stream.rewind()
-#            raise
+    def make_extractor(self) -> FrameExtractor:
+        return FrameExtractor((self.HEADER,), self.probe_frame)
 
+    @override
+    def handle_frame(self, frame: bytes) -> None:
+        if self._logging:
+            _log.debug('valid message received: %s', frame)
+        # frame[4] = version (1), frame[19] = chaff tray (unused)
+        self._heater = frame[10]
+        self._fan = frame[11]
+        self._main_fan = frame[12] * 10            # machine returns 0-10
+        self._et = (frame[23] << 8) | frame[24]
+        self._bt = (frame[25] << 8) | frame[26]
+        self._solenoid = frame[16]
+        self._drum_motor = frame[17]
+        self._cooling_motor = frame[18]
 
-# variant that preserves overlapping frames
+        if not self._control_active:
+            return
+        cut = self.BTcutoff <= self._bt
+        if cut:                                    # safety cut
+            self._set_heater = 0
+            self._set_main_fan = 100
+            self._set_solenoid = 1
+            self._set_drum_motor = 1
+            self._set_cooling_motor = 1
+        if cut or time.time() > self._last_write + self.SEND_INTERVAL:
+            self.send_control()
 
 
     @override
