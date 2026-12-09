@@ -6954,7 +6954,7 @@ class tgraphcanvas(QObject):
                         elif i+4+offset < mlen and mathexpression[i+offset+2] == '{' and mathexpression.find('}',i+offset+3) > -1:
                             end_idx = mathexpression.index('}',i+offset+3)
                             body = mathexpression[i+3:end_idx]
-                            val = -1
+                            val = -1.0
                             try:
                                 absolute_index:int = int(eval(body[:eval_limit],{'__builtins__':None},mathdictionary)) # pylint: disable=eval-used
                                 if absolute_index > -1:
