@@ -12889,12 +12889,6 @@ class ApplicationWindow(QMainWindow):
                             self.qmc.zoom_follow_onET = False
 
                         self.ntb.update_message()
-                        # force redraw crosslines if active
-                        if self.qmc.crossmarker:
-                            try:
-                                self.ntb.mouse_move(mplLocationevent.lastevent) # type:ignore[attr-defined] # lastevent removed from MPL 3.10
-                            except Exception: # pylint: disable=broad-except
-                                pass
                 elif k == Qt.Key.Key_Z and no_modifier: # 90:   #Z (toggle xy coordinates between 0: cursor, 1: BT, 2: ET, 3: BTB, 4: ETB)
                     if not self.qmc.designerflag and not self.qmc.wheelflag and self.comparator is None:
                         self.qmc.nextFmtDataCurve()
@@ -15613,7 +15607,7 @@ class ApplicationWindow(QMainWindow):
     # if not silent and the validation of the signature failed the user is consulted allowing him to allow the loading anyhow or cancel the operation
     def validateProfileDict(self, profile_dict:dict[str,Any], quiet:bool=True, validate_signature:bool = False) -> ProfileData:
         ta:TypeAdapter[ProfileData] = self.getProfileDataTypeAdapter()
-        profile:ProfileData = ta.validate_python(profile_dict)
+        profile:ProfileData = ta.validate_python(profile_dict, strict = True) # strict: disable automatic pydantic type conversions like 1 => True
         if self.official_build and validate_signature and ('version' not in profile or QVersionNumber.fromString(profile['version'])[0] >= QVersionNumber(4,2,0)):
 #        # testing:
 #        if validate_signature and 'version' in profile and 'signature' in profile:

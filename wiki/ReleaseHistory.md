@@ -10,7 +10,8 @@ v5.0.1
 
 * CHANGES
   - Revise Slovak translation ([PR #2255](../../../pull/2255)) contributed by [Patrik Cevela](https://github.com/pcevela))
-  - refreshes Santoker machine setups to reflect features of newer models
+  - improved framer protocol implementation for Acaia, Hottop, Santoker, Orbiter, and Lebrew
+  - refreshes Santoker machine setups to reflect features of newer models incl. X3 pre-heat support
   - libusb updated to v1.0.30 on macOS and Linux and v1.0.30.1 on Windows
 
 * FIXES
@@ -23,6 +24,7 @@ v5.0.1
   - prevents opening more than two artisan instances on Windows
   - fixes auto open of Viewer on Windows when 'Open completed roasts in viewer' is enabled
   - prevents double click in Comparator from occasionally sending profile as background when the Alt key is not held down on Windows
+  - many minor fixes
 
 ----
 v5.0.0 (Nov 5, 2026)
