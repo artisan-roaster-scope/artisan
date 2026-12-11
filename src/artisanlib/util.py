@@ -251,8 +251,72 @@ def convertTemp(t:float, source_unit:str, target_unit:str) -> float:
         return fromCtoFstrict(t)
     return fromFtoCstrict(t)
 
+def closestRoRGuidePoint(t0:float, ror0:float, temp0:float, temp_fc:float, t_fc:float, ror_fc:float,
+                         time_tolerance:float, ror_tolerance:float) -> tuple[float,float] | None:
+    """Computes the closest achievable First Crack entry point of a linearly declining Rate of
+    Rise (Rao) trajectory towards a given target.
+
+    Given the current state (t0 seconds after CHARGE, RoR ror0 in units/min, bean temperature
+    temp0) and the targets (First Crack at t_fc with RoR ror_fc at an expected bean temperature
+    temp_fc), the achievable endpoints (t*, r*) satisfy
+
+        temp_fc - temp0 = (ror0 + r*)/2 * (t* - t0)/60
+
+    (the BT gain up to First Crack equals the trapezoid area below the linearly declining RoR)
+    restricted to a declining non-negative RoR 0 <= r* <= ror0. Among those, the point closest
+    to (t_fc, r_fc) under the weighted Euclidean metric
+
+        d^2 = ((t* - t_fc)/time_tolerance)^2 + ((r* - r_fc)/ror_tolerance)^2
+
+    is returned as (t*, r*). All temperatures are expected in the same unit, all times in
+    seconds. Returns None if no sensible solution exists (non-positive RoR or no temperature
+    headroom left).
+    """
+    dtemp = temp_fc - temp0
+    # the "not (x > 0.)" form also rejects NaN inputs
+    if not (ror0 > 0.) or not (dtemp > 0.) or not (time_tolerance > 0.) or not (ror_tolerance > 0.):
+        return None
+    # reject NaN targets (the "x != x" test is only True for NaN)
+    if t0 != t0 or t_fc != t_fc or ror_fc != ror_fc:
+        return None
+    # (ror0 + r*) * u = B with u = t* - t0 > 0, thus r*(u) = B/u - ror0
+    B = 120.*dtemp
+    # r* = ror0 (constant RoR, latest achievable FC) -> u_min; r* = 0 (steepest decline, earliest) -> u_max
+    u_min = B/(2.*ror0)
+    u_max = B/ror0
+    A = t_fc - t0
+    C = ror0 + ror_fc
+    wtt = time_tolerance*time_tolerance
+    wrt = ror_tolerance*ror_tolerance
+
+    def objective(u:float) -> float:
+        return (u - A)**2/wtt + (B/u - C)**2/wrt # ty:ignore[invalid-argument-type]
+
+    # coarse grid scan to bracket the minimum, followed by a golden-section refinement
+    n = 48
+    dx = (u_max - u_min)/n
+    i = min(range(n+1), key=lambda k: objective(u_min + k*dx))
+    a = u_min + max(0, i-1)*dx
+    b = u_min + min(n, i+1)*dx
+    gr = (math.sqrt(5.) - 1.)/2.
+    c = b - gr*(b-a)
+    d = a + gr*(b-a)
+    oc = objective(c)
+    od = objective(d)
+    while b - a > 1e-3:
+        if oc < od:
+            b, d, od = d, c, oc
+            c = b - gr*(b-a)
+            oc = objective(c)
+        else:
+            a, c, oc = c, d, od
+            d = a + gr*(b-a)
+            od = objective(d)
+    u = (a + b)/2.
+    return (t0 + u, B/u - ror0)
+
 # See https://discuss.python.org/t/pathname2url-changes-in-python-3-14-breaking-pip-tests/97091
-# for changes to urllib in Pyton3.14
+# for changes in urllib in Pyton3.14
 def path2url(path:str) -> str:
     import urllib.parse as urllib_urlparse  # @Reimport
     import urllib.request as urllib_request  # @Reimport

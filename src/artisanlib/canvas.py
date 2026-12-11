@@ -61,10 +61,10 @@ if TYPE_CHECKING:
     from PyQt6.QtGui import QResizeEvent # pylint: disable=unused-import
 
 from artisanlib.util import (uchr, fill_gaps, deltaLabelPrefix, deltaLabelUTF8, deltaLabelMathPrefix, stringfromseconds,
-        fromFtoC, fromFtoCstrict, fromCtoF, fromCtoFstrict, RoRfromFtoC, RoRfromFtoCstrict, RoRfromCtoF, toInt, toString,
-        toFloat, application_name, getResourcePath, getDirectory, convertWeight, right_to_left, float2str,
+        fromFtoC, fromFtoCstrict, fromCtoF, fromCtoFstrict, RoRfromFtoC, RoRfromFtoCstrict, RoRfromCtoF, RoRfromCtoFstrict,
+        toInt, toString, toFloat, application_name, getResourcePath, getDirectory, convertWeight, right_to_left, float2str,
         abbrevString, scaleFloat2String, is_proper_temp, weight_units, render_weight, volume_units, float2float, timearray2index,
-        events_internal_to_external_value, events_external_to_internal_value)
+        events_internal_to_external_value, events_external_to_internal_value, closestRoRGuidePoint)
 from artisanlib import pid
 from artisanlib.time import ArtisanTime
 #from artisanlib.filters import LiveMedian
@@ -257,6 +257,8 @@ class tgraphcanvas(QObject):
         'phases_fahrenheit_defaults', 'phases_celsius_defaults', 'phases', 'phasesbuttonflag', 'phasesfromBackgroundflag', 'watermarksflag', 'step100temp', 'phasesLCDflag',
         'phasesLCDmode', 'phasesLCDmode_l', 'phasesLCDmode_all', 'statisticsflags', 'statisticsmode', 'AUCbegin', 'AUCbase', 'AUCbaseFlag', 'AUCtarget', 'AUCbackground',
         'AUCtargetFlag', 'AUCguideFlag', 'AUClcdFlag', 'AUCLCDmode', 'AUCvalue', 'AUCsinceFCs', 'AUCguideTime', 'AUCshowFlag', 'statisticstimes', 'device', 'device_logging',
+        'RoRguideFlag', 'RoRguideTimeFC', 'RoRguideRoRatFC', 'RoRguideTempFC', 'RoRguideMinTemp', 'RoRguideMinTime', 'RoRguideTimeTolerance', 'RoRguideRoRTolerance',
+        'RoRguideActive', 'RoRguideTx', 'RoRguideRoR',
         'device_log_file_name', 'device_log_file', 'phidget_dataRatesStrings', 'phidget_dataRatesValues', 'phidget1048_types', 'phidget1048_async', 'phidget1048_changeTriggers',
         'phidget1048_changeTriggersValues', 'phidget1048_changeTriggersStrings', 'phidget1048_dataRate', 'phidget1045_async', 'phidget1045_changeTrigger', 'phidget1045_changeTriggersValues',
         'phidget1045_changeTriggersStrings', 'phidget1045_emissivity', 'phidget1045_dataRate', 'phidget1200_async', 'phidget1200_formula', 'phidget1200_formulaValues', 'phidget1200_wire',
@@ -328,7 +330,7 @@ class tgraphcanvas(QObject):
         'statisticsheight', 'statisticsupper', 'statisticslower', 'autosaveflag', 'autosaveprefix', 'autosavepath', 'autosavealsopath',
         'autosaveaddtorecentfilesflag', 'autosaveimage', 'autosaveimageformat', 'autoasaveimageformat_types', 'ystep_down', 'ystep_up', 'backgroundETcurve', 'backgroundBTcurve',
         'l_temp1', 'l_temp2', 'l_delta1', 'l_delta2', 'l_back1', 'l_back2', 'l_back3', 'l_back4', 'l_delta1B', 'l_delta2B', 'l_BTprojection', 'l_DeltaETprojection', 'l_DeltaBTprojection',
-        'l_ETprojection', 'l_AUCguide', 'l_horizontalcrossline', 'l_verticalcrossline', 'l_timeline', 'legend', 'l_eventtype1dots', 'l_eventtype2dots',
+        'l_ETprojection', 'l_AUCguide', 'l_horizontalcrossline', 'l_verticalcrossline', 'l_timeline', 'l_rorguide', 'l_rorguidemarker', 'legend', 'l_eventtype1dots', 'l_eventtype2dots',
         'l_eventtype3dots', 'l_eventtype4dots', 'l_eteventannos', 'l_bteventannos', 'l_eventtype1annos', 'l_eventtype2annos', 'l_eventtype3annos',
         'l_eventflagannos', 'l_eventflagbackannos', 'l_eventtype1special_annos', 'l_eventtype2special_annos', 'l_eventtype3special_annos', 'l_eventtype4special_annos',
         'l_eventtype1special_backannos', 'l_eventtype2special_backannos', 'l_eventtype3special_backannos', 'l_eventtype4special_backannos',
@@ -404,6 +406,7 @@ class tgraphcanvas(QObject):
                         'bgeventmarker':'#7f7f7f','bgeventtext':'#000000',
                         'mettext':'#ffffff','metbox':'#cc0f50',
                         'aucguide':'#0c6aa6','messages':'#000000','aucarea':'#767676',
+                        'rorguide':'#ff8c00',
                         'analysismask':'#bababa','statsanalysisbkgnd':'#ffffff'}
         self.palette1 = self.palette.copy()
         self.EvalueColor_default:Final[list[str]] = ['#43a7cf','#49b160','#800080','#ad0427']
@@ -1456,6 +1459,12 @@ class tgraphcanvas(QObject):
         self.DeltaETprojection_tx:list[float] = []
         self.DeltaETprojection_temp:list[float] = []
 
+        # data for the RoR guide ("training wheels") line: current (time,RoR) point to the
+        # closest achievable FC entry point (RoRguideActive reflects a non-empty guide)
+        self.RoRguideActive:bool = False
+        self.RoRguideTx:list[float] = []
+        self.RoRguideRoR:list[float] = []
+
         #indexes for CHARGE[0],DRYe[1],FCs[2],FCe[3],SCs[4],SCe[5],DROP[6] and COOLe[7]
         #Example: Use as self.timex[self.timeindex[1]] to get the time of DryEnd
         #Example: Use self.temp2[self.timeindex[4]] to get the BT temperature of SCs
@@ -1978,6 +1987,19 @@ class tgraphcanvas(QObject):
         self.RoRlimitm:int = -95
         # system fixed RoR limits (only applied if flag is True; usually higher than the user configurable once and always applied)
         self.maxRoRlimit: Final[int] = 170
+        # RoR guide ("training wheels") settings
+        # target: time to First Crack (in seconds after CHARGE) and RoR at First Crack
+        # (in mode units/min); conditions: expected FC BT and activation minimum BT (in
+        # mode units) as well as activation minimum time (in seconds after CHARGE);
+        # metric: tolerances of the weighted Euclidean distance in (time,RoR) space
+        self.RoRguideFlag:bool = False
+        self.RoRguideTimeFC:int = 9*60
+        self.RoRguideRoRatFC:float = 7.2 if self.mode == 'F' else 4.
+        self.RoRguideTempFC:int = 385 if self.mode == 'F' else 196
+        self.RoRguideMinTemp:int = 340 if self.mode == 'F' else 170
+        self.RoRguideMinTime:int = 90
+        self.RoRguideTimeTolerance:float = 30.
+        self.RoRguideRoRTolerance:float = 1.8 if self.mode == 'F' else 1.
         # axis limits
         self.endofx:float = self.endofx_default     # endofx is the display time in seconds of the right x-axis limit (excluding any shift of CHARGE time)
         self.startofx:float = self.startofx_default # startofx is the time in seconds of the left x-axis limit in data time (display time in seconds of the left x-axis limit plus the CHARGE time in seconds); NOTE: as startofx depends CHARGE it has to be adjusted whenever CHARGE is adjusted
@@ -2069,6 +2091,8 @@ class tgraphcanvas(QObject):
         self.l_DeltaETprojection:Line2D|None = None
 
         self.l_AUCguide:Line2D|None = None
+        self.l_rorguide:Line2D|None = None
+        self.l_rorguidemarker:Line2D|None = None
 
         self.l_horizontalcrossline:Line2D|None = None
         self.l_verticalcrossline:Line2D|None = None
@@ -4464,6 +4488,9 @@ class tgraphcanvas(QObject):
                     self.ax.draw_artist(self.l_DeltaBTprojection)
             if self.l_AUCguide is not None and self.AUCguideFlag and self.AUCguideTime > 0 and self.AUCguideTime < self.endofx:
                 self.ax.draw_artist(self.l_AUCguide)
+            if self.RoRguideFlag and self.RoRguideActive and not bool(self.aw.comparator) and self.l_rorguide is not None and self.l_rorguidemarker is not None:
+                self.ax.draw_artist(self.l_rorguide)
+                self.ax.draw_artist(self.l_rorguidemarker)
 
     # input filter
     # if temp (the actual reading) is outside of the interval [tmin,tmax] or
@@ -5049,6 +5076,8 @@ class tgraphcanvas(QObject):
                                 self.xaxistosm()
                         if self.ETprojectFlag or self.BTprojectFlag:
                             self.updateProjection()
+                        if self.RoRguideFlag:
+                            self.updateRoRguide()
 
                         # autodetect CHARGE event
                         # only if BT > 77C/170F
@@ -6735,6 +6764,60 @@ class tgraphcanvas(QObject):
             if self.l_DeltaETprojection is not None:
                 self.l_DeltaETprojection.set_data([],[])
 
+    # RoR guide ("training wheels"): computes the First Crack entry point closest to the
+    # target under a linearly declining (Rao) RoR trajectory and updates the guide line
+    # and marker data
+    def updateRoRguide(self) -> None:
+        try:
+            active = False
+            # the guide is only drawn after CHARGE once the activation conditions are met,
+            # and before FC START and DROP got marked
+            if self.RoRguideFlag and self.ax is not None and self.timeindex[0] > -1 and self.timeindex[2] == 0 and self.timeindex[6] == 0 and len(self.timex) > 0:
+                charge = self.timex[self.timeindex[0]] # in data time (corresponds to display time 00:00)
+                now = self.timex[-1]                   # in data time (incl. time to charge)
+                t0 = now - charge
+                if t0 >= self.RoRguideMinTime and len(self.ctemp2) > 0 and self.ctemp2[-1] is not None and self.ctemp2[-1] != -1 and not math.isnan(self.ctemp2[-1]) and \
+                        self.ctemp2[-1] >= self.RoRguideMinTemp and \
+                        len(self.unfiltereddelta2_pure) > 0 and self.unfiltereddelta2_pure[-1] is not None:
+                    ror0 = self.unfiltereddelta2_pure[-1]
+                    target = closestRoRGuidePoint(t0, ror0, self.ctemp2[-1], float(self.RoRguideTempFC), float(self.RoRguideTimeFC),
+                        self.RoRguideRoRatFC, self.RoRguideTimeTolerance, self.RoRguideRoRTolerance)
+                    if target is not None:
+                        t_star, ror_star = target
+                        active = True
+                        self.RoRguideTx = [now, charge + t_star]
+                        self.RoRguideRoR = [ror0, ror_star]
+                        # readjust xlimit of plot if needed to keep the guide visible
+                        if not self.fixmaxtime and not self.locktimex and t_star > (self.endofx - 45*self.delay/1000):
+                            self.endofx = t_star + 3*60*self.delay/1000
+                            self.xaxistosm()
+            self.RoRguideActive = active
+            if not active:
+                self.RoRguideTx = []
+                self.RoRguideRoR = []
+            if self.l_rorguide is not None:
+                self.l_rorguide.set_visible(active)
+                self.l_rorguide.set_data(self.RoRguideTx, self.RoRguideRoR)
+            if self.l_rorguidemarker is not None:
+                self.l_rorguidemarker.set_visible(active)
+                if active:
+                    self.l_rorguidemarker.set_data([self.RoRguideTx[-1]], [self.RoRguideRoR[-1]])
+                else:
+                    self.l_rorguidemarker.set_data([], [])
+        except Exception as ex: # pylint: disable=broad-except
+            _log.exception(ex)
+            _, _, exc_tb = sys.exc_info()
+            self.adderror((QApplication.translate('Error Message','Exception:') + ' updateRoRguide() {0}').format(str(ex)),getattr(exc_tb, 'tb_lineno', '?'))
+            self.RoRguideActive = False
+            self.RoRguideTx = []
+            self.RoRguideRoR = []
+            if self.l_rorguide is not None:
+                self.l_rorguide.set_visible(False)
+                self.l_rorguide.set_data([],[])
+            if self.l_rorguidemarker is not None:
+                self.l_rorguidemarker.set_visible(False)
+                self.l_rorguidemarker.set_data([],[])
+
     # takes array with readings, the current index, the sign of the shift as character and the shift value
     # returns val, evalsign
     @staticmethod
@@ -7759,6 +7842,9 @@ class tgraphcanvas(QObject):
             # initialize projections data:
             self.BTprojection_tx, self.BTprojection_temp, self.ETprojection_tx, self.ETprojection_temp = [],[],[],[]
             self.DeltaBTprojection_tx, self.DeltaBTprojection_temp, self.DeltaETprojection_tx, self.DeltaETprojection_temp = [],[],[],[]
+            # RoR guide ("training wheels") data
+            self.RoRguideActive = False
+            self.RoRguideTx, self.RoRguideRoR = [],[]
             # timeindex
             self.timeindex = [-1,0,0,0,0,0,0,0]
             # we set startofx to x-axis min limit as timeindex[0] is no cleared, to keep the axis limits constant (note that startx depends on timeindex[0]!)
@@ -8105,6 +8191,10 @@ class tgraphcanvas(QObject):
             self.l_background_annotations = [] # initiate the background event annotations
 
             self.l_timeline = None # clear timeline Artist to get the linecount correct after changning a machine setup
+            self.l_rorguide = None # clear RoR guide Artists to get the linecount correct after changning a machine setup
+            self.l_rorguidemarker = None
+            self.RoRguideActive = False
+            self.RoRguideTx, self.RoRguideRoR = [],[]
 
             if not self.flagon:
                 self.aw.hideDefaultButtons()
@@ -11367,6 +11457,18 @@ class tgraphcanvas(QObject):
                     self.l_AUCguide = self.ax.axvline(self.AUCguideTime,visible=(self.AUCguideTime > 0 and self.AUCguideTime < self.endofx),color = self.palette['aucguide'],
                                                 label=self.aw.arabicReshape(QApplication.translate('Label', 'AUCguide')),
                                                 linestyle = '-', linewidth= 1, alpha = .5,sketch_params=None,path_effects=[])
+                if self.RoRguideFlag and self.delta_ax is not None:
+                    trans = self.delta_ax.transData
+                    self.l_rorguide, = self.ax.plot(self.RoRguideTx, self.RoRguideRoR,color = self.palette['rorguide'],
+                                                label=self.aw.arabicReshape(QApplication.translate('Label', 'RoRguide')),
+                                                transform=trans,
+                                                linestyle = '--', linewidth= 1, alpha = .6,sketch_params=None,path_effects=[],
+                                                visible=self.RoRguideActive)
+                    self.l_rorguidemarker, = self.ax.plot([self.RoRguideTx[-1]] if self.RoRguideActive else [], [self.RoRguideRoR[-1]] if self.RoRguideActive else [],
+                                                color = self.palette['rorguide'],
+                                                transform=trans,
+                                                marker='o', markersize=6, linestyle = 'None', alpha = .6,sketch_params=None,path_effects=[],
+                                                visible=self.RoRguideActive)
 
                 ############  ready to plot ############
                 self.updateBackground() # update bitlblit backgrounds
@@ -12398,6 +12500,10 @@ class tgraphcanvas(QObject):
             self.dropDuplicatesLimit = float2float(fromCtoFstrict(100 + self.dropDuplicatesLimit) - fromCtoFstrict(100),2)
             self.RoRlimitm = int(round(fromCtoFstrict(self.RoRlimitm)))
             self.RoRlimit = int(round(fromCtoFstrict(self.RoRlimit)))
+            self.RoRguideRoRatFC = float2float(RoRfromCtoFstrict(self.RoRguideRoRatFC),2)
+            self.RoRguideRoRTolerance = float2float(RoRfromCtoFstrict(self.RoRguideRoRTolerance),2)
+            self.RoRguideTempFC = int(round(fromCtoFstrict(self.RoRguideTempFC)))
+            self.RoRguideMinTemp = int(round(fromCtoFstrict(self.RoRguideMinTemp)))
             self.alarmtemperature = [(fromCtoFstrict(t) if t != 500 else t) for t in self.alarmtemperature]
         if self.ax is not None:
             self.ax.set_ylabel('F',size=16,color = self.palette['ylabel']) #Write "F" on Y axis
@@ -12432,6 +12538,10 @@ class tgraphcanvas(QObject):
             self.dropDuplicatesLimit = float2float(fromFtoCstrict(212 + self.dropDuplicatesLimit) - fromFtoCstrict(212),2)
             self.RoRlimitm = int(round(fromFtoCstrict(self.RoRlimitm)))
             self.RoRlimit = int(round(fromFtoCstrict(self.RoRlimit)))
+            self.RoRguideRoRatFC = float2float(RoRfromFtoCstrict(self.RoRguideRoRatFC),2)
+            self.RoRguideRoRTolerance = float2float(RoRfromFtoCstrict(self.RoRguideRoRTolerance),2)
+            self.RoRguideTempFC = int(round(fromFtoCstrict(self.RoRguideTempFC)))
+            self.RoRguideMinTemp = int(round(fromFtoCstrict(self.RoRguideMinTemp)))
             self.alarmtemperature = [(fromFtoCstrict(t) if t != 500 else t) for t in self.alarmtemperature]
         if self.ax is not None:
             self.ax.set_ylabel('C',size=16,color = self.palette['ylabel']) #Write "C" on Y axis

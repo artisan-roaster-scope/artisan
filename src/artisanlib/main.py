@@ -18858,6 +18858,19 @@ class ApplicationWindow(QMainWindow): # pyrefly:ignore[invalid-inheritance] # py
             settings.endGroup()
 #--- END GROUP RoRlimits
 
+#--- BEGIN GROUP RoRguide
+            settings.beginGroup('RoRguide')
+            self.qmc.RoRguideFlag = toBool(settings.value('RoRguideFlag',self.qmc.RoRguideFlag))
+            self.qmc.RoRguideTimeFC = toInt(settings.value('RoRguideTimeFC',self.qmc.RoRguideTimeFC))
+            self.qmc.RoRguideRoRatFC = toFloat(settings.value('RoRguideRoRatFC',self.qmc.RoRguideRoRatFC))
+            self.qmc.RoRguideTempFC = toInt(settings.value('RoRguideTempFC',self.qmc.RoRguideTempFC))
+            self.qmc.RoRguideMinTemp = toInt(settings.value('RoRguideMinTemp',self.qmc.RoRguideMinTemp))
+            self.qmc.RoRguideMinTime = toInt(settings.value('RoRguideMinTime',self.qmc.RoRguideMinTime))
+            self.qmc.RoRguideTimeTolerance = toFloat(settings.value('RoRguideTimeTolerance',self.qmc.RoRguideTimeTolerance))
+            self.qmc.RoRguideRoRTolerance = toFloat(settings.value('RoRguideRoRTolerance',self.qmc.RoRguideRoRTolerance))
+            settings.endGroup()
+#--- END GROUP RoRguide
+
 #--- BEGIN GROUP grid
             settings.beginGroup('grid')
             self.qmc.xgrid = toInt(settings.value('xgrid',self.qmc.xgrid))
@@ -20788,6 +20801,19 @@ class ApplicationWindow(QMainWindow): # pyrefly:ignore[invalid-inheritance] # py
             self.settingsSetValue(settings, default_settings, 'RoRlimitm',self.qmc.RoRlimitm, read_defaults)
             settings.endGroup()
 #--- END GROUP RoRlimits
+
+#--- BEGIN GROUP RoRguide
+            settings.beginGroup('RoRguide')
+            self.settingsSetValue(settings, default_settings, 'RoRguideFlag',self.qmc.RoRguideFlag, read_defaults)
+            self.settingsSetValue(settings, default_settings, 'RoRguideTimeFC',self.qmc.RoRguideTimeFC, read_defaults)
+            self.settingsSetValue(settings, default_settings, 'RoRguideRoRatFC',self.qmc.RoRguideRoRatFC, read_defaults)
+            self.settingsSetValue(settings, default_settings, 'RoRguideTempFC',self.qmc.RoRguideTempFC, read_defaults)
+            self.settingsSetValue(settings, default_settings, 'RoRguideMinTemp',self.qmc.RoRguideMinTemp, read_defaults)
+            self.settingsSetValue(settings, default_settings, 'RoRguideMinTime',self.qmc.RoRguideMinTime, read_defaults)
+            self.settingsSetValue(settings, default_settings, 'RoRguideTimeTolerance',self.qmc.RoRguideTimeTolerance, read_defaults)
+            self.settingsSetValue(settings, default_settings, 'RoRguideRoRTolerance',self.qmc.RoRguideRoRTolerance, read_defaults)
+            settings.endGroup()
+#--- END GROUP RoRguide
 
 #--- BEGIN GROUP grid
             settings.beginGroup('grid')
