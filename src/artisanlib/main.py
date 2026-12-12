@@ -22,7 +22,7 @@
 # MAINTAINER
 # Marko Luther, 2026
 
-__lazy_modules__ = { 're', 'pydantic', 'getpass', 'json', 'threading', 'arabic_reshaper', 'bidi',
+__lazy_modules__ = { 're', 'pydantic', 'getpass', 'json', 'threading',
     'plus.notifications', 'plus.sync', 'plus.blend', 'plus.stock',
     'cryptography.hazmat.primitives.asymmetric', 'cryptography.hazmat.primitives', 'cryptography.exceptions' }
 
@@ -44,10 +44,8 @@ import re
 import functools
 import dateutil.parser
 import copy as copyd
-import arabic_reshaper # type:ignore[import-untyped]
 import io
 from io import StringIO
-from bidi import get_display # type:ignore[import-untyped] # newer rust based implementation of the original Python implementation
 from enum import IntEnum
 from pathlib import Path
 from cryptography.hazmat.primitives.asymmetric import ed25519
@@ -7753,18 +7751,12 @@ class ApplicationWindow(QMainWindow):
             fontManager.addfont(fontpath)
             self.mpl_fontproperties = FontProperties(fname=fontpath)
 
-    # trims arabic strings to be rendered correctly with unicode fonts if arabic locale is active
-    # if s is a string with one {0} placeholder and a is an argument, the argument is reversed, and then the whole string result is reversed
-    # if it contains any arabic characters
-    def arabicReshape(self, s:str, a:str|None = None) -> str:
-        if self.locale_str in {'ar', 'fa'}:
-            if a:
-                return str(get_display(arabic_reshaper.reshape(s.format(a)))) # pyright:ignore[reportUnknownArgumentType]
-            return str(get_display(arabic_reshaper.reshape(s))) # pyright:ignore[reportUnknownArgumentType]
-        if self.locale_str == 'he':
-            if a:
-                return str(get_display(s.format(a)))
-            return str(get_display(s))
+    # fills the optional {0} placeholder in s with a
+    # right-to-left text is returned in logical order, as matplotlib (since 3.11) and Qt
+    # shape and order Arabic, Persian and Hebrew text themselves; reshaping or reordering
+    # it here as well would draw it backwards
+    @staticmethod
+    def arabicReshape(s:str, a:str|None = None) -> str:
         if a:
             return s.format(a)
         return s
