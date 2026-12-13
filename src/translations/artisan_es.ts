@@ -1608,7 +1608,7 @@ END</source>
     <message>
         <location filename="../artisanlib/phases.py" line="124" />
         <source>Auto FCs</source>
-        <translation>PC Automático</translation>
+        <translation>Auto FCi</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="384" />
@@ -2615,7 +2615,7 @@ END</source>
     <message>
         <location filename="../artisanlib/canvas.py" line="19126" />
         <source>Add to cupping notes</source>
-        <translation>Añadir a las notas de la cata de ventosas</translation>
+        <translation>Añadir a las notas de catación</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="19130" />
@@ -4826,7 +4826,7 @@ END</source>
     <message>
         <location filename="../artisanlib/background.py" line="61" />
         <source>Background Roast Template</source>
-        <translation>Plantilla de fondo para asado</translation>
+        <translation>Plantilla de tueste de fondo</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="93" />
@@ -5328,7 +5328,7 @@ END</source>
     <message>
         <location filename="../artisanlib/main.py" line="19944" />
         <source>Task Roasted</source>
-        <translation>Tarea asada</translation>
+        <translation>Tarea tostado</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="112" />
@@ -5379,7 +5379,7 @@ END</source>
     <message>
         <location filename="../artisanlib/devices.py" line="2095" />
         <source>Container Roasted</source>
-        <translation>Contenedor asado</translation>
+        <translation>Contenedor tostado</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2098" />
@@ -12330,7 +12330,7 @@ Los atajos de teclado deben estar deshabilitados (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1534" />
         <location filename="../artisanlib/comparator.py" line="1040" />
         <source>FCs</source>
-        <translation>FC</translation>
+        <translation>FCi</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="955" />
@@ -12348,7 +12348,7 @@ Los atajos de teclado deben estar deshabilitados (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1538" />
         <location filename="../artisanlib/comparator.py" line="1042" />
         <source>SCs</source>
-        <translation>SC</translation>
+        <translation>SCi</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="957" />
@@ -13449,7 +13449,7 @@ Los atajos de teclado deben estar deshabilitados (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="893" />
         <location filename="../artisanlib/roast_properties.py" line="308" />
         <source>Roasted</source>
-        <translation>Asado</translation>
+        <translation>Tostado</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="852" />
@@ -13561,7 +13561,7 @@ Los atajos de teclado deben estar deshabilitados (ENTER)</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="2053" />
         <source>Choose beans</source>
-        <translation>Elige frijoles</translation>
+        <translation>Elige los granos</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2662" />
@@ -13780,7 +13780,7 @@ LCDs Todos</translation>
     <message>
         <location filename="../artisanlib/dashboard.py" line="317" />
         <source>Beans description</source>
-        <translation>Descripción de los frijoles</translation>
+        <translation>Descripción de los granos</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="353" />
@@ -13872,7 +13872,7 @@ LCDs Todos</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="140" />
         <source>Yield (%)</source>
-        <translation>Producir (%)</translation>
+        <translation>Producción (%)</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="141" />
@@ -14108,7 +14108,7 @@ LCDs Todos</translation>
     <message>
         <location filename="../artisanlib/statistics.py" line="243" />
         <source>Cupping Correction</source>
-        <translation>Corrección de ventosas</translation>
+        <translation>Corrección de catación</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="244" />
@@ -14561,12 +14561,12 @@ Menos nodos: curva más simple, pero puede perder detalle</translation>
     <message>
         <location filename="../artisanlib/main.py" line="23922" />
         <source>greens</source>
-        <translation>verduras</translation>
+        <translation>verdes</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23926" />
         <source>roasted</source>
-        <translation>asado</translation>
+        <translation>tostado</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26834" />
@@ -14870,7 +14870,7 @@ Menos nodos: curva más simple, pero puede perder detalle</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1756" />
         <source>Roasted only</source>
-        <translation>Solo asado</translation>
+        <translation>Solo tostado</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2031" />
@@ -14937,7 +14937,7 @@ Menos nodos: curva más simple, pero puede perder detalle</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2113" />
         <source>Roast Event</source>
-        <translation>Evento de asado</translation>
+        <translation>Evento de tueste</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2114" />
@@ -14962,7 +14962,7 @@ Menos nodos: curva más simple, pero puede perder detalle</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2118" />
         <source>Meter Roast</source>
-        <translation>Medidor asado</translation>
+        <translation>Medidor tueste</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2119" />
@@ -14977,7 +14977,7 @@ Menos nodos: curva más simple, pero puede perder detalle</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2121" />
         <source>PID Duty % Roast</source>
-        <translation>Porcentaje de trabajo PID de asado</translation>
+        <translation>% de trabajo PID tueste</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2122" />
@@ -19395,7 +19395,7 @@ Continue?</source>
         <location filename="../artisanlib/canvas.py" line="11888" />
         <location filename="../artisanlib/canvas.py" line="8443" />
         <source>DROP {0}</source>
-        <translation>DESCAGAR {0}</translation>
+        <translation>DESCARGAR {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15271" />
