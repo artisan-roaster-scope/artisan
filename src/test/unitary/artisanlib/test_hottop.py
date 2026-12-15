@@ -30,13 +30,13 @@ modules that handle complex serial communication and hardware interfaces.
 """
 
 from collections.abc import Generator
-from unittest.mock import AsyncMock, MagicMock, patch
+from unittest.mock import patch
 
 import pytest
 
 
 @pytest.fixture(scope='session', autouse=True)
-def session_level_isolation() -> Generator[None, None, None]:
+def session_level_isolation() -> Generator[None]:
     """Session-level isolation fixture to prevent cross-file module contamination.
 
     This fixture ensures that all external dependencies are properly mocked
@@ -51,7 +51,7 @@ def session_level_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_test_state() -> Generator[None, None, None]:
+def reset_test_state() -> Generator[None]:
     """Reset test state before each test to ensure test independence."""
     yield
     # No specific state to reset
@@ -142,108 +142,6 @@ class TestHottopInitialization:
 
         # Assert
         assert hottop._logging is True
-
-    def test_hottop_initialization_with_crc_verification_disabled(self) -> None:
-        """Test Hottop initialization with CRC verification disabled."""
-        # Arrange & Act
-        from artisanlib.hottop import Hottop
-
-        hottop = Hottop()
-        hottop.setVerifyCRC(False)
-
-        # Assert
-        assert hottop._verify_crc is False
-
-
-class TestHottopMessageValidation:
-    """Test Hottop message validation functionality."""
-
-    def test_valid_message_with_correct_format(self) -> None:
-        """Test valid_message with correctly formatted message."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        hottop = Hottop()
-        hottop.setVerifyCRC(False)  # Disable CRC for this test
-
-        # Create a valid 36-byte message with correct header
-        message = bytearray([0xA5, 0x96] + [0x00] * 34)
-
-        # Act
-        result = hottop.valid_message(message)
-
-        # Assert
-        assert result is True
-
-    def test_valid_message_with_incorrect_length(self) -> None:
-        """Test valid_message with incorrect message length."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        hottop = Hottop()
-
-        # Create a message with incorrect length
-        message = bytearray([0xA5, 0x96] + [0x00] * 10)  # Only 12 bytes instead of 36
-
-        # Act
-        result = hottop.valid_message(message)
-
-        # Assert
-        assert result is False
-
-    def test_valid_message_with_incorrect_header(self) -> None:
-        """Test valid_message with incorrect header bytes."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        hottop = Hottop()
-        hottop.setVerifyCRC(False)
-
-        # Create a message with incorrect header
-        message = bytearray([0xFF, 0xFF] + [0x00] * 34)
-
-        # Act
-        result = hottop.valid_message(message)
-
-        # Assert
-        assert result is False
-
-    def test_valid_message_with_crc_verification(self) -> None:
-        """Test valid_message with CRC verification enabled."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        hottop = Hottop()
-        hottop.setVerifyCRC(True)
-
-        # Create a message with correct header and calculate CRC
-        message = bytearray([0xA5, 0x96] + [0x00] * 33)
-        # Calculate correct CRC (sum of first 35 bytes & 0xFF)
-        crc = sum(message[:35]) & 0xFF
-        message.append(crc)
-
-        # Act
-        result = hottop.valid_message(message)
-
-        # Assert
-        assert result is True
-
-    def test_valid_message_with_incorrect_crc(self) -> None:
-        """Test valid_message with incorrect CRC when verification is enabled."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        hottop = Hottop()
-        hottop.setVerifyCRC(True)
-
-        # Create a message with correct header but incorrect CRC
-        message = bytearray([0xA5, 0x96] + [0x00] * 33 + [0xFF])  # Wrong CRC
-
-        # Act
-        result = hottop.valid_message(message)
-
-        # Assert
-        assert result is False
 
 
 class TestHottopStaticMethods:
@@ -697,143 +595,6 @@ class TestHottopSetHottopMethod:
         assert hottop._set_heater == 60
         assert hottop._set_fan == 40  # Unchanged
         assert hottop._set_main_fan == 50  # Unchanged
-
-
-class TestHottopAsyncMessageReading:
-    """Test Hottop async message reading functionality."""
-
-    @pytest.mark.asyncio
-    async def test_read_msg_with_valid_message(self) -> None:
-        """Test read_msg processes valid message correctly."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        with patch('logging.getLogger') as mock_logger:
-            # Configure mock logger
-            mock_logger_instance = MagicMock()
-            mock_logger_instance.info = MagicMock()
-            mock_logger_instance.debug = MagicMock()
-            mock_logger_instance.warning = MagicMock()
-            mock_logger_instance.error = MagicMock()
-            mock_logger.return_value = mock_logger_instance
-
-            hottop = Hottop()
-            hottop.setLogging(True)
-
-            # Create a mock stream reader
-            mock_stream = AsyncMock()
-
-            # Create a valid 36-byte message
-            valid_message = bytearray([0xA5, 0x96] + [0x00] * 34)
-            # Set some test values in the message
-            valid_message[10] = 45  # heater
-            valid_message[11] = 6  # fan (will be * 10 = 60)
-            valid_message[12] = 8  # main_fan (will be * 10 = 80)
-            valid_message[16] = 1  # solenoid
-            valid_message[17] = 0  # drum_motor
-            valid_message[18] = 1  # cooling_motor
-            valid_message[23] = 0  # ET high byte
-            valid_message[24] = 100  # ET low byte (100°C)
-            valid_message[25] = 0  # BT high byte
-            valid_message[26] = 150  # BT low byte (150°C)
-            # Calculate correct CRC
-            valid_message[35] = sum(valid_message[:35]) & 0xFF
-
-            # Configure mock stream to return the message parts
-            mock_stream.readuntil.return_value = b'\xa5'
-            mock_stream.readexactly.side_effect = [
-                b'\x96',  # Second header byte
-                bytes(valid_message[2:]),  # Rest of message
-            ]
-
-            # Act
-            await hottop.read_msg(mock_stream)
-
-            # Assert - Check that values were parsed correctly
-            assert hottop._heater == 45
-            assert hottop._fan == 6
-            assert hottop._main_fan == 80  # 8 * 10
-            assert hottop._solenoid == 1
-            assert hottop._drum_motor == 0
-            assert hottop._cooling_motor == 1
-            assert hottop._et == 100  # 0 * 256 + 100
-            assert hottop._bt == 150  # 0 * 256 + 150
-
-    @pytest.mark.asyncio
-    async def test_read_msg_with_invalid_header(self) -> None:
-        """Test read_msg handles invalid header correctly."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        with patch('logging.getLogger') as mock_logger:
-            # Configure mock logger
-            mock_logger_instance = MagicMock()
-            mock_logger_instance.info = MagicMock()
-            mock_logger_instance.debug = MagicMock()
-            mock_logger_instance.warning = MagicMock()
-            mock_logger_instance.error = MagicMock()
-            mock_logger.return_value = mock_logger_instance
-
-            hottop = Hottop()
-
-            # Create a mock stream reader
-            mock_stream = AsyncMock()
-
-            # Configure mock stream to return invalid second header byte
-            mock_stream.readuntil.return_value = b'\xa5'
-            mock_stream.readexactly.return_value = b'\xff'  # Wrong second header byte
-
-            # Act
-            await hottop.read_msg(mock_stream)
-
-            # Assert - Values should remain unchanged (default values)
-            assert hottop._heater == 0
-            assert hottop._fan == 0
-            assert hottop._main_fan == 0
-
-    @pytest.mark.asyncio
-    async def test_read_msg_safety_cutoff_activation(self) -> None:
-        """Test read_msg activates safety cutoff when temperature is too high."""
-        # Arrange
-        from artisanlib.hottop import Hottop
-
-        with patch('logging.getLogger') as mock_logger:
-            # Configure mock logger
-            mock_logger_instance = MagicMock()
-            mock_logger_instance.info = MagicMock()
-            mock_logger_instance.debug = MagicMock()
-            mock_logger_instance.warning = MagicMock()
-            mock_logger_instance.error = MagicMock()
-            mock_logger.return_value = mock_logger_instance
-
-            hottop = Hottop()
-            hottop._control_active = True
-
-            # Create a mock stream reader
-            mock_stream = AsyncMock()
-
-            # Create a valid message with high BT temperature
-            valid_message = bytearray([0xA5, 0x96] + [0x00] * 34)
-            valid_message[25] = 1  # BT high byte
-            valid_message[26] = 0  # BT low byte (256°C - above BTcutoff)
-            valid_message[35] = sum(valid_message[:35]) & 0xFF
-
-            # Configure mock stream
-            mock_stream.readuntil.return_value = b'\xa5'
-            mock_stream.readexactly.side_effect = [b'\x96', bytes(valid_message[2:])]
-
-            # Mock time.time to prevent send_control from being called
-            with patch('time.time', return_value=1000.0):
-                # Act
-                await hottop.read_msg(mock_stream)
-
-                # Assert - Safety cutoff should be activated
-                assert hottop._bt == 256  # Temperature was read
-                assert hottop._set_heater == 0  # Heater turned off
-                assert hottop._set_main_fan == 10  # Main fan at max
-                assert hottop._set_solenoid == 1  # Solenoid opened
-                assert hottop._set_drum_motor == 1  # Drum motor on
-                assert hottop._set_cooling_motor == 1  # Cooling motor on
 
 
 class TestHottopMainFunction:

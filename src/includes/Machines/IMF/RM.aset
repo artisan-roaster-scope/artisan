@@ -1,3 +1,20 @@
+# COPYRIGHT (C) 2010-2026 The artisan team represented by
+#   Marko Luther <marko.luther@gmx.net> (maintainer) and all contributors
+#
+# LICENSE
+# This program or module is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as
+# published by the Free Software Foundation, either version 3 of the
+# License, or (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
 [General]
 Delay=1000
 roastertype_setup=IMF RM
@@ -101,6 +118,26 @@ input10float=true
 input10mode=
 input10register=0
 input10deviceId=0
+input11BCDsAsInt=false
+input11FloatsAsInt=false
+input11Signed=false
+input11bcd=false
+input11code=3
+input11deviceId=0
+input11div=0
+input11float=false
+input11mode=C
+input11register=0
+input12BCDsAsInt=false
+input12FloatsAsInt=false
+input12Signed=false
+input12bcd=false
+input12code=3
+input12deviceId=0
+input12div=0
+input12float=false
+input12mode=C
+input12register=0
 input1BCDsAsInt=false
 input1Signed=false
 input1bcd=false

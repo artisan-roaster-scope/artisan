@@ -134,8 +134,6 @@ class MockPortalockerLock:
 modules_to_isolate = [
     'PyQt6.QtCore',
     'PyQt6.QtWidgets',
-    'PyQt5.QtCore',
-    'PyQt5.QtWidgets',
     'artisanlib.main',
     'artisanlib.util',
     'artisanlib.dialogs',
@@ -162,8 +160,6 @@ for module_name in modules_to_isolate:
 mock_modules = {
     'PyQt6.QtCore': Mock(),
     'PyQt6.QtWidgets': Mock(),
-    'PyQt5.QtCore': Mock(),
-    'PyQt5.QtWidgets': Mock(),
     'artisanlib.main': Mock(),
     'artisanlib.util': Mock(),
     'artisanlib.dialogs': Mock(),
@@ -224,12 +220,20 @@ sys.modules['plus.connection'].getData = Mock() # type: ignore[attr-defined]
 sys.modules['plus.controller'].is_connected = Mock(return_value=True) # type: ignore[attr-defined]
 
 # Import the sync module after setting up mocks
-from plus import sync
+#from plus import sync
+import importlib
+import plus  # real package, or whatever is in sys.modules
+
+# Force a fresh import of the real module against this file's mocks
+sys.modules.pop('plus.sync', None)
+if hasattr(plus, 'sync'):
+    delattr(plus, 'sync')
+sync = importlib.import_module('plus.sync')
 
 
 # Session-level isolation fixture
 @pytest.fixture(scope='session', autouse=True)
-def isolate_sync_module() -> Generator[None, None, None]:
+def isolate_sync_module() -> Generator[None]:
     """
     Session-level fixture to isolate the sync module and prevent cross-file contamination.
 
@@ -252,25 +256,20 @@ def isolate_sync_module() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_sync_state() -> Generator[None, None, None]:
+def reset_sync_state() -> Generator[None]:
     """Reset sync module state before each test to ensure test independence."""
-    # Reset sync module global variables
-    if hasattr(sync, 'cached_sync_record'):
-        sync.cached_sync_record = None
-    if hasattr(sync, 'cached_sync_record_hash'):
-        sync.cached_sync_record_hash = None
+    def _reset() -> None:
+        for name in ('cached_sync_record', 'cached_sync_record_hash'):
+            if hasattr(sync, name):
+                setattr(sync, name, None)
+
+    _reset()
     if hasattr(sync, 'sync_cache_semaphore'):
-        # Reset semaphore state
-        sync.sync_cache_semaphore = MockQSemaphore(1) # type: ignore[assignment]
+        setattr(sync, 'sync_cache_semaphore', MockQSemaphore(1))  # noqa: B010
 
     yield
 
-    # Additional cleanup after each test if needed
-    if hasattr(sync, 'cached_sync_record'):
-        sync.cached_sync_record = None
-    if hasattr(sync, 'cached_sync_record_hash'):
-        sync.cached_sync_record_hash = None
-
+    _reset()
 
 @pytest.fixture
 def sample_uuid() -> str:
@@ -290,7 +289,7 @@ class TestSyncCacheOperations:
     def test_get_sync_name_no_account(self) -> None:
         """Test getSyncName with no account number."""
         # Arrange
-        with patch('plus.sync.config') as mock_config:
+        with patch.object(sync, 'config') as mock_config:
             mock_config.account_nr = None
             mock_config.sync_cache = 'sync'
 
@@ -303,7 +302,7 @@ class TestSyncCacheOperations:
     def test_get_sync_name_with_account(self) -> None:
         """Test getSyncName with account number."""
         # Arrange
-        with patch('plus.sync.config') as mock_config:
+        with patch.object(sync, 'config') as mock_config:
             mock_config.account_nr = 5
             mock_config.sync_cache = 'sync'
 
@@ -316,7 +315,7 @@ class TestSyncCacheOperations:
     def test_get_sync_name_zero_account(self) -> None:
         """Test getSyncName with zero account number."""
         # Arrange
-        with patch('plus.sync.config') as mock_config:
+        with patch.object(sync, 'config') as mock_config:
             mock_config.account_nr = 0
             mock_config.sync_cache = 'sync'
 
@@ -329,9 +328,8 @@ class TestSyncCacheOperations:
     def test_get_sync_path_normal(self) -> None:
         """Test getSyncPath for normal cache path."""
         # Arrange
-        with patch('plus.sync.getSyncName') as mock_get_sync_name, patch(
-            'plus.sync.getDirectory'
-        ) as mock_get_directory:
+        with patch.object(sync, 'getSyncName') as mock_get_sync_name, \
+             patch.object(sync, 'getDirectory') as mock_get_directory:
             mock_get_sync_name.return_value = 'sync'
             mock_get_directory.return_value = '/tmp/cache'
 
@@ -345,9 +343,8 @@ class TestSyncCacheOperations:
     def test_get_sync_path_lock(self) -> None:
         """Test getSyncPath for lock file path."""
         # Arrange
-        with patch('plus.sync.getSyncName') as mock_get_sync_name, patch(
-            'plus.sync.getDirectory'
-        ) as mock_get_directory:
+        with patch.object(sync, 'getSyncName') as mock_get_sync_name, \
+             patch.object(sync, 'getDirectory') as mock_get_directory:
             mock_get_sync_name.return_value = 'sync'
             mock_get_directory.return_value = '/tmp/cache'
 
@@ -392,9 +389,9 @@ class TestAddSync:
     ) -> None:
         """Test addSync with successful operation."""
         # Arrange
-        with patch('plus.sync.addSyncShelve') as mock_add_sync_shelve, patch(
-            'plus.sync.sync_cache_semaphore', mock_semaphore
-        ), patch('builtins.__import__') as mock_import:
+        with patch.object(sync, 'addSyncShelve') as mock_add_sync_shelve, \
+                patch.object(sync, 'sync_cache_semaphore', mock_semaphore), \
+                patch('builtins.__import__') as mock_import:
             # Mock the portalocker import
             mock_portalocker = Mock()
             mock_lock_context = Mock()
@@ -419,9 +416,9 @@ class TestAddSync:
         # Arrange
         # Use stored original import to avoid recursion
 
-        with patch('plus.sync.addSyncShelve') as mock_add_sync_shelve, patch(
-            'plus.sync.sync_cache_semaphore', mock_semaphore
-        ), patch('builtins.__import__') as mock_import:
+        with patch.object(sync, 'addSyncShelve') as mock_add_sync_shelve, \
+                patch.object(sync, 'sync_cache_semaphore', mock_semaphore), \
+                patch('builtins.__import__') as mock_import:
             # Mock the portalocker import with proper exception handling
             mock_portalocker = Mock()
             mock_lock_context = Mock()

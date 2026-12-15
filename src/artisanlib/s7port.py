@@ -164,13 +164,13 @@ class s7port:
             if self.SVtype == 1:
                 self.writeFloat(self.PID_area-1,self.PID_db_nr,self.PID_SV_register,sv*multiplier)
             else:
-                self.writeInt(self.PID_area-1,self.PID_db_nr,self.PID_SV_register,int(round(sv*multiplier)))
+                self.writeInt(self.PID_area-1,self.PID_db_nr,self.PID_SV_register, round(sv*multiplier))
 
     def isConnected(self) -> bool:
         # the check on the CPU state is needed as get_connected() still returns True if the connect got terminated from the peer due to a bug in snap7
         # disconnects and clears the S7 plc objects if get_connected() but not str(self.plc.get_cpu_state()) == "S7CpuStatusRun" to force a clear restart
 #        return self.plc is not None and self.plc.get_connected() and str(self.plc.get_cpu_state()) == "S7CpuStatusRun"
-        if self.plc is not None and ((self.is_connected and not self.commError) or (self.plc.get_connected() and str(self.plc.get_cpu_state()) == 'S7CpuStatusRun')):
+        if self.plc is not None and ((self.is_connected and not self.commError) or (self.plc.get_connected() and self.plc.get_cpu_state() == 'S7CpuStatusRun')):
             return True
 #            if str(self.plc.get_cpu_state()) == "S7CpuStatusRun":
 #                return True
@@ -316,6 +316,8 @@ class s7port:
     def readActiveRegisters(self) -> None:
         if not self.optimizer:
             return
+        # a request that fails (after its retries) still fire the remaining requests
+        failed:list[str] = []
         try:
             _log.debug('readActiveRegisters()')
             #### lock shared resources #####
@@ -339,29 +341,33 @@ class s7port:
                                     res = self.plc.read_area(self.areas[area],db_nr,register,count)
                                 except Exception as e: # pylint: disable=broad-except
                                     _log.info('readActive(%d,%d,%d,%d) failed', area, db_nr, register, count)
-                                    _log.exception(e)
+                                    _log.error(e)
                                     res = None
                                 if res is None or len(res) != count:
                                     if retry > 0:
                                         retry = retry - 1
                                     else:
-                                        raise Exception(f'read_area({area},{db_nr},{register},{count})') # pylint: disable=broad-exception-raised
+#                                        raise Exception(f'read_area({area},{db_nr},{register},{count})') # pylint: disable=broad-exception-raised
+                                        failed.append(f'read_area({area},{db_nr},{register},{count})')
+                                        break
                                 else:
                                     break
-                            if self.commError: # we clear the previous error and send a message
-                                self.commError = False
-                                self.aw.qmc.adderror(QApplication.translate('Error Message','S7 Communication Resumed'))
-                            self.cacheReadings(area,db_nr,register,res)
-
-                            #note: logged chars should be unicode not binary
-                            if self.aw.seriallogflag:
-                                self.aw.addserial(f'S7 read_area({area},{db_nr},{register},{count})')
+                            if res is not None:
+                                self.cacheReadings(area,db_nr,register,res)
+                                #note: logged chars should be unicode not binary
+                                if self.aw.seriallogflag:
+                                    self.aw.addserial(f'S7 read_area({area},{db_nr},{register},{count})')
+            if failed:
+                raise Exception('no valid response from ' + ', '.join(failed)) # pylint: disable=broad-exception-raised
+            if self.commError:
+                # only a pass without failures counts as resumed communication
+                # we clear the previous error and send a message
+                self.commError = False
+                self.aw.qmc.adderror(QApplication.translate('Error Message','S7 Communication Resumed'))
         except Exception as e: # pylint: disable=broad-except
-#            self.disconnect()
 #            _, _, exc_tb = sys.exc_info()
-#            self.aw.qmc.adderror((QApplication.translate("Error Message","S7 Error:") + " readSingleRegister() {0}").format(str(ex)),getattr(exc_tb, 'tb_lineno', '?'))
-            _, _, exc_tb = sys.exc_info()
-            self.aw.qmc.adderror(QApplication.translate('Error Message','readActiveRegisters() S7 Communication Error') + ': ' + str(e),getattr(exc_tb, 'tb_lineno', '?'))
+#            self.aw.qmc.adderror(QApplication.translate('Error Message','readActiveRegisters() S7 Communication Error') + ': ' + str(e),getattr(exc_tb, 'tb_lineno', '?'))
+            self.aw.qmc.adderror(QApplication.translate('Error Message','readActiveRegisters() S7 Communication Error') + (f" ({', '.join(failed)})" if failed else ''))
             if self.aw.seriallogflag:
                 self.aw.addserial(f'S7 readActiveRegisters() => S7 Communication Error: {str(e)}')
             self.commError = True
@@ -418,7 +424,7 @@ class s7port:
                 if len(ba) != 2:
                     raise Exception(f'read_area({area},{dbnumber},{start},2) returned result of length {len(ba)}') # pylint: disable=broad-exception-raised
                 from snap7.util.setters import set_int
-                set_int(ba, 0, int(round(value)))
+                set_int(ba, 0, round(value))
                 self.waitToEnsureMinTimeBetweenRequests()
                 self.plc.write_area(self.areas[area],dbnumber,start,ba)
             else:
@@ -449,9 +455,9 @@ class s7port:
                 ba = self.plc.read_area(self.areas[area],dbnumber,start,2)
                 if len(ba) != 2:
                     raise Exception(f'read_area({area},{dbnumber},{start},2) returned result of length {len(ba)}') # pylint: disable=broad-exception-raised
-                new_val = (int(round(value)) & and_mask) | (or_mask & (and_mask ^ 0xFFFF))
+                new_val = (round(value) & and_mask) | (or_mask & (and_mask ^ 0xFFFF))
                 from snap7.util.setters import set_int
-                set_int(ba, 0, int(new_val))
+                set_int(ba, 0, new_val)
                 self.waitToEnsureMinTimeBetweenRequests()
                 self.plc.write_area(self.areas[area],dbnumber,start,ba)
             else:
@@ -483,7 +489,7 @@ class s7port:
                 if len(ba) != 1:
                     raise Exception(f'read_area({area},{dbnumber},{start},1) returned result of length {len(ba)}') # pylint: disable=broad-exception-raised
                 from snap7.util.setters import set_bool
-                set_bool(ba, 0, int(index), bool(value))
+                set_bool(ba, 0, index, value)
                 self.waitToEnsureMinTimeBetweenRequests()
                 self.plc.write_area(self.areas[area],dbnumber,start,ba)
             else:

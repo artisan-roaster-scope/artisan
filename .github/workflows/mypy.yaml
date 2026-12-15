@@ -1,0 +1,64 @@
+name: Mypy
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
+  workflow_dispatch:
+    inputs:
+      ### Flags for mypy ###
+      mypy_flags:
+        description: 'mypy options (default: <none>)'
+        required: false
+        default: ''
+      tool_name:
+        description: 'Tool name to use for reviewdog reporter'
+        default: 'mypy'
+      ignore_note:
+        description: |
+          Ignore note entry.
+          mypy report some error with optional note entry.
+          This option is workaround.
+        default: 'false'
+
+
+jobs:
+  mypy:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    name: runner / mypy
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python 3.15
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.15'
+          cache: 'pip' # caching pip dependencies
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install --upgrade -r src/requirements-dev.txt
+          pip install -r src/requirements.txt
+      - uses: tsuyoshicho/action-mypy@v5.1.3
+        with:
+          github_token: ${{ secrets.github_token }}
+          # Change reviewdog reporter if you need [github-pr-check,github-check,github-pr-review].
+          reporter: github-check # github-pr-review # reporter: github-pr-check
+          # Change reporter level if you need.
+          # GitHub Status Check won't become a failure with a warning.
+          level: info # info, warning, error
+          # Change the current directory to run mypy command.
+          # mypy command reads setup.cfg or other settings file in this path.
+          workdir: src
+          # no need to install additional types beyond what is in requirements-dev.txt (default: true)
+          install_types: false
+
+          reviewdog_flags: -filter-mode=file -fail-level=error
+          filter_mode: nofilter
+          fail_on_error: true

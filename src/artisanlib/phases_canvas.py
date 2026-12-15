@@ -40,7 +40,7 @@ if TYPE_CHECKING:
     from matplotlib.backend_bases import Event, MouseEvent # type:ignore[untyped-import,unused-ignore] # pylint: disable=unused-import
 
 from artisanlib.suppress_errors import suppress_stdout_stderr
-from artisanlib.util import toGrey, toDim, stringfromseconds, float2float
+from artisanlib.util import toGrey, toDim, stringfromseconds, float2float, rstrip_trailing_zeros
 
 
 from PyQt6.QtCore import Qt, QSettings, QObject
@@ -245,13 +245,13 @@ class tphasescanvas(QObject):
                 labels = []
                 if all(phases_times):
                     # all phases defined
-                    if int(round(total_time)) == int(round(sum(phases_times))):
+                    if round(total_time) == round(sum(phases_times)):
                         phases_percentages = [(phase_time/total_time) * 100. for phase_time in phases_times]
                         extended_phases_percentages = [self.m,self.g] + phases_percentages + [self.g,self.m*total_time/max_total_time]
                         widths = numpy.array(extended_phases_percentages)
                         starts = widths.cumsum() - widths
                         if active:
-                            labels = [f"{str(round(percent,digits)).rstrip('0').rstrip('.')}%  {stringfromseconds(tx,leadingzero=False)}" if percent>20 else (f"{str(round(percent,digits)).rstrip('0').rstrip('.')}%" if percent>10 else '')
+                            labels = [f"{rstrip_trailing_zeros(str(round(percent,digits)))}%  {stringfromseconds(tx,leadingzero=False)}" if percent>20 else (f"{rstrip_trailing_zeros(str(round(percent,digits)))}%" if percent>10 else '')
                                     for (percent,tx) in zip(phases_percentages, phases_times, strict=True)]
                         else:
                             labels = ['']*3
@@ -287,7 +287,10 @@ class tphasescanvas(QObject):
                     widths = numpy.array(extended_phases_percentages)
                     starts = widths.cumsum() - widths
                     if active:
-                        label1 = f"{str(round(phase1_percentage,digits)).rstrip('0').rstrip('.')}%  {stringfromseconds(phases_times[0],leadingzero=False)}" if phase1_percentage>20 else (f"{str(round(phase1_percentage,digits)).rstrip('0').rstrip('.')}%" if phase1_percentage>10 else '')
+                        s = str(round(phase1_percentage,digits))
+                        if '.' in s:
+                            s = s.rstrip('0').rstrip('.')
+                        label1 = f"{s}%  {stringfromseconds(phases_times[0],leadingzero=False)}" if phase1_percentage>20 else (f"{s}%" if phase1_percentage>10 else '')
                     else:
                         label1 = ''
                     labels = [label, '', label1, '', #QApplication.translate('Message', 'Profile missing FCs event'),
@@ -306,7 +309,10 @@ class tphasescanvas(QObject):
                     widths = numpy.array(extended_phases_percentages)
                     starts = widths.cumsum() - widths
                     if active:
-                        label3 = f"{str(round(phase3_percentage,digits)).rstrip('0').rstrip('.')}%  {stringfromseconds(phases_times[2],leadingzero=False)}" if phase3_percentage>20 else (f"{str(round(phase3_percentage,digits)).rstrip('0').rstrip('.')}%" if phase3_percentage>10 else '')
+                        s = str(round(phase3_percentage,digits))
+                        if '.' in s:
+                            s = s.rstrip('0').rstrip('.')
+                        label3 = f"{s}%  {stringfromseconds(phases_times[2],leadingzero=False)}" if phase3_percentage>20 else (f"{s}%" if phase3_percentage>10 else '')
                     else:
                         label3 = ''
                     labels = [label, '', '', # QApplication.translate('Message', 'Profile missing DRY event'),

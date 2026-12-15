@@ -12,7 +12,6 @@ original_modules: dict[str, Any] = {}
 original_functions: dict[str, Any] = {}
 modules_to_isolate = [
     'PyQt6.QtCore',
-    'PyQt5.QtCore',
     'plus.connection',
     'plus.controller',
     'plus.util',
@@ -101,7 +100,7 @@ from plus import config
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_config_isolation() -> Generator[None, None, None]:
+def ensure_config_isolation() -> Generator[None]:
     """
     Ensure modules are properly isolated for config tests at session level.
 
@@ -136,7 +135,7 @@ def ensure_config_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(scope='module', autouse=True)
-def cleanup_config_mocks() -> Generator[None, None, None]:
+def cleanup_config_mocks() -> Generator[None]:
     """
     Clean up config test mocks at module level to prevent cross-file contamination.
 
@@ -171,7 +170,7 @@ def cleanup_config_mocks() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_config_state() -> Generator[None, None, None]:
+def reset_config_state() -> Generator[None]:
     """
     Reset all config module state before and after each test to ensure complete isolation.
 
@@ -248,14 +247,14 @@ class TestServiceUrls:
     def test_web_base_url(self) -> None:
         """Test web base URL configuration."""
         # Assert
-        assert config.web_base_url == 'https://artisan.plus'
+        assert config.web_base_url == 'https://artisan.tools'
         assert isinstance(config.web_base_url, str)
         assert config.web_base_url.startswith('https://')
 
     def test_shop_base_url(self) -> None:
         """Test shop base URL configuration."""
         # Assert
-        assert config.shop_base_url == 'https://buy.artisan.plus/'
+        assert config.shop_base_url == 'https://artisan.tools/shop/'
         assert isinstance(config.shop_base_url, str)
         assert config.shop_base_url.startswith('https://')
 

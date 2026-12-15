@@ -14,7 +14,6 @@ original_modules: dict[str, Any] = {}
 original_functions: dict[str, Any] = {}
 modules_to_isolate = [
     'PyQt6.QtCore',
-    'PyQt5.QtCore',
     'artisanlib.main',
     'artisanlib.notifications',
     'plus.config',
@@ -121,7 +120,6 @@ class MockQApplication:
 # Mock the modules before importing to avoid import-time issues
 mock_modules = {
     'PyQt6.QtCore': Mock(),
-    'PyQt5.QtCore': Mock(),
     'artisanlib.main': Mock(),
     'artisanlib.notifications': Mock(),
     'plus.config': Mock(),
@@ -138,10 +136,6 @@ for module_name, mock_module in mock_modules.items():
 sys.modules['PyQt6.QtCore'].QSemaphore = MockQSemaphore # type: ignore[attr-defined]
 sys.modules['PyQt6.QtCore'].QTimer = MockQTimer # type: ignore[attr-defined]
 sys.modules['PyQt6.QtCore'].pyqtSlot = Mock(side_effect=lambda *_args, **_kwargs: lambda f: f) # type: ignore[attr-defined]
-
-sys.modules['PyQt5.QtCore'].QSemaphore = MockQSemaphore # type: ignore[attr-defined]
-sys.modules['PyQt5.QtCore'].QTimer = MockQTimer # type: ignore[attr-defined]
-sys.modules['PyQt5.QtCore'].pyqtSlot = Mock(side_effect=lambda *_args, **_kwargs: lambda f: f) # type: ignore[attr-defined]
 
 sys.modules['artisanlib.notifications'].ntype2NotificationType = Mock(return_value='PLUS_SYSTEM') # type: ignore[attr-defined]
 
@@ -194,7 +188,7 @@ atexit.register(_cleanup_notifications_modules)
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_notifications_isolation() -> Generator[None, None, None]:
+def ensure_notifications_isolation() -> Generator[None]:
     """
     Ensure modules are properly isolated for notifications tests at session level.
 
@@ -229,7 +223,7 @@ def ensure_notifications_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(scope='module', autouse=True)
-def cleanup_notifications_mocks() -> Generator[None, None, None]:
+def cleanup_notifications_mocks() -> Generator[None]:
     """
     Clean up notifications test mocks at module level to prevent cross-file contamination.
 
@@ -264,7 +258,7 @@ def cleanup_notifications_mocks() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_notifications_state() -> Generator[None, None, None]:
+def reset_notifications_state() -> Generator[None]:
     """
     Reset notifications module state before and after each test to ensure complete isolation.
 

@@ -27,13 +27,12 @@
 
 import time
 import logging
-import asyncio
 
 from collections.abc import Callable
 from typing import override, Final
 
 from artisanlib.atypes import SerialSettings
-from artisanlib.async_comm import AsyncComm
+from artisanlib.async_comm import AsyncComm, FrameExtractor, NEED_MORE, BAD
 
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -41,6 +40,7 @@ _log: Final[logging.Logger] = logging.getLogger(__name__)
 
 class Hottop(AsyncComm):
     HEADER:Final[bytes] = b'\xa5\x96' # 165, 150
+    FRAME_LEN:Final[int] = 36
 
     SEND_INTERVAL:Final[float] = 0.3 # in seconds (should be larger than >100ms and <1s; if machine does not receive anything within 1s it ejects the beans)
 
@@ -57,6 +57,7 @@ class Hottop(AsyncComm):
                 disconnected_handler:Callable[[], None]|None = None) -> None:
 
         super().__init__(host, port, serial, connected_handler, disconnected_handler)
+
 
         # current readings
         self._bt:float = -1         # bean temperature in °C
@@ -82,53 +83,46 @@ class Hottop(AsyncComm):
 
     # message encoder/decoder
 
-    def valid_message(self, message:bytearray) -> bool:
-        return (len(message) == 36 and
-            self.HEADER[0:2] == bytes(message[0:2]) and
-            (not self._verify_crc or int(message[35]) == sum(int(c) for c in message[:35]) & 0xFF))
-
-
-    # asyncio read implementation
-
-    # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
-    @override
-    async def read_msg(self, stream: asyncio.StreamReader) -> None:
-        # look for the first header byte
-        message = bytearray()
-        await stream.readuntil(self.HEADER[0:1])
-        # check for the second header byte
-        if await stream.readexactly(1) != self.HEADER[1:2]:
-            return
-        message.extend(self.HEADER)
-        # read the remainder of the message
-        message_body = await stream.readexactly(34)
-        message.extend(message_body)
-        if self.valid_message(message):
+    def probe_frame(self, buf: bytearray) -> int:
+        """buf starts with the 2-byte header. Frames are a fixed 36 bytes."""
+        if len(buf) < self.FRAME_LEN:
+            return NEED_MORE
+        if buf[35] != sum(buf[:35]) & 0xFF:
             if self._logging:
-                _log.info('valid message received: %s', message)
-            #VERSION = int(message[4])               # => 1 (first released version)
-            self._heater = int(message[10])
-            self._fan = int(message[11])
-            self._main_fan = int(message[12]) * 10   # machine returns 0-10
-            self._et = int(message[23]) * 256 + int(message[24])
-            self._bt = int(message[25]) * 256 + int(message[26])
-            self._solenoid = int(message[16])
-            self._drum_motor = int(message[17])
-            self._cooling_motor = int(message[18])
-            #CHAFF_TRAY = int(message[19])
-            if self._control_active:
-                # safety cut
-                if self.BTcutoff <= self._bt:
-                    self._set_heater = 0
-                    #self._set_fan = 10
-                    self._set_main_fan = 10
-                    self._set_solenoid = 1
-                    self._set_drum_motor = 1
-                    self._set_cooling_motor = 1
-                if time.time() > self._last_write + self.SEND_INTERVAL:
-                    self.send_control()
-        elif self._logging:
-            _log.info('invalid message received: %s', message)
+                _log.debug('invalid message received: %s', bytes(buf[:self.FRAME_LEN]))
+            return BAD
+        return self.FRAME_LEN
+
+    @override
+    def make_extractor(self) -> FrameExtractor:
+        return FrameExtractor((self.HEADER,), self.probe_frame)
+
+    @override
+    def handle_frame(self, frame: bytes) -> None:
+        if self._logging:
+            _log.debug('valid message received: %s', frame)
+        # frame[4] = version (1), frame[19] = chaff tray (unused)
+        self._heater = frame[10]
+        self._fan = frame[11]
+        self._main_fan = frame[12] * 10            # machine returns 0-10
+        self._et = (frame[23] << 8) | frame[24]
+        self._bt = (frame[25] << 8) | frame[26]
+        self._solenoid = frame[16]
+        self._drum_motor = frame[17]
+        self._cooling_motor = frame[18]
+
+        if not self._control_active:
+            return
+        cut = self.BTcutoff <= self._bt
+        if cut:                                    # safety cut
+            self._set_heater = 0
+            self._set_main_fan = 100
+            self._set_solenoid = 1
+            self._set_drum_motor = 1
+            self._set_cooling_motor = 1
+        if cut or time.time() > self._last_write + self.SEND_INTERVAL:
+            self.send_control()
+
 
     @override
     def reset_readings(self) -> None:
@@ -161,8 +155,8 @@ class Hottop(AsyncComm):
         cmd[5] = 0x01
         cmd[6] = 0x24
         cmd[10] = self.newValue(self._set_heater, self._heater)
-        cmd[11] = int(round(self.newValue(self._set_fan, self._fan) / 10.))
-        cmd[12] = int(round(self.newValue(self._set_main_fan, self._main_fan) / 10.))
+        cmd[11] = round(self.newValue(self._set_fan, self._fan) / 10.)
+        cmd[12] = round(self.newValue(self._set_main_fan, self._main_fan) / 10.)
         cmd[16] = self.newValue(self._set_solenoid, self._solenoid)
         cmd[17] = self.newValue(self._set_drum_motor, self._drum_motor)
         cmd[18] = self.newValue(self._set_cooling_motor, self._cooling_motor)

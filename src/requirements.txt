@@ -1,3 +1,20 @@
+# COPYRIGHT (C) 2010-2026 The artisan team represented by
+#   Marko Luther <marko.luther@gmx.net> (maintainer) and all contributors
+#
+# LICENSE
+# This program or module is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as
+# published by the Free Software Foundation, either version 3 of the
+# License, or (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
 ######
 #
 # This document describes the dependencies to run and build Artisan on the following platforms
@@ -19,76 +36,72 @@
 ######
 # the following commented package versions are read by appveyor.yml and downloaded outside of pip.
 #
-# pyinstaller==6.22.2; platform_system='Windows'
-# libusb==1.0.26;  platform_system='Linux'
+# pyinstaller==6.22.3; platform_system='Windows'  # Check for python3t.dll resolution with next version
+# libusb==1.0.30;  platform_system='Linux'
 # dotenv==2.8.1;   platform_system='Linux'  # v3.0.0 not compatible with fpm  # gem installed, not pip
 #
 ######
 # packages that are required on all platforms
 #
-setuptools==84.0.0
+setuptools==84.2.1
 wheel==0.48.0
 pyserial==3.5
-pymodbus==3.15.0
-python-snap7==2.1.0
-Phidget22==1.25.20260408
+pymodbus==3.16.3
+python-snap7==3.8.0
+Phidget22==1.27.20261112
 Unidecode==1.4.0
 qrcode==8.2
 requests==2.34.2
 requests-file==3.0.1
 pyusb==1.3.1
 persist-queue==1.1.0
-portalocker==4.1.0
+portalocker==4.4.2
 xlrd==2.0.2
-websockets==17.0.1
+websockets==17.4
 psutil==7.2.2
-protobuf==7.35.1
-numpy==2.5.2
-scipy==1.18.0
+protobuf==7.37.0
+numpy==2.5.5
+scipy==1.18.1
 wquantiles==0.6
-colorspacious==1.1.2
 openpyxl==3.1.5
 keyring==25.7.0
-prettytable==3.18.0
-lxml==6.1.1
-matplotlib==3.11.1
+prettytable==3.19.0
+lxml==6.2.1
+matplotlib==3.11.2
 jinja2==3.1.6
-aiohttp==3.14.3
+aiohttp==3.14.5
 aiohttp_jinja2==1.6
-python-bidi==0.6.11
-arabic-reshaper==3.0.1
-pillow==12.3.0
-pydantic==2.13.4
-babel==2.18.0
-bleak==3.0.2
-python-statemachine==3.2.1
-yoctopuce==2.1.15391
-PyQt6==6.11.0
-paho-mqtt==2.1.0
+pillow==13.0.0
+pydantic==2.14.4
+babel==2.19.0
+bleak==3.1.0
+python-statemachine==3.2.2
+yoctopuce==2.1.16772
+PyQt6==6.12.1
+paho-mqtt==2.2.0
 jmespath==1.1.0
 cryptography==48.0.1; sys_platform=='darwin' # last version with macOS Intel binaries: 48.0.1
-cryptography==50.0.0; sys_platform=='Linux' or platform_system=='Windows'
+cryptography==51.0.1; sys_platform=='Linux' or platform_system=='Windows'
 aiohttp-retry==2.9.1
-pyfulgur==0.40.0
+pyfulgur==0.41.0
 #
 #
 ######
 # packages that differ per platform
 #
 ###
-pyinstaller==6.22.2; platform_system=='Linux' or sys_platform=='darwin' # on Windows pyinstaller is separately installed (see above)
+pyinstaller==6.22.3; platform_system=='Linux' or sys_platform=='darwin' # on Windows pyinstaller is separately installed (see above)
 #
 ### Qt build tools not part of PyQt but required by build-derived
-qt5-tools==5.15.2.1.3; (platform_system=='Windows' and python_version<'3.9')
-qt6-tools==6.5.0.1.3; (sys_platform=='darwin' and platform_release>='20.0') or (platform_system=='Windows' and python_version>'3.10') or (platform_system=='Linux' and platform_machine!='aarch64')
+qt6-tools==6.12.1.2.0
 ########
 ### macOS specific packages
 ###
-appnope==0.1.4; sys_platform=='darwin'
-pyobjc-core==12.2.2; sys_platform=='darwin'
-pyobjc-framework-Cocoa==12.2.2; sys_platform=='darwin'
-pyobjc-framework-CoreBluetooth==12.2.2; sys_platform=='darwin'
-pyobjc-framework-libdispatch==12.2.2; sys_platform=='darwin'
+appnope==1.0.0; sys_platform=='darwin'
+pyobjc-core==13.1.0; sys_platform=='darwin'
+pyobjc-framework-Cocoa==13.1.0; sys_platform=='darwin'
+pyobjc-framework-CoreBluetooth==13.1.0; sys_platform=='darwin'
+pyobjc-framework-libdispatch==13.1.0; sys_platform=='darwin'
 ###
 ########
 ### Linux specific packages
@@ -102,8 +115,8 @@ SecretStorage==3.5.0; platform_system=='Linux'
 ########
 ### Windows specific packages
 ###
-build==1.5.0; platform_system=='Windows'
+build==1.6.1; platform_system=='Windows'
 pywin32==312; platform_system=='Windows'
 pyinstaller-versionfile==3.1.0; platform_system=='Windows'
-libusb-package==1.0.26.4; platform_system=='Windows'
-tzdata==2026.3; platform_system=='Windows' # to prevent pyinstaller WARNING: Hidden import "tzdata" not found!
+libusb-package==1.0.30.1; platform_system=='Windows'
+tzdata==2026.6; platform_system=='Windows' # to prevent pyinstaller WARNING: Hidden import "tzdata" not found!

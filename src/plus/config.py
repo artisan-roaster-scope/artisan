@@ -48,17 +48,19 @@ schedule_date_tag: Final[str] = 'scheduleDate' # send as 's_item_date' as part o
 
 # # CLOUD SETUP
 api_base_url: Final[str] = 'https://artisan.plus/api/v1'
-web_base_url: Final[str] = 'https://artisan.plus'
+web_base_url: Final[str] = 'https://artisan.tools'
 
-shop_base_url: Final[str] = 'https://buy.artisan.plus/'
+shop_base_url: Final[str] = 'https://artisan.tools/shop/'
 
 register_url: Final[str] = web_base_url + '/register'
+pricing_url: Final[str] = web_base_url + '/pricing/'
 reset_passwd_url: Final[str] = web_base_url + '/resetPassword'
 auth_url: Final[str] = api_base_url + '/accounts/users/authenticate'
 stock_url: Final[str] = api_base_url + '/acoffees'
 roast_url: Final[str] = api_base_url + '/aroast'
 lock_schedule_url: Final[str] = api_base_url + '/aschedule/lock'
 notifications_url: Final[str] = api_base_url + '/notifications'
+upload_url: Final[str] = api_base_url + '/aprofile/upload'
 
 # Connection configurations
 

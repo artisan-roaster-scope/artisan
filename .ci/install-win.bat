@@ -43,7 +43,7 @@ python -V
 ::
 :: get pip up to date
 ::
-::python -m pip install --upgrade pip
+python -m pip install --upgrade pip
 
 :: install wheel
 python -m pip install wheel
@@ -60,16 +60,6 @@ if not exist %PYTHON_PATH%\Lib\site-packages\libusb_package\libusb-1.0.dll (
 )
 
 ::
-:: appveyor_build_worker_image: Visual Studio 2026 does not supply a working lrelease.exe in Qt/6.11
-::
-echo ***** Start Install QTLinguist/lrelease.exe
-curl -L -O https://github.com/thurask/Qt-Linguist/releases/download/20260425/linguist_6.11.0.zip
-if not exist linguist_6.11.0.zip (exit /b 98)
-7z x linguist_6.11.0.zip -o.\QtLinguist\
-if not exist QtLinguist/lrelease.exe (exit /b 99)
-echo ***** Finished install QTLinguist/lrelease
-
-::
 :: custom build the pyinstaller bootloader or install a prebuilt
 ::
 if /i "%BUILD_PYINSTALLER%"=="True" (
@@ -79,7 +69,9 @@ if /i "%BUILD_PYINSTALLER%"=="True" (
     echo ***** curl pyinstaller v%PYINSTALLER_VER%
     curl -L -O https://github.com/pyinstaller/pyinstaller/archive/refs/tags/v%PYINSTALLER_VER%.zip
     if not exist v%PYINSTALLER_VER%.zip (exit /b 100)
-    7z x v%PYINSTALLER_VER%.zip
+    echo ***** unzip pyinstaller v%PYINSTALLER_VER%
+    python -m zipfile -e v%PYINSTALLER_VER%.zip .
+    if ERRORLEVEL 1 (exit /b 105)
     del v%PYINSTALLER_VER%.zip
     if ERRORLEVEL 1 (exit /b 110)
     if not exist pyinstaller-%PYINSTALLER_VER%/bootloader/ (exit /b 120)

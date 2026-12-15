@@ -2,15 +2,18 @@
 # Appveyor CI configuration to build Artisan install packages
 #     for Windows, macOS (Intel), and Linux
 #
-# LICENSE
-# This program or module is free software: you can redistribute it and/or
-# modify it under the terms of the GNU General Public License as published
-# by the Free Software Foundation, either version 2 of the License, or
-# version 3 of the License, or (at your option) any later versison. It is
-# provided for educational purposes and is distributed in the hope that
-# it will be useful, but WITHOUT ANY WARRANTY; without even the implied
-# warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See
-# the GNU General Public License for more details.
+# This program or module is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as
+# published by the Free Software Foundation, either version 3 of the
+# License, or (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
 #
 # AUTHOR
 # Dave Baxter, Marko Luther 2026
@@ -20,19 +23,20 @@ environment:
   # Set the default Appveyor Python version here. Can be overridden in platform environment.
   PYTHON_V: 3.14
   # Upgrade to specific version (for platforms supporting upgrade). Upgrade skipped if env var is missing or blank.
-  PYUPGRADE_WIN_VER: 3.14.6
-  #PYUPGRADE_MACOS_V: 3.12.1  # when upgrading see the notes in the deploy phase
+  PYUPGRADE_WIN_VER: 3.15.2   #
+  PYUPGRADE_MACOS_V: 3.15.2   # when upgrading see the notes in the deploy phase
+  PYUPGRADE_LINUX_V: 3.15     # Upgrade to the latest maintenance release of this version
 
   ARTISAN_KEY:
     secure: 4BswEsF7OdFwgn3gMbnjkmCyAfJtmnak+3rmXzggbpitK0txN22SERo/sIh3wxse1L3rFDIPc+NDEEagMTFsODcmM8/gsclDbeJA4S5UTIY=
 
   matrix:
   - job_name: windows
-    appveyor_build_worker_image: Visual Studio 2022
+    appveyor_build_worker_image: Visual Studio 2026
   - job_name: macos
-    appveyor_build_worker_image: macos-ventura
+    appveyor_build_worker_image: macos-sonoma
   - job_name: linux
-    appveyor_build_worker_image: Ubuntu2204
+    appveyor_build_worker_image: Ubuntu2404
 
 
 # Generic build number, later set to commit hash by init
@@ -101,6 +105,9 @@ for:
     # generate the path to PyQt translations files (used by artisan-win.spec)
     - ps: $env:QT_TRANSL = "$env:PYTHON_PATH/Lib/site-packages/PyQt6/Qt6/translations"
 
+    # generate the path to lrelease installed by qt6-tools (used by build-derived-win.bat)
+    - ps: $env:LRELEASE_PATH = "$env:PYTHON_PATH\Lib\site-packages\qt6_applications\Qt\bin"
+
     # pull library versions from requirements file
     - ps: $env:PYINSTALLER_VER = Select-String -Path ./src/requirements.txt "pyinstaller==([\d\.]*).*platform_system='Windows'" -List | ForEach-Object {$_.Matches.Groups[1].Value}
     - ps: Write-Host "PYINSTALLER_VER= $env:PYINSTALLER_VER"
@@ -151,12 +158,14 @@ for:
     fast_finish: false
 
   environment:
-    PYTHON_UPGRADE_V: 3.14.6 # Upgrade to this version
     PYTHON_V: 3.12  # Override the stack key with latest Appveyor version
     ARTISAN_OS: macos
-    MACOSX_DEPLOYMENT_TARGET: 13.0
+    MACOSX_DEPLOYMENT_TARGET: 14.4
     PYUIC: pyuic6
     PYLUPDATE: ./pylupdate6pro.py  #the dot slash is necessary
+
+  init:
+    - sh: export PYTHON_UPGRADE_V="${PYUPGRADE_MACOS_V}"  #upgrade to this version
 
   install:
     - echo "MacOS Install"
@@ -190,6 +199,11 @@ for:
     - which python
     - python3 -V
     - echo "Finshed Upgrading Python"
+    # Update ssl certificates installed for artisan.tools communication
+    - echo "Reinstalling openssl, previously"
+    - brew reinstall openssl
+    - echo "Finished reinstalling openssl"
+
 
     # run the install script
     - .ci/install-macos.sh
@@ -237,13 +251,14 @@ for:
     fast_finish: false
 
   environment:
-    PYTHON_UPGRADE_V: 3.14  # Upgrade to the latest maintenance release of this version
-    # PYTHON_V: 3.13  # Override the stack key
     ARTISAN_OS: linux
     PYTHONSITEPKGS: /home/appveyor/venv${PYTHON_V}/lib/python${PYTHON_V}/site-packages
     QT_PATH: $PYTHON_PATH/PyQt6/Qt6
     PYUIC: pyuic6
     PYLUPDATE: ./pylupdate6pro.py  #the dot slash is necessary
+
+  init:
+    - sh: export PYTHON_UPGRADE_V="${PYUPGRADE_LINUX_V}"  # Upgrade to the latest maintenance release of this version
 
   install:
     #- ls -la /home/appveyor/Qt/
@@ -261,7 +276,7 @@ for:
     - sudo apt install -y python${PYTHON_UPGRADE_V} python${PYTHON_UPGRADE_V}-venv libpython${PYTHON_UPGRADE_V}
     # Create and activate virtual environment
     - echo "Creating and activating virtual environment"
-    - python${PYTHON_UPGRADE_V} -m venv venv${PYTHON_UPGRADE_V}
+    - SETUPTOOLS_USE_DISTUTILS=stdlib /usr/bin/python${PYTHON_UPGRADE_V} -m venv venv${PYTHON_UPGRADE_V}
     - source venv${PYTHON_UPGRADE_V}/bin/activate
     # Log for confirmation
     - echo "Confirming Python version and location"

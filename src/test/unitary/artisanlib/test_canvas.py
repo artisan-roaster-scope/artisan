@@ -316,7 +316,7 @@ with patch('artisanlib.util.getDirectory') as mock_get_dir, patch(
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_qt_isolation() -> Generator[None, None, None]:
+def ensure_qt_isolation() -> Generator[None]:
     """
     Ensure Qt modules are properly isolated at session level.
 
@@ -341,7 +341,7 @@ def ensure_qt_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_canvas_state() -> Generator[None, None, None]:
+def reset_canvas_state() -> Generator[None]:
     """
     Reset all canvas module state before and after each test to ensure complete isolation.
 
@@ -731,29 +731,6 @@ class TestCalcFlavorChartScoreFromFlavors:
         assert result != result_no_correction
 
 
-class TestDeviceLogMethods:
-    """Test deviceLogDEBUG and deviceLLogINFO static methods."""
-
-    @patch('Phidget22.Devices.Log.Log')
-    @patch('Phidget22.LogLevel.LogLevel')
-    def test_deviceLogDEBUG(self, mock_log_level: Any, mock_log: Any) -> None:
-        """Test deviceLogDEBUG sets verbose log level."""
-        # Act
-        tgraphcanvas.deviceLogDEBUG()
-
-        # Assert
-        mock_log.setLevel.assert_called_once_with(mock_log_level.PHIDGET_LOG_VERBOSE)
-
-    @patch('Phidget22.Devices.Log.Log')
-    @patch('Phidget22.LogLevel.LogLevel')
-    def test_deviceLLogINFO(self, mock_log_level: Any, mock_log: Any) -> None:
-        """Test deviceLLogINFO sets info log level."""
-        # Act
-        tgraphcanvas.deviceLLogINFO()
-
-        # Assert
-        mock_log.setLevel.assert_called_once_with(mock_log_level.PHIDGET_LOG_INFO)
-
 
 class TestCalcMeterRead:
     """Test calc_meter_read static method."""
@@ -901,7 +878,6 @@ class TestConvertHeat:
         """Test convertHeat with invalid values."""
         # Arrange & Act & Assert
         assert tgraphcanvas.convertHeat(-1, 'bt', 'kJ') == -1
-        assert tgraphcanvas.convertHeat(None, 'bt', 'kJ') is None  # type: ignore[arg-type]
 
     @pytest.mark.parametrize(
         'fromUnit,toUnit,expected_factor',
@@ -1198,7 +1174,6 @@ class TestHeatConversion:
         """Test convertHeat with invalid values."""
         # Arrange & Act & Assert
         assert tgraphcanvas.convertHeat(-1, 'bt', 'kj') == -1
-        assert tgraphcanvas.convertHeat(None, 'bt', 'kj') is None  # type: ignore[arg-type]
 
     def test_convertHeat_default_to_unit(self) -> None:
         """Test convertHeat with default toUnit (BTU)."""

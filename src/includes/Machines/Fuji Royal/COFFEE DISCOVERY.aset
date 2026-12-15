@@ -3,7 +3,8 @@ Delay=2000
 roastertype_setup=Fuji Royal(ACS)
 
 [Device]
-id=209
+id=212
+name=Shinko ACS-13A (CMA)
 
 [SerialPort]
 baudrate=9600

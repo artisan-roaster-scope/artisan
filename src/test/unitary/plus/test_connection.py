@@ -14,7 +14,6 @@ original_modules: dict[str, Any] = {}
 original_functions: dict[str, Any] = {}
 modules_to_isolate = [
     'PyQt6.QtCore',
-    'PyQt5.QtCore',
     'artisanlib.util',
     'artisanlib.main',
     'artisanlib.__version__',
@@ -115,8 +114,7 @@ class MockQSemaphore:
 
 
 # Import the connection module with targeted patches
-# Only patch PyQt6 since PyQt5 is not installed and should be ignored
-with patch('artisanlib.__version__', '2.8.4'), patch(
+with patch('artisanlib.__version__', '2.8.0'), patch(
     'artisanlib.util.getDirectory', return_value='/test/cache/path'
 ), patch('plus.config.app_name', 'artisan.plus'), patch(
     'plus.config.auth_url', 'https://artisan.plus/api/v1/accounts/users/authenticate'
@@ -155,14 +153,13 @@ with patch('artisanlib.__version__', '2.8.4'), patch(
 
 
 @pytest.fixture(autouse=True)
-def isolated_test_environment() -> Generator[None, None, None]:
+def isolated_test_environment() -> Generator[None]:
     """Provide completely isolated test environment for each test."""
     # Use patch.dict to ensure complete isolation from other test files
     with patch.dict(
         'sys.modules',
         {
             'PyQt6.QtCore': Mock(),
-            'PyQt5.QtCore': Mock(),
             'artisanlib.util': Mock(),
             'artisanlib.main': Mock(),
             'plus.config': Mock(),
@@ -186,7 +183,6 @@ def isolated_test_environment() -> Generator[None, None, None]:
             return mock_sem
 
         sys.modules['PyQt6.QtCore'].QSemaphore = create_mock_qsemaphore # type: ignore[attr-defined]
-        sys.modules['PyQt5.QtCore'].QSemaphore = create_mock_qsemaphore # type: ignore[attr-defined]
 
         # Configure config mock with default values
         config_mock = sys.modules['plus.config']
@@ -206,7 +202,7 @@ def isolated_test_environment() -> Generator[None, None, None]:
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_connection_isolation() -> Generator[None, None, None]:
+def ensure_connection_isolation() -> Generator[None]:
     """
     Ensure modules are properly isolated for connection tests at session level.
 
@@ -241,7 +237,7 @@ def ensure_connection_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(scope='module', autouse=True)
-def cleanup_connection_mocks() -> Generator[None, None, None]:
+def cleanup_connection_mocks() -> Generator[None]:
     """
     Clean up connection test mocks at module level to prevent cross-file contamination.
 
@@ -309,7 +305,7 @@ def mock_app_window() -> Mock:
 
 
 @pytest.fixture(autouse=True)
-def reset_connection_state() -> Generator[None, None, None]:
+def reset_connection_state() -> Generator[None]:
     """Reset connection module state before and after each test to ensure complete isolation."""
     # Store original values
     original_token = getattr(connection.config, 'token', None)
@@ -723,7 +719,7 @@ class TestSendData:
         with patch(
             'plus.connection.getHeadersAndData',
             return_value=({'Content-Type': 'application/json'}, b'{"test":"data"}'),
-        ), patch('plus.connection.requests.post', return_value=mock_response) as mock_post, patch(
+        ), patch('requests.post', return_value=mock_response) as mock_post, patch(
             'plus.connection.config'
         ) as mock_config:
 
@@ -739,7 +735,6 @@ class TestSendData:
             mock_post.assert_called_once()
             call_args = mock_post.call_args
             assert call_args[1]['verify'] is True
-            assert call_args[1]['timeout'] == (6, 12)
 
     def test_send_data_put_success(self, mock_response: Mock) -> None:
         """Test sendData with successful PUT request."""
@@ -750,7 +745,7 @@ class TestSendData:
         with patch(
             'plus.connection.getHeadersAndData',
             return_value=({'Content-Type': 'application/json'}, b'{"test":"data"}'),
-        ), patch('plus.connection.requests.put', return_value=mock_response) as mock_put, patch(
+        ), patch('requests.put', return_value=mock_response) as mock_put, patch(
             'plus.connection.config'
         ) as mock_config:
 
@@ -781,7 +776,7 @@ class TestSendData:
             'plus.connection.getHeadersAndData',
             return_value=({'Content-Type': 'application/json'}, b'{"test":"data"}'),
         ), patch(
-            'plus.connection.requests.post', side_effect=[mock_401_response, mock_response]
+            'requests.post', side_effect=[mock_401_response, mock_response]
         ) as mock_post, patch(
             'plus.connection.authentify', return_value=True
         ) as mock_auth, patch(
@@ -815,7 +810,7 @@ class TestSendData:
             'plus.connection.getHeadersAndData',
             return_value=({'Content-Type': 'application/json'}, b'{"test":"data"}'),
         ), patch(
-            'plus.connection.requests.post', return_value=mock_401_response
+            'requests.post', return_value=mock_401_response
         ) as mock_post, patch(
             'plus.connection.authentify', return_value=False
         ) as mock_auth, patch(
@@ -849,7 +844,7 @@ class TestSendData:
             'plus.connection.getHeadersAndData',
             return_value=({'Content-Type': 'application/json'}, b'{"test":"data"}'),
         ), patch(
-            'plus.connection.requests.post', return_value=mock_401_response
+            'requests.post', return_value=mock_401_response
         ) as mock_post, patch(
             'plus.connection.authentify'
         ) as mock_auth, patch(

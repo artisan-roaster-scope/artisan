@@ -11,7 +11,7 @@ from unittest.mock import Mock, patch
 # Store original modules before any mocking to enable restoration
 original_modules: dict[str, Any] = {}
 original_functions: dict[str, Any] = {}
-modules_to_isolate = ['PyQt6.QtWidgets', 'PyQt5.QtWidgets', 'plus.countries']
+modules_to_isolate = ['PyQt6.QtWidgets', 'plus.countries']
 
 # Store original modules if they exist
 for module_name in modules_to_isolate:
@@ -26,7 +26,6 @@ for module_name in modules_to_isolate:
 
 This module tests the countries internationalization functionality including:
 - QApplication.translate() calls for country names
-- PyQt5/PyQt6 compatibility handling
 - Translation context 'Countries' usage
 - Country name coverage and completeness
 - Import error handling for PyQt modules
@@ -85,7 +84,7 @@ import pytest
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_countries_isolation() -> Generator[None, None, None]:
+def ensure_countries_isolation() -> Generator[None]:
     """
     Ensure modules are properly isolated for countries tests at session level.
 
@@ -120,7 +119,7 @@ def ensure_countries_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(scope='module', autouse=True)
-def cleanup_countries_mocks() -> Generator[None, None, None]:
+def cleanup_countries_mocks() -> Generator[None]:
     """
     Clean up countries test mocks at module level to prevent cross-file contamination.
 
@@ -155,7 +154,7 @@ def cleanup_countries_mocks() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_countries_state() -> Generator[None, None, None]:
+def reset_countries_state() -> Generator[None]:
     """
     Reset countries module state before and after each test to ensure complete isolation.
 
@@ -185,36 +184,13 @@ def mock_qapplication() -> Mock:
 
 
 @pytest.fixture
-def mock_pyqt6_import() -> Generator[Mock, None, None]:
+def mock_pyqt6_import() -> Generator[Mock]:
     """Mock successful PyQt6 import."""
     with patch.dict('sys.modules', {'PyQt6': Mock(), 'PyQt6.QtWidgets': Mock()}):
         mock_widgets: Mock = Mock()
         mock_widgets.QApplication = Mock()
         sys.modules['PyQt6.QtWidgets'] = mock_widgets
         yield mock_widgets.QApplication
-
-
-@pytest.fixture
-def mock_pyqt5_import() -> Generator[Mock, None, None]:
-    """Mock successful PyQt5 import."""
-    with patch.dict('sys.modules', {'PyQt5': Mock(), 'PyQt5.QtWidgets': Mock()}):
-        mock_widgets: Mock = Mock()
-        mock_widgets.QApplication = Mock()
-        sys.modules['PyQt5.QtWidgets'] = mock_widgets
-        yield mock_widgets.QApplication
-
-
-@pytest.fixture
-def mock_pyqt6_import_failure() -> Generator[None, None, None]:
-    """Mock PyQt6 import failure to test PyQt5 fallback."""
-
-    def mock_import(name: str, *args: Any, **kwargs: Any) -> Any:
-        if name == 'PyQt6.QtWidgets':
-            raise ImportError('PyQt6 not available')
-        return __import__(name, *args, **kwargs)
-
-    with patch('builtins.__import__', side_effect=mock_import):
-        yield
 
 
 class TestCountriesModuleImports:
@@ -235,23 +211,6 @@ class TestCountriesModuleImports:
 
         # Assert - PyQt6 should be used if available
         # Note: This test verifies the import structure works
-
-    def test_pyqt5_fallback_on_pyqt6_failure(self, mock_pyqt5_import: Mock) -> None:
-        """Test PyQt5 fallback when PyQt6 import fails."""
-        # Arrange
-        mock_pyqt5_import.translate = Mock()
-
-        # Act
-        with patch.dict('sys.modules', {'plus.countries': None}):
-            # Force reimport to test fallback logic
-            # Remove the module from sys.modules to force reimport
-            if 'plus.countries' in sys.modules:
-                del sys.modules['plus.countries']
-
-            import plus.countries  # noqa: F401
-
-        # Assert - PyQt5 should be used as fallback
-        # Note: This test verifies the fallback mechanism works
 
     def test_module_imports_without_errors(self) -> None:
         """Test that the countries module can be imported without errors."""

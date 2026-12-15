@@ -36,7 +36,7 @@ import pytest
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_mugma_isolation() -> Generator[None, None, None]:
+def ensure_mugma_isolation() -> Generator[None]:
     """
     Ensure mugma module is properly isolated for tests at session level.
 
@@ -62,7 +62,7 @@ def ensure_mugma_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_mugma_state() -> Generator[None, None, None]:
+def reset_mugma_state() -> Generator[None]:
     """Reset mugma test state before each test to ensure test independence."""
     # Before each test, ensure asyncio modules are available
     # This is critical when other tests have mocked these modules
@@ -132,31 +132,6 @@ class TestMugmaImplementationDetails:
         assert 'self._heater:float = -1     # heater power in % [0-100]' in source_content
         assert 'self._catalyzer:float = -1  # catalyzer heating power in %' in source_content
         assert 'self._sv:float = -1         # target temperature (SV) in °C' in source_content
-
-    def test_mugma_methods_from_source_inspection(self) -> None:
-        """Test Mugma methods by inspecting the actual source code."""
-        # Arrange & Act - Read the actual source file to verify methods
-        import os
-
-        # Get the path to the mugma.py file
-        artisanlib_path = os.path.join(os.path.dirname(__file__), '..', '..', '..', 'artisanlib')
-        mugma_path = os.path.join(artisanlib_path, 'mugma.py')
-
-        # Assert - Read and verify methods exist in source
-        with open(mugma_path, encoding='utf-8') as f:
-            source_content = f.read()
-
-        # Test that getter methods are defined
-        assert 'def getET(self) -> float:' in source_content
-        assert 'def getBT(self) -> float:' in source_content
-        assert 'def getFan(self) -> float:' in source_content
-        assert 'def getHeater(self) -> float:' in source_content
-        assert 'def getCatalyzer(self) -> float:' in source_content
-        assert 'def getSV(self) -> float:' in source_content
-        assert 'def resetReadings(self) -> None:' in source_content
-
-        # Test that async read method is defined
-        assert 'async def read_msg(self, stream: asyncio.StreamReader) -> None:' in source_content
 
     def test_mugma_data_processing_from_source_inspection(self) -> None:
         """Test Mugma data processing by inspecting the actual source code."""

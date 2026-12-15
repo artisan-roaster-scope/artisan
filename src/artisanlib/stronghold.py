@@ -116,7 +116,7 @@ def extractProfileStrongholdXLSX(file:str,
             if 'ET' in data and len(data['ET']) == tx_len:
                 res['temp1'] = data['ET'] # type:ignore[typeddict-item]
             else:
-                res['temp2'] = [-1.0]*tx_len
+                res['temp1'] = [-1.0]*tx_len
             if 'BT' in data and len(data['BT']) == tx_len:
                 res['temp2'] = data['BT'] # type:ignore[typeddict-item]
             else:
@@ -160,11 +160,11 @@ def extractProfileStrongholdXLSX(file:str,
 
                 res['specialevents'] = [e[0] for e in events]
                 res['specialeventstype'] = [e[1] for e in events]
-                res['specialeventsvalue'] = [eventsExternal2InternalValue(int(round(float(e[2])))) for e in events]
+                res['specialeventsvalue'] = [eventsExternal2InternalValue(round(float(e[2]))) for e in events]
                 res['specialeventsStrings'] = ['']*len(events)
                 res['etypes'] = [encodeLocalStrict(etype) for etype in alt_etypesdefault]
                 res['etypes'][0] = res['etypes'][1] + 'H'
-                res['etypes'][0] = res['etypes'][0] + 'S'
+                res['etypes'][1] = res['etypes'][1] + 'S'
 
             except Exception as e:  # pylint: disable=broad-except
                 _log.exception(e)

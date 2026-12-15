@@ -14,7 +14,7 @@ maintainers = [
 ]
 license = 'AGPLv3+'
 license-files = ['LICENSE']
-requires-python = '>=3.12'
+requires-python = '>=3.13'
 keywords = ['roasting', 'roast logging', 'speciality coffee']
 classifiers = [
     'Development Status :: 5 - Production/Stable',
@@ -24,17 +24,17 @@ classifiers = [
     'License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)',
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
     'Programming Language :: Python :: 3.14',
+    'Programming Language :: Python :: 3.15',
     'Programming Language :: Python :: 3 :: Only',
     'Programming Language :: Python :: Implementation :: CPython',
     'Topic :: Other/Nonlisted Topic'
 ]
 
 [project.urls]
-'Homepage' = 'https://artisan-scope.org/'
-'Documentation' = 'https://artisan-scope.org/docs/quick-start-guide/'
+'Homepage' = 'https://artisan.tools/'
+'Documentation' = 'https://docs.artisan.tools/desktop/'
 'Repository' = 'https://github.com/artisan-roaster-scope/artisan'
 'Issue Tracker' = 'https://github.com/artisan-roaster-scope/artisan/issues'
 'Changelog' = 'https://github.com/artisan-roaster-scope/artisan/blob/master/wiki/ReleaseHistory.md'
@@ -85,7 +85,7 @@ ignore-paths = [ "^uic/.*$",
 jobs = "0"
 
 # Minimum supported python version
-py-version = "3.12"
+py-version = "3.13"
 
 # Pickle collected data for later comparisons.
 persistent = "yes"
@@ -243,7 +243,7 @@ enable='''c-extension-no-member,'''
 [tool.mypy]
 files = ["*.py", "artisanlib/*.py", "plus/*.py", "test/**/*.py"]
 exclude = ['build', 'dist', 'uic', 'misc']
-python_version = "3.12"
+python_version = "3.13"
 
 # Ensure full coverage
 check_untyped_defs = true
@@ -309,8 +309,8 @@ lint.ignore = ["E501", "E741", "E402", "PLR0912", "PLR0913", "PLR0915", "PLR0917
 # Exclude a variety of commonly ignored directories.
 exclude = ["dist", "build", "proto", ".pytype", ".mypy_cache", ".git", ".venv", ".venv_universal", ".venv_arm"]
 
-# Assume Python 3.12
-target-version = "py312"
+# Assume Python 3.13
+target-version = "py313"
 
 [tool.ruff.lint.per-file-ignores]
 "uic/*.py" = ["UP004", "F401", "ARG002"]
@@ -327,7 +327,7 @@ exclude = ["proto"]
 reportMissingImports = true
 reportMissingTypeStubs = false
 
-pythonVersion = "3.12"
+pythonVersion = "3.13"
 pythonPlatform = "All"
 
 #typeCheckingMode = "strict" # "off", "basic", "strict"
@@ -348,6 +348,7 @@ reportUninitializedInstanceVariable = true
 ## pytest conf
 
 [tool.pytest.ini_options]
+asyncio_default_fixture_loop_scope = "function"
 minversion = "9.0"
 addopts = "-ra -v"
 testpaths = [
@@ -395,7 +396,7 @@ directory = ".htmlcov"
 ## codespell
 
 [tool.codespell]
-skip = '*.ts,./coverage,./build,./dist*,./htmlcov,./*.spec,*.svg'
+skip = '*.ts,./coverage,./build,./nsis_includes,./dist*,./htmlcov,./*.spec,*.svg,*.eps,*.ai,./test/sanity/data/*/*'
 count = ''
 quiet-level = 3
 ignore-words-list = 'Abd,ser,alog,nd,iterm,dout,te,commandi,dout,exitt,currenty,exaust,controle,coment,controle,outweight,everytime,sade,weightIn,weightin,Caf,caf,Equil'
@@ -412,14 +413,15 @@ include = [
 ]
 
 [tool.ty.rules]
-invalid-key = "ignore"
+invalid-typed-dict-key = "ignore" # was invalid-key
 invalid-argument-type = "ignore"
-invalid-method-override = "ignore"
+incompatible-method-override = "ignore" # was invalid-method-override
 invalid-assignment = "ignore"
 unknown-argument = "ignore"
-unresolved-attribute = "ignore"
-unresolved-import = "ignore"
-#unused-ignore-comment = "warn"
+missing-attribute = "ignore" # was unresolved-attribute
+non-literal-typed-dict-key = "ignore"
+import-not-found = "ignore"
+unused-ignore-comment = "ignore"
 #redundant-cast = "ignore"
 #possibly-unbound-attribute = "error"
 #possibly-unbound-import = "error"
@@ -439,7 +441,7 @@ project_excludes = [
     "**/uic*",
     "**/misc*",
 ]
-python_version = "3.12.0"
+python_version = "3.13.0"
 replace_imports_with_any = [
     "libusb_package.*",
     "uic.*",

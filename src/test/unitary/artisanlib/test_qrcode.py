@@ -3,7 +3,6 @@
 This module tests the QR code functionality including:
 - QRImage class implementation and PyQt6 integration
 - QR code generation with custom image factory
-- PyQt6/PyQt5 compatibility handling
 - QImage and QPixmap creation and manipulation
 - QPainter drawing operations for QR code rendering
 - QRlabel function for creating QR codes with URLs
@@ -35,7 +34,7 @@ import pytest
 
 
 @pytest.fixture(scope='session', autouse=True)
-def session_level_isolation() -> Generator[None, None, None]:
+def session_level_isolation() -> Generator[None]:
     """Session-level isolation fixture to prevent cross-file module contamination.
 
     This fixture ensures that external dependencies are properly isolated
@@ -188,39 +187,6 @@ class TestQRLabelFunction:
             mock_qr.add_data.assert_called_once_with(long_url)
             mock_qr.make.assert_called_once_with(fit=True)
 
-
-class TestPyQtCompatibility:
-    """Test PyQt6/PyQt5 compatibility handling."""
-
-    def test_pyqt6_import_success(self) -> None:
-        """Test successful PyQt6 import path."""
-        # Arrange & Act
-        with patch('artisanlib.qrcode.QImage'), patch('artisanlib.qrcode.QPixmap'), patch(
-            'artisanlib.qrcode.QPainter'
-        ), patch('artisanlib.qrcode.Qt'):
-
-            # Force reimport to test PyQt6 path
-            if 'artisanlib.qrcode' in sys.modules:
-                del sys.modules['artisanlib.qrcode']
-
-            # Import should succeed with PyQt6 mocks
-            from artisanlib import qrcode
-
-            # Assert - Module should be imported successfully
-            assert qrcode is not None
-            assert hasattr(qrcode, 'QRImage')
-            assert hasattr(qrcode, 'QRlabel')
-
-    def test_module_attributes_available_after_import(self) -> None:
-        """Test that all expected module attributes are available after import."""
-        # Arrange & Act
-        from artisanlib import qrcode
-
-        # Assert - All expected attributes should be available
-        assert hasattr(qrcode, 'QRImage')
-        assert hasattr(qrcode, 'QRlabel')
-        assert hasattr(qrcode, 'qrcode')  # qrcode library
-        assert hasattr(qrcode, 'QRCode')  # QRCode class from qrcode.main
 
 
 class TestQRImageInheritance:

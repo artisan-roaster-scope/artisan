@@ -35,7 +35,6 @@ from typing import override, Final, TYPE_CHECKING
 if TYPE_CHECKING:
     from artisanlib.main import ApplicationWindow # noqa: F401 # pylint: disable=unused-import
 
-from PyQt6.QtSvgWidgets import QSvgWidget
 from PyQt6.QtWidgets import (QApplication, QGroupBox, QHBoxLayout, # QCheckBox,
     QVBoxLayout, QLabel, QLineEdit, QDialogButtonBox, QWidget, QLayout)
 from PyQt6.QtCore import Qt, pyqtSlot
@@ -73,11 +72,12 @@ class Login(ArtisanDialog):
 
         basedir = os.path.join(getResourcePath(),'Icons')
         register_icon_path = os.path.join(basedir, ('user-add-01-stroke-rounded-dark.svg' if aw.app.darkmode else 'user-add-01-stroke-rounded-light.svg'))
+        from PyQt6.QtSvgWidgets import QSvgWidget
         self.register_icon = QSvgWidget(register_icon_path)
         self.register_icon.setMaximumSize(15,15)
 
         self.linkRegister = QLabel(
-            f'<small>{QApplication.translate('Plus','An artisan account unlocks more features.')} <a href="{config.register_url}">{QApplication.translate('Plus', 'Register')}</a></smalls>'
+            f'<small>{QApplication.translate('Plus','An artisan account unlocks more features.')} <a href="{config.pricing_url}">{QApplication.translate('Plus', 'Subscribe')}</a></smalls>'
         )
         self.linkRegister.setOpenExternalLinks(True)
         self.linkRegister.setStyleSheet(f"""
@@ -98,19 +98,6 @@ class Login(ArtisanDialog):
             }}
         """)
 
-        self.dialogbuttons = QDialogButtonBox(
-            QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel
-        )
-        self.setButtonTranslations(
-            self.dialogbuttons.button(QDialogButtonBox.StandardButton.Ok),
-            'OK',
-            QApplication.translate('Button', 'OK'),
-        )
-        self.setButtonTranslations(
-            self.dialogbuttons.button(QDialogButtonBox.StandardButton.Cancel),
-            'Cancel',
-            QApplication.translate('Button', 'Cancel'),
-        )
 
         self.dialogbuttons.accepted.connect(self.setCredentials)
         self.dialogbuttons.rejected.connect(self.reject)
@@ -118,9 +105,7 @@ class Login(ArtisanDialog):
         self.ok_button = self.dialogbuttons.button(QDialogButtonBox.StandardButton.Ok)
         if self.ok_button is not None:
             self.ok_button.setEnabled(False)
-            self.ok_button.setFocusPolicy(
-                Qt.FocusPolicy.StrongFocus
-            )
+
         self.cancel_button = self.dialogbuttons.button(QDialogButtonBox.StandardButton.Cancel)
         if self.cancel_button is not None:
             self.cancel_button.setDefault(True)
@@ -171,19 +156,19 @@ class Login(ArtisanDialog):
 
         registerIconLayout = QVBoxLayout()
         registerIconLayout.addStretch()
-        registerIconLayout.addWidget(self.register_icon)
+        registerIconLayout.addWidget(self.register_icon, Qt.AlignmentFlag.AlignCenter)
         registerIconLayout.addStretch()
-        registerIconLayout.setContentsMargins(0, 0, 0, 0) # (left, top, right, bottom)
+        registerIconLayout.setContentsMargins(0, 0, 0, 3) # (left, top, right, bottom)
 
         linkRegisterLayout = QHBoxLayout()
         linkRegisterLayout.addStretch()
         linkRegisterLayout.addLayout(registerIconLayout)
-        linkRegisterLayout.addWidget(self.linkRegister)
+        linkRegisterLayout.addWidget(self.linkRegister, Qt.AlignmentFlag.AlignCenter)
         linkRegisterLayout.addStretch()
 
         registerGroup:QGroupBox = QGroupBox()
         registerGroup.setLayout(linkRegisterLayout)
-        linkRegisterLayout.setContentsMargins(6, 0, 6, 3) # (left, top, right, bottom)
+        linkRegisterLayout.setContentsMargins(7, 6, 7, 4) # (left, top, right, bottom)
 
         linkResetLayout = QHBoxLayout()
         linkResetLayout.addStretch()
@@ -216,7 +201,7 @@ class Login(ArtisanDialog):
         layout.addWidget(credentialsGroup)
         layout.addSpacing(5)
         layout.addLayout(buttonLayout)
-        layout.setSpacing(10)
+        layout.setSpacing(15)
         layout.addWidget(registerGroup)
 #        layout.setContentsMargins(15, 15, 15, 15) # (left, top, right, bottom)
 

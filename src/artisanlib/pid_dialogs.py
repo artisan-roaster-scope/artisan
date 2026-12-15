@@ -35,17 +35,18 @@ if TYPE_CHECKING:
     from PyQt6.QtWidgets import QWidget # pylint: disable=unused-import
     from PyQt6.QtGui import QCloseEvent # pylint: disable=unused-import
 
-from artisanlib.util import stringfromseconds, stringtoseconds, comma2dot, toInt, toFloat, float2float
-from artisanlib.dialogs import ArtisanDialog
-from artisanlib.widgets import MyQComboBox, MyQDoubleSpinBox
-
 from PyQt6.QtCore import Qt, pyqtSlot, QRegularExpression, QSettings, QTimer
 from PyQt6.QtGui import QIntValidator, QRegularExpressionValidator
 from PyQt6.QtWidgets import (QApplication, QWidget, QLabel, QTableWidget, QPushButton,
     QComboBox, QHBoxLayout, QVBoxLayout, QCheckBox, QGridLayout, QGroupBox, QLineEdit,
-    QMessageBox, QRadioButton, QSpinBox, QStatusBar, QTabWidget, QDoubleSpinBox,
+    QRadioButton, QSpinBox, QStatusBar, QDoubleSpinBox,
     QTimeEdit, QLayout, QSizePolicy, QHeaderView, QButtonGroup, QFrame)
 
+
+from artisanlib.util import stringfromseconds, stringtoseconds, comma2dot, toInt, toFloat, float2float
+from artisanlib.dialogs import ArtisanDialog, artisan_question
+from artisanlib.widgets import MyQComboBox, MyQDoubleSpinBox, ArtisanMinorPushButton, ArtisanQTabWidget
+from artisanlib.styles import line_edit_style, spin_box_style, table_style, horizontal_header_style, vertical_header_style
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
 
@@ -77,24 +78,28 @@ class PID_DlgControl(ArtisanDialog):
 
         self.pidScheduleModeLabel = QLabel()
         self.pidSchedule0 = QSpinBox()
+        self.pidSchedule0.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSchedule0.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSchedule0.setRange(0,999)
         self.pidSchedule0.setSingleStep(10)
-        self.pidSchedule0.setValue(int(round(self.aw.pidcontrol.pidSchedule0)))
+        self.pidSchedule0.setValue(round(self.aw.pidcontrol.pidSchedule0))
         self.pidSchedule1 = QSpinBox()
+        self.pidSchedule1.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSchedule1.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSchedule1.setRange(0,999)
         self.pidSchedule1.setSingleStep(10)
-        self.pidSchedule1.setValue(int(round(self.aw.pidcontrol.pidSchedule1)))
+        self.pidSchedule1.setValue(round(self.aw.pidcontrol.pidSchedule1))
         self.pidSchedule2 = QSpinBox()
+        self.pidSchedule2.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSchedule2.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSchedule2.setRange(0,999)
         self.pidSchedule2.setSingleStep(10)
-        self.pidSchedule2.setValue(int(round(self.aw.pidcontrol.pidSchedule2)))
+        self.pidSchedule2.setValue(round(self.aw.pidcontrol.pidSchedule2))
 
         pidKpLabel = QLabel('kp')
 
         self.pidKp = QDoubleSpinBox()
+        self.pidKp.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKp.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKp.setRange(.0,9999.)
         self.pidKp.setSingleStep(.1)
@@ -102,6 +107,7 @@ class PID_DlgControl(ArtisanDialog):
         self.pidKp.setValue(self.aw.pidcontrol.pidKp)
 
         self.pidKp1 = QDoubleSpinBox()
+        self.pidKp1.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKp1.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKp1.setRange(.0,9999.)
         self.pidKp1.setSingleStep(.1)
@@ -109,6 +115,7 @@ class PID_DlgControl(ArtisanDialog):
         self.pidKp1.setValue(self.aw.pidcontrol.pidKp1)
 
         self.pidKp2 = QDoubleSpinBox()
+        self.pidKp2.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKp2.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKp2.setRange(.0,9999.)
         self.pidKp2.setSingleStep(.1)
@@ -119,6 +126,7 @@ class PID_DlgControl(ArtisanDialog):
         pidKiLabel = QLabel('ki')
 
         self.pidKi = QDoubleSpinBox()
+        self.pidKi.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKi.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKi.setRange(.0,9999.)
         self.pidKi.setSingleStep(.1)
@@ -126,6 +134,7 @@ class PID_DlgControl(ArtisanDialog):
         self.pidKi.setValue(self.aw.pidcontrol.pidKi)
 
         self.pidKi1 = QDoubleSpinBox()
+        self.pidKi1.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKi1.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKi1.setRange(.0,9999.)
         self.pidKi1.setSingleStep(.1)
@@ -133,6 +142,7 @@ class PID_DlgControl(ArtisanDialog):
         self.pidKi1.setValue(self.aw.pidcontrol.pidKi1)
 
         self.pidKi2 = QDoubleSpinBox()
+        self.pidKi2.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKi2.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKi2.setRange(.0,9999.)
         self.pidKi2.setSingleStep(.1)
@@ -143,6 +153,7 @@ class PID_DlgControl(ArtisanDialog):
         pidKdLabel = QLabel('kd')
 
         self.pidKd = QDoubleSpinBox()
+        self.pidKd.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKd.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKd.setRange(.0,9999.)
         self.pidKd.setSingleStep(.1)
@@ -150,6 +161,7 @@ class PID_DlgControl(ArtisanDialog):
         self.pidKd.setValue(self.aw.pidcontrol.pidKd)
 
         self.pidKd1 = QDoubleSpinBox()
+        self.pidKd1.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKd1.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKd1.setRange(.0,9999.)
         self.pidKd1.setSingleStep(.1)
@@ -157,6 +169,7 @@ class PID_DlgControl(ArtisanDialog):
         self.pidKd1.setValue(self.aw.pidcontrol.pidKd1)
 
         self.pidKd2 = QDoubleSpinBox()
+        self.pidKd2.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidKd2.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidKd2.setRange(.0,9999.)
         self.pidKd2.setSingleStep(.1)
@@ -235,10 +248,11 @@ class PID_DlgControl(ArtisanDialog):
 
 
         self.pidCycle = QSpinBox()
+        self.pidCycle.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidCycle.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidCycle.setRange(0,99999)
         self.pidCycle.setSingleStep(100)
-        self.pidCycle.setValue(int(self.aw.pidcontrol.pidCycle))
+        self.pidCycle.setValue(self.aw.pidcontrol.pidCycle)
         self.pidCycle.setSuffix(' ms')
         pidCycleLabel = QLabel(QApplication.translate('Label','Cycle'))
 
@@ -306,7 +320,10 @@ class PID_DlgControl(ArtisanDialog):
                 pidVBox.addLayout(pidCycleBox)
         if pid_controller != 0:
             # no setPID button for SoftwarePID (conf is set autommatically on leaving the dialog)
-            pidSetPID = QPushButton(QApplication.translate('Button','Set'))
+            pidSetPID = ArtisanMinorPushButton(QApplication.translate('Button','Set'),
+                'tick-01-stroke-rounded-white.svg',
+                'tick-01-stroke-rounded-dark.svg',
+                self.aw.app.darkmode)
             pidSetPID.clicked.connect(self.pidConf)
             pidSetPID.setFocusPolicy(Qt.FocusPolicy.NoFocus)
             pidSetBox = QHBoxLayout()
@@ -360,6 +377,7 @@ class PID_DlgControl(ArtisanDialog):
             self.negativeTargetRangeLimitFlag.setToolTip(QApplication.translate('Tooltip', 'Activate range limit for negative PID output slider'))
 
             self.positiveTargetMin = QSpinBox()
+            self.positiveTargetMin.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.positiveTargetMin.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.positiveTargetMin.setRange(0,100)
             self.positiveTargetMin.setSingleStep(10)
@@ -367,6 +385,7 @@ class PID_DlgControl(ArtisanDialog):
             self.positiveTargetMin.setToolTip(QApplication.translate('Tooltip', 'Positive output slider value at 0% duty'))
 
             self.positiveTargetMax = QSpinBox()
+            self.positiveTargetMax.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.positiveTargetMax.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.positiveTargetMax.setRange(0,100)
             self.positiveTargetMax.setSingleStep(10)
@@ -378,6 +397,7 @@ class PID_DlgControl(ArtisanDialog):
             self.positiveTargetMax.setValue(self.aw.pidcontrol.positiveTargetMax)
 
             self.negativeTargetMin = QSpinBox()
+            self.negativeTargetMin.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.negativeTargetMin.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.negativeTargetMin.setRange(0,100)
             self.negativeTargetMin.setSingleStep(10)
@@ -385,6 +405,7 @@ class PID_DlgControl(ArtisanDialog):
             self.negativeTargetMin.setToolTip(QApplication.translate('Tooltip', 'Negative output slider value at 0% duty'))
 
             self.negativeTargetMax = QSpinBox()
+            self.negativeTargetMax.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.negativeTargetMax.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.negativeTargetMax.setRange(0,100)
             self.negativeTargetMax.setSingleStep(10)
@@ -417,8 +438,10 @@ class PID_DlgControl(ArtisanDialog):
             self.invertControlFlag.setToolTip(QApplication.translate('Tooltip', 'If active, positive duties set negative outputs and negative ones the positive outputs'))
 
             controlVBox = QVBoxLayout()
+            controlVBox.addStretch()
             controlVBox.addLayout(controlSelectorLayout)
             controlVBox.addWidget(self.invertControlFlag)
+            controlVBox.addStretch()
 
             controlHBox = QHBoxLayout()
             controlHBox.addStretch()
@@ -439,6 +462,7 @@ class PID_DlgControl(ArtisanDialog):
         pidGrp.setContentsMargins(0,10,0,0)
 
         self.pidSV = QSpinBox()
+        self.pidSV.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSV.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSV.setRange(0,999)
         self.pidSV.setSingleStep(10)
@@ -447,17 +471,19 @@ class PID_DlgControl(ArtisanDialog):
         pidSVLabel = QLabel(QApplication.translate('Label','SV'))
 
         self.pidSVLookahead = QSpinBox()
+        self.pidSVLookahead.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSVLookahead.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSVLookahead.setRange(0,999)
         self.pidSVLookahead.setSingleStep(1)
-        self.pidSVLookahead.setValue(int(round(self.aw.pidcontrol.svLookahead)))
+        self.pidSVLookahead.setValue(round(self.aw.pidcontrol.svLookahead))
         self.pidSVLookahead.setSuffix(' s')
         self.pidSVLookahead.setToolTip(QApplication.translate('Tooltip', 'In background follow mode the set value (SV) is taken\nfrom the selected source signal with a positive time offset\nspecified by the lookahead'))
         pidSVLookaheadLabel = QLabel(QApplication.translate('Label','Lookahead'))
 
-
-
-        pidSetSV = QPushButton(QApplication.translate('Button','Set'))
+        pidSetSV = ArtisanMinorPushButton(QApplication.translate('Button','Set'),
+            'tick-01-stroke-rounded-white.svg',
+            'tick-01-stroke-rounded-dark.svg',
+            self.aw.app.darkmode)
         pidSetSV.clicked.connect(self.setSV)
         pidSetSV.setFocusPolicy(Qt.FocusPolicy.NoFocus)
 
@@ -465,7 +491,7 @@ class PID_DlgControl(ArtisanDialog):
         pidModeItems = [
             QApplication.translate('Label', 'Manual'),
             QApplication.translate('Label', 'Ramp/Soak'),
-            QApplication.translate('Label', 'Background')]
+            QApplication.translate('Label', 'Template')]
         self.pidMode = QComboBox()
         self.pidMode.addItems(pidModeItems)
         self.pidMode.setCurrentIndex(self.aw.pidcontrol.svMode)
@@ -482,19 +508,21 @@ class PID_DlgControl(ArtisanDialog):
         self.pidSVsliderFlag.setToolTip(QApplication.translate('Tooltip', 'Show the set value (SV) slider for manual input of the PID target'))
 
         self.pidSVSliderMin = QSpinBox()
+        self.pidSVSliderMin.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSVSliderMin.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSVSliderMin.setRange(0,999)
         self.pidSVSliderMin.setSingleStep(10)
-        self.pidSVSliderMin.setValue(max(0, min(999, int(self.aw.pidcontrol.svSliderMin))))
+        self.pidSVSliderMin.setValue(max(0, min(999, self.aw.pidcontrol.svSliderMin)))
         self.pidSVSliderMin.setToolTip(QApplication.translate('Tooltip', 'Lower limit of the set value (SV) slider'))
         pidSVSliderMinLabel = QLabel(QApplication.translate('Label','Min'))
         self.pidSVSliderMin.valueChanged.connect(self.sliderMinValueChangedSlot)
 
         self.pidSVSliderMax = QSpinBox()
+        self.pidSVSliderMax.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSVSliderMax.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSVSliderMax.setRange(0,999)
         self.pidSVSliderMax.setSingleStep(10)
-        self.pidSVSliderMax.setValue(max(0, min(999, int(self.aw.pidcontrol.svSliderMax))))
+        self.pidSVSliderMax.setValue(max(0, min(999, self.aw.pidcontrol.svSliderMax)))
         self.pidSVSliderMax.setToolTip(QApplication.translate('Tooltip', 'Upper limit of the set value (SV) slider'))
         pidSVSliderMaxLabel = QLabel(QApplication.translate('Label','Max'))
         self.pidSVSliderMax.valueChanged.connect(self.sliderMaxValueChangedSlot)
@@ -544,18 +572,20 @@ class PID_DlgControl(ArtisanDialog):
             svSyncBox.addStretch()
 
         self.dutyMin = QSpinBox()
+        self.dutyMin.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.dutyMin.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.dutyMin.setRange(-100,100)
         self.dutyMin.setSingleStep(10)
-        self.dutyMin.setValue(int(self.aw.pidcontrol.dutyMin))
+        self.dutyMin.setValue(self.aw.pidcontrol.dutyMin)
         self.dutyMin.setSuffix(' %')
         dutyMinLabel = QLabel(QApplication.translate('Label','Min'))
 
         self.dutyMax = QSpinBox()
+        self.dutyMax.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.dutyMax.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.dutyMax.setRange(-100,100)
         self.dutyMax.setSingleStep(10)
-        self.dutyMax.setValue(int(self.aw.pidcontrol.dutyMax))
+        self.dutyMax.setValue(self.aw.pidcontrol.dutyMax)
         self.dutyMax.setSuffix(' %')
         dutyMaxLabel = QLabel(QApplication.translate('Label','Max'))
 
@@ -575,10 +605,9 @@ class PID_DlgControl(ArtisanDialog):
         svGrpBox.addLayout(svSyncBox)
         svGrpBox.addStretch()
         svGrpBox.setSpacing(5)
-        svGrpBox.setContentsMargins(5,5,5,5) # left, top, right, bottom
         svGrp = QGroupBox(QApplication.translate('GroupBox','Set Value'))
         svGrp.setLayout(svGrpBox)
-        svGrp.setContentsMargins(0,10,0,0) # left, top, right, bottom
+        svGrpBox.setContentsMargins(5,10,5,0) # left, top, right, bottom
 
         pidBox = QHBoxLayout()
         pidBox.addWidget(pidGrp)
@@ -596,13 +625,14 @@ class PID_DlgControl(ArtisanDialog):
             dutyFilterBox = QHBoxLayout()
             dutyFilterBox.addWidget(self.dutyFilterFlag)
             dutyFilterBox.addStretch()
-            dutyFilterBox.setContentsMargins(0,0,0,0)
+            dutyFilterBox.setContentsMargins(5,15,5,0)
 
             self.pidDutySteps = QSpinBox()
+            self.pidDutySteps.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.pidDutySteps.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.pidDutySteps.setRange(1,10)
             self.pidDutySteps.setSingleStep(1)
-            self.pidDutySteps.setValue(int(self.aw.pidcontrol.dutySteps))
+            self.pidDutySteps.setValue(self.aw.pidcontrol.dutySteps)
             self.pidDutySteps.setSuffix(' %')
             self.pidDutySteps.setToolTip(QApplication.translate('Tooltip', 'Duty signal step size'))
             pidDutyStepsLabel = QLabel(QApplication.translate('Label','Steps'))
@@ -618,7 +648,7 @@ class PID_DlgControl(ArtisanDialog):
             dutyClampGrp.setToolTip(QApplication.translate('Tooltip', 'With just a positive output active, the PID duty ranges from 0% to 100%.\nWith just a negative output it ranges from -100% to 0%.\nWith both outputs active the range is -100% to 100%.\nThis range can be clamped by setting tighter minimum and maximum  limits.'))
 
             dutyGrid = QGridLayout()
-            dutyGrid.addWidget(pidDutyStepsLabel,0,0)
+            dutyGrid.addWidget(pidDutyStepsLabel,0,0,Qt.AlignmentFlag.AlignRight)
             dutyGrid.addWidget(self.pidDutySteps,0,1)
 
             dutyGrpBox = QVBoxLayout()
@@ -634,6 +664,7 @@ class PID_DlgControl(ArtisanDialog):
 
             pTermSPweightLabel = QLabel(QApplication.translate('Label','\u03B2'))
             self.pTermSPweightSpinBox = MyQDoubleSpinBox()
+            self.pTermSPweightSpinBox.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.pTermSPweightSpinBox.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.pTermSPweightSpinBox.setRange(0.0, self.aw.pidcontrol.pidPsetpointWeightMax)
             self.pTermSPweightSpinBox.setSingleStep(.1)
@@ -644,6 +675,7 @@ class PID_DlgControl(ArtisanDialog):
 
             dTermSPweightLabel = QLabel(QApplication.translate('Label','\u03B3'))
             self.dTermSPweightSpinBox = MyQDoubleSpinBox()
+            self.dTermSPweightSpinBox.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.dTermSPweightSpinBox.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.dTermSPweightSpinBox.setRange(0.0, self.aw.pidcontrol.pidDsetpointWeightMax)
             self.dTermSPweightSpinBox.setSingleStep(.1)
@@ -658,6 +690,7 @@ class PID_DlgControl(ArtisanDialog):
 
             derivativeFilterLabel = QLabel(QApplication.translate('Label','Derivative Filter'))
             self.dFilterSpinBox = QSpinBox()
+            self.dFilterSpinBox.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.dFilterSpinBox.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.dFilterSpinBox.setRange(0,5)
             self.dFilterSpinBox.setSingleStep(1)
@@ -713,6 +746,7 @@ class PID_DlgControl(ArtisanDialog):
 
             iLimitLabel = QLabel(QApplication.translate('Label','ILF'))
             self.iLimitSpinBox = MyQDoubleSpinBox()
+            self.iLimitSpinBox.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.iLimitSpinBox.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.iLimitSpinBox.setRange(0.0,1.0)
             self.iLimitSpinBox.setSingleStep(.1)
@@ -722,6 +756,7 @@ class PID_DlgControl(ArtisanDialog):
 
             dLimitLabel = QLabel(QApplication.translate('Label','Dlimit'))
             self.dLimitSpinBox = QSpinBox()
+            self.dLimitSpinBox.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.dLimitSpinBox.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.dLimitSpinBox.setRange(0,999)
             self.dLimitSpinBox.setSingleStep(1)
@@ -738,6 +773,7 @@ class PID_DlgControl(ArtisanDialog):
             LimitBox.setSpacing(3)
 
             self.SPthresholdSpinBox = QSpinBox()
+            self.SPthresholdSpinBox.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             self.SPthresholdSpinBox.setToolTip(QApplication.translate('Tooltip', 'Integral reset on target (SP) changes exceeding the limit'))
             self.SPthresholdSpinBox.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.SPthresholdSpinBox.setRange(0,100)
@@ -790,19 +826,20 @@ class PID_DlgControl(ArtisanDialog):
         if pid_controller != 0:
             self.createEvents.setEnabled(False)
 
-        self.loadPIDfromBackground = QCheckBox(QApplication.translate('CheckBox', 'Load p-i-d from background'))
-        self.loadPIDfromBackground.setToolTip(QApplication.translate('Tooltip', 'Load kp, ki, kd, PID Input, P on Error/Input and Lookahead settings from background profile'))
+        self.loadPIDfromBackground = QCheckBox(QApplication.translate('CheckBox', 'Load p-i-d from template'))
+        self.loadPIDfromBackground.setToolTip(QApplication.translate('Tooltip', 'Load kp, ki, kd, PID Input, P on Error/Input and Lookahead settings from template profile'))
         self.loadPIDfromBackground.setChecked(self.aw.pidcontrol.loadpidfrombackground)
         if pid_controller == 4:
             self.loadPIDfromBackground.setEnabled(False)
 
         flagsLayout = QHBoxLayout()
+        flagsLayout.addStretch()
         flagsLayout.addWidget(self.startPIDonCHARGE)
-        flagsLayout.addSpacing(10)
+        flagsLayout.addSpacing(20)
         flagsLayout.addWidget(self.stopPIDonDROP)
-        flagsLayout.addSpacing(10)
+        flagsLayout.addSpacing(20)
         flagsLayout.addWidget(self.createEvents)
-        flagsLayout.addSpacing(10)
+        flagsLayout.addSpacing(20)
         flagsLayout.addWidget(self.loadPIDfromBackground)
         flagsLayout.addSpacing(10) # to avoid cutting the last flag label (layout bug!)
         flagsLayout.addStretch()
@@ -814,6 +851,7 @@ class PID_DlgControl(ArtisanDialog):
 
         labelLabel = QLabel(QApplication.translate('Label', 'Label'))
         self.labelEdit = QLineEdit()
+        self.labelEdit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
 
         labelRow = QHBoxLayout()
         labelRow.addStretch()
@@ -871,6 +909,7 @@ class PID_DlgControl(ArtisanDialog):
         for i in range(self.aw.pidcontrol.svLen):
             n = i+1
             svwidget = QSpinBox()
+            svwidget.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             svwidget.setAlignment(Qt.AlignmentFlag.AlignRight)
             svwidget.setRange(0,999)
             svwidget.setSingleStep(10)
@@ -880,10 +919,12 @@ class PID_DlgControl(ArtisanDialog):
                 svwidget.setSuffix(' C')
             self.SVWidgets.append(svwidget)
             rampwidget = QTimeEdit()
+            rampwidget.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             rampwidget.setDisplayFormat('mm:ss')
             rampwidget.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.RampWidgets.append(rampwidget)
             soakwidget = QTimeEdit()
+            soakwidget.setStyleSheet(spin_box_style(self.aw.app.darkmode))
             soakwidget.setDisplayFormat('mm:ss')
             soakwidget.setAlignment(Qt.AlignmentFlag.AlignRight)
             self.SoakWidgets.append(soakwidget)
@@ -905,6 +946,7 @@ class PID_DlgControl(ArtisanDialog):
             self.BeepWidgets.append(beepwidget)
             # description
             descriptionwidget = QLineEdit()
+            descriptionwidget.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             descriptionwidget.setCursorPosition(0)
             self.DescriptionWidgets.append(descriptionwidget)
             rsGrid.addWidget(QLabel(str(n)),n,0)
@@ -916,18 +958,24 @@ class PID_DlgControl(ArtisanDialog):
             rsGrid.addWidget(self.DescriptionWidgets[i],n,6)
 
         ############################
-        importButton = QPushButton(QApplication.translate('Button','Load'))
+        importButton = ArtisanMinorPushButton(QApplication.translate('Button','Load'),
+                'file-02-stroke-rounded-white.svg',
+                'file-02-stroke-rounded-dark.svg',
+                self.aw.app.darkmode)
         importButton.setMinimumWidth(80)
         importButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         importButton.clicked.connect(self.importrampsoaks)
-        exportButton = QPushButton(QApplication.translate('Button','Save'))
+        exportButton = ArtisanMinorPushButton(QApplication.translate('Button','Save'),
+                'save-stroke-rounded-white.svg',
+                'save-stroke-rounded-dark.svg',
+                self.aw.app.darkmode)
         exportButton.setMinimumWidth(80)
         exportButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         exportButton.clicked.connect(self.exportrampsoaks)
         self.loadRampSoakFromProfile = QCheckBox(QApplication.translate('CheckBox', 'Load from profile'))
         self.loadRampSoakFromProfile.setChecked(self.aw.pidcontrol.loadRampSoakFromProfile)
         self.loadRampSoakFromProfile.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        self.loadRampSoakFromBackground = QCheckBox(QApplication.translate('CheckBox', 'Load from background'))
+        self.loadRampSoakFromBackground = QCheckBox(QApplication.translate('CheckBox', 'Load from template'))
         self.loadRampSoakFromBackground.setChecked(self.aw.pidcontrol.loadRampSoakFromBackground)
         self.loadRampSoakFromBackground.setFocusPolicy(Qt.FocusPolicy.NoFocus)
 
@@ -942,11 +990,17 @@ class PID_DlgControl(ArtisanDialog):
 
         okButton = QPushButton(QApplication.translate('Button','OK'))
         okButton.clicked.connect(self.okAction)
-        onButton = QPushButton(QApplication.translate('Button','On'))
+        onButton = ArtisanMinorPushButton(QApplication.translate('Button','On'),
+            'one-square-stroke-rounded-white.svg',
+            'one-square-stroke-rounded-dark.svg',
+            self.aw.app.darkmode)
         onButton.setToolTip(QApplication.translate('Tooltip', 'Turn PID ON'))
         onButton.clicked.connect(self.pidONAction)
         onButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        offButton = QPushButton(QApplication.translate('Button','Off'))
+        offButton = ArtisanMinorPushButton(QApplication.translate('Button','Off'),
+            'zero-square-stroke-rounded-white.svg',
+            'zero-square-stroke-rounded-dark.svg',
+            self.aw.app.darkmode)
         offButton.clicked.connect(self.pidOFFAction)
         offButton.setToolTip(QApplication.translate('Tooltip', 'Turn PID OFF'))
         offButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
@@ -957,12 +1011,13 @@ class PID_DlgControl(ArtisanDialog):
         okButtonLayout.addWidget(self.rsfile)
         okButtonLayout.addStretch()
         okButtonLayout.addWidget(okButton)
-        okButtonLayout.setContentsMargins(0,0,0,0)
+        okButtonLayout.setContentsMargins(5,0,5,0)
+        okButtonLayout.setSpacing(10)
         tab1Layout.setContentsMargins(0,0,0,0) # left, top, right, bottom
         tab1Layout.setSpacing(5)
         tab2Layout.setContentsMargins(10,10,10,10)
         tab2Layout.setSpacing(5)
-        self.tabWidget = QTabWidget()
+        self.tabWidget = ArtisanQTabWidget()
         C1Widget = QWidget()
         C1Widget.setLayout(tab1Layout)
         self.tabWidget.addTab(C1Widget,QApplication.translate('Tab','PID'))
@@ -1003,9 +1058,11 @@ class PID_DlgControl(ArtisanDialog):
             DescriptionWidgets:list[QLineEdit] = []
             labelLabel = QLabel(QApplication.translate('Label', 'Label'))
             labelEdit = QLineEdit()
+            labelEdit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             for i in range(self.aw.pidcontrol.svLen):
                 n = i+1
                 svwidget = QSpinBox()
+                svwidget.setStyleSheet(spin_box_style(self.aw.app.darkmode))
                 svwidget.setAlignment(Qt.AlignmentFlag.AlignRight)
                 svwidget.setRange(0,999)
                 svwidget.setSingleStep(10)
@@ -1015,10 +1072,12 @@ class PID_DlgControl(ArtisanDialog):
                     svwidget.setSuffix(' C')
                 SVWidgets.append(svwidget)
                 rampwidget = QTimeEdit()
+                rampwidget.setStyleSheet(spin_box_style(self.aw.app.darkmode))
                 rampwidget.setDisplayFormat('mm:ss')
                 rampwidget.setAlignment(Qt.AlignmentFlag.AlignRight)
                 RampWidgets.append(rampwidget)
                 soakwidget = QTimeEdit()
+                soakwidget.setStyleSheet(spin_box_style(self.aw.app.darkmode))
                 soakwidget.setDisplayFormat('mm:ss')
                 soakwidget.setAlignment(Qt.AlignmentFlag.AlignRight)
                 SoakWidgets.append(soakwidget)
@@ -1040,6 +1099,7 @@ class PID_DlgControl(ArtisanDialog):
                 BeepWidgets.append(beepwidget)
                 # description
                 descwidget = QLineEdit()
+                descwidget.setStyleSheet(line_edit_style(self.aw.app.darkmode))
                 descwidget.setCursorPosition(0)
                 DescriptionWidgets.append(descwidget)
                 #
@@ -1080,7 +1140,10 @@ class PID_DlgControl(ArtisanDialog):
             RSnTabWidget.setLayout(RSnTabLayout)
             self.tabWidget.addTab(RSnTabWidget,QApplication.translate('Tab','RS')+str(j+1))
 
-            setRSnButton = QPushButton(QApplication.translate('Button','RS')+str(j+1))
+            setRSnButton = ArtisanMinorPushButton(QApplication.translate('Button','RS')+str(j+1),
+                'tick-01-stroke-rounded-white.svg',
+                'tick-01-stroke-rounded-dark.svg',
+                self.aw.app.darkmode)
             setRSnButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
             setRSnButton.clicked.connect(self.setRS)
             self.RSnButtons.append(setRSnButton)
@@ -1378,7 +1441,7 @@ class PID_DlgControl(ArtisanDialog):
     def setRS(self, _:bool = False) -> None:
         try:
             sender = self.sender()
-            assert isinstance(sender, QPushButton)
+            assert isinstance(sender, ArtisanMinorPushButton)
             n = self.RSnButtons.index(sender)
             self.aw.pidcontrol.svLabel = self.getRSnSVLabel(n)
             self.aw.pidcontrol.svValues = self.getRSnSVvalues(n)
@@ -1398,11 +1461,11 @@ class PID_DlgControl(ArtisanDialog):
     def getRSnSVvalues(self, n:int) -> list[float]:
         return [w.value() for w in self.RSnTab_SVWidgets[n]]
     def getRSnSVramps(self, n:int) -> list[int]:
-        return [int(round(self.aw.QTime2time(w.time()))) for w in self.RSnTab_RampWidgets[n]]
+        return [round(self.aw.QTime2time(w.time())) for w in self.RSnTab_RampWidgets[n]]
     def getRSnSVsoaks(self, n:int) -> list[int]:
-        return [int(round(self.aw.QTime2time(w.time()))) for w in self.RSnTab_SoakWidgets[n]]
+        return [round(self.aw.QTime2time(w.time())) for w in self.RSnTab_SoakWidgets[n]]
     def getRSnSVactions(self, n:int) -> list[int]:
-        return [int(w.currentIndex()) - 1 for w in self.RSnTab_ActionWidgets[n]]
+        return [w.currentIndex() - 1 for w in self.RSnTab_ActionWidgets[n]]
     def getRSnSVbeeps(self, n:int) -> list[bool]:
         res:list[bool] = []
         for w in self.RSnTab_BeepWidgets[n]:
@@ -1423,7 +1486,7 @@ class PID_DlgControl(ArtisanDialog):
         self.RSnTab_LabelWidgets[n].setText(self.aw.pidcontrol.RS_svLabels[n])
     def setRSnSVvalues(self, n:int) -> None:
         for i in range(self.aw.pidcontrol.svLen):
-            self.RSnTab_SVWidgets[n][i].setValue(int(round(self.aw.pidcontrol.RS_svValues[n][i])))
+            self.RSnTab_SVWidgets[n][i].setValue(round(self.aw.pidcontrol.RS_svValues[n][i]))
     def setRSnSVramps(self, n:int) -> None:
         for i in range(self.aw.pidcontrol.svLen):
             self.RSnTab_RampWidgets[n][i].setTime(self.aw.time2QTime(self.aw.pidcontrol.RS_svRamps[n][i]))
@@ -1463,6 +1526,7 @@ class PID_DlgControl(ArtisanDialog):
             self.aw.pidcontrol.svRamps = rampsoaks['svRamps']
             self.aw.pidcontrol.svSoaks = rampsoaks['svSoaks']
             self.aw.pidcontrol.svActions = rampsoaks['svActions']
+            self.aw.pidcontrol.RS_total_time = self.aw.pidcontrol.RStotalTime(self.aw.pidcontrol.svRamps,self.aw.pidcontrol.svSoaks)
             self.aw.pidcontrol.svBeeps = rampsoaks['svBeeps']
             self.aw.pidcontrol.svDescriptions = rampsoaks['svDescriptions']
             self.aw.qmc.rsfile = filename
@@ -1512,15 +1576,15 @@ class PID_DlgControl(ArtisanDialog):
             self.aw.pidcontrol.svLabel = self.labelEdit.text()
             for i in range(self.aw.pidcontrol.svLen):
                 self.aw.pidcontrol.svValues[i] = self.SVWidgets[i].value()
-                self.aw.pidcontrol.svRamps[i] = int(round(self.aw.QTime2time(self.RampWidgets[i].time())))
-                self.aw.pidcontrol.svSoaks[i] = int(round(self.aw.QTime2time(self.SoakWidgets[i].time())))
-                self.aw.pidcontrol.svActions[i] = int(self.ActionWidgets[i].currentIndex()) - 1
+                self.aw.pidcontrol.svRamps[i] = round(self.aw.QTime2time(self.RampWidgets[i].time()))
+                self.aw.pidcontrol.svSoaks[i] = round(self.aw.QTime2time(self.SoakWidgets[i].time()))
+                self.aw.pidcontrol.svActions[i] = self.ActionWidgets[i].currentIndex() - 1
                 layout = self.BeepWidgets[i].layout()
                 if layout is not None:
                     layoutItem = layout.itemAt(1)
                     if layoutItem is not None:
                         beep = cast(QCheckBox, layoutItem.widget())
-                        self.aw.pidcontrol.svBeeps[i] = bool(beep.isChecked())
+                        self.aw.pidcontrol.svBeeps[i] = beep.isChecked()
                 self.aw.pidcontrol.svDescriptions[i] = self.DescriptionWidgets[i].text()
         finally:
             if self.aw.qmc.rampSoakSemaphore.available() < 1:
@@ -1531,7 +1595,7 @@ class PID_DlgControl(ArtisanDialog):
             self.aw.qmc.rampSoakSemaphore.acquire(1)
             self.labelEdit.setText(self.aw.pidcontrol.svLabel)
             for i in range(self.aw.pidcontrol.svLen):
-                self.SVWidgets[i].setValue(int(round(self.aw.pidcontrol.svValues[i])))
+                self.SVWidgets[i].setValue(round(self.aw.pidcontrol.svValues[i]))
                 self.RampWidgets[i].setTime(self.aw.time2QTime(self.aw.pidcontrol.svRamps[i]))
                 self.SoakWidgets[i].setTime(self.aw.time2QTime(self.aw.pidcontrol.svSoaks[i]))
                 self.ActionWidgets[i].setCurrentIndex(self.aw.pidcontrol.svActions[i] + 1)
@@ -1646,12 +1710,12 @@ class PID_DlgControl(ArtisanDialog):
             self.aw.pidcontrol.dutyMax = max(self.dutyMin.value(),self.dutyMax.value())
             self.aw.pidcontrol.dutySteps = self.pidDutySteps.value()
 #            self.aw.pidcontrol.derivative_filter = int(self.derivativeFilterFlag.isChecked())
-            self.aw.pidcontrol.derivative_filter = int(self.dFilterSpinBox.value())
+            self.aw.pidcontrol.derivative_filter = self.dFilterSpinBox.value()
             self.aw.pidcontrol.duty_filter = int(self.dutyFilterFlag.isChecked())
             self.aw.pidcontrol.sv_filter = int(self.svFilterFlag.isChecked())
-            self.aw.pidcontrol.pidDlimit = int(self.dLimitSpinBox.value())
+            self.aw.pidcontrol.pidDlimit = self.dLimitSpinBox.value()
             self.aw.pidcontrol.pidIlimitFactor = self.iLimitSpinBox.value()
-            self.aw.pidcontrol.pidIRoCthreshold = int(self.SPthresholdSpinBox.value())
+            self.aw.pidcontrol.pidIRoCthreshold = self.SPthresholdSpinBox.value()
             self.aw.pidcontrol.pidIWP = self.IWPFlag.isChecked()
             self.aw.pidcontrol.pidIRoC = self.IRoCFlag.isChecked()
             #- Gain Scheduling
@@ -1987,6 +2051,7 @@ class PXRpidDlgControl(PXpidDlgControl):
         tab2getsvbutton = QPushButton(QApplication.translate('Button','Read SV'))
         tab2getsvbutton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.readsvedit = QLineEdit()
+        self.readsvedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
         tab2svbutton.clicked.connect(self.setsv)
         tab2getsvbutton.clicked.connect(self.getsv)
         svwarning1 = QLabel('<CENTER><b>' + QApplication.translate('Label', 'WARNING') + '</b><br>'
@@ -1997,6 +2062,7 @@ class PXRpidDlgControl(PXpidDlgControl):
                             + QApplication.translate('Label', 'After <u>writing</u> an adjustment,<br>never power down the pid<br>for the next 5 seconds <br>or the pid may never recover.') + '<br>'
                             + QApplication.translate('Label', 'Read operations manual') + '</CENTER>')
         self.svedit = QLineEdit()
+        self.svedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
         self.svedit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.svedit))
         #TAB 3
         button_p = QPushButton(QApplication.translate('Button','Set p'))
@@ -2011,6 +2077,8 @@ class PXRpidDlgControl(PXpidDlgControl):
         self.pedit = QLineEdit(str(self.aw.fujipid.PXR['p'][0]))
         self.iedit = QLineEdit(str(self.aw.fujipid.PXR['i'][0]))
         self.dedit = QLineEdit(str(self.aw.fujipid.PXR['d'][0]))
+        for qedit in [self.pedit, self.iedit, self.dedit]:
+            qedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
         self.pedit.setMaximumWidth(60)
         self.iedit.setMaximumWidth(60)
         self.dedit.setMaximumWidth(60)
@@ -2032,6 +2100,8 @@ class PXRpidDlgControl(PXpidDlgControl):
         #TAB4
         #table for setting segments
         self.segmenttable = QTableWidget()
+        self.segmenttable.setStyleSheet(table_style(self.aw.app.darkmode))
+        self.segmenttable.setShowGrid(False)
         self.createsegmenttable()
         #****************************   TAB5 WIDGETS
         BTthermolabelnote = QLabel(QApplication.translate('Label','NOTE: BT Thermocouple type is not stored in the Artisan settings'))
@@ -2075,16 +2145,17 @@ class PXRpidDlgControl(PXpidDlgControl):
 
 
         # Follow Background
-        self.followBackground = QCheckBox(QApplication.translate('CheckBox', 'Follow Background'))
+        self.followBackground = QCheckBox(QApplication.translate('CheckBox', 'Follow Template'))
         self.followBackground.setChecked(self.aw.fujipid.followBackground)
         self.followBackground.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.followBackground.stateChanged.connect(self.changeFollowBackground)         #toggle
         # Follow Background Lookahead
         self.pidSVLookahead = QSpinBox()
+        self.pidSVLookahead.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSVLookahead.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSVLookahead.setRange(0,999)
         self.pidSVLookahead.setSingleStep(1)
-        self.pidSVLookahead.setValue(int(round(self.aw.fujipid.lookahead)))
+        self.pidSVLookahead.setValue(round(self.aw.fujipid.lookahead))
         self.pidSVLookahead.setSuffix(' s')
         self.pidSVLookahead.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.pidSVLookahead.valueChanged.connect(self.changeLookAhead)
@@ -2185,7 +2256,7 @@ class PXRpidDlgControl(PXpidDlgControl):
         tab5Layout.addWidget(PointButtonBT)
         tab5Layout.addStretch()
         ###################################
-        TabWidget = QTabWidget()
+        TabWidget = ArtisanQTabWidget()
         C1Widget = QWidget()
         C1Widget.setLayout(buttonMasterLayout)
         TabWidget.addTab(C1Widget,QApplication.translate('Tab','RS'))
@@ -2230,7 +2301,7 @@ class PXRpidDlgControl(PXpidDlgControl):
 
     @pyqtSlot(int)
     def changeLookAhead(self, _:int) -> None:
-        self.aw.fujipid.lookahead = int(self.pidSVLookahead.value())
+        self.aw.fujipid.lookahead = self.pidSVLookahead.value()
 
     @pyqtSlot(int)
     def changeFollowBackground(self, _:int) -> None:
@@ -2258,35 +2329,35 @@ class PXRpidDlgControl(PXpidDlgControl):
                    (0,0,0,0,1,1,1,1),
                    (1,1,1,1,1,1,1,1))
         self.aw.fujipid.PXR['rampsoakpattern'][0] = self.patternComboBox.currentIndex()
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][0]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][0]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs1.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs1.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][1]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][1]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs2.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs2.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][2]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][2]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs3.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs3.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][3]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][3]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs4.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs4.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][4]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][4]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs5.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs5.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][5]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][5]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs6.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs6.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][6]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][6]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs7.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs7.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][7]:
+        if pattern[int(self.aw.fujipid.PXR['rampsoakpattern'][0])][7]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs8.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs8.setStyleSheet('background-color:white;')
@@ -2351,14 +2422,14 @@ class PXRpidDlgControl(PXpidDlgControl):
 
     @pyqtSlot(bool)
     def setsv(self, _:bool = False) -> None:
-        self.svedit.setText(comma2dot(str(self.svedit.text())))
+        self.svedit.setText(comma2dot(self.svedit.text()))
         if self.svedit.text() != '':
             newSVvalue = int(float(self.svedit.text())*10) #multiply by 10 because of decimal point
             if self.aw.ser.useModbusPort:
                 reg = self.aw.modbus.address2register(self.aw.fujipid.PXR['sv0'][1],6)
                 self.aw.modbus.writeSingleRegister(self.aw.ser.controlETpid[1],reg,newSVvalue)
                 message = QApplication.translate('StatusBar','SV successfully set to {0}').format(self.svedit.text())
-                self.aw.fujipid.PXR['sv0'][0] = float(str(self.svedit.text()))
+                self.aw.fujipid.PXR['sv0'][0] = float(self.svedit.text())
                 self.status.showMessage(message,5000)
                 #record command as an Event
                 strcommand = f'SETSV::{newSVvalue/10.:.1f}'
@@ -2368,7 +2439,7 @@ class PXRpidDlgControl(PXpidDlgControl):
                 r = self.aw.ser.sendFUJIcommand(command,8)
                 if r == command:
                     message = QApplication.translate('StatusBar','SV successfully set to {0}').format(self.svedit.text())
-                    self.aw.fujipid.PXR['sv0'][0] = float(str(self.svedit.text()))
+                    self.aw.fujipid.PXR['sv0'][0] = float(self.svedit.text())
                     self.status.showMessage(message,5000)
                     #record command as an Event
                     strcommand = f'SETSV::{newSVvalue/10.:.1f}'
@@ -2501,19 +2572,24 @@ class PXRpidDlgControl(PXpidDlgControl):
         string =  QApplication.translate('Message','The rampsoak-mode tells how to start and end the ramp/soak') + '\n\n'
         string += QApplication.translate('Message','Your rampsoak mode in this pid is:') + '\n\n'
         string += QApplication.translate('Message','Mode = {0}').format(mode[0]) + '\n'
-        string += '-----------------------------------------------------------------------\n'
+        string += '-----------------------------------------------------------------\n'
         string += QApplication.translate('Message','Start to run from PV value: {0}').format(mode[1]) + '\n'
         string += QApplication.translate('Message','End output status at the end of ramp/soak: {0}').format(mode[2]) + '\n'
         string += QApplication.translate('Message','Output status while ramp/soak operation set to OFF: {0}').format(mode[3]) + '\n'
         string += QApplication.translate('Message','\nRepeat Operation at the end: {0}').format(mode[4]) + '\n'
-        string += '-----------------------------------------------------------------------\n'
+        string += '-----------------------------------------------------------------\n'
         string += QApplication.translate('Message','Recommended Mode = 0') + '\n\n'
         string += QApplication.translate('Message','If you need to change it, change it now and come back later') + '\n'
-        string += QApplication.translate('Message','Use the Parameter Loader Software by Fuji if you need to\n\n') + '\n\n\n'
+        string += QApplication.translate('Message','Use the Parameter Loader Software by Fuji if you need to\n\n')
         string += QApplication.translate('Message','Continue?')
-        reply = QMessageBox.question(self.aw,QApplication.translate('Message','Ramp Soak start-end mode'),string,
-                            QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
-        if reply == QMessageBox.StandardButton.Yes:
+#        reply = QMessageBox.question(self.aw,QApplication.translate('Message','Ramp Soak start-end mode'),string,
+#                            QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
+#        if reply == QMessageBox.StandardButton.Yes:
+#            return 1
+#        return 0
+        if artisan_question(self, self.aw,
+                string,
+                QApplication.translate('Message','Ramp Soak start-end mode')):
             return 1
         return 0
 
@@ -2649,20 +2725,20 @@ class PXRpidDlgControl(PXpidDlgControl):
 
     @pyqtSlot(bool)
     def setpid_p(self, _:bool = False) -> None:
-        if str(self.pedit.text()).isdigit():
-            p = int(str(self.pedit.text()))
+        if self.pedit.text().isdigit():
+            p = int(self.pedit.text())
             self.aw.fujipid.setpidPXR('p',p)
 
     @pyqtSlot(bool)
     def setpid_i(self, _:bool = False) -> None:
-        if str(self.iedit.text()).isdigit():
-            i = int(str(self.iedit.text()))
+        if self.iedit.text().isdigit():
+            i = int(self.iedit.text())
             self.aw.fujipid.setpidPXR('i',i)
 
     @pyqtSlot(bool)
     def setpid_d(self, _:bool = False) -> None:
-        if str(self.dedit.text()).isdigit():
-            d = int(str(self.dedit.text()))
+        if self.dedit.text().isdigit():
+            d = int(self.dedit.text())
             self.aw.fujipid.setpidPXR('d',d)
 
     def createsegmenttable(self) -> None:
@@ -2675,9 +2751,14 @@ class PXRpidDlgControl(PXpidDlgControl):
         self.segmenttable.setSelectionBehavior(QTableWidget.SelectionBehavior.SelectRows)
         self.segmenttable.setSelectionMode(QTableWidget.SelectionMode.SingleSelection)
         self.segmenttable.setShowGrid(True)
+        horizontal_header = self.segmenttable.horizontalHeader()
+        if horizontal_header is not None:
+            horizontal_header.setStyleSheet(horizontal_header_style(self.aw.app.darkmode))
         vheader: QHeaderView|None = self.segmenttable.verticalHeader()
         if vheader is not None:
             vheader.setSectionResizeMode(QHeaderView.ResizeMode.Fixed)
+            vheader.setStyleSheet(vertical_header_style(self.aw.app.darkmode))
+            vheader.setDefaultAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignVCenter)
         regextime = QRegularExpression(r'^-?[0-9]?[0-9]?[0-9]:[0-5][0-9]$')
         #populate table
         for i in range(8):
@@ -2687,11 +2768,14 @@ class PXRpidDlgControl(PXpidDlgControl):
             soakkey = 'segment' + str(i+1) + 'soak'
 
             svedit = QLineEdit(str(self.aw.fujipid.PXR[svkey][0]))
+            svedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             svedit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, svedit))
             rampedit = QLineEdit(stringfromseconds(self.aw.fujipid.PXR[rampkey][0]))
             rampedit.setValidator(QRegularExpressionValidator(regextime,self))
+            rampedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             soakedit  = QLineEdit(stringfromseconds(self.aw.fujipid.PXR[soakkey][0]))
             soakedit.setValidator(QRegularExpressionValidator(regextime,self))
+            soakedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             setButton = QPushButton(QApplication.translate('Button','Set'))
             setButton.clicked.connect(self.setsegment)
             setButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
@@ -2713,9 +2797,9 @@ class PXRpidDlgControl(PXpidDlgControl):
         svedit = cast(QLineEdit, self.segmenttable.cellWidget(i,0))
         rampedit = cast(QLineEdit, self.segmenttable.cellWidget(i,1))
         soakedit = cast(QLineEdit, self.segmenttable.cellWidget(i,2))
-        sv = float(comma2dot(str(svedit.text())))
-        ramp = stringtoseconds(str(rampedit.text()))
-        soak = stringtoseconds(str(soakedit.text()))
+        sv = float(comma2dot(svedit.text()))
+        ramp = stringtoseconds(rampedit.text())
+        soak = stringtoseconds(soakedit.text())
         svkey = 'segment' + str(idn) + 'sv'
         rampkey = 'segment' + str(idn) + 'ramp'
         soakkey = 'segment' + str(idn) + 'soak'
@@ -2817,11 +2901,20 @@ class PXG4pidDlgControl(PXpidDlgControl):
         self.patternComboBox.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.patternComboBox.currentIndexChanged.connect(self.paintlabels)
         self.paintlabels()
-        button_load = QPushButton(QApplication.translate('Button','Load'))
+        button_load = ArtisanMinorPushButton(QApplication.translate('Button','Load'),
+                'file-02-stroke-rounded-white.svg',
+                'file-02-stroke-rounded-dark.svg',
+                self.aw.app.darkmode)
         button_load.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        button_save = QPushButton(QApplication.translate('Button','Save'))
+        button_save = ArtisanMinorPushButton(QApplication.translate('Button','Save'),
+                'save-stroke-rounded-white.svg',
+                'save-stroke-rounded-dark.svg',
+                self.aw.app.darkmode)
         button_save.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        button_writeall = QPushButton(QApplication.translate('Button','Write All'))
+        button_writeall = ArtisanMinorPushButton(QApplication.translate('Button','Write All'),
+            'update-white.svg',
+            'update-dark.svg',
+            self.aw.app.darkmode)
         button_writeall.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         patternlabel = QLabel(QApplication.translate('Label','Pattern'))
         patternlabel.setAlignment(Qt.AlignmentFlag.AlignRight)
@@ -2876,16 +2969,17 @@ class PXG4pidDlgControl(PXpidDlgControl):
         buttonRampSoakLayout2.addWidget(self.label_rs16)
 
         # Follow Background
-        self.followBackground = QCheckBox(QApplication.translate('CheckBox', 'Follow Background'))
+        self.followBackground = QCheckBox(QApplication.translate('CheckBox', 'Follow Template'))
         self.followBackground.setChecked(self.aw.fujipid.followBackground)
         self.followBackground.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.followBackground.stateChanged.connect(self.changeFollowBackground)         #toggle
         # Follow Background Lookahead
         self.pidSVLookahead = QSpinBox()
+        self.pidSVLookahead.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSVLookahead.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSVLookahead.setRange(0,999)
         self.pidSVLookahead.setSingleStep(1)
-        self.pidSVLookahead.setValue(int(round(self.aw.fujipid.lookahead)))
+        self.pidSVLookahead.setValue(round(self.aw.fujipid.lookahead))
         self.pidSVLookahead.setSuffix(' s')
         self.pidSVLookahead.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.pidSVLookahead.valueChanged.connect(self.changeLookAhead)
@@ -2932,20 +3026,10 @@ class PXG4pidDlgControl(PXpidDlgControl):
         self.sv5edit = QLineEdit(str(self.aw.fujipid.PXG4['sv5'][0]))
         self.sv6edit = QLineEdit(str(self.aw.fujipid.PXG4['sv6'][0]))
         self.sv7edit = QLineEdit(str(self.aw.fujipid.PXG4['sv7'][0]))
-        self.sv1edit.setMaximumWidth(80)
-        self.sv2edit.setMaximumWidth(80)
-        self.sv3edit.setMaximumWidth(80)
-        self.sv4edit.setMaximumWidth(80)
-        self.sv5edit.setMaximumWidth(80)
-        self.sv6edit.setMaximumWidth(80)
-        self.sv7edit.setMaximumWidth(80)
-        self.sv1edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv1edit))
-        self.sv2edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv2edit))
-        self.sv3edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv3edit))
-        self.sv4edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv4edit))
-        self.sv5edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv5edit))
-        self.sv6edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv6edit))
-        self.sv7edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv7edit))
+        for sv_edit in [self.sv1edit, self.sv2edit, self.sv3edit, self.sv4edit, self.sv5edit, self.sv6edit, self.sv7edit]:
+            sv_edit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
+            sv_edit.setMaximumWidth(80)
+            sv_edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.sv1edit))
         self.radiosv1 = QRadioButton()
         self.radiosv2 = QRadioButton()
         self.radiosv3 = QRadioButton()
@@ -2975,17 +3059,19 @@ class PXG4pidDlgControl(PXpidDlgControl):
         self.tab2easySVsliderFlag.setChecked(self.aw.pidcontrol.svSlider)
         self.tab2easySVsliderFlag.stateChanged.connect(self.setSVsliderSlot)
         self.pidSVSliderMin = QSpinBox()
+        self.pidSVSliderMin.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSVSliderMin.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSVSliderMin.setRange(0,999)
         self.pidSVSliderMin.setSingleStep(10)
-        self.pidSVSliderMin.setValue(int(self.aw.pidcontrol.svSliderMin))
+        self.pidSVSliderMin.setValue(self.aw.pidcontrol.svSliderMin)
         self.pidSVSliderMin.valueChanged.connect(self.sliderMinValueChangedSlot)
         pidSVSliderMinLabel = QLabel(QApplication.translate('Label','SV min'))
         self.pidSVSliderMax = QSpinBox()
+        self.pidSVSliderMax.setStyleSheet(spin_box_style(self.aw.app.darkmode))
         self.pidSVSliderMax.setAlignment(Qt.AlignmentFlag.AlignRight)
         self.pidSVSliderMax.setRange(0,999)
         self.pidSVSliderMax.setSingleStep(10)
-        self.pidSVSliderMax.setValue(int(self.aw.pidcontrol.svSliderMax))
+        self.pidSVSliderMax.setValue(self.aw.pidcontrol.svSliderMax)
         self.pidSVSliderMax.valueChanged.connect(self.sliderMaxValueChangedSlot)
         pidSVSliderMaxLabel = QLabel(QApplication.translate('Label','SV max'))
         if self.aw.qmc.mode == 'F':
@@ -3054,51 +3140,22 @@ class PXG4pidDlgControl(PXpidDlgControl):
         self.d5edit =  QLineEdit(str(self.aw.fujipid.PXG4['d5'][0]))
         self.d6edit =  QLineEdit(str(self.aw.fujipid.PXG4['d6'][0]))
         self.d7edit =  QLineEdit(str(self.aw.fujipid.PXG4['d7'][0]))
-        self.p1edit.setMaximumSize(50, 42)
-        self.p2edit.setMaximumSize(50, 42)
-        self.p3edit.setMaximumSize(50, 42)
-        self.p4edit.setMaximumSize(50, 42)
-        self.p5edit.setMaximumSize(50, 42)
-        self.p6edit.setMaximumSize(50, 42)
-        self.p7edit.setMaximumSize(50, 42)
-        self.i1edit.setMaximumSize(50, 42)
-        self.i2edit.setMaximumSize(50, 42)
-        self.i3edit.setMaximumSize(50, 42)
-        self.i4edit.setMaximumSize(50, 42)
-        self.i5edit.setMaximumSize(50, 42)
-        self.i6edit.setMaximumSize(50, 42)
-        self.i7edit.setMaximumSize(50, 42)
-        self.d1edit.setMaximumSize(50, 42)
-        self.d2edit.setMaximumSize(50, 42)
-        self.d3edit.setMaximumSize(50, 42)
-        self.d4edit.setMaximumSize(50, 42)
-        self.d5edit.setMaximumSize(50, 42)
-        self.d6edit.setMaximumSize(50, 42)
-        self.d7edit.setMaximumSize(50, 42)
-        #p = 0-999.9
-        self.p1edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.p1edit))
-        self.p2edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.p2edit))
-        self.p3edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.p3edit))
-        self.p4edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.p4edit))
-        self.p5edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.p5edit))
-        self.p6edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.p6edit))
-        self.p7edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.p7edit))
-        #i are int 0-3200
-        self.i1edit.setValidator(QIntValidator(0, 3200, self.i1edit))
-        self.i2edit.setValidator(QIntValidator(0, 3200, self.i2edit))
-        self.i3edit.setValidator(QIntValidator(0, 3200, self.i3edit))
-        self.i4edit.setValidator(QIntValidator(0, 3200, self.i4edit))
-        self.i5edit.setValidator(QIntValidator(0, 3200, self.i5edit))
-        self.i6edit.setValidator(QIntValidator(0, 3200, self.i6edit))
-        self.i7edit.setValidator(QIntValidator(0, 3200, self.i7edit))
-        #d 0-999.9
-        self.d1edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.d1edit))
-        self.d2edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.d2edit))
-        self.d3edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.d3edit))
-        self.d4edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.d4edit))
-        self.d5edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.d5edit))
-        self.d6edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.d6edit))
-        self.d7edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, self.d7edit))
+        for p_edit in [self.p1edit, self.p2edit, self.p3edit, self.p4edit, self.p5edit, self.p6edit, self.p7edit]:
+            p_edit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
+            p_edit.setMaximumSize(50, 42)
+            #p = 0-999.9
+            p_edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, p_edit))
+        for i_edit in [self.i1edit, self.i2edit, self.i3edit, self.i4edit, self.i5edit, self.i6edit, self.i7edit]:
+            i_edit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
+            i_edit.setMaximumSize(50, 42)
+            #i are int 0-3200
+            i_edit.setValidator(QIntValidator(0, 3200, i_edit))
+        for d_edit in [self.d1edit, self.d2edit, self.d3edit, self.d4edit, self.d5edit, self.d6edit, self.d7edit]:
+            d_edit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
+            i_edit.setMaximumSize(50, 42)
+            #d are int 0-999
+            d_edit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, d_edit))
+        #
         self.pid1button = QPushButton(QApplication.translate('Button','pid 1'))
         self.pid1button.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.pid2button = QPushButton(QApplication.translate('Button','pid 2'))
@@ -3152,6 +3209,8 @@ class PXG4pidDlgControl(PXpidDlgControl):
         #****************************   TAB4 WIDGETS
         #table for setting segments
         self.segmenttable = QTableWidget()
+        self.segmenttable.setStyleSheet(table_style(self.aw.app.darkmode))
+        self.segmenttable.setShowGrid(False)
         self.createsegmenttable()
         #****************************   TAB5 WIDGETS
         BTthermolabelnote = QLabel(QApplication.translate('Label','NOTE: BT Thermocouple type is not stored in the Artisan settings'))
@@ -3169,13 +3228,25 @@ class PXG4pidDlgControl(PXpidDlgControl):
             self.BTthermocombobox.addItems(self.aw.fujipid.PXRthermotypes)
         else:      #fuji PXF
             self.BTthermocombobox.addItems(self.aw.fujipid.PXFthermotypes)
-        setETthermocouplebutton = QPushButton(QApplication.translate('Button','Set'))
+        setETthermocouplebutton = ArtisanMinorPushButton(QApplication.translate('Button','Set'),
+            'tick-01-stroke-rounded-white.svg',
+            'tick-01-stroke-rounded-dark.svg',
+            self.aw.app.darkmode)
         setETthermocouplebutton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        setBTthermocouplebutton = QPushButton(QApplication.translate('Button','Set'))
+        setBTthermocouplebutton = ArtisanMinorPushButton(QApplication.translate('Button','Set'),
+            'tick-01-stroke-rounded-white.svg',
+            'tick-01-stroke-rounded-dark.svg',
+            self.aw.app.darkmode)
         setBTthermocouplebutton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        getETthermocouplebutton = QPushButton(QApplication.translate('Button','Read'))
+        getETthermocouplebutton = ArtisanMinorPushButton(QApplication.translate('Button','Read'),
+            'update-white.svg',
+            'update-dark.svg',
+            self.aw.app.darkmode)
         getETthermocouplebutton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-        getBTthermocouplebutton = QPushButton(QApplication.translate('Button','Read'))
+        getBTthermocouplebutton = ArtisanMinorPushButton(QApplication.translate('Button','Read'),
+            'update-white.svg',
+            'update-dark.svg',
+            self.aw.app.darkmode)
         getBTthermocouplebutton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         setETthermocouplebutton.setMaximumWidth(80)
         getETthermocouplebutton.setMaximumWidth(80)
@@ -3346,7 +3417,7 @@ class PXG4pidDlgControl(PXpidDlgControl):
         buttonLayout.addStretch()
         buttonLayout.addWidget(button_exit)
         ############################
-        TabWidget = QTabWidget()
+        TabWidget = ArtisanQTabWidget()
         C1Widget = QWidget()
         C1Widget.setLayout(tab1Layout)
         TabWidget.addTab(C1Widget,QApplication.translate('Tab','RS'))
@@ -3397,7 +3468,7 @@ class PXG4pidDlgControl(PXpidDlgControl):
 
     @pyqtSlot(int)
     def changeLookAhead(self, _:int) -> None:
-        self.aw.fujipid.lookahead = int(self.pidSVLookahead.value())
+        self.aw.fujipid.lookahead = self.pidSVLookahead.value()
 
     @pyqtSlot(int)
     def changeFollowBackground(self, _:int) -> None:
@@ -3604,68 +3675,68 @@ class PXG4pidDlgControl(PXpidDlgControl):
                    (0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1),
                    (1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1))
         self.aw.fujipid.PXG4['rampsoakpattern'][0] = self.patternComboBox.currentIndex()
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][0]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][0]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs1.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs1.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][1]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][1]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs2.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs2.setStyleSheet('background-color:white;')
 
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][2]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][2]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs3.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs3.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][3]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][3]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs4.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs4.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][4]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][4]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs5.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs5.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][5]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][5]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs6.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs6.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][6]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][6]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs7.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs7.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][7]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][7]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs8.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs8.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][8]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][8]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs9.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs9.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][9]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][9]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs10.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs10.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][10]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][10]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs11.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs11.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][11]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][11]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs12.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs12.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][12]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][12]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs13.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs13.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][13]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][13]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs14.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs14.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][14]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][14]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs15.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs15.setStyleSheet('background-color:white;')
-        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][15]:
+        if pattern[int(self.aw.fujipid.PXG4['rampsoakpattern'][0])][15]: # pyrefly:ignore[unnecessary-type-conversion]
             self.label_rs16.setStyleSheet("background-color:'#FFCC99';")
         else:
             self.label_rs16.setStyleSheet('background-color:white;')
@@ -3704,10 +3775,13 @@ class PXG4pidDlgControl(PXpidDlgControl):
         # if current svN is different than requested svN
         if N is not None and N != -1:
             if svn != N:
-                string = QApplication.translate('Message','Current sv = {0}. Change now to sv = {1}?').format(str(N),str(svn))
-                reply = QMessageBox.question(self.aw,QApplication.translate('Message','Change svN'),string,
-                                    QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
-                if reply == QMessageBox.StandardButton.Yes:
+#                string = QApplication.translate('Message','Current sv = {0}. Change now to sv = {1}?').format(str(N),str(svn))
+#                reply = QMessageBox.question(self.aw,QApplication.translate('Message','Change svN'),string,
+#                                    QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
+#                if reply == QMessageBox.StandardButton.Yes:
+                if artisan_question(self, self.aw,
+                        QApplication.translate('Message','Current sv = {0}. Change now to sv = {1}?').format(str(N),str(svn)),
+                        QApplication.translate('Message','Change svN')):
                     #change variable svN
                     if self.aw.ser.useModbusPort:
                         reg = self.aw.modbus.address2register(reg_dict['selectsv'][1],6)
@@ -3726,7 +3800,8 @@ class PXG4pidDlgControl(PXpidDlgControl):
                             self.status.showMessage(message, 5000)
                     else:
                         self.status.showMessage(QApplication.translate('StatusBar','Problem setting SV'),5000)
-                elif reply == QMessageBox.StandardButton.Cancel:
+#                elif reply == QMessageBox.StandardButton.Cancel:
+                else:
                     self.status.showMessage(QApplication.translate('StatusBar','Cancelled svN change'),5000)
                     #set radio button
                     if N == 1:
@@ -3786,10 +3861,13 @@ class PXG4pidDlgControl(PXpidDlgControl):
             reg_dict['selectedpid'][0] = N
             # if current svN is different than requested svN
             if pidn != N:
-                string = QApplication.translate('Message','Current pid = {0}. Change now to pid ={1}?').format(str(N),str(pidn))
-                reply = QMessageBox.question(self.aw,QApplication.translate('Message','Change svN'),string,
-                                    QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
-                if reply == QMessageBox.StandardButton.Yes:
+#                string = QApplication.translate('Message','Current pid = {0}. Change now to pid ={1}?').format(str(N),str(pidn))
+#                reply = QMessageBox.question(self.aw,QApplication.translate('Message','Change svN'),string,
+#                                    QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
+#                if reply == QMessageBox.StandardButton.Yes:
+                if artisan_question(self, self.aw,
+                        QApplication.translate('Message','Current pid = {0}. Change now to pid ={1}?').format(str(N),str(pidn)),
+                        QApplication.translate('Message','Change svN')):
                     #change variable svN
                     if self.aw.ser.useModbusPort:
                         reg = self.aw.modbus.address2register(reg_dict['selectedpid'][1],6)
@@ -3808,7 +3886,8 @@ class PXG4pidDlgControl(PXpidDlgControl):
                         mssg = QApplication.translate('StatusBar','setNpid(): bad confirmation')
                         self.status.showMessage(mssg,1000)
                         self.aw.qmc.adderror(mssg)
-                elif reply == QMessageBox.StandardButton.Cancel:
+#                elif reply == QMessageBox.StandardButton.Cancel:
+                else:
                     self.status.showMessage(QApplication.translate('StatusBar','Cancelled pid change'),5000)
                     #put back radio button
                     if N == 1:
@@ -3872,33 +3951,33 @@ class PXG4pidDlgControl(PXpidDlgControl):
         newSVvalue = None
         #first get the new sv value from the corresponding edit line
         if i == 1:
-            self.sv1edit.setText(comma2dot(str(self.sv1edit.text())))
+            self.sv1edit.setText(comma2dot(self.sv1edit.text()))
             if self.sv1edit.text() != '':
-                newSVvalue = int(float(str(self.sv1edit.text()))*10.) #multiply by 10 because of decimal point. Then convert to int.
+                newSVvalue = int(float(self.sv1edit.text())*10.) #multiply by 10 because of decimal point. Then convert to int.
         elif i == 2:
-            self.sv2edit.setText(comma2dot(str(self.sv2edit.text())))
+            self.sv2edit.setText(comma2dot(self.sv2edit.text()))
             if self.sv2edit.text() != '':
-                newSVvalue = int(float(str(self.sv2edit.text()))*10.)
+                newSVvalue = int(float(self.sv2edit.text())*10.)
         elif i == 3:
-            self.sv3edit.setText(comma2dot(str(self.sv3edit.text())))
+            self.sv3edit.setText(comma2dot(self.sv3edit.text()))
             if self.sv3edit.text() != '':
-                newSVvalue = int(float(str(self.sv3edit.text()))*10.)
+                newSVvalue = int(float(self.sv3edit.text())*10.)
         elif i == 4:
-            self.sv4edit.setText(comma2dot(str(self.sv4edit.text())))
+            self.sv4edit.setText(comma2dot(self.sv4edit.text()))
             if self.sv4edit.text() != '':
-                newSVvalue = int(float(str(self.sv4edit.text()))*10.)
+                newSVvalue = int(float(self.sv4edit.text())*10.)
         elif i == 5:
-            self.sv5edit.setText(comma2dot(str(self.sv5edit.text())))
+            self.sv5edit.setText(comma2dot(self.sv5edit.text()))
             if self.sv5edit.text() != '':
-                newSVvalue = int(float(str(self.sv5edit.text()))*10.)
+                newSVvalue = int(float(self.sv5edit.text())*10.)
         elif i == 6:
-            self.sv6edit.setText(comma2dot(str(self.sv6edit.text())))
+            self.sv6edit.setText(comma2dot(self.sv6edit.text()))
             if self.sv6edit.text() != '':
-                newSVvalue = int(float(str(self.sv6edit.text()))*10.)
+                newSVvalue = int(float(self.sv6edit.text())*10.)
         elif i == 7:
-            self.sv7edit.setText(comma2dot(str(self.sv7edit.text())))
+            self.sv7edit.setText(comma2dot(self.sv7edit.text()))
             if self.sv7edit.text() != '':
-                newSVvalue = int(float(str(self.sv7edit.text()))*10.)
+                newSVvalue = int(float(self.sv7edit.text())*10.)
         else:
             return
         #send command to the right sv
@@ -3914,51 +3993,51 @@ class PXG4pidDlgControl(PXpidDlgControl):
         #verify it went ok
         if len(r) == 8:
             if i == 1:
-                self.sv1edit.setText(comma2dot(str(self.sv1edit.text())))
+                self.sv1edit.setText(comma2dot(self.sv1edit.text()))
                 reg_dict[svkey][0] = toFloat(self.sv1edit.text())
-                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i),str(self.sv1edit.text()))
+                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i), self.sv1edit.text())
                 self.status.showMessage(message,5000)
                 self.setNsv(1)
                 self.aw.lcd6.display(self.sv1edit.text())
             elif i == 2:
-                self.sv2edit.setText(comma2dot(str(self.sv2edit.text())))
-                reg_dict[svkey][0] = toFloat(str(self.sv2edit.text()))
-                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i),str(self.sv2edit.text()))
+                self.sv2edit.setText(comma2dot(self.sv2edit.text()))
+                reg_dict[svkey][0] = toFloat(self.sv2edit.text())
+                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i), self.sv2edit.text())
                 self.status.showMessage(message,5000)
                 self.setNsv(2)
                 self.aw.lcd6.display(self.sv2edit.text())
             elif i == 3:
-                self.sv3edit.setText(comma2dot(str(self.sv3edit.text())))
-                reg_dict[svkey][0] = toFloat(str(self.sv3edit.text()))
-                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i),str(self.sv3edit.text()))
+                self.sv3edit.setText(comma2dot(self.sv3edit.text()))
+                reg_dict[svkey][0] = toFloat(self.sv3edit.text())
+                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i), self.sv3edit.text())
                 self.status.showMessage(message,5000)
                 self.setNsv(3)
                 self.aw.lcd6.display(self.sv3edit.text())
             elif i == 4:
-                self.sv4edit.setText(comma2dot(str(self.sv4edit.text())))
-                reg_dict[svkey][0] = toFloat(str(self.sv4edit.text()))
-                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i),str(self.sv4edit.text()))
+                self.sv4edit.setText(comma2dot(self.sv4edit.text()))
+                reg_dict[svkey][0] = toFloat(self.sv4edit.text())
+                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i), self.sv4edit.text())
                 self.status.showMessage(message,5000)
                 self.setNsv(4)
                 self.aw.lcd6.display(self.sv4edit.text())
             elif i == 5:
-                self.sv5edit.setText(comma2dot(str(self.sv5edit.text())))
-                reg_dict[svkey][0] = toFloat(str(self.sv5edit.text()))
-                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i),str(self.sv5edit.text()))
+                self.sv5edit.setText(comma2dot(self.sv5edit.text()))
+                reg_dict[svkey][0] = toFloat(self.sv5edit.text())
+                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i), self.sv5edit.text())
                 self.status.showMessage(message,5000)
                 self.setNsv(5)
                 self.aw.lcd6.display(self.sv5edit.text())
             elif i == 6:
-                self.sv6edit.setText(comma2dot(str(self.sv6edit.text())))
-                reg_dict[svkey][0] = toFloat(str(self.sv6edit.text()))
-                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i),str(self.sv6edit.text()))
+                self.sv6edit.setText(comma2dot(self.sv6edit.text()))
+                reg_dict[svkey][0] = toFloat(self.sv6edit.text())
+                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i), self.sv6edit.text())
                 self.status.showMessage(message,5000)
                 self.setNsv(6)
                 self.aw.lcd6.display(self.sv6edit.text())
             elif i == 7:
-                self.sv7edit.setText(comma2dot(str(self.sv7edit.text())))
-                reg_dict[svkey][0] = toFloat(str(self.sv7edit.text()))
-                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i),str(self.sv7edit.text()))
+                self.sv7edit.setText(comma2dot(self.sv7edit.text()))
+                reg_dict[svkey][0] = toFloat(self.sv7edit.text())
+                message = QApplication.translate('StatusBar','SV{0} successfully set to {1}').format(str(i), self.sv7edit.text())
                 self.status.showMessage(message,5000)
                 self.setNsv(7)
                 self.aw.lcd6.display(self.sv7edit.text())
@@ -3997,33 +4076,33 @@ class PXG4pidDlgControl(PXpidDlgControl):
             reg_dict = self.aw.fujipid.PXF
         #first get the new sv value from the corresponding edit line
         if k == 1 and self.p1edit.text() != '' and self.i1edit.text() != '' and self.d1edit.text() != '':
-            newPvalue = int(toFloat(str(self.p1edit.text().replace(',','.')))*10.) #multiply by 10 because of decimal point. Then convert to int.
-            newIvalue = int(toFloat(str(self.i1edit.text().replace(',','.')))*10.)
-            newDvalue = int(toFloat(str(self.d1edit.text().replace(',','.')))*10.)
+            newPvalue = int(toFloat(self.p1edit.text().replace(',','.'))*10.) #multiply by 10 because of decimal point. Then convert to int.
+            newIvalue = int(toFloat(self.i1edit.text().replace(',','.'))*10.)
+            newDvalue = int(toFloat(self.d1edit.text().replace(',','.'))*10.)
         elif k == 2 and self.p2edit.text() != '' and self.i2edit.text() != '' and self.d2edit.text() != '':
-            newPvalue = int(toFloat(str(self.p2edit.text().replace(',','.')))*10.) #multiply by 10 because of decimal point. Then convert to int.
-            newIvalue = int(toFloat(str(self.i2edit.text().replace(',','.')))*10.)
-            newDvalue = int(toFloat(str(self.d2edit.text().replace(',','.')))*10.)
+            newPvalue = int(toFloat(self.p2edit.text().replace(',','.'))*10.) #multiply by 10 because of decimal point. Then convert to int.
+            newIvalue = int(toFloat(self.i2edit.text().replace(',','.'))*10.)
+            newDvalue = int(toFloat(self.d2edit.text().replace(',','.'))*10.)
         elif k == 3 and self.p3edit.text() != '' and self.i3edit.text() != '' and self.d3edit.text() != '':
-            newPvalue = int(toFloat(str(self.p3edit.text().replace(',','.')))*10.) #multiply by 10 because of decimal point. Then convert to int.
-            newIvalue = int(toFloat(str(self.i3edit.text().replace(',','.')))*10.)
-            newDvalue = int(toFloat(str(self.d3edit.text().replace(',','.')))*10.)
+            newPvalue = int(toFloat(self.p3edit.text().replace(',','.'))*10.) #multiply by 10 because of decimal point. Then convert to int.
+            newIvalue = int(toFloat(self.i3edit.text().replace(',','.'))*10.)
+            newDvalue = int(toFloat(self.d3edit.text().replace(',','.'))*10.)
         elif k == 4 and self.p4edit.text() != '' and self.i4edit.text() != '' and self.d4edit.text() != '':
-            newPvalue = int(toFloat(str(self.p4edit.text().replace(',','.')))*10.) #multiply by 10 because of decimal point. Then convert to int.
-            newIvalue = int(toFloat(str(self.i4edit.text().replace(',','.')))*10.)
-            newDvalue = int(toFloat(str(self.d4edit.text().replace(',','.')))*10.)
+            newPvalue = int(toFloat(self.p4edit.text().replace(',','.'))*10.) #multiply by 10 because of decimal point. Then convert to int.
+            newIvalue = int(toFloat(self.i4edit.text().replace(',','.'))*10.)
+            newDvalue = int(toFloat(self.d4edit.text().replace(',','.'))*10.)
         elif k == 5 and self.p5edit.text() != '' and self.i5edit.text() != '' and self.d5edit.text() != '':
-            newPvalue = int(toFloat(str(self.p5edit.text().replace(',','.')))*10.) #multiply by 10 because of decimal point. Then convert to int.
-            newIvalue = int(toFloat(str(self.i5edit.text().replace(',','.')))*10.)
-            newDvalue = int(toFloat(str(self.d5edit.text().replace(',','.')))*10.)
+            newPvalue = int(toFloat(self.p5edit.text().replace(',','.'))*10.) #multiply by 10 because of decimal point. Then convert to int.
+            newIvalue = int(toFloat(self.i5edit.text().replace(',','.'))*10.)
+            newDvalue = int(toFloat(self.d5edit.text().replace(',','.'))*10.)
         elif k == 6 and self.p6edit.text() != '' and self.i6edit.text() != '' and self.d6edit.text() != '':
-            newPvalue = int(toFloat(str(self.p6edit.text().replace(',','.')))*10.) #multiply by 10 because of decimal point. Then convert to int.
-            newIvalue = int(toFloat(str(self.i6edit.text().replace(',','.')))*10.)
-            newDvalue = int(toFloat(str(self.d6edit.text().replace(',','.')))*10.)
+            newPvalue = int(toFloat(self.p6edit.text().replace(',','.'))*10.) #multiply by 10 because of decimal point. Then convert to int.
+            newIvalue = int(toFloat(self.i6edit.text().replace(',','.'))*10.)
+            newDvalue = int(toFloat(self.d6edit.text().replace(',','.'))*10.)
         elif k == 7 and self.p7edit.text() != '' and self.i7edit.text() != '' and self.d7edit.text() != '':
-            newPvalue = int(toFloat(str(self.p7edit.text().replace(',','.')))*10.) #multiply by 10 because of decimal point. Then convert to int.
-            newIvalue = int(toFloat(str(self.i7edit.text().replace(',','.')))*10.)
-            newDvalue = int(toFloat(str(self.d7edit.text().replace(',','.')))*10.)
+            newPvalue = int(toFloat(self.p7edit.text().replace(',','.'))*10.) #multiply by 10 because of decimal point. Then convert to int.
+            newIvalue = int(toFloat(self.i7edit.text().replace(',','.'))*10.)
+            newDvalue = int(toFloat(self.d7edit.text().replace(',','.'))*10.)
         else:
             return
         #send command to the right sv
@@ -4051,59 +4130,59 @@ class PXG4pidDlgControl(PXpidDlgControl):
         #verify it went ok
         if len(p) == 8 and len(i)==8 and len(d) == 8:
             if k == 1:
-                reg_dict[pkey][0] = toFloat(str(self.p1edit.text().replace(',','.')))
-                reg_dict[ikey][0] = toFloat(str(self.i1edit.text().replace(',','.')))
-                reg_dict[dkey][0] = toFloat(str(self.d1edit.text().replace(',','.')))
+                reg_dict[pkey][0] = toFloat(self.p1edit.text().replace(',','.'))
+                reg_dict[ikey][0] = toFloat(self.i1edit.text().replace(',','.'))
+                reg_dict[dkey][0] = toFloat(self.d1edit.text().replace(',','.'))
                 message = (QApplication.translate('StatusBar','pid #{0} successfully set to ({1},{2},{3})'
-                                                   )).format(str(k),str(self.p1edit.text()),str(self.i1edit.text()),str(self.d1edit.text()))
+                                                   )).format(str(k), self.p1edit.text(), self.i1edit.text(), self.d1edit.text())
                 self.status.showMessage(message,5000)
                 self.setNpid(1)
             elif k == 2:
-                reg_dict[pkey][0] = toFloat(str(self.p2edit.text().replace(',','.')))
-                reg_dict[ikey][0] = toFloat(str(self.i2edit.text().replace(',','.')))
-                reg_dict[dkey][0] = toFloat(str(self.d2edit.text().replace(',','.')))
+                reg_dict[pkey][0] = toFloat(self.p2edit.text().replace(',','.'))
+                reg_dict[ikey][0] = toFloat(self.i2edit.text().replace(',','.'))
+                reg_dict[dkey][0] = toFloat(self.d2edit.text().replace(',','.'))
                 message = (QApplication.translate('StatusBar','pid #{0} successfully set to ({1},{2},{3})'
-                                                   )).format(str(k),str(self.p2edit.text()),str(self.i2edit.text()),str(self.d2edit.text()))
+                                                   )).format(str(k), self.p2edit.text(), self.i2edit.text(), self.d2edit.text())
                 self.status.showMessage(message,5000)
                 self.setNpid(2)
             elif k == 3:
-                reg_dict[pkey][0] = toFloat(str(self.p3edit.text().replace(',','.')))
-                reg_dict[ikey][0] = toFloat(str(self.i3edit.text().replace(',','.')))
-                reg_dict[dkey][0] = toFloat(str(self.d3edit.text().replace(',','.')))
+                reg_dict[pkey][0] = toFloat(self.p3edit.text().replace(',','.'))
+                reg_dict[ikey][0] = toFloat(self.i3edit.text().replace(',','.'))
+                reg_dict[dkey][0] = toFloat(self.d3edit.text().replace(',','.'))
                 message = (QApplication.translate('StatusBar','pid #{0} successfully set to ({1},{2},{3})'
-                                                   )).format(str(k),str(self.p3edit.text()),str(self.i3edit.text()),str(self.d3edit.text()))
+                                                   )).format(str(k), self.p3edit.text(), self.i3edit.text(), self.d3edit.text())
                 self.status.showMessage(message,5000)
                 self.setNpid(3)
             elif k == 4:
-                reg_dict[pkey][0] = toFloat(str(self.p4edit.text().replace(',','.')))
-                reg_dict[ikey][0] = toFloat(str(self.i4edit.text().replace(',','.')))
-                reg_dict[dkey][0] = toFloat(str(self.d4edit.text().replace(',','.')))
+                reg_dict[pkey][0] = toFloat(self.p4edit.text().replace(',','.'))
+                reg_dict[ikey][0] = toFloat(self.i4edit.text().replace(',','.'))
+                reg_dict[dkey][0] = toFloat(self.d4edit.text().replace(',','.'))
                 message = (QApplication.translate('StatusBar','pid #{0} successfully set to ({1},{2},{3})'
-                                                   )).format(str(k),str(self.p4edit.text()),str(self.i4edit.text()),str(self.d4edit.text()))
+                                                   )).format(str(k), self.p4edit.text(), self.i4edit.text(), self.d4edit.text())
                 self.status.showMessage(message,5000)
                 self.setNpid(4)
             elif k == 5:
-                reg_dict[pkey][0] = toFloat(str(self.p5edit.text().replace(',','.')))
-                reg_dict[ikey][0] = toFloat(str(self.i5edit.text().replace(',','.')))
-                reg_dict[dkey][0] = toFloat(str(self.d5edit.text().replace(',','.')))
+                reg_dict[pkey][0] = toFloat(self.p5edit.text().replace(',','.'))
+                reg_dict[ikey][0] = toFloat(self.i5edit.text().replace(',','.'))
+                reg_dict[dkey][0] = toFloat(self.d5edit.text().replace(',','.'))
                 message = (QApplication.translate('StatusBar','pid #{0} successfully set to ({1},{2},{3})'
-                                                   )).format(str(k),str(self.p5edit.text()),str(self.i5edit.text()),str(self.d5edit.text()))
+                                                   )).format(str(k), self.p5edit.text(), self.i5edit.text(), self.d5edit.text())
                 self.status.showMessage(message,5000)
                 self.setNpid(5)
             elif k == 6:
-                reg_dict[pkey][0] = toFloat(str(self.p6edit.text().replace(',','.')))
-                reg_dict[ikey][0] = toFloat(str(self.i6edit.text().replace(',','.')))
-                reg_dict[dkey][0] = toFloat(str(self.d6edit.text().replace(',','.')))
+                reg_dict[pkey][0] = toFloat(self.p6edit.text().replace(',','.'))
+                reg_dict[ikey][0] = toFloat(self.i6edit.text().replace(',','.'))
+                reg_dict[dkey][0] = toFloat(self.d6edit.text().replace(',','.'))
                 message = (QApplication.translate('StatusBar','pid #{0} successfully set to ({1},{2},{3})'
-                                                   )).format(str(k),str(self.p6edit.text()),str(self.i6edit.text()),str(self.d6edit.text()))
+                                                   )).format(str(k), self.p6edit.text(), self.i6edit.text(), self.d6edit.text())
                 self.status.showMessage(message,5000)
                 self.setNpid(6)
             elif k == 7:
-                reg_dict[pkey][0] = toFloat(str(self.p7edit.text().replace(',','.')))
-                reg_dict[ikey][0] = toFloat(str(self.i7edit.text().replace(',','.')))
-                reg_dict[dkey][0] = toFloat(str(self.d7edit.text().replace(',','.')))
+                reg_dict[pkey][0] = toFloat(self.p7edit.text().replace(',','.'))
+                reg_dict[ikey][0] = toFloat(self.i7edit.text().replace(',','.'))
+                reg_dict[dkey][0] = toFloat(self.d7edit.text().replace(',','.'))
                 message = (QApplication.translate('StatusBar','pid #{0} successfully set to ({1},{2},{3})'
-                                                   )).format(str(k),str(self.p7edit.text()),str(self.i7edit.text()),str(self.d7edit.text()))
+                                                   )).format(str(k), self.p7edit.text(), self.i7edit.text(), self.d7edit.text())
                 self.status.showMessage(message,5000)
                 self.setNpid(7)
         else:
@@ -4226,7 +4305,7 @@ class PXG4pidDlgControl(PXpidDlgControl):
             N = self.aw.fujipid.readoneword(command)
         libtime.sleep(0.035)
         if N is not None and N != -1:
-            self.aw.fujipid.PXG4['selectedpid'][0] = int(N)
+            self.aw.fujipid.PXG4['selectedpid'][0] = N
             if N == 1:
                 self.radiopid1.setChecked(True)
             elif N == 2:
@@ -4437,10 +4516,15 @@ class PXG4pidDlgControl(PXpidDlgControl):
         string += '\n\nRecomended Mode = 0\n'
         string += '\nIf you need to change it, change it now and come back later'
         string += '\nUse the Parameter Loader Software by Fuji if you need to\n\n'
-        string += '\n\n\nContinue?'
-        reply = QMessageBox.question(self.aw,QApplication.translate('Message','Ramp Soak start-end mode'),string,
-                            QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
-        if reply == QMessageBox.StandardButton.Yes:
+        string += 'Continue?'
+#        reply = QMessageBox.question(self.aw,QApplication.translate('Message','Ramp Soak start-end mode'),string,
+#                            QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
+#        if reply == QMessageBox.StandardButton.Yes:
+#            return 1
+#        return 0
+        if artisan_question(self, self.aw,
+                string,
+                QApplication.translate('Message','Ramp Soak start-end mode')):
             return 1
         return 0
 
@@ -4601,12 +4685,16 @@ class PXG4pidDlgControl(PXpidDlgControl):
             return
         reg_dict['selectedpid'][0] = N
         string = QApplication.translate('StatusBar','Current pid = {0}. Proceed with autotune command?').format(str(N))
-        reply = QMessageBox.question(self.aw,QApplication.translate('Message','Ramp Soak start-end mode'),string,
-                            QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
-        if reply == QMessageBox.StandardButton.Cancel:
-            self.status.showMessage(QApplication.translate('StatusBar','Autotune cancelled'),5000)
-            return
-        if reply == QMessageBox.StandardButton.Yes:
+#        reply = QMessageBox.question(self.aw,QApplication.translate('Message','Ramp Soak start-end mode'),string,
+#                            QMessageBox.StandardButton.Yes|QMessageBox.StandardButton.Cancel)
+#        if reply == QMessageBox.StandardButton.Cancel:
+#            self.status.showMessage(QApplication.translate('StatusBar','Autotune cancelled'),5000)
+#            return
+#        if reply == QMessageBox.StandardButton.Yes:
+
+        if artisan_question(self, self.aw,
+                string,
+                QApplication.translate('Message','Ramp Soak start-end mode')):
             if self.aw.ser.useModbusPort:
                 reg = self.aw.modbus.address2register(reg_dict['autotuning'][1],6)
                 self.aw.modbus.writeSingleRegister(self.aw.ser.controlETpid[1],reg,flag)
@@ -4692,10 +4780,15 @@ class PXG4pidDlgControl(PXpidDlgControl):
         self.segmenttable.setEditTriggers(QTableWidget.EditTrigger.NoEditTriggers)
         self.segmenttable.setSelectionBehavior(QTableWidget.SelectionBehavior.SelectRows)
         self.segmenttable.setSelectionMode(QTableWidget.SelectionMode.SingleSelection)
+        horizontal_header = self.segmenttable.horizontalHeader()
+        if horizontal_header is not None:
+            horizontal_header.setStyleSheet(horizontal_header_style(self.aw.app.darkmode))
         self.segmenttable.setShowGrid(True)
         vheader: QHeaderView|None = self.segmenttable.verticalHeader()
         if vheader is not None:
             vheader.setSectionResizeMode(QHeaderView.ResizeMode.Fixed)
+            vheader.setStyleSheet(vertical_header_style(self.aw.app.darkmode))
+            vheader.setDefaultAlignment(Qt.AlignmentFlag.AlignRight|Qt.AlignmentFlag.AlignVCenter)
         regextime = QRegularExpression(r'^-?[0-9]?[0-9]?[0-9]:[0-5][0-9]$')
         #populate table
         for i in range(16):
@@ -4704,10 +4797,13 @@ class PXG4pidDlgControl(PXpidDlgControl):
             rampkey = 'segment' + str(i+1) + 'ramp'
             soakkey = 'segment' + str(i+1) + 'soak'
             svedit = QLineEdit(str(self.aw.fujipid.PXG4[svkey][0]))
+            svedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             svedit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999., 1, svedit))
             rampedit = QLineEdit(stringfromseconds(self.aw.fujipid.PXG4[rampkey][0]))
+            rampedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             rampedit.setValidator(QRegularExpressionValidator(regextime,self))
             soakedit  = QLineEdit(stringfromseconds(self.aw.fujipid.PXG4[soakkey][0]))
+            soakedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
             soakedit.setValidator(QRegularExpressionValidator(regextime,self))
             setButton = QPushButton(QApplication.translate('Button','Set'))
             setButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
@@ -4730,9 +4826,9 @@ class PXG4pidDlgControl(PXpidDlgControl):
         svedit = cast(QLineEdit, self.segmenttable.cellWidget(i,0))
         rampedit = cast(QLineEdit, self.segmenttable.cellWidget(i,1))
         soakedit = cast(QLineEdit, self.segmenttable.cellWidget(i,2))
-        sv = float(comma2dot(str(svedit.text())))
-        ramp = stringtoseconds(str(rampedit.text()))
-        soak = stringtoseconds(str(soakedit.text()))
+        sv = float(comma2dot(svedit.text()))
+        ramp = stringtoseconds(rampedit.text())
+        soak = stringtoseconds(soakedit.text())
         svkey = 'segment' + str(idn) + 'sv'
         rampkey = 'segment' + str(idn) + 'ramp'
         soakkey = 'segment' + str(idn) + 'soak'
@@ -4785,6 +4881,7 @@ class DTApidDlgControl(ArtisanDialog):
         self.status.showMessage(QApplication.translate('StatusBar','Work in Progress'),5000)
         svlabel = QLabel(QApplication.translate('Label', 'SV'))
         self.svedit = QLineEdit(str(self.aw.dtapid.dtamem['sv'][0]))
+        self.svedit.setStyleSheet(line_edit_style(self.aw.app.darkmode))
         self.svedit.setValidator(self.aw.createCLocaleDoubleValidator(0., 999.,1, self.svedit))
         readsvbutton = QPushButton(QApplication.translate('Button','Read'))
         writesvbutton = QPushButton(QApplication.translate('Button','Write'))
@@ -4796,7 +4893,7 @@ class DTApidDlgControl(ArtisanDialog):
         tab1Layout.addWidget(readsvbutton,0,2)
         tab1Layout.addWidget(writesvbutton,0,3)
         ############################
-        TabWidget = QTabWidget()
+        TabWidget = ArtisanQTabWidget()
         C1Widget = QWidget()
         C1Widget.setLayout(tab1Layout)
         TabWidget.addTab(C1Widget,QApplication.translate('Tab','General'))
@@ -4826,7 +4923,7 @@ class DTApidDlgControl(ArtisanDialog):
     def writesv(self, _:bool = False) -> None:
         v = comma2dot(self.svedit.text())
         if v:
-            newsv = hex(int(abs(toFloat(str(v)))*10.))[2:].upper()
+            newsv = hex(int(abs(toFloat(v))*10.))[2:].upper()
             ### create command message2send(unitID,function,address,ndata)
             command = self.aw.dtapid.message2send(self.aw.ser.controlETpid[1],6,str(self.aw.dtapid.dtamem['sv'][1]),newsv)
                 #read sv

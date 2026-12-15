@@ -4,6 +4,15 @@
 COFFEE_DISCOVERY_TIMER_MASK = 0x2000
 
 
+def resolve_device_id(device_id:int, device_name:str, roaster_type:str) -> int:
+    """Recognize old h.coffee settings without mistaking the new SR900 for Shinko."""
+    if device_id == 209 and (
+            device_name == 'Shinko ACS-13A (CMA)' or
+            (not device_name and roaster_type == 'Fuji Royal(ACS)')):
+        return 212
+    return device_id
+
+
 def read_request(item:str, instrument_number:int) -> bytes:
     if len(item) != 4 or any(c not in '0123456789ABCDEF' for c in item):
         raise ValueError('ACS-13A item must be four uppercase hexadecimal digits')

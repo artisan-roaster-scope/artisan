@@ -32,7 +32,6 @@ import pytest
 # Modules that need isolation for weight tests
 modules_to_isolate = [
     'PyQt6.QtCore',
-    'PyQt5.QtCore',
     'artisanlib.scale',
     'statemachine',
     'dataclasses',
@@ -53,7 +52,6 @@ for module_name in modules_to_isolate:
 # Create comprehensive mocks for required dependencies only
 mock_modules = {
     'PyQt6.QtCore': Mock(),
-    'PyQt5.QtCore': Mock(),
     'artisanlib.scale': Mock(),
     'statemachine': Mock(),
     'dataclasses': Mock(),
@@ -200,12 +198,6 @@ sys.modules['PyQt6.QtCore'].QTimer = MockQTimer # type: ignore[attr-defined]
 sys.modules['PyQt6.QtCore'].QSemaphore = Mock(return_value=mock_qsemaphore) # type: ignore[attr-defined]
 sys.modules['PyQt6.QtCore'].pyqtSlot = mock_pyqt_slot # type: ignore[attr-defined]
 
-sys.modules['PyQt5.QtCore'].QObject = MockQObject # type: ignore[attr-defined]
-sys.modules['PyQt5.QtCore'].QTimer = MockQTimer # type: ignore[attr-defined]
-sys.modules['PyQt5.QtCore'].QSemaphore = Mock(return_value=mock_qsemaphore) # type: ignore[attr-defined]
-sys.modules['PyQt5.QtCore'].pyqtSlot = mock_pyqt_slot # type: ignore[attr-defined]
-
-
 # Mock statemachine components
 class MockState:
     def __init__(self, *args:Any, **kwargs:Any) -> None:
@@ -313,7 +305,7 @@ weight.PROCESS_STATE = MockProcessState   # type:ignore[assignment, misc]
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_weight_isolation() -> Generator[None, None, None]:
+def ensure_weight_isolation() -> Generator[None]:
     """
     Ensure modules are properly isolated for weight tests at session level.
 
@@ -343,7 +335,7 @@ def ensure_weight_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(scope='module', autouse=True)
-def cleanup_weight_mocks() -> Generator[None, None, None]:
+def cleanup_weight_mocks() -> Generator[None]:
     """
     Clean up weight test mocks at module level to prevent cross-file contamination.
 
@@ -357,7 +349,7 @@ def cleanup_weight_mocks() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_weight_state() -> Generator[None, None, None]:
+def reset_weight_state() -> Generator[None]:
     """
     Reset weight module state before each test to ensure test independence.
 

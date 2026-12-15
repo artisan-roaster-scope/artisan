@@ -27,6 +27,7 @@
 # AUTHOR
 # Marko Luther
 
+__lazy_modules__ = { 'threading', 'json', 'json.decoder', 'plus.roast' }
 
 from PyQt6.QtCore import QCoreApplication, QObject, QThread, pyqtSlot, pyqtSignal, QSemaphore
 from PyQt6.QtWidgets import QApplication
@@ -36,7 +37,6 @@ from plus import config, util, roast, connection, sync, controller
 import threading
 import time
 import datetime
-import requests.models
 import json
 import json.decoder
 import logging
@@ -44,6 +44,7 @@ from typing import Final, Any, TYPE_CHECKING
 
 if TYPE_CHECKING:
     import persistqueue # pylint: disable=unused-import
+    import requests.models # pylint: disable=unused-import
 
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -115,10 +116,10 @@ class Worker(QObject): # pyright: ignore [reportGeneralTypeIssues]
                         iters = 0
                     if 'data' in item and 'modified_at' in item['data']:
                         item_age = time.time()-util.ISO86012epoch(item['data']['modified_at'])
-                        if (config.queue_discard_after > 0 and item_age > config.queue_discard_after):
+                        if 0 < config.queue_discard_after < item_age:
                             # old item scheduled to be removed from the queue
                             iters = 0
-                            _log.debug('-> expired item %s removed from queue (%s min)',item['data']['roast_id'],int(round(item_age/60)))
+                            _log.debug('-> expired item %s removed from queue (%s min)',item['data']['roast_id'],round(item_age/60))
                         else:
                             iters = config.queue_retries + 1
                     while iters > 0:

@@ -36,7 +36,7 @@ import pytest
 
 
 @pytest.fixture(scope='session', autouse=True)
-def ensure_colortrack_isolation() -> Generator[None, None, None]:
+def ensure_colortrack_isolation() -> Generator[None]:
     """
     Ensure colortrack module is properly isolated for tests at session level.
 
@@ -53,7 +53,6 @@ def ensure_colortrack_isolation() -> Generator[None, None, None]:
         'artisanlib.ble_port',
         'artisanlib.filters',
         'PyQt6.QtCore',
-        'PyQt5.QtCore',
     ]
 
     for module_name in modules_to_preserve:
@@ -71,7 +70,7 @@ def ensure_colortrack_isolation() -> Generator[None, None, None]:
 
 
 @pytest.fixture(autouse=True)
-def reset_colortrack_state() -> Generator[None, None, None]:
+def reset_colortrack_state() -> Generator[None]:
     """Reset colortrack test state before each test to ensure test independence."""
     # Before each test, ensure numpy and asyncio modules are available
     # This is critical when other tests have mocked these modules
@@ -96,7 +95,7 @@ class TestColorTrackModuleImport:
         ), patch('artisanlib.filters.LiveMean'), patch('artisanlib.filters.LiveMedian'), patch(
             'logging.getLogger'
         ), patch.dict(
-            'sys.modules', {'PyQt6.QtCore': Mock(), 'PyQt5.QtCore': Mock()}
+            'sys.modules', {'PyQt6.QtCore': Mock()}
         ):
 
             from artisanlib import colortrack
@@ -111,7 +110,7 @@ class TestColorTrackModuleImport:
         ), patch('artisanlib.filters.LiveMean'), patch('artisanlib.filters.LiveMedian'), patch(
             'logging.getLogger'
         ), patch.dict(
-            'sys.modules', {'PyQt6.QtCore': Mock(), 'PyQt5.QtCore': Mock()}
+            'sys.modules', {'PyQt6.QtCore': Mock()}
         ):
 
             from artisanlib.colortrack import ColorTrack, ColorTrackBLE
@@ -198,7 +197,6 @@ class TestColorTrackImplementationDetails:
         # Test that ColorTrack methods are defined in the source
         assert 'def getColor(self) -> float:' in source_content
         assert 'def register_reading(self, value:float) -> None:' in source_content
-        assert 'async def read_msg(self, stream: asyncio.StreamReader) -> None:' in source_content
 
         # Test that ColorTrackBLE methods are defined in the source
         assert 'def getColor(self) -> tuple[float, float]:' in source_content
@@ -244,9 +242,6 @@ class TestColorTrackImplementationDetails:
         assert (
             "self._color_regex: Final[QRegularExpression] = QRegularExpression(r'\\d+\\.\\d+')"
             in source_content
-        )
-        assert (
-            'self._weights:Final[npt.NDArray[np.float64]] = np.array([1,2,3,5,7])' in source_content
         )
         assert 'self._received_readings:npt.NDArray[np.float64] = np.array([])' in source_content
 

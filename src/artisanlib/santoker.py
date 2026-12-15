@@ -25,18 +25,20 @@
 # AUTHOR
 # Marko Luther, 2023
 
+__lazy_modules__ = { 'asyncio', 'pymodbus.framer.rtu' }
+
 import asyncio
 import logging
 
 from pymodbus.framer.rtu import FramerRTU
-from collections.abc import Callable, Awaitable
+from collections.abc import Callable
 from typing import override, Final, TYPE_CHECKING
 
 if TYPE_CHECKING:
     from artisanlib.atypes import SerialSettings # pylint: disable=unused-import
     from bleak.backends.characteristic import BleakGATTCharacteristic  # pylint: disable=unused-import
 
-from artisanlib.async_comm import AsyncComm, AsyncIterable, IteratorReader
+from artisanlib.async_comm import AsyncComm, AsyncIterable, IteratorReader, FrameExtractor, NEED_MORE, BAD
 from artisanlib.ble_port import ClientBLE
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
@@ -49,15 +51,22 @@ class SantokerCube_BLE(ClientBLE):
     SANTOKER_CUBE_NOTIFY_UUID:Final[str] = '6e400003-b5a3-f393-e0a9-e50e24dcca9e'
     SANTOKER_CUBE_WRTIE_UUID:Final[str] = '6e400002-b5a3-f393-e0a9-e50e24dcca9e'
 
+    MAX_QUEUE_SIZE:Final[int] = 50 # max read buffer (number of payloads not bytes!)
+    QUEUE_PUT_TIMEOUT:Final[float] = 0.01 # read buffer put timeout on full queue in seconds
+
     def __init__(self,
-                    read_msg:Callable[[asyncio.StreamReader|IteratorReader], Awaitable[None]],
+                    frame_extractor:FrameExtractor,
+                    handle_frame:Callable[[bytes],None],
+                    idle_timeout:float = 0.5,
                     connected_handler:Callable[[], None]|None = None,
                     disconnected_handler:Callable[[], None]|None = None):
         super().__init__()
 
         # Protocol parser variables
         self._read_queue : asyncio.Queue[bytes]|None = None
-        self._read_msg:Callable[[asyncio.StreamReader|IteratorReader], Awaitable[None]] = read_msg
+        self._extractor: FrameExtractor = frame_extractor
+        self._handle_frame = handle_frame
+        self._idle_timeout: float = idle_timeout
 
         # handlers
         self._connected_handler = connected_handler
@@ -67,13 +76,22 @@ class SantokerCube_BLE(ClientBLE):
         self.add_notify(self.SANTOKER_CUBE_NOTIFY_UUID, self.notify_callback)
         self.add_write(self.SANTOKER_CUBE_SERVICE_UUID, self.SANTOKER_CUBE_WRTIE_UUID)
 
+
+    async def queue_put_timeout(self, data:bytes) -> None:
+        try:
+            # timeout queue.put which block on full queue to prevent stacking, as long as processing is faster than QUEUE_PUT_TIMEOUT
+            if self._read_queue is not None:
+                self._read_queue.put_nowait(data)
+        except Exception as e: # pylint: disable=broad-except
+            _log.error(e)
+
     def notify_callback(self, _sender:'BleakGATTCharacteristic', data:bytearray) -> None:
         if hasattr(self, '_async_loop_thread') and self._async_loop_thread is not None and self._read_queue is not None:
             if self._logging:
                 _log.debug('notify: %s => %s', self._read_queue.qsize(), data)
             asyncio.run_coroutine_threadsafe(
-                    self._read_queue.put(bytes(data)),
-                    self._async_loop_thread.loop)
+                self.queue_put_timeout(bytes(data)),
+                self._async_loop_thread.loop)
 
     @override
     def on_connect(self) -> None: # pylint: disable=no-self-use
@@ -92,10 +110,26 @@ class SantokerCube_BLE(ClientBLE):
                 _log.exception(e)
 
     async def reader(self) -> None:
-        self._read_queue = asyncio.Queue(maxsize=200) # queue needs to be started in the current async event loop!
+        self._read_queue = asyncio.Queue(maxsize=self.MAX_QUEUE_SIZE) # queue needs to be started in the current async event loop!
         stream = IteratorReader(AsyncIterable(self._read_queue))
         while True:
-            await self._read_msg(stream)
+            try:
+                if self._extractor.pending:
+                    chunk = await asyncio.wait_for(stream.read(4096), self._idle_timeout)
+                else:
+                    chunk = await stream.read(4096)
+                frames = self._extractor.feed(chunk) if chunk else []
+            except TimeoutError:
+                frames, chunk = self._extractor.resync(), b'x'   # stalled on a false header; not EOF
+            if not chunk:
+                return                                     # EOF => read task ends => reconnect
+            for frame in frames:
+                try:
+                    self._handle_frame(frame)
+                except Exception:  # pylint: disable=broad-except
+                    _log.exception('error handling frame')  # a handler bug must not drop the link
+            await asyncio.sleep(0)
+
 
     @override
     def on_start(self) -> None:
@@ -113,6 +147,7 @@ class Santoker(AsyncComm):
     HEADER_BT:Final[bytes] = b'\xEE\xB5'
     CODE_HEADER:Final[bytes] = b'\x02\x04'
     TAIL:Final[bytes] = b'\xff\xfc\xff\xff'
+    FRAME_OVERHEAD:Final[int] = 12   # header(2)+target(1)+code(2)+len(1)+crc(2)+tail(4)
 
     # data targets
     BOARD:Final[bytes] = b'\xF0'
@@ -187,7 +222,8 @@ class Santoker(AsyncComm):
         self._DROP:bool = False
 
         self._ble_client:SantokerCube_BLE|None = \
-                (SantokerCube_BLE(self.read_msg, connected_handler, disconnected_handler) if self._connect_using_ble else None)
+                (SantokerCube_BLE(FrameExtractor((self.HEADER_BT, self.HEADER_WIFI), self.probe_frame), self.handle_frame, 0.5, connected_handler, disconnected_handler) if
+                    self._connect_using_ble else None)
 
 
     # external API to access machine state
@@ -326,54 +362,42 @@ class Santoker(AsyncComm):
 #            _log.debug('unknown data target %s', target)
 
 
-    # asyncio read implementation
 
-    # https://www.oreilly.com/library/view/using-asyncio-in/9781492075325/ch04.html
-    @override
-    async def read_msg(self, stream: asyncio.StreamReader|IteratorReader) -> None:
-        # look for the first header byte
-        await stream.readuntil(self.HEADER[0:1])
-        # check for the second header byte
-#        if await stream.readexactly(1) != self.HEADER[1:2]:
-#            return
-#        if await stream.readexactly(1) not in {self.HEADER_BT[1:2], self.HEADER_WIFI[1:2]}: # we always accept both headers, the one for WiFi and the one for BT
-#            return
-        # we accept both headers, BT and WiFi and adjust the self.HEADER to be used on sending messages accordingly
-        # as it seems that some machines connected via bluetooth still send data using the WiFi header and expect that header also on read
-        # so we adjust to the header we receive and use that on sending our messages as well
-        snd_header_byte = await stream.readexactly(1)
-        if snd_header_byte == self.HEADER_BT[1:2]:
-            self.HEADER = self.HEADER_BT
-        elif snd_header_byte == self.HEADER_WIFI[1:2]:
-            self.HEADER = self.HEADER_WIFI
-        else:
-            return
-        # read the data target (BT, ET,..)
-        target = await stream.readexactly(1)
-        # read code header
-        code2 = await stream.readexactly(2)
-        if code2 != self.CODE_HEADER:
+    def probe_frame(self, buf: bytearray) -> int:
+        """buf starts with a BT or WiFi header. Checks are ordered cheapest-first
+        and as early as possible, so a false header is rejected without waiting."""
+        n = len(buf)
+        if n >= 5 and bytes(buf[3:5]) != self.CODE_HEADER:
             if self._logging:
-                _log.debug('unexpected CODE_HEADER: %s', code2)
-            return
-        # read the data length
-        data_len = await stream.readexactly(1)
-        data = await stream.readexactly(int.from_bytes(data_len, 'big'))
-        # compute and check the CRC over the code header, length and data
-        crc = await stream.readexactly(2)
-        calculated_crc = FramerRTU.compute_CRC(self.CODE_HEADER + data_len + data).to_bytes(2, 'big')
-#        if self._verify_crc and crc != calculated_crc: # for whatever reason, the first byte of the received CRC is often wrongly just \x00
-#        if self._verify_crc and crc != calculated_crc and crc[0] != 0: # we accept a 0 as first CRC bit always!
-        if self._verify_crc and crc[1] != calculated_crc[1]: # we only check the second CRC bit!
+                _log.debug('unexpected CODE_HEADER: %s', bytes(buf[3:5]))
+            return BAD
+        if n < 6:
+            return NEED_MORE
+        data_len = buf[5]
+        total = data_len + self.FRAME_OVERHEAD
+        if n < total:
+            return NEED_MORE
+        if bytes(buf[8 + data_len:total]) != self.TAIL:
+            return BAD
+        # the first CRC byte is often wrongly 0x00 on the wire, so only the second is checked
+        calculated = FramerRTU.compute_CRC(bytes(buf[3:6 + data_len])) & 0xFF
+        if buf[7 + data_len] != calculated:
             if self._logging:
                 _log.debug('CRC error')
-            return
-        # check tail
-        tail = await stream.readexactly(4)
-        if tail != self.TAIL:
-            return
-        # full message decoded
-        self.register_reading(target, data)
+            return BAD
+        return total
+
+    @override
+    def make_extractor(self) -> FrameExtractor|None:
+        return None if self._connect_using_ble else FrameExtractor((self.HEADER_BT, self.HEADER_WIFI), self.probe_frame)
+
+    @override
+    def handle_frame(self, frame: bytes) -> None:
+        # adopt the header the machine uses (BT or WiFi) for our outgoing messages
+        self.HEADER = frame[:2]
+        data_len = frame[5]
+        self.register_reading(frame[2:3], frame[6:6 + data_len])
+
 
     # send message interface
 
@@ -389,7 +413,10 @@ class Santoker(AsyncComm):
             # send via BLE
             if self._logging:
                 _log.debug('send_msg(%s,%s): %s',target,value,self.create_msg(target, value))
-            self._ble_client.send(self.create_msg(target, value))
+            try:
+                self._ble_client.send(self.create_msg(target, value))
+            except TimeoutError:
+                pass
         else:
             # send via socket
             self.send(self.create_msg(target, value))

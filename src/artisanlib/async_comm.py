@@ -25,16 +25,20 @@
 # AUTHOR
 # Marko Luther, 2026
 
+__lazy_modules__ = { 'contextlib', 'threading', 're', 'asyncio', 'serial', 'serial.serialutil', 'pymodbus.transport.serialtransport' }
+
+
 import os
 import sys
 import time
+import re
 import logging
 import asyncio
 import serial as pyserial
 from  serial.serialutil import SerialException
 
 from contextlib import suppress
-from threading import Thread
+from threading import Thread, current_thread
 from pymodbus.transport.serialtransport import SerialTransport # patched pyserial-asyncio
 from collections.abc import Callable, AsyncIterator
 from typing import Final, Any, TYPE_CHECKING
@@ -44,6 +48,65 @@ if TYPE_CHECKING:
     from artisanlib.atypes import SerialSettings # pylint: disable=unused-import
 
 _log: Final[logging.Logger] = logging.getLogger(__name__)
+
+
+NEED_MORE: Final = 0
+BAD: Final = -1
+
+class FrameExtractor:
+    """feed() bytes in, complete valid frames out.
+
+    headers: one or more byte strings that can start a frame.
+    probe(buf): called with buf starting at a header candidate. Returns
+        > 0  total length of a complete, valid frame
+        NEED_MORE (0)  frame looks plausible so far, wait for more bytes
+        BAD (-1)       not a frame: drop one byte and rescan
+    """
+
+    def __init__(self, headers: tuple[bytes, ...],
+                 probe: Callable[[bytearray], int]) -> None:
+        self._rx = re.compile(b'|'.join(re.escape(h) for h in headers))
+        self._keep = max(len(h) for h in headers) - 1   # possible split header
+        self._probe = probe
+        self._buf = bytearray()
+
+    @property
+    def pending(self) -> bool:
+        return bool(self._buf)
+
+    def feed(self, chunk: bytes) -> list[bytes]:
+        self._buf.extend(chunk)
+        return self._drain()
+
+    def resync(self) -> list[bytes]:
+        """Call after an idle timeout: abandon the current candidate header."""
+        del self._buf[:1]
+        return self._drain()
+
+    def _drain(self) -> list[bytes]:
+        frames = []
+        while (frame := self._extract()) is not None:
+            frames.append(frame)
+        return frames
+
+    def _extract(self) -> bytes | None:
+        buf = self._buf
+        while True:
+            m = self._rx.search(buf)
+            if m is None:
+                del buf[:max(0, len(buf) - self._keep)]
+                return None
+            if m.start():
+                del buf[:m.start()]
+            n = self._probe(buf)
+            if n == NEED_MORE:
+                return None
+            if n == BAD:
+                del buf[:1]
+                continue
+            frame = bytes(buf[:n])
+            del buf[:n]
+            return frame
 
 
 # An AsyncLoopThread instance holds a thread and an asyncio loop running in that thread.
@@ -75,11 +138,35 @@ class AsyncLoopThread:
         self.__thread.start()
 
     def __del__(self) -> None:
+        self.stop(timeout=0.0)
+
+    ## A Bleak/CoreBluetooth callback must never outlive Python. Merely
+    ## scheduling loop.stop() from __del__ left the daemon thread running while
+    ## _Py_Finalize dismantled its callback objects. Explicit owners call this
+    ## method with a bounded wait; __del__ remains non-blocking as a fallback.
+    def stop(self, timeout: float | None = 5.0) -> bool:
+        if (timeout is None or timeout > 0) and current_thread() is not self.__thread and not self.__loop.is_closed():
+            async def cancel_pending_tasks() -> None:
+                current = asyncio.current_task()
+                pending = [task for task in asyncio.all_tasks() if task is not current and not task.done()]
+                for task in pending:
+                    task.cancel()
+                if pending:
+                    await asyncio.gather(*pending, return_exceptions=True)
+
+            try:
+                drain = asyncio.run_coroutine_threadsafe(cancel_pending_tasks(), self.__loop)
+                drain.result(timeout=timeout)
+            except Exception:  # pylint: disable=broad-except # the loop may already be stopping, or draining may time out
+                pass
         if not self.__loop.is_closed():
-            self.__loop.call_soon_threadsafe(self.__loop.stop)
-#        self.__thread.join()
-# WARNING: we don't join and expect the clients running on this thread to stop themself
-# (using self._running) to finally get rid of this thread to prevent hangs
+            try:
+                self.__loop.call_soon_threadsafe(self.__loop.stop)
+            except RuntimeError:
+                pass
+        if timeout is not None and current_thread() is not self.__thread:
+            self.__thread.join(timeout=max(0.0, timeout))
+        return not self.__thread.is_alive()
 
     @property
     def loop(self) -> asyncio.AbstractEventLoop:
@@ -101,62 +188,104 @@ class AsyncIterable:
 
 
 class IteratorReader:
+    """Adapts an async byte-chunk iterator to the asyncio.StreamReader read API.
 
-    _chunks: AsyncIterator[bytes]
-    _backlog: bytes
+    Semantics follow StreamReader:
+      read(n)         -> up to n bytes, b'' only at EOF
+      readexactly(n)  -> exactly n bytes, else IncompleteReadError(partial, n)
+      readuntil(sep)  -> data including sep, else IncompleteReadError(partial, None)
+                         or LimitOverrunError if no sep within `limit` bytes
+      readline()      -> readuntil(b'\\n'), returns the remainder at EOF
+    """
 
-    def __init__(self, chunks: AsyncIterator[bytes]):
+    def __init__(self, chunks: AsyncIterator[bytes], limit: int = 2**16) -> None:
         self._chunks = chunks
-        self._backlog = b''
+        self._limit = limit
+        self._buf = bytearray()
+        self._eof = False
 
-    async def _read_until_end(self) -> bytes:
+    # ---- internals ---------------------------------------------------------
 
-        content = self._backlog
-        self._backlog = b''
-
+    async def _fetch(self) -> bool:
+        """Pull one non-empty chunk into the buffer. Returns False at EOF."""
+        if self._eof:
+            return False
         while True:
-            try:
-                content += await anext(self._chunks)
-            except StopAsyncIteration:
-                break
-
-        return content
-
-    async def _read_chunk(self, size: int) -> bytes:
-
-        content = self._backlog
-        bytes_read = len(self._backlog)
-
-        while bytes_read < size:
-
             try:
                 chunk = await anext(self._chunks)
             except StopAsyncIteration:
-                break
+                self._eof = True
+                return False
+            if chunk:                       # skip empty chunks
+                self._buf.extend(chunk)
+                return True
 
-            content += chunk
-            bytes_read += len(chunk)
+    def _take(self, n: int) -> bytes:
+        data = bytes(self._buf[:n])
+        del self._buf[:n]
+        return data
 
-        self._backlog = content[size:]
-        return content[:size]
+    # ---- public API --------------------------------------------------------
 
-    async def readexactly(self, size: int = -1) -> bytes:
-        if size > 0:
-            return await self._read_chunk(size)
-        if size == -1:
-            return await self._read_until_end()
-        return b''
+    def at_eof(self) -> bool:
+        return self._eof and not self._buf
 
-    # returns only the data incl. the final separator
-    async def readuntil(self, separator:bytes = b'\n') -> bytes:
-        res = b''
-        if len(separator) != 0:
-            while True:
-                next_char = await self.readexactly(len(separator))
-                res += next_char
-                if next_char == separator:
-                    break
-        return res
+    async def read(self, n: int = -1) -> bytes:
+        if n == 0:
+            return b''
+        if n < 0:                           # read everything until EOF
+            while await self._fetch():
+                pass
+            return self._take(len(self._buf))
+        if not self._buf:
+            await self._fetch()             # b'' result means EOF
+        return self._take(n)
+
+    async def readexactly(self, n: int) -> bytes:
+        if n < 0:
+            raise ValueError('readexactly size can not be less than zero')
+        while len(self._buf) < n:
+            if not await self._fetch():
+                partial = self._take(len(self._buf))
+                raise asyncio.IncompleteReadError(partial, n)
+        return self._take(n)
+
+    async def readuntil(self, separator: bytes = b'\n') -> bytes:
+        seplen = len(separator)
+        if seplen == 0:
+            raise ValueError('Separator should be at least one-byte string')
+        if seplen > self._limit:
+            raise ValueError('Separator is longer than the buffer limit')
+
+        search_from = 0
+        while True:
+            idx = self._buf.find(separator, search_from)
+            if idx != -1:
+                if idx + seplen > self._limit:
+                    raise asyncio.LimitOverrunError(
+                        'Separator is found, but chunk is longer than limit', idx)
+                return self._take(idx + seplen)
+
+            if len(self._buf) > self._limit:
+                raise asyncio.LimitOverrunError(
+                    'Separator is not found, and chunk exceed the limit',
+                    len(self._buf) - seplen + 1)
+
+            # resume the search where a split separator could start
+            search_from = max(0, len(self._buf) - seplen + 1)
+            if not await self._fetch():
+                partial = self._take(len(self._buf))
+                raise asyncio.IncompleteReadError(partial, None)
+
+    async def readline(self) -> bytes:
+        try:
+            return await self.readuntil(b'\n')
+        except asyncio.IncompleteReadError as e:
+            return e.partial                # remainder at EOF (possibly b'')
+        except asyncio.LimitOverrunError as e:
+            del self._buf[:e.consumed]      # same recovery as StreamReader
+            raise ValueError(e.args[0]) from None
+
 
 
 # clone from pymodbus/serialtransport.py extended by parameter 'do_not_open' (default False) which prevents opening the created serial port if set to True
@@ -245,8 +374,8 @@ async def create_serial_connection(
             _log.error(e)
 
     # in any case we open the serial port
-    if not transport.sync_serial.is_open:
-        transport.sync_serial.open()
+    if not transport.sync_serial.is_open: # ty:ignore[missing-union-attribute]
+        transport.sync_serial.open() # ty:ignore[missing-union-attribute]
 
     # and if clear_HUPCL, we immediately set the dtr/rts again
     if clear_HUPCL:
@@ -265,7 +394,11 @@ class AsyncComm:
 
     __slots__ = [ '_asyncLoopThread', '_write_queue', '_running', '_serialize_write_lock', '_ACK_received', '_write_errors_without_disconnect', 'write_error_sem',
                     '_host', '_port', '_serial', '_connected_handler', '_disconnected_handler',
-                    '_verify_crc', '_logging', '_send_timeout' ]
+                    '_logging', '_send_timeout' ]
+
+
+    MAX_QUEUE_SIZE:Final[int] = 20 # max write buffer (number of payloads not bytes!)
+#    QUEUE_PUT_TIMEOUT:Final[float] = 0.01 # write buffer put timeout on full queue in seconds
 
     def __init__(self, host:str = '127.0.0.1', port:int = 8080, serial:'SerialSettings|None' = None,
                 connected_handler:Callable[[], None]|None = None,
@@ -295,15 +428,11 @@ class AsyncComm:
         self._disconnected_handler:Callable[[], None]|None = disconnected_handler
 
         # configuration
-        self._verify_crc:bool = True  # if True the CRC of incoming messages is verified
         self._logging = False         # if True device communication is logged
         self._send_timeout:Final[float] = 0.6    # in seconds
 
 
     # external API
-
-    def setVerifyCRC(self, b:bool) -> None:
-        self._verify_crc = b
 
     def setLogging(self, b:bool) -> None:
         self._logging = b
@@ -349,22 +478,63 @@ class AsyncComm:
     def reset_readings(self) -> None:
         pass
 
+
     async def read_msg(self, stream: asyncio.StreamReader) -> None:
         pass
 
+    # to be overwritten by the subclass
+
+    def make_extractor(self) -> FrameExtractor|None: # pylint:disable=no-self-use
+        return None   # None => fall back to read_msg()
+
+    def handle_frame(self, frame: bytes) -> None:
+        pass
 
     # reads
 
     async def handle_reads(self, reader: asyncio.StreamReader) -> None:
         try:
             with suppress(asyncio.CancelledError):
-                while not reader.at_eof():
+                extractor = self.make_extractor() # pylint: disable=assignment-from-none
+                if extractor is None:
+                    await self._read_legacy(reader)
+                else:
+                    await self._read_frames(reader, extractor)
+        except SerialException:
+            raise       # trigger disconnect/reconnect immediately
+        except Exception:  # pylint: disable=broad-except
+            _log.exception('read handler failed')
+
+    async def _read_legacy(self, reader: asyncio.StreamReader) -> None:
+        with suppress(asyncio.IncompleteReadError):
+            while not reader.at_eof():
+                try:
                     await self.read_msg(reader)
-        except SerialException as e:
-            # we raise serial exceptions to trigger a disconnect/reconnect immediately
-            raise e
-        except Exception as e: # pylint: disable=broad-except
-            _log.error(e)
+                except asyncio.LimitOverrunError as e:
+                    # the data is NOT consumed by the reader; drop it or we spin forever
+                    await reader.readexactly(e.consumed)
+
+    async def _read_frames(self, reader: asyncio.StreamReader, extractor: 'FrameExtractor',
+                           idle_timeout: float = 0.5) -> None:
+        while True:
+            try:
+                if extractor.pending:
+                    chunk = await asyncio.wait_for(reader.read(4096), idle_timeout)
+                else:
+                    chunk = await reader.read(4096)
+                frames = extractor.feed(chunk) if chunk else []
+            except TimeoutError:
+                frames, chunk = extractor.resync(), b'x'   # stalled on a false header; not EOF
+            if not chunk:
+                return                                     # EOF => read task ends => reconnect
+            for frame in frames:
+                try:
+                    self.handle_frame(frame)
+                except Exception:  # pylint: disable=broad-except
+                    _log.exception('error handling frame')  # a handler bug must not drop the link
+            await asyncio.sleep(0)
+
+
 
     # writes
 
@@ -421,7 +591,7 @@ class AsyncComm:
                 # Wait for 2 seconds, then raise TimeoutError
                 reader, writer = await asyncio.wait_for(connect, timeout=connect_timeout)
                 if writer is not None: # pyright:ignore[reportUnnecessaryComparison] # reader is of type asyncio.streams.StreamReader and thus never None
-                    self._write_queue = asyncio.Queue()
+                    self._write_queue = asyncio.Queue(maxsize=self.MAX_QUEUE_SIZE)
                     write_handler = asyncio.create_task(self.handle_writes(writer, self._write_queue))
                     read_handler = asyncio.create_task(self.handle_reads(reader))
                     self._ACK_received = asyncio.Event()
@@ -476,9 +646,18 @@ class AsyncComm:
                         _log.error('exception 3: %s', e)
             await asyncio.sleep(1)
 
+    async def write_queue_put_timeout(self, data:bytes) -> None:
+        try:
+            # timeout queue.put which blocks on full queue to prevent stacking, as long as processing is faster than QUEUE_PUT_TIMEOUT
+            if self._write_queue is not None:
+#                await asyncio.wait_for(self._write_queue.put(data), timeout=self.QUEUE_PUT_TIMEOUT)
+                self._write_queue.put_nowait(data)
+        except Exception as e: # pylint: disable=broad-except
+            _log.error(e)
+
     def send(self, message:bytes) -> None:
         if self._asyncLoopThread is not None and self._write_queue is not None:
-            asyncio.run_coroutine_threadsafe(self._write_queue.put(message), self._asyncLoopThread.loop)
+            asyncio.run_coroutine_threadsafe(self.write_queue_put_timeout(message), self._asyncLoopThread.loop)
 
 
     def release_write_error_sem(self) -> None:
