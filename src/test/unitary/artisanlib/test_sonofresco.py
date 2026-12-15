@@ -183,14 +183,10 @@ def test_intentional_stop_reports_no_off() -> None:
     assert 'off' not in events
 
 
-def test_extra_only_unit_does_not_stop_main_device_recording() -> None:
+def test_off_stops_recording() -> None:
     from types import SimpleNamespace
     from artisanlib.canvas import tgraphcanvas
     stopped: list[bool] = []
-    fake = SimpleNamespace(device=0, aw=SimpleNamespace(sonofresco={'a': SimpleNamespace(roast_active=False)}),
-                           stopRecorderIfRecording=lambda: stopped.append(True))
-    tgraphcanvas.sonofrescoOff(fake)  # type: ignore[arg-type]
-    assert not stopped
-    fake.device = 212
+    fake = SimpleNamespace(stopRecorderIfRecording=lambda: stopped.append(True))
     tgraphcanvas.sonofrescoOff(fake)  # type: ignore[arg-type]
     assert stopped

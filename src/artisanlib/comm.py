@@ -2119,9 +2119,8 @@ class serialport:
         return tx,v2,v1
 
     def Sonofresco_BT(self) -> tuple[float,float,float]:
-        # one Sonofresco instance per serial port: the main device and extra devices each use their own port
         tx = self.aw.qmc.timeclock.elapsedMilli()
-        sonofresco = self.aw.sonofresco.get(self.comport)
+        sonofresco = self.aw.sonofresco
         t2 = sonofresco.getBT() if sonofresco is not None else -1
         if t2 != -1 and self.aw.qmc.mode == 'F':
             t2 = fromCtoFstrict(t2)

@@ -1797,7 +1797,7 @@ class ApplicationWindow(QMainWindow):
         self.santokerSerial:bool = False # if True connection is via the main serial port
         self.santokerBLE:bool = False # if True connection is via the main serial port
         self.santokerEventFlags:list[bool] = [False, False, False, False, False, False, False ] # CHARGE, DRY, FCs, FCe, SCs, SCe, DROP
-        self.sonofresco:dict[str,Sonofresco] = {} # Sonofresco instances created on connect, by serial port; emptied on disconnect
+        self.sonofresco:Sonofresco|None = None # holds the Sonofresco instance created on connect; reset to None on disconnect
         self.santoker:Santoker|None = None # holds the Santoker instance created on connect; reset to None on disconnect
 
         # Santoker R
@@ -21594,9 +21594,9 @@ class ApplicationWindow(QMainWindow):
                 self.mugma = None
 
         # disconnect Sonofresco
-        for sonofresco in self.sonofresco.values():
-            sonofresco.stop()
-        self.sonofresco = {}
+        if self.sonofresco is not None:
+            self.sonofresco.stop()
+            self.sonofresco = None
 
         if self.qmc.flagon:
             self.qmc.ToggleMonitor()

@@ -13160,8 +13160,8 @@ class tgraphcanvas(QObject):
                     except Exception as e:  # pylint: disable=broad-except
                         _log.error(e)
 
-                # connect Sonofresco: one connection per serial port, for the main device and for each extra device
-                if self.device == 212 or 212 in self.extradevices:
+                # connect Sonofresco: one roaster per Artisan window, main device only
+                if self.device == 212:
                     self.connectSonofresco()
 
             self.aw.initializedMonitoringExtraDeviceStructures()
@@ -13350,9 +13350,9 @@ class tgraphcanvas(QObject):
                     self.aw.mqtt.stop()
 
                 # disconnect Sonofresco
-                for sonofresco in self.aw.sonofresco.values():
-                    sonofresco.stop()
-                self.aw.sonofresco = {}
+                if self.aw.sonofresco is not None:
+                    self.aw.sonofresco.stop()
+                    self.aw.sonofresco = None
 
                 # at OFF we stop the follow-background on FujiPIDs and set the SV to 0
                 if self.device == 0 and self.aw.fujipid.followBackground and self.aw.fujipid.sv and self.aw.fujipid.sv > 0:
@@ -14170,33 +14170,28 @@ class tgraphcanvas(QObject):
 
     def connectSonofresco(self) -> None:
         from artisanlib.sonofresco import Sonofresco
-        sources:list[serialport] = []  # serial port objects of all Sonofresco devices (main first)
-        if self.device == 212:
-            sources.append(self.aw.ser)
-        sources.extend(self.aw.extraser[i] for i, d in enumerate(self.extradevices) if d == 212 and i < len(self.aw.extraser))
-        for n, ser in enumerate(sources):
-            if ser.comport in self.aw.sonofresco:
-                continue
-            serial_settings:SerialSettings = SerialSettings(
-                port = ser.comport,
-                baudrate = ser.baudrate,
-                bytesize = ser.bytesize,
-                stopbits = ser.stopbits,
-                parity = ser.parity,
-                timeout = ser.timeout,
-                clear_HUPCL = False)
-            main = n == 0 and self.device == 212 # roast events (START, CHARGE, DROP, OFF) only come from the main device
-            comport = ser.comport
-            self.aw.sonofresco[comport] = Sonofresco(
-                serial_settings,
-                connected_handler=lambda c=comport: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} connected').format(f'Sonofresco {c}'),True,None),
-                disconnected_handler=lambda c=comport: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} disconnected').format(f'Sonofresco {c}'),True,None),
-                start_handler=(lambda : (self.toggleRecorderSignal.emit() if not self.flagstart else None)) if main else None,
-                charge_handler=self.sonofrescoChargeSignal.emit if main else None,
-                drop_handler=self.sonofrescoDropSignal.emit if main else None,
-                off_handler=self.sonofrescoOffSignal.emit) # every unit reports its end, the recording stops after the last one
-            self.aw.sonofresco[comport].setLogging(self.device_logging)
-            self.aw.sonofresco[comport].start()
+        if self.aw.sonofresco is not None:
+            return
+        ser = self.aw.ser
+        serial_settings:SerialSettings = SerialSettings(
+            port = ser.comport,
+            baudrate = ser.baudrate,
+            bytesize = ser.bytesize,
+            stopbits = ser.stopbits,
+            parity = ser.parity,
+            timeout = ser.timeout,
+            clear_HUPCL = False)
+        comport = ser.comport
+        self.aw.sonofresco = Sonofresco(
+            serial_settings,
+            connected_handler=lambda: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} connected').format(f'Sonofresco {comport}'),True,None),
+            disconnected_handler=lambda: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} disconnected').format(f'Sonofresco {comport}'),True,None),
+            start_handler=lambda : (self.toggleRecorderSignal.emit() if not self.flagstart else None),
+            charge_handler=self.sonofrescoChargeSignal.emit,
+            drop_handler=self.sonofrescoDropSignal.emit,
+            off_handler=self.sonofrescoOffSignal.emit)
+        self.aw.sonofresco.setLogging(self.device_logging)
+        self.aw.sonofresco.start()
 
     # Sonofresco roaster timer reset: start recording if needed, then mark CHARGE once samples exist.
     # Runs on the GUI thread, so it sees the profile state after any queued START was handled.
@@ -14217,12 +14212,10 @@ class tgraphcanvas(QObject):
         if self.flagstart and self.timeindex[0] > -1 and self.timeindex[6] == 0:
             self.markDrop()
 
-    # a Sonofresco finished its roast: stop the recording only when no other Sonofresco still roasts
+    # the Sonofresco finished its roast (timer stopped or link lost): stop the recording
     @pyqtSlot()
     def sonofrescoOff(self) -> None:
-        # only when a Sonofresco is the main device: an extra unit must not stop another main device's recording
-        if self.device == 212 and not any(s.roast_active for s in self.aw.sonofresco.values()):
-            self.stopRecorderIfRecording()
+        self.stopRecorderIfRecording()
 
     # stops the recording (monitoring stays ON) if it is running; used by devices that signal the end of a roast
     @pyqtSlot()
