@@ -229,6 +229,7 @@ class tgraphcanvas(QObject):
     toggleMonitorSignal = pyqtSignal()
     toggleRecorderSignal = pyqtSignal()
     stopRecorderSignal = pyqtSignal()
+    sonofrescoStartSignal = pyqtSignal()
     sonofrescoChargeSignal = pyqtSignal()
     sonofrescoDropSignal = pyqtSignal()
     sonofrescoOffSignal = pyqtSignal()
@@ -2242,6 +2243,7 @@ class tgraphcanvas(QObject):
         self.toggleMonitorSignal.connect(self.toggleMonitorTigger)
         self.toggleRecorderSignal.connect(self.toggleRecorderTigger)
         self.stopRecorderSignal.connect(self.stopRecorderIfRecording)
+        self.sonofrescoStartSignal.connect(self.sonofrescoStart)
         self.sonofrescoChargeSignal.connect(self.sonofrescoCharge)
         self.sonofrescoDropSignal.connect(self.sonofrescoDrop)
         self.sonofrescoOffSignal.connect(self.sonofrescoOff)
@@ -14186,26 +14188,36 @@ class tgraphcanvas(QObject):
             serial_settings,
             connected_handler=lambda: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} connected').format(f'Sonofresco {comport}'),True,None),
             disconnected_handler=lambda: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} disconnected').format(f'Sonofresco {comport}'),True,None),
-            start_handler=lambda : (self.toggleRecorderSignal.emit() if not self.flagstart else None),
+            start_handler=self.sonofrescoStartSignal.emit,
             charge_handler=self.sonofrescoChargeSignal.emit,
             drop_handler=self.sonofrescoDropSignal.emit,
             off_handler=self.sonofrescoOffSignal.emit)
         self.aw.sonofresco.setLogging(self.device_logging)
         self.aw.sonofresco.start()
 
-    # Sonofresco roaster timer reset: start recording if needed, then mark CHARGE once samples exist.
+    # Sonofresco BT rise: start recording. Runs on the GUI thread, so the state checked here is the state at start time.
+    @pyqtSlot()
+    def sonofrescoStart(self) -> None:
+        if self.flagon and not self.flagstart and self.aw.sonofresco is not None:
+            self.ToggleRecorder()
+
+    # Sonofresco roaster timer reset: start recording if needed, then mark CHARGE as soon as the first sample exists.
     # Runs on the GUI thread, so it sees the profile state after any queued START was handled.
     @pyqtSlot()
     def sonofrescoCharge(self) -> None:
-        if not self.flagstart:
+        if not self.flagstart and self.flagon:
             self.ToggleRecorder()
         if self.flagstart:
-            QTimer.singleShot(1500, self.sonofrescoMarkCharge)
+            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(0))
 
-    @pyqtSlot()
-    def sonofrescoMarkCharge(self) -> None:
-        if self.flagstart and self.timeindex[0] == -1:
+    # retries until the recording holds a sample (markCharge needs one), at most about 20 s
+    def sonofrescoMarkCharge(self, tries:int) -> None:
+        if not self.flagstart or self.timeindex[0] != -1:
+            return
+        if len(self.timex) > 0:
             self.markCharge()
+        elif tries < 40:
+            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(tries + 1))
 
     @pyqtSlot()
     def sonofrescoDrop(self) -> None:

@@ -2991,7 +2991,7 @@ class DeviceAssignmentDlg(ArtisanResizeablDialog):
                 limit = len(dev)
                 for _ in range(limit):
                     for i, _ in enumerate(dev):
-                        if dev[i][0] == '-' or dev[i] == 'NONE': # non manual device or deactivated device in extra device list
+                        if dev[i][0] == '-' or dev[i] == 'NONE' or dev[i] == 'Sonofresco BT': # Sonofresco is a main device only; non manual device or deactivated device in extra device list
                             dev.pop(i)              #note: pop() makes the list smaller
                             break
                 devices = sorted(((x[1:] if x.startswith('+') else x) for x in dev), key=lambda x: (x[1:] if x.startswith('+') else x))
