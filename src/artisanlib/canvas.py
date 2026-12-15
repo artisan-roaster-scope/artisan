@@ -938,6 +938,7 @@ class tgraphcanvas(QObject):
         #read and plot on/off flag
         self.flagon:bool = False  # Artisan turned on (sampling)
         self.flagstart:bool = False # Artisan logging/recording
+        self.recordingGeneration:int = 0 # incremented on every recorder START and STOP; binds pending Sonofresco CHARGE to one recording
         self.flagKeepON:bool = False # turn Artisan ON again after pressing OFF during recording
         self.flagOpenCompleted:bool = False # after completing a recording with OFF, send the saved profile to be opened in the ArtisanViewer
         self.flagsampling:bool = False # if True, Artisan is still in the sampling phase and one has to wait for its end to turn OFF
@@ -14010,6 +14011,7 @@ class tgraphcanvas(QObject):
             self.resetTimer() #reset time, otherwise the recorded timestamps append to the time on START after ON!
 
             self.flagstart = True
+            self.recordingGeneration += 1
 
 
 
@@ -14111,6 +14113,7 @@ class tgraphcanvas(QObject):
             self.aw.enableSaveActions()
             self.aw.resetCurveVisibilities()
             self.flagstart = False
+            self.recordingGeneration += 1
             self.aw.buttonSTARTSTOP.setStyleSheet(push_button_style(bool(self.aw.simulator), 'STOP',
                 min_height=self.aw.main_button_min_height,
                 min_width=self.aw.main_button_min_width,
@@ -14208,16 +14211,18 @@ class tgraphcanvas(QObject):
         if not self.flagstart and self.flagon:
             self.ToggleRecorder()
         if self.flagstart:
-            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(0))
+            gen = self.recordingGeneration
+            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(gen))
 
-    # retries until the recording holds a sample (markCharge needs one), at most about 20 s
-    def sonofrescoMarkCharge(self, tries:int) -> None:
-        if not self.flagstart or self.timeindex[0] != -1:
+    # retries until the recording that received the CHARGE holds a sample (markCharge needs one).
+    # It ends when that recording stops or is replaced (generation changes), so it never marks a later recording.
+    def sonofrescoMarkCharge(self, gen:int) -> None:
+        if not self.flagstart or gen != self.recordingGeneration or self.timeindex[0] != -1:
             return
         if len(self.timex) > 0:
             self.markCharge()
-        elif tries < 40:
-            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(tries + 1))
+        else:
+            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(gen))
 
     @pyqtSlot()
     def sonofrescoDrop(self) -> None:

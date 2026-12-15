@@ -190,3 +190,48 @@ def test_off_stops_recording() -> None:
     fake = SimpleNamespace(stopRecorderIfRecording=lambda: stopped.append(True))
     tgraphcanvas.sonofrescoOff(fake)  # type: ignore[arg-type]
     assert stopped
+
+
+# --- CHARGE lifecycle on the canvas (bound to one recording) and saved extra-device assignments ---
+
+def _fake_canvas():
+    from types import SimpleNamespace
+    from artisanlib import canvas as cv
+    marks = []
+    fake = SimpleNamespace(flagstart=True, recordingGeneration=1, timeindex=[-1, 0, 0, 0, 0, 0, 0, 0],
+                           timex=[], markCharge=lambda: marks.append(1))
+    fake.sonofrescoMarkCharge = lambda gen: cv.tgraphcanvas.sonofrescoMarkCharge(fake, gen)
+    return cv, fake, marks
+
+
+def test_pending_charge_waits_without_cap_until_first_sample(monkeypatch):
+    cv, fake, marks = _fake_canvas()
+    timers = []
+    monkeypatch.setattr(cv.QTimer, 'singleShot', lambda ms, fn: timers.append(fn))
+    cv.tgraphcanvas.sonofrescoMarkCharge(fake, 1)
+    for _ in range(100):  # far beyond the old 20 s cap
+        assert len(timers) == 1
+        timers.pop()()
+    assert not marks and len(timers) == 1
+    fake.timex.append(0.5)
+    timers.pop()()
+    assert marks == [1]
+
+
+def test_pending_charge_dropped_when_recording_replaced(monkeypatch):
+    cv, fake, marks = _fake_canvas()
+    timers = []
+    monkeypatch.setattr(cv.QTimer, 'singleShot', lambda ms, fn: timers.append(fn))
+    cv.tgraphcanvas.sonofrescoMarkCharge(fake, 1)
+    fake.recordingGeneration = 3  # stopped and restarted
+    fake.timex.append(0.5)
+    timers.pop()()
+    assert not marks and not timers
+
+
+def test_saved_sonofresco_extra_device_becomes_virtual():
+    from artisanlib.device_registry import DEVICE_ID_VIRTUAL, get_device_id
+    sono = get_device_id('Sonofresco BT')
+    src = (Path(__file__).parents[3] / "artisanlib" / 'main.py').read_text(encoding='utf-8')
+    assert src.count("DEVICE_ID_VIRTUAL if x == get_device_id('Sonofresco BT')") == 2
+    assert sono != DEVICE_ID_VIRTUAL
