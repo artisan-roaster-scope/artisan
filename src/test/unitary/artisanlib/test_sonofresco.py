@@ -161,3 +161,36 @@ def test_write_boundary_refuses_forbidden_frames() -> None:
     for msg in (b'B0\r', b'10\r', b'01\r01\r', b'01', b'00\r', b'01\r', b'05\r'):
         asyncio.run(dev.write(w, msg))  # type: ignore[arg-type]
     assert w.data == [b'00\r', b'01\r', b'05\r']
+
+
+def test_link_loss_mid_roast_reports_off() -> None:
+    events: list[str] = []
+    dev, _ = make_device(events, FakeClock())
+    dev._running = True  # pylint: disable=protected-access
+    dev.handle_data(b'02050\r0300:00\r')
+    assert dev.roast_active
+    dev.reset_readings()  # serial link lost while running
+    assert not dev.roast_active
+    assert events[-1] == 'off'
+
+
+def test_intentional_stop_reports_no_off() -> None:
+    events: list[str] = []
+    dev, _ = make_device(events, FakeClock())
+    dev._running = False  # pylint: disable=protected-access
+    dev.handle_data(b'02050\r0300:00\r')
+    dev.reset_readings()
+    assert 'off' not in events
+
+
+def test_extra_only_unit_does_not_stop_main_device_recording() -> None:
+    from types import SimpleNamespace
+    from artisanlib.canvas import tgraphcanvas
+    stopped: list[bool] = []
+    fake = SimpleNamespace(device=0, aw=SimpleNamespace(sonofresco={'a': SimpleNamespace(roast_active=False)}),
+                           stopRecorderIfRecording=lambda: stopped.append(True))
+    tgraphcanvas.sonofrescoOff(fake)  # type: ignore[arg-type]
+    assert not stopped
+    fake.device = 212
+    tgraphcanvas.sonofrescoOff(fake)  # type: ignore[arg-type]
+    assert stopped

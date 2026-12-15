@@ -14220,7 +14220,8 @@ class tgraphcanvas(QObject):
     # a Sonofresco finished its roast: stop the recording only when no other Sonofresco still roasts
     @pyqtSlot()
     def sonofrescoOff(self) -> None:
-        if not any(s.roast_active for s in self.aw.sonofresco.values()):
+        # only when a Sonofresco is the main device: an extra unit must not stop another main device's recording
+        if self.device == 212 and not any(s.roast_active for s in self.aw.sonofresco.values()):
             self.stopRecorderIfRecording()
 
     # stops the recording (monitoring stays ON) if it is running; used by devices that signal the end of a roast

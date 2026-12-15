@@ -318,9 +318,13 @@ class Sonofresco(AsyncComm):
         self._tracker.timer_s = None
         self._tracker.charge_wall = None
         self._tracker._last_timer_wall = None  # pylint: disable=protected-access
+        was_active = self._roast_active
         self._roast_active = False
         self._rise_fired = False
         self._recent = []
+        if was_active and self._running and self._off_handler is not None:
+            # link lost mid-roast (not an intentional stop): let the GUI re-evaluate the recorder stop
+            self._off_handler()
 
     @override
     async def read_msg(self, stream: asyncio.StreamReader) -> None:
