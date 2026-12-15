@@ -248,6 +248,10 @@ class Sonofresco(AsyncComm):
         t = self._tracker.temp_c
         return -1 if t is None else t
 
+    @property
+    def roast_active(self) -> bool:
+        return self._roast_active
+
     def getET(self) -> float:  # noqa: PLR6301
         return -1  # the roaster has one thermocouple (air above the bed)
 
@@ -257,6 +261,37 @@ class Sonofresco(AsyncComm):
         if not is_allowed_out(frame):
             raise ForbiddenFrame(frame)
         self.send(f'{frame}\r'.encode('ascii'))
+
+    @staticmethod
+    def _payload_allowed(message: bytes) -> bool:
+        """True for the empty shutdown sentinel and for exactly one allowed frame ended by CR."""
+        if message == b'':
+            return True
+        try:
+            text = message.decode('ascii')
+        except UnicodeDecodeError:
+            return False
+        return text.endswith('\r') and is_allowed_out(text[:-1])
+
+    @override
+    def send(self, message: bytes) -> None:
+        if not self._payload_allowed(message):
+            raise ForbiddenFrame(message)
+        super().send(message)
+
+    @override
+    def send_await(self, message: bytes, timeout: float | None = None, serialize: bool = False, delay: float = 0) -> bool:
+        if not self._payload_allowed(message):
+            raise ForbiddenFrame(message)
+        return super().send_await(message, timeout, serialize, delay)
+
+    @override
+    async def write(self, writer: asyncio.StreamWriter, message: bytes) -> None:
+        # last line of defense, at the single place where bytes reach the port
+        if not self._payload_allowed(message):
+            _log.error('refused to write forbidden frame %r', message)
+            return
+        await super().write(writer, message)
 
     # asyncio side
 
@@ -295,25 +330,30 @@ class Sonofresco(AsyncComm):
         now = self._clock()
         for frame in self._parser.feed(data):
             self._tracker.feed(frame, now)
+            if frame.kind == 'temp' and not self._rise_fired:
+                self._feed_rise(now, frame.value)  # START can precede the first timer frame
             if frame.kind == 'end_temp':
                 self.send_frame(END_TIME_REQUEST)
 
     # roast events
 
     def _on_sample(self, smp: Sample) -> None:
+        if not self._rise_fired:  # timer-based fallback for the rise detector
+            self._feed_rise(smp.t_wall, smp.temp_c)
+
+    def _feed_rise(self, now: float, temp_c: float) -> None:
         # start recording when BT starts to rise (once per roast; re-armed by the next timer reset)
-        self._recent = [(w, t) for (w, t) in self._recent if smp.t_wall - w <= self.RISE_WINDOW]
-        self._recent.append((smp.t_wall, smp.temp_c))
+        self._recent = [(w, t) for (w, t) in self._recent if now - w <= self.RISE_WINDOW]
+        self._recent.append((now, temp_c))
         if (not self._rise_fired and self._start_handler is not None
-                and smp.temp_c - min(t for _w, t in self._recent) >= self.RISE_C):
+                and temp_c - min(t for _w, t in self._recent) >= self.RISE_C):
             self._rise_fired = True
             self._start_handler()
 
     def _on_charge(self) -> None:
-        # roaster timer reset = roast start: make sure recording runs, then CHARGE
-        if not self._rise_fired and self._start_handler is not None:
-            self._start_handler()
-        self._rise_fired = True  # recording runs: no second START from the rise detector in this roast
+        # roaster timer reset = roast start. The charge handler (GUI side) starts the recording
+        # if it does not run yet, then marks CHARGE.
+        self._rise_fired = True  # no START from the rise detector in this roast
         self._roast_active = True
         self._recent = []
         if self._charge_handler is not None:

@@ -229,6 +229,9 @@ class tgraphcanvas(QObject):
     toggleMonitorSignal = pyqtSignal()
     toggleRecorderSignal = pyqtSignal()
     stopRecorderSignal = pyqtSignal()
+    sonofrescoChargeSignal = pyqtSignal()
+    sonofrescoDropSignal = pyqtSignal()
+    sonofrescoOffSignal = pyqtSignal()
     processAlarmSignal = pyqtSignal(int, bool, int, str)
     alarmsetSignal = pyqtSignal(int)
     moveBackgroundSignal = pyqtSignal(str, int)
@@ -2239,6 +2242,9 @@ class tgraphcanvas(QObject):
         self.toggleMonitorSignal.connect(self.toggleMonitorTigger)
         self.toggleRecorderSignal.connect(self.toggleRecorderTigger)
         self.stopRecorderSignal.connect(self.stopRecorderIfRecording)
+        self.sonofrescoChargeSignal.connect(self.sonofrescoCharge)
+        self.sonofrescoDropSignal.connect(self.sonofrescoDrop)
+        self.sonofrescoOffSignal.connect(self.sonofrescoOff)
         self.processAlarmSignal.connect(self.processAlarm, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg] # queued to avoid deadlock between RampSoak processing and EventRecordAction, both accessing the same critical section protected by profileDataSemaphore
         self.alarmsetSignal.connect(self.selectAlarmSet)
         self.moveBackgroundSignal.connect(self.moveBackgroundAndRedraw)
@@ -14186,11 +14192,36 @@ class tgraphcanvas(QObject):
                 connected_handler=lambda c=comport: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} connected').format(f'Sonofresco {c}'),True,None),
                 disconnected_handler=lambda c=comport: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} disconnected').format(f'Sonofresco {c}'),True,None),
                 start_handler=(lambda : (self.toggleRecorderSignal.emit() if not self.flagstart else None)) if main else None,
-                charge_handler=(lambda : (self.markChargeDelaySignal.emit(1500) if self.timeindex[0] == -1 else None)) if main else None,
-                drop_handler=(lambda : (self.markDropSignal.emit(False) if (self.timeindex[0] > -1 and self.timeindex[6] == 0) else None)) if main else None,
-                off_handler=self.stopRecorderSignal.emit if main else None)
+                charge_handler=self.sonofrescoChargeSignal.emit if main else None,
+                drop_handler=self.sonofrescoDropSignal.emit if main else None,
+                off_handler=self.sonofrescoOffSignal.emit) # every unit reports its end, the recording stops after the last one
             self.aw.sonofresco[comport].setLogging(self.device_logging)
             self.aw.sonofresco[comport].start()
+
+    # Sonofresco roaster timer reset: start recording if needed, then mark CHARGE once samples exist.
+    # Runs on the GUI thread, so it sees the profile state after any queued START was handled.
+    @pyqtSlot()
+    def sonofrescoCharge(self) -> None:
+        if not self.flagstart:
+            self.ToggleRecorder()
+        if self.flagstart:
+            QTimer.singleShot(1500, self.sonofrescoMarkCharge)
+
+    @pyqtSlot()
+    def sonofrescoMarkCharge(self) -> None:
+        if self.flagstart and self.timeindex[0] == -1:
+            self.markCharge()
+
+    @pyqtSlot()
+    def sonofrescoDrop(self) -> None:
+        if self.flagstart and self.timeindex[0] > -1 and self.timeindex[6] == 0:
+            self.markDrop()
+
+    # a Sonofresco finished its roast: stop the recording only when no other Sonofresco still roasts
+    @pyqtSlot()
+    def sonofrescoOff(self) -> None:
+        if not any(s.roast_active for s in self.aw.sonofresco.values()):
+            self.stopRecorderIfRecording()
 
     # stops the recording (monitoring stays ON) if it is running; used by devices that signal the end of a roast
     @pyqtSlot()

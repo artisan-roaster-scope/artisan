@@ -7,6 +7,7 @@ Each line of the data files is `<epoch seconds> <I|O> <payload>`: I = roaster to
 
 from pathlib import Path
 
+import asyncio
 import pytest
 
 from artisanlib.sonofresco import (
@@ -97,28 +98,18 @@ def test_device_roast_cycle() -> None:
     clock = FakeClock()
     dev, written = make_device(events, clock)
     assert dev.getBT() == -1
-    dev.handle_data(b'02050\r0300:00\r')  # timer reset: recording starts, then CHARGE
-    assert events == ['start', 'charge']
+    dev.handle_data(b'02050\r0300:00\r')  # timer reset: CHARGE (the GUI side starts recording if needed)
+    assert events == ['charge']
+    assert dev.roast_active
     assert dev.getBT() == 50
     clock.now += 1
     dev.handle_data(b'02052\r0300:01\r')
     dev.handle_data(b'040748\r')  # end-roast frame
-    assert events == ['start', 'charge', 'drop']
+    assert events == ['charge', 'drop']
     assert written == [b'05\r']  # asks for the end-roast time, nothing else
     clock.now += dev.OFF_GAP + 1  # timer stopped: cooling done
     dev._check_idle(clock())  # pylint: disable=protected-access
     assert events[-1] == 'off'
-
-
-def test_device_start_on_bt_rise() -> None:
-    events: list[str] = []
-    clock = FakeClock()
-    dev, _ = make_device(events, clock)
-    for i, temp in enumerate((30, 31, 32, 34)):
-        clock.now += 1
-        dev.handle_data(f'02{temp:03d}\r03{i:02X}:00\r'.encode())
-    assert 'start' in events
-    assert events.count('start') == 1
 
 
 def test_device_refuses_forbidden_frame() -> None:
@@ -126,3 +117,47 @@ def test_device_refuses_forbidden_frame() -> None:
     with pytest.raises(ForbiddenFrame):
         dev.send_frame('B0')
     assert written == []
+
+
+def test_start_on_bt_rise_before_first_timer_frame() -> None:
+    events: list[str] = []
+    clock = FakeClock()
+    dev, _ = make_device(events, clock)
+    for temp in (30, 31, 32, 34):  # temperature frames only, no timer yet
+        clock.now += 1
+        dev.handle_data(f'02{temp:03d}\r'.encode())
+    assert events == ['start']
+    dev.handle_data(b'0300:00\r')  # timer reset after START: CHARGE, no second START
+    assert events == ['start', 'charge']
+
+
+def test_raw_send_paths_refuse_forbidden_frames() -> None:
+    serial = {'port': '/dev/null', 'baudrate': 9600, 'bytesize': 8, 'stopbits': 1,
+              'parity': 'N', 'timeout': 1.0, 'clear_HUPCL': False}
+    dev = Sonofresco(serial)  # type: ignore[arg-type]
+    for msg in (b'B0\r', b'10\r', b'01', b'01\r01\r', b'\xff\r'):
+        with pytest.raises(ForbiddenFrame):
+            dev.send(msg)
+        with pytest.raises(ForbiddenFrame):
+            dev.send_await(msg)
+
+
+def test_write_boundary_refuses_forbidden_frames() -> None:
+    serial = {'port': '/dev/null', 'baudrate': 9600, 'bytesize': 8, 'stopbits': 1,
+              'parity': 'N', 'timeout': 1.0, 'clear_HUPCL': False}
+    dev = Sonofresco(serial)  # type: ignore[arg-type]
+
+    class FakeWriter:
+        def __init__(self) -> None:
+            self.data: list[bytes] = []
+
+        def write(self, b: bytes) -> None:
+            self.data.append(b)
+
+        async def drain(self) -> None:
+            return None
+
+    w = FakeWriter()
+    for msg in (b'B0\r', b'10\r', b'01\r01\r', b'01', b'00\r', b'01\r', b'05\r'):
+        asyncio.run(dev.write(w, msg))  # type: ignore[arg-type]
+    assert w.data == [b'00\r', b'01\r', b'05\r']
