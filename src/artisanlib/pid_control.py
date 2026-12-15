@@ -1882,14 +1882,14 @@ class PIDcontrol:
     def setRSpattern(self, n:int) -> None:
         try:
             self.aw.qmc.rampSoakSemaphore.acquire(1)
-            if n < self.RSLen:
+            if 0 <= n < self.RSLen:
                 self.svLabel = self.RS_svLabels[n]
-                self.svValues = self.RS_svValues[n]
-                self.svRamps = self.RS_svRamps[n]
-                self.svSoaks = self.RS_svSoaks[n]
-                self.svActions = self.RS_svActions[n]
-                self.svBeeps = self.RS_svBeeps[n]
-                self.svDescriptions = self.RS_svDescriptions[n]
+                self.svValues = self.RS_svValues[n][:]
+                self.svRamps = self.RS_svRamps[n][:]
+                self.svSoaks = self.RS_svSoaks[n][:]
+                self.svActions = self.RS_svActions[n][:]
+                self.svBeeps = self.RS_svBeeps[n][:]
+                self.svDescriptions = self.RS_svDescriptions[n][:]
         except Exception as e: # pylint: disable=broad-except
             _log.exception(e)
         finally:

@@ -59,7 +59,7 @@ portalocker==4.4.2
 xlrd==2.0.2
 websockets==17.4
 psutil==7.2.2
-protobuf==7.36.2
+protobuf==7.37.0
 numpy==2.5.5
 scipy==1.18.1
 wquantiles==0.6
@@ -71,8 +71,6 @@ matplotlib==3.11.2
 jinja2==3.1.6
 aiohttp==3.14.5
 aiohttp_jinja2==1.6
-python-bidi==0.6.12
-arabic-reshaper==3.1.0
 pillow==13.0.0
 pydantic==2.14.4
 babel==2.19.0

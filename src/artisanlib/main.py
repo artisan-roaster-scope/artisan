@@ -4936,7 +4936,8 @@ class ApplicationWindow(QMainWindow):
                             if s != '':
                                 s = f' {sign} {s}'
                             s = f'x^{i}{s}' if v == 1 else f'{v:.4f}*x^{i}{s}'
-                        s = s.rstrip('0').rstrip('.')
+                        if '.' in s:
+                            s = s.rstrip('0').rstrip('.')
                         sign = '-' if float(fiti) < 0 else '+'
                 if sign == '-':
                     s = sign + s
@@ -10310,7 +10311,7 @@ class ApplicationWindow(QMainWindow):
                             # pidDerivativeLimit(<n>) : n >= 0
                             elif cs.startswith('pidDerivativeLimit(') and cs.endswith(')'):
                                 try:
-                                    value_int = max(0, int(cs[len('pidDerivativeLimit('):-1]))
+                                    value_int = round(max(0, float(cs[len('pidDerivativeLimit('):-1])))
                                     self.pidcontrol.pidDlimit = value_int
                                     self.pidcontrol.confSoftwarePID()
                                 except Exception as e: # pylint: disable=broad-except
@@ -10767,7 +10768,7 @@ class ApplicationWindow(QMainWindow):
                             # palette(<n>) with <n> a number between 0 and 9 or an existing palette label
                             elif cs.startswith('palette(') and cs.endswith(')'):
                                 try:
-                                    p = min(9,max(0,int(cs[len('palette('):-1])))
+                                    p = min(self.qmc.ALARMSET_COUNT-1, max(0, int(cs[len('palette('):-1])))
                                     self.setbuttonsfromSignal.emit(p)
                                     self.sendmessage(f'Artisan Command: {cs}')
                                 except Exception: # pylint: disable=broad-except
@@ -13162,7 +13163,10 @@ class ApplicationWindow(QMainWindow):
     @staticmethod
     def removeDisallowedFilenameChars(filename:str) -> str:
         invalidFilenameChars = r'[<>:"/\\|?*]'
-        return re.sub(invalidFilenameChars, '', filename)
+        res = re.sub(invalidFilenameChars, '', filename)
+        # replace also newlines
+        return res.replace('\n', '')
+
 
     def generateFilename(self,prefix:str='',previewmode:int=0) -> str:
         filename = ''
@@ -13188,7 +13192,7 @@ class ApplicationWindow(QMainWindow):
 
     #replace autosave delimited fields with the corresponding value
     #previewmode 0=not preview, 1=preview for while recording, 2=preview for while not recording
-    def parseAutosaveprefix(self,fn:str='',previewmode:int=0) -> str:
+    def parseAutosaveprefix(self, fn:str='', previewmode:int=0) -> str:
         try:
             #single, leading delimiter for the fields
             fieldDelim = '~'  #note this value is hard coded in autosavefields
@@ -13240,28 +13244,32 @@ class ApplicationWindow(QMainWindow):
                 droptime_long = '00_00'
 
             # build dtr, devtime and devtime_long
+            devtime = '0'
+            devtime_long = '00_00'
+            dtr = '0.0'
             if 'DROP_time' in cp and 'FCs_time' in cp and cp['DROP_time'] > 0 and cp['DROP_time'] > cp['FCs_time']:
-                devtime_int = int(cp['DROP_time'] - cp['FCs_time'])
-                devtime = str(devtime_int)
-                m, s = divmod(devtime_int, 60)
-                devtime_long = f'{m:02.0f}_{s:02.0f}'
-                dtr = f"{float2float(100 * (cp['DROP_time'] - cp['FCs_time'])/cp['DROP_time'],1)}"
-            else:
-                devtime = '0'
-                devtime_long = '00_00'
-                dtr = '0.0'
+                try:
+                    devtime_int = int(cp['DROP_time'] - cp['FCs_time'])
+                    devtime = str(devtime_int)
+                    m, s = divmod(devtime_int, 60)
+                    devtime_long = f'{m:02.0f}_{s:02.0f}'
+                    dtr = f"{float2float(100 * (cp['DROP_time'] - cp['FCs_time'])/cp['DROP_time'],1)}"
+                except Exception: # pylint: disable=broad-except
+                    pass
 
             #calculate density loss
+            density_loss = '0'
             if 'green_density' in cp and 'roasted_density' in cp:
-                density_loss = f"{float2float(100 *(cp['green_density'] - cp['roasted_density']) / cp['green_density'],1)}"
-            else:
-                density_loss = '0'
+                try:
+                    density_loss = f"{float2float(100 *(cp['green_density'] - cp['roasted_density']) / cp['green_density'],1)}"
+                except Exception: # pylint: disable=broad-except
+                    pass
 
             # strips trailing zero decimals from floats
             # but keeps zeros without decimals
             def drop_trailing_zero(s:str) -> str:
                 s = s.strip()
-                r = s.rstrip('0').rstrip('.')
+                r = (s.rstrip('0').rstrip('.') if '.' in s else s)
                 if r == '':
                     return s
                 return r
@@ -13374,6 +13382,10 @@ class ApplicationWindow(QMainWindow):
                 ('minute',self.qmc.roastdate.toString('mm')),
                 ('currtime',QDateTime.currentDateTime().toString('yy-MM-dd_hhmmss')),
                 #  Energy Use
+                ('co2batchpergreenkg',f"{cp['CO2_batch_per_green_kg']}" if 'CO2_batch_per_green_kg' in cp else '0'),
+                ('co2roastpergreenkg',f"{cp['CO2_roast_per_green_kg']}" if 'CO2_roast_per_green_kg' in cp else '0'),
+                ('btubatchpergreenkg',f"{cp['BTU_batch_per_green_kg']}" if 'BTU_batch_per_green_kg' in cp else '0'),
+                ('bturoastpergreenkg',f"{cp['BTU_roast_per_green_kg']}" if 'BTU_roast_per_green_kg' in cp else '0'),
                 ('btubatch',f"{cp['BTU_batch']}" if 'BTU_batch' in cp else '0'),
                 ('co2batch',f"{cp['CO2_batch']}" if 'CO2_batch' in cp else '0'),
                 ('btupreheat',f"{cp['BTU_preheat']}" if 'BTU_preheat' in cp else '0'),
@@ -13384,10 +13396,6 @@ class ApplicationWindow(QMainWindow):
                 #("co2cooling", f"{cp["CO2_cooling"]}" if "CO2_cooling" in cp else '0'),
                 ('bturoast',f"{cp['BTU_roast']}" if 'BTU_roast' in cp else '0'),
                 ('co2roast',f"{cp['CO2_roast']}" if 'CO2_roast' in cp else '0'),
-                ('co2batchpergreenkg',f"{cp['CO2_batch_per_green_kg']}" if 'CO2_batch_per_green_kg' in cp else '0'),
-                ('co2roastpergreenkg',f"{cp['CO2_roast_per_green_kg']}" if 'CO2_roast_per_green_kg' in cp else '0'),
-                ('btubatchpergreenkg',f"{cp['BTU_batch_per_green_kg']}" if 'BTU_batch_per_green_kg' in cp else '0'),
-                ('bturoastpergreenkg',f"{cp['BTU_roast_per_green_kg']}" if 'BTU_roast_per_green_kg' in cp else '0'),
                 ('effbatch',f"{cp['KWH_batch_per_green_kg']}" if 'KWH_batch_per_green_kg' in cp else '0'),
                 ('effroast',f"{cp['KWH_roast_per_green_kg']}" if 'KWH_roast_per_green_kg' in cp else '0'),
                 ]
@@ -13401,7 +13409,10 @@ class ApplicationWindow(QMainWindow):
                 r'\1',fn) if (previewmode==2 or (previewmode==0 and not self.qmc.flagon)) else re.sub(fr'{offDelim}([^{offDelim}]+){offDelim}',r'',fn)
             #replace the fields with content
             for fi in fields:
-                fn = re.sub(fr'{fieldDelim}{fi[0]}', fr'{fi[1]}', fn, count=0, flags=_ignorecase)
+                try:
+                    fn = re.sub(fr'{fieldDelim}{fi[0]}', fr'{fi[1]}', fn, count=0, flags=_ignorecase)
+                except Exception as e: # pylint: disable=broad-except
+                    _log.exception(e)
 
             #cleaning is performed in generateFilename()
             #fn = self.removeDisallowedFilenameChars(str(fn))
@@ -13996,11 +14007,11 @@ class ApplicationWindow(QMainWindow):
         if 'alarmguard' in profile and len(profile['alarmguard']) == len(self.qmc.alarmflag):
             self.qmc.alarmguard = profile['alarmguard']
         else:
-            self.qmc.alarmguard = [0]*len(self.qmc.alarmflag)
+            self.qmc.alarmguard = [-1]*len(self.qmc.alarmflag)
         if 'alarmnegguard' in profile and len(profile['alarmnegguard']) == len(self.qmc.alarmflag):
             self.qmc.alarmnegguard = profile['alarmnegguard']
         else:
-            self.qmc.alarmnegguard = [0]*len(self.qmc.alarmflag)
+            self.qmc.alarmnegguard = [-1]*len(self.qmc.alarmflag)
         if 'alarmtime' in profile and len(profile['alarmtime']) == len(self.qmc.alarmflag):
             self.qmc.alarmtime = profile['alarmtime']
         else:
@@ -18388,7 +18399,11 @@ class ApplicationWindow(QMainWindow):
             elif filename is not None: # we reset to the default if loading from a file (like a machine setting)
                 self.qmc.default_etypes_set = [0,0,0,0,0]
             if settings.contains('etypes'):
-                self.qmc.etypes = toStringList(settings.value('etypes',self.qmc.etypes))
+                etypes_loaded = toStringList(settings.value('etypes',self.qmc.etypes))
+                for i, _ in enumerate(self.qmc.etypes):
+                    loaded_et:str|None = etypes_loaded[i] if 0 <= i < len(etypes_loaded) else None
+                    if loaded_et is not None:
+                        self.qmc.etypes[i] = loaded_et
                 # etype specified as empty strings are replaced by their defaults to enable translations in partially customized etypes
                 for i, name in enumerate(self.qmc.etypes):
                     if name == '':
@@ -18405,7 +18420,11 @@ class ApplicationWindow(QMainWindow):
             self.qmc.eventslabelschars = toInt(settings.value('eventslabelschars', self.qmc.eventslabelschars))
             self.qmc.annotationsflag = toInt(settings.value('annotationsflag', self.qmc.annotationsflag))
             self.qmc.showeventsonbt = toBool(settings.value('showeventsonbt', self.qmc.showeventsonbt))
-            self.qmc.showEtypes = [toBool(x) for x in toList(settings.value('showEtypes',self.qmc.showEtypes))]
+            showetypes_loaded = [toBool(x) for x in toList(settings.value('showEtypes',self.qmc.showEtypes))]
+            for i, _ in enumerate(self.qmc.showEtypes):
+                loaded_te:bool|None = showetypes_loaded[i] if 0 <= i < len(showetypes_loaded) else None
+                if loaded_te is not None:
+                    self.qmc.showEtypes[i] = loaded_te
             if settings.contains('autoChargeDrop'):
                 self.qmc.autoChargeFlag = toBool(settings.value('autoChargeDrop',False))
                 self.qmc.autoDropFlag = self.qmc.autoChargeFlag
@@ -24618,7 +24637,7 @@ class ApplicationWindow(QMainWindow):
         if BTdrycross is not None and self.qmc.greens_temp > 0:
             LP = self.qmc.greens_temp
             #avoid dividing by zero
-            divisor = self.qmc.timex[dryEndIndex] - self.qmc.timex[self.qmc.timeindex[0]]
+            divisor = self.qmc.timex[dryEndIndex] - (self.qmc.timex[self.qmc.timeindex[0]] if self.qmc.timeindex[0]>-1 else self.qmc.timex[0])
         elif BTdrycross is not None and dryEndIndex and -1 < TP_index < dryEndIndex  < len(self.qmc.timex):
             LP = temp[TP_index]
             #avoid dividing by zero
@@ -28282,7 +28301,7 @@ def main() -> None:
             # we try to reload the last loaded profile or background
             if appWindow.lastLoadedProfile:
                 try:
-                    appWindow.loadFile(appWindow.lastLoadedProfile)
+                    appWindow.loadFile(appWindow.lastLoadedProfile, quiet=True)
                     if appWindow.curFile is None:
                         # load failed
                         appWindow.lastLoadedProfile = ''

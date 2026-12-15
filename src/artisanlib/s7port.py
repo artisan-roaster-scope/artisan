@@ -316,6 +316,8 @@ class s7port:
     def readActiveRegisters(self) -> None:
         if not self.optimizer:
             return
+        # a request that fails (after its retries) still fire the remaining requests
+        failed:list[str] = []
         try:
             _log.debug('readActiveRegisters()')
             #### lock shared resources #####
@@ -339,29 +341,33 @@ class s7port:
                                     res = self.plc.read_area(self.areas[area],db_nr,register,count)
                                 except Exception as e: # pylint: disable=broad-except
                                     _log.info('readActive(%d,%d,%d,%d) failed', area, db_nr, register, count)
-                                    _log.exception(e)
+                                    _log.error(e)
                                     res = None
                                 if res is None or len(res) != count:
                                     if retry > 0:
                                         retry = retry - 1
                                     else:
-                                        raise Exception(f'read_area({area},{db_nr},{register},{count})') # pylint: disable=broad-exception-raised
+#                                        raise Exception(f'read_area({area},{db_nr},{register},{count})') # pylint: disable=broad-exception-raised
+                                        failed.append(f'read_area({area},{db_nr},{register},{count})')
+                                        break
                                 else:
                                     break
-                            if self.commError: # we clear the previous error and send a message
-                                self.commError = False
-                                self.aw.qmc.adderror(QApplication.translate('Error Message','S7 Communication Resumed'))
-                            self.cacheReadings(area,db_nr,register,res)
-
-                            #note: logged chars should be unicode not binary
-                            if self.aw.seriallogflag:
-                                self.aw.addserial(f'S7 read_area({area},{db_nr},{register},{count})')
+                            if res is not None:
+                                self.cacheReadings(area,db_nr,register,res)
+                                #note: logged chars should be unicode not binary
+                                if self.aw.seriallogflag:
+                                    self.aw.addserial(f'S7 read_area({area},{db_nr},{register},{count})')
+            if failed:
+                raise Exception('no valid response from ' + ', '.join(failed)) # pylint: disable=broad-exception-raised
+            if self.commError:
+                # only a pass without failures counts as resumed communication
+                # we clear the previous error and send a message
+                self.commError = False
+                self.aw.qmc.adderror(QApplication.translate('Error Message','S7 Communication Resumed'))
         except Exception as e: # pylint: disable=broad-except
-#            self.disconnect()
 #            _, _, exc_tb = sys.exc_info()
-#            self.aw.qmc.adderror((QApplication.translate("Error Message","S7 Error:") + " readSingleRegister() {0}").format(str(ex)),getattr(exc_tb, 'tb_lineno', '?'))
-            _, _, exc_tb = sys.exc_info()
-            self.aw.qmc.adderror(QApplication.translate('Error Message','readActiveRegisters() S7 Communication Error') + ': ' + str(e),getattr(exc_tb, 'tb_lineno', '?'))
+#            self.aw.qmc.adderror(QApplication.translate('Error Message','readActiveRegisters() S7 Communication Error') + ': ' + str(e),getattr(exc_tb, 'tb_lineno', '?'))
+            self.aw.qmc.adderror(QApplication.translate('Error Message','readActiveRegisters() S7 Communication Error') + (f" ({', '.join(failed)})" if failed else ''))
             if self.aw.seriallogflag:
                 self.aw.addserial(f'S7 readActiveRegisters() => S7 Communication Error: {str(e)}')
             self.commError = True

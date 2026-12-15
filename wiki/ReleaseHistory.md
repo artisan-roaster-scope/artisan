@@ -2,20 +2,21 @@ Detailed Release History
 ========================
 
 ----
-v5.0.1
+v5.0.2
 ------------------
 
 * ADDITIONS
   - adds `SRM auto`setup with autoCHARGE/autoDROP estimation for [Sivetz](https://docs.artisan.tools/desktop/machines/sivetz/) machines
+  - adds support for newer [Santoker](https://docs.artisan.tools/desktop/machines/santoker/) models incl. X3 pre-heat support
 
 * CHANGES
-  - Revise Slovak translation ([PR #2255](../../../pull/2255)) contributed by [Patrik Cevela](https://github.com/pcevela))
+  - Revise Slovak translations ([PR #2255](../../../pull/2255)) contributed by [Patrik Cevela](https://github.com/pcevela))
+  - Revise Spanish translations ([PR #2286](../../../pull/2286)) contributed by [fmsuban](https://github.com/fmsuban))
   - improved framer protocol implementation for Acaia, Hottop, Santoker, Orbiter, and Lebrew
-  - refreshes Santoker machine setups to reflect features of newer models incl. X3 pre-heat support
   - libusb updated to v1.0.30 on macOS and Linux and v1.0.30.1 on Windows
 
 * FIXES
-  - fixes Svietz SRM machine setup quantifier range (min was 0, but should have been 20)
+  - fixes Svietz SRM machine setup quantifier range (min was 0, but should be 20)
   - disables zoom follow for NONE / Manual device ([Issue #2252](../../../issues/2252))
   - fixes BLE loop deadlock on disconnect ([PR #2260](../../../pull/2260) contributed by [Brian Schmitt](https://github.com/brianschmitt))
   - prevents clearing of extra devices data on theme loading
@@ -24,7 +25,9 @@ v5.0.1
   - prevents opening more than two artisan instances on Windows
   - fixes auto open of Viewer on Windows when 'Open completed roasts in viewer' is enabled
   - prevents double click in Comparator from occasionally sending profile as background when the Alt key is not held down on Windows
-  - many minor fixes
+  - fixes regression introduced in v5.0 which applied reordering twice for right-to-left text ([PR #2285](../../../pull/2285) contributed by [Mohammad Essam](https://github.com/DrEssam97) to resolve [Issue #2284](../../../issues/2284))
+  - fixes an issue that prevented the application of Event dialog changes if not in Expert mode ([Issue #2287](../../../issues/2287))
+  - many minor fixes to issues revealed by an external audit
 
 ----
 v5.0.0 (Nov 5, 2026)
@@ -255,7 +258,7 @@ v3.2.0 (June 23, 2025)
   - adds custom local scale names
   - adds button to manual synchronize the roast schedule with the [artisan platform](https://artisan.tools)
   - adds URL open handler for Linux/RPi
-  - adds possibility to dock sliders to the right side of the main window ([Discussion #1880](../../../discussions/1880))
+  - adds possibility to dock sliders to the right side of the main window ([Issue #1880](../../../issues/1880))
 
 * CHANGES
   - improves WebSocket performance communicating with slow servers
@@ -358,7 +361,7 @@ v3.1.2 (April 30, 2025)
   - fixes processing of MODBUS function 2 request which broke the just introduced autoCHARGE/autoDROP triggered by [Loring machines](https://docs.artisan.tools/desktop/machines/loring/)
   - ensure complete reset to defaults in energy tab loads tab
   - makes loading of (broken) profiles with inconsistent data length more robust
-  - prevents exceptions caused by empty event type names ([Discussion #1745](../../../discussions/1745))
+  - prevents exceptions caused by empty event type names ([Issue #1745](../../../issues/1745))
   - fixes a typo which allowed to open multiple Roast Properties dialogs ([Issue #1781](../../../issues/1781))
   - fixes regression introduced in v3.0 which prevented the replay of events before CHARGE
   - fixes an issue in event replay where certain events failed to be replayed by temperature
@@ -905,7 +908,7 @@ v2.6.0 (March 11, 2022)
   - fixes inverted Artisan Commands pidON and pidOFF
   - fixes Fuji PID saving of Ramp/Soak settings ([Issue #777](../../../issues/777))
   - fixes print layout on macOS
-  - fixes missing time axis labels in Comparator ([Discussion #788](../../../discussions/786))
+  - fixes missing time axis labels in Comparator ([Discussion #788](../../../discussions/788))
   - corrects timer lcd update rate in simulation mode
   - fixes redraw issue on time axis extension
   - ensures that the New menu item is added after factory reset

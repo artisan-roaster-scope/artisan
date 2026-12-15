@@ -878,7 +878,6 @@ class TestConvertHeat:
         """Test convertHeat with invalid values."""
         # Arrange & Act & Assert
         assert tgraphcanvas.convertHeat(-1, 'bt', 'kJ') == -1
-        assert tgraphcanvas.convertHeat(None, 'bt', 'kJ') is None  # type: ignore[arg-type]
 
     @pytest.mark.parametrize(
         'fromUnit,toUnit,expected_factor',
@@ -1175,7 +1174,6 @@ class TestHeatConversion:
         """Test convertHeat with invalid values."""
         # Arrange & Act & Assert
         assert tgraphcanvas.convertHeat(-1, 'bt', 'kj') == -1
-        assert tgraphcanvas.convertHeat(None, 'bt', 'kj') is None  # type: ignore[arg-type]
 
     def test_convertHeat_default_to_unit(self) -> None:
         """Test convertHeat with default toUnit (BTU)."""

@@ -1526,6 +1526,7 @@ class PID_DlgControl(ArtisanDialog):
             self.aw.pidcontrol.svRamps = rampsoaks['svRamps']
             self.aw.pidcontrol.svSoaks = rampsoaks['svSoaks']
             self.aw.pidcontrol.svActions = rampsoaks['svActions']
+            self.aw.pidcontrol.RS_total_time = self.aw.pidcontrol.RStotalTime(self.aw.pidcontrol.svRamps,self.aw.pidcontrol.svSoaks)
             self.aw.pidcontrol.svBeeps = rampsoaks['svBeeps']
             self.aw.pidcontrol.svDescriptions = rampsoaks['svDescriptions']
             self.aw.qmc.rsfile = filename

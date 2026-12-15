@@ -118,6 +118,11 @@ class EventsDlg(ArtisanResizeablDialog):
         self.eventsshowflagstored:int = self.aw.qmc.eventsshowflag
         self.eventsbuttonflagstored:int = self.aw.eventsbuttonflag
         self.markTPFlagstored:bool = self.aw.qmc.markTPflag
+        self.clampEventsstored:bool = self.aw.qmc.clampEvents
+        self.renderEventsDescrstored:bool = self.aw.qmc.renderEventsDescr
+        self.showmetstored:bool = self.aw.qmc.showmet
+        self.showtimeguidestored:bool = self.aw.qmc.showtimeguide
+        #
         self.show_extrabutton_tooltips:bool = self.aw.show_extrabutton_tooltips_default
         self.mark_last_button_pressed:bool = self.aw.mark_last_button_pressed_default
         self.buttonsize:int = self.aw.buttonsize_default
@@ -3597,13 +3602,13 @@ class EventsDlg(ArtisanResizeablDialog):
         if self.aw.eventsliderfactors[0] == 0: # a zero does not make much sense and might be a user error
             self.aw.eventsliderfactors[0] = 1.0
         self.aw.eventsliderfactors[1] = float(self.E2factor.value())
-        if self.aw.eventsliderfactors[1] == 1: # a zero does not make much sense and might be a user error
+        if self.aw.eventsliderfactors[1] == 0: # a zero does not make much sense and might be a user error
             self.aw.eventsliderfactors[1] = 1.0
         self.aw.eventsliderfactors[2] = float(self.E3factor.value())
-        if self.aw.eventsliderfactors[2] == 1: # a zero does not make much sense and might be a user error
+        if self.aw.eventsliderfactors[2] == 0: # a zero does not make much sense and might be a user error
             self.aw.eventsliderfactors[2] = 1.0
         self.aw.eventsliderfactors[3] = float(self.E4factor.value())
-        if self.aw.eventsliderfactors[3] == 1: # a zero does not make much sense and might be a user error
+        if self.aw.eventsliderfactors[3] == 0: # a zero does not make much sense and might be a user error
             self.aw.eventsliderfactors[3] = 1.0
         self.aw.eventslidermin[0] = min(self.E1_min.value(),self.E1_max.value())
         self.aw.eventslidermin[1] = min(self.E2_min.value(),self.E2_max.value())
@@ -3761,6 +3766,7 @@ class EventsDlg(ArtisanResizeablDialog):
     def restoreState(self) -> None:
         # event configurations
         self.aw.eventsbuttonflag = self.eventsbuttonflagstored
+        self.aw.buttonEVENT.setVisible(bool(self.aw.eventsbuttonflag))
         self.aw.qmc.eventsshowflag = self.eventsshowflagstored
         self.aw.qmc.annotationsflag = self.annotationsflagstored
         self.aw.qmc.showeventsonbt = self.showeventsonbtstored
@@ -3780,6 +3786,10 @@ class EventsDlg(ArtisanResizeablDialog):
         self.aw.qmc.markTPflag = self.markTPFlagstored
         self.aw.eventsliderKeyboardControl = self.eventsliderKeyboardControlstored
         self.aw.eventsliderAlternativeLayout = self.eventsliderAlternativeLayoutstored
+        self.aw.qmc.clampEvents = self.clampEventsstored
+        self.aw.qmc.renderEventsDescr = self.renderEventsDescrstored
+        self.aw.qmc.showmet = self.showmetstored
+        self.aw.qmc.showtimeguide = self.showtimeguidestored
         # buttons saved only if ok is pressed, so no restore needed
         self.aw.buttonlistmaxlen = self.buttonlistmaxlen
         # sliders
@@ -3830,12 +3840,13 @@ class EventsDlg(ArtisanResizeablDialog):
         try:
             self.closeHelp()
 
-            self.aw.buttonsize = self.nbuttonsSizeBox.currentIndex()
-            self.aw.mark_last_button_pressed = self.markLastButtonPressed.isChecked()
-            self.aw.show_extrabutton_tooltips = self.showExtraButtonTooltips.isChecked()
-            self.aw.buttonpalette_label = self.transferpalettecurrentLabelEdit.text()
-            # save column widths
-            self.aw.eventbuttontablecolumnwidths = [self.eventbuttontable.columnWidth(c) for c in range(self.eventbuttontable.columnCount())]
+            if self.aw.ui_mode is UI_MODE.EXPERT:
+                self.aw.buttonsize = self.nbuttonsSizeBox.currentIndex()
+                self.aw.mark_last_button_pressed = self.markLastButtonPressed.isChecked()
+                self.aw.show_extrabutton_tooltips = self.showExtraButtonTooltips.isChecked()
+                self.aw.buttonpalette_label = self.transferpalettecurrentLabelEdit.text()
+                # save column widths
+                self.aw.eventbuttontablecolumnwidths = [self.eventbuttontable.columnWidth(c) for c in range(self.eventbuttontable.columnCount())]
             #save default buttons
             self.aw.qmc.main_event_buttons_undo_enabled = self.eventUndo.isChecked()
             self.aw.qmc.buttonvisibility[0] = self.CHARGEbutton.isChecked()
@@ -3861,59 +3872,59 @@ class EventsDlg(ArtisanResizeablDialog):
                 # adjust foreground or if no foreground but background is loaded the background; depending on showFull and COOL button state the max limit might be different
                 self.aw.autoAdjustAxis(background=self.aw.qmc.background and (not len(self.aw.qmc.timex) > 3), deltas=False)
             self.aw.buttonCOOL.setVisible(self.aw.qmc.buttonvisibility[7])
-            #save sliders
-            self.saveSliderSettings()
-            self.saveQuantifierSettings()
-            # save palette label
-            self.aw.buttonpalette_label = self.transferpalettecurrentLabelEdit.text()
-            #
-            self.aw.qmc.buttonactions[0] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.CHARGEbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactions[1] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.DRYbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactions[2] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.FCSbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactions[3] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.FCEbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactions[4] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.SCSbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactions[5] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.SCEbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactions[6] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.DROPbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactions[7] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.COOLbuttonActionType.currentIndex()])
-            self.aw.qmc.extrabuttonactions[0] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.ONbuttonActionType.currentIndex()])
-            self.aw.qmc.extrabuttonactions[1] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.OFFbuttonActionType.currentIndex()])
-            self.aw.qmc.extrabuttonactions[2] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.SAMPLINGbuttonActionType.currentIndex()])
-            self.aw.qmc.xextrabuttonactions[0] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.RESETbuttonActionType.currentIndex()])
-            self.aw.qmc.xextrabuttonactions[1] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.STARTbuttonActionType.currentIndex()])
-            self.aw.qmc.buttonactionstrings[0] = self.CHARGEbuttonActionString.text()
-            self.aw.qmc.buttonactionstrings[1] = self.DRYbuttonActionString.text()
-            self.aw.qmc.buttonactionstrings[2] = self.FCSbuttonActionString.text()
-            self.aw.qmc.buttonactionstrings[3] = self.FCEbuttonActionString.text()
-            self.aw.qmc.buttonactionstrings[4] = self.SCSbuttonActionString.text()
-            self.aw.qmc.buttonactionstrings[5] = self.SCEbuttonActionString.text()
-            self.aw.qmc.buttonactionstrings[6] = self.DROPbuttonActionString.text()
-            self.aw.qmc.buttonactionstrings[7] = self.COOLbuttonActionString.text()
-            self.aw.qmc.extrabuttonactionstrings[0] = self.ONbuttonActionString.text()
-            self.aw.qmc.extrabuttonactionstrings[1] = self.OFFbuttonActionString.text()
-            self.aw.qmc.extrabuttonactionstrings[2] = self.SAMPLINGbuttonActionString.text()
-            try:
-                self.aw.qmc.extra_event_sampling_delay = self.sampling_delays[self.SAMPLINGbuttonActionInterval.currentIndex()]
-            except Exception: # pylint: disable=broad-except
-                pass
-            self.aw.qmc.xextrabuttonactionstrings[0] = self.RESETbuttonActionString.text()
-            self.aw.qmc.xextrabuttonactionstrings[1] = self.STARTbuttonActionString.text()
+            if self.aw.ui_mode is UI_MODE.EXPERT:
+                #save sliders
+                self.saveSliderSettings()
+                self.saveQuantifierSettings()
+                # save palette label
+                self.aw.buttonpalette_label = self.transferpalettecurrentLabelEdit.text()
+                #
+                self.aw.qmc.buttonactions[0] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.CHARGEbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactions[1] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.DRYbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactions[2] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.FCSbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactions[3] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.FCEbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactions[4] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.SCSbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactions[5] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.SCEbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactions[6] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.DROPbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactions[7] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.COOLbuttonActionType.currentIndex()])
+                self.aw.qmc.extrabuttonactions[0] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.ONbuttonActionType.currentIndex()])
+                self.aw.qmc.extrabuttonactions[1] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.OFFbuttonActionType.currentIndex()])
+                self.aw.qmc.extrabuttonactions[2] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.SAMPLINGbuttonActionType.currentIndex()])
+                self.aw.qmc.xextrabuttonactions[0] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.RESETbuttonActionType.currentIndex()])
+                self.aw.qmc.xextrabuttonactions[1] = self.buttonActionTypes.index(self.buttonActionTypesSorted[self.STARTbuttonActionType.currentIndex()])
+                self.aw.qmc.buttonactionstrings[0] = self.CHARGEbuttonActionString.text()
+                self.aw.qmc.buttonactionstrings[1] = self.DRYbuttonActionString.text()
+                self.aw.qmc.buttonactionstrings[2] = self.FCSbuttonActionString.text()
+                self.aw.qmc.buttonactionstrings[3] = self.FCEbuttonActionString.text()
+                self.aw.qmc.buttonactionstrings[4] = self.SCSbuttonActionString.text()
+                self.aw.qmc.buttonactionstrings[5] = self.SCEbuttonActionString.text()
+                self.aw.qmc.buttonactionstrings[6] = self.DROPbuttonActionString.text()
+                self.aw.qmc.buttonactionstrings[7] = self.COOLbuttonActionString.text()
+                self.aw.qmc.extrabuttonactionstrings[0] = self.ONbuttonActionString.text()
+                self.aw.qmc.extrabuttonactionstrings[1] = self.OFFbuttonActionString.text()
+                self.aw.qmc.extrabuttonactionstrings[2] = self.SAMPLINGbuttonActionString.text()
+                try:
+                    self.aw.qmc.extra_event_sampling_delay = self.sampling_delays[self.SAMPLINGbuttonActionInterval.currentIndex()]
+                except Exception: # pylint: disable=broad-except
+                    pass
+                self.aw.qmc.xextrabuttonactionstrings[0] = self.RESETbuttonActionString.text()
+                self.aw.qmc.xextrabuttonactionstrings[1] = self.STARTbuttonActionString.text()
 
+                self.aw.qmc.overlappct = self.overlapEdit.value()
 
-            self.aw.qmc.overlappct = self.overlapEdit.value()
+                self.aw.buttonpalette_shortcuts = self.switchPaletteByNumberKey.isChecked()
 
-            self.aw.buttonpalette_shortcuts = self.switchPaletteByNumberKey.isChecked()
-
-            # keyboard control flag
-            self.aw.eventsliderKeyboardControl = self.sliderKeyboardControlflag.isChecked()
-            if self.aw.eventsliderKeyboardControl != self.eventsliderKeyboardControlstored and self.aw.sliderFrame.isVisible():
-                if self.aw.eventsliderKeyboardControl:
-                    self.aw.setSliderFocusPolicy(Qt.FocusPolicy.StrongFocus)
-                else:
-                    self.aw.setSliderFocusPolicy(Qt.FocusPolicy.NoFocus)
-            self.aw.updateSliderLayout(self.sliderAlternativeLayoutFlag.isChecked())
-            #save special event annotations
-            self.saveAnnotationsSettings()
-            self.savetableextraeventbutton()
+                # keyboard control flag
+                self.aw.eventsliderKeyboardControl = self.sliderKeyboardControlflag.isChecked()
+                if self.aw.eventsliderKeyboardControl != self.eventsliderKeyboardControlstored and self.aw.sliderFrame.isVisible():
+                    if self.aw.eventsliderKeyboardControl:
+                        self.aw.setSliderFocusPolicy(Qt.FocusPolicy.StrongFocus)
+                    else:
+                        self.aw.setSliderFocusPolicy(Qt.FocusPolicy.NoFocus)
+                self.aw.updateSliderLayout(self.sliderAlternativeLayoutFlag.isChecked())
+                #save special event annotations
+                self.saveAnnotationsSettings()
+                self.savetableextraeventbutton()
 
             #save events
             self.saveEventTypes()
@@ -3936,7 +3947,7 @@ class EventsDlg(ArtisanResizeablDialog):
             self.aw.qmc.autoDropMode = self.autoDropModeComboBox.currentIndex()
 
             #save etypes
-            if len(self.etype0.text()) and len(self.etype1.text()) and len(self.etype2.text()) and len(self.etype3.text()):
+            if len(self.etype0.text().strip()) and len(self.etype1.text().strip()) and len(self.etype2.text().strip()) and len(self.etype3.text().strip()):
                 self.aw.qmc.etypes[0] = self.etype0.text()
                 self.aw.qmc.etypes[1] = self.etype1.text()
                 self.aw.qmc.etypes[2] = self.etype2.text()

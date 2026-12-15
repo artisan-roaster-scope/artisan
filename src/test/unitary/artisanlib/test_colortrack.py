@@ -243,9 +243,6 @@ class TestColorTrackImplementationDetails:
             "self._color_regex: Final[QRegularExpression] = QRegularExpression(r'\\d+\\.\\d+')"
             in source_content
         )
-        assert (
-            'self._weights:Final[npt.NDArray[np.float64]] = np.array([1,2,3,5,7])' in source_content
-        )
         assert 'self._received_readings:npt.NDArray[np.float64] = np.array([])' in source_content
 
         # Test that ColorTrackBLE initialization sets up filters

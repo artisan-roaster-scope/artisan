@@ -5864,7 +5864,8 @@ class tgraphcanvas(QObject):
     def setAlarmSet(self, n:int, alarmset:'AlarmSet') -> None:
         try:
             self.alarmSemaphore.acquire(1)
-            self.alarmsets[n] = alarmset
+            if 0 <= n < self.ALARMSET_COUNT-1:
+                self.alarmsets[n] = alarmset
         finally:
             if self.alarmSemaphore.available() < 1:
                 self.alarmSemaphore.release(1)
@@ -6413,7 +6414,7 @@ class tgraphcanvas(QObject):
                                             next_event_temp = self.temp1B[bge]
                                             current_temp = self.temp1[-1]
 
-                                        # compute ramp value if possible
+                                        # compute ramp value if possible (replay types: 0:by-time, 1:by-BT, 2:by-ET, 3:by-time/BT, 4:by-time/ET
                                         if ((self.replayType in {1,2} or (self.replayType in {3,4} and value_decreasing)) and last_event_temp is not None and next_event_temp is not None and
                                                 current_temp is not None):
                                             # if replayType is BT or ET or (time/BT and value is decreasing) or (time/ET and value is decreasing)
@@ -7455,7 +7456,7 @@ class tgraphcanvas(QObject):
                             propagate_error = False
                     except Exception: # pylint: disable=broad-except
                         pass
-                    if propagate_error and any((((k in me) if k not in (['Y1','x','t','b'] if ('max' in me) else ['Y1','t','b']) else False) for k,v in mathdictionary.items() if (v == -1 and (k not in main_events)))):
+                    if propagate_error and any((((k in me) if k not in (['x','t','b'] if ('max' in me) else ['t','b']) else False) for k,v in mathdictionary.items() if (v == -1 and (k not in main_events)))):
                         # if any variable is bound to the error value -1 we return -1 for the full formula
                         reslt = -1
                     else:
@@ -12517,7 +12518,10 @@ class tgraphcanvas(QObject):
                 self.ax1.grid(True,linewidth=1.,color='#212121', linestyle = '-',alpha=.3)
                 # hack to make flavor labels visible also on top and bottom
                 if self.flavors_total_correction != 0:
-                    xlabel_artist = self.ax1.set_xlabel(f"\n\n\n{QApplication.translate('Label','Correction')}: {self.flavors_total_correction}".rstrip('0').rstrip('.'), fontsize='small', alpha=0.6)
+                    s = f"\n\n\n{QApplication.translate('Label','Correction')}: {self.flavors_total_correction}"
+                    if '.' in s:
+                        s = s.rstrip('0').rstrip('.')
+                    xlabel_artist = self.ax1.set_xlabel(s, fontsize='small', alpha=0.6)
                 else:
                     xlabel_artist = self.ax1.set_xlabel(' -\n ', alpha=0.0)
 
@@ -12682,7 +12686,10 @@ class tgraphcanvas(QObject):
 
         if self.aw.qmc.ax1 is not None:
             if self.aw.qmc.flavors_total_correction != 0:
-                self.aw.qmc.ax1.set_xlabel(f"\n\n\n{QApplication.translate('Label','Correction')}: {self.aw.qmc.flavors_total_correction}".rstrip('0').rstrip('.'), fontsize='small', alpha=0.6)
+                s = f"\n\n\n{QApplication.translate('Label','Correction')}: {self.aw.qmc.flavors_total_correction}"
+                if '.' in s:
+                    s = s.rstrip('0').rstrip('.')
+                self.aw.qmc.ax1.set_xlabel(s, fontsize='small', alpha=0.6)
             else:
                 self.aw.qmc.ax1.set_xlabel(' -\n ', alpha=0.0)
 
@@ -14260,6 +14267,8 @@ class tgraphcanvas(QObject):
                                     # not yet enough readings
                                     self.timeindex[0] = self.autoChargeIdx - 1
                                 else:
+                                    if len(self.timex) == 0:
+                                        self.autoChargeIdx = 0
                                     return
                             elif len(self.timex) > 0:
                                 self.timeindex[0] = len(self.timex)-1
@@ -15812,9 +15821,10 @@ class tgraphcanvas(QObject):
             # Display MET marker
             if self.showmet and self.ETcurve and self.timeindex[0] > -1 and self.timeindex[6] > 0:
                 if TP_index is None:
-                    TP_index = self.aw.findTP()
-                met_temp = max(self.temp1[TP_index:self.timeindex[6]])
-                self.idx_met = TP_index + self.temp1[TP_index:self.timeindex[6]].index(met_temp)
+                    TP_index = self.aw.findTP() # returns -1 if not found!
+                TP_idx = (TP_index if TP_index>-1 else 0) # interpret -1 as "take-all" and set it to 0
+                met_temp = max(self.temp1[TP_idx:self.timeindex[6]])
+                self.idx_met = TP_idx + self.temp1[TP_idx:self.timeindex[6]].index(met_temp)
                 if self.timeindex[2] != 0:
                     # time between MET and FCs
                     met_delta = float2float(self.timex[self.timeindex[2]] - self.timex[self.idx_met],0)
@@ -15847,7 +15857,8 @@ class tgraphcanvas(QObject):
                 statsprop.set_size('small')
                 if self.statisticsmode == 0:
                     if TP_index is None:
-                        TP_index = self.aw.findTP()
+                        TP_index = self.aw.findTP() # returns -1 if not found!
+                    TP_idx = (TP_index if TP_index>-1 else 0) # interpret -1 as "take-all" and set it to 0
                     if LP is None:
                         #find Lowest Point in BT
                         LP = 1000
@@ -15857,10 +15868,10 @@ class tgraphcanvas(QObject):
                     ETmax = '--'
                     temp1_values_max = 0.
                     try:
-                        if self.timeindex[6] > 0 and TP_index<self.timeindex[6]:
-                            temp1_values = self.temp1[TP_index:self.timeindex[6]]
+                        if self.timeindex[6] > 0 and TP_idx<self.timeindex[6]:
+                            temp1_values = self.temp1[TP_idx:self.timeindex[6]]
                         else:
-                            temp1_values = self.temp1[TP_index:]
+                            temp1_values = self.temp1[TP_idx:]
                         lcdformat = '%.1f' if self.LCDdecimalplaces else '%.0f'
                         temp1_values_max = max(temp1_values)
                         ETmax = (self.mode + lcdformat%temp1_values_max  if self.locale_str == 'ar' else lcdformat%temp1_values_max + self.mode)
@@ -15870,14 +15881,16 @@ class tgraphcanvas(QObject):
                     FCperiod = None
                     try:
                         if self.timeindex[2] > 0 and self.timeindex[3] > 0:
-                            FCperiod = stringfromseconds(self.timex[self.timeindex[3]] - self.timex[self.timeindex[2]])[1:]
+                            FCperiod = stringfromseconds(self.timex[self.timeindex[3]] - self.timex[self.timeindex[2]], leadingzero=False)
                         elif self.timeindex[2] > 0 and self.timeindex[6] > 0:
-                            FCperiod = stringfromseconds(self.timex[self.timeindex[6]] - self.timex[self.timeindex[2]])[1:]
+                            FCperiod = stringfromseconds(self.timex[self.timeindex[6]] - self.timex[self.timeindex[2]], leadingzero=False)
                     except Exception as e: # pylint: disable=broad-except
                         _log.exception(e)
 
-                    ror = f'{((self.temp2[self.timeindex[6]]-LP)/(self.timex[self.timeindex[6]]-self.timex[self.timeindex[0]]))*60.:.1f}'
-                    _,_,tsb,_ = self.aw.ts(tp=TP_index)
+                    ror_start_idx = (self.timeindex[0] if self.timeindex[0]>-1 else 0)
+                    ror_end_idx = (self.timeindex[6] if self.timeindex[6]>0 else len(self.timex)) # last index if
+                    ror = f'{((self.temp2[ror_end_idx]-LP)/(self.timex[ror_end_idx]-self.timex[ror_start_idx]))*60.:.1f}'
+                    _,_,tsb,_ = self.aw.ts(tp=(TP_index if TP_index>-1 else None))
 
                     #curveSimilarity
                     det,dbt = self.aw.curveSimilarity() # we analyze from DRY-END as specified in the phases dialog to DROP
@@ -15950,7 +15963,7 @@ class tgraphcanvas(QObject):
                         if self.weight[0]:
                             weight_idx = weight_units.index(self.weight[2])
                             msg += f'{sep}{render_weight(self.weight[0], weight_idx, weight_idx)}'
-                            if self.weight[1]:
+                            if self.weight[1] and self.weight[0] > self.weight[1]:
                                 msg += f'{sep}{-1*float2float(self.aw.weight_loss(self.weight[0],self.weight[1]), self.aw.percent_decimals)}%'
                         if self.volume[0] and self.volume[1]:
                             msg += f'{sep}{float2float(self.aw.volume_increase(self.volume[0],self.volume[1]), self.aw.percent_decimals)}%'
@@ -15963,9 +15976,13 @@ class tgraphcanvas(QObject):
                     # total energy/CO2
                     energy_label = QApplication.translate('GroupBox','Energy')
                     CO2_label = QApplication.translate('GroupBox','CO2')
-                    if not (platform.system() == 'Windows' and int(platform.release()) < 10) and self.graphfont in {0, 3}:
-                        # no subscript for legacy Windows, or graph fonts different to default and WenQuanYi
-                        CO2_label = CO2_label.replace('CO2','CO₂')
+                    try:
+                        if not (platform.system() == 'Windows' and int(platform.release()) < 10) and self.graphfont in {0, 3}:
+                            # no subscript for legacy Windows, or graph fonts different to default and WenQuanYi
+                            CO2_label = CO2_label.replace('CO2','CO₂')
+                    except Exception: # pylint: disable=broad-except
+                        # platform.release() might not be a number thus int might raise
+                        pass
                     energy_unit = self.energyunits[self.energyresultunit_setup]
                     energymetrics,_ = self.calcEnergyuse()
                     KWH_per_green = energymetrics.get('KWH_batch_per_green_kg', 0)
@@ -16091,6 +16108,7 @@ class tgraphcanvas(QObject):
         except Exception as ex: # pylint: disable=broad-except
             _log.exception(ex)
             _, _, exc_tb = sys.exc_info()
+            self.set_xlabel('')
             self.adderror((QApplication.translate('Error Message','Exception:') + ' writecharacteristics() {0}').format(str(ex)),getattr(exc_tb, 'tb_lineno', '?'))
 
     # calculates self.statisticstimes values and returns dryEndIndex as well as the calculated statisticstimes array of length 5
@@ -16300,7 +16318,7 @@ class tgraphcanvas(QObject):
                             )
                         text.set_in_layout(False)
 
-                st1 = st2 = st3 = st4 = ''
+                st1 = st2 = st3 = ''
 
                 if self.statisticsflags[4] or self.statisticsflags[6]:
                     rates_of_changes = self.aw.RoR(TP_index,dryEndIndex)
@@ -16342,12 +16360,6 @@ class tgraphcanvas(QObject):
                                 )
                             text.set_in_layout(False)
                         text = self.ax.text(starttime + self.statisticstimes[1]+self.statisticstimes[2]+self.statisticstimes[3]/2.,statisticslower,st3,color=self.palette['text'],ha='center',
-                            #fontproperties=statsprop # fails be rendered in PDF exports on MPL v3.4.x
-                            fontsize='medium'
-                            )
-                        text.set_in_layout(False)
-                    if self.timeindex[7]: # only if COOL exists
-                        text = self.ax.text(starttime + self.statisticstimes[1]+self.statisticstimes[2]+self.statisticstimes[3]+max(self.statisticstimes[4]/2.,self.statisticstimes[4]/3.),statisticslower,st4,color=self.palette['text'],ha='center',
                             #fontproperties=statsprop # fails be rendered in PDF exports on MPL v3.4.x
                             fontsize='medium'
                             )
@@ -16401,8 +16413,8 @@ class tgraphcanvas(QObject):
 
     @staticmethod
     def convertHeat(value:float, fromUnit:str, toUnit:str='BTU') -> float:
-        if value in [-1,None]:
-            return value
+        if value == -1:
+            return -1
         # all units are truncated to the first two characters, this doesn't work for W (wattts) so add an 'h' to fudge it
         if fromUnit in {'w','W'}:
             fromUnit = 'wh'

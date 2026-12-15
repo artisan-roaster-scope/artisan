@@ -748,6 +748,12 @@ def debugLogLevelToggle() -> bool:
 def natsort(s:str) -> list[int|str]:
     return [int(t) if t.isdigit() else t.casefold() for t in re.split(r'(\d+)', s)]
 
+# rstrip trailing zero decimals only if string is decimal (contains decimal separator .)
+def rstrip_trailing_zeros(s:str) -> str:
+    if '.' in s:
+        return s.rstrip('0').rstrip('.')
+    return s
+
 #convert number to string and auto set the number of decimal places 0, 0.999, 9.99, 999.9, 9999
 def scaleFloat2String(num:float|str) -> str:
     n = toFloat(num)
@@ -775,14 +781,16 @@ def comma2dot(s:str) -> str:
             # this is just a trailing dot, we remove this and all other dots and commas
             return s.replace(',','').replace('.','')
         # we just keep this one and remove all other comma and dots; we also remove trailing zero decimals
-        return s[:last_dot].replace(',','').replace('.','') + s[last_dot:].replace(',','').rstrip('0').rstrip('.')
+        res = s[:last_dot].replace(',','').replace('.','') + s[last_dot:].replace(',','')
+        return res.rstrip('0').rstrip('.') if '.' in res else res
     # there is no dot in the string
     if last_pos > -1:
         if last_pos + 1 == len(s):
             # this is just a trailing comma, we remove this and all other dots and commas
             return s.replace(',','').replace('.','')
         # we turn the last comma into a dot and remove all others; we also remove trailing zero decimals
-        return s[:last_pos].replace(',','').replace('.','') + '.' + s[last_pos+1:].rstrip('0').rstrip('.')
+        res = s[:last_pos].replace(',','').replace('.','') + '.' + s[last_pos+1:]
+        return res.rstrip('0').rstrip('.') if '.' in res else res
     return s
 
 
@@ -835,7 +843,8 @@ def float2float(f:float|str, n:int=1) -> float:
 
 # removes trailing zeros like f'{n:g}'
 def float2str(n:float) -> str:
-    return f'{n}'.rstrip('0').rstrip('.')
+    s = f'{n}'
+    return s.rstrip('0').rstrip('.') if '.' in s else s
 
 # i/o: 0:g, 1:Kg, 2:lb (pound), 3:oz (ounce)
 def convertWeight(v:float, i:int, o:int) -> float:

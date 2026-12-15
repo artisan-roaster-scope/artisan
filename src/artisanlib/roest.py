@@ -269,7 +269,7 @@ def extractProfileRoestCSV(file:str,
             if 'Drum temp (°C)' in item:
                 extra1.append(float(item['Drum temp (°C)']))
             else:
-                extra2.append(-1)
+                extra1.append(-1)
 
             if 'Inlet temp (°C)' in item:
                 extra2.append(float(item['Inlet temp (°C)']))
@@ -338,8 +338,7 @@ def extractProfileRoestCSV(file:str,
                         else:
                             fan_last = fan
                             fan = v
-                            v = v/10. + 1
-                            specialeventsvalue.append(v)
+                            specialeventsvalue.append(eventsExternal2InternalValue(round(v)))
                             specialevents.append(i)
                             specialeventstype.append(0)
                             specialeventsStrings.append(f'{fan}' + '%')
@@ -360,12 +359,11 @@ def extractProfileRoestCSV(file:str,
                             del specialevents[drum_last_idx]
                             del specialeventstype[drum_last_idx]
                             del specialeventsStrings[drum_last_idx]
-                            heater = heater_last
-                            heater_last = None
+                            drum = drum_last
+                            drum_last = None
                         drum_last = drum
                         drum = v
-                        v = v/10. + 1
-                        specialeventsvalue.append(v)
+                        specialeventsvalue.append(eventsExternal2InternalValue(round(v)))
                         specialevents.append(i)
                         specialeventstype.append(1)
                         specialeventsStrings.append(f'{drum}' + '%')
