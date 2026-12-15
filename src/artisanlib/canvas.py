@@ -228,6 +228,7 @@ class tgraphcanvas(QObject):
     onMonitorSignal = pyqtSignal()
     toggleMonitorSignal = pyqtSignal()
     toggleRecorderSignal = pyqtSignal()
+    stopRecorderSignal = pyqtSignal()
     processAlarmSignal = pyqtSignal(int, bool, int, str)
     alarmsetSignal = pyqtSignal(int)
     moveBackgroundSignal = pyqtSignal(str, int)
@@ -2237,6 +2238,7 @@ class tgraphcanvas(QObject):
         self.onMonitorSignal.connect(self.OnMonitor, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg]
         self.toggleMonitorSignal.connect(self.toggleMonitorTigger)
         self.toggleRecorderSignal.connect(self.toggleRecorderTigger)
+        self.stopRecorderSignal.connect(self.stopRecorderIfRecording)
         self.processAlarmSignal.connect(self.processAlarm, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg] # queued to avoid deadlock between RampSoak processing and EventRecordAction, both accessing the same critical section protected by profileDataSemaphore
         self.alarmsetSignal.connect(self.selectAlarmSet)
         self.moveBackgroundSignal.connect(self.moveBackgroundAndRedraw)
@@ -13152,6 +13154,10 @@ class tgraphcanvas(QObject):
                     except Exception as e:  # pylint: disable=broad-except
                         _log.error(e)
 
+                # connect Sonofresco: one connection per serial port, for the main device and for each extra device
+                if self.device == 212 or 212 in self.extradevices:
+                    self.connectSonofresco()
+
             self.aw.initializedMonitoringExtraDeviceStructures()
 
             # reset LCD int/float cache
@@ -13336,6 +13342,11 @@ class tgraphcanvas(QObject):
                 # disconnect MQTT
                 if not bool(self.aw.simulator) and self.device == 201:
                     self.aw.mqtt.stop()
+
+                # disconnect Sonofresco
+                for sonofresco in self.aw.sonofresco.values():
+                    sonofresco.stop()
+                self.aw.sonofresco = {}
 
                 # at OFF we stop the follow-background on FujiPIDs and set the SV to 0
                 if self.device == 0 and self.aw.fujipid.followBackground and self.aw.fujipid.sv and self.aw.fujipid.sv > 0:
@@ -14149,6 +14160,42 @@ class tgraphcanvas(QObject):
         if self.flagstart:
             self.ToggleMonitor()
         else:
+            self.ToggleRecorder()
+
+    def connectSonofresco(self) -> None:
+        from artisanlib.sonofresco import Sonofresco
+        sources:list[serialport] = []  # serial port objects of all Sonofresco devices (main first)
+        if self.device == 212:
+            sources.append(self.aw.ser)
+        sources.extend(self.aw.extraser[i] for i, d in enumerate(self.extradevices) if d == 212 and i < len(self.aw.extraser))
+        for n, ser in enumerate(sources):
+            if ser.comport in self.aw.sonofresco:
+                continue
+            serial_settings:SerialSettings = SerialSettings(
+                port = ser.comport,
+                baudrate = ser.baudrate,
+                bytesize = ser.bytesize,
+                stopbits = ser.stopbits,
+                parity = ser.parity,
+                timeout = ser.timeout,
+                clear_HUPCL = False)
+            main = n == 0 and self.device == 212 # roast events (START, CHARGE, DROP, OFF) only come from the main device
+            comport = ser.comport
+            self.aw.sonofresco[comport] = Sonofresco(
+                serial_settings,
+                connected_handler=lambda c=comport: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} connected').format(f'Sonofresco {c}'),True,None),
+                disconnected_handler=lambda c=comport: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} disconnected').format(f'Sonofresco {c}'),True,None),
+                start_handler=(lambda : (self.toggleRecorderSignal.emit() if not self.flagstart else None)) if main else None,
+                charge_handler=(lambda : (self.markChargeDelaySignal.emit(1500) if self.timeindex[0] == -1 else None)) if main else None,
+                drop_handler=(lambda : (self.markDropSignal.emit(False) if (self.timeindex[0] > -1 and self.timeindex[6] == 0) else None)) if main else None,
+                off_handler=self.stopRecorderSignal.emit if main else None)
+            self.aw.sonofresco[comport].setLogging(self.device_logging)
+            self.aw.sonofresco[comport].start()
+
+    # stops the recording (monitoring stays ON) if it is running; used by devices that signal the end of a roast
+    @pyqtSlot()
+    def stopRecorderIfRecording(self) -> None:
+        if self.flagstart:
             self.ToggleRecorder()
 
     #Turns START/STOP flag self.flagon to read and plot. Called from push buttonSTARTSTOP.

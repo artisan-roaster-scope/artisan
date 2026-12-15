@@ -4811,6 +4811,11 @@ class DeviceAssignmentDlg(ArtisanResizeablDialog):
                         artisan_warning(self, self.aw,
                             QApplication.translate('Message','Bluetootooth access denied'))
                 ##########################
+                ####  DEVICE 212 is Sonofresco BT (read-only, serial port /dev/cu.Roaster-* on macOS)
+                elif meter == 'Sonofresco BT':
+                    self.aw.qmc.device = 212
+                    message = QApplication.translate('Message','Device set to {0}').format(meter)
+                ##########################
                 ####  DEVICE 210 is +SR900 Heater/Fan but +DEVICE cannot be set as main device
                 ##########################
                 ##########################
@@ -5046,7 +5051,8 @@ class DeviceAssignmentDlg(ArtisanResizeablDialog):
                 1, # 208
                 9, # 209
                 9, # 210
-                9  # 211
+                9, # 211
+                1  # 212
                 ]
             #init serial settings of extra devices
             for i, _ in enumerate(self.aw.qmc.extradevices):

@@ -488,8 +488,8 @@ class TestSerialportClass:
             ser = serialport(mock_aw)
 
             # Assert
-            # Should have 212 device functions (indices 0-211)
-            assert len(ser.devicefunctionlist) == 212
+            # Should have 213 device functions (indices 0-212)
+            assert len(ser.devicefunctionlist) == 213
             # All functions should be callable
             for i, func in enumerate(ser.devicefunctionlist):
                 assert callable(func), f"Function at index {i} is not callable"
