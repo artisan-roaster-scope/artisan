@@ -4943,7 +4943,7 @@ class tgraphcanvas(QObject):
 
                         # autodetect DROP event
                         # only if 7min into roast and BT>160C/320F
-                        if self.autoDropIdx == 0 and self.autoDropFlag and self.autoDROPenabled and self.timeindex[0] > -1 and self.timeindex[6] == 0 and \
+                        if self.autoDropIdx == 0 and self.autoDropDetection() and self.timeindex[0] > -1 and self.timeindex[6] == 0 and \
                             length_of_qmc_timex >= 5 and ((self.mode == 'C' and sample_temp2[-1] > 160) or (self.mode == 'F' and sample_temp2[-1] > 320)) and\
                             ((sample_timex[-1] - sample_timex[self.timeindex[0]]) > 7*60):
                             b = self.aw.BTbreak(length_of_qmc_timex - 1,event='DROP') # call BTbreak with last index
@@ -14101,7 +14101,7 @@ class tgraphcanvas(QObject):
         _log.info('MODE: STOP RECORDING')
         try:
             # mark DROP if not yet set (and DROP not undone), at least 5min roast time and CHARGE is set and either autoDROP is active or DROP button is hidden
-            if self.timeindex[6] == 0 and self.timeindex[0] != -1 and self.autoDROPenabled and (self.autoDropFlag or not self.buttonvisibility[6]):
+            if self.timeindex[6] == 0 and self.timeindex[0] != -1 and self.autoDROPenabled and (self.autoDropFlag or not self.buttonvisibility[6]) and not self.roasterMarksDrop():
                 start = self.timex[self.timeindex[0]]
                 if (len(self.timex)>0 and self.timex[-1] - start) > 5*60: # only after 5min into the roast
                     self.markDrop()
@@ -14173,11 +14173,19 @@ class tgraphcanvas(QObject):
         else:
             self.ToggleRecorder()
 
+    # True if the device reports DROP itself (Sonofresco BT end-roast frame): Artisan must not guess one
+    def roasterMarksDrop(self) -> bool:
+        return self.device == 212
+
+    def autoDropDetection(self) -> bool:
+        return self.autoDropFlag and self.autoDROPenabled and not self.roasterMarksDrop()
+
     def connectSonofresco(self) -> None:
         from artisanlib.sonofresco import Sonofresco
         if self.aw.sonofresco is not None:
             return
         ser = self.aw.ser
+        ser.closeport() # a port left open by another device would let its commands reach the roaster
         serial_settings:SerialSettings = SerialSettings(
             port = ser.comport,
             baudrate = ser.baudrate,

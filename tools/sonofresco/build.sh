@@ -14,7 +14,12 @@ cat > "$plist" <<'PLIST'
   <string>Artisan reads the Sonofresco roaster over Bluetooth.</string>
 </dict></plist>
 PLIST
-swiftc -O -framework IOBluetooth \
-  -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __info_plist -Xlinker "$plist" \
-  sfbluetooth.swift -o sfbluetooth
+# universal binary: the macOS builds target x86_64 and arm64
+for arch in arm64 x86_64; do
+  swiftc -O -framework IOBluetooth -target "$arch-apple-macos${MACOSX_DEPLOYMENT_TARGET:-11.0}" \
+    -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __info_plist -Xlinker "$plist" \
+    sfbluetooth.swift -o "sfbluetooth.$arch"
+done
+lipo -create sfbluetooth.arm64 sfbluetooth.x86_64 -output sfbluetooth
+rm sfbluetooth.arm64 sfbluetooth.x86_64
 codesign --force --sign - sfbluetooth

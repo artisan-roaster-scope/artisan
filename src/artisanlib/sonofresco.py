@@ -176,7 +176,10 @@ class RoastTracker:
             timer = int(f.value)
             gap = self._last_timer_wall is None or now - self._last_timer_wall > self.idle_gap
             reset = self.timer_s is not None and timer < self.timer_s
-            if gap or reset:
+            # after a gap the same roast goes on if its timer advanced with the clock
+            continued = (self.timer_s is not None and self._last_timer_wall is not None
+                         and abs((timer - self.timer_s) - (now - self._last_timer_wall)) <= self.idle_gap)
+            if reset or (gap and not continued):
                 # A stale timer value (previous roast) can precede the real reset by a second:
                 # if the reset follows a gap-start within 3 s, keep the earlier CHARGE time.
                 stale_start = (reset and not gap and self.charge_wall is not None
@@ -264,6 +267,8 @@ class Sonofresco(AsyncComm):
         self._helper: asyncio.subprocess.Process | None = None
         self._helper_log: asyncio.Task[None] | None = None
         self._last_rx = 0.0
+        self._connected_at = 0.0
+        self._link_lost = False  # link lost during the current roast, no timer frame seen since
         self._roast_active = False  # True from CHARGE until the roaster timer stops
         self._rise_fired = False
         self._recent: list[tuple[float, float]] = []  # (time, BT) for the rise detector
@@ -337,8 +342,12 @@ class Sonofresco(AsyncComm):
         helper = find_helper()
         if name is None or helper is None:
             return await AsyncComm.open_serial_connection(url, **kwargs) # type: ignore[arg-type]
-        process = await asyncio.create_subprocess_exec(helper, name,
-            stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.PIPE)
+        try:
+            process = await asyncio.create_subprocess_exec(helper, name,
+                stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.PIPE)
+        except OSError:  # e.g. built for another architecture
+            _log.exception('cannot run %s: using the serial port', helper)
+            return await AsyncComm.open_serial_connection(url, **kwargs) # type: ignore[arg-type]
         assert process.stdin is not None and process.stdout is not None and process.stderr is not None
         self._helper_log = asyncio.create_task(self._log_helper(process.stderr))
         try:
@@ -358,7 +367,7 @@ class Sonofresco(AsyncComm):
             _log.info('sfbluetooth: %s', line.decode('utf-8', 'replace').rstrip())
 
     def _on_connected(self) -> None:
-        self._last_rx = self._clock()
+        self._last_rx = self._connected_at = self._clock()
         self._poll_task = asyncio.get_running_loop().create_task(self._poll())
         if self._user_connected_handler is not None:
             self._user_connected_handler()
@@ -369,7 +378,7 @@ class Sonofresco(AsyncComm):
         while True:
             await asyncio.sleep(self.POLL_INTERVAL)
             self.send_frame(POLL)
-            self._check_idle(self._clock())
+            self._check_idle()
             if (self._helper is not None and self._helper.returncode is None
                     and self._clock() - self._last_rx > self.SILENCE_LIMIT):
                 _log.info('no data for %ss: reconnecting', self.SILENCE_LIMIT)
@@ -381,17 +390,14 @@ class Sonofresco(AsyncComm):
             self._poll_task.cancel()
             self._poll_task = None
         self._parser = Parser()
-        self._tracker.temp_c = None
-        self._tracker.timer_s = None
-        self._tracker.charge_wall = None
-        self._tracker._last_timer_wall = None  # pylint: disable=protected-access
-        was_active = self._roast_active
-        self._roast_active = False
-        self._rise_fired = False
-        self._recent = []
-        if was_active and self._running and self._off_handler is not None:
-            # link lost mid-roast (not an intentional stop): let the GUI re-evaluate the recorder stop
-            self._off_handler()
+        self._tracker.temp_c = None  # no stale temperature while the link is down
+        # A lost link does not end the roast: the roast state is kept, so the reconnected link goes on
+        # with the same recording. An intentional stop discards this object.
+        if self._roast_active:
+            self._link_lost = True
+        else:
+            self._rise_fired = False
+            self._recent = []
 
     @override
     async def read_msg(self, stream: asyncio.StreamReader) -> None:
@@ -403,6 +409,8 @@ class Sonofresco(AsyncComm):
             self._last_rx = now
         for frame in self._parser.feed(data):
             self._tracker.feed(frame, now)
+            if frame.kind == 'time':
+                self._link_lost = False
             if frame.kind == 'temp' and not self._rise_fired:
                 self._feed_rise(now, frame.value)  # START can precede the first timer frame
             if frame.kind == 'end_temp':
@@ -426,16 +434,20 @@ class Sonofresco(AsyncComm):
     def _on_charge(self) -> None:
         # roaster timer reset = roast start. The charge handler (GUI side) starts the recording
         # if it does not run yet, then marks CHARGE.
+        if self._link_lost and self._roast_active and self._off_handler is not None:
+            self._off_handler()  # that roast ended while the link was down: end its recording first
         self._rise_fired = True  # no START from the rise detector in this roast
         self._roast_active = True
         self._recent = []
         if self._charge_handler is not None:
             self._charge_handler()
 
-    def _check_idle(self, now: float) -> None:
+    def _check_idle(self) -> None:
         # the roaster timer runs through cooling and then stops: that ends the recording (once per roast)
         last = self._tracker._last_timer_wall  # pylint: disable=protected-access
-        if self._roast_active and last is not None and now - last > self.OFF_GAP:
+        # Judged by what arrived, not by the clock: the roaster keeps answering polls after its timer
+        # stops, so silence means a dead link. After a reconnect the gap counts from the reconnect.
+        if self._roast_active and last is not None and self._last_rx - max(last, self._connected_at) > self.OFF_GAP:
             self._roast_active = False
             self._rise_fired = False
             self._recent = []
