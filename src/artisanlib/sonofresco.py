@@ -23,7 +23,9 @@
 # read-backs. Any other frame (profile writes, sensor type, unknown ids) raises ForbiddenFrame
 # before it reaches the port.
 
+import os
 import re
+import sys
 import asyncio
 import time
 import logging
@@ -206,6 +208,29 @@ class RoastTracker:
         return None
 
 
+# --- direct Bluetooth (macOS) -------------------------------------------------------------------
+# macOS does not reliably bring the /dev/cu.Roaster-* serial port back up once it has been closed.
+# A small helper (tools/sonofresco/sfbluetooth.swift) opens the RFCOMM link itself and passes the
+# bytes through stdin/stdout.
+HELPER_NAME: Final[str] = 'sfbluetooth'
+PORT_PREFIX: Final[str] = '/dev/cu.'
+
+
+def find_helper() -> str | None:
+    if sys.platform != 'darwin':
+        return None
+    base = getattr(sys, '_MEIPASS', None) or os.path.join(os.path.dirname(__file__), '..', '..', 'tools', 'sonofresco')
+    path = os.path.join(base, HELPER_NAME)
+    return path if os.access(path, os.X_OK) else None
+
+
+def bluetooth_name(port: str) -> str | None:
+    """Paired device name behind a roaster's serial port, if it can be reached directly."""
+    if port.startswith(f'{PORT_PREFIX}Roaster') and find_helper() is not None:
+        return port[len(PORT_PREFIX):]
+    return None
+
+
 # --- Artisan device -----------------------------------------------------------------------------
 class Sonofresco(AsyncComm):
     """Read-only Sonofresco roaster device on a serial port (the Bluetooth RFCOMM port macOS
@@ -217,6 +242,9 @@ class Sonofresco(AsyncComm):
     OFF_GAP: Final[float] = 10.0  # no timer frame this long after a roast = cooling done
     RISE_C: Final[float] = 3.0  # BT rise within RISE_WINDOW that starts recording
     RISE_WINDOW: Final[float] = 60.0
+    OPEN_TIMEOUT: Final[float] = 30.0   # opening the RFCOMM channel takes several seconds
+    RETRY_DELAY: Final[float] = 3.0     # after a failed open
+    SILENCE_LIMIT: float = 10.0         # every poll is answered: longer silence means a dead link
 
     def __init__(self, serial: 'SerialSettings',
                  connected_handler: Callable[[], None] | None = None,
@@ -233,6 +261,9 @@ class Sonofresco(AsyncComm):
         self._clock = clock
         self._parser = Parser()
         self._poll_task: asyncio.Task[None] | None = None
+        self._helper: asyncio.subprocess.Process | None = None
+        self._helper_log: asyncio.Task[None] | None = None
+        self._last_rx = 0.0
         self._roast_active = False  # True from CHARGE until the roaster timer stops
         self._rise_fired = False
         self._recent: list[tuple[float, float]] = []  # (time, BT) for the rise detector
@@ -295,7 +326,39 @@ class Sonofresco(AsyncComm):
 
     # asyncio side
 
+    @override
+    async def connect(self, connect_timeout: float = 5) -> None:
+        await super().connect(max(connect_timeout, self.OPEN_TIMEOUT))
+
+    @override
+    async def open_serial_connection(self, url: str, **kwargs: int | float | str) -> tuple[asyncio.StreamReader, asyncio.StreamWriter]: # type: ignore[override]
+        self._helper = None
+        name = bluetooth_name(url)
+        helper = find_helper()
+        if name is None or helper is None:
+            return await AsyncComm.open_serial_connection(url, **kwargs) # type: ignore[arg-type]
+        process = await asyncio.create_subprocess_exec(helper, name,
+            stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.PIPE)
+        assert process.stdin is not None and process.stdout is not None and process.stderr is not None
+        self._helper_log = asyncio.create_task(self._log_helper(process.stderr))
+        try:
+            await process.stdout.readuntil(b'\r') # '#ready' once the link is open
+        except asyncio.IncompleteReadError as e:
+            await asyncio.sleep(self.RETRY_DELAY)
+            raise ConnectionError(f'no Bluetooth link to {name}') from e
+        except asyncio.CancelledError:
+            process.terminate()
+            raise
+        self._helper = process
+        return process.stdout, process.stdin
+
+    @staticmethod
+    async def _log_helper(stream: asyncio.StreamReader) -> None:
+        while line := await stream.readline():
+            _log.info('sfbluetooth: %s', line.decode('utf-8', 'replace').rstrip())
+
     def _on_connected(self) -> None:
+        self._last_rx = self._clock()
         self._poll_task = asyncio.get_running_loop().create_task(self._poll())
         if self._user_connected_handler is not None:
             self._user_connected_handler()
@@ -307,6 +370,10 @@ class Sonofresco(AsyncComm):
             await asyncio.sleep(self.POLL_INTERVAL)
             self.send_frame(POLL)
             self._check_idle(self._clock())
+            if (self._helper is not None and self._helper.returncode is None
+                    and self._clock() - self._last_rx > self.SILENCE_LIMIT):
+                _log.info('no data for %ss: reconnecting', self.SILENCE_LIMIT)
+                self._helper.terminate()
 
     @override
     def reset_readings(self) -> None:
@@ -332,6 +399,8 @@ class Sonofresco(AsyncComm):
 
     def handle_data(self, data: bytes) -> None:
         now = self._clock()
+        if data:
+            self._last_rx = now
         for frame in self._parser.feed(data):
             self._tracker.feed(frame, now)
             if frame.kind == 'temp' and not self._rise_fired:
