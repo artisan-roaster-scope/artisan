@@ -392,7 +392,7 @@ class TestLiveMedian:
 
         # Process (k+1)th value - initialization happens during this call
         result = filter_instance.process(4.0)
-        assert result == 3  # Should return median of [2, 3, 4] = 3  # type: ignore[unreachable]
+        assert result == 3  # Should return median of [2, 3, 4] = 3
         assert filter_instance.initialized
 
     def test_process_returns_median_after_initialization(self) -> None:

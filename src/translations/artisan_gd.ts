@@ -14,42 +14,42 @@
         <translation>Cead</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24725" />
+        <location filename="../artisanlib/main.py" line="24740" />
         <source>There was a problem retrieving the latest version information.  Please check your Internet connection, try again later, or check manually.</source>
         <translation>Bha duilgheadas ann am fiosrachadh dreach as ùire fhaighinn air ais. Thoir sùil air a ’cheangal eadar-lìn agad, feuch ris a-rithist nas fhaide air adhart, no thoir sùil air le làimh.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24737" />
+        <location filename="../artisanlib/main.py" line="24752" />
         <source>A new release is available.</source>
         <translation>Tha brath ùr ri fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24739" />
+        <location filename="../artisanlib/main.py" line="24754" />
         <source>Show Change list</source>
         <translation>Seall liosta Atharrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24741" />
+        <location filename="../artisanlib/main.py" line="24756" />
         <source>Download Release</source>
         <translation>Luchdaich sìos brath</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24743" />
+        <location filename="../artisanlib/main.py" line="24758" />
         <source>You are using the latest release.</source>
         <translation>Tha thu a ’cleachdadh an sgaoileadh as ùire.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You are using a beta continuous build.</source>
         <translation>Tha thu a ’cleachdadh togail beta leantainneach.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You will see a notice here once a new official release is available.</source>
         <translation>Chì thu fios an seo aon uair ‘s gu bheil brath oifigeil ùr ri fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24758" />
+        <location filename="../artisanlib/main.py" line="24773" />
         <source>Update status</source>
         <translation>Inbhe ùrachaidh</translation>
     </message>
@@ -68,13 +68,13 @@
 </context><context>
     <name>AddlInfo</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11531" />
+        <location filename="../artisanlib/canvas.py" line="11537" />
         <location filename="../artisanlib/statistics.py" line="213" />
         <source>Roast of the Day</source>
         <translation>Ròsta an latha</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11608" />
+        <location filename="../artisanlib/canvas.py" line="11614" />
         <location filename="../artisanlib/statistics.py" line="218" />
         <source>Screen Size</source>
         <translation>Meud an scrion</translation>
@@ -90,90 +90,141 @@
         <translation>Uaine taise</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11626" />
+        <location filename="../artisanlib/canvas.py" line="11632" />
         <location filename="../artisanlib/statistics.py" line="221" />
         <source>Batch Size</source>
         <translation>Meud baidse</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11634" />
+        <location filename="../artisanlib/canvas.py" line="11640" />
         <location filename="../artisanlib/statistics.py" line="222" />
         <source>Density Roasted</source>
         <translation>Dùmhlachd ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11638" />
+        <location filename="../artisanlib/canvas.py" line="11644" />
         <location filename="../artisanlib/statistics.py" line="223" />
         <source>Moisture Roasted</source>
         <translation>Ròsta taise</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11642" />
+        <location filename="../artisanlib/canvas.py" line="11648" />
         <location filename="../artisanlib/statistics.py" line="224" />
         <source>Ground Color</source>
         <translation>Dath na talmhainn</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11646" />
+        <location filename="../artisanlib/canvas.py" line="11652" />
         <location filename="../artisanlib/statistics.py" line="225" />
         <source>Energy</source>
         <translation>Cumhachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11652" />
+        <location filename="../artisanlib/canvas.py" line="11658" />
         <location filename="../artisanlib/statistics.py" line="226" />
         <source>CO2</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11684" />
+        <location filename="../artisanlib/canvas.py" line="11690" />
         <location filename="../artisanlib/statistics.py" line="232" />
         <source>Weight Roasted</source>
         <translation>Cuideam air a ròstadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11688" />
+        <location filename="../artisanlib/canvas.py" line="11694" />
         <location filename="../artisanlib/statistics.py" line="233" />
         <source>Weight Loss</source>
         <translation>Caill cuideam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11571" />
+        <location filename="../artisanlib/canvas.py" line="11577" />
         <source>From</source>
         <translation>Bho</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11572" />
+        <location filename="../artisanlib/canvas.py" line="11578" />
         <source>Bottom</source>
         <translation>Bun</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11657" />
+        <location filename="../artisanlib/canvas.py" line="11663" />
         <source>AUC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11745" />
+        <location filename="../artisanlib/canvas.py" line="11751" />
         <source>Defects Weight</source>
         <translation>A 'call cuideam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11750" />
+        <location filename="../artisanlib/canvas.py" line="11756" />
         <source>Defects Loss</source>
         <translation>Duilgheadasan Caillte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11755" />
+        <location filename="../artisanlib/canvas.py" line="11761" />
         <source>Yield</source>
         <translation>Toradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11761" />
+        <location filename="../artisanlib/canvas.py" line="11767" />
         <source>Total Loss</source>
         <translation>Call iomlan</translation>
     </message>
 </context><context>
     <name>Button</name>
+    <message>
+        <location filename="../artisanlib/transposer.py" line="147" />
+        <location filename="../artisanlib/designer.py" line="296" />
+        <location filename="../artisanlib/roast_properties.py" line="6110" />
+        <location filename="../artisanlib/events.py" line="4143" />
+        <location filename="../artisanlib/events.py" line="1316" />
+        <location filename="../plus/blend.py" line="147" />
+        <source>Apply</source>
+        <translation>Cuir a-steach</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1248" />
+        <location filename="../artisanlib/dialogs.py" line="981" />
+        <location filename="../artisanlib/dialogs.py" line="916" />
+        <location filename="../artisanlib/dialogs.py" line="827" />
+        <location filename="../artisanlib/dialogs.py" line="761" />
+        <location filename="../artisanlib/dialogs.py" line="656" />
+        <location filename="../artisanlib/dialogs.py" line="617" />
+        <location filename="../artisanlib/dialogs.py" line="123" />
+        <location filename="../artisanlib/comm.py" line="228" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3181" />
+        <location filename="../plus/blend.py" line="165" />
+        <source>Cancel</source>
+        <translation>Sguir dheth</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2012" />
+        <source>CREATE SCHEDULE</source>
+        <translation>CRUTHAICH CLÀR-AMA</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1570" />
+        <location filename="../artisanlib/dialogs.py" line="1247" />
+        <location filename="../artisanlib/dialogs.py" line="655" />
+        <location filename="../artisanlib/dialogs.py" line="606" />
+        <location filename="../artisanlib/dialogs.py" line="195" />
+        <location filename="../artisanlib/dialogs.py" line="122" />
+        <location filename="../artisanlib/comm.py" line="227" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2029" />
+        <location filename="../artisanlib/pid_dialogs.py" line="991" />
+        <location filename="../plus/schedule.py" line="2390" />
+        <source>OK</source>
+        <translation>Ceart gu leòr</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="321" />
+        <location filename="../plus/schedule.py" line="2481" />
+        <source>LOGIN TO UNLOCK</source>
+        <translation>LOG A-STEACH GUS FOSGLADH</translation>
+    </message>
     <message>
         <location filename="../artisanlib/colors.py" line="594" />
         <location filename="../artisanlib/designer.py" line="304" />
@@ -211,7 +262,7 @@
         <location filename="../artisanlib/dialogs.py" line="1232" />
         <location filename="../artisanlib/statistics.py" line="304" />
         <location filename="../artisanlib/roast_properties.py" line="794" />
-        <location filename="../artisanlib/events.py" line="723" />
+        <location filename="../artisanlib/events.py" line="728" />
         <location filename="../artisanlib/comparator.py" line="1006" />
         <location filename="../artisanlib/wheels.py" line="162" />
         <source>Add</source>
@@ -224,7 +275,7 @@
         <location filename="../artisanlib/dialogs.py" line="1237" />
         <location filename="../artisanlib/statistics.py" line="312" />
         <location filename="../artisanlib/roast_properties.py" line="800" />
-        <location filename="../artisanlib/events.py" line="731" />
+        <location filename="../artisanlib/events.py" line="736" />
         <location filename="../artisanlib/comparator.py" line="1012" />
         <location filename="../artisanlib/wheels.py" line="169" />
         <source>Delete</source>
@@ -259,12 +310,12 @@
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1309" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4807" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3235" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3230" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2778" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2121" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4808" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3236" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3231" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2779" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2122" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2120" />
         <location filename="../artisanlib/pid_dialogs.py" line="483" />
         <location filename="../artisanlib/pid_dialogs.py" line="323" />
         <source>Set</source>
@@ -275,8 +326,8 @@
         <location filename="../artisanlib/curves.py" line="1485" />
         <location filename="../artisanlib/dashboard.py" line="354" />
         <location filename="../artisanlib/background.py" line="95" />
-        <location filename="../artisanlib/events.py" line="804" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2903" />
+        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2904" />
         <location filename="../artisanlib/pid_dialogs.py" line="961" />
         <source>Load</source>
         <translation>Luchdaich</translation>
@@ -285,26 +336,11 @@
         <location filename="../artisanlib/alarms.py" line="137" />
         <location filename="../artisanlib/dialogs.py" line="826" />
         <location filename="../artisanlib/dialogs.py" line="753" />
-        <location filename="../artisanlib/events.py" line="799" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2908" />
+        <location filename="../artisanlib/events.py" line="804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2909" />
         <location filename="../artisanlib/pid_dialogs.py" line="968" />
         <source>Save</source>
         <translation>Sàbhail</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2390" />
-        <location filename="../artisanlib/dialogs.py" line="1570" />
-        <location filename="../artisanlib/dialogs.py" line="1247" />
-        <location filename="../artisanlib/dialogs.py" line="655" />
-        <location filename="../artisanlib/dialogs.py" line="606" />
-        <location filename="../artisanlib/dialogs.py" line="195" />
-        <location filename="../artisanlib/dialogs.py" line="122" />
-        <location filename="../artisanlib/comm.py" line="227" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2928" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2028" />
-        <location filename="../artisanlib/pid_dialogs.py" line="991" />
-        <source>OK</source>
-        <translation>Ceart gu leòr</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="993" />
@@ -322,224 +358,209 @@
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2017" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2018" />
         <source>Read Ra/So values</source>
         <translation>Leugh luachan Ra / So.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2924" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2925" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2020" />
         <source>RampSoak ON</source>
         <translation type="unfinished">RampSoak AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2926" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2021" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2927" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2022" />
         <source>RampSoak OFF</source>
         <translation>RampSoak dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2023" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2930" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2024" />
         <source>PID OFF</source>
         <translation>PID dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2931" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2025" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2932" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2026" />
         <source>PID ON</source>
         <translation>PID AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2039" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2040" />
         <source>Write SV</source>
         <translation>Sgrìobh SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2050" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2051" />
         <source>Read SV</source>
         <translation>Leugh SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2068" />
         <source>Set p</source>
         <translation>Suidhich p</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2069" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2070" />
         <source>Set i</source>
         <translation>Suidhich i</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2071" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2072" />
         <source>Set d</source>
         <translation>Suidhich d</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3176" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2087" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3177" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2088" />
         <source>Autotune ON</source>
         <translation>Autotune AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3178" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2089" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3179" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2090" />
         <source>Autotune OFF</source>
         <translation>Fèin-thionndadh dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2091" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2092" />
         <source>Read PID Values</source>
         <translation>Leugh Luachan PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4885" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3245" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3240" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2125" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2123" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3241" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2126" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2124" />
         <source>Read</source>
         <translation>Leugh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3258" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3259" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2136" />
         <source>Set ET PID to 1 decimal point</source>
         <translation>Suidhich ET PID gu 1 puing deicheach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3260" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2137" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2138" />
         <source>Set BT PID to 1 decimal point</source>
         <translation>Suidhich BT PID gu 1 puing deicheach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2914" />
         <source>Write All</source>
         <translation>Sgrìobh Uile</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2920" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2921" />
         <source>Read RS values</source>
         <translation>Leugh luachan RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2922" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2923" />
         <source>Write RS values</source>
         <translation>Sgrìobh luachan RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3000" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3001" />
         <source>Write SV1</source>
         <translation>Sgrìobh SV1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3003" />
         <source>Write SV2</source>
         <translation>Sgrìobh SV2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3004" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3005" />
         <source>Write SV3</source>
         <translation>Sgrìobh SV3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3007" />
         <source>Write SV4</source>
         <translation>Sgrìobh SV4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3008" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3009" />
         <source>Write SV5</source>
         <translation>Sgrìobh SV5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3010" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3011" />
         <source>Write SV6</source>
         <translation>Sgrìobh SV6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3013" />
         <source>Write SV7</source>
         <translation>Sgrìobh SV7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3083" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3084" />
         <source>Read SV (7-0)</source>
         <translation>Leugh SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3085" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3086" />
         <source>Write SV (7-0)</source>
         <translation>Sgrìobh SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3158" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3159" />
         <source>pid 1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3161" />
         <source>pid 2</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3162" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3163" />
         <source>pid 3</source>
         <translation>piob 3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3164" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3165" />
         <source>pid 4</source>
         <translation>piob 4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3166" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3167" />
         <source>pid 5</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3169" />
         <source>pid 6</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3170" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3171" />
         <source>pid 7</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3172" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3173" />
         <source>Read PIDs</source>
         <translation>Leugh PIDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3174" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3175" />
         <source>Write PIDs</source>
         <translation>Sgrìobh PIDs</translation>
     </message>
     <message>
-        <location filename="../plus/blend.py" line="165" />
-        <location filename="../artisanlib/dialogs.py" line="1248" />
-        <location filename="../artisanlib/dialogs.py" line="981" />
-        <location filename="../artisanlib/dialogs.py" line="916" />
-        <location filename="../artisanlib/dialogs.py" line="827" />
-        <location filename="../artisanlib/dialogs.py" line="761" />
-        <location filename="../artisanlib/dialogs.py" line="656" />
-        <location filename="../artisanlib/dialogs.py" line="617" />
-        <location filename="../artisanlib/dialogs.py" line="123" />
-        <location filename="../artisanlib/comm.py" line="228" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3180" />
-        <source>Cancel</source>
-        <translation>Sguir dheth</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3262" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3263" />
         <source>Set ET PID to MM:SS time units</source>
         <translation>Suidhich ET PID gu MM: aonadan ùine SS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4887" />
         <source>Write</source>
         <translation>Sgrìobh</translation>
     </message>
@@ -551,9 +572,9 @@
         <location filename="../artisanlib/curves.py" line="933" />
         <location filename="../artisanlib/roast_properties.py" line="3008" />
         <location filename="../artisanlib/ports.py" line="854" />
-        <location filename="../artisanlib/events.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="754" />
-        <location filename="../artisanlib/events.py" line="279" />
+        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="759" />
+        <location filename="../artisanlib/events.py" line="284" />
         <location filename="../artisanlib/autosave.py" line="96" />
         <source>Help</source>
         <translation>Cuideachadh</translation>
@@ -574,36 +595,26 @@
         <location filename="../artisanlib/roast_properties.py" line="806" />
         <location filename="../artisanlib/background.py" line="248" />
         <location filename="../artisanlib/background.py" line="229" />
-        <location filename="../artisanlib/events.py" line="716" />
+        <location filename="../artisanlib/events.py" line="721" />
         <source>Copy table</source>
         <translation type="unfinished">Dèan lethbhreac den chlàr</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="108" />
         <location filename="../artisanlib/statistics.py" line="320" />
-        <location filename="../artisanlib/events.py" line="739" />
+        <location filename="../artisanlib/events.py" line="744" />
         <source>Insert</source>
         <translation>Cuir a-steach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="771" />
+        <location filename="../artisanlib/events.py" line="776" />
         <source>Store Palette</source>
         <translation>Paileid Stòr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="776" />
+        <location filename="../artisanlib/events.py" line="781" />
         <source>Activate Palette</source>
         <translation>Cuir am Paileid an gnìomh</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="147" />
-        <location filename="../artisanlib/transposer.py" line="147" />
-        <location filename="../artisanlib/designer.py" line="296" />
-        <location filename="../artisanlib/roast_properties.py" line="6110" />
-        <location filename="../artisanlib/events.py" line="4132" />
-        <location filename="../artisanlib/events.py" line="1311" />
-        <source>Apply</source>
-        <translation>Cuir a-steach</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="384" />
@@ -694,7 +705,7 @@
         <translation>toradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3217" />
+        <location filename="../artisanlib/main.py" line="3218" />
         <location filename="../artisanlib/roast_properties.py" line="1328" />
         <source>Update</source>
         <translation>Ùrachadh</translation>
@@ -710,12 +721,6 @@
         <location filename="../artisanlib/dashboard.py" line="318" />
         <source>Compare</source>
         <translation>Dèan coimeas</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2481" />
-        <location filename="../artisanlib/dashboard.py" line="321" />
-        <source>LOGIN TO UNLOCK</source>
-        <translation>LOG A-STEACH GUS FOSGLADH</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="356" />
@@ -857,117 +862,117 @@ Inneal a bharrachd</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="192" />
-        <location filename="../artisanlib/main.py" line="2373" />
+        <location filename="../artisanlib/main.py" line="2374" />
         <source>Text</source>
         <translation>Teacs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13368" />
-        <location filename="../artisanlib/canvas.py" line="7845" />
-        <location filename="../artisanlib/main.py" line="2868" />
+        <location filename="../artisanlib/canvas.py" line="13380" />
+        <location filename="../artisanlib/canvas.py" line="7851" />
+        <location filename="../artisanlib/main.py" line="2869" />
         <source>ON</source>
         <translation>AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14118" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
-        <location filename="../artisanlib/canvas.py" line="7851" />
-        <location filename="../artisanlib/main.py" line="2880" />
+        <location filename="../artisanlib/canvas.py" line="14130" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
+        <location filename="../artisanlib/canvas.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="2881" />
         <source>START</source>
         <translation>TÒRR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2892" />
+        <location filename="../artisanlib/main.py" line="2893" />
         <source>RESET</source>
         <translation>ATH-SHUIDHICH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2902" />
+        <location filename="../artisanlib/main.py" line="2903" />
         <source>CONTROL</source>
         <translation>RIAGHLADH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2929" />
+        <location filename="../artisanlib/main.py" line="2930" />
         <source>CHARGE</source>
         <translation>ATHARRACHADH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2934" />
+        <location filename="../artisanlib/main.py" line="2935" />
         <source>FC
 START</source>
         <translation>FC
 TÒRR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2938" />
+        <location filename="../artisanlib/main.py" line="2939" />
         <source>FC
 END</source>
         <translation>FC
 CRÌOCH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2942" />
+        <location filename="../artisanlib/main.py" line="2943" />
         <source>SC
 START</source>
         <translation>SC
 TÒRR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2946" />
+        <location filename="../artisanlib/main.py" line="2947" />
         <source>SC
 END</source>
         <translation>SC
 CRÌOCH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2951" />
+        <location filename="../artisanlib/main.py" line="2952" />
         <source>DROP</source>
         <translation>DROPACH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2956" />
+        <location filename="../artisanlib/main.py" line="2957" />
         <source>EVENT</source>
         <translation>TACHARTAS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2963" />
+        <location filename="../artisanlib/main.py" line="2964" />
         <source>SV +5</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2967" />
+        <location filename="../artisanlib/main.py" line="2968" />
         <source>SV +10</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2971" />
+        <location filename="../artisanlib/main.py" line="2972" />
         <source>SV +20</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2975" />
+        <location filename="../artisanlib/main.py" line="2976" />
         <source>SV -20</source>
         <translation>SV-20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2979" />
+        <location filename="../artisanlib/main.py" line="2980" />
         <source>SV -10</source>
         <translation>SV-10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2983" />
+        <location filename="../artisanlib/main.py" line="2984" />
         <source>SV -5</source>
         <translation>SV-5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3013" />
+        <location filename="../artisanlib/main.py" line="3014" />
         <source>DRY
 END</source>
         <translation>DRY
 CRÌOCH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3018" />
+        <location filename="../artisanlib/main.py" line="3019" />
         <source>COOL
 END</source>
         <translation>TARRAINGEACH
@@ -987,25 +992,25 @@ CRÌOCH</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="172" />
-        <location filename="../artisanlib/canvas.py" line="11714" />
+        <location filename="../artisanlib/canvas.py" line="11720" />
         <source>Finishing Phase</source>
         <translation>Ìre Crìochnachaidh</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="167" />
-        <location filename="../artisanlib/canvas.py" line="11722" />
+        <location filename="../artisanlib/canvas.py" line="11728" />
         <source>Maillard Phase</source>
         <translation>Ìre Maillard</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="162" />
-        <location filename="../artisanlib/canvas.py" line="11729" />
+        <location filename="../artisanlib/canvas.py" line="11735" />
         <source>Drying Phase</source>
         <translation>Ìre tiormachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14014" />
-        <location filename="../artisanlib/canvas.py" line="13177" />
+        <location filename="../artisanlib/canvas.py" line="14026" />
+        <location filename="../artisanlib/canvas.py" line="13189" />
         <source>OFF</source>
         <translation type="unfinished">AIRSON</translation>
     </message>
@@ -1175,11 +1180,6 @@ CRÌOCH</translation>
         <translation>Sàbhail PDF</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2012" />
-        <source>CREATE SCHEDULE</source>
-        <translation>CRUTHAICH CLÀR-AMA</translation>
-    </message>
-    <message>
         <source>Activate Palette &gt;&gt;</source>
         <translation type="vanished">Cuir an gnìomh Palette &gt;&gt;</translation>
     </message>
@@ -1241,6 +1241,17 @@ CRÌOCH</translation>
     </message>
 </context><context>
     <name>CheckBox</name>
+    <message>
+        <location filename="../artisanlib/curves.py" line="1128" />
+        <location filename="../artisanlib/curves.py" line="1033" />
+        <location filename="../artisanlib/curves.py" line="1027" />
+        <location filename="../artisanlib/curves.py" line="1017" />
+        <location filename="../artisanlib/curves.py" line="999" />
+        <location filename="../artisanlib/background.py" line="74" />
+        <location filename="../plus/schedule.py" line="1605" />
+        <source>Show</source>
+        <translation>Seall</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="187" />
         <source>Expand</source>
@@ -1322,8 +1333,8 @@ CRÌOCH</translation>
         <translation>Luchdaich bhon teamplaid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2971" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2147" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2972" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2148" />
         <source>Follow Template</source>
         <translation>Lean an Teamplaid</translation>
     </message>
@@ -1344,65 +1355,65 @@ CRÌOCH</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="75" />
-        <location filename="../artisanlib/events.py" line="306" />
+        <location filename="../artisanlib/events.py" line="311" />
         <source>Annotations</source>
         <translation>notaichean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="312" />
+        <location filename="../artisanlib/events.py" line="317" />
         <source>Show on {}</source>
         <comment>Show on BT</comment>
         <translation>Seall air {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="319" />
+        <location filename="../artisanlib/events.py" line="324" />
         <source>Snap</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="323" />
+        <location filename="../artisanlib/events.py" line="328" />
         <source>Descr.</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="597" />
+        <location filename="../artisanlib/events.py" line="602" />
         <source>{} Timer</source>
         <comment>CHARGE Timer</comment>
         <translation>{} Uaireadair</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="655" />
+        <location filename="../artisanlib/events.py" line="660" />
         <source>Time Guide</source>
         <translation>Seall Stiùireadh ùine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="692" />
+        <location filename="../artisanlib/events.py" line="697" />
         <source>Mark Last Pressed</source>
         <translation>Mark air a bhrùthadh mu dheireadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="696" />
+        <location filename="../artisanlib/events.py" line="701" />
         <source>Tooltips</source>
         <translation>Molaidhean innealan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="794" />
+        <location filename="../artisanlib/events.py" line="799" />
         <source>Switch Using Number Keys + Cmd</source>
         <translation>Switch a ’cleachdadh iuchraichean àireamh + Cmd</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="84" />
-        <location filename="../artisanlib/events.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="1120" />
         <source>Keyboard Control</source>
         <translation>Smachd meur-chlàr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1118" />
+        <location filename="../artisanlib/events.py" line="1123" />
         <source>Alternative Layout</source>
         <translation>Cruth Eile</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1656" />
+        <location filename="../artisanlib/events.py" line="1661" />
         <source>UNDO</source>
         <translation>CUIR AIR FALBH</translation>
     </message>
@@ -1435,17 +1446,6 @@ CRÌOCH</translation>
         <location filename="../artisanlib/ports.py" line="1472" />
         <source>OFF on DROP</source>
         <translation>OFF air DROP</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1605" />
-        <location filename="../artisanlib/curves.py" line="1128" />
-        <location filename="../artisanlib/curves.py" line="1033" />
-        <location filename="../artisanlib/curves.py" line="1027" />
-        <location filename="../artisanlib/curves.py" line="1017" />
-        <location filename="../artisanlib/curves.py" line="999" />
-        <location filename="../artisanlib/background.py" line="74" />
-        <source>Show</source>
-        <translation>Seall</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="431" />
@@ -1510,61 +1510,61 @@ CRÌOCH</translation>
         <translation>Seall an-còmhnaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24130" />
+        <location filename="../artisanlib/main.py" line="24145" />
         <location filename="../artisanlib/roast_properties.py" line="1235" />
         <source>Heavy FC</source>
         <translation>FC trom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24132" />
+        <location filename="../artisanlib/main.py" line="24147" />
         <location filename="../artisanlib/roast_properties.py" line="1238" />
         <source>Low FC</source>
         <translation>FC Ìosal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24134" />
+        <location filename="../artisanlib/main.py" line="24149" />
         <location filename="../artisanlib/roast_properties.py" line="1241" />
         <source>Light Cut</source>
         <translation>Gearradh aotrom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24136" />
+        <location filename="../artisanlib/main.py" line="24151" />
         <location filename="../artisanlib/roast_properties.py" line="1244" />
         <source>Dark Cut</source>
         <translation>Gearradh dorcha</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24138" />
+        <location filename="../artisanlib/main.py" line="24153" />
         <location filename="../artisanlib/roast_properties.py" line="1247" />
         <source>Drops</source>
         <translation>A' tuiteam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24140" />
+        <location filename="../artisanlib/main.py" line="24155" />
         <location filename="../artisanlib/roast_properties.py" line="1250" />
         <source>Oily</source>
         <translation>Olach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24142" />
+        <location filename="../artisanlib/main.py" line="24157" />
         <location filename="../artisanlib/roast_properties.py" line="1253" />
         <source>Uneven</source>
         <translation>Neo-chòmhnard</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24144" />
+        <location filename="../artisanlib/main.py" line="24159" />
         <location filename="../artisanlib/roast_properties.py" line="1255" />
         <source>Tipping</source>
         <translation>A ’sgioblachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24146" />
+        <location filename="../artisanlib/main.py" line="24161" />
         <location filename="../artisanlib/roast_properties.py" line="1257" />
         <source>Scorching</source>
         <translation>A ’sgrìobadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24148" />
+        <location filename="../artisanlib/main.py" line="24163" />
         <location filename="../artisanlib/roast_properties.py" line="1259" />
         <source>Divots</source>
         <translation>Sgoltagan</translation>
@@ -1972,32 +1972,32 @@ CRÌOCH</translation>
         <translation>Radaigeach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="976" />
+        <location filename="../artisanlib/alarms.py" line="1006" />
         <location filename="../artisanlib/pid_dialogs.py" line="883" />
         <source>Pop Up</source>
         <translation>Nochd a-steach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="977" />
-        <location filename="../artisanlib/events.py" line="1407" />
-        <location filename="../artisanlib/events.py" line="849" />
-        <location filename="../artisanlib/events.py" line="136" />
+        <location filename="../artisanlib/alarms.py" line="1007" />
+        <location filename="../artisanlib/events.py" line="1412" />
+        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="141" />
         <location filename="../artisanlib/pid_dialogs.py" line="884" />
         <source>Call Program</source>
         <translation>Prògram gairm</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="978" />
-        <location filename="../artisanlib/events.py" line="302" />
+        <location filename="../artisanlib/alarms.py" line="1008" />
+        <location filename="../artisanlib/events.py" line="307" />
         <location filename="../artisanlib/pid_dialogs.py" line="885" />
         <source>Event Button</source>
         <translation>Putan Tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="982" />
-        <location filename="../artisanlib/alarms.py" line="981" />
-        <location filename="../artisanlib/alarms.py" line="980" />
-        <location filename="../artisanlib/alarms.py" line="979" />
+        <location filename="../artisanlib/alarms.py" line="1012" />
+        <location filename="../artisanlib/alarms.py" line="1011" />
+        <location filename="../artisanlib/alarms.py" line="1010" />
+        <location filename="../artisanlib/alarms.py" line="1009" />
         <location filename="../artisanlib/pid_dialogs.py" line="889" />
         <location filename="../artisanlib/pid_dialogs.py" line="888" />
         <location filename="../artisanlib/pid_dialogs.py" line="887" />
@@ -2006,297 +2006,297 @@ CRÌOCH</translation>
         <translation>Sleamhnachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="983" />
-        <location filename="../artisanlib/alarms.py" line="921" />
+        <location filename="../artisanlib/alarms.py" line="1013" />
+        <location filename="../artisanlib/alarms.py" line="951" />
         <location filename="../artisanlib/pid_dialogs.py" line="890" />
         <source>START</source>
         <translation>TÒRR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18535" />
-        <location filename="../artisanlib/alarms.py" line="990" />
-        <location filename="../artisanlib/alarms.py" line="930" />
+        <location filename="../artisanlib/canvas.py" line="18552" />
+        <location filename="../artisanlib/alarms.py" line="1020" />
+        <location filename="../artisanlib/alarms.py" line="960" />
         <location filename="../artisanlib/curves.py" line="2262" />
         <location filename="../artisanlib/roast_properties.py" line="4679" />
         <location filename="../artisanlib/roast_properties.py" line="726" />
         <location filename="../artisanlib/background.py" line="1120" />
-        <location filename="../artisanlib/events.py" line="1526" />
+        <location filename="../artisanlib/events.py" line="1531" />
         <location filename="../artisanlib/pid_dialogs.py" line="897" />
         <source>COOL END</source>
         <translation>CRÌOCH COOL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="991" />
-        <location filename="../artisanlib/events.py" line="2980" />
+        <location filename="../artisanlib/alarms.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="2985" />
         <location filename="../artisanlib/pid_dialogs.py" line="898" />
         <source>OFF</source>
         <translation type="unfinished">AIRSON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="993" />
+        <location filename="../artisanlib/alarms.py" line="1023" />
         <location filename="../artisanlib/pid_dialogs.py" line="900" />
         <source>RampSoak ON</source>
         <translation type="unfinished">RampSoak AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="994" />
+        <location filename="../artisanlib/alarms.py" line="1024" />
         <location filename="../artisanlib/pid_dialogs.py" line="901" />
         <source>RampSoak OFF</source>
         <translation>RampSoak dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="995" />
+        <location filename="../artisanlib/alarms.py" line="1025" />
         <location filename="../artisanlib/pid_dialogs.py" line="902" />
         <source>PID ON</source>
         <translation>PID AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="996" />
+        <location filename="../artisanlib/alarms.py" line="1026" />
         <location filename="../artisanlib/pid_dialogs.py" line="903" />
         <source>PID OFF</source>
         <translation>PID dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="997" />
+        <location filename="../artisanlib/alarms.py" line="1027" />
         <location filename="../artisanlib/pid_dialogs.py" line="904" />
         <source>SV</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12482" />
-        <location filename="../artisanlib/alarms.py" line="998" />
+        <location filename="../artisanlib/main.py" line="12483" />
+        <location filename="../artisanlib/alarms.py" line="1028" />
         <location filename="../artisanlib/pid_dialogs.py" line="905" />
         <source>Playback ON</source>
         <translation>Ath-chluich AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12484" />
-        <location filename="../artisanlib/alarms.py" line="999" />
+        <location filename="../artisanlib/main.py" line="12485" />
+        <location filename="../artisanlib/alarms.py" line="1029" />
         <location filename="../artisanlib/pid_dialogs.py" line="906" />
         <source>Playback OFF</source>
         <translation>Ath-chluich OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1000" />
+        <location filename="../artisanlib/alarms.py" line="1030" />
         <location filename="../artisanlib/pid_dialogs.py" line="907" />
         <source>Set Canvas Color</source>
         <translation>Suidhich dath canabhas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1001" />
+        <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="908" />
         <source>Reset Canvas Color</source>
         <translation>Ath-shuidhich dath canabhas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1406" />
-        <location filename="../artisanlib/events.py" line="846" />
-        <location filename="../artisanlib/events.py" line="135" />
+        <location filename="../artisanlib/events.py" line="1411" />
+        <location filename="../artisanlib/events.py" line="851" />
+        <location filename="../artisanlib/events.py" line="140" />
         <source>Serial Command</source>
         <translation>Òrdugh sreathach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="137" />
+        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="142" />
         <source>Multiple Event</source>
         <translation>Tachartas ioma-fhillte</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1408" />
-        <location filename="../artisanlib/events.py" line="847" />
-        <location filename="../artisanlib/events.py" line="138" />
-        <source>Modbus Command</source>
-        <translation>Òrdugh Modbus</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1409" />
-        <location filename="../artisanlib/events.py" line="848" />
-        <location filename="../artisanlib/events.py" line="139" />
-        <source>DTA Command</source>
-        <translation>Òrdugh DTA</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1410" />
-        <location filename="../artisanlib/events.py" line="856" />
-        <location filename="../artisanlib/events.py" line="140" />
-        <source>IO Command</source>
-        <translation type="unfinished">IO àithne</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1411" />
-        <location filename="../artisanlib/events.py" line="850" />
-        <location filename="../artisanlib/events.py" line="141" />
-        <source>Hottop Heater</source>
-        <translation>Teasadair Hottop</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1412" />
-        <location filename="../artisanlib/events.py" line="851" />
-        <location filename="../artisanlib/events.py" line="142" />
-        <source>Hottop Fan</source>
-        <translation>Fan Hottop</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1413" />
         <location filename="../artisanlib/events.py" line="852" />
         <location filename="../artisanlib/events.py" line="143" />
-        <source>Hottop Command</source>
-        <translation>Òrdugh Hottop</translation>
+        <source>Modbus Command</source>
+        <translation>Òrdugh Modbus</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1414" />
+        <location filename="../artisanlib/events.py" line="853" />
         <location filename="../artisanlib/events.py" line="144" />
-        <source>p-i-d</source>
-        <translation type="unfinished" />
+        <source>DTA Command</source>
+        <translation>Òrdugh DTA</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1415" />
-        <location filename="../artisanlib/events.py" line="853" />
+        <location filename="../artisanlib/events.py" line="861" />
         <location filename="../artisanlib/events.py" line="145" />
-        <source>Fuji Command</source>
-        <translation>Òrdugh Fuji</translation>
+        <source>IO Command</source>
+        <translation type="unfinished">IO àithne</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1416" />
-        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="855" />
         <location filename="../artisanlib/events.py" line="146" />
-        <source>PWM Command</source>
-        <translation>Òrdugh PWM</translation>
+        <source>Hottop Heater</source>
+        <translation>Teasadair Hottop</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1417" />
-        <location filename="../artisanlib/events.py" line="855" />
+        <location filename="../artisanlib/events.py" line="856" />
         <location filename="../artisanlib/events.py" line="147" />
-        <source>VOUT Command</source>
-        <translation type="unfinished">Òrdugh VOUT</translation>
+        <source>Hottop Fan</source>
+        <translation>Fan Hottop</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1418" />
         <location filename="../artisanlib/events.py" line="857" />
         <location filename="../artisanlib/events.py" line="148" />
+        <source>Hottop Command</source>
+        <translation>Òrdugh Hottop</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1419" />
+        <location filename="../artisanlib/events.py" line="149" />
+        <source>p-i-d</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1420" />
+        <location filename="../artisanlib/events.py" line="858" />
+        <location filename="../artisanlib/events.py" line="150" />
+        <source>Fuji Command</source>
+        <translation>Òrdugh Fuji</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1421" />
+        <location filename="../artisanlib/events.py" line="859" />
+        <location filename="../artisanlib/events.py" line="151" />
+        <source>PWM Command</source>
+        <translation>Òrdugh PWM</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1422" />
+        <location filename="../artisanlib/events.py" line="860" />
+        <location filename="../artisanlib/events.py" line="152" />
+        <source>VOUT Command</source>
+        <translation type="unfinished">Òrdugh VOUT</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1423" />
+        <location filename="../artisanlib/events.py" line="862" />
+        <location filename="../artisanlib/events.py" line="153" />
         <source>S7 Command</source>
         <translation>S7 Òrdugh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1419" />
-        <location filename="../artisanlib/events.py" line="858" />
-        <location filename="../artisanlib/events.py" line="149" />
+        <location filename="../artisanlib/events.py" line="1424" />
+        <location filename="../artisanlib/events.py" line="863" />
+        <location filename="../artisanlib/events.py" line="154" />
         <source>Aillio R1 Heater</source>
         <translation>Teasadair Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1420" />
-        <location filename="../artisanlib/events.py" line="859" />
-        <location filename="../artisanlib/events.py" line="150" />
+        <location filename="../artisanlib/events.py" line="1425" />
+        <location filename="../artisanlib/events.py" line="864" />
+        <location filename="../artisanlib/events.py" line="155" />
         <source>Aillio R1 Fan</source>
         <translation>Fan Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1421" />
-        <location filename="../artisanlib/events.py" line="860" />
-        <location filename="../artisanlib/events.py" line="151" />
+        <location filename="../artisanlib/events.py" line="1426" />
+        <location filename="../artisanlib/events.py" line="865" />
+        <location filename="../artisanlib/events.py" line="156" />
         <source>Aillio R1 Drum</source>
         <translation>Druma Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1422" />
-        <location filename="../artisanlib/events.py" line="152" />
+        <location filename="../artisanlib/events.py" line="1427" />
+        <location filename="../artisanlib/events.py" line="157" />
         <source>Aillio R1 Command</source>
         <translation>Òrdugh Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1423" />
-        <location filename="../artisanlib/events.py" line="861" />
-        <location filename="../artisanlib/events.py" line="153" />
+        <location filename="../artisanlib/events.py" line="1428" />
+        <location filename="../artisanlib/events.py" line="866" />
+        <location filename="../artisanlib/events.py" line="158" />
         <source>Artisan Command</source>
         <translation>Òrdugh Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1424" />
-        <location filename="../artisanlib/events.py" line="862" />
-        <location filename="../artisanlib/events.py" line="154" />
+        <location filename="../artisanlib/events.py" line="1429" />
+        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="159" />
         <source>RC Command</source>
         <translation>Òrdugh RC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1426" />
-        <location filename="../artisanlib/events.py" line="863" />
-        <location filename="../artisanlib/events.py" line="155" />
+        <location filename="../artisanlib/events.py" line="1431" />
+        <location filename="../artisanlib/events.py" line="868" />
+        <location filename="../artisanlib/events.py" line="160" />
         <source>WebSocket Command</source>
         <translation>Òrdugh WebSocket</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="864" />
-        <location filename="../artisanlib/events.py" line="156" />
+        <location filename="../artisanlib/events.py" line="869" />
+        <location filename="../artisanlib/events.py" line="161" />
         <source>Stepper Command</source>
         <translation>Òrdugh Ceumadair</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="342" />
+        <location filename="../artisanlib/events.py" line="347" />
         <source>Flag</source>
         <translation>Bratach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="343" />
+        <location filename="../artisanlib/events.py" line="348" />
         <source>Bar</source>
         <translation>Bàr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="344" />
+        <location filename="../artisanlib/events.py" line="349" />
         <source>Step</source>
         <translation>Ceum</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="345" />
+        <location filename="../artisanlib/events.py" line="350" />
         <source>Step+</source>
         <translation>Ceum +</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="346" />
+        <location filename="../artisanlib/events.py" line="351" />
         <source>Combo</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Standard</source>
         <translation>Inbhe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Sensitive</source>
         <translation>Mothachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="686" />
+        <location filename="../artisanlib/events.py" line="691" />
         <source>tiny</source>
         <translation>beag bìodach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="687" />
+        <location filename="../artisanlib/events.py" line="692" />
         <source>small</source>
         <translation>beag</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="688" />
+        <location filename="../artisanlib/events.py" line="693" />
         <source>large</source>
         <translation>mòr</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2377" />
-        <location filename="../artisanlib/events.py" line="1235" />
+        <location filename="../artisanlib/events.py" line="1240" />
         <source>ET</source>
         <translation type="unfinished" />
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2378" />
-        <location filename="../artisanlib/events.py" line="1236" />
+        <location filename="../artisanlib/events.py" line="1241" />
         <source>BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="920" />
-        <location filename="../artisanlib/alarms.py" line="889" />
-        <location filename="../artisanlib/events.py" line="2981" />
+        <location filename="../artisanlib/alarms.py" line="950" />
+        <location filename="../artisanlib/alarms.py" line="919" />
+        <location filename="../artisanlib/events.py" line="2986" />
         <source>ON</source>
         <translation>AIR</translation>
     </message>
@@ -2438,12 +2438,12 @@ CRÌOCH</translation>
         <translation>Cuideam Uaine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="923" />
+        <location filename="../artisanlib/alarms.py" line="953" />
         <source>TP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="931" />
+        <location filename="../artisanlib/alarms.py" line="961" />
         <source>If Alarm</source>
         <translation>Ma tha Alarm</translation>
     </message>
@@ -2567,57 +2567,6 @@ CRÌOCH</translation>
 </context><context>
     <name>Contextual Menu</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18304" />
-        <source>Add point</source>
-        <translation>Cuir puing ris</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18308" />
-        <source>Remove point</source>
-        <translation>Thoir air falbh puing</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18314" />
-        <source>Load points</source>
-        <translation>Luchdaich puingean</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18318" />
-        <source>Save points</source>
-        <translation>Sàbhail puingean</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18324" />
-        <source>Reset</source>
-        <translation type="unfinished">Ath-shuidhich</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18328" />
-        <source>Config...</source>
-        <translation>Rèiteachadh...</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19142" />
-        <location filename="../artisanlib/canvas.py" line="18334" />
-        <source>Exit</source>
-        <translation>A-mach</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19126" />
-        <source>Add to cupping notes</source>
-        <translation>Cuir ris na notaichean cupachaidh</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19130" />
-        <source>Add to roasting notes</source>
-        <translation>Cuir ris na notaichean ròstadh</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19136" />
-        <source>Edit</source>
-        <translation>Deasaich</translation>
-    </message>
-    <message>
         <location filename="../plus/schedule.py" line="1579" />
         <source>All batches prepared</source>
         <translation>A h-uile pasgan ullaichte</translation>
@@ -2646,6 +2595,57 @@ CRÌOCH</translation>
         <location filename="../plus/schedule.py" line="1609" />
         <source>Hide</source>
         <translation>Falaich</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18321" />
+        <source>Add point</source>
+        <translation>Cuir puing ris</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18325" />
+        <source>Remove point</source>
+        <translation>Thoir air falbh puing</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18331" />
+        <source>Load points</source>
+        <translation>Luchdaich puingean</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18335" />
+        <source>Save points</source>
+        <translation>Sàbhail puingean</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18341" />
+        <source>Reset</source>
+        <translation type="unfinished">Ath-shuidhich</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18345" />
+        <source>Config...</source>
+        <translation>Rèiteachadh...</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19159" />
+        <location filename="../artisanlib/canvas.py" line="18351" />
+        <source>Exit</source>
+        <translation>A-mach</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19143" />
+        <source>Add to cupping notes</source>
+        <translation>Cuir ris na notaichean cupachaidh</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19147" />
+        <source>Add to roasting notes</source>
+        <translation>Cuir ris na notaichean ròstadh</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19153" />
+        <source>Edit</source>
+        <translation>Deasaich</translation>
     </message>
     <message>
         <source>Reset Designer</source>
@@ -3991,98 +3991,98 @@ CRÌOCH</translation>
 </context><context>
     <name>Error Message</name>
     <message>
-        <location filename="../artisanlib/main.py" line="27285" />
-        <location filename="../artisanlib/main.py" line="27248" />
-        <location filename="../artisanlib/main.py" line="27105" />
-        <location filename="../artisanlib/main.py" line="26753" />
-        <location filename="../artisanlib/main.py" line="26683" />
-        <location filename="../artisanlib/main.py" line="26632" />
-        <location filename="../artisanlib/main.py" line="26491" />
-        <location filename="../artisanlib/main.py" line="26335" />
-        <location filename="../artisanlib/main.py" line="26207" />
-        <location filename="../artisanlib/main.py" line="26127" />
-        <location filename="../artisanlib/main.py" line="24113" />
-        <location filename="../artisanlib/main.py" line="23538" />
-        <location filename="../artisanlib/main.py" line="22157" />
-        <location filename="../artisanlib/main.py" line="17394" />
-        <location filename="../artisanlib/main.py" line="14709" />
-        <location filename="../artisanlib/main.py" line="13973" />
+        <location filename="../artisanlib/main.py" line="27300" />
+        <location filename="../artisanlib/main.py" line="27263" />
+        <location filename="../artisanlib/main.py" line="27120" />
+        <location filename="../artisanlib/main.py" line="26768" />
+        <location filename="../artisanlib/main.py" line="26698" />
+        <location filename="../artisanlib/main.py" line="26647" />
+        <location filename="../artisanlib/main.py" line="26506" />
+        <location filename="../artisanlib/main.py" line="26350" />
+        <location filename="../artisanlib/main.py" line="26222" />
+        <location filename="../artisanlib/main.py" line="26142" />
+        <location filename="../artisanlib/main.py" line="24128" />
+        <location filename="../artisanlib/main.py" line="23553" />
+        <location filename="../artisanlib/main.py" line="22172" />
+        <location filename="../artisanlib/main.py" line="17401" />
+        <location filename="../artisanlib/main.py" line="14714" />
+        <location filename="../artisanlib/main.py" line="13978" />
         <location filename="../artisanlib/wheels.py" line="826" />
         <source>IO Error:</source>
         <translation>Mearachd IO:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19316" />
-        <location filename="../artisanlib/canvas.py" line="18866" />
-        <location filename="../artisanlib/canvas.py" line="18752" />
-        <location filename="../artisanlib/canvas.py" line="18710" />
-        <location filename="../artisanlib/canvas.py" line="18605" />
-        <location filename="../artisanlib/canvas.py" line="18587" />
-        <location filename="../artisanlib/canvas.py" line="17799" />
-        <location filename="../artisanlib/canvas.py" line="17776" />
-        <location filename="../artisanlib/canvas.py" line="17488" />
-        <location filename="../artisanlib/canvas.py" line="17462" />
-        <location filename="../artisanlib/canvas.py" line="17277" />
-        <location filename="../artisanlib/canvas.py" line="17114" />
-        <location filename="../artisanlib/canvas.py" line="17057" />
-        <location filename="../artisanlib/canvas.py" line="17027" />
-        <location filename="../artisanlib/canvas.py" line="16394" />
-        <location filename="../artisanlib/canvas.py" line="16354" />
-        <location filename="../artisanlib/canvas.py" line="16089" />
-        <location filename="../artisanlib/canvas.py" line="15800" />
-        <location filename="../artisanlib/canvas.py" line="15706" />
-        <location filename="../artisanlib/canvas.py" line="15477" />
-        <location filename="../artisanlib/canvas.py" line="15288" />
-        <location filename="../artisanlib/canvas.py" line="15153" />
-        <location filename="../artisanlib/canvas.py" line="14926" />
-        <location filename="../artisanlib/canvas.py" line="14808" />
-        <location filename="../artisanlib/canvas.py" line="14696" />
-        <location filename="../artisanlib/canvas.py" line="14588" />
-        <location filename="../artisanlib/canvas.py" line="14473" />
-        <location filename="../artisanlib/canvas.py" line="14388" />
-        <location filename="../artisanlib/canvas.py" line="14328" />
-        <location filename="../artisanlib/canvas.py" line="14133" />
-        <location filename="../artisanlib/canvas.py" line="14065" />
-        <location filename="../artisanlib/canvas.py" line="13495" />
-        <location filename="../artisanlib/canvas.py" line="13438" />
-        <location filename="../artisanlib/canvas.py" line="13208" />
-        <location filename="../artisanlib/canvas.py" line="13109" />
-        <location filename="../artisanlib/canvas.py" line="13096" />
-        <location filename="../artisanlib/canvas.py" line="11999" />
-        <location filename="../artisanlib/canvas.py" line="11763" />
-        <location filename="../artisanlib/canvas.py" line="11517" />
-        <location filename="../artisanlib/canvas.py" line="11476" />
-        <location filename="../artisanlib/canvas.py" line="11431" />
-        <location filename="../artisanlib/canvas.py" line="11176" />
-        <location filename="../artisanlib/canvas.py" line="11114" />
-        <location filename="../artisanlib/canvas.py" line="10870" />
-        <location filename="../artisanlib/canvas.py" line="10812" />
-        <location filename="../artisanlib/canvas.py" line="10431" />
-        <location filename="../artisanlib/canvas.py" line="10391" />
-        <location filename="../artisanlib/canvas.py" line="10351" />
-        <location filename="../artisanlib/canvas.py" line="10310" />
-        <location filename="../artisanlib/canvas.py" line="9859" />
-        <location filename="../artisanlib/canvas.py" line="9823" />
-        <location filename="../artisanlib/canvas.py" line="9787" />
-        <location filename="../artisanlib/canvas.py" line="9751" />
-        <location filename="../artisanlib/canvas.py" line="8971" />
-        <location filename="../artisanlib/canvas.py" line="8917" />
-        <location filename="../artisanlib/canvas.py" line="8573" />
-        <location filename="../artisanlib/canvas.py" line="8500" />
-        <location filename="../artisanlib/canvas.py" line="8085" />
-        <location filename="../artisanlib/canvas.py" line="7740" />
-        <location filename="../artisanlib/canvas.py" line="7488" />
-        <location filename="../artisanlib/canvas.py" line="6669" />
-        <location filename="../artisanlib/canvas.py" line="6483" />
-        <location filename="../artisanlib/canvas.py" line="6155" />
-        <location filename="../artisanlib/canvas.py" line="6137" />
-        <location filename="../artisanlib/canvas.py" line="6112" />
-        <location filename="../artisanlib/canvas.py" line="5755" />
-        <location filename="../artisanlib/canvas.py" line="5628" />
-        <location filename="../artisanlib/canvas.py" line="5614" />
-        <location filename="../artisanlib/canvas.py" line="5171" />
-        <location filename="../artisanlib/canvas.py" line="5158" />
-        <location filename="../artisanlib/canvas.py" line="4386" />
+        <location filename="../artisanlib/canvas.py" line="19333" />
+        <location filename="../artisanlib/canvas.py" line="18883" />
+        <location filename="../artisanlib/canvas.py" line="18769" />
+        <location filename="../artisanlib/canvas.py" line="18727" />
+        <location filename="../artisanlib/canvas.py" line="18622" />
+        <location filename="../artisanlib/canvas.py" line="18604" />
+        <location filename="../artisanlib/canvas.py" line="17816" />
+        <location filename="../artisanlib/canvas.py" line="17793" />
+        <location filename="../artisanlib/canvas.py" line="17505" />
+        <location filename="../artisanlib/canvas.py" line="17479" />
+        <location filename="../artisanlib/canvas.py" line="17294" />
+        <location filename="../artisanlib/canvas.py" line="17131" />
+        <location filename="../artisanlib/canvas.py" line="17074" />
+        <location filename="../artisanlib/canvas.py" line="17044" />
+        <location filename="../artisanlib/canvas.py" line="16411" />
+        <location filename="../artisanlib/canvas.py" line="16371" />
+        <location filename="../artisanlib/canvas.py" line="16112" />
+        <location filename="../artisanlib/canvas.py" line="15814" />
+        <location filename="../artisanlib/canvas.py" line="15720" />
+        <location filename="../artisanlib/canvas.py" line="15491" />
+        <location filename="../artisanlib/canvas.py" line="15302" />
+        <location filename="../artisanlib/canvas.py" line="15167" />
+        <location filename="../artisanlib/canvas.py" line="14940" />
+        <location filename="../artisanlib/canvas.py" line="14822" />
+        <location filename="../artisanlib/canvas.py" line="14710" />
+        <location filename="../artisanlib/canvas.py" line="14602" />
+        <location filename="../artisanlib/canvas.py" line="14487" />
+        <location filename="../artisanlib/canvas.py" line="14402" />
+        <location filename="../artisanlib/canvas.py" line="14342" />
+        <location filename="../artisanlib/canvas.py" line="14145" />
+        <location filename="../artisanlib/canvas.py" line="14077" />
+        <location filename="../artisanlib/canvas.py" line="13507" />
+        <location filename="../artisanlib/canvas.py" line="13450" />
+        <location filename="../artisanlib/canvas.py" line="13220" />
+        <location filename="../artisanlib/canvas.py" line="13121" />
+        <location filename="../artisanlib/canvas.py" line="13108" />
+        <location filename="../artisanlib/canvas.py" line="12005" />
+        <location filename="../artisanlib/canvas.py" line="11769" />
+        <location filename="../artisanlib/canvas.py" line="11523" />
+        <location filename="../artisanlib/canvas.py" line="11482" />
+        <location filename="../artisanlib/canvas.py" line="11437" />
+        <location filename="../artisanlib/canvas.py" line="11182" />
+        <location filename="../artisanlib/canvas.py" line="11120" />
+        <location filename="../artisanlib/canvas.py" line="10876" />
+        <location filename="../artisanlib/canvas.py" line="10818" />
+        <location filename="../artisanlib/canvas.py" line="10437" />
+        <location filename="../artisanlib/canvas.py" line="10397" />
+        <location filename="../artisanlib/canvas.py" line="10357" />
+        <location filename="../artisanlib/canvas.py" line="10316" />
+        <location filename="../artisanlib/canvas.py" line="9865" />
+        <location filename="../artisanlib/canvas.py" line="9829" />
+        <location filename="../artisanlib/canvas.py" line="9793" />
+        <location filename="../artisanlib/canvas.py" line="9757" />
+        <location filename="../artisanlib/canvas.py" line="8977" />
+        <location filename="../artisanlib/canvas.py" line="8923" />
+        <location filename="../artisanlib/canvas.py" line="8579" />
+        <location filename="../artisanlib/canvas.py" line="8506" />
+        <location filename="../artisanlib/canvas.py" line="8091" />
+        <location filename="../artisanlib/canvas.py" line="7743" />
+        <location filename="../artisanlib/canvas.py" line="7491" />
+        <location filename="../artisanlib/canvas.py" line="6672" />
+        <location filename="../artisanlib/canvas.py" line="6486" />
+        <location filename="../artisanlib/canvas.py" line="6158" />
+        <location filename="../artisanlib/canvas.py" line="6140" />
+        <location filename="../artisanlib/canvas.py" line="6115" />
+        <location filename="../artisanlib/canvas.py" line="5757" />
+        <location filename="../artisanlib/canvas.py" line="5630" />
+        <location filename="../artisanlib/canvas.py" line="5616" />
+        <location filename="../artisanlib/canvas.py" line="5173" />
+        <location filename="../artisanlib/canvas.py" line="5160" />
+        <location filename="../artisanlib/canvas.py" line="4388" />
         <location filename="../artisanlib/canvas.py" line="4014" />
         <location filename="../artisanlib/canvas.py" line="3583" />
         <location filename="../artisanlib/canvas.py" line="3136" />
@@ -4096,82 +4096,82 @@ CRÌOCH</translation>
         <location filename="../artisanlib/devices.py" line="3370" />
         <location filename="../artisanlib/devices.py" line="3355" />
         <location filename="../artisanlib/devices.py" line="3157" />
-        <location filename="../artisanlib/main.py" line="27829" />
-        <location filename="../artisanlib/main.py" line="27720" />
-        <location filename="../artisanlib/main.py" line="27544" />
-        <location filename="../artisanlib/main.py" line="27530" />
-        <location filename="../artisanlib/main.py" line="27290" />
-        <location filename="../artisanlib/main.py" line="27253" />
-        <location filename="../artisanlib/main.py" line="26763" />
-        <location filename="../artisanlib/main.py" line="26497" />
-        <location filename="../artisanlib/main.py" line="26341" />
-        <location filename="../artisanlib/main.py" line="26294" />
-        <location filename="../artisanlib/main.py" line="26213" />
-        <location filename="../artisanlib/main.py" line="26133" />
-        <location filename="../artisanlib/main.py" line="25502" />
-        <location filename="../artisanlib/main.py" line="25283" />
-        <location filename="../artisanlib/main.py" line="24756" />
-        <location filename="../artisanlib/main.py" line="24602" />
-        <location filename="../artisanlib/main.py" line="24124" />
-        <location filename="../artisanlib/main.py" line="23802" />
-        <location filename="../artisanlib/main.py" line="23797" />
-        <location filename="../artisanlib/main.py" line="23728" />
-        <location filename="../artisanlib/main.py" line="23712" />
-        <location filename="../artisanlib/main.py" line="23467" />
-        <location filename="../artisanlib/main.py" line="23311" />
-        <location filename="../artisanlib/main.py" line="23176" />
-        <location filename="../artisanlib/main.py" line="22800" />
-        <location filename="../artisanlib/main.py" line="22400" />
-        <location filename="../artisanlib/main.py" line="22222" />
-        <location filename="../artisanlib/main.py" line="22183" />
-        <location filename="../artisanlib/main.py" line="22164" />
-        <location filename="../artisanlib/main.py" line="20230" />
-        <location filename="../artisanlib/main.py" line="17872" />
-        <location filename="../artisanlib/main.py" line="17380" />
-        <location filename="../artisanlib/main.py" line="17300" />
-        <location filename="../artisanlib/main.py" line="17281" />
-        <location filename="../artisanlib/main.py" line="17266" />
-        <location filename="../artisanlib/main.py" line="16990" />
-        <location filename="../artisanlib/main.py" line="16977" />
-        <location filename="../artisanlib/main.py" line="16923" />
-        <location filename="../artisanlib/main.py" line="16907" />
-        <location filename="../artisanlib/main.py" line="16796" />
-        <location filename="../artisanlib/main.py" line="16772" />
-        <location filename="../artisanlib/main.py" line="16754" />
-        <location filename="../artisanlib/main.py" line="15174" />
-        <location filename="../artisanlib/main.py" line="14986" />
-        <location filename="../artisanlib/main.py" line="14973" />
-        <location filename="../artisanlib/main.py" line="14934" />
-        <location filename="../artisanlib/main.py" line="14912" />
-        <location filename="../artisanlib/main.py" line="14875" />
-        <location filename="../artisanlib/main.py" line="14862" />
-        <location filename="../artisanlib/main.py" line="14735" />
-        <location filename="../artisanlib/main.py" line="14307" />
-        <location filename="../artisanlib/main.py" line="14256" />
-        <location filename="../artisanlib/main.py" line="14215" />
-        <location filename="../artisanlib/main.py" line="13991" />
-        <location filename="../artisanlib/main.py" line="13824" />
-        <location filename="../artisanlib/main.py" line="13563" />
-        <location filename="../artisanlib/main.py" line="9631" />
-        <location filename="../artisanlib/main.py" line="8895" />
-        <location filename="../artisanlib/main.py" line="8596" />
-        <location filename="../artisanlib/main.py" line="8218" />
-        <location filename="../artisanlib/main.py" line="8157" />
-        <location filename="../artisanlib/main.py" line="7858" />
-        <location filename="../artisanlib/main.py" line="7504" />
-        <location filename="../artisanlib/main.py" line="7373" />
-        <location filename="../artisanlib/main.py" line="6611" />
-        <location filename="../artisanlib/main.py" line="6222" />
-        <location filename="../artisanlib/main.py" line="6202" />
-        <location filename="../artisanlib/main.py" line="6168" />
-        <location filename="../artisanlib/main.py" line="6132" />
-        <location filename="../artisanlib/main.py" line="5415" />
-        <location filename="../artisanlib/main.py" line="5136" />
-        <location filename="../artisanlib/main.py" line="1279" />
-        <location filename="../artisanlib/alarms.py" line="1137" />
-        <location filename="../artisanlib/alarms.py" line="868" />
+        <location filename="../artisanlib/main.py" line="27844" />
+        <location filename="../artisanlib/main.py" line="27735" />
+        <location filename="../artisanlib/main.py" line="27559" />
+        <location filename="../artisanlib/main.py" line="27545" />
+        <location filename="../artisanlib/main.py" line="27305" />
+        <location filename="../artisanlib/main.py" line="27268" />
+        <location filename="../artisanlib/main.py" line="26778" />
+        <location filename="../artisanlib/main.py" line="26512" />
+        <location filename="../artisanlib/main.py" line="26356" />
+        <location filename="../artisanlib/main.py" line="26309" />
+        <location filename="../artisanlib/main.py" line="26228" />
+        <location filename="../artisanlib/main.py" line="26148" />
+        <location filename="../artisanlib/main.py" line="25517" />
+        <location filename="../artisanlib/main.py" line="25298" />
+        <location filename="../artisanlib/main.py" line="24771" />
+        <location filename="../artisanlib/main.py" line="24617" />
+        <location filename="../artisanlib/main.py" line="24139" />
+        <location filename="../artisanlib/main.py" line="23817" />
+        <location filename="../artisanlib/main.py" line="23812" />
+        <location filename="../artisanlib/main.py" line="23743" />
+        <location filename="../artisanlib/main.py" line="23727" />
+        <location filename="../artisanlib/main.py" line="23482" />
+        <location filename="../artisanlib/main.py" line="23326" />
+        <location filename="../artisanlib/main.py" line="23191" />
+        <location filename="../artisanlib/main.py" line="22815" />
+        <location filename="../artisanlib/main.py" line="22415" />
+        <location filename="../artisanlib/main.py" line="22237" />
+        <location filename="../artisanlib/main.py" line="22198" />
+        <location filename="../artisanlib/main.py" line="22179" />
+        <location filename="../artisanlib/main.py" line="20245" />
+        <location filename="../artisanlib/main.py" line="17879" />
+        <location filename="../artisanlib/main.py" line="17387" />
+        <location filename="../artisanlib/main.py" line="17307" />
+        <location filename="../artisanlib/main.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="17273" />
+        <location filename="../artisanlib/main.py" line="16997" />
+        <location filename="../artisanlib/main.py" line="16984" />
+        <location filename="../artisanlib/main.py" line="16930" />
+        <location filename="../artisanlib/main.py" line="16914" />
+        <location filename="../artisanlib/main.py" line="16801" />
+        <location filename="../artisanlib/main.py" line="16777" />
+        <location filename="../artisanlib/main.py" line="16759" />
+        <location filename="../artisanlib/main.py" line="15179" />
+        <location filename="../artisanlib/main.py" line="14991" />
+        <location filename="../artisanlib/main.py" line="14978" />
+        <location filename="../artisanlib/main.py" line="14939" />
+        <location filename="../artisanlib/main.py" line="14917" />
+        <location filename="../artisanlib/main.py" line="14880" />
+        <location filename="../artisanlib/main.py" line="14867" />
+        <location filename="../artisanlib/main.py" line="14740" />
+        <location filename="../artisanlib/main.py" line="14312" />
+        <location filename="../artisanlib/main.py" line="14261" />
+        <location filename="../artisanlib/main.py" line="14220" />
+        <location filename="../artisanlib/main.py" line="13996" />
+        <location filename="../artisanlib/main.py" line="13829" />
+        <location filename="../artisanlib/main.py" line="13568" />
+        <location filename="../artisanlib/main.py" line="9632" />
+        <location filename="../artisanlib/main.py" line="8896" />
+        <location filename="../artisanlib/main.py" line="8595" />
+        <location filename="../artisanlib/main.py" line="8217" />
+        <location filename="../artisanlib/main.py" line="8156" />
+        <location filename="../artisanlib/main.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="7509" />
+        <location filename="../artisanlib/main.py" line="7378" />
+        <location filename="../artisanlib/main.py" line="6615" />
+        <location filename="../artisanlib/main.py" line="6226" />
+        <location filename="../artisanlib/main.py" line="6206" />
+        <location filename="../artisanlib/main.py" line="6172" />
+        <location filename="../artisanlib/main.py" line="6136" />
+        <location filename="../artisanlib/main.py" line="5417" />
+        <location filename="../artisanlib/main.py" line="5138" />
+        <location filename="../artisanlib/main.py" line="1280" />
+        <location filename="../artisanlib/alarms.py" line="1167" />
+        <location filename="../artisanlib/alarms.py" line="898" />
+        <location filename="../artisanlib/alarms.py" line="798" />
         <location filename="../artisanlib/alarms.py" line="768" />
-        <location filename="../artisanlib/alarms.py" line="738" />
         <location filename="../artisanlib/statistics.py" line="808" />
         <location filename="../artisanlib/curves.py" line="2633" />
         <location filename="../artisanlib/curves.py" line="2573" />
@@ -4195,63 +4195,63 @@ CRÌOCH</translation>
         <location filename="../artisanlib/roast_properties.py" line="2726" />
         <location filename="../artisanlib/ports.py" line="2051" />
         <location filename="../artisanlib/ports.py" line="2005" />
-        <location filename="../artisanlib/events.py" line="3971" />
-        <location filename="../artisanlib/comm.py" line="7588" />
-        <location filename="../artisanlib/comm.py" line="7559" />
-        <location filename="../artisanlib/comm.py" line="7448" />
-        <location filename="../artisanlib/comm.py" line="7263" />
-        <location filename="../artisanlib/comm.py" line="7049" />
-        <location filename="../artisanlib/comm.py" line="6574" />
-        <location filename="../artisanlib/comm.py" line="4762" />
-        <location filename="../artisanlib/comm.py" line="4545" />
-        <location filename="../artisanlib/comm.py" line="4475" />
-        <location filename="../artisanlib/comm.py" line="4225" />
-        <location filename="../artisanlib/comm.py" line="4103" />
-        <location filename="../artisanlib/comm.py" line="3873" />
-        <location filename="../artisanlib/comm.py" line="3789" />
-        <location filename="../artisanlib/comm.py" line="3726" />
-        <location filename="../artisanlib/comm.py" line="3677" />
-        <location filename="../artisanlib/comm.py" line="3632" />
-        <location filename="../artisanlib/comm.py" line="3572" />
-        <location filename="../artisanlib/comm.py" line="3519" />
-        <location filename="../artisanlib/comm.py" line="3458" />
-        <location filename="../artisanlib/comm.py" line="3413" />
-        <location filename="../artisanlib/comm.py" line="3205" />
-        <location filename="../artisanlib/comm.py" line="3168" />
-        <location filename="../artisanlib/comm.py" line="3141" />
-        <location filename="../artisanlib/comm.py" line="3100" />
-        <location filename="../artisanlib/comm.py" line="3077" />
-        <location filename="../artisanlib/comm.py" line="3023" />
-        <location filename="../artisanlib/comm.py" line="2975" />
-        <location filename="../artisanlib/comm.py" line="2543" />
-        <location filename="../artisanlib/comm.py" line="1031" />
+        <location filename="../artisanlib/events.py" line="3982" />
+        <location filename="../artisanlib/comm.py" line="7592" />
+        <location filename="../artisanlib/comm.py" line="7563" />
+        <location filename="../artisanlib/comm.py" line="7452" />
+        <location filename="../artisanlib/comm.py" line="7267" />
+        <location filename="../artisanlib/comm.py" line="7053" />
+        <location filename="../artisanlib/comm.py" line="6578" />
+        <location filename="../artisanlib/comm.py" line="4766" />
+        <location filename="../artisanlib/comm.py" line="4549" />
+        <location filename="../artisanlib/comm.py" line="4479" />
+        <location filename="../artisanlib/comm.py" line="4229" />
+        <location filename="../artisanlib/comm.py" line="4107" />
+        <location filename="../artisanlib/comm.py" line="3877" />
+        <location filename="../artisanlib/comm.py" line="3793" />
+        <location filename="../artisanlib/comm.py" line="3730" />
+        <location filename="../artisanlib/comm.py" line="3681" />
+        <location filename="../artisanlib/comm.py" line="3636" />
+        <location filename="../artisanlib/comm.py" line="3576" />
+        <location filename="../artisanlib/comm.py" line="3523" />
+        <location filename="../artisanlib/comm.py" line="3462" />
+        <location filename="../artisanlib/comm.py" line="3417" />
+        <location filename="../artisanlib/comm.py" line="3209" />
+        <location filename="../artisanlib/comm.py" line="3172" />
+        <location filename="../artisanlib/comm.py" line="3145" />
+        <location filename="../artisanlib/comm.py" line="3104" />
+        <location filename="../artisanlib/comm.py" line="3081" />
+        <location filename="../artisanlib/comm.py" line="3027" />
+        <location filename="../artisanlib/comm.py" line="2979" />
+        <location filename="../artisanlib/comm.py" line="2547" />
+        <location filename="../artisanlib/comm.py" line="1035" />
         <location filename="../artisanlib/comm.py" line="655" />
         <location filename="../artisanlib/comm.py" line="651" />
         <location filename="../artisanlib/comm.py" line="647" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4645" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3607" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3540" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2654" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2420" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2415" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2392" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2390" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1979" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1912" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1855" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1569" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4646" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3608" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3541" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2655" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2448" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2421" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2416" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2393" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2391" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1980" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1856" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1570" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1538" />
         <location filename="../artisanlib/comparator.py" line="1630" />
-        <location filename="../artisanlib/wsport.py" line="413" />
+        <location filename="../artisanlib/wsport.py" line="425" />
         <source>Exception:</source>
         <translation>Eisimpleir:</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1059" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4865" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2832" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4866" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2833" />
         <source>Segment values could not be written into PID</source>
         <translation>Cha b' urrainn dhuinn luachan earrann a sgrìobhadh ann am PID</translation>
     </message>
@@ -4273,140 +4273,140 @@ CRÌOCH</translation>
         <translation>Cha d’ fhuaireadh dàta RX</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7666" />
-        <location filename="../artisanlib/comm.py" line="7658" />
-        <location filename="../artisanlib/comm.py" line="7641" />
-        <location filename="../artisanlib/comm.py" line="2842" />
-        <location filename="../artisanlib/comm.py" line="970" />
+        <location filename="../artisanlib/comm.py" line="7670" />
+        <location filename="../artisanlib/comm.py" line="7662" />
+        <location filename="../artisanlib/comm.py" line="7645" />
+        <location filename="../artisanlib/comm.py" line="2846" />
+        <location filename="../artisanlib/comm.py" line="974" />
         <location filename="../artisanlib/comm.py" line="670" />
         <source>Serial Exception:</source>
         <translation>Eisimpleir sreathach:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="964" />
+        <location filename="../artisanlib/comm.py" line="968" />
         <source>DTAcommand(): {0} bytes received but 15 needed</source>
         <translation>DTAcommand(): Fhuaireadh {0} bytes ach bha feum air 15</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="1033" />
+        <location filename="../artisanlib/comm.py" line="1037" />
         <source>callprogram() received:</source>
         <translation>Prògram gairm () air fhaighinn:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2520" />
+        <location filename="../artisanlib/comm.py" line="2524" />
         <source>Extech755pressure(): conversion error, {0} bytes received</source>
         <translation>Extech755pressure(): mearachd tionndaidh, fhuaireadh {0} bytes</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2531" />
+        <location filename="../artisanlib/comm.py" line="2535" />
         <source>Extech755pressure(): {0} bytes received but 10 needed</source>
         <translation>Extech755pressure(): {0} bytes air fhaighinn ach bha feum air 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2842" />
+        <location filename="../artisanlib/comm.py" line="2846" />
         <source>Unable to open serial port</source>
         <translation>Cha ghabh am port sreathach fhosgladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2969" />
+        <location filename="../artisanlib/comm.py" line="2973" />
         <source>MS6514temperature(): {0} bytes received but 18 needed</source>
         <translation>Teòthachd MS6514(): {0} bytes air fhaighinn ach bha feum air 18</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3017" />
+        <location filename="../artisanlib/comm.py" line="3021" />
         <source>DT301temperature(): {0} bytes received but 11 needed</source>
         <translation>Teòthachd DT301(): {0} bytes air fhaighinn ach bha feum air 11</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3135" />
+        <location filename="../artisanlib/comm.py" line="3139" />
         <source>HH806AUtemperature(): {0} bytes received</source>
         <translation>Teòthachd HH806AU(): {0} bytes air fhaighinn</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3181" />
+        <location filename="../artisanlib/comm.py" line="3185" />
         <source>HH806Wtemperature(): Unable to initiate device</source>
         <translation>Teòthachd HH806W(): Cha ghabh an inneal a thòiseachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3408" />
+        <location filename="../artisanlib/comm.py" line="3412" />
         <source>HH506RAGetID: {0} bytes received but 5 needed</source>
         <translation>HH506RAGetID: {0} bytes air fhaighinn ach bha feum air 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3427" />
+        <location filename="../artisanlib/comm.py" line="3431" />
         <source>HH506RAtemperature(): Unable to get id from HH506RA device </source>
         <translation>Teòthachd HH506RA(): Cha ghabh id fhaighinn bho inneal HH506RA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3452" />
+        <location filename="../artisanlib/comm.py" line="3456" />
         <source>HH506RAtemperature(): {0} bytes received but 14 needed</source>
         <translation>Teòthachd HH506RA(): Fhuaireadh {0} bytes ach bha feum air 14</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3511" />
+        <location filename="../artisanlib/comm.py" line="3515" />
         <source>TA612C(): {0} bytes received but 13 needed</source>
         <translation>TA612C(): Fhuaireadh {0} bytes ach bha feum air 13</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3564" />
+        <location filename="../artisanlib/comm.py" line="3568" />
         <source>CENTER302temperature(): {0} bytes received but 7 needed</source>
         <translation>CENTRE302teòthachd(): {0} bytes air fhaighinn ach bha feum air 7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3624" />
+        <location filename="../artisanlib/comm.py" line="3628" />
         <source>CENTER303temperature(): {0} bytes received but 8 needed</source>
         <translation>CENTRE303teòthachd(): {0} bytes air fhaighinn ach bha feum air 8</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3668" />
+        <location filename="../artisanlib/comm.py" line="3672" />
         <source>VOLTCRAFTPL125T2temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T2temperature(): {0} bytes air fhaighinn ach bha feum air 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3717" />
+        <location filename="../artisanlib/comm.py" line="3721" />
         <source>VOLTCRAFTPL125T4temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T4temperature(): {0} bytes air fhaighinn ach bha feum air 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3780" />
+        <location filename="../artisanlib/comm.py" line="3784" />
         <source>CENTER306temperature(): {0} bytes received but 10 needed</source>
         <translation>CENTRE306teòthachd(): {0} bytes air fhaighinn ach bha feum air 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3867" />
+        <location filename="../artisanlib/comm.py" line="3871" />
         <source>CENTER309temperature(): {0} bytes received but 45 needed</source>
         <translation>CENTRE309teòthachd(): {0} bytes air fhaighinn ach bha feum air 45</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7108" />
+        <location filename="../artisanlib/comm.py" line="7112" />
         <source>Arduino could not set channels</source>
         <translation>Cha b’ urrainn do Arduino seanalan a shuidheachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7124" />
+        <location filename="../artisanlib/comm.py" line="7128" />
         <source>Arduino could not set temperature unit</source>
         <translation>Cha b' urrainn do Arduino aonad teòthachd a shuidheachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7134" />
+        <location filename="../artisanlib/comm.py" line="7138" />
         <source>Arduino could not set filters</source>
         <translation>Cha b' urrainn do Arduino na criathragan a shuidheachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19310" />
-        <location filename="../artisanlib/canvas.py" line="18861" />
-        <location filename="../artisanlib/canvas.py" line="17483" />
-        <location filename="../artisanlib/canvas.py" line="17457" />
-        <location filename="../artisanlib/canvas.py" line="17271" />
-        <location filename="../artisanlib/main.py" line="26758" />
-        <location filename="../artisanlib/main.py" line="26493" />
-        <location filename="../artisanlib/main.py" line="26337" />
-        <location filename="../artisanlib/main.py" line="26209" />
-        <location filename="../artisanlib/main.py" line="26129" />
-        <location filename="../artisanlib/main.py" line="14729" />
-        <location filename="../artisanlib/main.py" line="13987" />
-        <location filename="../artisanlib/comm.py" line="7542" />
-        <location filename="../artisanlib/comm.py" line="7439" />
+        <location filename="../artisanlib/canvas.py" line="19327" />
+        <location filename="../artisanlib/canvas.py" line="18878" />
+        <location filename="../artisanlib/canvas.py" line="17500" />
+        <location filename="../artisanlib/canvas.py" line="17474" />
+        <location filename="../artisanlib/canvas.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="26773" />
+        <location filename="../artisanlib/main.py" line="26508" />
+        <location filename="../artisanlib/main.py" line="26352" />
+        <location filename="../artisanlib/main.py" line="26224" />
+        <location filename="../artisanlib/main.py" line="26144" />
+        <location filename="../artisanlib/main.py" line="14734" />
+        <location filename="../artisanlib/main.py" line="13992" />
+        <location filename="../artisanlib/comm.py" line="7546" />
+        <location filename="../artisanlib/comm.py" line="7443" />
         <source>Value Error:</source>
         <translation>Mearachd luach:</translation>
     </message>
@@ -4451,25 +4451,25 @@ CRÌOCH</translation>
         <translation>Mearachd Modbus: dh'fhàillig ceangal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="767" />
-        <location filename="../artisanlib/modbusport.py" line="741" />
-        <location filename="../artisanlib/modbusport.py" line="716" />
-        <location filename="../artisanlib/modbusport.py" line="689" />
-        <location filename="../artisanlib/modbusport.py" line="653" />
-        <location filename="../artisanlib/modbusport.py" line="622" />
-        <location filename="../artisanlib/modbusport.py" line="580" />
-        <location filename="../artisanlib/modbusport.py" line="556" />
+        <location filename="../artisanlib/modbusport.py" line="768" />
+        <location filename="../artisanlib/modbusport.py" line="742" />
+        <location filename="../artisanlib/modbusport.py" line="717" />
+        <location filename="../artisanlib/modbusport.py" line="690" />
+        <location filename="../artisanlib/modbusport.py" line="654" />
+        <location filename="../artisanlib/modbusport.py" line="623" />
+        <location filename="../artisanlib/modbusport.py" line="581" />
+        <location filename="../artisanlib/modbusport.py" line="557" />
         <location filename="../artisanlib/modbusport.py" line="385" />
         <source>Modbus Error:</source>
         <translation>Mearachd Modbus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="1085" />
-        <location filename="../artisanlib/modbusport.py" line="1041" />
-        <location filename="../artisanlib/modbusport.py" line="995" />
-        <location filename="../artisanlib/modbusport.py" line="909" />
-        <location filename="../artisanlib/modbusport.py" line="868" />
-        <location filename="../artisanlib/modbusport.py" line="531" />
+        <location filename="../artisanlib/modbusport.py" line="1086" />
+        <location filename="../artisanlib/modbusport.py" line="1042" />
+        <location filename="../artisanlib/modbusport.py" line="996" />
+        <location filename="../artisanlib/modbusport.py" line="910" />
+        <location filename="../artisanlib/modbusport.py" line="869" />
+        <location filename="../artisanlib/modbusport.py" line="532" />
         <source>Modbus Communication Error</source>
         <translation>Mearachd conaltraidh Modbus</translation>
     </message>
@@ -4505,166 +4505,173 @@ CRÌOCH</translation>
         <translation>Polyfit: chan eil dàta pròifil ri fhaighinn</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="743" />
-        <location filename="../artisanlib/s7port.py" line="649" />
-        <location filename="../artisanlib/s7port.py" line="555" />
-        <location filename="../artisanlib/s7port.py" line="353" />
+        <location filename="../artisanlib/s7port.py" line="749" />
+        <location filename="../artisanlib/s7port.py" line="655" />
+        <location filename="../artisanlib/s7port.py" line="561" />
+        <location filename="../artisanlib/s7port.py" line="366" />
         <source>S7 Communication Resumed</source>
         <translation>S7 Conaltradh air ath-thòiseachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="364" />
+        <location filename="../artisanlib/s7port.py" line="370" />
         <source>readActiveRegisters() S7 Communication Error</source>
         <translation>readActiveRegisters() S7 Mearachd Conaltraidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="750" />
-        <location filename="../artisanlib/s7port.py" line="656" />
-        <location filename="../artisanlib/s7port.py" line="562" />
-        <location filename="../artisanlib/s7port.py" line="491" />
-        <location filename="../artisanlib/s7port.py" line="459" />
-        <location filename="../artisanlib/s7port.py" line="426" />
-        <location filename="../artisanlib/s7port.py" line="394" />
-        <source>S7 Error: connecting to PLC failed</source>
-        <translation>Mearachd S7: dh'fhàillig ceangal ri PLC</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/s7port.py" line="757" />
-        <location filename="../artisanlib/s7port.py" line="664" />
-        <location filename="../artisanlib/s7port.py" line="569" />
+        <location filename="../artisanlib/s7port.py" line="756" />
+        <location filename="../artisanlib/s7port.py" line="662" />
+        <location filename="../artisanlib/s7port.py" line="568" />
         <location filename="../artisanlib/s7port.py" line="497" />
         <location filename="../artisanlib/s7port.py" line="465" />
         <location filename="../artisanlib/s7port.py" line="432" />
         <location filename="../artisanlib/s7port.py" line="400" />
+        <source>S7 Error: connecting to PLC failed</source>
+        <translation>Mearachd S7: dh'fhàillig ceangal ri PLC</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/s7port.py" line="763" />
+        <location filename="../artisanlib/s7port.py" line="670" />
+        <location filename="../artisanlib/s7port.py" line="575" />
+        <location filename="../artisanlib/s7port.py" line="503" />
+        <location filename="../artisanlib/s7port.py" line="471" />
+        <location filename="../artisanlib/s7port.py" line="438" />
+        <location filename="../artisanlib/s7port.py" line="406" />
         <source>S7 Communication Error</source>
         <translation>Mearachd Conaltraidh S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="16679" />
-        <location filename="../artisanlib/main.py" line="16594" />
-        <location filename="../artisanlib/main.py" line="13493" />
-        <location filename="../artisanlib/main.py" line="13418" />
+        <location filename="../artisanlib/main.py" line="16684" />
+        <location filename="../artisanlib/main.py" line="16599" />
+        <location filename="../artisanlib/main.py" line="13498" />
+        <location filename="../artisanlib/main.py" line="13423" />
         <source>Error:</source>
         <translation>Mearachd:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18058" />
+        <location filename="../artisanlib/main.py" line="18065" />
         <source>Exception: {} not a valid settings file</source>
         <translation>Eisimpleir: {} chan e faidhle roghainnean dligheach a th' ann</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18081" />
+        <location filename="../artisanlib/main.py" line="18088" />
         <source>Exception: {} not a Genuine Artisan settings file</source>
         <translation>Eisgeachd: Chan e faidhle roghainnean Fìor-Cheàird a th’ ann an {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19818" />
+        <location filename="../artisanlib/main.py" line="19833" />
         <source>Failed to load settings</source>
         <translation>Dh’fhàillig luchdachadh nan roghainnean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
-        <location filename="../artisanlib/main.py" line="19819" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
+        <location filename="../artisanlib/main.py" line="19834" />
         <source>Error</source>
         <translation>Mearachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19862" />
+        <location filename="../artisanlib/main.py" line="19877" />
         <source>Exception: WebLCDs not supported by this build</source>
         <translation>Eisgeachd: WebLCDs nach eil a ’faighinn taic bhon togail seo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19868" />
+        <location filename="../artisanlib/main.py" line="19883" />
         <source>Could not start WebLCDs. Selected port might be busy.</source>
         <translation>Cha b' urrainn dhuinn WebLCDs a thòiseachadh. Is dòcha gu bheil am port taghte trang.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19913" />
+        <location filename="../artisanlib/main.py" line="19928" />
         <source>Exception: Task Green remote display not supported by this build</source>
         <translation>Eisimpleir: Chan eil an taisbeanadh iomallach Task Green a' faighinn taic bhon togalach seo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19919" />
+        <location filename="../artisanlib/main.py" line="19934" />
         <source>Could not start Task Green remote display. Selected port might be busy.</source>
         <translation>Cha b' urrainn dhuinn taisbeanadh iomallach Task Green a thòiseachadh. Is dòcha gu bheil am port taghte trang.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19964" />
+        <location filename="../artisanlib/main.py" line="19979" />
         <source>Exception: Task Roasted remote display not supported by this build</source>
         <translation>Eisimpleir: Chan eil an taisbeanadh seo a' cur taic ri taisbeanadh iomallach Task Roasted</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19970" />
+        <location filename="../artisanlib/main.py" line="19985" />
         <source>Could not start Task Roasted remote display. Selected port might be busy.</source>
         <translation>Cha b' urrainn dhuinn taisbeanadh iomallach Task Roasted a thòiseachadh. Is dòcha gu bheil am port taghte trang.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
         <source>Failed to save settings</source>
         <translation>Dh'fhàillig na roghainnean a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23392" />
-        <location filename="../artisanlib/main.py" line="23004" />
+        <location filename="../artisanlib/main.py" line="23407" />
+        <location filename="../artisanlib/main.py" line="23019" />
         <source>Exception (probably due to an empty profile):</source>
         <translation>Eisimpleir (is dòcha mar thoradh air pròifil falamh):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27340" />
+        <location filename="../artisanlib/main.py" line="27355" />
         <source>Analyze: CHARGE event required, none found</source>
         <translation>Mion-sgrùdadh: Tachartas CHARGE a dhìth, cha deach gin a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27344" />
+        <location filename="../artisanlib/main.py" line="27359" />
         <source>Analyze: DROP event required, none found</source>
         <translation>Mion-sgrùdadh: Tha feum air tachartas DROP, cha deach gin a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27435" />
+        <location filename="../artisanlib/main.py" line="27450" />
         <source>Analyze: no background profile data available</source>
         <translation>Mion-sgrùdadh: chan eil dàta cùl-fhiosrachaidh ri fhaighinn</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27441" />
+        <location filename="../artisanlib/main.py" line="27456" />
         <source>Analyze: background profile requires CHARGE and DROP events</source>
         <translation>Dèan mion-sgrùdadh: feumaidh ìomhaigh cùl-fhiosrachaidh tachartasan CHARGE agus DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11764" />
+        <location filename="../artisanlib/canvas.py" line="11770" />
         <source>Unexpected value for n, got</source>
         <translation>Luach ris nach robh dùil airson n, fhuair</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12929" />
+        <location filename="../artisanlib/canvas.py" line="12941" />
         <source>Exception: phidgetServer couldn't be added. Verify that the Phidget driver is correctly installed!</source>
         <translation>Eisimpleir: cha b' urrainn phidgetServer a chur ris. Dèan cinnteach gu bheil an draibhear Phidget air a chuir a-steach ceart!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12937" />
+        <location filename="../artisanlib/canvas.py" line="12949" />
         <source>Exception: PhidgetManager couldn't be started. Verify that the Phidget driver is correctly installed!</source>
         <translation>Eisimpleir: Cha b' urrainn dhuinn PhidgetManager a thòiseachadh. Dèan cinnteach gu bheil an draibhear Phidget air a stàladh ceart!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13549" />
-        <location filename="../artisanlib/canvas.py" line="13523" />
+        <location filename="../artisanlib/canvas.py" line="13561" />
+        <location filename="../artisanlib/canvas.py" line="13535" />
         <source>Unstable meter data</source>
         <translation>Dàta meatair neo-sheasmhach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17423" />
+        <location filename="../artisanlib/canvas.py" line="17440" />
         <source>Error in lnRegression:</source>
         <translation>Mearachd ann an lnRegression:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18233" />
-        <location filename="../artisanlib/canvas.py" line="18229" />
+        <location filename="../artisanlib/canvas.py" line="18250" />
+        <location filename="../artisanlib/canvas.py" line="18246" />
         <source>Exception: redrawdesigner() Roast events may be out of order. Resetting Designer.</source>
         <translation>Eisimpleir: dealbhaiche ath-tharraing () Faodaidh tachartasan ròsta a bhith a-mach à òrdugh. Dealbhadair ath-shuidheachadh.</translation>
     </message>
 </context><context>
     <name>Form Caption</name>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="973" />
+        <location filename="../artisanlib/roast_properties.py" line="1861" />
+        <location filename="../plus/blend.py" line="140" />
+        <source>Custom Blend</source>
+        <translation>Measgachadh gnàthaichte</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="81" />
         <source>Axes</source>
@@ -4701,22 +4708,22 @@ CRÌOCH</translation>
         <translation>Smachd PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1992" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1993" />
         <source>Fuji PXR PID Control</source>
         <translation>Smachd Fuji PXR PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2845" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2846" />
         <source>Fuji PXG PID Control</source>
         <translation>Smachd Fuji PXG PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2847" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
         <source>Fuji PXF PID Control</source>
         <translation>Smachd Fuji PXF PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4877" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4878" />
         <source>Delta DTA PID Control</source>
         <translation>Smachd Delta DTA PID</translation>
     </message>
@@ -4746,40 +4753,40 @@ CRÌOCH</translation>
         <translation>Sàbhail AutoSave cuideachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="161" />
+        <location filename="../artisanlib/events.py" line="166" />
         <source>Events</source>
         <translation>Tachartasan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4112" />
-        <location filename="../artisanlib/events.py" line="1024" />
-        <location filename="../artisanlib/events.py" line="1016" />
-        <location filename="../artisanlib/events.py" line="1009" />
-        <location filename="../artisanlib/events.py" line="1000" />
+        <location filename="../artisanlib/events.py" line="4123" />
+        <location filename="../artisanlib/events.py" line="1029" />
+        <location filename="../artisanlib/events.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="1014" />
+        <location filename="../artisanlib/events.py" line="1005" />
         <source>Slider Calculator</source>
         <translation>Àireamhair Slider</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3989" />
+        <location filename="../artisanlib/events.py" line="4000" />
         <source>Event Custom Buttons Help</source>
         <translation>Taic putanan gnàthaichte tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3998" />
+        <location filename="../artisanlib/events.py" line="4009" />
         <source>Event Custom Sliders Help</source>
         <translation>Taic Sliders Custom Custom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4007" />
+        <location filename="../artisanlib/events.py" line="4018" />
         <source>Event Annotations Help</source>
         <translation>Taic notaichean tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13531" />
-        <location filename="../artisanlib/main.py" line="3177" />
+        <location filename="../artisanlib/main.py" line="13536" />
+        <location filename="../artisanlib/main.py" line="3178" />
         <location filename="../artisanlib/calculator.py" line="71" />
         <location filename="../artisanlib/calculator.py" line="69" />
-        <location filename="../artisanlib/events.py" line="4171" />
+        <location filename="../artisanlib/events.py" line="4182" />
         <source>Event</source>
         <translation>Tachartas</translation>
     </message>
@@ -4827,13 +4834,6 @@ CRÌOCH</translation>
         <location filename="../artisanlib/roast_properties.py" line="521" />
         <source>Roast Properties</source>
         <translation>Togalaichean ròsta</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="140" />
-        <location filename="../artisanlib/dashboard.py" line="973" />
-        <location filename="../artisanlib/roast_properties.py" line="1861" />
-        <source>Custom Blend</source>
-        <translation>Measgachadh gnàthaichte</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4401" />
@@ -4919,12 +4919,12 @@ CRÌOCH</translation>
         <translation>Alarmannan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1245" />
+        <location filename="../artisanlib/alarms.py" line="1275" />
         <source>Alarms Help</source>
         <translation>Taic rabhaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13503" />
+        <location filename="../artisanlib/main.py" line="13508" />
         <source>Keyboard Shortcuts Help</source>
         <translation>Taic geàrr-chunntasan meur-chlàr</translation>
     </message>
@@ -5028,28 +5028,28 @@ CRÌOCH</translation>
         <translation>Dleasdanas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1345" />
+        <location filename="../artisanlib/events.py" line="1350" />
         <source>Automatic Marking</source>
         <translation>Comharrachadh fèin-ghluasadach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1403" />
+        <location filename="../artisanlib/events.py" line="1408" />
         <source>Event Types</source>
         <translation>Seòrsan tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1669" />
+        <location filename="../artisanlib/events.py" line="1674" />
         <source>Default Buttons</source>
         <translation>Putanan bunaiteach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1683" />
+        <location filename="../artisanlib/events.py" line="1688" />
         <source>Sampling</source>
         <translation>Samplachadh</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="265" />
-        <location filename="../artisanlib/events.py" line="1757" />
+        <location filename="../artisanlib/events.py" line="1762" />
         <source>Management</source>
         <translation>Riaghladh</translation>
     </message>
@@ -5136,15 +5136,15 @@ CRÌOCH</translation>
         <translation>Ath-chluich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16021" />
-        <location filename="../artisanlib/canvas.py" line="15959" />
+        <location filename="../artisanlib/canvas.py" line="16043" />
+        <location filename="../artisanlib/canvas.py" line="15977" />
         <location filename="../artisanlib/roast_properties.py" line="3016" />
         <source>Energy</source>
         <translation>Cumhachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16022" />
-        <location filename="../artisanlib/canvas.py" line="15960" />
+        <location filename="../artisanlib/canvas.py" line="16044" />
+        <location filename="../artisanlib/canvas.py" line="15978" />
         <location filename="../artisanlib/roast_properties.py" line="3017" />
         <source>CO2</source>
         <translation />
@@ -5311,12 +5311,12 @@ CRÌOCH</translation>
         <translation>Sgèile {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19893" />
+        <location filename="../artisanlib/main.py" line="19908" />
         <source>Task Green</source>
         <translation>Uaine Task</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19944" />
+        <location filename="../artisanlib/main.py" line="19959" />
         <source>Task Roasted</source>
         <translation>Tasg air a ròstadh</translation>
     </message>
@@ -5438,15 +5438,15 @@ CRÌOCH</translation>
 </context><context>
     <name>HTML Report Template</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11691" />
-        <location filename="../artisanlib/main.py" line="22684" />
+        <location filename="../artisanlib/canvas.py" line="11697" />
+        <location filename="../artisanlib/main.py" line="22699" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
         <translation>Ùine iomlan BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11694" />
-        <location filename="../artisanlib/main.py" line="22685" />
+        <location filename="../artisanlib/canvas.py" line="11700" />
+        <location filename="../artisanlib/main.py" line="22700" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
         <translation>Teòthachd as ìsle BBP</translation>
@@ -5462,874 +5462,874 @@ CRÌOCH</translation>
         <translation>Geàrr-chunntas BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11736" />
-        <location filename="../artisanlib/main.py" line="22582" />
+        <location filename="../artisanlib/canvas.py" line="11742" />
+        <location filename="../artisanlib/main.py" line="22597" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
         <translation type="unfinished">Dath slàn</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22563" />
-        <location filename="../artisanlib/main.py" line="22315" />
-        <location filename="../artisanlib/main.py" line="15051" />
+        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22330" />
+        <location filename="../artisanlib/main.py" line="15056" />
         <source>Profile</source>
         <translation type="unfinished">Pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22109" />
+        <location filename="../artisanlib/main.py" line="22124" />
         <source>Roast Batches</source>
         <translation>Baidsean ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22561" />
-        <location filename="../artisanlib/main.py" line="22310" />
-        <location filename="../artisanlib/main.py" line="22117" />
+        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22325" />
+        <location filename="../artisanlib/main.py" line="22132" />
         <source>Batch</source>
         <translation type="unfinished">Baisc</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23487" />
-        <location filename="../artisanlib/main.py" line="22118" />
+        <location filename="../artisanlib/main.py" line="23502" />
+        <location filename="../artisanlib/main.py" line="22133" />
         <source>Date</source>
         <translation type="unfinished">Ceann-latha</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22651" />
-        <location filename="../artisanlib/main.py" line="22318" />
-        <location filename="../artisanlib/main.py" line="22120" />
+        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22333" />
+        <location filename="../artisanlib/main.py" line="22135" />
         <source>Beans</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23489" />
-        <location filename="../artisanlib/main.py" line="22321" />
-        <location filename="../artisanlib/main.py" line="22121" />
+        <location filename="../artisanlib/main.py" line="23504" />
+        <location filename="../artisanlib/main.py" line="22336" />
+        <location filename="../artisanlib/main.py" line="22136" />
         <source>In</source>
         <translation>Anns</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22323" />
-        <location filename="../artisanlib/main.py" line="22122" />
+        <location filename="../artisanlib/main.py" line="22338" />
+        <location filename="../artisanlib/main.py" line="22137" />
         <source>Out</source>
         <translation>A-mach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23490" />
-        <location filename="../artisanlib/main.py" line="22325" />
-        <location filename="../artisanlib/main.py" line="22123" />
+        <location filename="../artisanlib/main.py" line="23505" />
+        <location filename="../artisanlib/main.py" line="22340" />
+        <location filename="../artisanlib/main.py" line="22138" />
         <source>Loss</source>
         <translation>Cailleadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22376" />
-        <location filename="../artisanlib/main.py" line="22126" />
+        <location filename="../artisanlib/main.py" line="22391" />
+        <location filename="../artisanlib/main.py" line="22141" />
         <source>SUM</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22304" />
-        <location filename="../artisanlib/main.py" line="22138" />
+        <location filename="../artisanlib/main.py" line="22319" />
+        <location filename="../artisanlib/main.py" line="22153" />
         <source>Production Report</source>
         <translation>Aithisg riochdachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22562" />
-        <location filename="../artisanlib/main.py" line="22312" />
+        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22327" />
         <source>Time</source>
         <translation type="unfinished">Ùine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22327" />
+        <location filename="../artisanlib/main.py" line="22342" />
         <source>Defects</source>
         <translation>Sgàinidhean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22329" />
+        <location filename="../artisanlib/main.py" line="22344" />
         <source>Defects Loss</source>
         <translation>Duilgheadasan Caillte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22634" />
-        <location filename="../artisanlib/main.py" line="22564" />
+        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22579" />
         <source>Weight In</source>
         <translation>Cuideam a-steach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22589" />
-        <location filename="../artisanlib/main.py" line="22565" />
+        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22580" />
         <source>CHARGE BT</source>
         <translation>CRUINNEACHADH BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22596" />
-        <location filename="../artisanlib/main.py" line="22566" />
+        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22581" />
         <source>FCs Time</source>
         <translation>Uair FCs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22598" />
-        <location filename="../artisanlib/main.py" line="22567" />
+        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22582" />
         <source>FCs BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22608" />
-        <location filename="../artisanlib/main.py" line="22568" />
+        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22583" />
         <source>DROP Time</source>
         <translation>Ùine DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22610" />
-        <location filename="../artisanlib/main.py" line="22569" />
+        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22584" />
         <source>DROP BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22570" />
+        <location filename="../artisanlib/main.py" line="22585" />
         <source>Dry Percent</source>
         <translation>Tioram sa cheud</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22571" />
+        <location filename="../artisanlib/main.py" line="22586" />
         <source>MAI Percent</source>
         <translation>MAI sa cheud</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22572" />
+        <location filename="../artisanlib/main.py" line="22587" />
         <source>Dev Percent</source>
         <translation>Dev sa cheud</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22628" />
-        <location filename="../artisanlib/main.py" line="22573" />
+        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22588" />
         <source>AUC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22636" />
-        <location filename="../artisanlib/main.py" line="22574" />
+        <location filename="../artisanlib/main.py" line="22651" />
+        <location filename="../artisanlib/main.py" line="22589" />
         <source>Weight Loss</source>
         <translation>Caill cuideam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23491" />
-        <location filename="../artisanlib/main.py" line="22575" />
+        <location filename="../artisanlib/main.py" line="23506" />
+        <location filename="../artisanlib/main.py" line="22590" />
         <source>Color</source>
         <translation type="unfinished">Dath</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22591" />
         <source>Cupping</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22592" />
         <source>Roaster</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22593" />
         <source>Capacity</source>
         <translation>Comas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22579" />
+        <location filename="../artisanlib/main.py" line="22594" />
         <source>Operator</source>
         <translation type="unfinished">Neach-obrachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22580" />
+        <location filename="../artisanlib/main.py" line="22595" />
         <source>Organization</source>
         <translation type="unfinished">Eagrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22581" />
+        <location filename="../artisanlib/main.py" line="22596" />
         <source>Drum Speed</source>
         <translation type="unfinished">Astar an druma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22583" />
+        <location filename="../artisanlib/main.py" line="22598" />
         <source>Ground Color</source>
         <translation type="unfinished">Dath na talmhainn</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22584" />
+        <location filename="../artisanlib/main.py" line="22599" />
         <source>Color System</source>
         <translation>Siostam dath</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22585" />
+        <location filename="../artisanlib/main.py" line="22600" />
         <source>Screen Min</source>
         <translation>Sgrion Min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22586" />
+        <location filename="../artisanlib/main.py" line="22601" />
         <source>Screen Max</source>
         <translation>Sgrion Max</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22587" />
+        <location filename="../artisanlib/main.py" line="22602" />
         <source>Bean Temp</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22588" />
+        <location filename="../artisanlib/main.py" line="22603" />
         <source>CHARGE ET</source>
         <translation>CRUINNEACHADH ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22590" />
+        <location filename="../artisanlib/main.py" line="22605" />
         <source>TP Time</source>
         <translation>Uair TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22591" />
+        <location filename="../artisanlib/main.py" line="22606" />
         <source>TP ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22592" />
+        <location filename="../artisanlib/main.py" line="22607" />
         <source>TP BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22593" />
+        <location filename="../artisanlib/main.py" line="22608" />
         <source>DRY Time</source>
         <translation>Àm TIRIM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22594" />
+        <location filename="../artisanlib/main.py" line="22609" />
         <source>DRY ET</source>
         <translation>TIR ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22595" />
+        <location filename="../artisanlib/main.py" line="22610" />
         <source>DRY BT</source>
         <translation>BT tioram</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22597" />
+        <location filename="../artisanlib/main.py" line="22612" />
         <source>FCs ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22599" />
+        <location filename="../artisanlib/main.py" line="22614" />
         <source>FCe Time</source>
         <translation>Uair Fce</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22600" />
+        <location filename="../artisanlib/main.py" line="22615" />
         <source>FCe ET</source>
         <translation>Fce ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22601" />
+        <location filename="../artisanlib/main.py" line="22616" />
         <source>FCe BT</source>
         <translation>Fce BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22602" />
+        <location filename="../artisanlib/main.py" line="22617" />
         <source>SCs Time</source>
         <translation>Uair SCs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22603" />
+        <location filename="../artisanlib/main.py" line="22618" />
         <source>SCs ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22619" />
         <source>SCs BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22605" />
+        <location filename="../artisanlib/main.py" line="22620" />
         <source>SCe Time</source>
         <translation>Uair SCe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22606" />
+        <location filename="../artisanlib/main.py" line="22621" />
         <source>SCe ET</source>
         <translation>SCE ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22607" />
+        <location filename="../artisanlib/main.py" line="22622" />
         <source>SCe BT</source>
         <translation>Sge BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22609" />
+        <location filename="../artisanlib/main.py" line="22624" />
         <source>DROP ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22626" />
         <source>COOL Time</source>
         <translation>Uair COOL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22612" />
+        <location filename="../artisanlib/main.py" line="22627" />
         <source>COOL ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22628" />
         <source>COOL BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22614" />
+        <location filename="../artisanlib/main.py" line="22629" />
         <source>Total Time</source>
         <translation>Ùine Iomlan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22615" />
+        <location filename="../artisanlib/main.py" line="22630" />
         <source>Dry Phase Time</source>
         <translation>Ùine ìre tioram</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22616" />
+        <location filename="../artisanlib/main.py" line="22631" />
         <source>Mid Phase Time</source>
         <translation>Am Meadhan Ìre</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22617" />
+        <location filename="../artisanlib/main.py" line="22632" />
         <source>Finish Phase Time</source>
         <translation>Crìochnaich Ìre Ùine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22618" />
+        <location filename="../artisanlib/main.py" line="22633" />
         <source>Dry Phase RoR</source>
         <translation>RoR ìre tioram</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22619" />
+        <location filename="../artisanlib/main.py" line="22634" />
         <source>Mid Phase RoR</source>
         <translation>Meadhan Ìre RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22620" />
+        <location filename="../artisanlib/main.py" line="22635" />
         <source>Finish Phase RoR</source>
         <translation>Crìochnaich Ìre RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22621" />
+        <location filename="../artisanlib/main.py" line="22636" />
         <source>Dry Phase Delta BT</source>
         <translation>Ìre Tioram Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22622" />
+        <location filename="../artisanlib/main.py" line="22637" />
         <source>Mid Phase Delta BT</source>
         <translation>Meadhan-ìre Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22638" />
         <source>Finish Phase Delta BT</source>
         <translation>Crìochnaich ìre Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22624" />
+        <location filename="../artisanlib/main.py" line="22639" />
         <source>Finish Phase Rise</source>
         <translation>Crìochnaich ìre àrdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22640" />
         <source>Total RoR</source>
         <translation>Iomlan RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22626" />
+        <location filename="../artisanlib/main.py" line="22641" />
         <source>FCs RoR</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22627" />
+        <location filename="../artisanlib/main.py" line="22642" />
         <source>MET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22629" />
+        <location filename="../artisanlib/main.py" line="22644" />
         <source>AUC Begin</source>
         <translation>Tòisichidh AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22630" />
+        <location filename="../artisanlib/main.py" line="22645" />
         <source>AUC Base</source>
         <translation>Bunait AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22631" />
+        <location filename="../artisanlib/main.py" line="22646" />
         <source>Dry Phase AUC</source>
         <translation>Ìre Tioram AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22632" />
+        <location filename="../artisanlib/main.py" line="22647" />
         <source>Mid Phase AUC</source>
         <translation>AUC Meadhan-ìre</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22633" />
+        <location filename="../artisanlib/main.py" line="22648" />
         <source>Finish Phase AUC</source>
         <translation>Crìochnaich ìre AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22635" />
+        <location filename="../artisanlib/main.py" line="22650" />
         <source>Weight Out</source>
         <translation>Cuideam a-mach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22637" />
+        <location filename="../artisanlib/main.py" line="22652" />
         <source>Defects Weight</source>
         <translation>A 'call cuideam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22638" />
+        <location filename="../artisanlib/main.py" line="22653" />
         <source>Defect Loss</source>
         <translation>Cailleadh Dìth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22639" />
+        <location filename="../artisanlib/main.py" line="22654" />
         <source>Volume In</source>
         <translation>Meud a-steach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22640" />
+        <location filename="../artisanlib/main.py" line="22655" />
         <source>Volume Out</source>
         <translation>Tomhas a-mach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22641" />
+        <location filename="../artisanlib/main.py" line="22656" />
         <source>Volume Gain</source>
         <translation>Meudachadh Meud</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22642" />
+        <location filename="../artisanlib/main.py" line="22657" />
         <source>Green Density</source>
         <translation>Dùmhlachd Uaine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22658" />
         <source>Roasted Density</source>
         <translation>Dùmhlachd ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22644" />
+        <location filename="../artisanlib/main.py" line="22659" />
         <source>Moisture Greens</source>
         <translation>Glasan taise</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22645" />
+        <location filename="../artisanlib/main.py" line="22660" />
         <source>Moisture Roasted</source>
         <translation type="unfinished">Ròsta taise</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22646" />
+        <location filename="../artisanlib/main.py" line="22661" />
         <source>Moisture Loss</source>
         <translation>Cailleadh Taiseachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22647" />
+        <location filename="../artisanlib/main.py" line="22662" />
         <source>Organic Loss</source>
         <translation>Call organach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22648" />
+        <location filename="../artisanlib/main.py" line="22663" />
         <source>Ambient Humidity</source>
         <translation>Taiseachd àrainneachdail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22664" />
         <source>Ambient Pressure</source>
         <translation>Brùthadh àrainneachdail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22650" />
+        <location filename="../artisanlib/main.py" line="22665" />
         <source>Ambient Temperature</source>
         <translation>Ambient Teòthachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24079" />
-        <location filename="../artisanlib/main.py" line="22652" />
+        <location filename="../artisanlib/main.py" line="24094" />
+        <location filename="../artisanlib/main.py" line="22667" />
         <source>Roasting Notes</source>
         <translation type="unfinished">Notaichean ròstadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24088" />
-        <location filename="../artisanlib/main.py" line="22653" />
+        <location filename="../artisanlib/main.py" line="24103" />
+        <location filename="../artisanlib/main.py" line="22668" />
         <source>Cupping Notes</source>
         <translation type="unfinished">Notaichean cupping</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22654" />
+        <location filename="../artisanlib/main.py" line="22669" />
         <source>Heavy FC</source>
         <translation type="unfinished">FC trom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22655" />
+        <location filename="../artisanlib/main.py" line="22670" />
         <source>Low FC</source>
         <translation type="unfinished">FC Ìosal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22656" />
+        <location filename="../artisanlib/main.py" line="22671" />
         <source>Light Cut</source>
         <translation type="unfinished">Gearradh aotrom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22657" />
+        <location filename="../artisanlib/main.py" line="22672" />
         <source>Dark Cut</source>
         <translation type="unfinished">Gearradh dorcha</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22658" />
+        <location filename="../artisanlib/main.py" line="22673" />
         <source>Drops</source>
         <translation type="unfinished">A' tuiteam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22659" />
+        <location filename="../artisanlib/main.py" line="22674" />
         <source>Oily</source>
         <translation type="unfinished">Olach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22660" />
+        <location filename="../artisanlib/main.py" line="22675" />
         <source>Uneven</source>
         <translation type="unfinished">Neo-chòmhnard</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22661" />
+        <location filename="../artisanlib/main.py" line="22676" />
         <source>Tipping</source>
         <translation type="unfinished">A ’sgioblachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22662" />
+        <location filename="../artisanlib/main.py" line="22677" />
         <source>Scorching</source>
         <translation type="unfinished">A ’sgrìobadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22663" />
+        <location filename="../artisanlib/main.py" line="22678" />
         <source>Divots</source>
         <translation type="unfinished">Sgoltagan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22664" />
+        <location filename="../artisanlib/main.py" line="22679" />
         <source>Mode</source>
         <translation type="unfinished">Modh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22665" />
+        <location filename="../artisanlib/main.py" line="22680" />
         <source>BTU Batch</source>
         <translation>Baidse BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22681" />
         <source>BTU Batch per green kg</source>
         <translation>Baidse BTU gach kg uaine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22667" />
+        <location filename="../artisanlib/main.py" line="22682" />
         <source>CO2 Batch</source>
         <translation>CO2 Baidse</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22668" />
+        <location filename="../artisanlib/main.py" line="22683" />
         <source>BTU Preheat</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22669" />
+        <location filename="../artisanlib/main.py" line="22684" />
         <source>CO2 Preheat</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22670" />
+        <location filename="../artisanlib/main.py" line="22685" />
         <source>BTU BBP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22671" />
+        <location filename="../artisanlib/main.py" line="22686" />
         <source>CO2 BBP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22672" />
+        <location filename="../artisanlib/main.py" line="22687" />
         <source>BTU Cooling</source>
         <translation>Fuarachadh BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22673" />
+        <location filename="../artisanlib/main.py" line="22688" />
         <source>CO2 Cooling</source>
         <translation>CO2 Fuarachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22674" />
+        <location filename="../artisanlib/main.py" line="22689" />
         <source>BTU Roast</source>
         <translation>Ròsta BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22675" />
+        <location filename="../artisanlib/main.py" line="22690" />
         <source>BTU Roast per green kg</source>
         <translation>BTU Ròsta gach kg uaine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22676" />
+        <location filename="../artisanlib/main.py" line="22691" />
         <source>CO2 Roast</source>
         <translation>CO2 Ròc</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22677" />
+        <location filename="../artisanlib/main.py" line="22692" />
         <source>CO2 Batch per green kg</source>
         <translation>CO2 Baidse gach kg uaine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22678" />
+        <location filename="../artisanlib/main.py" line="22693" />
         <source>BTU LPG</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22679" />
+        <location filename="../artisanlib/main.py" line="22694" />
         <source>BTU NG</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22680" />
+        <location filename="../artisanlib/main.py" line="22695" />
         <source>BTU ELEC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22681" />
+        <location filename="../artisanlib/main.py" line="22696" />
         <source>Efficiency Batch</source>
         <translation>Baidse Èifeachdas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22682" />
+        <location filename="../artisanlib/main.py" line="22697" />
         <source>Efficiency Roast</source>
         <translation>Roast Èifeachdas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22683" />
+        <location filename="../artisanlib/main.py" line="22698" />
         <source>BBP Begin</source>
         <translation>Tòisichidh BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22686" />
+        <location filename="../artisanlib/main.py" line="22701" />
         <source>BBP Begin to Bottom Time</source>
         <translation>Ùine tòiseachaidh BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22687" />
+        <location filename="../artisanlib/main.py" line="22702" />
         <source>BBP Bottom to CHARGE Time</source>
         <translation>BBP Bun gu Àm CHARGE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22688" />
+        <location filename="../artisanlib/main.py" line="22703" />
         <source>BBP Begin to Bottom RoR</source>
         <translation>BBP Tòisich gu Bun RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22689" />
+        <location filename="../artisanlib/main.py" line="22704" />
         <source>BBP Bottom to CHARGE RoR</source>
         <translation>BBP Bun gu CHARGE RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22691" />
+        <location filename="../artisanlib/main.py" line="22706" />
         <source>File Name</source>
         <translation>Ainm faidhle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23572" />
-        <location filename="../artisanlib/main.py" line="23520" />
-        <location filename="../artisanlib/main.py" line="23203" />
+        <location filename="../artisanlib/main.py" line="23587" />
+        <location filename="../artisanlib/main.py" line="23535" />
+        <location filename="../artisanlib/main.py" line="23218" />
         <source>Ranking Report</source>
         <translation type="unfinished">Aithisg Rangachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23486" />
+        <location filename="../artisanlib/main.py" line="23501" />
         <source>Roast Ranking</source>
         <translation>Rangachadh ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23740" />
+        <location filename="../artisanlib/main.py" line="23755" />
         <source>AVG</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24094" />
-        <location filename="../artisanlib/main.py" line="24007" />
+        <location filename="../artisanlib/main.py" line="24109" />
+        <location filename="../artisanlib/main.py" line="24022" />
         <source>Roasting Report</source>
         <translation>Aithisg Ròstadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24008" />
+        <location filename="../artisanlib/main.py" line="24023" />
         <source>Date:</source>
         <translation>Ceann-latha:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24010" />
+        <location filename="../artisanlib/main.py" line="24025" />
         <source>Beans:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24012" />
+        <location filename="../artisanlib/main.py" line="24027" />
         <source>Weight:</source>
         <translation>Cuideam:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24016" />
+        <location filename="../artisanlib/main.py" line="24031" />
         <source>Volume:</source>
         <translation>Meud:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24018" />
+        <location filename="../artisanlib/main.py" line="24033" />
         <source>Roaster:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24020" />
+        <location filename="../artisanlib/main.py" line="24035" />
         <source>Operator:</source>
         <translation>Gnìomhaiche:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24022" />
+        <location filename="../artisanlib/main.py" line="24037" />
         <source>Organization:</source>
         <translation>Buidheann:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11665" />
-        <location filename="../artisanlib/main.py" line="24024" />
+        <location filename="../artisanlib/canvas.py" line="11671" />
+        <location filename="../artisanlib/main.py" line="24039" />
         <source>Cupping:</source>
         <translation>Cupan:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24026" />
+        <location filename="../artisanlib/main.py" line="24041" />
         <source>Color:</source>
         <translation>Dath:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24028" />
+        <location filename="../artisanlib/main.py" line="24043" />
         <source>Energy:</source>
         <translation>Lùth:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24030" />
+        <location filename="../artisanlib/main.py" line="24045" />
         <source>CO2:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24032" />
+        <location filename="../artisanlib/main.py" line="24047" />
         <source>CHARGE:</source>
         <translation>TALAMH:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24034" />
+        <location filename="../artisanlib/main.py" line="24049" />
         <source>Size:</source>
         <translation>Meud:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24037" />
+        <location filename="../artisanlib/main.py" line="24052" />
         <source>Density:</source>
         <translation>Dùmhlachd:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24039" />
+        <location filename="../artisanlib/main.py" line="24054" />
         <source>Moisture:</source>
         <translation>Taiseachd:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24041" />
+        <location filename="../artisanlib/main.py" line="24056" />
         <source>Ambient:</source>
         <translation>Àrainneachdail:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24043" />
+        <location filename="../artisanlib/main.py" line="24058" />
         <source>TP:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24045" />
+        <location filename="../artisanlib/main.py" line="24060" />
         <source>DRY:</source>
         <translation>TIRIM:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24047" />
+        <location filename="../artisanlib/main.py" line="24062" />
         <source>FCs:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24049" />
+        <location filename="../artisanlib/main.py" line="24064" />
         <source>FCe:</source>
         <translation>Fce:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24051" />
+        <location filename="../artisanlib/main.py" line="24066" />
         <source>SCs:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24053" />
+        <location filename="../artisanlib/main.py" line="24068" />
         <source>SCe:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24055" />
+        <location filename="../artisanlib/main.py" line="24070" />
         <source>DROP:</source>
         <translation>Drop:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24057" />
+        <location filename="../artisanlib/main.py" line="24072" />
         <source>COOL:</source>
         <translation>TARRAINGEACH:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24059" />
+        <location filename="../artisanlib/main.py" line="24074" />
         <source>MET:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24061" />
+        <location filename="../artisanlib/main.py" line="24076" />
         <source>CM:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24063" />
+        <location filename="../artisanlib/main.py" line="24078" />
         <source>Drying:</source>
         <translation>A 'tiormachadh:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24065" />
+        <location filename="../artisanlib/main.py" line="24080" />
         <source>Maillard:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24067" />
+        <location filename="../artisanlib/main.py" line="24082" />
         <source>Finishing:</source>
         <translation>A' crìochnachadh:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24069" />
+        <location filename="../artisanlib/main.py" line="24084" />
         <source>Cooling:</source>
         <translation>Fuarachadh:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24071" />
+        <location filename="../artisanlib/main.py" line="24086" />
         <source>Background:</source>
         <translation>Cùl-fhiosrachadh:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24073" />
+        <location filename="../artisanlib/main.py" line="24088" />
         <source>Alarms:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24075" />
+        <location filename="../artisanlib/main.py" line="24090" />
         <source>RoR:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24077" />
+        <location filename="../artisanlib/main.py" line="24092" />
         <source>AUC:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24085" />
+        <location filename="../artisanlib/main.py" line="24100" />
         <source>Events</source>
         <translation type="unfinished">Tachartasan</translation>
     </message>
@@ -6340,594 +6340,594 @@ CRÌOCH</translation>
 </context><context>
     <name>HelpDlg</name>
     <message>
-        <location filename="../help/alarms_help.py" line="14" />
+        <location filename="../help/alarms_help.py" line="32" />
         <source>ALARMS</source>
         <translation>AIREAMH</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="18" />
+        <location filename="../help/alarms_help.py" line="36" />
         <source>Each alarm is only triggered once.
 Alarms are scanned in order from the top of the table to the bottom.</source>
         <translation>Chan eil gach inneal-rabhaidh air a phiobrachadh ach aon turas.
 Bithear a’ sganadh rabhaidh ann an òrdugh bho mhullach a’ bhùird gu bonn.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Field</source>
         <translation>Achadh</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="162" />
-        <location filename="../help/symbolic_help.py" line="151" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/symbolic_help.py" line="21" />
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="17" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="38" />
-        <location filename="../help/alarms_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="180" />
+        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="56" />
+        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Description</source>
         <translation type="unfinished">Tuairisgeul</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Nr</source>
         <translation>Thanr</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Alarm number for reference.</source>
         <translation>Àireamh rabhaidh airson iomradh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Status</source>
         <translation type="unfinished">Inbhe</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Activate or Deactivate the alarm.</source>
         <translation>Cuir an gnìomh no cuir dheth an inneal-rabhaidh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>If Alarm</source>
         <translation type="unfinished">Ma tha Alarm</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>Alarm triggered only if the alarm with the given number was triggered before. Use 0 for no guard.</source>
         <translation>Cha deach an inneal-rabhaidh a phiobrachadh ach ma chaidh an inneal-rabhaidh leis an àireamh ainmichte a phiobrachadh roimhe seo. Cleachd 0 airson gun gheàrd.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>But Not</source>
         <translation type="unfinished">Ach Chan eil</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>Alarm triggered only if the alarm with the given number was not triggered before. Use 0 for no guard.</source>
         <translation>Cha deach an inneal-rabhaidh a phiobrachadh ach mura deach an inneal-rabhaidh leis an àireamh ainmichte a phiobrachadh roimhe seo. Cleachd 0 airson gun gheàrd.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>From</source>
         <translation type="unfinished">Bho</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>Alarm only triggered after the given event.</source>
         <translation>Cha deach inneal-rabhaidh a chuir a-steach ach às deidh an tachartas sònraichte.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>Time</source>
         <translation type="unfinished">Ùine</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>If not 00:00, alarm is triggered mm:ss after the event "From" happens.</source>
         <translation>Mura h-eil 00:00, tha an inneal-rabhaidh air a phiobrachadh mm:ss às deidh an tachartas "From".</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>Source</source>
         <translation type="unfinished">Stòr</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>The observed temperature source.</source>
         <translation>An stòr teòthachd a chaidh fhaicinn.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Condition</source>
         <translation type="unfinished">Suidheachadh</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Alarm is triggered if source rises above or below the specified temperature.</source>
         <translation>Tha inneal-rabhaidh air a phiobrachadh ma tha an stòr ag èirigh os cionn no nas ìsle na an teòthachd ainmichte.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>Temp</source>
         <translation>Teòthachd</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>The specified temperature limit.</source>
         <translation>An ìre teòthachd ainmichte.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
+        <location filename="../help/eventsliders_help.py" line="55" />
         <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="19" />
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
-        <location filename="../help/alarms_help.py" line="61" />
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>Action</source>
         <translation type="unfinished">Gnìomh</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>The action to be triggered if all conditions are fulfilled.</source>
         <translation>An gnìomh gu bhith air a phiobrachadh ma thèid a h-uile suidheachadh a choileanadh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="32" />
+        <location filename="../help/alarms_help.py" line="50" />
         <source>Commands for alarms with an action go here.  Anything after a &amp;#39;#&amp;#39; character is considered a comment and is ignored when processing the alarm.</source>
         <translation>Thèid àitheantan airson innealan-rabhaidh le gnìomh an seo. Thathas den bheachd gur beachd a th’ ann an rud sam bith às dèidh caractar '#' agus thèid dearmad a dhèanamh air nuair a thathar a’ giullachd an rabhaidh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="53" />
         <source>ALARM CONFIGURATION OPTIONS</source>
         <translation>ROGHAINNEAN RIAGHLADH ALARM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/alarms_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/alarms_help.py" line="56" />
         <source>Option</source>
         <translation>Roghainn</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Add</source>
         <translation type="unfinished">Cuir ris</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Adds a new alarm to the bottom of the table.</source>
         <translation>Cuir inneal-rabhaidh ùr gu bonn a’ chlàir.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Insert</source>
         <translation type="unfinished">Cuir a-steach</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Inserts a new alarm above the selected alarm.</source>
         <translation>Cuir a-steach inneal-rabhaidh ùr os cionn an inneal-rabhaidh taghte.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Delete</source>
         <translation type="unfinished">Cuir às</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Deletes the selected alarm.</source>
         <translation>Sguab às an inneal-rabhaidh taghte.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy Table</source>
         <translation type="unfinished">Clàr leth-bhreac</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy the alarm table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Dèan lethbhreac den chlàr rabhaidh ann an cruth taba air a sgaradh chun chlàr-bùird. Roghainn no ALT cliog gus cruth clàr a chopaigeadh chun chlàr bhidio.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>All On</source>
         <translation type="unfinished">Uile air adhart</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>Enables all alarms.</source>
         <translation>Cuir an comas gach inneal-rabhaidh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>All Off</source>
         <translation type="unfinished">Uile dheth</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>Disables all alarms.</source>
         <translation>A’ cur dheth a h-uile inneal-rabhaidh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load</source>
         <translation type="unfinished">Luchdaich</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load alarm definition from a file.</source>
         <translation>Luchdaich a-nuas alarm mìneachadh bho fhaidhle.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save</source>
         <translation type="unfinished">Sàbhail</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save the alarm definitions to a file.</source>
         <translation>Sàbhail na mìneachaidhean rabhaidh gu faidhle.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clear</source>
         <translation type="unfinished">Soilleir</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clears all alarms from the table.</source>
         <translation>A 'glanadh a h-uile inneal-rabhaidh bhon bhòrd.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Help</source>
         <translation type="unfinished">Cuideachadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Opens this window.</source>
         <translation>Fosglaidh an uinneag seo.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>Load from Profile</source>
         <translation>A luchdachadh bho phròifil</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>when ticked will replace the alarm table when loading a profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>nuair a thèid diog a chuir an àite a’ bhòrd rabhaidh nuair a bhios tu a’ luchdachadh pròifil leis na h-innealan-rabhaidh a tha air an stòradh sa phròifil. Mura h-eil inneal-rabhaidh anns a’ phròifil, thèid am bòrd rabhaidh a ghlanadh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>Load from Background</source>
         <translation>Luchdaich sìos bhon chùl</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>when ticked will replace the alarm table when loading a background profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>nuair a thèid diog a chuir an àite a’ chlàr rabhaidh nuair a bhios tu a’ luchdachadh ìomhaigh cùil leis na h-innealan-rabhaidh a tha air an stòradh sa phròifil. Mura h-eil inneal-rabhaidh anns a’ phròifil, thèid am bòrd rabhaidh a ghlanadh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>PopUp TimeOut</source>
         <translation>Ùine a-muigh popup</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>A PopUp will automatically close after this time if the OK button has not been clicked.</source>
         <translation>Dùinidh uinneag popup gu fèin-ghluasadach às deidh na h-ùine seo mura deach am putan OK a bhriogadh.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="54" />
+        <location filename="../help/alarms_help.py" line="72" />
         <source>Alarm Actions</source>
         <translation>Gnìomhan Alarm</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="76" />
         <source>Enter the Command into the Description field of the Alarm.</source>
         <translation>Cuir a-steach an àithne a-steach don raon Tuairisgeul den Alarm.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="20" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Command</source>
         <translation type="unfinished">Òrdugh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Meaning</source>
         <translation>Ciall</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>Pop Up</source>
         <translation type="unfinished">Nochd a-steach</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>&lt;text&gt;</source>
         <translation>&lt;teacsa&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>the text to  be displayed in the pop up</source>
         <translation>an teacsa a thèid a thaisbeanadh anns an pop-up</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>Call Program</source>
         <translation type="unfinished">Prògram gairm</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>A program/script path (absolute or relative)</source>
         <translation>Prògram / slighe sgriobt (iomlan no càirdeach)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>start an external program</source>
         <translation>tòiseachadh air prògram bhon taobh a-muigh</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>Event Button</source>
         <translation type="unfinished">Putan Tachartais</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>&lt;button number&gt;[&gt;&lt;value&gt;],..,&lt;button number&gt;[&gt;&lt;value&gt;]</source>
         <translation>&lt;àireamh a' phutan&gt;[&gt;&lt;luach&gt;],..,&lt;àireamh a' phutan&gt;[&gt;&lt;luach&gt;]</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>triggers the button optional overwriting the button value with &lt;value&gt; (eg. ‘1&gt;10,2,3&gt;100’); the button number comes from the Events Buttons configuration</source>
         <translation>a’ piobrachadh a’ phutan roghainneil a’ sgrìobhadh thairis air luach a’ phutan le &lt;luach&gt; (m.e. ‘1&gt;10,2,3&gt;100’); tha àireamh a’ phutan a’ tighinn bhon rèiteachadh Putanan Tachartasan</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>Slider &lt;1&gt;</source>
         <translation>Sleamhnag &lt;1&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
-        <location filename="../help/alarms_help.py" line="67" />
-        <location filename="../help/alarms_help.py" line="66" />
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="86" />
+        <location filename="../help/alarms_help.py" line="85" />
+        <location filename="../help/alarms_help.py" line="84" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>&lt;value&gt;</source>
         <translation>&lt;luach&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>set the slider for special event nr. 1 to the value</source>
         <translation>suidhich an sleamhnag airson tachartas sònraichte nr. 1 ris an luach</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>Slider &lt;2&gt;</source>
         <translation>Sleamhnag &lt;2&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>set the slider for special event nr. 2 to the value</source>
         <translation>suidhich an sleamhnag airson tachartas sònraichte nr. 2 ris an luach</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>Slider &lt;3&gt;</source>
         <translation>Sleamhnag &lt;3&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>set the slider for special event nr. 3 to the value</source>
         <translation>suidhich an sleamhnag airson tachartas sònraichte nr. 3 ris an luach</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>Slider &lt;4&gt;</source>
         <translation>Sleamhnag &lt;4&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>set the slider for special event nr. 4 to the value</source>
         <translation>suidhich an sleamhnag airson tachartas sònraichte nr. 4 ris an luach</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>START</source>
         <translation type="unfinished">TÒRR</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>trigger START</source>
         <translation>brosnachaidh START</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>DRY</source>
         <translation>TIRIM</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>trigger the DRY event</source>
         <translation>cuir air adhart an tachartas DRY</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>FCs</source>
         <translation type="unfinished">FCan</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>trigger the FCs event</source>
         <translation>brosnachadh tachartas FCs</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>FCe</source>
         <translation>Fce</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>trigger the FCe event</source>
         <translation>cuir air adhart tachartas FCE</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>SCs</source>
         <translation>SCan</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>trigger the SCs event</source>
         <translation>tachartas SCs a bhrosnachadh</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>SCe</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>trigger the SCe event</source>
         <translation>cuir air adhart tachartas SCe</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>DROP</source>
         <translation>DROPACH</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>trigger the DROP event</source>
         <translation>cuir air adhart tachartas DROP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>COOL END</source>
         <translation type="unfinished">CRÌOCH COOL</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>trigger the COOL END event</source>
         <translation>cuir air adhart tachartas COOL END</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>OFF</source>
         <translation>AIRSON</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>trigger OFF</source>
         <translation>brosnachaidh OFF</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>CHARGE</source>
         <translation type="unfinished">ATHARRACHADH</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>trigger the CHARGE event</source>
         <translation>cuir air adhart tachartas CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>RampSoak ON</source>
         <translation>RampSoak AIR</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>turns PID on and switches to RampSoak mode</source>
         <translation>tionndaidh PID air agus tionndaidh gu modh RampSoak</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>RampSoak OFF</source>
         <translation>RampSoak dheth</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>turns PID off and switches to manual mode</source>
         <translation>tionndaidh PID dheth agus tionndaidh gu modh làimhe</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>Set Canvas Color</source>
         <translation type="unfinished">Suidhich dath canabhas</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>&lt;color&gt;</source>
         <translation>&lt;dath&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>sets the canvas to &lt;color&gt;, can be in hex format, e.g. "#ffaa55" or a color name, e.g. "blue"</source>
         <translation>a’ suidheachadh a’ chanabhas gu &lt;color&gt;, faodaidh e a bhith ann an cruth heics, m.e. "#ffaa55" no ainm dath, m.e. "gorm"</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>Reset Canvas Color</source>
         <translation type="unfinished">Ath-shuidhich dath canabhas</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>reset the canvas color to the color specified in Config&gt;&gt;Colors
 canvas color resets automatically at OFF</source>
         <translation>ath-shuidhich dath a’ chanabhas chun an dath a tha air a shònrachadh ann an Config &gt;&gt; Colours
 bidh dath canabhas ag ath-shuidheachadh gu fèin-ghluasadach aig OFF</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="14" />
+        <location filename="../help/programs_help.py" line="32" />
         <source>EXTERNAL PROGRAMS</source>
         <translation>PRÌOMHACHASAN AIRSON</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Link external programs that print temperature when called.  This allows to connect meters that use any program language.
 
 Artisan will start the program each sample period.  The program output must be to stdout (like when using print statements).  The program must exit and must not be persistent.</source>
@@ -6936,137 +6936,137 @@ Artisan will start the program each sample period.  The program output must be t
 Tòisichidh artisan am prògram gach sampall ùine. Feumaidh toradh a’ phrògraim a bhith gu stdout (mar nuair a bhios tu a’ cleachdadh aithrisean clò). Feumaidh am prògram falbh agus chan fhaod e a bhith seasmhach.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>If only one temperature is provided it will be interpreted as BT.  If more than one temperature is provided the values are order dependent with ET first and BT second.</source>
         <translation>Mura h-eil ach aon teòthachd air a thoirt seachad thèid a mhìneachadh mar BT. Ma tha barrachd air aon teòthachd air a thoirt seachad tha na luachan an urra ri òrdugh le ET an toiseach agus BT san dàrna àite.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Data may also be provided to the "Program" extra devices.  Extra device "Program" are the first two values, typically ET and BT.  "Program 34" are the third and fourth values.  Up to 10 values may be supplied.</source>
         <translation>Faodaidh dàta a bhith air a thoirt seachad do na h-innealan a bharrachd "Program" cuideachd. Inneal a bharrachd "Prògram" a 'chiad dà luachan, mar as trice ET agus BT. Is e "Program 34" an treas agus an ceathramh luachan. Faodar suas ri 10 luachan a thoirt seachad.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for single temperature (BT):
 "100.4" (note: "" not needed)</source>
         <translation>Eisimpleir de thoraidhean a dhìth bhon phrògram airson teòthachd singilte (BT):
 "100.4" (nota: "" chan eil feum air)</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT)
 "200.4,100.4" (note: temperatures are separated by a comma "ET,BT")</source>
         <translation>Eisimpleir de thoraidhean a dhìth bhon phrògram airson teòthachd dùbailte (ET, BT)
 "200.4,100.4" (nota: tha an teodhachd air a sgaradh le cromag "ET,BT")</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT) and extra devices (Program and Program 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</source>
         <translation>Eisimpleir de thoraidhean a dh ’fheumar bhon phrògram airson teòthachd dùbailte (ET, BT) agus innealan a bharrachd (Prògram agus Prògram 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Example of a file written in Python called test.py:</source>
         <translation>Eisimpleir de fhaidhle sgrìobhte ann am Python ris an canar test.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: print a string with two numbers separated by a comma</source>
         <translation>#comment: clò-bhuail sreang le dà àireamh air an sgaradh le cromag</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#!/usr/bin/env python</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>print("237.1,100.4")</source>
         <translation>clò-bhualadh ("237.1,100.4")</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Note: In many cases the path to the Python or other language executatable should be provided along with the external program path.  On Windows it is  advised to enclose the paths with quotation marks if there are any spaces, and use forward slashes &amp;#39;/&amp;#39; in the path.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</source>
         <translation>Nota: Ann an iomadh cùis bu chòir an t-slighe chun Python no cànan eile a ghabhas coileanadh a thoirt seachad còmhla ri slighe a’ phrògraim taobh a-muigh. Air Windows thathar a’ moladh na slighean a chuartachadh le comharran-luirg ma tha beàrnan sam bith ann, agus slais air adhart &amp;#39;/&amp;#39; anns an t-slighe.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Under Output a script can be specified which is called per sample interval with 4 arguments, ET, BT, Background ET and Background BT</source>
         <translation> Fo Thoradh faodar sgriobt a shònrachadh ris an canar gach eadar-ama sampall le 4 argamaidean, ET, BT, Cùl-fhiosrachadh ET agus Cùl-fhiosrachadh BT</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> the output script also called if Prog is not selected as input source</source>
         <translation> an sgriobt toraidh ris an canar cuideachd mura tèid Prog a thaghadh mar stòr cuir a-steach</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Example of a file written in Python called out.py:</source>
         <translation> Eisimpleir de fhaidhle sgrìobhte ann am Python ris an canar out.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: adds the script arguments ET, BT, ETB, BTB to "/tmp/out.txt"</source>
         <translation>#comment: cuir na h-argamaidean sgriobt ET, BT, ETB, BTB ri "/tmp/out.txt"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>import sys</source>
         <translation>sys ion-phortadh</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>ET, BT, ETB, BTB = sys.argv[1:]</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>with open("/tmp/out.txt", "w+") as file:</source>
         <translation>le fosgailte ("/tmp/out.txt", "w+") mar fhaidhle:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</source>
         <translation>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB}; &amp; #39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="14" />
+        <location filename="../help/keyboardshortcuts_help.py" line="32" />
         <source>KEYBOARD SHORTCUTS</source>
         <translation>GEÀRR-CHUNNTAS MÒR</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
         <source>Keys</source>
         <translation>Iuchraichean</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="18" />
+        <location filename="../help/keyboardshortcuts_help.py" line="36" />
         <source>Turns ON/OFF Keyboard Shortcuts</source>
         <translation>Tionndaidh air / OFF ath-ghoiridean meur-chlàr</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="19" />
+        <location filename="../help/keyboardshortcuts_help.py" line="37" />
         <source>Starts recording</source>
         <translation>A 'tòiseachadh a' clàradh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="20" />
+        <location filename="../help/keyboardshortcuts_help.py" line="38" />
         <source>Turns artisan OFF</source>
         <translation>Cuiridh seo dheth an neach-ciùird</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="21" />
+        <location filename="../help/keyboardshortcuts_help.py" line="39" />
         <source>Turns artisan ON</source>
         <translation>A’ tionndadh an neach-ciùird AIR</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="22" />
+        <location filename="../help/keyboardshortcuts_help.py" line="40" />
         <source>When Keyboard Shortcuts are ON chooses the current button
 When Keyboard Shortcuts are OFF adds a custom event
 When Meter=NONE opens dialog to manually enter temperatures during roast
@@ -7077,1103 +7077,1103 @@ Nuair a bhios Meter=NONE, bidh iad a’ fosgladh bogsa-deasachaidh gus teòthach
 Nuair a bhios iad AIR, bidh iad a’ tòiseachadh air clàradh.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="23" />
+        <location filename="../help/keyboardshortcuts_help.py" line="41" />
         <source>Change roast event key focus (when Keyboard Shortcuts are ON)</source>
         <translation>Atharraich fòcas iuchair tachartais ròsta (nuair a tha Ath-ghoiridean Meur-chlàir AIR)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="24" />
+        <location filename="../help/keyboardshortcuts_help.py" line="42" />
         <source>Move background (when sliders not visible or when Config&gt;&gt; Events&gt;&gt; Sliders tab&gt;&gt; Keyboard Control is not selected)</source>
         <translation>Gluais cùl-raon (nuair nach eil sleamhnagan rim faicinn no nuair nach eil Config&gt; Tachartasan&gt;&gt; tab Sliders&gt;&gt; Smachd meur-chlàr air a thaghadh)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="25" />
+        <location filename="../help/keyboardshortcuts_help.py" line="43" />
         <source>Autosave</source>
         <translation>Sàbhaladh fèin-ghluasadach</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="26" />
+        <location filename="../help/keyboardshortcuts_help.py" line="44" />
         <source>Autosave + RESET + START</source>
         <translation>Sàbhail gu fèin-ghluasadach + RESET + START</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="27" />
+        <location filename="../help/keyboardshortcuts_help.py" line="45" />
         <source>Toggle mouse cross lines</source>
         <translation>Tog crois-loidhnichean luchag</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="28" />
+        <location filename="../help/keyboardshortcuts_help.py" line="46" />
         <source>Toggle auto axis mode between Roast, BBP+Roast and BBP</source>
         <translation>Tog modh fèin-axis eadar Roast, BBP + Roast agus BBP</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="29" />
+        <location filename="../help/keyboardshortcuts_help.py" line="47" />
         <source>Toggle xy cursor mode (off/temp/delta)</source>
         <translation>Tog modh cùrsair xy (dheth/temp/delta)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="30" />
+        <location filename="../help/keyboardshortcuts_help.py" line="48" />
         <source>Toggle xy cursor clamp mode (off/BT/ET/BTB/ETB)</source>
         <translation>Tog modh clamp cùrsair xy (dheth / BT / ET / BTB / ETB)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="49" />
         <source>Toggle LCD cursor (off/profile/background)</source>
         <translation>Tog cùrsair LCD (dheth / pròifil / cùl-raon)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="32" />
+        <location filename="../help/keyboardshortcuts_help.py" line="50" />
         <source>Shows/Hides Controls</source>
         <translation>A’ sealltainn/a’ falach smachdan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="33" />
+        <location filename="../help/keyboardshortcuts_help.py" line="51" />
         <source>Shows/Hides LCD Readings</source>
         <translation>A’ sealltainn/a’ falach leughaidhean LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="34" />
+        <location filename="../help/keyboardshortcuts_help.py" line="52" />
         <source>Shows/Hides Mini Event editor</source>
         <translation>A’ sealltainn/a’ falach deasaiche tachartais bheag</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="53" />
         <source>Shows/Hides Event Buttons</source>
         <translation>A’ sealltainn/a’ falach putanan tachartais</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="36" />
+        <location filename="../help/keyboardshortcuts_help.py" line="54" />
         <source>Shows/Hides Extra Event Buttons</source>
         <translation>A’ sealltainn/a’ falach putanan tachartais a bharrachd</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="37" />
+        <location filename="../help/keyboardshortcuts_help.py" line="55" />
         <source>Shows/Hides Event Sliders</source>
         <translation>A’ sealltainn/a’ falach sleamhnagan tachartais</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="38" />
+        <location filename="../help/keyboardshortcuts_help.py" line="56" />
         <source>Toggle PID mode</source>
         <translation>Tog am modh PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="39" />
+        <location filename="../help/keyboardshortcuts_help.py" line="57" />
         <source>Load background profile</source>
         <translation>Luchdaich a-nuas cùl-pròifil</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="40" />
+        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Remove background profile</source>
         <translation>Thoir air falbh pròifil cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="41" />
+        <location filename="../help/keyboardshortcuts_help.py" line="59" />
         <source>Toggle foreground curves “show full”</source>
         <translation>Tog lùban aghaidh na deilbh “seall làn”</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="42" />
+        <location filename="../help/keyboardshortcuts_help.py" line="60" />
         <source>Toggle background curves “show full”</source>
         <translation>Tog lùban cùl-raoin “seall làn”</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="43" />
+        <location filename="../help/keyboardshortcuts_help.py" line="61" />
         <source>Load alarms
 (Expert and Standard modes)</source>
         <translation>Luchdaich innealan-rabhaidh (modhan eòlach is àbhaisteach)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="44" />
+        <location filename="../help/keyboardshortcuts_help.py" line="62" />
         <source>Changes Event Button Palettes
 (Can be disabled or enabled in Expert mode Config&gt;&gt; Events&gt;&gt; Palettes&gt;&gt; Switch Using Number Keys and Cmd)</source>
         <translation>Atharraich Paileatan Putan Tachartais
 (Faodar a dhì-chomasachadh no a chomasachadh ann am modh Eòlaiche Config&gt;&gt; Tachartasan&gt;&gt; Paileatan&gt;&gt; Gluais a’ cleachdadh iuchraichean Àireamh agus Cmd)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="45" />
+        <location filename="../help/keyboardshortcuts_help.py" line="63" />
         <source>Application ScreenShot
 (Expert and Standard modes)</source>
         <translation>Dealbh-sgrìn den aplacaid
 (Modhan eòlach is àbhaisteach)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="64" />
         <source>Desktop ScreenShot
 (Expert and Standard modes)</source>
         <translation>Dealbh-sgrìn den deasg (modhan eòlach is àbhaisteach)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="47" />
+        <location filename="../help/keyboardshortcuts_help.py" line="65" />
         <source>Quick Special Event Entry.  The keys q,w,e, and r correspond to special events 1,2,3 and 4. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Inntrigeadh Tachartas Sònraichte Luath.  Tha na h-iuchraichean q, w,e, agus r a' freagairt ri tachartasan sònraichte 1,2,3 agus 4. Tha an &lt;value&gt; ùr air a stèidheachadh leis an iuchair ENTER/RETURN. Faodar an figear mu dheireadh a thoirt air falbh le bhith a’ cleachdadh an iuchair backspace.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="48" />
+        <location filename="../help/keyboardshortcuts_help.py" line="66" />
         <source>Quick PID SV Entry. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Ùrachadh luath air ìre PID SV. Tha an &lt;value&gt; ùr air a stèidheachadh leis an iuchair ENTER/RETURN. Faodar an figear mu dheireadh a thoirt air falbh le bhith a’ cleachdadh an iuchair backspace.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="49" />
+        <location filename="../help/keyboardshortcuts_help.py" line="67" />
         <source>Fire custom event button action. Value is a two digit number indicating the button number.</source>
         <translation>Teine gnìomh putan tachartas àbhaisteach. Is e luach àireamh dà fhigear a tha a’ comharrachadh àireamh a’ phutan.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="50" />
+        <location filename="../help/keyboardshortcuts_help.py" line="68" />
         <source>Full Screen Mode</source>
         <translation>Modh làn-sgrìn</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="53" />
+        <location filename="../help/keyboardshortcuts_help.py" line="71" />
         <source>ADDITIONAL SHORTCUTS</source>
         <translation>SGEULAICHE NAN CAOL</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Key/mouse stroke(s)</source>
         <translation>stròc(ean) iuchair/luch</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Where</source>
         <translation>Càite</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Additional Information</source>
         <translation>Fiosrachadh a bharrachd</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>⌘+F [Mac]
 CTRL+F [Win]</source>
         <translation>⌘+F [Mac]
 CTRL+F [Buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Move cursor to the Search box</source>
         <translation>Gluais an cursair chun bhogsa Rannsachaidh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Return/Enter key to execute the search</source>
         <translation>Till/Cuir a-steach iuchair gus an rannsachadh a dhèanamh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Click on Roast Title</source>
         <translation>Briog air Tiotal Ròsta</translation>
     </message>
     <message>
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <location filename="../help/keyboardshortcuts_help.py" line="79" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Graph</source>
         <translation type="unfinished">Graf</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Open Roast Properties</source>
         <translation>Togalaichean Ròsta Fosgailte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Double click on Roast Title</source>
         <translation>Dèan briogadh dùbailte air tiotal ròsta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Open the roast on the artisan platform</source>
         <translation>Fosgail an ròst air àrd-ùrlar an neach-ciùird</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Requires an account on the artisan platform</source>
         <translation>Feumaidh cunntas air àrd-ùrlar nan luchd-ciùird</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Double click on Background Profile Title</source>
         <translation>Briog dà uair air Tiotal Pròifil Cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Graph &amp; Designer</source>
         <translation>Grafaigeachd &amp; Dealbhadair</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Toggle Show/Hide Background Profile</source>
         <translation>Toggle Show/Falaich Pròifil Cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Only when a Background profile is loaded</source>
         <translation>Is ann dìreach nuair a thèid pròifil Cùl-fhiosrachadh a luchdachadh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>OPTION click on Background Profile Title  [Mac]
 ALT click on Background Profile Title [Win]</source>
         <translation>ROGHAINN cliog air Tiotal Pròifil a’ Chùl-fhiosrachaidh [Mac]
 ALT cliog air Tiotal Pròifil a’ Chùl-fhiosrachaidh [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>Toggle Playback Events</source>
         <translation>Tog tachartasan Playback</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Double click on Graph canvas</source>
         <translation>Briog dà uair air canabhas grafa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Auto zoom out to show min and max of temperature curves
 Double click again to zoom in to original view</source>
         <translation>Gluasad a-mach gu fèin-ghluasadach gus na lùban teòthachd as ìsle agus as àirde a shealltainn
 Cliog dùbailte a-rithist gus gluasad a-steach don t-sealladh tùsail</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Right click on BT curve</source>
         <translation>Dèan briogadh deas air lùb BT</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Place or re-place events</source>
         <translation>Cuir air dòigh no cuir air ais tachartasan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Right click on timer</source>
         <translation>Dèan briogadh deas air an timer</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Toggle super mode</source>
         <translation>Tog am modh super</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Right click on characteristics line below graph</source>
         <translation>Dèan briogadh deas air loidhne feartan fon ghraf</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Toggle set of characteristics displayed</source>
         <translation>Tog seata de fheartan a tha air an taisbeanadh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Characteristics must be enabled in Config&gt;&gt; Statistics</source>
         <translation>Feumaidh feartan a bhith air an comasachadh ann an Config &gt;&gt; Staitistig</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Click on artisan account button (when not red)</source>
         <translation>Briog air a’ phutan cunntas neach-ciùird (nuair nach eil e dearg)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Toggle connect/disconnect to the artisan platform</source>
         <translation>Toglaich ceangal/dì-cheangal ris an àrd-ùrlar artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Click on artisan account button (when it is red)</source>
         <translation>Briog air a’ phutan cunntas neach-ciùird (nuair a tha e dearg)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Sync the roast with the artisan platform</source>
         <translation>Sioncronaich an ròst leis an àrd-ùrlar ciùird</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>⌘ click on artisan account button [Mac]
 CTRL click on artisan account button [Win]</source>
         <translation>⌘ briog air a’ phutan cunntas neach-ciùird [Mac]
 CTRL briog air a’ phutan cunntas neach-ciùird [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>When connected to the platform, disconnect and clear credentials</source>
         <translation>Nuair a bhios tu ceangailte ris an àrd-ùrlar, dì-cheangail agus glan na teisteanasan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>OPTION click on artisan account button [Mac]
 ALT click on artisan account button [Win]</source>
         <translation>ROGHAINN cliog air putan cunntas neach-ciùird [Mac]
 ALT cliog air putan cunntas neach-ciùird [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>Generate email message with Artisan Logs</source>
         <translation>Cruthaich teachdaireachd post-d le Artisan Logs</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>⌘+OPTION click on artisan account button [Mac]
 CTRL+ALT click on artisan account button [Win]</source>
         <translation>⌘+OPTION cliog air putan cunntas neach-ciùird [Mac]
 CTRL+ALT cliog air putan cunntas neach-ciùird [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>Toggle debug logging mode</source>
         <translation>Tog modh logaidh deasbaid</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>OPTION File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Win]</source>
         <translation>OPTION File&gt;&gt; Ùr&gt;&gt; &lt;recent-ròsta&gt; [Mac]
 Faidhle ALT&gt;&gt; Ùr&gt;&gt; &lt;roast-ròsta o chionn ghoirid&gt; [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>Sets roast properties to &lt;recent-roast&gt; without starting a new roast</source>
         <translation>Suidhich feartan ròsta gu &lt;rosta-ròsta&gt; o chionn ghoirid gun ròsta ùr a thòiseachadh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Click on LCD</source>
         <translation>Cliog air LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Hide or Show corresponding Curve</source>
         <translation>Falaich no Seall an lùb co-fhreagarrach</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>In OFF state this changes the Artisan Settings, in ON/START states the change is temporary until OFF state</source>
         <translation>Ann an staid OFF bidh seo ag atharrachadh Roghainnean an Luchd-ciùird, ann an staidean ON/START bidh an t-atharrachadh sealach gus an tèid a staid OFF.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Click on label in the Legend</source>
         <translation>Cliog air leubail anns an Legend</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Only in OFF state when the Legend is displayed</source>
         <translation>A-mhàin ann an staid OFF nuair a thèid an Uirsgeul a thaisbeanadh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>OPTION click &amp;#39;RESET&amp;#39; Button [Mac]
 ALT click &amp;#39;RESET&amp;#39; Button [Win]</source>
         <translation>ROGHA briogadh air &amp;#39;Ath-shuidhich&amp;#39; Putan [Mac]
 ALT cliog air &amp;#39;Ath-Shocraigh&amp;quot; Putan [buaidh]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>Detach IO Phidgets</source>
         <translation>Thoir air falbh IO Phidgets</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>⌘ click &amp;#39;CONTROL&amp;#39; Button [Mac]
 CTRL click &amp;#39;CONTROL&amp;#39; Button [Win]</source>
         <translation>⌘ cliog air &amp;#39;CONTROL&amp;#39; Putan [Mac]
 Cliog air CTRL &amp; #39;CONTROL&amp;quot; Putan [buaidh]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Toggle PID Standby on and off</source>
         <translation>Tog PID Standby air agus dheth</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Device = Fuji or Delta</source>
         <translation>Inneal = Fuji no Delta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Opens PID dialog</source>
         <translation>A 'fosgladh còmhradh PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Device = Hottop</source>
         <translation>Inneal = Hottop</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Toggle PID</source>
         <translation>Tog PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Device = &lt;all others&gt;, Control enabled in Expert mode: Config&gt;&gt; Device</source>
         <translation>Inneal = &lt;càch uile&gt;, Smachd air a chomasachadh ann am modh Eòlaiche: Rèiteachadh&gt;&gt; Inneal</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>PLUS, MINUS</source>
         <translation>A BHARRACHD, LÙGHDACH</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>Increase or Decrease PID lookahead</source>
         <translation>Meudaich no lùghdaich PID ro-shealladh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>⌘+PLUS, ⌘+MINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Win]</source>
         <translation>⌘+PLUS, ⌘+MINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Increase or Decrease Graph Resolution %</source>
         <translation>Meudaich no Lùghdaich Fuasgladh Graf %</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Same as Config&gt;&gt; Curves&gt;&gt; UI tab&gt;&gt; Graph % +/-</source>
         <translation>Coltach ri Config&gt;&gt; Curves&gt;&gt; tab UI&gt;&gt; Graf % +/-</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Click on a custom Event</source>
         <translation>Briog air Tachartas gnàthaichte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Select a custom Event</source>
         <translation>Tagh tachartas gnàthaichte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Event time highlighted with vertical yellow line</source>
         <translation>Àm an tachartais air a chomharrachadh le loidhne bhuidhe dhìreach</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Graph when Event selected</source>
         <translation>Graf nuair a tha Tachartas air a thaghadh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Increase or Decrease Event value</source>
         <translation>Meudaich no Lùghdaich luach an Tachartais</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>BACKSPACE</source>
         <translation>SPÀS-AIR-AIS</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>Delete the selected Event</source>
         <translation>Sguab às an tachartas taghte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>ESC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>Deselect the custom Event</source>
         <translation>Dì-thagh an tachartas gnàthaichte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Any dialog</source>
         <translation>Còmhradh sam bith</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Closes the dialog</source>
         <translation>A’ dùnadh an deasbaid</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Full-screen mode</source>
         <translation>Modh làn-sgrìn</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Ends full-screen mode</source>
         <translation>A’ crìochnachadh modh làn-sgrìn</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>ESC or SHIFT+SPACE</source>
         <translation>ESC no SHIFT+SPACE</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Graph / dashboard</source>
         <translation>Graf / deas-bhòrd</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Toggles between graph and dashboard</source>
         <translation>A’ gluasad eadar graf agus deas-bhòrd</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>TAB</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Graph when Sliders visible</source>
         <translation>Graf nuair a chithear Sliders</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Sequence slider select</source>
         <translation>Taghadh sleamhnag sreath</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be turned off (ENTER)</source>
         <translation>Feumaidh Smachd Meur-chlàir a bhith air a chomasachadh ann am modh Eòlaiche: Rèiteachadh &gt;&gt; Tachartasan &gt;&gt; Sleamhnagan
 Feumaidh Ath-ghoiridean Meur-chlàir a bhith dheth (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>UP,DOWN,RIGHT,LEFT</source>
         <translation>Suas, Sìos, DEAS, Clì</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>Increment selected slider up or down by step amount</source>
         <translation>Meudaich sleamhnag taghte suas no sìos le ìre ceum</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Win]</source>
         <translation>OPTION+UP, OPTION+down [Mac]
 DUILLEAG, DUILLEAG sìos [buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>Increment selected slider up or down by 10</source>
         <translation>Meudaich sleamhnag taghte suas no sìos le 10</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>HOME,END</source>
         <translation>DACHAIGH, CRÌOCH</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Set selected slider to minimum or maximum value</source>
         <translation>Suidhich sleamhnag taghte chun luach as ìsle no as àirde</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Feumaidh Smachd Meur-chlàir a bhith air a chomasachadh ann am modh Eòlaiche: Rèiteachadh &gt;&gt; Tachartasan &gt;&gt; Sleamhnagan
 Feumaidh Ath-ghoiridean Meur-chlàir a bhith air an cur à comas (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Click on timer</source>
         <translation>Cliog air timer</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator
 (Expert mode)</source>
         <translation>Simulator (Modh eòlaiche)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Toggle Pause/Continue Simulation</source>
         <translation>Toggle Pause/Lean air adhart le samhladh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator speed may be changed while paused (hold shift  (1x), OPTION/ALT (2x) or COMMAND/CTRL (4x) on restart).</source>
         <translation>Faodar astar an t-samhlaiche atharrachadh fhad ’s a tha e air stad (cùm sìos shift (1x), OPTION/ALT (2x) no COMMAND/CTRL (4x) nuair a thòisicheas tu a-rithist).</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>OPTION Tools&gt;&gt;Simulator [Mac]
 ALT Tools&gt;&gt;Simulator [Win]</source>
         <translation>Innealan ROGHA &gt;&gt; Simulator [Mac]
 Innealan ALT &gt;&gt; Simulator [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Graph/Simulator
 (Expert mode)</source>
         <translation>Graf/Samhlaiche (Modh Eòlaiche)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Start or change Simulator speed to 2x mode</source>
         <translation>Tòisich no atharraich astar Simulator gu modh 2x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>⌘ Tools&gt;&gt;Simulator [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</source>
         <translation>⌘ Innealan &gt;&gt; Simulator [Mac]
 Innealan CTRL &gt;&gt; Simulator [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>Start or change Simulator speed to 4x mode</source>
         <translation>Tòisich no atharraich astar Simulator gu modh 4x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>⌘+L [Mac]
 CTRL+L [Win]</source>
         <translation>⌘+L [Mac]
 CTRL+L [Buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Roast Properties Roast tab
 (Expert and Standard modes)</source>
         <translation>Togalaichean Ròstadh Taba Ròstadh
 (Modhan Eòlaiche is Àbhaisteach)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Open volume calculator</source>
         <translation>Fosgail àireamhair tomhas-lìonaidh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>OPTION click Stock [Mac]
 ALT click Stock [Win]</source>
         <translation>ROGHA cliog air Stoc [Mac]
 ALT cliog air Stock [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Roast Properties Roast tab</source>
         <translation>Togalaichean Ròstadh taba Ròstadh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Show inventory stock in alternate weight unit from artisan setting (imperial &lt;-&gt; metric)</source>
         <translation>Seall stoc clàr-stuthan ann an aonad cuideam eile bhon t-suidheachadh ciùird (ìmpireil &lt;-&gt; meatrach)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Requires a connection to the artisan platform</source>
         <translation>Feumaidh ceangal ris an àrd-ùrlar ciùird</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>OPTION click  &amp;#39;+&amp;#39;  button [Mac]
 ALT click  &amp;#39;+&amp;#39;  button [Win]</source>
         <translation>ROGHA briogadh air &amp;#39;+&amp;#39; putan [Mac]
 ALT briog air &amp; #39;+&amp;quot; putan [buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>Adds Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole, and Color Ground to the recent roast</source>
         <translation>A’ cur cuideam air a ròstadh, air a ròstadh gu ìre, air a ròstadh le taiseachd, air an dath gu h-iomlan, agus air an talamh dath ris an ròst o chionn ghoirid</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>⌘+I [Mac]
 CTRL+I [Win]</source>
         <translation>⌘+ mi [Mac]
 CTRL+I [Bhuannaich]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Adds scale weight to Green Weight field (same action as &amp;#39;in&amp;#39; button)</source>
         <translation>A’ cur cuideam sgèile ris an raon Cuideam Uaine (an aon ghnìomh ris a’ phutan &amp; # 39; ann&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Requires a connected scale</source>
         <translation>Tha feum air sgèile ceangailte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>⌘+O [Mac]
 CTRL+O [Win]</source>
         <translation>⌘+O [Mac]
 CTRL+O [Buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>Adds scale weight to Roasted Weight field (same action as &amp;#39;out&amp;#39; button)</source>
         <translation>A’ cur cuideam sgèile ris an raon Cuideam Ròsta (an aon ghnìomh ris a’ phutan &amp;quot;out&amp;quot;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>⌘+P [Mac]
 CTRL+P [Win]</source>
         <translation>⌘+P [Mac]
 CTRL+P [Buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>Clear accumulated scale weight preview display (same as clicking on the preview display)</source>
         <translation>Taisbeanadh ro-shealladh cuideam sgèile cruinnichte soilleir (an aon rud ri cliogadh air an taisbeanadh ro-shealladh)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Enter</source>
         <translation>Cuir a-steach</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Roast Properties Roast Tab
 Volume Calculator Unit, Green Unit  Weight or Roasted Unit Weight field</source>
         <translation>Feartan ròsta tab ròsta
 Aonad àireamhair tomhas-lìonaidh, cuideam aonad uaine no raon cuideam aonad ròsta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Overwrite with current scale weight (same action as &amp;#39;unit&amp;#39;, &amp;#39;in&amp;#39;, &amp;#39;out&amp;#39; buttons)</source>
         <translation>Dèan ath-sgrìobhadh leis a’ chuideam sgèile gnàthach (an aon ghnìomh ri putanan &amp; #39;aonad &amp;quot;, &amp;quot;ann an&amp;quot;, &amp;quot;out&amp;quot;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Roast Properties Roast tab
 Green Weight  or Roasted Weight field</source>
         <translation>Roast Properties Roast tab
 Cuideam Uaine no Raon Cuideam Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Overwrite with current scale weight</source>
         <translation>Dèan ath-sgrìobhadh le cuideam sgèile gnàthach</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>⌘+C [Mac]
 CTRL+C [Win]</source>
         <translation>⌘+C [Mac]
 CTRL+C [Buann]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Roast Properties Data tab</source>
         <translation>Clàr Dàta Roast Properties</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Copy table</source>
         <translation>Dèan lethbhreac den chlàr</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Click on Energy / CO2 result area</source>
         <translation>Cliog air raon toraidh Energy / CO2</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Roast Properties Energy tab</source>
         <translation>Taba Lùth Togalaichean Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Toggle &amp;#39;per kg green coffee&amp;#39; result for Batch or Roast</source>
         <translation>Tog &amp; #39;per kg cofaidh uaine &amp; # 39; toradh airson Baidse no Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>OPTION click &amp;#39;Copy Table&amp;#39; Button [Mac]
 ALT click &amp;#39;Copy Table&amp;#39; Button [Win]</source>
         <translation>ROGHA briogadh air &amp;quot;Dèan lethbhreac den chlàr&amp;quot; Putan [Mac]
 Cliog air ALT &amp; #39;Dèan lethbhreac den chlàr&amp;quot; Putan [buaidh]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>Various</source>
         <translation>Caochladh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>For various tables this copies the table in tabular form</source>
         <translation>Airson diofar chlàran bidh seo a’ dèanamh lethbhreac den chlàr ann an cruth clàir</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Click on Home Icon
 While recording only</source>
         <translation>Cliog air Ìomhaigh Dachaigh
 Nuair a bhios tu a’ clàradh a-mhàin</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Navigation Toolbar</source>
         <translation>Inneal seòlaidh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Toggle Zoom Follow (automatic panning)</source>
         <translation>Toggle Zoom Follow (panning fèin-ghluasadach)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Zoom action while recording sets Follow ON</source>
         <translation>Gluais an gnìomh fhad ‘s a tha thu a’ clàradh seataichean Lean ON</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Hold Shift+Option [Mac]
 Hold Shift+Alt [Win]</source>
         <translation>Cùm Shift + Roghainn [Mac]
 Cùm Shift + Alt [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>When starting Artisan</source>
         <translation>Nuair a thòisicheas tu Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Skip Settings Load</source>
         <translation>Leum Roghainnean Luchdaich</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>When quitting Artisan</source>
         <translation>Nuair a dh'fhàgas tu Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>Skip Settings Save</source>
         <translation>Sguab às Roghainnean Sàbhail</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>When opening a profile (.alog file)</source>
         <translation>Nuair a dh'fhosglas tu pròifil (faidhle .alog)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>Skip creating settings cache and ask user to apply existing settings or settings from profile</source>
         <translation>Thoir leum air cruthachadh tasgadan roghainnean agus iarr air an neach-cleachdaidh na roghainnean no na roghainnean a tha ann mu thràth a chuir an sàs bhon phròifil</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="129" />
         <source>MENU SHORTCUTS</source>
         <translation>Ath-ghoiridean Clàr-taice</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
         <source>Menu</source>
         <translation>Clàr-taice</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>File</source>
         <translation type="unfinished">Faidhle</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>Open</source>
         <translation type="unfinished">Fosgailte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
         <source>Save As...</source>
         <translation type="unfinished">Sàbhail Mar ...</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
         <source>Print</source>
         <translation>Clò-bhuail</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Edit</source>
         <translation type="unfinished">Deasaich</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Cut</source>
         <translation type="unfinished">Gearr</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
         <source>Copy</source>
         <translation type="unfinished">Leth-bhreac</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
         <source>Paste</source>
         <translation>Cuir a-steach</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Roast</source>
         <translation type="unfinished">Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Open Roast Properties dialog</source>
         <translation>Fosgail còmhradh Roast Properties</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
         <source>Open Profile Background dialog</source>
         <translation>Còmhradh Cùl-fhiosrachadh Pròifil Fosgailte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Roast
 (Expert and Standard modes)</source>
         <translation>Ròstadh (Modhan Eòlaiche is Coitcheann)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Switch Profiles (Foreground&lt;=&gt;Background)</source>
         <translation>Pròifilean suidse (aghaidh &lt;=&gt; Cùl-fhiosrachadh)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Config
 (Expert mode)</source>
         <translation>Rèiteachadh (Modh eòlaiche)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Open Devices dialog</source>
         <translation>Open Devices còmhradh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
         <source>Open Curves dialog</source>
         <translation>Còmhradh fosgailte Curves</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Config
 (Expert and Standard modes)</source>
         <translation>Rèiteachadh (Modhan Eòlaiche is Coitcheann)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Open Events dialog</source>
         <translation>Fosgail còmhradh Tachartasan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
         <source>Open Alarms dialog</source>
         <translation>Fosgail còmhradh Alarms</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
         <source>Open Axes dialog</source>
         <translation>Còmhradh fosgailte Axes</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Tools
 (Expert mode)</source>
         <translation>Innealan (Modh eòlaiche)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Analyzer Auto All</source>
         <translation>Auto analyzer a h-uile</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
         <source>Analyzer Clear Results</source>
         <translation>Mion-sgrùdaire Toraidhean soilleir</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>View</source>
         <translation type="unfinished">Sealladh</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>Show/Hide Large Main LCDs</source>
         <translation>Seall/Falaich Prìomh LCDs Mòr</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
         <source>Toggle Full Screen Mode</source>
         <translation>Gluais Modh Làn-sgrìn</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
         <source>Open QuickStart Guide in the system browser</source>
         <translation>Fosgail QuickStart Guide ann am brabhsair an t-siostaim</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="14" />
+        <location filename="../help/transposer_help.py" line="32" />
         <source>TRANSPOSER</source>
         <translation>TRANSPÒSAIR</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="18" />
+        <location filename="../help/transposer_help.py" line="36" />
         <source>The Transposer allows to map the current profile w.r.t. the time and temperature axis by setting targets time and temperature at major events like yellow point (DRY END) or first crack (FC START) or for time transformations also by target phases duration. Temperature transformation are only applied to the bean temperature (BT) curve while time transformations are applied to the whole profile.
 
 Three different mapping methods are available to compute from the current profile and the given targets a resulting profile. The linear and quadratic mappings are continuous functions while the discrete option is defined stepwise between the given source/target pairs and extended at the borders
@@ -8186,12 +8186,12 @@ Tha trì dòighean mapaidh eadar-dhealaichte rim faighinn airson obrachadh a-mac
 Le bhith a’ putadh air a’ phutan “Cuir a-steach” cuir a’ mhapa coimpiutaireachd gnàthach ris a’ phròifil luchdaichte airson sgrùdadh. Bidh "Ath-shuidheachadh" a 'tilleadh gu cruth tùsail a' phròifil. Le bhith a’ fàgail an Transposer le “OK” buinidh am mapadh gnàthach ris a’ phròifil. Le bhith a’ fàgail an Transposer le “Sguir dheth” tillidh e chun phròifil a chaidh a luchdachadh an toiseach gun atharrachadh.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="21" />
+        <location filename="../help/transposer_help.py" line="39" />
         <source>EXAMPLE 1: ADJUST TOTAL ROAST TIME</source>
         <translation>Eisimpleir 1: atharraich an ùine ròsta iomlan</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="25" />
+        <location filename="../help/transposer_help.py" line="43" />
         <source>You might want to re-roast a profile, but extended/restricted to a total length of 10:00. 
 
 Load the profile and start the Transposer under Tools. Enter our target roast time of "10:00" minutes into the target DROP field under Time and select "linear" as mapping. Check the resulting times of the main events in the time tables last row, press "Apply" to view the transposed profile in the graph. If you are happy with the result, press "OK" and save the newly generated transposed profile such that you can use it as a template for future roasts.</source>
@@ -8200,12 +8200,12 @@ Load the profile and start the Transposer under Tools. Enter our target roast ti
 Luchdaich am pròifil agus tòisich air an Transposer fo Innealan. Cuir a-steach ar n-ùine ròsta targaid de "10:00" mionaidean a-steach don raon DROP targaid fo Àm agus tagh "sreathach" mar mhapadh. Thoir sùil air na h-amannan a thig às de na prìomh thachartasan anns na clàran-ama san t-sreath mu dheireadh, brùth "Cuir a-steach" gus am pròifil tar-chuir sa ghraf fhaicinn. Ma tha thu toilichte leis a’ bhuil, brùth “OK” agus sàbhail am pròifil a chaidh a chruthachadh às ùr gus an urrainn dhut a chleachdadh mar theamplaid airson ròstagan san àm ri teachd.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="28" />
+        <location filename="../help/transposer_help.py" line="46" />
         <source>EXAMPLE 2: MAP BETWEEN TWO ROASTING MACHINES</source>
         <translation>Eisimpleir 2: MAP eadar dà inneal-ròstadh</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="32" />
+        <location filename="../help/transposer_help.py" line="50" />
         <source>Transpose temperature readings from your smaller machine to your larger machine assuming on your larger machine the DRY and FC START events happen at different temperatures than on your smaller one.
 
 Load the profile recorded on the smaller machine and open the Transposer. Select the linear mapping and put the DRY and FC START target temperatures as observed on your larger machine into the into the corresponding fields under BT. Underneath the table you see the calculated symbolic formula that can be copy-pasted into the BT symbolic formula under Config &gt;&gt; Devices to adjust the computed mapping automatically while roasting on your smaller machine to see the temperature reading as you expect them on the larger machine.</source>
@@ -8214,1140 +8214,1140 @@ Load the profile recorded on the smaller machine and open the Transposer. Select
 Luchdaich am pròifil clàraichte air an inneal nas lugha agus fosgail an Transposer. Tagh am mapadh sreathach agus cuir an teòthachd targaid DRY agus FC START mar a chaidh fhaicinn air an inneal as motha agad a-steach do na raointean co-fhreagarrach fo BT. Fon bhòrd chì thu am foirmle samhlachail àireamhaichte a ghabhas leth-bhreac a-steach don fhoirmle samhlachail BT fo Config &gt;&gt; Innealan gus am mapadh àireamhaichte atharrachadh gu fèin-ghluasadach fhad ‘s a tha thu a’ ròstadh air an inneal nas lugha agad gus an teòthachd fhaicinn a’ leughadh mar a tha thu an dùil air an inneal nas motha .</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="14" />
+        <location filename="../help/eventsliders_help.py" line="32" />
         <source>EVENT CUSTOM SLIDERS</source>
         <translation>TACHARTAS SLÀTHAIR</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="17" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="35" />
         <source>Column</source>
         <translation>Colbh</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Event</source>
         <translation type="unfinished">Tachartas</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Hide or show the corresponding slider.</source>
         <translation>Falaich no seall an sleamhnag co-fhreagarrach.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="19" />
+        <location filename="../help/eventsliders_help.py" line="37" />
         <source>Perform an action on the slider release.</source>
         <translation>Dèan gnìomh air an sgaoileadh sleamhnag.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="20" />
+        <location filename="../help/eventsliders_help.py" line="38" />
         <source>Command to perform, depends on the Action type. (&amp;#39;{}&amp;#39; is replaced by the slider value*Factor + Offset)</source>
         <translation>Òrdugh airson coileanadh, an urra ris an t-seòrsa Gnìomh. (tha luach an t-sleamhnachaidh * Factor + Offset na àite &amp; #39;{}&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset</source>
         <translation>Co-rèiteachadh</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset to be added to the Slider value (after scaling by Factor).</source>
         <translation>Offset ri chur ris an luach Slider (às deidh sgèileadh le Factor).</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Factor</source>
         <translation>Factar</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Scale factor, Slider value is multiplied by this value.</source>
         <translation>Factor sgèile, tha luach Slider air iomadachadh leis an luach seo.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Min</source>
         <translation type="unfinished">Mion</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Sets the minimum value for the range of the slider.</source>
         <translation>Suidhich an luach as ìsle airson raon an t-sleamhnachaidh.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Max</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Sets the maximum value for the range of the slider.</source>
         <translation>Suidhich an luach as àirde airson raon an t-sleamhnachaidh.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>Course</source>
         <translation>Cùrsa</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>When ticked the slider moves in steps of 10.</source>
         <translation>Nuair a thèid strìochag a dhèanamh, gluaisidh an sleamhnag ann an ceumannan 10.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
+        <location filename="../help/eventsliders_help.py" line="44" />
         <source>Should be ticked when the slider&amp;#39;s value is a temperature to allow Artisan to properly scale the value between Centigrade and Fahrenheit.</source>
         <translation>Bu chòir diog a dhèanamh nuair a tha luach an t-sleamhnachaidh na theodhachd gus leigeil le Artisan an luach eadar Centigrade agus Fahrenheit a sgèileadh gu ceart.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/energy_help.py" line="64" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Unit</source>
         <translation type="unfinished">Aonad</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Optional text used in annotations to the the units used for the slider value.</source>
         <translation>Teacs roghainneil air a chleachdadh ann an notaichean air na h-aonadan a thathar a’ cleachdadh airson luach an t-sleamhnachaidh.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="90" />
-        <location filename="../help/eventsliders_help.py" line="30" />
+        <location filename="../help/eventbuttons_help.py" line="108" />
+        <location filename="../help/eventsliders_help.py" line="48" />
         <source>COMMANDS</source>
         <translation>ORDAN</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by (value*factor + offset). In all slider command actions, but for IO, VOUT, S7 and RC Commands, the bound value is converted from a float to an int.
 </source>
         <translation>Thoir an aire: faodar “{}” a chleachdadh mar neach-àite, thèid (luach * factor + offset) a chuir na àite. Anns a h-uile gnìomh àithne sleamhnag, ach airson IO, VOUT, S7 agus RC Command, tha an luach ceangailte air a thionndadh bho fhlot gu int.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: The placeholders {ET}, {BT}, {time}, {ETB}, {BTB}, and {WEIGHTin} will be substituted by the current ET, BT, time, ET background, BT background value, and batch size (in g) in Serial/Artisan/CallProgram/MODBUS/S7/WebSocket commands
 </source>
         <translation>Nota: Thèid an luchd-àite {ET}, {BT}, {time}, {ETB}, {BTB}, agus {WEIGHTin} an àite an ET gnàthach, BT, ùine, cùl-raon ET, luach cùl-fhiosrachaidh BT, agus meud baidse (ann an g) ann an òrdughan Serial/Artisan/CallProgram/MODBUS/S7/WebSocket
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Nota: faodar òrdughan a chuir ann an òrdugh, air an sgaradh le leth-choloin mar ann an “&lt;cmd1&gt;; &lt;cmd2&gt;; &lt;cmd3&gt;”
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Thoir an aire: ann an òrdughan PHIDGET, tha am foirm &lt;hub_serial&gt; [: &lt;hub_port&gt;] anns a’ pharameter roghnach &lt;sn&gt;] a’ ceadachadh iomradh a thoirt air HUB Phidget sònraichte le bhith a’ toirt seachad an àireamh sreathach aige, agus gu roghnach a’ sònrachadh àireamh a’ phuirt a tha am modal air a bheilear a’ ceangal ris .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in YOCTOPUCE commands, the optional parameters &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Nota: ann an òrdughan YOCTOPUCE, tha na paramadairean roghnach &lt;sn&gt; a’ cumail an dàrna cuid àireamh sreathach nam modalan no an t-ainm</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>Serial Command</source>
         <translation type="unfinished">Òrdugh sreathach</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>ASCII serial command or binary a2b_uu(serial command)</source>
         <translation>Òrdugh sreathach ASCII no binary a2b_uu (òrdugh sreathach)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>Modbus Command</source>
         <translation type="unfinished">Òrdugh Modbus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>variable holding the last value read via MODBUS</source>
         <translation>caochladair a 'cumail an luach mu dheireadh a chaidh a leughadh tro MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="276" />
-        <location filename="../help/eventbuttons_help.py" line="195" />
-        <location filename="../help/eventbuttons_help.py" line="175" />
-        <location filename="../help/eventbuttons_help.py" line="172" />
-        <location filename="../help/eventbuttons_help.py" line="144" />
-        <location filename="../help/eventbuttons_help.py" line="103" />
-        <location filename="../help/eventsliders_help.py" line="184" />
-        <location filename="../help/eventsliders_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="107" />
-        <location filename="../help/eventsliders_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="79" />
-        <location filename="../help/eventsliders_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="294" />
+        <location filename="../help/eventbuttons_help.py" line="213" />
+        <location filename="../help/eventbuttons_help.py" line="193" />
+        <location filename="../help/eventbuttons_help.py" line="190" />
+        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="121" />
+        <location filename="../help/eventsliders_help.py" line="202" />
+        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventsliders_help.py" line="58" />
         <source>sleep: add a delay of &lt;float&gt; seconds</source>
         <translation>cadal: cuir dàil &lt;float&gt; diogan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="177" />
-        <location filename="../help/eventbuttons_help.py" line="105" />
-        <location filename="../help/eventsliders_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="195" />
+        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventsliders_help.py" line="59" />
         <source>sets calling button to “pressed” if argument is 1 or True</source>
         <translation>suidhich am putan gairm gu “brùthadh” ma tha argamaid 1 no Fìor</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="42" />
+        <location filename="../help/eventsliders_help.py" line="60" />
         <source>reads register from device deviceID using function 3 (Read Multiple Holding Registers). The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh clàr bho inneal deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach). Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="108" />
-        <location filename="../help/eventsliders_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="126" />
+        <location filename="../help/eventsliders_help.py" line="61" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh 1 clàr 16bit bho inneal-deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach) air a mhìneachadh mar shlànaighear le ainm-sgrìobhte. Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="109" />
-        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/eventbuttons_help.py" line="127" />
+        <location filename="../help/eventsliders_help.py" line="62" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh 1 clàr 16bit bho inneal deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach) air a mhìneachadh mar BCD. Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="110" />
-        <location filename="../help/eventsliders_help.py" line="45" />
+        <location filename="../help/eventbuttons_help.py" line="128" />
+        <location filename="../help/eventsliders_help.py" line="63" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh 2 chlàr 16-bit bho inneal-deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach) air a mhìneachadh mar shlànaighear gun ainm. Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="111" />
-        <location filename="../help/eventsliders_help.py" line="46" />
+        <location filename="../help/eventbuttons_help.py" line="129" />
+        <location filename="../help/eventsliders_help.py" line="64" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh 2 chlàr 16-bit bho inneal-deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach) air a mhìneachadh mar shlànaighear le ainm-sgrìobhte. Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="112" />
-        <location filename="../help/eventsliders_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="130" />
+        <location filename="../help/eventsliders_help.py" line="65" />
         <source>reads 2 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh 2 chlàr 16bit bho inneal deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach) air a mhìneachadh mar BCD. Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="113" />
-        <location filename="../help/eventsliders_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="131" />
+        <location filename="../help/eventsliders_help.py" line="66" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as float. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh 2 chlàr 16-bit bho inneal deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach) air a mhìneachadh mar float. Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="114" />
-        <location filename="../help/eventsliders_help.py" line="49" />
+        <location filename="../help/eventbuttons_help.py" line="132" />
+        <location filename="../help/eventsliders_help.py" line="67" />
         <source>DEPRECATED: use writeSingle for MODBUS function 6 (int) or writeWord for function 16 (float)</source>
         <translation>AIR A CHUR ÀS: cleachd writeSingle airson gnìomh MODBUS 6 (int) no writeWord airson gnìomh 16 (fleòdradh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="68" />
         <source>write coil: MODBUS function 5</source>
         <translation>sgrìobh coil: gnìomh MODBUS 5</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="69" />
         <source>write coils: MODBUS function 15</source>
         <translation>sgrìobh coils: gnìomh MODBUS 15</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source> </source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="117" />
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="135" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source>mask write register: MODBUS function 22 or simulates function 22 with function 6 and the given value value</source>
         <translation>clàr sgrìobhaidh masg: gnìomh MODBUS 22 no a’ dèanamh atharrais air gnìomh 22 le gnìomh 6 agus an luach a chaidh a thoirt seachad</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="118" />
-        <location filename="../help/eventsliders_help.py" line="53" />
+        <location filename="../help/eventbuttons_help.py" line="136" />
+        <location filename="../help/eventsliders_help.py" line="71" />
         <source>write registers: MODBUS function 16</source>
         <translation>sgrìobh clàran: gnìomh MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="54" />
+        <location filename="../help/eventsliders_help.py" line="72" />
         <source>write 16bit BCD encoded value to register of device with deviceID </source>
         <translation>sgrìobh luach còdaichte BCD 16bit gus clàradh inneil le ID an inneil</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="120" />
-        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="138" />
+        <location filename="../help/eventsliders_help.py" line="73" />
         <source>write 32bit float to two 16bit int registers: MODBUS function 16</source>
         <translation>sgrìobh fleòdradh 32bit gu dà chlàr int 16bit: gnìomh MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="121" />
-        <location filename="../help/eventsliders_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="139" />
+        <location filename="../help/eventsliders_help.py" line="74" />
         <source>write 32bit integer to two 16bit int registers: MODBUS function 16</source>
         <translation>sgrìobh 32bit integer gu dà chlàr int 16bit: gnìomh MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="75" />
         <source>write 16bit integer to a single 16bit register: MODBUS function 6 (int)</source>
         <translation>sgrìobh 16bit integer gu aon chlàr 16bit: gnìomh MODBUS 6 (int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>DTA Command</source>
         <translation type="unfinished">Òrdugh DTA</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. </source>
         <translation>Cuir a-steach seòladh dàta: luach, ex. 4701: 1000 agus sv tha 100.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Dèan iomadachadh an-còmhnaidh le 10 ma tha luach Aonad: 0.1 / ex. 4719: 0 a’ stad teasachadh</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="59" />
+        <location filename="../help/eventsliders_help.py" line="77" />
         <source>start and external program</source>
         <translation>prògram tòiseachaidh agus taobh a-muigh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>Hottop Heater</source>
         <translation type="unfinished">Teasadair Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>sets heater to value</source>
         <translation>cuir luach air an teasadair</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>Hottop Fan</source>
         <translation type="unfinished">Fan Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>sets fan to value</source>
         <translation>a 'suidheachadh luchd-leantainn gu luach</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>Hottop Command</source>
         <translation type="unfinished">Òrdugh Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>with n={0 ,1},h={0,..100},f={0,..10}</source>
         <translation>le n={0 ,1},h={0,..100},f={0,..10}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="156" />
-        <location filename="../help/eventsliders_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="174" />
+        <location filename="../help/eventsliders_help.py" line="81" />
         <source>Fuji Command</source>
         <translation type="unfinished">Òrdugh Fuji</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PWM Command</source>
         <translation type="unfinished">Òrdugh PWM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PHIDGET PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>Toradh PHIDGET PWM: &lt;luach&gt; ann an [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="158" />
-        <location filename="../help/eventsliders_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="176" />
+        <location filename="../help/eventsliders_help.py" line="83" />
         <source>PHIDGET PWM Frequency: &lt;value&gt; in Hz</source>
         <translation>PHIDGET PWM Tricead: &lt;luach&gt; ann an Hz</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="159" />
-        <location filename="../help/eventsliders_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="84" />
         <source>PHIDGET PWM Output: toggles &lt;channel&gt;</source>
         <translation>Toradh PHIDGET PWM: tog &lt;channel&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="160" />
-        <location filename="../help/eventsliders_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="178" />
+        <location filename="../help/eventsliders_help.py" line="85" />
         <source>PHIDGET PWM Output: turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>Toradh PHIDGET PWM: tionndaidh &lt;seanail&gt; air adhart airson &lt;millis&gt; milliseconds</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="68" />
+        <location filename="../help/eventsliders_help.py" line="86" />
         <source>PHIDGET HUB PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM Toradh: &lt;luach&gt; ann an [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="69" />
+        <location filename="../help/eventsliders_help.py" line="87" />
         <source>PHIDGET HUB PWM Output: toggles &lt;channel&gt;</source>
         <translation>PHIDGET HUB PWM Toradh: tog &lt;channel&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="70" />
+        <location filename="../help/eventsliders_help.py" line="88" />
         <source>PHIDGET HUB PWM Output:  turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET HUB PWM Toradh: tionndaidh &lt;seanail&gt; air adhart airson &lt;millis&gt; milliseconds</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="164" />
-        <location filename="../help/eventsliders_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="182" />
+        <location filename="../help/eventsliders_help.py" line="89" />
         <source>YOCTOPUCE PWM Output: PWM running state</source>
         <translation>Toradh YOCTOPUCE PWM: Stàit ruith PWM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="165" />
-        <location filename="../help/eventsliders_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="183" />
+        <location filename="../help/eventsliders_help.py" line="90" />
         <source>YOCTOPUCE PWM Output: set PWM frequency to f (Hz)</source>
         <translation>Toradh YOCTOPUCE PWM: suidhich tricead PWM gu f (Hz)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="166" />
-        <location filename="../help/eventsliders_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventsliders_help.py" line="91" />
         <source>YOCTOPUCE PWM Output: set PWM period with the duty cycle in % as a float [0.0-100.0]</source>
         <translation>Toradh YOCTOPUCE PWM: suidhich ùine PWM leis a’ chearcall dleastanais ann an % mar shnàmh [0.0-100.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="167" />
-        <location filename="../help/eventsliders_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="185" />
+        <location filename="../help/eventsliders_help.py" line="92" />
         <source>YOCTOPUCE PWM Output: changes progressively the PWM to the specified value over the given time interval</source>
         <translation>Toradh YOCTOPUCE PWM: mean air mhean ag atharrachadh am PWM chun luach ainmichte thar na h-ùine ainmichte</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>VOUT Command</source>
         <translation>Òrdugh VOUT</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for r5V and r=10 for 10V)</source>
         <translation>airson modalan PHIDGET TORADH: a’ suidheachadh raon bholtachd bholtachd (r = 5 airson r5V agus r = 10 airson 10V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="169" />
-        <location filename="../help/eventsliders_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="187" />
+        <location filename="../help/eventsliders_help.py" line="94" />
         <source>for PHIDGET OUTPUT modules: set analog output channel n to output voltage value v in V (eg. 5.5 for 5.5V)</source>
         <translation>airson modalan PHIDGET TORADH: suidhich sianal toraidh analog n gu luach bholtachd toraidh v ann an V (me. 5.5 airson 5.5V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="170" />
-        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="188" />
+        <location filename="../help/eventsliders_help.py" line="95" />
         <source>for YOCTOPUCE VOLTAGE OUT modules with c the channel (1 or 2),v the voltage as float [0.0-10.0]</source>
         <translation>airson modalan YOCTOPUCE VOLTAGE OUT le c an t-sianal (1 no 2), v an bholtadh mar fleòdradh [0.0-10.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="171" />
-        <location filename="../help/eventsliders_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventsliders_help.py" line="96" />
         <source>for YOCTOPUCE CURRENT OUT modules with c the current as float [3.0-21.0]</source>
         <translation>airson modalan YOCTOPUCE CURRENT OUT le c an sruth mar fleòdradh [3.0-21.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>IO Command</source>
         <translation>IO àithne</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="126" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="144" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>PHIDGET Binary Output: switches channel c off (b=0) and on (b=1)</source>
         <translation>Toradh binary PHIDGET: ag atharrachadh sianal c dheth (b = 0) agus air adhart (b = 1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="127" />
-        <location filename="../help/eventsliders_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="145" />
+        <location filename="../help/eventsliders_help.py" line="99" />
         <source>PHIDGET Binary Output: toggles channel c</source>
         <translation>Toradh binary PHIDGET: tog an sianal c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="128" />
-        <location filename="../help/eventsliders_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="146" />
+        <location filename="../help/eventsliders_help.py" line="100" />
         <source>PHIDGET Binary Output: sets the output of channel c to on for time t in milliseconds</source>
         <translation>Toradh binary PHIDGET: a’ suidheachadh toradh sianal c air adhart airson ùine t ann am milliseconds</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="129" />
-        <location filename="../help/eventsliders_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="147" />
+        <location filename="../help/eventsliders_help.py" line="101" />
         <source>PHIDGET Voltage Output: sets voltage output of channel c to v (float)</source>
         <translation>Toradh bholtachd PHIDGET: a’ suidheachadh toradh bholtaids den t-sianal c gu v (fleòdradh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="130" />
-        <location filename="../help/eventsliders_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="102" />
         <source>PHIDGET DCMotor: sets acceleration of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: a’ suidheachadh luathachadh sianal c gu v (fleòdradh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="131" />
-        <location filename="../help/eventsliders_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="149" />
+        <location filename="../help/eventsliders_help.py" line="103" />
         <source>PHIDGET DCMotor: sets target velocity of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: a’ suidheachadh astar targaid sianal c gu v (fleòdradh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="132" />
-        <location filename="../help/eventsliders_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="150" />
+        <location filename="../help/eventsliders_help.py" line="104" />
         <source>PHIDGET DCMotor: sets current limit of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: a’ suidheachadh crìoch gnàthach sianal c gu v (fleòdradh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="133" />
-        <location filename="../help/eventsliders_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="151" />
+        <location filename="../help/eventsliders_help.py" line="105" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module on</source>
         <translation>Toradh Relay YOCTOPUCE: tionndaidh sianal c den mhodal sealaidheachd air</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="134" />
-        <location filename="../help/eventsliders_help.py" line="88" />
+        <location filename="../help/eventbuttons_help.py" line="152" />
+        <location filename="../help/eventsliders_help.py" line="106" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module off</source>
         <translation>Toradh Relay YOCTOPUCE: cuir dheth sianal c den mhodal sealaidheachd</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="135" />
-        <location filename="../help/eventsliders_help.py" line="89" />
+        <location filename="../help/eventbuttons_help.py" line="153" />
+        <location filename="../help/eventsliders_help.py" line="107" />
         <source>YOCTOPUCE Relay Output: switches channel c of the relay module off (b=0) and on (b=1)</source>
         <translation>Toradh Relay YOCTOPUCE: ag atharrachadh sianal c den mhodal sealaidheachd dheth (b = 0) agus air adhart (b = 1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="136" />
-        <location filename="../help/eventsliders_help.py" line="90" />
+        <location filename="../help/eventbuttons_help.py" line="154" />
+        <location filename="../help/eventsliders_help.py" line="108" />
         <source>YOCTOPUCE Relay Output: toggle the state of channel c</source>
         <translation>Toradh Relay YOCTOPUCE: tog staid an t-seanail c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="137" />
-        <location filename="../help/eventsliders_help.py" line="91" />
+        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventsliders_help.py" line="109" />
         <source>YOCTOPUCE Relay Output: pulse the channel c on after a delay of delay milliseconds for the duration of duration milliseconds</source>
         <translation>Toradh Relay YOCTOPUCE: cuir stad air an t-sianal c às deidh dàil milliseconds fad na h-ùine milliseconds</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="138" />
-        <location filename="../help/eventsliders_help.py" line="92" />
+        <location filename="../help/eventbuttons_help.py" line="156" />
+        <location filename="../help/eventsliders_help.py" line="110" />
         <source>YOCTOPUCE resets the power counter of the Yocto-Watt module</source>
         <translation>Bidh YOCTOPUCE ag ath-shuidheachadh cuntair cumhachd modal Yocto-Watt</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="139" />
-        <location filename="../help/eventsliders_help.py" line="93" />
+        <location filename="../help/eventbuttons_help.py" line="157" />
+        <location filename="../help/eventsliders_help.py" line="111" />
         <source>move slider c to value v</source>
         <translation>gluais sleamhnag c gu luach v</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="140" />
-        <location filename="../help/eventsliders_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="158" />
+        <location filename="../help/eventsliders_help.py" line="112" />
         <source>switches PHIDGET Binary Output channel c off (b=0) and on (b=1) and sets button i to pressed or normal depending on the value b</source>
         <translation>ag atharrachadh sianal toraidh binary PHIDGET c dheth (b = 0) agus air adhart (b = 1) agus a’ suidheachadh putan i gu bruthadh no àbhaisteach a rèir an luach b</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="277" />
-        <location filename="../help/eventbuttons_help.py" line="176" />
-        <location filename="../help/eventbuttons_help.py" line="141" />
-        <location filename="../help/eventbuttons_help.py" line="104" />
-        <location filename="../help/eventsliders_help.py" line="95" />
+        <location filename="../help/eventbuttons_help.py" line="295" />
+        <location filename="../help/eventbuttons_help.py" line="194" />
+        <location filename="../help/eventbuttons_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="122" />
+        <location filename="../help/eventsliders_help.py" line="113" />
         <source>sets button i to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>suidhich putan i gus a bhrùthadh ma tha luach b tha, fìor, t, no 1, air dhòigh eile mar as àbhaist</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="142" />
-        <location filename="../help/eventsliders_help.py" line="96" />
+        <location filename="../help/eventbuttons_help.py" line="160" />
+        <location filename="../help/eventsliders_help.py" line="114" />
         <source>sets button to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>suidhich putan gus a bhrùthadh ma tha luach b tha, fìor, t, no 1, air dhòigh eile mar as àbhaist</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="279" />
-        <location filename="../help/eventbuttons_help.py" line="228" />
-        <location filename="../help/eventbuttons_help.py" line="178" />
-        <location filename="../help/eventbuttons_help.py" line="143" />
-        <location filename="../help/eventbuttons_help.py" line="106" />
-        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventbuttons_help.py" line="297" />
+        <location filename="../help/eventbuttons_help.py" line="246" />
+        <location filename="../help/eventbuttons_help.py" line="196" />
+        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventsliders_help.py" line="115" />
         <source>toggles the state of the button</source>
         <translation>tog staid a’ phutan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="145" />
-        <location filename="../help/eventsliders_help.py" line="99" />
+        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventsliders_help.py" line="117" />
         <source>sends integer &lt;value&gt; to &lt;target&gt; register specified by as byte in hex notation like “fa” via the Santoker Network protocol</source>
         <translation>a’ cur &lt;value&gt; slán-àireamhach gu &lt;target&gt; clàr air a shònrachadh le byte ann an comharradh hex mar “fa” tro phròtacal Lìonra Santoker</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="146" />
-        <location filename="../help/eventsliders_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="164" />
+        <location filename="../help/eventsliders_help.py" line="118" />
         <source>sends &lt;value&gt; to &lt;target&gt; via the Kaleido Serial or Network protocol</source>
         <translation>a' cur &lt;value&gt; gu &lt;target&gt; tro phròtacal Kaleido Serial or Network</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="147" />
-        <location filename="../help/eventsliders_help.py" line="101" />
+        <location filename="../help/eventbuttons_help.py" line="165" />
+        <location filename="../help/eventsliders_help.py" line="119" />
         <source>sends &lt;cmd&gt; (1byte in HEX) and optional &lt;value&gt; (0-65535) and &lt;param&gt; (0-255) to Orbiter</source>
         <translation>a’ cur &lt;cmd&gt; (1byte ann an HEX) agus &lt;value&gt; (0-65535) agus &lt;param&gt; (0-255) roghainneil gu Orbiter</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="148" />
-        <location filename="../help/eventsliders_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="166" />
+        <location filename="../help/eventsliders_help.py" line="120" />
         <source>sends &lt;msg&gt; to the BLE connected RoastSeeNEXT device</source>
         <translation>a' cur &lt;msg&gt; chun inneal RoastSeeNEXT a tha ceangailte ri BLE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="149" />
-        <location filename="../help/eventsliders_help.py" line="103" />
+        <location filename="../help/eventbuttons_help.py" line="167" />
+        <location filename="../help/eventsliders_help.py" line="121" />
         <source>sends &lt;target&gt; command like ‘heat’ and ‘fan’, with optional int &lt;value&gt;</source>
         <translation>a’ cur àithne &lt;target&gt; mar ‘heat’ agus ‘fan’, le int roghainneil &lt;value&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="150" />
-        <location filename="../help/eventsliders_help.py" line="104" />
+        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventsliders_help.py" line="122" />
         <source>switches Shelly plug number &lt;n&gt; ON if b is true or 1, and OFF otherwise</source>
         <translation>a’ tionndadh àireamh pluga Shelly &lt;n&gt; AIR ma tha b fìor no 1, agus dheth air dhòigh eile</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="151" />
-        <location filename="../help/eventsliders_help.py" line="105" />
+        <location filename="../help/eventbuttons_help.py" line="169" />
+        <location filename="../help/eventsliders_help.py" line="123" />
         <source>converts the given data to JSON and publishes it on the MQTT server to the given topic</source>
         <translation>ag atharrachadh an dàta a chaidh a thoirt seachad gu JSON agus ga fhoillseachadh air frithealaiche MQTT fon chuspair a chaidh a thoirt seachad</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>S7 Command</source>
         <translation type="unfinished">S7 Òrdugh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>variable holding the last value read via S7</source>
         <translation>caochladair a 'cumail an luach mu dheireadh air a leughadh tro S7</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="278" />
-        <location filename="../help/eventsliders_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="108" />
+        <location filename="../help/eventbuttons_help.py" line="296" />
+        <location filename="../help/eventsliders_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="126" />
         <source>sets calling button to “pressed” if argument evaluates to 1 or True</source>
         <translation>suidhich putan gairm gu “brùthadh” ma tha argamaid a’ measadh gu 1 no True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="179" />
-        <location filename="../help/eventsliders_help.py" line="109" />
+        <location filename="../help/eventbuttons_help.py" line="197" />
+        <location filename="../help/eventsliders_help.py" line="127" />
         <source>read bool from S7 DB</source>
         <translation>leugh bool bho S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="180" />
-        <location filename="../help/eventsliders_help.py" line="110" />
+        <location filename="../help/eventbuttons_help.py" line="198" />
+        <location filename="../help/eventsliders_help.py" line="128" />
         <source>read int from S7 DB</source>
         <translation>leugh a-steach bho S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="181" />
-        <location filename="../help/eventsliders_help.py" line="111" />
+        <location filename="../help/eventbuttons_help.py" line="199" />
+        <location filename="../help/eventsliders_help.py" line="129" />
         <source>read float from S7 DB</source>
         <translation>leugh float bho S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="182" />
-        <location filename="../help/eventsliders_help.py" line="112" />
+        <location filename="../help/eventbuttons_help.py" line="200" />
+        <location filename="../help/eventsliders_help.py" line="130" />
         <source>write bool to S7 DB</source>
         <translation>sgrìobh bool gu S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="183" />
-        <location filename="../help/eventsliders_help.py" line="113" />
+        <location filename="../help/eventbuttons_help.py" line="201" />
+        <location filename="../help/eventsliders_help.py" line="131" />
         <source>write int to S7 DB</source>
         <translation>sgrìobh a-steach gu S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="114" />
+        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="132" />
         <source>write float to S7 DB</source>
         <translation>sgrìobh fleòdradh gu S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventsliders_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventsliders_help.py" line="133" />
         <source>Aillio R1 Heater</source>
         <translation type="unfinished">Teasadair Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventsliders_help.py" line="134" />
         <source>Aillio R1 Fan</source>
         <translation type="unfinished">Fan Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>Aillio R1 Drum</source>
         <translation type="unfinished">Druma Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>sets drum speed to value</source>
         <translation>a’ suidheachadh astar druma gu luach</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>Artisan Command</source>
         <translation type="unfinished">Òrdugh Artisan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="192" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="210" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>enables/disables alarms</source>
         <translation>a’ comasachadh/a’ cur à comas rabhaidhean</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="191" />
-        <location filename="../help/eventsliders_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="209" />
+        <location filename="../help/eventsliders_help.py" line="137" />
         <source>enables/disables alarm number n</source>
         <translation>comas / à comas àireamh rabhaidh n</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="193" />
-        <location filename="../help/eventsliders_help.py" line="120" />
+        <location filename="../help/eventbuttons_help.py" line="211" />
+        <location filename="../help/eventsliders_help.py" line="138" />
         <source>enables/disables autoCHARGE</source>
         <translation>a’ comasachadh/a’ cur à comas fèin-chosgais</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="194" />
-        <location filename="../help/eventsliders_help.py" line="121" />
+        <location filename="../help/eventbuttons_help.py" line="212" />
+        <location filename="../help/eventsliders_help.py" line="139" />
         <source>enables/disables autoDROP</source>
         <translation>a’ comasachadh/a’ cur à comas autoDROP</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="196" />
-        <location filename="../help/eventsliders_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="214" />
+        <location filename="../help/eventsliders_help.py" line="141" />
         <source>tare channel &lt;int&gt; with 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</source>
         <translation>sianal tare &lt;int&gt; le 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2, ..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="197" />
-        <location filename="../help/eventsliders_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="215" />
+        <location filename="../help/eventsliders_help.py" line="142" />
         <source>turns PID on</source>
         <translation>a’ tionndadh PID air</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="198" />
-        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventbuttons_help.py" line="216" />
+        <location filename="../help/eventsliders_help.py" line="143" />
         <source>turns PID off</source>
         <translation>a’ tionndadh PID dheth</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="199" />
-        <location filename="../help/eventsliders_help.py" line="126" />
+        <location filename="../help/eventbuttons_help.py" line="217" />
+        <location filename="../help/eventsliders_help.py" line="144" />
         <source>toggles the PID state</source>
         <translation>a’ togail staid PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="200" />
-        <location filename="../help/eventsliders_help.py" line="127" />
+        <location filename="../help/eventbuttons_help.py" line="218" />
+        <location filename="../help/eventsliders_help.py" line="145" />
         <source>sets PID mode to 0: manual, 1: RS, 2: background follow</source>
         <translation>a’ suidheachadh modh PID gu 0: leabhar-làimhe, 1: RS, 2: cùl-fhiosrachadh a’ leantainn</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="201" />
-        <location filename="../help/eventsliders_help.py" line="128" />
+        <location filename="../help/eventbuttons_help.py" line="219" />
+        <location filename="../help/eventsliders_help.py" line="146" />
         <source>sets the p-i-d parameters of the PID</source>
         <translation>a’ suidheachadh paramadairean pid an PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="202" />
-        <location filename="../help/eventsliders_help.py" line="129" />
+        <location filename="../help/eventbuttons_help.py" line="220" />
+        <location filename="../help/eventsliders_help.py" line="147" />
         <source>sets the beta and gamma parameters of the PID</source>
         <translation>a’ suidheachadh paramadairean beta is gamma a’ PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="208" />
-        <location filename="../help/eventsliders_help.py" line="130" />
+        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventsliders_help.py" line="148" />
         <source>increases or decreases the current target SV value by &lt;float&gt;</source>
         <translation>àrdachadh no lùghdachadh luach targaid SV làithreach le &lt;float&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="209" />
-        <location filename="../help/eventsliders_help.py" line="131" />
+        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventsliders_help.py" line="149" />
         <source>sets the PID target set value SV</source>
         <translation>a’ suidheachadh luach stèidhichte targaid PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="210" />
-        <location filename="../help/eventsliders_help.py" line="132" />
+        <location filename="../help/eventbuttons_help.py" line="228" />
+        <location filename="../help/eventsliders_help.py" line="150" />
         <source>sets the PID target set value SV given in C</source>
         <translation>a’ suidheachadh an targaid PID luach seata SV air a thoirt seachad ann an C</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="211" />
-        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventsliders_help.py" line="151" />
         <source>toggles the visibility of the PID SV buttons</source>
         <translation>a’ tionndadh faicsinneachd nam putanan PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="212" />
-        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventbuttons_help.py" line="230" />
+        <location filename="../help/eventsliders_help.py" line="152" />
         <source>activates the PID Ramp-Soak pattern number &lt;rs&gt; (1-based!) or the one labeled &lt;rs&gt;</source>
         <translation>cuir an gnìomh àireamh pàtrain PID Ramp-Soak &lt;rs&gt; (stèidhichte air 1!) No am fear leis an leubail &lt;rs&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="213" />
-        <location filename="../help/eventsliders_help.py" line="135" />
+        <location filename="../help/eventbuttons_help.py" line="231" />
+        <location filename="../help/eventsliders_help.py" line="153" />
         <source>selects the PID input source with &lt;n&gt; 0: BT, 1: ET (Software PID); &lt;n&gt; in {0,..,3} (Arduino PID)</source>
         <translation>a’ taghadh an tobar ionchuir PID le &lt;n&gt; 0: BT, 1: ET (Bathar-bog PID); &lt;n&gt; ann an {0,..,3} (Arduino PID)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="214" />
-        <location filename="../help/eventsliders_help.py" line="136" />
+        <location filename="../help/eventbuttons_help.py" line="232" />
+        <location filename="../help/eventsliders_help.py" line="154" />
         <source>sets the PID lookahead in seconds</source>
         <translation>a’ suidheachadh an ro-shealladh PID ann an diogan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="215" />
-        <location filename="../help/eventsliders_help.py" line="137" />
+        <location filename="../help/eventbuttons_help.py" line="233" />
+        <location filename="../help/eventsliders_help.py" line="155" />
         <source>sets the PID positive target range minium</source>
         <translation>a’ suidheachadh an ìre as ìsle de raon targaid PID deimhinneach</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="216" />
-        <location filename="../help/eventsliders_help.py" line="138" />
+        <location filename="../help/eventbuttons_help.py" line="234" />
+        <location filename="../help/eventsliders_help.py" line="156" />
         <source>sets the PID positive target range maximum</source>
         <translation>a’ suidheachadh an raon targaid PID dearbhach as àirde</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="217" />
-        <location filename="../help/eventsliders_help.py" line="139" />
+        <location filename="../help/eventbuttons_help.py" line="235" />
+        <location filename="../help/eventsliders_help.py" line="157" />
         <source>sets the PID negative target range minium</source>
         <translation>a’ suidheachadh an ìre as ìsle de raon targaid PID àicheil</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="218" />
-        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventbuttons_help.py" line="236" />
+        <location filename="../help/eventsliders_help.py" line="158" />
         <source>sets the PID negative target range maximum</source>
         <translation>a’ suidheachadh an raon targaid PID àicheil as àirde</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="219" />
-        <location filename="../help/eventsliders_help.py" line="141" />
+        <location filename="../help/eventbuttons_help.py" line="237" />
+        <location filename="../help/eventsliders_help.py" line="159" />
         <source>sets the Ramping Event Replay lookahead in seconds</source>
         <translation>a’ suidheachadh sealladh air adhart Ath-chluich Tachartas Ramping ann an diogan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="220" />
-        <location filename="../help/eventsliders_help.py" line="142" />
+        <location filename="../help/eventbuttons_help.py" line="238" />
+        <location filename="../help/eventsliders_help.py" line="160" />
         <source>shows popup with message &lt;msg&gt; which optionally automatically closes after &lt;int&gt; seconds</source>
         <translation>a’ sealltainn popup le teachdaireachd &lt;msg&gt; a dhùineas gu fèin-obrachail às deidh &lt;int&gt; diogan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="221" />
-        <location filename="../help/eventsliders_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="239" />
+        <location filename="../help/eventsliders_help.py" line="161" />
         <source>shows message &lt;msg&gt; in the message line</source>
         <translation>a' sealltainn teachdaireachd &lt;msg&gt; ann an loidhne na teachdaireachd</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="222" />
-        <location filename="../help/eventsliders_help.py" line="144" />
+        <location filename="../help/eventbuttons_help.py" line="240" />
+        <location filename="../help/eventsliders_help.py" line="162" />
         <source>enables/disables notifications; while disabled issued notifications are ignored</source>
         <translation>a’ comasachadh/a’ cur à comas fiosan; fhad ‘s a thathas a’ seachnadh fiosan a chaidh a chuir a-mach à comas</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="223" />
-        <location filename="../help/eventsliders_help.py" line="145" />
+        <location filename="../help/eventbuttons_help.py" line="241" />
+        <location filename="../help/eventsliders_help.py" line="163" />
         <source>sends notification with title &lt;title&gt; and optional message &lt;msg&gt;</source>
         <translation>a' cur fios le tiotal &lt;title&gt; agus teachdaireachd roghainneil &lt;msg&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="224" />
-        <location filename="../help/eventsliders_help.py" line="146" />
+        <location filename="../help/eventbuttons_help.py" line="242" />
+        <location filename="../help/eventsliders_help.py" line="164" />
         <source>sets canvas color to the RGB-hex &lt;color&gt; like #27f1d3</source>
         <translation>a’ suidheachadh dath a’ chanabhas ris an &lt;color&gt; RGB-hex mar #27f1d3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="225" />
-        <location filename="../help/eventsliders_help.py" line="147" />
+        <location filename="../help/eventbuttons_help.py" line="243" />
+        <location filename="../help/eventsliders_help.py" line="165" />
         <source>resets canvas color</source>
         <translation>ath-shuidheachadh dath canabhas</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="166" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } </source>
         <translation>cuir am putan &lt;name&gt; an gnìomh bho {START, CHARGE, DRY, FCs, Fce, SCs, SCE, DROP, COOL, OFF }</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="230" />
-        <location filename="../help/eventsliders_help.py" line="149" />
+        <location filename="../help/eventbuttons_help.py" line="248" />
+        <location filename="../help/eventsliders_help.py" line="167" />
         <source>activates palette &lt;p&gt; with &lt;p&gt; either a number 0-9 or a palette label</source>
         <translation>cuir an gnìomh paileas &lt;p&gt; le &lt;p&gt; an dàrna cuid àireamh 0-9 no leubail paile</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="231" />
-        <location filename="../help/eventsliders_help.py" line="150" />
+        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventsliders_help.py" line="168" />
         <source>sets playback mode to 0: off, 1: time, 2: BT, 3: ET; 4: BT/time; 5: ET/time</source>
         <translation>a’ suidheachadh modh ath-chluich gu 0: dheth, 1: ùine, 2: BT, 3: ET; 4: BT/ùine; 5: ET/ùine</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="232" />
-        <location filename="../help/eventsliders_help.py" line="151" />
+        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventsliders_help.py" line="169" />
         <source>sets playback DROP mode to 0: off, 1: time, 2: BT, 3: ET</source>
         <translation>a’ suidheachadh modh ath-chluich DROP gu 0: dheth, 1: ùine, 2: BT, 3: ET</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="233" />
-        <location filename="../help/eventsliders_help.py" line="152" />
+        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventsliders_help.py" line="170" />
         <source>toggles playback per event type n from {1,2,3,4}</source>
         <translation>tog ath-chluich gach tachartas seòrsa n bho {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="234" />
-        <location filename="../help/eventsliders_help.py" line="153" />
+        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventsliders_help.py" line="171" />
         <source>toggles playback ramping per event type n from {1,2,3,4}</source>
         <translation>tog rampadh ath-chluich gach seòrsa tachartas n bho {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="235" />
-        <location filename="../help/eventsliders_help.py" line="154" />
+        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventsliders_help.py" line="172" />
         <source>show/hide slider per event type n from {1,2,3,4}; n=5 toggles the PID SV slider visibility</source>
         <translation>seall/falaich an sleamhnachan gach seòrsa tachartais n bho {1,2,3,4}; bidh n=5 a’ tionndadh faicsinneachd an sleamhnachan PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="236" />
-        <location filename="../help/eventsliders_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventsliders_help.py" line="173" />
         <source>activate/deactivate quantification per event type n from {1,2,3,4}</source>
         <translation>cuir an gnìomh / cuir dheth àireamhachadh a rèir seòrsa tachartais n bho {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="237" />
-        <location filename="../help/eventsliders_help.py" line="156" />
+        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventsliders_help.py" line="174" />
         <source>set the batch size to the given value. If the value is negative, the batch size is taken from the background profile, if any is loaded</source>
         <translation>suidhich meud a’ bhaidse ris an luach a chaidh a thoirt seachad. Ma tha an luach àicheil, thèid meud a’ bhaidse a thoirt bhon phròifil chùil, ma tha gin air a luchdachadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="238" />
-        <location filename="../help/eventsliders_help.py" line="157" />
+        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventsliders_help.py" line="175" />
         <source>opens the Roast Properties dialog</source>
         <translation>a 'fosgladh còmhradh Roast Properties</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="239" />
-        <location filename="../help/eventsliders_help.py" line="158" />
+        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventsliders_help.py" line="176" />
         <source>loads the .alog profile at the given filepath as background profile</source>
         <translation>a 'luchdachadh a' phròifil .alog aig an t-slighe faidhle a chaidh a thoirt seachad mar phròifil cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="240" />
-        <location filename="../help/eventsliders_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventsliders_help.py" line="177" />
         <source>clears the current background profile</source>
         <translation>a 'glanadh a' phròifil cùl-fhiosrachaidh làithreach</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="241" />
-        <location filename="../help/eventsliders_help.py" line="160" />
+        <location filename="../help/eventbuttons_help.py" line="259" />
+        <location filename="../help/eventsliders_help.py" line="178" />
         <source>activates the alarmset with the given number or label</source>
         <translation>cuir an gnìomh an inneal-rabhaidh leis an àireamh no an leubail a chaidh a thoirt seachad</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="242" />
-        <location filename="../help/eventsliders_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="260" />
+        <location filename="../help/eventsliders_help.py" line="179" />
         <source>moves the background profile the indicated number of steps towards &lt;direction&gt;, with &lt;direction&gt; one of up, down, left, right</source>
         <translation>a’ gluasad a’ phròifil chùil an àireamh de cheumannan a dh’ ionnsaigh &lt;direction&gt;, le &lt;direction&gt; aon de suas, sìos, clì, deas</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="243" />
-        <location filename="../help/eventsliders_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="261" />
+        <location filename="../help/eventsliders_help.py" line="180" />
         <source>enables/disables keyboard mode</source>
         <translation>comas / à comas modh meur-chlàr</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="244" />
-        <location filename="../help/eventsliders_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="262" />
+        <location filename="../help/eventsliders_help.py" line="181" />
         <source>enables/disables the Keep ON flag</source>
         <translation>a’ comasachadh/a’ cur à comas a’ bhratach Keep ON</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="245" />
-        <location filename="../help/eventsliders_help.py" line="164" />
+        <location filename="../help/eventbuttons_help.py" line="263" />
+        <location filename="../help/eventsliders_help.py" line="182" />
         <source>shows/hides the curve indicated by &lt;name&gt; which is one of { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</source>
         <translation>a’ sealltainn/a’ falach an lùb a tha air a chomharrachadh le &lt;name&gt; a tha mar aon de { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="246" />
-        <location filename="../help/eventsliders_help.py" line="165" />
+        <location filename="../help/eventbuttons_help.py" line="264" />
+        <location filename="../help/eventsliders_help.py" line="183" />
         <source>shows/hides the &lt;curve&gt; (one of {T1,T2}) of the zero-based &lt;extra_device&gt; number</source>
         <translation>seallaidh/falaich an &lt;curve&gt; (aon de {T1,T2}) den àireamh &lt;extra_device&gt; stèidhichte air neoni</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="247" />
-        <location filename="../help/eventsliders_help.py" line="166" />
+        <location filename="../help/eventbuttons_help.py" line="265" />
+        <location filename="../help/eventsliders_help.py" line="184" />
         <source>shows/hides the events of &lt;event_type&gt; in [1,..,5]</source>
         <translation>a’ sealltainn/a’ falach tachartasan &lt;event_type&gt; ann an [1,..,5]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="248" />
-        <location filename="../help/eventsliders_help.py" line="167" />
+        <location filename="../help/eventbuttons_help.py" line="266" />
+        <location filename="../help/eventsliders_help.py" line="185" />
         <source>shows/hides the events of the background profile</source>
         <translation>a’ sealltainn/a’ falach tachartasan a’ chùl-ìomhaigh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>RC Command</source>
         <translation type="unfinished">Òrdugh RC</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>for PHIDGET RC modules: sets the min/max pulse width in microseconds</source>
         <translation>airson modalan PHIDGET RC: suidhich an leud cuisle as ìsle / as àirde ann am microseconds</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="260" />
-        <location filename="../help/eventsliders_help.py" line="169" />
+        <location filename="../help/eventbuttons_help.py" line="278" />
+        <location filename="../help/eventsliders_help.py" line="187" />
         <source>for PHIDGET RC modules: sets the min/max position</source>
         <translation>airson modalan PHIDGET RC: suidhich an suidheachadh as ìsle / as àirde</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="261" />
-        <location filename="../help/eventsliders_help.py" line="170" />
+        <location filename="../help/eventbuttons_help.py" line="279" />
+        <location filename="../help/eventsliders_help.py" line="188" />
         <source>for PHIDGET RC modules: engage (b=1) or disengage (b = 0)</source>
         <translation>airson modalan PHIDGET RC: an sàs (b = 1) no dealachadh (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="262" />
-        <location filename="../help/eventsliders_help.py" line="171" />
+        <location filename="../help/eventbuttons_help.py" line="280" />
+        <location filename="../help/eventsliders_help.py" line="189" />
         <source>for PHIDGET RC modules: activates or deactivates the speed ramping state</source>
         <translation>airson modalan PHIDGET RC: a’ gnìomhachadh no a’ cuir dheth an staid rampaidh astair</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="263" />
-        <location filename="../help/eventsliders_help.py" line="172" />
+        <location filename="../help/eventbuttons_help.py" line="281" />
+        <location filename="../help/eventsliders_help.py" line="190" />
         <source>for PHIDGET RC modules: set the voltage to one of 5, 6 or 7.4 in Volt</source>
         <translation>airson modalan PHIDGET RC: suidhich an bholtadh gu aon de 5, 6 no 7.4 ann am Volt</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="264" />
-        <location filename="../help/eventsliders_help.py" line="173" />
+        <location filename="../help/eventbuttons_help.py" line="282" />
+        <location filename="../help/eventsliders_help.py" line="191" />
         <source>for PHIDGET RC modules: set the acceleration</source>
         <translation>airson modalan PHIDGET RC: suidhich an luathachadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="265" />
-        <location filename="../help/eventsliders_help.py" line="174" />
+        <location filename="../help/eventbuttons_help.py" line="283" />
+        <location filename="../help/eventsliders_help.py" line="192" />
         <source>for PHIDGET RC modules: set the velocity</source>
         <translation>airson modalan PHIDGET RC: suidhich an astar</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="266" />
-        <location filename="../help/eventsliders_help.py" line="175" />
+        <location filename="../help/eventbuttons_help.py" line="284" />
+        <location filename="../help/eventsliders_help.py" line="193" />
         <source>for PHIDGET RC modules: set the target position</source>
         <translation>airson modalan PHIDGET RC: suidhich an suidheachadh targaid</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="267" />
-        <location filename="../help/eventsliders_help.py" line="176" />
+        <location filename="../help/eventbuttons_help.py" line="285" />
+        <location filename="../help/eventsliders_help.py" line="194" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, b a bool (eg. enabled(0,1) or enabled(0,True))</source>
         <translation>airson modalan YOCTOPUCE RC: le c: in the channel, b a bool (me. air a chomasachadh (0,1) no air a chomasachadh (0, True))</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="195" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms</source>
         <translation>airson modalan YOCTOPUCE RC: le c: in an t-sianal, p: in an suidheachadh targaid, an roghainn t an fhad ann an ms</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="269" />
-        <location filename="../help/eventsliders_help.py" line="178" />
+        <location filename="../help/eventbuttons_help.py" line="287" />
+        <location filename="../help/eventsliders_help.py" line="196" />
         <source>for YOCTOPUCE RC modules: with n an int [0..65000] in us</source>
         <translation>airson modalan YOCTOPUCE RC: le n an int [0..65000] annainn</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="270" />
-        <location filename="../help/eventsliders_help.py" line="179" />
+        <location filename="../help/eventbuttons_help.py" line="288" />
+        <location filename="../help/eventsliders_help.py" line="197" />
         <source>for YOCTOPUCE RC modules: with r an int in %</source>
         <translation>airson modalan YOCTOPUCE RC: le r an int ann an %</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>Stepper Command</source>
         <translation>Òrdugh Ceumadair</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>for PHIDGET Stepper Motors: set the target position</source>
         <translation>airson PHIDGET Stepper Motors: suidhich an suidheachadh targaid</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="272" />
-        <location filename="../help/eventsliders_help.py" line="181" />
+        <location filename="../help/eventbuttons_help.py" line="290" />
+        <location filename="../help/eventsliders_help.py" line="199" />
         <source>for PHIDGET Stepper Motors: set the rescale factor</source>
         <translation>airson PHIDGET Stepper Motors: suidhich am bàillidh ath-sgèile</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="273" />
-        <location filename="../help/eventsliders_help.py" line="182" />
+        <location filename="../help/eventbuttons_help.py" line="291" />
+        <location filename="../help/eventsliders_help.py" line="200" />
         <source>for PHIDGET Stepper Motors: engage (b=1) or disengage (b = 0)</source>
         <translation>airson PHIDGET Stepper Motors: gabh an sàs (b = 1) no dì-cheangail (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>WebSocket Command</source>
         <translation type="unfinished">Òrdugh WebSocket</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="275" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="293" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>If {} substitutions are used, json brackets need to be duplicated to escape them like in send({{ “value”: {}}})</source>
         <translation>Ma chleachdar {} ionaid, feumar camagan json a dhùblachadh gus teicheadh orra mar ann an send({{ “value”: {}}})</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="280" />
-        <location filename="../help/eventsliders_help.py" line="186" />
+        <location filename="../help/eventbuttons_help.py" line="298" />
+        <location filename="../help/eventsliders_help.py" line="204" />
         <source>if the `&lt;json&gt;` text respects the JSON format it is send to the connected WebSocket server and the response is bound to the variable `_`</source>
         <translation>ma tha an teacsa `&lt;json&gt;` a' toirt spèis don fhòrmat JSON thèid a chur chun an fhrithealaiche WebSocket ceangailte agus tha am freagairt ceangailte ris a' chaochladair `_`</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="14" />
-        <location filename="../help/mqtt_help.py" line="14" />
-        <location filename="../help/modbus_help.py" line="14" />
+        <location filename="../help/s7_help.py" line="32" />
+        <location filename="../help/mqtt_help.py" line="32" />
+        <location filename="../help/modbus_help.py" line="32" />
         <source>PORTS CONFIGURATION</source>
         <translation>CONFIGURATION PORTS</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="17" />
+        <location filename="../help/modbus_help.py" line="35" />
         <source>MODBUS SETTINGS</source>
         <translation>SEALLADH MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="18" />
+        <location filename="../help/modbus_help.py" line="36" />
         <source>The MODBUS serial protocols RTU, ASCII, and Binary is using the specified serial port parameters. The MODBUS IP protocol on TCP and UDP is respecting the host IP and port.</source>
         <translation>Tha protocols sreathach MODBUS RTU, ASCII, agus Binary a’ cleachdadh nam paramadairean port sreathach ainmichte. Tha protocol MODBUS IP air TCP agus UDP a 'toirt spèis don IP aoigheachd agus port.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="19" />
+        <location filename="../help/modbus_help.py" line="37" />
         <source>The inputs 1+2 configure the MODBUS device, inputs 3+4 configure the MODBUS_34 device and so on.
 Inputs with the device id set to 0 are turned off.</source>
         <translation>Bidh na cuir-a-steach 1+2 a’ rèiteachadh an inneil MODBUS, bidh cuir-a-steach 3+4 a’ rèiteachadh an inneil MODBUS_34 agus mar sin air adhart.
 Bidh cuir-a-steach leis an ID inneil air a shuidheachadh gu 0 air an tionndadh dheth.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="20" />
+        <location filename="../help/modbus_help.py" line="38" />
         <source>Function 1 (Read Coils): registers 0 to 65535 corresponding to numbers 000001 to 065536
 Function 2 (Read Discrete Inputs): registers 0 to 65535 corresponding to numbers 100001 to 165536
 Function 3 (Read Multiple Holding Registers): registers 0 to 65535 corresponding to numbers 400001 to 465536
@@ -9358,709 +9358,709 @@ Gnìomh 3 (Leugh Clàran Seilbh Ioma): clàran 0 gu 65535 a rèir àireamhan 400
 Gnìomh 4 (Leugh Clàran Inntrigidh): clàran 0 gu 65535 a rèir àireamhan 300001 gu 365536</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="21" />
+        <location filename="../help/modbus_help.py" line="39" />
         <source>Dividers 1/10 and 1/100 can be set to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Faodaidh luchd-sgaraidh 1/10 agus 1/100 a bhith air an suidheachadh gus ath-chruthachadh a dhèanamh air deicheamhan de fhlùir air an giùlan mar shlànaichean air an iomadachadh le 10 no 100. Me. dh’ fhaodadh luach 145.2 a bhith air a thar-chuir mar 1452, a tha air a thionndadh air ais gu 145.2 leis an roinneadh 1/10.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="21" />
-        <location filename="../help/modbus_help.py" line="22" />
+        <location filename="../help/s7_help.py" line="39" />
+        <location filename="../help/modbus_help.py" line="40" />
         <source>Temperature readings are automatically converted based on the specified unit per input channel.</source>
         <translation>Bidh leughaidhean teodhachd air an tionndadh gu fèin-ghluasadach stèidhichte air an aonad ainmichte airson gach sianal cuir a-steach.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="23" />
+        <location filename="../help/modbus_help.py" line="41" />
         <source>If a 32bit decoder is set two succeeding 16bit registers are requested and the received 4 bytes are interpreted using the byte and word order as specified by the corresponding flag.</source>
         <translation>Ma thèid decoder 32bit a shuidheachadh thathar ag iarraidh dà chlàr 16bit a tha a’ leantainn agus tha na 4 bytes a gheibhear air am mìneachadh a’ cleachdadh an òrdugh byte agus facal mar a tha air a shònrachadh leis a’ bhratach fhreagarrach.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="24" />
+        <location filename="../help/modbus_help.py" line="42" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). MODBUS commands can be specified to turn the PID  on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available MODBUS write commands.</source>
         <translation>Faodaidh am bogsa deasbaid Smachd PID PID ceangailte obrachadh le bhith a’ cleachdadh nan clàran PID a chaidh a thoirt seachad gus na paramadairean p-i-d agus an luach suidhichte (SV) a shuidheachadh. Faodar òrdughan MODBUS a shònrachadh gus am PID a thionndadh air agus dheth bhon bhogsa deasbaid Smachd PID sin. Faic an duilleag cuideachaidh anns a’ bhogsa deasbaid Tachartasan airson sgrìobhainnean mu na h-òrdughan sgrìobhaidh MODBUS a tha rim faighinn.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="25" />
+        <location filename="../help/modbus_help.py" line="43" />
         <source>The Scan button opens a simple MODBUS scanner to search for data holding registers in the connected device.</source>
         <translation>Bidh am putan Scan a’ fosgladh sganair MODBUS sìmplidh gus clàran a tha a’ cumail dàta a lorg san inneal ceangailte.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="26" />
+        <location filename="../help/modbus_help.py" line="44" />
         <source>Refer to the User Manual of your MODBUS device for information specific to the setup required for your device.</source>
         <translation>Thoir sùil air Leabhar-làimhe Cleachdaiche an inneal MODBUS agad airson fiosrachadh sònraichte mun t-suidheachadh a tha a dhìth airson an inneal agad.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="17" />
+        <location filename="../help/mqtt_help.py" line="35" />
         <source>MQTT SETTINGS</source>
         <translation>Roghainnean MQTT</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="18" />
+        <location filename="../help/mqtt_help.py" line="36" />
         <source>The MQTT communication is respecting the broker&amp;#39;s host IP and port for communication over TCP or WebSockets using the MQTT protocol v3.1, v3.1.1, or v5. Encryption can be enabled by ticking the TLS option. Connect timeout and keepalive periods can be configured in seconds, and access credentials can be set.</source>
         <translation>Tha conaltradh MQTT a’ toirt urram do IP agus port aoigh a’ bhrocair airson conaltradh thairis air TCP no WebSockets a’ cleachdadh protocol MQTT v3.1, v3.1.1, no v5. Faodar crioptachadh a chomasachadh le bhith a’ cur comharra ris an roghainn TLS. Faodar ùine-ama ceangail agus amannan gleidhidh beò a rèiteachadh ann an diogan, agus faodar teisteanasan ruigsinneachd a shuidheachadh.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="19" />
+        <location filename="../help/mqtt_help.py" line="37" />
         <source>Artisan establishes a connection with the broker and subscribes to the specified topics if the ON button is pressed. Each input extracts its data from the payloads received for the main topic or, if provided, the input-specific topics. For each input, a JMESPath (jmespath.org) expression is used to determine how to extract the data for that input is extracted from the received payload.</source>
         <translation>Bidh Artisan a’ stèidheachadh ceangal leis a’ bhrocair agus a’ fo-sgrìobhadh do na cuspairean ainmichte ma thèid am putan ON a bhrùthadh. Bidh gach cuir-a-steach a’ toirt a dhàta a-mach às na luchdan a fhuaireadh airson a’ phrìomh chuspair no, ma thèid an toirt seachad, na cuspairean sònraichte don chur-a-steach. Airson gach cuir-a-steach, thathar a’ cleachdadh abairt JMESPath (jmespath.org) gus faighinn a-mach ciamar a thèid an dàta a thoirt a-mach airson an cuir-a-steach sin a thèid a thoirt a-mach às an luchd a fhuaireadh.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="20" />
+        <location filename="../help/mqtt_help.py" line="38" />
         <source>For example, for the payload {"foo": {"bar": [1, 2]}}, the JMESPath expression foo.bar[0] will result in the value 1.</source>
         <translation>Mar eisimpleir, airson an luchd {"foo": {"bar": [1, 2]}}, bidh an abairt JMESPath foo.bar[0] a’ leantainn gu luach 1.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="22" />
-        <location filename="../help/mqtt_help.py" line="21" />
+        <location filename="../help/s7_help.py" line="40" />
+        <location filename="../help/mqtt_help.py" line="39" />
         <source>If mode is set to C or F, readings are automatically converted to the temperature unit set for display.</source>
         <translation>Ma tha am modh air a shuidheachadh gu C no F, thèid leughaidhean atharrachadh gu fèin-ghluasadach chun aonad teòthachd a chaidh a shuidheachadh airson a thaisbeanadh.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="14" />
+        <location filename="../help/eventbuttons_help.py" line="32" />
         <source>EVENT CUSTOM BUTTONS</source>
         <translation>TACHARTASAN CUSTOM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="18" />
+        <location filename="../help/eventbuttons_help.py" line="36" />
         <source>Button numbers can be drag and dropped to a new position. While holding the ALT key (Windows) / OPTION (macOS) buttons are swapped
 </source>
         <translation>Faodar àireamhan putan a shlaodadh agus a leigeil sìos gu suidheachadh ùr. Nuair a chumas tu na putanan ALT (Windows) / OPTION (macOS) air an atharrachadh
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Button Label</source>
         <translation>Label putan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Enter \n to create labels with multiple lines. \t is substituted by the event type.</source>
         <translation>Cuir a-steach \n gus leubail a chruthachadh le iomadh loidhne. \ t air a chuir na àite leis an t-seòrsa tachartais.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Event Description</source>
         <translation>Tuairisgeul Tachartas</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Description of the Event to be recorded.</source>
         <translation>Tuairisgeul air an Tachartas ri chlàradh.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event Type</source>
         <translation>Seòrsa Tachartas</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event type to be recorded or leave blank for no event. '±' types add a chosen offset (positive or negative) to the present value of the chosen event.</source>
         <translation>Seòrsa tachartais ri chlàradh no fàg falamh airson tachartas sam bith. Bidh seòrsaichean ‘±’ a’ cur co-chothromachadh taghte (dearbhach no àicheil) ri luach làithreach an tachartais a chaidh a thaghadh.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Event Value</source>
         <translation>Luach Tachartas</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Value of event (1-100) to be recorded.</source>
         <translation>Luach an tachartais (1-100) ri chlàradh.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
         <source>Perform an action at the time of the event.</source>
         <translation>Dèan gnìomh aig àm an tachartais.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>Documentation</source>
         <translation type="unfinished">Sgrìobhainnean</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>The action Command.  Depends on the action type, &amp;#39;{}&amp;#39; is replaced by the event value and the offset in case of a ± event type.</source>
         <translation>An àithne gnìomh. Tha e an urra ris an t-seòrsa gnìomh, &amp;#39;{}&amp;#39; air a chuir na àite le luach an tachartais agus an co-chothromachadh gun fhios nach bi ± seòrsa tachartais ann.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Button Visibility</source>
         <translation>Faicsinneachd Putan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Hides/shows individual button.</source>
         <translation>Falaich / seall putan fa leth.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="31" />
+        <location filename="../help/eventbuttons_help.py" line="49" />
         <source>EVENT BUTTONS CONFIGURATION OPTIONS</source>
         <translation>BUTTONS TACHARTAS ROGHAINNEAN rèiteachaidh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Max buttons per row</source>
         <translation type="unfinished">Putanan Max gach sreath</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Sets a maximum number of buttons to display on a single row.</source>
         <translation>Suidhich an àireamh as motha de phutanan airson an taisbeanadh air aon sreath.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Button size</source>
         <translation type="unfinished">Meud putan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Sets a size for the buttons.  Choices are tiny, small and large.</source>
         <translation>Suidhich meud airson na putanan. Tha roghainnean beag, beag agus mòr.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Color Pattern</source>
         <translation type="unfinished">Pàtran dath</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Applies one of 99 autogenerated color patterns to the buttons.  Set to "0" to manually choose the button colors.</source>
         <translation>A’ cur aon de 99 pàtrain dath fèin-ghinte ris na putanan. Suidhich gu "0" gus na dathan putan a thaghadh le làimh.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Mark Last Pressed</source>
         <translation>Mark air a bhrùthadh mu dheireadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Invert state and color of last button pressed</source>
         <translation>Invert staid agus dath a’ phutan mu dheireadh air a bhrùthadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Tooltips</source>
         <translation type="unfinished">Molaidhean innealan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Show button specification as tooltips on hovering a button</source>
         <translation>Seall sònrachadh putan mar mholaidhean innealan nuair a ghluaiseas tu putan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
         <source>Adds a new button to the bottom of the table.</source>
         <translation>Cuir putan ùr ri bonn a’ chlàir.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
         <source>Inserts a new button above the selected button.</source>
         <translation>Cuir a-steach putan ùr os cionn a’ phutan taghte.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
         <source>Deletes the selected button.</source>
         <translation>Sguab às am putan taghte.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
         <source>Copy the button table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Dèan lethbhreac den chlàr putan ann an cruth taba air a sgaradh chun a’ bhòrd bhidio. Roghainn no ALT cliog gus cruth clàr a chopaigeadh chun chlàr bhidio.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="65" />
         <source>LABELS</source>
         <translation>LAOIDHEAN</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="69" />
         <source>The following substitutions are applied to button labels
 </source>
         <translation>Tha na h-ionadan a leanas air an cur an sàs ann am bileagan putan
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>String</source>
         <translation>sreang</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>Substitution</source>
         <translation>Ionadail</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="73" />
         <source>New line character</source>
         <translation>Caractar loidhne ùr</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="74" />
         <source>Event name (translated if using default event names)</source>
         <translation>Ainm an tachartais (air eadar-theangachadh ma chleachdas tu ainmean tachartais bunaiteach)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="75" />
         <source>Event type 1</source>
         <translation>Seòrsa tachartas 1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="76" />
         <source>Event type 2</source>
         <translation>Seòrsa tachartas 2</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/eventbuttons_help.py" line="77" />
         <source>Event type 3</source>
         <translation>Seòrsa tachartas 3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="78" />
         <source>Event type 4</source>
         <translation>Seòrsa tachartas 4</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="79" />
         <source>OFF (translated)</source>
         <translation>OFF (eadar-theangachadh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="80" />
         <source>ON (translated)</source>
         <translation>AIR (eadar-theangachadh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="81" />
         <source>OFF (translated, respecting button state)</source>
         <translation>OFF (eadar-theangaichte, a’ toirt urram do staid a’ phutan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="82" />
         <source>ON (translated, respecting button state)</source>
         <translation>ON (eadar-theangaichte, a’ toirt urram do staid putan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="83" />
         <source>STOP (translated)</source>
         <translation>STOP (eadar-theangachadh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="84" />
         <source>START (translated)</source>
         <translation>START (eadar-theangachadh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="85" />
         <source>STOP (translated, respecting button state)</source>
         <translation>STOP (eadar-theangaichte, a’ toirt urram do staid putan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="68" />
+        <location filename="../help/eventbuttons_help.py" line="86" />
         <source>START (translated, respecting button state)</source>
         <translation>START (eadar-theangachadh, a 'toirt spèis do staid a' phutan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="69" />
+        <location filename="../help/eventbuttons_help.py" line="87" />
         <source>CLOSE (translated)</source>
         <translation>DÙN (eadar-theangachadh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="70" />
+        <location filename="../help/eventbuttons_help.py" line="88" />
         <source>OPEN (translated)</source>
         <translation>FOSGAILTE (eadar-theangaichte)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="89" />
         <source>CLOSE (translated, respecting button state)</source>
         <translation>CLOSE (eadar-theangaichte, a’ toirt urram do staid a’ phutan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="90" />
         <source>OPEN (translated, respecting button state)</source>
         <translation>FOSGAILTE (eadar-theangaichte, a’ toirt urram do staid a’ phutan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="91" />
         <source>AUTO (translated)</source>
         <translation>AUTO (eadar-theangachadh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="92" />
         <source>MANUAL (translated)</source>
         <translation>Làmh-làimh (eadar-theangaichte)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="93" />
         <source>AUTO (translated, respecting button state)</source>
         <translation>AUTO (eadar-theangaichte, a’ toirt urram do staid putan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="94" />
         <source>MANUAL (translated, respecting button state)</source>
         <translation>LÀRACH (eadar-theangaichte, a’ toirt urram do staid putan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="95" />
         <source>STIRRER</source>
         <translation>STÒRAIR</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="96" />
         <source>FILL</source>
         <translation>LAOIDH</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="79" />
+        <location filename="../help/eventbuttons_help.py" line="97" />
         <source>DISCHARGE</source>
         <translation>LAOIDHEAN</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="98" />
         <source>RELEASE</source>
         <translation>LAOIDH</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="99" />
         <source>HEATING</source>
         <translation type="unfinished">HEATING</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="100" />
         <source>COOLING</source>
         <translation type="unfinished">COOLADH</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="101" />
         <source>FLAP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="102" />
         <source>CONTROL</source>
         <translation type="unfinished">RIAGHLADH</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="103" />
         <source>event value</source>
         <translation>luach tachartas</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="104" />
         <source>event value interpreted as temperature in Fahrenheit converted to the current temperature mode</source>
         <translation>luach tachartais air a mhìneachadh mar teòthachd ann am Fahrenheit air a thionndadh chun mhodh teòthachd gnàthach</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="105" />
         <source>event value interpreted as temperature in Celsius converted to the current temperature mode</source>
         <translation>luach tachartais air a mhìneachadh mar teòthachd ann an Celsius air a thionndadh gu modh teòthachd gnàthach</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by the current button value plus the offset for ± event types.  If a placeholder occurs several times in a description/command, all those occurrences are replaced by the value.
 </source>
         <translation>Nota: Faodar “{}” a chleachdadh mar neach-àite, thèid luach a’ phutain gnàthach a chuir na àite a bharrachd air a’ chothromachadh airson ± seòrsa tachartais. Ma thachras neach-àite grunn thursan ann an tuairisgeul / àithne, thèid an luach a chuir an àite nan tachartasan sin uile.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: Commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Nota: Faodar òrdughan a chuir ann an òrdugh, air an sgaradh le leth-choloin mar ann an “&lt;cmd1&gt;; &lt;cmd2&gt;; &lt;cmd3&gt;”
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: All characters given as documentation to a Serial Command action are sent as one string to the connected device. If the device can interpret this string as separate commands separated by semicolon this is fine. Otherwise you can use a Multiple Event referencing a number of event buttons (using a comma separated list of event button numbers as documentation string) where each of the referenced event buttons issues one of the commands via a corresponding Serial Command action. Those event buttons can be hidden thus having the same effect as if the Serial Command allowed a sequence of commands.
 </source>
         <translation>Nota: Thèid a h-uile caractar a tha air a thoirt seachad mar sgrìobhainnean gu gnìomh Òrdugh Sreathach a chuir mar aon sreang chun inneal ceangailte. Mas urrainn don inneal an sreang seo a mhìneachadh mar òrdughan fa leth air an sgaradh le semicolon tha seo ceart gu leòr. Rud eile, faodaidh tu Ioma Tachartas a chleachdadh a’ toirt iomradh air grunn phutanan tachartais (a’ cleachdadh liosta sgaraichte le cromag de àireamhan putan tachartais mar shreang sgrìobhainnean) far am bi gach aon de na putanan tachartais ainmichte a’ toirt a-mach aon de na h-òrdughan tro ghnìomh Sreathach Command. Faodar na putanan tachartais sin fhalach agus mar sin bidh an aon bhuaidh aige agus a bhiodh an t-Sreath Command a’ ceadachadh sreath de dh’ àitheantan.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Nota: Ann an òrdughan PHIDGET, tha am foirm &lt;hub_serial&gt; [: &lt;hub_port&gt;] anns a’ pharameter roghnach &lt;sn&gt;] a’ ceadachadh iomradh a thoirt air HUB Phidget sònraichte le bhith a’ toirt seachad an àireamh sreathach aige, agus gu roghnach a’ sònrachadh àireamh a’ phuirt a tha am modal air a bheilear a’ ceangal ris .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In YOCTOPUCE commands, the optional parameter &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Nota: Ann an òrdughan YOCTOPUCE, tha am paramadair roghnach &lt;sn&gt; a’ cumail an dàrna cuid àireamh sreathach nam modalan no an t-ainm</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>Multiple Event</source>
         <translation type="unfinished">Tachartas ioma-fhillte</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>button numbers or sleep(&lt;float&gt;) separated by a comma: 1,2,sleep(2.5), 3..</source>
         <translation>àireamhan putan no cadal (&lt;float&gt;) air an sgaradh le cromag: 1,2, cadal (2.5), 3..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>triggers other buttons</source>
         <translation>a 'toirt air adhart putanan eile</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventbuttons_help.py" line="174" />
-        <location filename="../help/eventbuttons_help.py" line="125" />
-        <location filename="../help/eventbuttons_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventbuttons_help.py" line="192" />
+        <location filename="../help/eventbuttons_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="120" />
         <source>variable holding the last state of the button pressed (1 or 0)</source>
         <translation>caochladair a 'cumail an staid mu dheireadh den phutan air a bhrùthadh (1 no 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="107" />
+        <location filename="../help/eventbuttons_help.py" line="125" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>a’ leughadh 1 clàr 16bit bho inneal-deviceID a’ cleachdadh gnìomh 3 (Leugh Clàran Seilbhe Iomadach) air a mhìneachadh mar shlànaighear gun ainm. Tha an toradh ceangailte ris an neach-gleidhidh-àite `_` agus mar sin faodar faighinn thuige ann an òrdughan nas fhaide air adhart.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="137" />
         <source>write 16bit BCD encoded value to register of device with DeviceID</source>
         <translation>sgrìobh luach còdaichte BCD 16bit gus clàradh inneal le DeviceID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. 
 Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Cuir a-steach seòladh dàta: luach, ex. 4701: 1000 agus sv tha 100.
 Dèan iomadachadh an-còmhnaidh le 10 ma tha luach Aonad: 0.1 / ex. 4719: 0 a’ stad teasachadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
         <source>variable holding the last result value</source>
         <translation>caochladair a 'cumail luach an toraidh mu dheireadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>p-i-d</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>configures PID to the values &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</source>
         <translation>a' rèiteachadh PID dha na luachan &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="179" />
         <source>PHIDGET HUB PWM Output ON port &lt;port&gt; to  &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM Toradh AIR port &lt;port&gt; gu &lt;value&gt; ann an [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="180" />
         <source>PHIDGET HUB PWM Output: toggles &lt;port&gt;</source>
         <translation>PHIDGET HUB PWM Toradh: tog &lt;port&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="181" />
         <source>PHIDGET HUB PWM Output:  turn &lt;port&gt; ON for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET HUB PWM Toradh: tionndaidh &lt;port&gt; ON airson &lt;millis&gt; milliseconds</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for 5V and r=10 for 10V)</source>
         <translation>airson modalan PHIDGET TORADH: a’ suidheachadh raon bholtachd bholtachd (r = 5 airson 5V agus r = 10 airson 10V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventbuttons_help.py" line="202" />
         <source>write value where bits are replaced by those from orMask at positions where andMask bits are not set</source>
         <translation>sgrìobh luach far an tèid an fheadhainn bho noMask a chuir an àite phìosan far nach eil pìosan agus Mask air an suidheachadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Aillio R1 Command</source>
         <translation type="unfinished">Òrdugh Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Sends PRS command</source>
         <translation>A 'cur òrdugh PRS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventbuttons_help.py" line="221" />
         <source>sets derivative filter size;  0 &lt;= n &lt; 6 (n:int)</source>
         <translation>a’ suidheachadh meud an criathrag toraidh; 0 &lt;= n &lt; 6 (n:int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="222" />
         <source>sets derivative limit (Dlimit); n &gt;= 0</source>
         <translation>a’ suidheachadh crìoch toraidh (Dlimit); n &gt;= 0</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="223" />
         <source>sets integral limit factor; 0&lt;=n&lt;=1 (n:float)</source>
         <translation>a’ suidheachadh factar crìoch iomlan; 0&lt;=n&lt;=1 (n:fleòdradh)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventbuttons_help.py" line="224" />
         <source>toggles integral windup prevention</source>
         <translation>a’ tionndadh casg gaoithe iomlan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="207" />
+        <location filename="../help/eventbuttons_help.py" line="225" />
         <source>toggles integral reset on target</source>
         <translation>a’ tionndadh ath-shuidheachadh iomlan air targaid</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventbuttons_help.py" line="244" />
         <source>sets button i to pressed if value of b is yes, true, t, or 1, otherwise to normal</source>
         <translation>suidhich putan i gus a bhrùthadh ma tha luach b tha, fìor, t, no 1, air dhòigh eile mar as àbhaist</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventbuttons_help.py" line="245" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; sets calling button to “pressed” if argument is 1 or True</source>
         <translation>cuir am putan &lt;name&gt; an gnìomh bho {START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF} ; suidhich am putan gairm gu “brùthadh” ma tha argamaid 1 no Fìor</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventbuttons_help.py" line="247" />
         <source>sets button i to visible if value of b is yes, true, t, or 1, otherwise to hidden</source>
         <translation>suidhich putan i ri fhaicinn ma tha luach b tha, fìor, t, no 1, air dhòigh eile falaichte</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventbuttons_help.py" line="267" />
         <source>zooms the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Bidh e a’ meudachadh a’ chanabhas le factar &lt;x&gt; gu còmhnard agus an roghainneil &lt;y&gt; gu dìreach. Bidh &lt;y&gt; a’ cleachdadh &lt;x&gt; mar as trice.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventbuttons_help.py" line="268" />
         <source>pans the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. A factor 0 does not apply any panning, a factor 1 moves by one full screen to the left/bottom, a factor -1 by one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Bidh factar 0 a’ gluasad a’ chanabhas gu còmhnard le factar &lt;x&gt; agus an roghainneil &lt;y&gt; gu dìreach. Chan eil factar 0 a’ cur gluasad sam bith an sàs, bidh factar 1 a’ gluasad aon sgrion slàn chun na clì/bonn, factar -1 aon sgrion slàn chun na deas/mullach. Bidh &lt;y&gt; a’ tionndadh gu &lt;x&gt; mar as trice.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventbuttons_help.py" line="269" />
         <source>centers canvas and then applies panning according to the given x/y parameters in horizontal and vertical direction. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. If &lt;clamp&gt; is 0 the canvas is centered w.r.t. both axis limits. If not recording, and &lt;clamp&gt; i -1 the canvas is centered only horizontally wr.t. its x-axis limits and with clamp in {1,..,4} w.r.t. to both axis limits. While recording if &lt;clamp&gt; is -1 the canvas is centered horizontally to the current time, if 1 also centered to current BT, 2 current ET, 3 current BT RoR, 4 current ET RoR. &lt;clamp&gt; defaults to -1 if xy-cursor widget is clamped to any temp or RoR curve (z-key), 0 if zoom follow is OFF and xy-cursor not clamped, 1-4 if zoom follow is ON and xy-cursor not clamped, centering on the value zoom followed.</source>
         <translation>a’ meadhanachadh a’ chanabhas agus an uairsin a’ cur panning an sàs a rèir nam paramadairean x/y a chaidh a thoirt seachad ann an taobh còmhnard is dìreach. 0: gun panning, 1: pana a’ chanabhas aon làn-sgrìn chun an taobh chlì/bonn, -1: pana a’ chanabhas aon làn-sgrìn chun an taobh dheas/mullach. Ma tha &lt;clamp&gt; aig 0 tha a’ chanabhas sa mheadhanachadh a thaobh crìochan an dà ais. Mura h-eil clàradh ga dhèanamh, agus &lt;clamp&gt; aig -1 tha a’ chanabhas sa mheadhanachadh gu còmhnard a-mhàin a thaobh crìochan a ais-x agus le clamp ann an {1,..,4} a thaobh crìochan an dà ais. Fhad ‘s a tha clàradh ann ma tha &lt;clamp&gt; aig -1 tha a’ chanabhas sa mheadhanachadh gu còmhnard ris an àm làithreach, ma tha 1 cuideachd sa mheadhanachadh air BT làithreach, 2 ET làithreach, 3 BT RoR làithreach, 4 ET RoR làithreach. Bidh &lt;clamp&gt; mar as trice ag atharrachadh gu -1 ma tha widget cursair-xy ceangailte ri lùb teòthachd no RoR sam bith (iuchair-z), 0 ma tha lean zoom dheth agus mura h-eil an cursair-xy ceangailte, 1-4 ma tha lean zoom ON agus mura h-eil an cursair-xy ceangailte, ag amas air an luach zoom followed.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventbuttons_help.py" line="270" />
         <source>set xy cursor clamp mode (shortcut key z) to 0: off, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</source>
         <translation>suidhich modh glacaidh cursair xy (iuchair ath-ghoirid z) gu 0: dheth, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventbuttons_help.py" line="271" />
         <source>enables/disables follow mode</source>
         <translation>a’ comasachadh/a’ cur à comas modh leanmhainn</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventbuttons_help.py" line="272" />
         <source>sets additional panning in horizontal and vertical direction, applied in follow mode after the centering. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>a’ suidheachadh panadh a bharrachd ann an taobh còmhnard is dìreach, air a chur an sàs ann am modh leanmhainn às dèidh a’ mheadhanachaidh. 0: gun phanadh, 1: panadh canabhas aon làn-sgrìn chun an taobh chlì/bonn, -1: panadh canabhas aon làn-sgrìn chun an deas/mullach. Bidh &lt;y&gt; gu bunaiteach gu &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventbuttons_help.py" line="273" />
         <source>toolbar home action</source>
         <translation>gnìomh dachaigh bàr-inneal</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventbuttons_help.py" line="274" />
         <source>toolbar back action</source>
         <translation>gnìomh air ais bàr-inneal</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventbuttons_help.py" line="275" />
         <source>toolbar forward action</source>
         <translation>gnìomh air adhart am bàr-inneal</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventbuttons_help.py" line="276" />
         <source>show/hides dashboard; without argument visibility is toggled</source>
         <translation>seall/falaich deas-bhòrd; às aonais argamaid tha faicsinneachd air a thionndadh</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="268" />
+        <location filename="../help/eventbuttons_help.py" line="286" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms, sn the optional modules serial number or logical name</source>
         <translation>airson modalan YOCTOPUCE RC: le c: in an t-sianal, p: in an suidheachadh targaid, an roghnach t an fhad ann an ms, sn àireamh sreathach nam modalan roghainneil no ainm loidsigeach</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="17" />
+        <location filename="../help/s7_help.py" line="35" />
         <source>S7 SETTINGS</source>
         <translation>S7 SEACHDAIN</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="18" />
+        <location filename="../help/s7_help.py" line="36" />
         <source>The Siemens S7 is respecting the host IP and port.</source>
         <translation>Tha an Siemens S7 a 'toirt spèis don IP aoigheachd agus port.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="19" />
+        <location filename="../help/s7_help.py" line="37" />
         <source>The inputs 1+2 configure the S7 device, inputs 3+4 configure the S7_34 device and so on.
 Inputs with the area set to the empty input are turned off.</source>
         <translation>Bidh na cuir a-steach 1 + 2 a’ rèiteachadh an inneal S7, cuir a-steach 3 + 4 a’ rèiteachadh an inneal S7_34 agus mar sin air adhart.
 Tha cuir a-steach leis an raon a chaidh a shuidheachadh don chuir a-steach falamh air a chuir dheth.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="20" />
+        <location filename="../help/s7_help.py" line="38" />
         <source>Factors 1/10 and 1/100 can be set as dividers to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Faodar factaran 1/10 agus 1/100 a shuidheachadh mar luchd-sgaraidh gus ath-chruthachadh a dhèanamh air deicheamhan de bhothan air an giùlan mar shlànaichean air an iomadachadh le 10 no 100. Me. dh’ fhaodadh luach 145.2 a bhith air a thar-chuir mar 1452, a tha air a thionndadh air ais gu 145.2 leis an roinneadh 1/10.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="23" />
+        <location filename="../help/s7_help.py" line="41" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). S7 commands can be specified to turn the PID on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available S7 write commands.</source>
         <translation>Faodaidh am bogsa deasbaid Smachd PID PID ceangailte obrachadh le bhith a’ cleachdadh nan clàran PID a chaidh a thoirt seachad gus na paramadairean p-i-d agus an luach suidhichte (SV) a shuidheachadh. Faodar òrdughan S7 a shònrachadh gus am PID a thionndadh air agus dheth bhon bhogsa deasbaid Smachd PID sin. Faic an duilleag cuideachaidh anns a’ bhogsa deasbaid Tachartasan airson sgrìobhainnean mu na h-òrdughan sgrìobhaidh S7 a tha rim faighinn.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="24" />
+        <location filename="../help/s7_help.py" line="42" />
         <source>The Scan button opens a simple S7 scanner to search for data holding registers in the connected device.</source>
         <translation>Bidh am putan Sgan a’ fosgladh sganair S7 sìmplidh gus clàran dàta a lorg san inneal ceangailte.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="25" />
+        <location filename="../help/s7_help.py" line="43" />
         <source>Refer to the User Manual of your S7 device for information specific to the setup required for your device.</source>
         <translation>Thoir sùil air Leabhar-làimhe an inneil S7 agad airson fiosrachadh sònraichte mun rèiteachadh a tha a dhìth airson an inneil agad.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="14" />
+        <location filename="../help/eventannotations_help.py" line="32" />
         <source>EVENT ANNOTATIONS</source>
         <translation>TACHARTASAN TACHARTAS</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Prefix Field</source>
         <translation>Raon ro-leasachan</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Example</source>
         <translation>eisimpleir</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="18" />
+        <location filename="../help/eventannotations_help.py" line="36" />
         <source>The value of Event</source>
         <translation>Luach Tachartas</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/eventannotations_help.py" line="19" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/eventannotations_help.py" line="37" />
         <source>ET value</source>
         <translation>Luach ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/eventannotations_help.py" line="20" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/eventannotations_help.py" line="38" />
         <source>BT value</source>
         <translation>Luach BT</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="21" />
+        <location filename="../help/eventannotations_help.py" line="39" />
         <source>The Description field of the Event</source>
         <translation>Raon Tuairisgeul an Tachartas</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="22" />
+        <location filename="../help/eventannotations_help.py" line="40" />
         <source>The Type field of the Event</source>
         <translation>Raon Seòrsa an Tachartas</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="23" />
+        <location filename="../help/eventannotations_help.py" line="41" />
         <source>The value of the Slider Unit for this Event</source>
         <translation>Luach an Aonaid Slider airson an Tachartas seo</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="24" />
+        <location filename="../help/eventannotations_help.py" line="42" />
         <source>Number of seconds before or after CHARGE 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10069,7 +10069,7 @@ Mus nochd CHARGE àicheil
 A’ taisbeanadh &amp;#39;*&amp;#39; nuair nach eil tachartas CHARGE ann</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="25" />
+        <location filename="../help/eventannotations_help.py" line="43" />
         <source>Time before or after CHARGE in min:sec 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10078,7 +10078,7 @@ Mus nochd CHARGE àicheil
 A’ taisbeanadh &amp;#39;*&amp;#39; nuair nach eil tachartas CHARGE ann</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="26" />
+        <location filename="../help/eventannotations_help.py" line="44" />
         <source>Number of seconds before or after FCs 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10089,7 +10089,7 @@ Luach àicheil ro FCn
 A’ taisbeanadh &amp;#39;*&amp;#39; nuair nach eil tachartas FCs ann</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="27" />
+        <location filename="../help/eventannotations_help.py" line="45" />
         <source>Time after FCs in min:sec 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10100,7 +10100,7 @@ Luach àicheil ro FCn
 A’ taisbeanadh &amp;#39;*&amp;#39; nuair nach eil tachartas FCs ann</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="28" />
+        <location filename="../help/eventannotations_help.py" line="46" />
         <source>Number of seconds before FCs 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10111,7 +10111,7 @@ Luach adhartach a-mhàin
 A’ taisbeanadh &amp;#39;*&amp;#39; às deidh FCn no nuair nach eil tachartas FC ann</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="29" />
+        <location filename="../help/eventannotations_help.py" line="47" />
         <source>Time before FCs  in min:sec 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10122,142 +10122,142 @@ Luach adhartach a-mhàin
 A’ taisbeanadh &amp;#39;*&amp;#39; às deidh FCn no nuair nach eil tachartas FC ann</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="30" />
+        <location filename="../help/eventannotations_help.py" line="48" />
         <source>Development time ratio (percent). Note: DTR=0 before FCs 
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</source>
         <translation>Co-mheas ùine leasachaidh (sa cheud). Nota: DTR = 0 ro FCn
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="31" />
+        <location filename="../help/eventannotations_help.py" line="49" />
         <source>The degree symbol</source>
         <translation>An samhla ceum</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="32" />
+        <location filename="../help/eventannotations_help.py" line="50" />
         <source>Temperature mode (&amp;#39;C&amp;#39; or &amp;#39;F&amp;#39;)</source>
         <translation>Modh teòthachd (&amp;#39;C &amp; # 39; F &amp; quot;)</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="33" />
+        <location filename="../help/eventannotations_help.py" line="51" />
         <source>Degree symbol with Temperature mode</source>
         <translation>samhla ceum le modh Teòthachd</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="34" />
+        <location filename="../help/eventannotations_help.py" line="52" />
         <source>ET RoR value
 Displays &amp;#39;--&amp;#39; when the RoR value is not available.</source>
         <translation>Prìs ET RoR air-loidhne
 A’ taisbeanadh &amp;#39;--&amp;#39; nuair nach eil an luach RoR ri fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/eventannotations_help.py" line="53" />
         <source>BT RoR value
 Shows &amp;#39;--&amp;#39; when the RoR value Is not available.</source>
         <translation>Luach BT RoR
 A’ sealltainn &amp;#39;--&amp;#39; nuair nach eil an luach RoR ri fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="36" />
+        <location filename="../help/eventannotations_help.py" line="54" />
         <source>RoR units
 Shorthand for &amp;#39;~deg~mode/min&amp;#39;</source>
         <translation>aonadan RoR
 Làmh-ghoirid airson &amp; #39;~deg~modh/mion&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="37" />
+        <location filename="../help/eventannotations_help.py" line="55" />
         <source>ET RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>ET RoR le aonadan
 Tha an raon falaichte nuair nach eil an luach RoR ri fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="38" />
+        <location filename="../help/eventannotations_help.py" line="56" />
         <source>BT RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>BT RoR le aonadan
 Tha an raon falaichte nuair nach eil an luach RoR ri fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="39" />
+        <location filename="../help/eventannotations_help.py" line="57" />
         <source>Quote symbol</source>
         <translation>Ìomhaigh cuòt</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="40" />
+        <location filename="../help/eventannotations_help.py" line="58" />
         <source>Single quote symbol</source>
         <translation>Singilte suaicheantas</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="123" />
-        <location filename="../help/eventannotations_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="141" />
+        <location filename="../help/eventannotations_help.py" line="61" />
         <source>EXAMPLES</source>
         <translation>EISIMPLEIR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="47" />
+        <location filename="../help/eventannotations_help.py" line="65" />
         <source>Assumptions:  The event value is 50.  In the case of Gas the value 50 corresponds to either 5.0kPh or 50%.  
 For a sensory milestone (see notes above) the value 50 corresponds to the "Hay" aroma.</source>
         <translation>Beachdan: Is e 50 luach an tachartais. A thaobh Gas, tha an luach 50 a’ freagairt ri 5.0kPh no 50%.
 Airson clach-mhìle mothachaidh (faic na notaichean gu h-àrd) tha an luach 50 a’ freagairt ri fàileadh “Hay”.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Annotation Field</source>
         <translation>Raon notaichean</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Displays</source>
         <translation>Taisbeanaidhean</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas ~E @~Y2~degmode</source>
         <translation>Gas ~ E @~Y2~ modh deg</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas 50 @340°F</source>
         <translation>Gas 50 @ 340°F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas ~E% @~Y2~mode</source>
         <translation>Gas ~ E% @~Y2~ modh</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas 50% @340F</source>
         <translation>Gas 50% @ 340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas ~E/10kPh @~Y2~mode</source>
         <translation>Gas ~ E/10kPh @~Y2~ modh</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas 5.0kPh @340F</source>
         <translation>Gas 5.0kPh @ 340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas ~E/10kPh @~Y2~mode and ~R2~degmin</source>
         <translation>Gas ~ E / 10kPh @~Y2~ modh agus ~ R2 ~ degmin</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas 5.0kPh @340F and 32.8°F/min</source>
         <translation>Gas 5.0kPh @ 340F agus 32.8 ° F / min</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</source>
         <translation>Gas ~E% &amp; #39;@~Y2 ~mode deg&amp;quot;@~DTR%DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Before FCs:
 Gas 50% @340 °F
 
@@ -10270,12 +10270,12 @@ Gas 50% @340 °F
 Gas 50% @ 12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs sec before FCs`&amp;#39;"@~DTR% DTR"</source>
         <translation>Gas ~E% &amp; #39;@~Y2 ~degmode`, ~preFCs diog ro FCs` &amp; # 39; "@~DTR% DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>More than 90 seconds before FCs:
 Gas 50% @340 °F
 
@@ -10294,52 +10294,52 @@ Gas 50% @ 340 °F, 50 diog ron FCn
 Gas 50% @ 12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>{20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} @~Y2~degmode</source>
         <translation>{20Fresh Cut Feur | 50Hay | 80 Aran Bèicearachd | Puing 100A} @~Y2~ modh deg</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>Hay @340 °F</source>
         <translation>Feur @340°F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="60" />
+        <location filename="../help/eventannotations_help.py" line="78" />
         <source>NOTES:</source>
         <translation>NOTAICHEAN:</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="64" />
+        <location filename="../help/eventannotations_help.py" line="82" />
         <source>Event annotations apply only for &amp;#39;Step&amp;#39; and &amp;#39;Step+&amp;#39; Events settings</source>
         <translation>Chan eil nòtaichean tachartais a’ buntainn ach ri &amp; #39;Ceum&amp;#39; agus &amp;#39;Ceum+&amp;#39; Suidheachaidhean tachartasan</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="65" />
+        <location filename="../help/eventannotations_help.py" line="83" />
         <source>Anything between double quotes " will show only after FCs. Example: "~E1 @~DTR%"</source>
         <translation>Cha nochd rud sam bith eadar luachan dùbailte " ach às deidh FCn. Eisimpleir: "~E1 @~DTR%"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="66" />
+        <location filename="../help/eventannotations_help.py" line="84" />
         <source>Anything between single quotes &amp;#39; will show only before FCs. Example: &amp;#39;~E1 @~degmode&amp;#39;</source>
         <translation>Rud sam bith eadar briathran singilte &amp; # 39; seallaidh e dìreach ro FCn. Eisimpleir: &amp; # 39;~ E1 @~ modh deg&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="67" />
+        <location filename="../help/eventannotations_help.py" line="85" />
         <source>Anything between back ticks ` will show only within 90 seconds before FCs. Example: `~E1 `FCs~dFCs sec`</source>
         <translation>Cha nochd rud sam bith eadar breaban cùil `ach taobh a-staigh 90 diog ro FCn. Eisimpleir: `~ E1`FCs ~ dFCs sec`</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="68" />
+        <location filename="../help/eventannotations_help.py" line="86" />
         <source>When combining back ticks with single or double quotes the back ticks should be inside the quotes.</source>
         <translation>Nuair a bhios tu a’ cur bhreacan-cùil ri chèile le briathran singilte no dùbailte bu chòir na ticeagan cùil a bhith taobh a-staigh nan luachan.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="69" />
+        <location filename="../help/eventannotations_help.py" line="87" />
         <source>Background event annotations can be seen during a roast when &amp;#39;Annotations&amp;#39; is checked in the Profile Background window.</source>
         <translation>Chithear notaichean cùl-fhiosrachaidh aig àm ròsta nuair a bhios &amp;quot;Annotations&amp;quot; air a sgrùdadh ann an uinneag Cùl-fhiosrachadh Pròifil.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="70" />
+        <location filename="../help/eventannotations_help.py" line="88" />
         <source>Simple scaling of the event value is possible. Use a single math operator (&amp;#39;*&amp;#39;, &amp;#39;/&amp;#39;, &amp;#39;+&amp;#39; or &amp;#39;-&amp;#39;) immediately following the field name "E". For example: 
 &amp;#39;~E/10&amp;#39; will divide the E value by 10. 
 &amp;#39;~E+5&amp;#39; adds 5 to the the value of E.</source>
@@ -10348,7 +10348,7 @@ Gas 50% @ 12% DTR</translation>
 &amp;#39;~E+5&amp;#39; a’ cur 5 ri luach E.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="71" />
+        <location filename="../help/eventannotations_help.py" line="89" />
         <source>Another style of annotations allows to replace an event&amp;#39;s numeric value with a text string, known as a nominal value. One example where this can be useful is when an event is used to record sensory milestones. The value 20 might be used for &amp;#39;Fresh Cut Grass&amp;#39; aroma, 50 for &amp;#39;Hay&amp;#39;, 80 for &amp;#39;Baking Bread&amp;#39;, and 100 to represent the &amp;#39;A Point&amp;#39;.  
 
 This form of annotation must be enclosed in curly brackets &amp;#39;{}&amp;#39;. Entries are numeric values immediately followed by their nominal representation text.  Entries are separated by the vertical bar &amp;#39;|&amp;#39;. The following Annotation string implements this example.   
@@ -10363,17 +10363,17 @@ Feumaidh an seòrsa seo de mhothachadh a bhith cuartachadh eadar camagan lùbach
 Thoir an aire mura h-eil luach an tachartais a rèir luach sam bith sa mhìneachadh Annotation thèid sreang bhàn a thilleadh. Anns an eisimpleir gu h-àrd tillidh luach tachartais de 30 sreang bàn. Is e an dòigh as fhasa dèanamh cinnteach gu bheil na luachan sin a’ maidseadh a bhith a’ cleachdadh Custom Buttons airson an Tachartas.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="72" />
+        <location filename="../help/eventannotations_help.py" line="90" />
         <source>When annotations overlap to the point they can not be read, try reducing the value of the &amp;#39;Allowed Annotation Overlap&amp;#39; found on the Annotations configuration page.  The default value for this setting is 100%.</source>
         <translation>Nuair a bhios notaichean a’ dol thairis air a’ phuing nach gabh an leughadh, feuch an lughdaich thu luach an &amp;#39;Allowed Annotation Overlap&amp;quot; a lorgar air duilleag rèiteachaidh Annotations. Is e an luach bunaiteach airson an t-suidheachaidh seo 100%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="14" />
+        <location filename="../help/energy_help.py" line="32" />
         <source>Energy and CO2 Calculator</source>
         <translation>Àireamhair lùth agus CO2</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>The Energy tab displays a roast&amp;#39;s energy consumption.   CO2 emissions are also calculated to monitor the impact of the roasting operation.  Settings must be made for each energy load.  Loads are the main burners, motors and blowers, and an afterburner if one is used.  The energy used for pre-heating, between batch, and roaster cooling protocols are included in the calculations, and settings are available for them as well.
 
 Note that pre-heating and roaster cooling energy values are applied to the first roast of a roasting session.  Between batch energies are applied to every roast except the first.  Tick the "Between batches after Pre-Heating box to apply the between batch value to the first roast.
@@ -10386,112 +10386,112 @@ Thoir an aire gu bheil luachan lùth ro-teasachaidh agus fuarachadh roaster air 
 Lean na ceumannan gu h-ìosal gus na cuir a-steach lùth a shuidheachadh airson an inneal ròsta agus an inneal-losgaidh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>Blank entries  are the same as a zero entry.  Negative values are not allowed.</source>
         <translation>Tha inntrigidhean falamh an aon rud ri inntrigeadh neoni. Chan eil luachan àicheil ceadaichte.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="22" />
+        <location filename="../help/energy_help.py" line="40" />
         <source>Once you set up the Loads sub-tab and the Protocols sub-tab, it is a good idea to click "Save Defaults" on both  sub-tabs (they are saved separately).  When loading a profile with existing energy values, the profile settings will be read and will overwrite the values on the Loads and Profiles sub-tabs.  Having them saved as defaults allow for them to be quickly restored by clicking "Restore Defaults" on each sub-tab.</source>
         <translation>Aon uair ‘s gu bheil thu air am fo-tab Loads agus am fo-tab Protocols a stèidheachadh, is e deagh bheachd a th’ ann cliogadh air “Sàbhail roghainnean bunaiteach” air an dà fho-tab (bidh iad air an sàbhaladh air leth). Nuair a bhios tu a’ luchdachadh pròifil leis na luachan lùtha a th’ ann mar-thà, thèid na roghainnean pròifil a leughadh agus ath-sgrìobh iad na luachan air na fo-tabaichean Luchdaich is Pròifilean. Le bhith gan sàbhaladh mar bhunaitean leigidh sin an toirt air ais gu sgiobalta le bhith a’ briogadh air “Restore Defaults” air gach fo-tab.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="25" />
+        <location filename="../help/energy_help.py" line="43" />
         <source>1. Details Sub-Tab</source>
         <translation>1. Mion-fhiosrachadh Fo-Tab</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="29" />
+        <location filename="../help/energy_help.py" line="47" />
         <source>This sub-tab shows a detailed table of the energy consumption and CO2 production data for the roast.  The values in this table are based on current Profile and the settings made on the Loads and Protocols sub-tabs.  Columns may be sorted by clicking on the column title.  To return to original sort click on the &amp;#39;Kind&amp;#39; column title.</source>
         <translation>Tha am fo-tab seo a’ sealltainn clàr mionaideach de chaitheamh lùtha agus dàta cinneasachaidh CO2 airson an ròsta. Tha na luachan sa chlàr seo stèidhichte air Pròifil gnàthach agus na roghainnean a chaidh a dhèanamh air na fo-tabaichean Luchdan is Pròtacalan. Faodar colbhan a sheòrsachadh le bhith a’ briogadh air tiotal a’ cholbh. Gus tilleadh dhan t-seòrsa tùsail cliog air an &amp;#39;Kind&amp;#39; tiotal colbh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Results in</source>
         <translation type="unfinished">Toraidhean a-steach</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Choose the energy units for the summary displays and the Details sub-tab.</source>
         <translation>Tagh na h-aonadan lùtha airson na taisbeanaidhean geàrr-chunntas agus am fo-tab Mion-fhiosrachadh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="36" />
+        <location filename="../help/energy_help.py" line="54" />
         <source>2. Loads Sub-Tab</source>
         <translation>2. Luchdaich Fo-Tab</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Begin by making entries on the Loads sub-tab  to define the sources of energy used by this roast. It might be a good idea to save those settings as defaults to be used to calculate the energy consumption of future roasts</source>
         <translation>Tòisich le bhith a’ cur a-steach air an fho-tab Loads gus na stòran lùtha a bhios an ròst seo a’ cleachdadh a mhìneachadh. Is dòcha gum biodh e na dheagh bheachd na roghainnean sin a shàbhaladh mar bhunaitean airson an cleachdadh gus caitheamh lùtha ròstaichean san àm ri teachd obrachadh a-mach</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Power ratings for up to four energy loads may be entered.  Loads will be the main burners or heaters, motors and blowers, and the afterburner if one is used.  Enter one load per line.  Motors and blowers that run continuously may be aggregated and entered as one load.</source>
         <translation>Faodar ìrean cumhachd airson suas ri ceithir luchdan lùtha a chuir a-steach. Is e luchdan na prìomh losgaidhean no teasadairean, motaran agus sèideadh, agus an ath-losgaidh ma thèid fear a chleachdadh. Cuir a-steach aon luchd gach loidhne. Faodar motaran agus sèidearan a bhios a’ ruith gu leantainneach a bhith air an cruinneachadh agus air an cur a-steach mar aon luchd.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Loads are assumed to run continuously. Variable loads, such as the main burner setting, can be recorded in Artisan using one of the four special events.  The settings can be captured from a button, slider or in some cases read directly from the roaster.  The load setup allows linking a load to one of these events.  The energy calculator will then determine the setting percentage and the duration of the setting to calculate the energy consumed.</source>
         <translation>Thathas den bheachd gu bheil luchdan a’ ruith gu leantainneach. Faodar luchdan caochlaideach, leithid am prìomh shuidheachadh losgaidh, a chlàradh ann an Artisan a’ cleachdadh aon de na ceithir tachartasan sònraichte. Faodar na roghainnean a ghlacadh bho phutan, sleamhnag no ann an cuid de chùisean a leughadh gu dìreach bhon roaster. Tha suidheachadh an luchd a’ ceadachadh luchd a cheangal ri aon de na tachartasan sin. Bidh an àireamhair lùtha an uairsin a’ dearbhadh ceudad an t-suidheachaidh agus fad an t-suidheachaidh gus an lùth a thèid a chaitheamh a thomhas.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Burner entries require knowing the power rating of the burner.  Roasting machine manufacturer&amp;#39;s typically provide this information.  If this information can not be found for your machine this table provides approximate values based on roaster capacities.  https://docs.artisan.tools/desktop/resources/ratings/</source>
         <translation>Feumaidh fios a bhith agad air ìre cumhachd an losgaidh nuair a bhios tu a’ cleachdadh innealan-losgaidh. Mar as trice bidh luchd-saothrachaidh innealan-ròstaidh a’ toirt seachad am fiosrachadh seo. Mura h-urrainnear am fiosrachadh seo a lorg airson an inneil agad, tha an clàr seo a’ toirt seachad luachan tuairmseach stèidhichte air comasan an ròstair. https://docs.artisan.tools/desktop/resources/ratings/</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy Meters</source>
         <translation>Meatairean lùtha</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Artisan allows the direct reading of 2 energy meters to support the use of measured energy consumption values in place of estimated values defined by the Loads. These energy meters could measure gas or electricity. As an energy meter the instantaneous power reading must be accumulated over a period of time.  Energy readings are typically in kWh or BTU, though other units are supported.  Artisan will use the Meter reading at the start of recording and end of recording to calculate energy consumption for the roast batch.  Intermediate reads at major roast events are also used in presenting phase energy consumption.</source>
         <translation>Leigidh Artisan le leughadh dìreach 2 mheatair lùtha gus taic a thoirt do chleachdadh luachan caitheamh lùtha tomhaiste an àite luachan tuairmseach a tha air am mìneachadh leis na Luchdan. Dh’ fhaodadh na meatairean lùtha seo gas no dealan a thomhas. Mar mheatair lùtha feumar an leughadh cumhachd sa bhad a chruinneachadh thar ùine. Mar as trice bidh leughaidhean lùtha ann an kWh no BTU, ged a tha taic ri aonadan eile. Cleachdaidh Artisan leughadh a’ Mheatair aig toiseach clàraidh agus deireadh clàraidh gus caitheamh lùtha obrachadh a-mach airson a’ bhaidse ròsta. Bithear cuideachd a’ cleachdadh leughaidhean eadar-mheadhanach aig prìomh thachartasan ròsta ann a bhith a’ taisbeanadh caitheamh lùtha ìre.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy meter data must be recorded in an Extra Device (Config&gt;&gt; Devices&gt;&gt; Extra devices tab).  The Extra Device is then used as the Source for the meter in the Energy tab.  Connectivity to the meter is typically via MODBUS. Some devices, like the YoctoWatt, have direct connection support in Artisan.  The data recorded in the Extra Device must be scaled to one of the units supported in the Energy tab such as kWh, BTU, kJ, kCal or therms (thm).  For instance, an electricity meter that returns energy readings in Wh that must be scaled to kWh buy using the symbolic equation "x/1000".</source>
         <translation>Feumar dàta meatair lùtha a chlàradh ann an Inneal a Bharrachd (Rèiteachadh&gt;&gt; Innealan&gt;&gt; taba Innealan a Bharrachd). An uairsin, thathar a’ cleachdadh an Inneal a Bharrachd mar an Stòr airson a’ mheatair san taba Lùth. Mar as trice, bidh an ceangal ris a’ mheatair tro MODBUS. Tha taic ceangail dhìreach aig cuid de dh’ innealan, leithid an YoctoWatt, ann an Artisan. Feumar an dàta a chaidh a chlàradh san Inneal a Bharrachd a sgèileadh gu aon de na h-aonadan a tha air an taic san taba Lùth leithid kWh, BTU, kJ, kCal no therms (thm). Mar eisimpleir, feumar meatair dealain a thilleas leughaidhean lùtha ann an Wh a sgèileadh gu kWh a cheannach a’ cleachdadh a’ cho-aontar samhlachail “x/1000”.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Label</source>
         <translation>Leubail</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Enter your personal description for this burner.  Examples are &amp;#39;Main&amp;#39; and &amp;#39;Afterburner&amp;#39;.</source>
         <translation>Cuir a-steach an tuairisgeul pearsanta agad airson an losgaidh seo. Is e eisimpleirean &amp;#39;Prìomh&amp;#39; agus &amp;#39;Afterburner&amp;#39;.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>Rating</source>
         <translation type="unfinished">Rangachadh</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>This is the power rating of the load.  Choose the units in the next column.</source>
         <translation>Seo an ìre cumhachd a th’ aig an luchd. Tagh na h-aonadan san ath cholbh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
+        <location filename="../help/energy_help.py" line="64" />
         <source>Select the appropriate power unit. Some manufacturers incorrectly use BTU.  In that case use BTU/h for the unit.</source>
         <translation>Tagh an aonad cumhachd iomchaidh. Bidh cuid de luchd-saothrachaidh a’ cleachdadh BTU gu ceàrr. Anns a’ chùis sin cleachd BTU/h airson an aonaid.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Fuel</source>
         <translation>Connadh</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Select the type of fuel used by this load  &amp;#39;Elec&amp;#39; is assumed to be electricity generated from dirty coal.  There is a setting below to adjust for renewable clean energy sources.</source>
         <translation>Tagh an seòrsa connaidh a chleachdas an luchd seo &amp;#39;Elec&amp;#39; thathas a’ gabhail ris gur e dealan a th’ air a chruthachadh bho ghual salach. Tha suidheachadh gu h-ìosal airson atharrachadh airson stòrasan lùtha glan ath-nuadhachail.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
+        <location filename="../help/energy_help.py" line="66" />
         <source>Special Events are often used to record load settings, such as a burner setting, in the roast profile.  Select the Event that corresponds to the load setting here.  
 
 When blank the load is assumed to be at a constant setting, which is the percent &amp;#39;Value 100%&amp;#39; multiplied by the rating.  A 10 kW load at &amp;#39;100% Value&amp;#39;= 60 would thus be 10 kW * 60% = 6 kW. Continuous loads are typically motors and blowers and the afterburner.</source>
@@ -10500,150 +10500,150 @@ When blank the load is assumed to be at a constant setting, which is the percent
 Nuair a tha e bàn thathar a’ gabhail ris gu bheil an luchd aig suidheachadh seasmhach, is e sin an ceudad &amp;#39;Luach 100%&amp;#39; air iomadachadh leis an rangachadh. Mar sin bhiodh luchd 10 kW aig &amp; #39;100% Value&amp;#39;= 60 10 kW * 60% = 6 kW. Mar as trice is e motaran agus sèideadh agus an inneal-losgaidh a th’ ann an luchdan leantainneach.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>Pressure %</source>
         <translation type="unfinished">Brùthadh%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>For gas loads tick this box when  the readings are made in units of pressure.  Some roasters and some controllers provide readings in heat energy.  When the readings are made in heat energy leave this box unticked.</source>
         <translation>Airson luchdan gas cuir strìochag sa bhogsa seo nuair a thèid na leughaidhean a dhèanamh ann an aonadan cuideam. Bidh cuid de roasters agus cuid de luchd-riaghlaidh a’ toirt seachad leughaidhean ann an lùth teas. Nuair a thèid na leughaidhean a dhèanamh ann an lùth teas fàg am bogsa seo gun diog.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>Value 0%</source>
         <translation>Luach 0%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>When an Event is selected in the previous column this value can be set to match the 0% burner setting to the event setting.  In most cases a 0 Event value will correspond to the 0% load setting.</source>
         <translation>Nuair a thèid Tachartas a thaghadh sa cholbh roimhe faodar an luach seo a shuidheachadh gus an suidheachadh losgaidh 0% a mhaidseadh ri suidheachadh an tachartais. Anns a’ mhòr-chuid de chùisean bidh luach Tachartas 0 a’ freagairt ris an t-suidheachadh luchdan 0%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>Value 100%</source>
         <translation>Luach 100%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>When an Event is selected this value can be set to match the 100% load setting to the event setting.  This is useful when the 100% load setting is recorded as a different number in the Event.  For instance, maybe the burner event is recorded as 10x the kPa reading on the gas manometer.  An event value of 35 is recoded to signify 3.5 kPa, which is 50% pressure.  If the 100% burner setting corresponds to 7 kPa then the &amp;#39;Value 100%&amp;#39; should be set to 70, which is 7 * 10  = 70.  Thus 3.5 kPa will be seen by he energy calculator as 50%.  For pressure readings be sure to tick the Pressure box.  Heat energy readings are normally 0%-100% and do not require any adjustment to this  setting.</source>
         <translation>Nuair a thèid Tachartas a thaghadh faodar an luach seo a shuidheachadh gus a bhith co-ionnan ris an t-suidheachadh luchdaidh 100% ri suidheachadh an tachartais. Tha seo feumail nuair a thèid an suidheachadh luchd 100% a chlàradh mar àireamh eadar-dhealaichte san Tachartas. Mar eisimpleir, is dòcha gu bheil an tachartas losgaidh air a chlàradh mar 10x an leughadh kPa air an manometer gas. Tha luach tachartais de 35 air ath-chòdachadh gus 3.5 kPa a chomharrachadh, a tha na chuideam 50%. Ma tha an suidheachadh losgaidh 100% a’ freagairt ri 7 kPa, bidh an &amp; #39;Luach 100%&amp;#39; bu chòir a shuidheachadh gu 70, a tha 7 * 10 = 70. Mar sin chì an àireamhair lùtha 3.5 kPa mar 50%. Airson leughaidhean cuideam dèan cinnteach gun cuir thu diog sa bhogsa Brùthadh. Mar as trice tha leughaidhean lùth teas 0% -100% agus chan fheum iad atharrachadh sam bith air an t-suidheachadh seo.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>Meter Label</source>
         <translation>Label meatair</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>A user defined label for the meter.</source>
         <translation>Bileag comharraichte neach-cleachdaidh airson a’ mheatair.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>Meter Unit</source>
         <translation>Aonad meatair</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>The energy unit for the data read from the Extra Device.</source>
         <translation>An aonad lùtha airson an dàta air a leughadh bhon inneal a bharrachd.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>Meter Type</source>
         <translation>Seòrsa Meatair</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>The type of fuel measured by this meter.</source>
         <translation>An seòrsa connaidh air a thomhas leis a’ mheatair seo.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>Meter Source</source>
         <translation>Stòr meatair</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>The Extra Device holding the scaled energy data.</source>
         <translation>An inneal a bharrachd a tha a’ cumail an dàta lùth sgèile.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>Electric Energy Mix</source>
         <translation>Measgachadh lùth dealain</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>This setting allows to set a mix of renewable energy that sources the electric loads.  0% assumes all the energy comes from burning dirty coal and maximizes the CO2 in the calculations.  100% assumes the energy comes only from renewable sources with no CO2 produced.</source>
         <translation>Tha an suidheachadh seo a’ ceadachadh measgachadh de lùth ath-nuadhachail a stèidheachadh a bhios a’ lorg nan luchdan dealain. Tha 0% a’ gabhail ris gu bheil an lùth gu lèir a’ tighinn bho bhith a’ losgadh gual salach agus a’ meudachadh an CO2 anns an àireamhachadh. Tha 100% a’ gabhail ris nach eil an lùth a’ tighinn ach bho thùsan ath-nuadhachail gun CO2 air a thoirt a-mach.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>Gas Energy Mix</source>
         <translation>Measgachadh lùth gas</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>This setting allows to set a mix of bio gas in the NG source.  0% thus means no bio gas.  100% bio gas is estimated to reduce GHG emissions by approximately 24%.</source>
         <translation>Leigidh an suidheachadh seo le measgachadh de bhith-gas a shuidheachadh ann an stòr NG.  Mar sin chan eil 0% a’ ciallachadh bith-gas.  Thathas a’ meas gun lughdaich bith-gas 100% sgaoilidhean GHG timcheall air 24%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="95" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Save Defaults</source>
         <translation type="unfinished">Sàbhail easbhaidhean</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later. The default values will be stored when saving settings (Help&gt;Save Settings) to a file.</source>
         <translation>Stòraidh seo na roghainnean làithreach air an fho-taba seo mar roghainnean bunaiteach airson an ath-ghairm nas fhaide air adhart. Thèid na luachan bunaiteach a stòradh nuair a shàbhaileas tu roghainnean (Cobhair&gt;Sàbhail Roghainnean) gu faidhle.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Restore Defaults</source>
         <translation type="unfinished">Thoir air ais easbhaidhean</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Overwrites the values on this sub-tab with those stored as the defaults.  When a profile with energy settings is opened, the values on this tab will be read from the profile.   They will be overwritten when clicking Restore Defaults.</source>
         <translation>Ath-sgrìobh na luachan air an fho-tab seo leis an fheadhainn a tha air an stòradh mar na roghainnean bunaiteach. Nuair a thèid pròifil le roghainnean lùtha fhosgladh, thèid na luachan air an taba seo a leughadh bhon phròifil. Thèid ath-sgrìobhadh orra nuair a phutas tu air Restore Defaults.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="62" />
+        <location filename="../help/energy_help.py" line="80" />
         <source>3. Protocol Sub-Tab</source>
         <translation>3. Protocol Fo-Tab</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Protocol settings allow including Pre-Heating, Between Batch (BBP) and Cooling protocol energy consumption.  There are two ways to specify these values.  The first assumes a constant load setting for a defined period of time.  An example for pre-heating is to set a Duration of 45:00 (45 minutes) at 30% Burner setting.  Percentages must be entered with the percent sign (30%).  When a percentage is entered  a corresponding Duration must be entered.</source>
         <translation>Tha na roghainnean Pròtacal a’ ceadachadh a bhith a’ toirt a-steach caitheamh lùtha protocol Ro-teasachadh, Eadar Baidse (BBP) agus fuarachadh. Tha dà dhòigh air na luachan sin a shònrachadh. Tha a’ chiad fhear a’ gabhail ri suidheachadh luchdan seasmhach airson ùine shònraichte. Is e eisimpleir airson ro-teasachadh Faid de 45:00 (45 mionaidean) a shuidheachadh aig suidheachadh 30% Burner. Feumar ceudadan a chur a-steach leis an t-soidhne sa cheud (30%). Nuair a thèid ceudad a chuir a-steach feumar ùine co-fhreagarrach a chuir a-steach.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The second type of entry is a "measured" energy value.  This can be any value greater than 1.0.  Artisan can inspect the open profile to determine energy values for each Load that is associated with an Event on the Loads sub-tab.  Click the [...] button for each Protocol to auto fill the Measured Energy fields.   The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Is e an dàrna seòrsa inntrigidh luach lùtha "tomhais". Faodaidh seo a bhith luach sam bith nas àirde na 1.0. Faodaidh Artisan sgrùdadh a dhèanamh air a’ phròifil fhosgailte gus luachan lùtha a dhearbhadh airson gach luchd a tha co-cheangailte ri Tachartas air an fho-tab Luchdan. Cliog air a ’phutan [...] airson gach Pròtacal gus na raointean Cumhachd Tomhais a lìonadh gu fèin-ghluasadach. Tha na tomhasan Artisan airson Ro-teasachadh agus Eadar Baidsean air an dèanamh bho thoiseach na pròifil gu CHARGE. Mura h-eil tachartas CHARGE ann tha an tomhas bho thoiseach gu deireadh a’ phròifil. Tha na luachan a chaidh a thomhas airson Ro-teasachadh agus Eadar Baidsean mar an ceudna. Dèan cinnteach nach cleachd thu an aon phròifil gus an dà luach a chuir a-steach. Tha an lùth fuarachaidh air a thomhas bho DROP gu deireadh a’ phròifil. Mura h-eil tachartas DROP ann bidh an tomhas a’ tòiseachadh aig CHARGE. Mura h-eil tachartas CHARGE ann tha an tomhas bho thoiseach gu deireadh a’ phròifil.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>To use the Artisan energy measurement feature you will need to record one or more profiles that include the protocol of interest.  For example, to measure the Pre-Heating energy, START recording when the roaster is turned on.  Let Artisan record the entire pre-heating procedure.  At the end of the pre-heating you can either STOP recording the profile or go forward with the roast.  The CHARGE event will mark the end of pre-heating when Artisan measures the pre-heat energy.  Similarly a Between Batches protocol can be recorded with START followed by a normal roast.  A Cooling protocol would be captured by not turning the Artisan recording OFF until the roaster is fully cooled.</source>
         <translation>Gus am feart tomhais lùth Artisan a chleachdadh feumaidh tu aon phròifil no barrachd a chlàradh a tha a’ toirt a-steach protocol ùidh. Mar eisimpleir, gus an lùth ro-teasachaidh a thomhas, tòisich a’ clàradh nuair a thèid an roaster a thionndadh air. Leig le Artisan am modh ro-teasachaidh gu lèir a chlàradh. Aig deireadh an ro-teasachaidh faodaidh tu an dàrna cuid STOP a’ clàradh a’ phròifil no a dhol air adhart leis an ròst. Bidh an tachartas CHARGE a’ comharrachadh deireadh ro-teasachaidh nuair a bhios Artisan a’ tomhas an lùth ro-teas. Mar an ceudna faodar protocol Between Batches a chlàradh le START agus an uairsin ròsta àbhaisteach. Bhiodh protocol fuarachaidh air a ghlacadh le bhith gun a bhith a’ tionndadh an clàradh Artisan OFF gus am bi an roaster làn fhuarachadh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Tha na tomhasan Artisan airson Ro-teasachadh agus Eadar Baidsean air an dèanamh bho thoiseach na pròifil gu CHARGE. Mura h-eil tachartas CHARGE ann tha an tomhas bho thoiseach gu deireadh a’ phròifil. Tha na luachan a chaidh a thomhas airson Ro-teasachadh agus Eadar Baidsean mar an ceudna. Dèan cinnteach nach cleachd thu an aon phròifil gus an dà luach a chuir a-steach. Tha an lùth fuarachaidh air a thomhas bho DROP gu deireadh a’ phròifil. Mura h-eil tachartas DROP ann bidh an tomhas a’ tòiseachadh aig CHARGE. Mura h-eil tachartas CHARGE ann tha an tomhas bho thoiseach gu deireadh a’ phròifil.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>Pre-Heating</source>
         <translation type="unfinished">Ro-teasachadh</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>This row sets the values for pre-heating energy.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10652,12 +10652,12 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Chan eil lùth ro-teasachaidh air a chuir an sàs ach anns a’ chiad bhaidse de sheisean ròstadh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>Between Batches</source>
         <translation type="unfinished">Eadar batches</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>This row sets the values for between batches protocol for the roasting session.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Between Batches energy is applied to each batch of the roasting session, except the first batch.  Tick the &amp;#39;Between Batches after Pre-Heating&amp;#39; box to apply Between Batches energies to the first batch of the session too.</source>
@@ -10666,12 +10666,12 @@ Between Batches energy is applied to each batch of the roasting session, except 
 Bidh lùth eadar batches air a chuir an sàs anns gach baidse den t-seisean ròstadh, ach a-mhàin a’ chiad bhaidse. Cuir diog anns an &amp; #39;Eadar Baidsean às deidh Ro-teasachadh&amp;quot; bogsa gus lùth eadar Baidse a chuir an sàs anns a’ chiad bhaidse den t-seisean cuideachd.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>Cooling</source>
         <translation type="unfinished">Fuarachadh</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>This row sets the values for the energy used for cooling.  Most common loads are motors and blowers that consume energy during the roaster cool down period.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10680,1143 +10680,1143 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Chan eil lùth ro-teasachaidh air a chuir an sàs ach anns a’ chiad bhaidse de sheisean ròstadh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>Duration</source>
         <translation type="unfinished">Faid</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>The length (mm:ss) of protocol.  It is used with a burner&amp;#39;s percentage setting to calculate the energy consumed  by that burner.  When a percentage entry is made for the burner, the Duration field must be set.</source>
         <translation>Fad (mm: ss) pròtacal. Tha e air a chleachdadh le suidheachadh ceudad an losgaidh gus obrachadh a-mach an lùth a bhios an losgaidh sin a’ caitheamh. Nuair a thèid àireamh sa cheud a chuir a-steach airson an losgaidh, feumar an raon Ùine a shuidheachadh.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>Measured Energy or Output %</source>
         <translation type="unfinished">Cumhachd no Toradh Tomhais%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>The value is either the measured energy for the protocol or the burner constant percentage setting for the length of the Duration field.</source>
         <translation>Is e an luach an dàrna cuid an lùth tomhaiste airson a’ phròtacal no an suidheachadh ceudad seasmhach losgaidh airson fad an raoin Ùine.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Measure Profile [...]</source>
         <translation>Tomhais Pròifil [...]</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Energy is measured from the open profile for each load where an event is specified on the Loads tab.  Click OK to auto fill in the associated Measured Energy field.</source>
         <translation>Tha lùth air a thomhas bhon phròifil fhosgailte airson gach luchd far a bheil tachartas air a shònrachadh air an taba Loads. Cliog air OK gus an raon Cumhachd Tomhais co-cheangailte a lìonadh gu fèin-ghluasadach.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>Between Batches after Pre-Heating</source>
         <translation type="unfinished">Eadar batches às deidh teasachadh ro-làimh</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>This box should be ticked when a Between Batches protocol run is done after the Pre-heating and before the roast.</source>
         <translation>Bu chòir diog a chuir sa bhogsa seo nuair a thèid ruith protocol Between Batches a dhèanamh às deidh an ro-teasachadh agus ron ròst.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
+        <location filename="../help/energy_help.py" line="95" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later.  The default values will be stored when saving settings (Help&gt;Save Settings) to a file.  </source>
         <translation>A’ stòradh nan roghainnean gnàthach air an fho-taba seo mar roghainnean bunaiteach airson an toirt air ais nas fhaide air adhart. Thèid na luachan bunaiteach a stòradh nuair a shàbhalas tu roghainnean (Help&gt; Save Settings) gu faidhle.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="14" />
+        <location filename="../help/autosave_help.py" line="32" />
         <source>AUTOSAVE DIALOG</source>
         <translation>DIALOG AUTOSAVE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="35" />
         <source>Dialog Field</source>
         <translation>Raon còmhraidh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Autosave [a]</source>
         <translation>Sàbhail gu fèin-obrachail [a]</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Turn Autosave ON or OFF.  When sampling, the keyboard &amp;#39;a&amp;#39; will save the profile at that moment.
 NOTE: Files with the same file name will be silently overwritten.  Use ~currdatetime in the file name prefix to get unique file names.</source>
         <translation>Tionndaidh Autosave AIR no OFF. Nuair a bhios tu a’ samplachadh, bidh am meur-chlàr &amp;#39;a&amp;#39; sàbhailidh e am pròifil aig an àm sin.
 NOTA: Thèid faidhlichean leis an aon ainm faidhle a sgrìobhadh thairis gu sàmhach. Cleachd ~ currdatetime ann an ro-leasachan ainm an fhaidhle gus ainmean faidhle sònraichte fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>Add to recent file list</source>
         <translation type="unfinished">Cuir ris an liosta fhaidhlichean o chionn ghoirid</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>When checked, Autosaved files will be added to the Files&gt;&gt; Open Recent files list.</source>
         <translation>Nuair a thèid an sgrùdadh, thèid faidhlichean Autosaved a chur ris an liosta Faidhlichean &gt;&gt; Fosgailte o chionn ghoirid.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>File Name Prefix</source>
         <translation type="unfinished">Ro-ràdh Ainm faidhle</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>Defines the file name to use for Autosave.  See the Autosave Fields section below.</source>
         <translation>A’ mìneachadh ainm an fhaidhle a chleachdas tu airson Autosave. Faic an roinn Autosave Fields gu h-ìosal.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Preview:</source>
         <translation type="unfinished">Ro-shealladh:</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Shows an example of the file name based on the File Name Prefix field.
 A &amp;#39;While Recording:&amp;#39; example will also be shown if the file name will be different when the scope is sampling.</source>
         <translation>A’ sealltainn eisimpleir de ainm an fhaidhle stèidhichte air an raon File Name Prefix.
 A &amp; # 39;Fhad a' clàradh:&amp;#39; thèid eisimpleir a shealltainn cuideachd ma bhios ainm an fhaidhle eadar-dhealaichte nuair a tha an raon samplachadh.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Path</source>
         <translation type="unfinished">Slighe</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Where to store the Autosaved files.</source>
         <translation>Far an glèidh thu na faidhlichean Autosaved.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Save Also</source>
         <translation>Sàbhail cuideachd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Allows to save an additional file.  Choose the file type from the pull-down menu.</source>
         <translation>A 'ceadachadh faidhle a bharrachd a shàbhaladh. Tagh an seòrsa faidhle bhon chlàr tarraing-sìos.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
+        <location filename="../help/autosave_help.py" line="42" />
         <source>Where to store the additional files.</source>
         <translation>Far an stòradh na faidhlichean a bharrachd.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="27" />
+        <location filename="../help/autosave_help.py" line="45" />
         <source>AUTOSAVE FIELDS</source>
         <translation>FEAR-TATHAICH MIOSAIL</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="31" />
+        <location filename="../help/autosave_help.py" line="49" />
         <source>The batch prefix set in Config&gt;Batch&gt;Prefix</source>
         <translation>Tha an ro-leasachan baidse suidhichte ann an Config&gt; Batch&gt; Prefix</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="32" />
+        <location filename="../help/autosave_help.py" line="50" />
         <source>The current batch number</source>
         <translation>An àireamh baidse làithreach</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="33" />
+        <location filename="../help/autosave_help.py" line="51" />
         <source>Same as "~batchprefix~batchnum"</source>
         <translation>Coltach ri "~batchprefix~batchnum"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="34" />
+        <location filename="../help/autosave_help.py" line="52" />
         <source>The current batch position, or "Roast of the Day"</source>
         <translation>An suidheachadh baidse làithreach, no "Roast of the Day"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/autosave_help.py" line="53" />
         <source>Same as Batch field in Roast Properties
 "~batchprefix~batchnum (~batchposition)"</source>
         <translation>An aon rud ri raon baidse ann an Roast Properties
 "~ batchprefix~batchnum (~ batchposition)"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="36" />
+        <location filename="../help/autosave_help.py" line="54" />
         <source>From Roast&gt;Properties&gt;Title</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Tiotal</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="37" />
+        <location filename="../help/autosave_help.py" line="55" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Beans field.
 From Roast&gt;Properties&gt;Beans</source>
         <translation>Cuir 10, 15, 20, 25, no 30 an àite “nn” gus na ciad charactaran “nn” ann an raon Beans a shealltainn.
 Bho Roast&gt; Properties&gt; Beans</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="38" />
+        <location filename="../help/autosave_help.py" line="56" />
         <source>The entire first line From Roast&gt;Properties&gt;Beans</source>
         <translation>A’ chiad loidhne gu lèir Bho Roast&gt; Properties&gt; Beans</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="39" />
+        <location filename="../help/autosave_help.py" line="57" />
         <source>Roast date in format yy-MM-dd</source>
         <translation>Ceann-latha ròsta ann an cruth yy-MM-dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="40" />
+        <location filename="../help/autosave_help.py" line="58" />
         <source>Roast date in format yyyy-MM-dd</source>
         <translation>Ceann-latha ròsta ann an cruth yyyy-MM-dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="41" />
+        <location filename="../help/autosave_help.py" line="59" />
         <source>Roast time in format hhmm</source>
         <translation>Ùine ròsta ann an cruth hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="60" />
         <source>Roast date and time in format yy-MM-dd_hhmm</source>
         <translation>Ceann-latha agus uair ròsta ann an cruth yy-MM-dd_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="61" />
         <source>Roast date and time in format yyyy-MM-dd_hhmm</source>
         <translation>Ceann-latha agus uair ròsta ann an cruth yyyy-MM-dd_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="44" />
+        <location filename="../help/autosave_help.py" line="62" />
         <source>Roast year in format yyyy</source>
         <translation>Bliadhna ròsta ann an cruth yyyy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="45" />
+        <location filename="../help/autosave_help.py" line="63" />
         <source>Roast year in format yy</source>
         <translation>Bliadhna ròsta ann an cruth yy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="46" />
+        <location filename="../help/autosave_help.py" line="64" />
         <source>Roast month in format MMM (localized)</source>
         <translation>Mìos ròsta ann an cruth MMM (ionadail)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="47" />
+        <location filename="../help/autosave_help.py" line="65" />
         <source>Roast month in format MM</source>
         <translation>Mìos ròsta ann an cruth MM</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/autosave_help.py" line="66" />
         <source>Roast day in format ddd (localized)</source>
         <translation>Latha ròsta ann an cruth ddd (ionadail)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="49" />
+        <location filename="../help/autosave_help.py" line="67" />
         <source>Roast day in format dd</source>
         <translation>Latha ròsta ann an cruth dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="50" />
+        <location filename="../help/autosave_help.py" line="68" />
         <source>Roast hour in format hh</source>
         <translation>Uair ròsta ann an cruth hh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="51" />
+        <location filename="../help/autosave_help.py" line="69" />
         <source>Roast minute in format mm</source>
         <translation>Mionaid ròsta ann an cruth mm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="52" />
+        <location filename="../help/autosave_help.py" line="70" />
         <source>Current date and time with seconds in format yy-MM-dd_hhmmss. Not the same as roast time.</source>
         <translation>Ceann-latha agus àm làithreach le diogan ann an cruth yy-MM-dd_hhmmss. Chan eil e an aon rud ri àm ròstadh.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="53" />
+        <location filename="../help/autosave_help.py" line="71" />
         <source>From Roast&gt;Properties&gt;Operator</source>
         <translation>Bho Roast&gt; Properties&gt; Operator</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="54" />
+        <location filename="../help/autosave_help.py" line="72" />
         <source>From Roast&gt;Properties&gt;Organization</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Buidheann</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="55" />
+        <location filename="../help/autosave_help.py" line="73" />
         <source>From Roast&gt;Properties&gt;Machine</source>
         <translation>Bho Roast&gt; Properties&gt; Machine</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="56" />
+        <location filename="../help/autosave_help.py" line="74" />
         <source>From Roast&gt;Properties&gt;Weight Green</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Uaine Cuideam</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="57" />
+        <location filename="../help/autosave_help.py" line="75" />
         <source>From Roast&gt;Properties&gt;Weight Roasted</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Cuideam Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="58" />
+        <location filename="../help/autosave_help.py" line="76" />
         <source>From Roast&gt;Properties&gt;Weight</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Cuideam</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="59" />
+        <location filename="../help/autosave_help.py" line="77" />
         <source>Calculated weight loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Call cuideim àireamhaichte sa cheud (chan eil an soidhne “-” air a shealltainn, faodar a chuir ris le làimh air beulaibh an raoin ma thogras tu)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="60" />
+        <location filename="../help/autosave_help.py" line="78" />
         <source>From Roast&gt;Properties&gt;Volume Green</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Uaine meud</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="79" />
         <source>From Roast&gt;Properties&gt;Volume Roasted</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Meud Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="62" />
+        <location filename="../help/autosave_help.py" line="80" />
         <source>From Roast&gt;Properties&gt;Volume</source>
         <translation>Bho Roast&gt; Properties&gt; Volume</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="63" />
+        <location filename="../help/autosave_help.py" line="81" />
         <source>Calculated volume gain in percent</source>
         <translation>Meudachadh meud àireamhaichte sa cheud</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="64" />
+        <location filename="../help/autosave_help.py" line="82" />
         <source>From Roast&gt;Properties&gt;Density Green</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Uaine dùmhlachd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="65" />
+        <location filename="../help/autosave_help.py" line="83" />
         <source>From Roast&gt;Properties&gt;Density Roasted</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Dùmhlachd Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="66" />
+        <location filename="../help/autosave_help.py" line="84" />
         <source>From Roast&gt;Properties&gt;Density</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Dlùths</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="67" />
+        <location filename="../help/autosave_help.py" line="85" />
         <source>Calculated density loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Call dùmhlachd àireamhaichte sa cheud (chan eil an soidhne “-” air a shealltainn, faodar a chuir ris le làimh air beulaibh an raoin ma thogras tu)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="68" />
+        <location filename="../help/autosave_help.py" line="86" />
         <source>From Roast&gt;Properties&gt;Moisture Green</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Uaine Taiseachd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="69" />
+        <location filename="../help/autosave_help.py" line="87" />
         <source>From Roast&gt;Properties&gt;Defects</source>
         <translation>Bho ròsta&gt; togalaichean&gt; lochdan</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="70" />
+        <location filename="../help/autosave_help.py" line="88" />
         <source>From Roast&gt;Properties&gt;Yield</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Toradh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="71" />
+        <location filename="../help/autosave_help.py" line="89" />
         <source>Calculated defects loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Call uireasbhaidhean àireamhaichte sa cheud (chan eil an soidhne “-” air a shealltainn, faodar a chuir ris le làimh air beulaibh an raoin ma thogras tu)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="72" />
+        <location filename="../help/autosave_help.py" line="90" />
         <source>Calculated total loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Call iomlan àireamhaichte sa cheud (chan eil an soidhne “-” air a shealltainn, faodar a chuir ris le làimh air beulaibh an raoin ma thogras tu)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="73" />
+        <location filename="../help/autosave_help.py" line="91" />
         <source>From Roast&gt;Properties&gt;Moisture Roasted</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Taiseachd Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="74" />
+        <location filename="../help/autosave_help.py" line="92" />
         <source>Calculated moisture loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Call taiseachd àireamhaichte sa cheud (chan eil an soidhne “-” air a shealltainn, faodar a chuir ris le làimh air beulaibh an achaidh ma thogras tu)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="75" />
+        <location filename="../help/autosave_help.py" line="93" />
         <source>From Roast&gt;Properties&gt;Drum Speed</source>
         <translation>Bho Roast&gt; Properties&gt; Drum Speed</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="76" />
+        <location filename="../help/autosave_help.py" line="94" />
         <source>From Roast&gt;Properties&gt;Color Whole</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Dath slàn</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="77" />
+        <location filename="../help/autosave_help.py" line="95" />
         <source>From Roast&gt;Properties&gt;Color Ground</source>
         <translation>Bho ròst&gt; togalaichean&gt; dath dath</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="78" />
+        <location filename="../help/autosave_help.py" line="96" />
         <source>From Roast&gt;Properties&gt;Color System</source>
         <translation>Bho ròsta&gt; togalaichean&gt; siostam dath</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="79" />
+        <location filename="../help/autosave_help.py" line="97" />
         <source>From Roast&gt;Properties&gt;Screen Min</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Sgrion Min</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="80" />
+        <location filename="../help/autosave_help.py" line="98" />
         <source>From Roast&gt;Properties&gt;Screen Max</source>
         <translation>Bho Roast&gt; Properties&gt; Screen Max</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="81" />
+        <location filename="../help/autosave_help.py" line="99" />
         <source>From Roast&gt;Properties&gt;(Green) Beans Temperature</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; (Uaine) Teòthachd Beans</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="82" />
+        <location filename="../help/autosave_help.py" line="100" />
         <source>From Roast&gt;Properties&gt;Ambient Temperature</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Teòthachd Àrainneachd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="83" />
+        <location filename="../help/autosave_help.py" line="101" />
         <source>From Roast&gt;Properties&gt;Ambient Humidity</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Taiseachd Àrainneachdail</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="102" />
         <source>From Roast&gt;Properties&gt;Ambient Pressure</source>
         <translation>Bho Ròsta&gt; Togalaichean&gt; Bruthadh Àrainneachd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="85" />
+        <location filename="../help/autosave_help.py" line="103" />
         <source>Calculated time from FCs to DROP in seconds</source>
         <translation>Ùine air a thomhas bho FCn gu DROP ann an diogan</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="86" />
+        <location filename="../help/autosave_help.py" line="104" />
         <source>Calculated time from FCs to DROP in min_secs</source>
         <translation>Ùine air a thomhas bho FCn gu DROP ann am min_secs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="87" />
+        <location filename="../help/autosave_help.py" line="105" />
         <source>From Profile Statistics - DTR (in percent)</source>
         <translation>Bho Staitistig Pròifil - DTR (sa cheud)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="88" />
+        <location filename="../help/autosave_help.py" line="106" />
         <source>From the Profile Statistics - AUC</source>
         <translation>Bho na Staitistig Pròifil - AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="89" />
+        <location filename="../help/autosave_help.py" line="107" />
         <source>From the Profile Statistics - AUC Base</source>
         <translation>Bho na Staitistig Pròifil - Bunait AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="90" />
+        <location filename="../help/autosave_help.py" line="108" />
         <source>From Config&gt;Temperature - the current temperature mode C or F</source>
         <translation>Bho Rèiteachadh&gt;Teòthachd - am modh teòthachd làithreach C no F</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="91" />
+        <location filename="../help/autosave_help.py" line="109" />
         <source>From the Profile - ET at CHARGE</source>
         <translation>Bhon Phròifil - ET aig CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="92" />
+        <location filename="../help/autosave_help.py" line="110" />
         <source>From the Profile - BT at CHARGE</source>
         <translation>Bhon Phròifil - BT aig CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="93" />
+        <location filename="../help/autosave_help.py" line="111" />
         <source>From the Profile - ET at FCs</source>
         <translation>Bhon Phròifil - ET aig FCn</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="94" />
+        <location filename="../help/autosave_help.py" line="112" />
         <source>From the Profile -BT at FCs</source>
         <translation>Bhon Phròifil -BT aig FCn</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="95" />
+        <location filename="../help/autosave_help.py" line="113" />
         <source>From the Profile - FCs time in seconds</source>
         <translation>Bhon Phròifil - ùine FCs ann an diogan</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="96" />
+        <location filename="../help/autosave_help.py" line="114" />
         <source>From the Profile - FCs time in min_secs</source>
         <translation>Bhon Phròifil - ùine FCs ann am min_secs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="97" />
+        <location filename="../help/autosave_help.py" line="115" />
         <source>From the Profile - ET at DROP</source>
         <translation>Bhon Phròifil - ET aig DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="98" />
+        <location filename="../help/autosave_help.py" line="116" />
         <source>From the Profile - BT at DROP</source>
         <translation>Bhon Phròifil - BT aig DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="99" />
+        <location filename="../help/autosave_help.py" line="117" />
         <source>From the Profile - DROP time in seconds</source>
         <translation>Bhon Phròifil - ùine DROP ann an diogan</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="100" />
+        <location filename="../help/autosave_help.py" line="118" />
         <source>From the Profile - DROP time in min_secs</source>
         <translation>Bhon Phròifil - ùine DROP ann am min_secs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="101" />
+        <location filename="../help/autosave_help.py" line="119" />
         <source>From the Profile - BT temperature change from TP to DRY</source>
         <translation>Bhon Phròifil - atharraich teòthachd BT bho TP gu DRY</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="102" />
+        <location filename="../help/autosave_help.py" line="120" />
         <source>From the Profile - BT temperature change from DRY to FCs</source>
         <translation>Bhon Phròifil - bidh teòthachd BT ag atharrachadh bho DRY gu FCn</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="103" />
+        <location filename="../help/autosave_help.py" line="121" />
         <source>From the Profile - BT temperature change from FCs to DROP</source>
         <translation>Bhon Phròifil - bidh teòthachd BT ag atharrachadh bho FCn gu DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="104" />
+        <location filename="../help/autosave_help.py" line="122" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Roasting Notes field.
 From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Cuir 10, 15, 20, 25, no 30 an àite “nn” gus na ciad charactaran “nn” anns an raon Roasting Notes a shealltainn.
 Bho Ròsta&gt; Togalaichean&gt; Notaichean Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="105" />
+        <location filename="../help/autosave_help.py" line="123" />
         <source>The entire first line From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>A’ chiad loidhne gu lèir Bho Roast&gt; Properties&gt; Notaichean Ròsta</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="106" />
+        <location filename="../help/autosave_help.py" line="124" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Cupping Notes field.
 From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Cuir 10, 15, 20, 25, no 30 an àite “nn” gus na ciad charactaran “nn” anns an raon Cupping Notes a shealltainn.
 Bho Ròsta&gt; Togalaichean&gt; Cupping Notaichean</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="107" />
+        <location filename="../help/autosave_help.py" line="125" />
         <source>The entire first line From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>A’ chiad loidhne gu lèir Bho Roast&gt; Properties&gt; Cupping Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="108" />
+        <location filename="../help/autosave_help.py" line="126" />
         <source>From the Profile Energy Use - Total energy used by the batch in BTU</source>
         <translation>Bho Chleachdadh Cumhachd Pròifil - Lùth iomlan a chleachd am baidse ann am BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="109" />
+        <location filename="../help/autosave_help.py" line="127" />
         <source>From the Profile Energy Use - CO2 produced by the batch in g</source>
         <translation>Bho Cleachdadh Cumhachd Pròifil - CO2 air a thoirt a-mach leis a’ bhaidse ann an g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="110" />
+        <location filename="../help/autosave_help.py" line="128" />
         <source>From the Profile Energy Use - Energy used during preheat in BTU</source>
         <translation>Bhon phròifil Cleachdadh Cumhachd - Lùth air a chleachdadh aig àm ro-teasachaidh ann am BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="111" />
+        <location filename="../help/autosave_help.py" line="129" />
         <source>From the Profile Energy Use - CO2 produced during preheat in g</source>
         <translation>Bho Cleachdadh Cumhachd Pròifil - CO2 air a thoirt a-mach aig àm preheat ann an g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="112" />
+        <location filename="../help/autosave_help.py" line="130" />
         <source>From the Profile Energy Use - Energy used during Between Batch Protocol in BTU</source>
         <translation>Bhon Phròifil Cleachdadh Cumhachd - Lùth air a chleachdadh rè Pròtacal Eadar Baidse ann am BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="113" />
+        <location filename="../help/autosave_help.py" line="131" />
         <source>From the Profile Energy Use - CO2 produced during Between Batch Protocol in g</source>
         <translation>Bho Chleachdadh Cumhachd Pròifil - CO2 air a thoirt a-mach rè Inter Batch Protocol ann an g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="114" />
+        <location filename="../help/autosave_help.py" line="132" />
         <source>From the Profile Energy Use - Energy used from CHARGE to DROP in BTU</source>
         <translation>Bho Cleachdadh Cumhachd Pròifil - Lùth air a chleachdadh bho CHARGE gu DROP ann am BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="115" />
+        <location filename="../help/autosave_help.py" line="133" />
         <source>From the Profile Energy Use - CO2 produced from CHARGE to DROP in g</source>
         <translation>Bho Chleachdadh Cumhachd Pròifil - CO2 air a thoirt a-mach bho CHARGE gu DROP ann an g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="116" />
+        <location filename="../help/autosave_help.py" line="134" />
         <source>From the Profile Energy Use - CO2 produced per kg of green beans in g</source>
         <translation>Bhon Phròifil Cleachdadh Cumhachd - CO2 air a thoirt a-mach gach kg de phònairean uaine ann an g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="127" />
+        <location filename="../help/autosave_help.py" line="145" />
         <source>Data used to replace the fields in the Autosave File Name Prefix are pulled from the current Roast Properties.</source>
         <translation>Tha dàta a thathar a’ cleachdadh gus na raointean anns an Ro-leasachan Ainm Faidhle Sàbhalaidh Fèin-ghluasadach a chur an àite air a tharraing bho na Togalaichean Ròsta gnàthach.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Autosave Field</source>
         <translation>Raon Autosave</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Example File Name</source>
         <translation>Ainm faidhle eisimpleir</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="14" />
+        <location filename="../help/symbolic_help.py" line="32" />
         <source>SYMBOLIC VARIABLES</source>
         <translation>Caochlaidhean SIMBOLACH</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="18" />
+        <location filename="../help/symbolic_help.py" line="36" />
         <source>Note: All symbolic variables are case sensitive!</source>
         <translation>Nota: Tha a h-uile caochladair samhlachail mothachail air cùis!</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="185" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="203" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Symbol</source>
         <translation type="unfinished">Ìomhaigh</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Can  shift?
 (see below)</source>
         <translation>An urrainn gluasad?
 (faic gu h-ìosal)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Absolute time (seconds) from begin of recording (not only the time after CHARGE!)</source>
         <translation>Ùine iomlan (diogan) bho thoiseach a ’chlàraidh (chan e a-mhàin an ùine às deidh CHARGE!)</translation>
     </message>
     <message>
+        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="54" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <location filename="../help/symbolic_help.py" line="52" />
         <location filename="../help/symbolic_help.py" line="51" />
         <location filename="../help/symbolic_help.py" line="50" />
         <location filename="../help/symbolic_help.py" line="49" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="36" />
-        <location filename="../help/symbolic_help.py" line="35" />
-        <location filename="../help/symbolic_help.py" line="34" />
-        <location filename="../help/symbolic_help.py" line="33" />
-        <location filename="../help/symbolic_help.py" line="32" />
-        <location filename="../help/symbolic_help.py" line="31" />
-        <location filename="../help/symbolic_help.py" line="30" />
-        <location filename="../help/symbolic_help.py" line="29" />
-        <location filename="../help/symbolic_help.py" line="28" />
-        <location filename="../help/symbolic_help.py" line="27" />
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/symbolic_help.py" line="23" />
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="48" />
+        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Yes</source>
         <translation>Tha</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="23" />
+        <location filename="../help/symbolic_help.py" line="41" />
         <source>Absolute time (seconds) from begin of recording of the background profile</source>
         <translation>Ùine iomlan (diogan) bho thoiseach clàradh na pròifil cùil</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="24" />
+        <location filename="../help/symbolic_help.py" line="42" />
         <source>Current channel reading (not available in the Plotter)</source>
         <translation>Leughadh seanail gnàthach (chan eil e ri fhaighinn sa Phlocadair)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="27" />
+        <location filename="../help/symbolic_help.py" line="45" />
         <source>Extra #1 T1 value</source>
         <translation>Luach #1 T1 a bharrachd</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="28" />
+        <location filename="../help/symbolic_help.py" line="46" />
         <source>Extra #1 T2 value</source>
         <translation>Luach #1 T2 a bharrachd</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="29" />
+        <location filename="../help/symbolic_help.py" line="47" />
         <source>Extra #2 T1 value</source>
         <translation>Luach #2 T1 a bharrachd</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="30" />
+        <location filename="../help/symbolic_help.py" line="48" />
         <source>Extra #2 T2 value</source>
         <translation>Luach #2 T2 a bharrachd</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="43" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="31" />
+        <location filename="../help/symbolic_help.py" line="61" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="49" />
         <source>...and so forth</source>
         <translation>... agus mar sin air adhart</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="32" />
+        <location filename="../help/symbolic_help.py" line="50" />
         <source>ET background</source>
         <translation>Cùl-fhiosrachadh ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="33" />
+        <location filename="../help/symbolic_help.py" line="51" />
         <source>BT background</source>
         <translation>Cùl-fhiosrachadh BT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="34" />
+        <location filename="../help/symbolic_help.py" line="52" />
         <source>ExtraBackground #1-A</source>
         <translation>Cùl-fhiosrachadh a bharrachd #1-A</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="35" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <source>ExtraBackground #1-B</source>
         <translation>Cùl-fhiosrachadh a bharrachd #1-B</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="36" />
+        <location filename="../help/symbolic_help.py" line="54" />
         <source>ExtraBackground #2-A</source>
         <translation>Cùl-fhiosrachadh a bharrachd #2-A</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="38" />
+        <location filename="../help/symbolic_help.py" line="56" />
         <source>ET tare value</source>
         <translation>Prìs ET air-loidhne</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/symbolic_help.py" line="57" />
         <source>BT tare value</source>
         <translation>Prìs BT air-loidhne</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="40" />
+        <location filename="../help/symbolic_help.py" line="58" />
         <source>Extra Device #1 channel 1 tare value</source>
         <translation>Inneal a bharrachd #1 sianal 1 luach tare</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="59" />
         <source>Extra Device #1 channel 2 tare value</source>
         <translation>Inneal a bharrachd #1 sianal 2 luach tare</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="42" />
+        <location filename="../help/symbolic_help.py" line="60" />
         <source>Extra Device #2 channel 1 tare value</source>
         <translation>Inneal a bharrachd # 2 sianal 1 luach tare</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="62" />
         <source>Last event value of the first event type</source>
         <translation>Luach an tachartais mu dheireadh den chiad sheòrsa tachartais</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="63" />
         <source>Last event value of the second event type</source>
         <translation>Luach an tachartais mu dheireadh den dàrna seòrsa tachartas</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="64" />
         <source>Last event value of the third event type</source>
         <translation>Luach an tachartais mu dheireadh den treas seòrsa tachartas</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="65" />
         <source>Last event value of the fourth event type</source>
         <translation>Luach an tachartais mu dheireadh den cheathramh seòrsa tachartas</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="49" />
+        <location filename="../help/symbolic_help.py" line="67" />
         <source>ET rate of rise (smoothed)</source>
         <translation>Ìre àrdachaidh ET (rèidh)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="50" />
+        <location filename="../help/symbolic_help.py" line="68" />
         <source>BT rate of rise  (smoothed)</source>
         <translation>Ìre àrdachaidh BT (rèidh)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="51" />
+        <location filename="../help/symbolic_help.py" line="69" />
         <source>Background ET rate of rise  (smoothed)</source>
         <translation>Ìre àrdachaidh ET cùl-fhiosrachaidh (rèidhichte)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="52" />
+        <location filename="../help/symbolic_help.py" line="70" />
         <source>Background BT rate of rise  (smoothed)</source>
         <translation>Ìre àrdachaidh BT cùl-fhiosrachaidh (rèidhichte)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="56" />
+        <location filename="../help/symbolic_help.py" line="74" />
         <source>Note: Smoothing is normally applied to all Extra Devices.  Smoothing is not applied when an Extra Device symbolic equation includes a rate of rise variable (R1, R2, RB1 or RB2).  Rate of rise variables already have smoothing applied.</source>
         <translation>Nota: Mar as trice, bidh rèidheachadh air a chur an sàs air gach Inneal a Bharrachd. Chan eil rèidheachadh air a chur an sàs nuair a bhios caochladair ìre àrdachaidh (R1, R2, RB1 no RB2) ann an co-aontar samhlachail Inneal a Bharrachd. Tha rèidheachadh air a chur an sàs mu thràth air caochladairean ìre àrdachaidh.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="59" />
+        <location filename="../help/symbolic_help.py" line="77" />
         <source>SHIFTED SYMBOLIC VARIABLES</source>
         <translation>Caochlaidhean SIMBOLACH SHIFTED</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>The symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; evaluate to the current value of a sequence of values that define a roast profile. To access earlier or later values one can apply a shift value.</source>
         <translation>Bidh na caochladairean samhlachail t, b, Y&lt;n&gt;, B&lt;n&gt; agus R&lt;n&gt; a’ measadh gu luach làithreach sreath luachan a tha a’ mìneachadh pròifil ròsta. Gus faighinn gu luachan nas tràithe no nas fhaide air adhart faodaidh aon luach gluasad a chuir an sàs.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>
 For example, while "Y2" returns the current bean temperature (BT), "Y2[-1]" returns the previous BT temperature and "Y2[-2]" the one before that. Formulas used in the Plotter are applied in sequence to all values, thus there "Y2" points to the current BT temperature processed, "Y2[-1]" the previous BT temperature processed and "Y2[+1]" the next BT temperature to be processed. A positive shift is only available in the Plotter, obviously not during recording.</source>
         <translation>
 Mar eisimpleir, fhad 's a tha "Y2" a' tilleadh an teòthachd gnàthach bean (BT), bidh "Y2[-1]" a' tilleadh an teodhachd BT roimhe agus "Y2[-2]" an tè ron sin. Tha foirmlean a chleachdar sa Phlocadair air an cur an sàs ann an òrdugh air a h-uile luach, agus mar sin tha “Y2” a’ comharrachadh an teòthachd BT gnàthach a thathar a’ giullachd, “Y2[-1]” an teòthachd BT roimhe air a ghiullachd agus “Y2[+1]” an ath teòthachd BT ri bhith air an giullachd. Chan eil gluasad adhartach ri fhaighinn ach anns a’ Phlocadair, gu follaiseach chan ann aig àm clàraidh.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="85" />
         <source>Time one index ahead (plotter only)</source>
         <translation>Uair aon chlàr air thoiseach (plotter a-mhàin)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="86" />
         <source>Time three indexes delayed</source>
         <translation>Uair trì clàran-amais dàil</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="87" />
         <source>ET value delayed by 2 indexes</source>
         <translation>Chaidh dàil air luach ET le 2 chlàr-amais</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="88" />
         <source>BT value index advanced by one index (plotter only)</source>
         <translation>Clàr-amais luach BT air a thoirt air adhart le aon chlàr-amais (plotair a-mhàin)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="71" />
+        <location filename="../help/symbolic_help.py" line="89" />
         <source>ExtraBackground #1-B delayed 6 indexes</source>
         <translation>Chuir ExtraBackground #1-B dàil air 6 clàran-amais</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="72" />
+        <location filename="../help/symbolic_help.py" line="90" />
         <source>ExtraBackground #2-A advanced 2 indexes (plotter only)</source>
         <translation>ExtraBackground #2-A adhartach 2 chlàr-amais (plotair a-mhàin)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="73" />
+        <location filename="../help/symbolic_help.py" line="91" />
         <source>ET rate of rise delayed two indexes</source>
         <translation>Chuir ìre àrdachaidh ET dàil air dà chlàr-amais</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="76" />
+        <location filename="../help/symbolic_help.py" line="94" />
         <source>INDEXED SYMBOLIC VARIABLES</source>
         <translation>Caochlaidhean SIMBOLACH INDEXED</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt;</source>
         <translation>t, b, Y&lt;n&gt;, B&lt;n&gt; agus R&lt;n&gt;</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>Previously recorded data assigned to the symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; can also directly accessed by index. "Y2{0}" evaluates to the first recorded bean temperature (BT) and "Y2{CHARGE}" to the bean temperature at CHARGE. Additionally, the symbolic variable b can be used to access the recording time at a certain index of the background profile. Thus "b{CHARGE}" returns the recording time at CHARGE of the background profile.</source>
         <translation>Faodar faighinn gu dàta a chaidh a chlàradh roimhe seo a chaidh a shònrachadh do na caochladairean samhlachail t, b, Y&lt;n&gt;, B&lt;n&gt; agus R&lt;n&gt; gu dìreach tro chlàr-amais. Bidh "Y2{0}" a' measadh a' chiad teodhachd bean a chaidh a chlàradh (BT) agus "Y2{CHARGE}" ris an teòthachd bean aig CHARGE. A bharrachd air an sin, faodar an caochladair samhlachail b a chleachdadh gus faighinn chun ùine clàraidh aig clàr-amais sònraichte den phròifil chùil. Mar sin tillidh "b{CHARGE}" an ùine clàraidh aig CHARGE na pròifil chùl.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="83" />
+        <location filename="../help/symbolic_help.py" line="101" />
         <source>AXIS MAPPING</source>
         <translation>MARBHRANN AXIS</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="87" />
+        <location filename="../help/symbolic_help.py" line="105" />
         <source>Scaling factor from RoR to Temp axis. The range of the temperature scale divided by the range of the delta scale.</source>
         <translation>Factar sgèileachaidh bho RoR gu axis Temp. Raon sgèile na teòthachd air a roinn le raon sgèile delta.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="88" />
+        <location filename="../help/symbolic_help.py" line="106" />
         <source>Offset from RoR to Temp axis.</source>
         <translation>Co-rèiteachadh bho RoR gu axis Temp.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="92" />
+        <location filename="../help/symbolic_help.py" line="110" />
         <source>Note: RoR values r can be scaled to the temperature axis using a linear approximation of the form "r*k + o". As the variables k and o depend on the actual axis settings which can be changed by the user without triggering a recomputation, those variable are less useful for use in a recording, but useful in the Plotter to plot w.r.t. the RoR y-axis instead of the temperature y-axis.</source>
         <translation>Nota: Faodar luachan RoR r a sgèileadh chun axis teòthachd le bhith a’ cleachdadh tuairmse sreathach den fhoirm “r* k + o”. Leis gu bheil na caochladairean k agus o an urra ris na fìor shuidheachaidhean axis a dh’ fhaodas an neach-cleachdaidh atharrachadh gun a bhith a’ brosnachadh ath-àireamhachadh, chan eil na caochladairean sin cho feumail airson an cleachdadh ann an clàradh, ach feumail anns a’ Phlocadair airson w.r.t. an RoR y-axis an àite an teodhachd y-axis.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="95" />
+        <location filename="../help/symbolic_help.py" line="113" />
         <source>EVENT INDEX and TIME DELTA</source>
         <translation>CLÀR-INNSE TACHARTAS agus TIME DELTA</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="99" />
+        <location filename="../help/symbolic_help.py" line="117" />
         <source>Index of the corresponding event of the profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Clàr-innse tachartas co-fhreagarrach na pròifil gus ùine agus luachan fhaighinn air ais bho na structaran dàta co-fhreagarrach. Dèan measadh gu -1 mura h-eil e air a shuidheachadh.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="100" />
+        <location filename="../help/symbolic_help.py" line="118" />
         <source>Index of the corresponding event of the background profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Clàr-innse den tachartas co-fhreagarrach den phròifil chùil gus ùine agus luachan fhaighinn air ais bho na structaran dàta co-fhreagarrach. Dèan measadh gu -1 mura h-eil e air a shuidheachadh.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="102" />
+        <location filename="../help/symbolic_help.py" line="120" />
         <source>Time distance in seconds after the corresponding event. Thus dCHARGE is bound to the current roast time (after CHARGE) in seconds while t is bound to the time in seconds from the start of the recording.</source>
         <translation>Astar ùine ann an diogan às deidh an tachartas co-fhreagarrach. Mar sin tha dCHARGE ceangailte ris an ùine ròsta gnàthach (às deidh CHARGE) ann an diogan fhad ‘s a tha t ceangailte ris an ùine ann an diogan bho thoiseach a’ chlàraidh.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="105" />
+        <location filename="../help/symbolic_help.py" line="123" />
         <source>AREA UNDER THE CURVE (AUC)</source>
         <translation>RAON DAN AN CUIR (AUC)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="109" />
+        <location filename="../help/symbolic_help.py" line="127" />
         <source>AUC base temperature (could be from the selected event, if set)</source>
         <translation>Teòthachd bunaiteach AUC (dh’ fhaodadh sin a bhith bhon tachartas taghte, ma tha e air a shuidheachadh)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="110" />
+        <location filename="../help/symbolic_help.py" line="128" />
         <source>AUC target value (could be from the background profile, if set)</source>
         <translation>Luach targaid AUC (dh’ fhaodadh a bhith bhon phròifil chùil, ma tha e air a shuidheachadh)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="111" />
+        <location filename="../help/symbolic_help.py" line="129" />
         <source>the current AUC value. -1 if none available.</source>
         <translation>an-diugh, prìs stoc AUC. -1 mura h-eil gin ri fhaighinn.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="114" />
+        <location filename="../help/symbolic_help.py" line="132" />
         <source>PREDICTIONS</source>
         <translation>PREASACHADH</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="118" />
+        <location filename="../help/symbolic_help.py" line="136" />
         <source>Prediction of the time distance to the DRY event based on the current RoR. Evaluates to -1 on negative RoR and to 0 if the DRY event is already set.</source>
         <translation>Ro-innse air an astar ùine chun tachartas DRY stèidhichte air an RoR gnàthach. Dèan measadh gu -1 air RoR àicheil agus gu 0 ma tha an tachartas DRY air a shuidheachadh mu thràth.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="119" />
+        <location filename="../help/symbolic_help.py" line="137" />
         <source>Same as pDRY, just for the FCs event.</source>
         <translation>Coltach ri pDRY, dìreach airson tachartas FCs.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>Note: The same rules as for the corresponding PhasesLCDs apply to pDRY and pFCs:</source>
         <translation>Nota: Tha na h-aon riaghailtean ’s a tha airson na PhasesLCDs co-fhreagarrach a’ buntainn ri pDRY agus pFCn:</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is no background profile the DRY or FCs bean temperature used for the prediction is taken from the Config&gt;Phases setup.</source>
         <translation>
 Mura h-eil cùl-ìomhaigh ann tha an teòthachd bean DRY no FCs a chaidh a chleachdadh airson an ro-innse air a thoirt bhon rèiteachadh Config&gt; Phases.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is a background profile and there is DRY or FCs event in the background profile, the DRY or FCs bean temperature used for the prediction is taken from the background profile.</source>
         <translation>
 Ma tha ìomhaigh cùl-fhiosrachaidh ann agus gu bheil tachartas DRY no FCs anns a’ phròifil chùil, tha an teòthachd bean DRY no FCs a chaidh a chleachdadh airson an ro-innse air a thoirt bhon phròifil chùil.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 Exception to the above for DRY only: if AutoDRY is checked the DRY temperature used for the prediction is taken from the Config&gt;Phases setup.  This does not apply to FCs and AutoFCs.</source>
         <translation>
 Eisimpleir gu h-àrd airson DRY a-mhàin: ma thèid AutoDRY a sgrùdadh tha an teòthachd DRY a chaidh a chleachdadh airson an ro-innse air a thoirt bhon rèiteachadh Config&gt; Phases. Chan eil seo a’ buntainn ri FCn agus AutoFCn.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 The prediction value is the calculated time in seconds to reach the DRY or FCs temperature.</source>
         <translation>
 Is e an luach ro-innse an ùine a chaidh a thomhas ann an diogan gus an teòthachd DRY no FCs a ruighinn.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="144" />
         <source>AMBIENT</source>
         <translation>AMACH</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="130" />
+        <location filename="../help/symbolic_help.py" line="148" />
         <source>ambient temperature (default 0)</source>
         <translation>teòthachd na h-àrainneachd (00 àbhaisteach)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="131" />
+        <location filename="../help/symbolic_help.py" line="149" />
         <source>ambient humidity (default 0)</source>
         <translation>Taiseachd na h-àrainneachd (bunaiteach 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="132" />
+        <location filename="../help/symbolic_help.py" line="150" />
         <source>ambient pressure (default 0)</source>
         <translation>cuideam àrainneachd (bunaiteach 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="136" />
+        <location filename="../help/symbolic_help.py" line="154" />
         <source>Note: The data is (re-)sampled some seconds after the start of recording</source>
         <translation>Nota: Tha an dàta air (ath-)shamplachadh beagan diogan às deidh toiseach a’ chlàraidh</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="139" />
+        <location filename="../help/symbolic_help.py" line="157" />
         <source>ROAST PROPERTIES</source>
         <translation>LAOIDHEAN ROMHANACH</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="143" />
+        <location filename="../help/symbolic_help.py" line="161" />
         <source>batch size (g)</source>
         <translation>meud baidse (g)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="144" />
+        <location filename="../help/symbolic_help.py" line="162" />
         <source>green moisture (%)</source>
         <translation>taiseachd uaine (%)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="145" />
+        <location filename="../help/symbolic_help.py" line="163" />
         <source>temperature unit (Celsius: 0, Fahrenheit: 1)</source>
         <translation>aonad teòthachd (Celsius: 0, Fahrenheit: 1)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="148" />
+        <location filename="../help/symbolic_help.py" line="166" />
         <source>EXPRESSIONS</source>
         <translation>LAOIDHEAN</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="151" />
+        <location filename="../help/symbolic_help.py" line="169" />
         <source>Expression</source>
         <translation>Briseadh</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="152" />
+        <location filename="../help/symbolic_help.py" line="170" />
         <source>Conditional. Evaluates to the value of the expression &lt;true-expr&gt; if the condition &lt;cond&gt; holds, otherwise to the value of the expression &lt;false-expr&gt;. The rules of Python are applied to decide if a value holds or not. Thus the boolean values "True" and "False" have the obvious semantic. Any number unequal to 0 evaluates to True and 0 evaluates to False. The value "None" is also evaluated to False.</source>
         <translation>Cùmhnantach. Dèan measadh air luach an abairt &lt;true-expr&gt; ma tha an suidheachadh &lt;cond&gt; a’ cumail, air neo eile ri luach an abairt &lt;false-expr&gt;. Tha riaghailtean Python air an cur an sàs gus co-dhùnadh a bheil luach a’ cumail no nach eil. Mar sin tha an semantic follaiseach aig na luachan boolean “True” agus “False”. Bidh àireamh sam bith nach eil co-ionann ri 0 a’ measadh gu Fìor agus 0 a’ measadh gu meallta. Tha an luach "Chan eil" cuideachd air a mheasadh gu False.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="156" />
+        <location filename="../help/symbolic_help.py" line="174" />
         <source>Note: If any of the referenced symbolic variables contained in a symbolic expression evaluates to the error value -1, the whole expression evaluates to -1. This can be prevented by surrounding the whole expression by regular brackets. Thus, with Y1 evaluating to -1, the expression "Y1 + 1" evaluates to -1, but "(Y1 + 1)" evaluates to 0.</source>
         <translation>Nota: Ma bhios gin de na caochladairean samhlachail air a bheil iomradh ann an abairt shamhlachail a’ measadh gu luach mearachd -1, bidh an abairt gu lèir a’ measadh gu -1. Faodar seo a sheachnadh le bhith a’ cuairteachadh an abairt gu lèir le camagan cunbhalach. Mar sin, le Y1 a’ measadh gu -1, bidh an abairt "Y1 + 1" a’ measadh gu -1, ach bidh "(Y1 + 1)" a’ measadh gu 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="159" />
+        <location filename="../help/symbolic_help.py" line="177" />
         <source>MATHEMATICAL FORMULAS</source>
         <translation>FORMULAS MHATHAIR</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="162" />
+        <location filename="../help/symbolic_help.py" line="180" />
         <source>Formula</source>
         <translation>Foirmle</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="163" />
+        <location filename="../help/symbolic_help.py" line="181" />
         <source>Return the absolute value of x.</source>
         <translation>Thoir air ais luach iomlan x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="164" />
+        <location filename="../help/symbolic_help.py" line="182" />
         <source>Return the arc cosine (measured in radians) of x.</source>
         <translation>Thoir air ais an arc cosine (air a thomhas ann an radians) de x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="165" />
+        <location filename="../help/symbolic_help.py" line="183" />
         <source>Return the arc sine (measured in radians) of x.</source>
         <translation>Thoir air ais an arc sine (air a thomhas ann an radians) de x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="166" />
+        <location filename="../help/symbolic_help.py" line="184" />
         <source>Return the arc tangent (measured in radians) of x.</source>
         <translation>Thoir air ais an tangent arc (air a thomhas ann an radians) de x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="167" />
+        <location filename="../help/symbolic_help.py" line="185" />
         <source>Return the cosine of x (measured in radians).</source>
         <translation>Thoir air ais cosine x (air a thomhas ann an radians).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="168" />
+        <location filename="../help/symbolic_help.py" line="186" />
         <source>Convert angle x from radians to degrees.</source>
         <translation>Tionndaidh ceàrn x bho radian gu ceumannan.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="187" />
         <source>Return e raised to the power of x.</source>
         <translation>Till e suas gu cumhachd x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="170" />
+        <location filename="../help/symbolic_help.py" line="188" />
         <source>Return the logarithm of x to the given base.</source>
         <translation>Thoir air ais logarithm x chun bhunait a chaidh a thoirt seachad.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="171" />
+        <location filename="../help/symbolic_help.py" line="189" />
         <source>Return the minimum of the given values.</source>
         <translation>Thoir air ais an ìre as lugha de na luachan a chaidh a thoirt seachad.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="172" />
+        <location filename="../help/symbolic_help.py" line="190" />
         <source>Return the maximum of the given values.</source>
         <translation>Thoir air ais an ìre as àirde de na luachan a chaidh a thoirt seachad.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="173" />
+        <location filename="../help/symbolic_help.py" line="191" />
         <source>Return x**y (x to the power of y).</source>
         <translation>Till x**y (x gu cumhachd y).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="174" />
+        <location filename="../help/symbolic_help.py" line="192" />
         <source>Convert angle x from degrees to radians.</source>
         <translation>Tionndaidh ceàrn x bho ìrean gu radians.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="175" />
+        <location filename="../help/symbolic_help.py" line="193" />
         <source>Return the sine of x (measured in radians).</source>
         <translation>Thoir air ais sine x (air a thomhas ann an radians).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="176" />
+        <location filename="../help/symbolic_help.py" line="194" />
         <source>Return the square root of x.</source>
         <translation>Thoir air ais freumh ceàrnagach x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="177" />
+        <location filename="../help/symbolic_help.py" line="195" />
         <source>Return the tangent of x (measured in radians).</source>
         <translation>Thoir air ais an tangent de x (air a thomhas ann an radians).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="178" />
+        <location filename="../help/symbolic_help.py" line="196" />
         <source>Return 1 if the bit n of value x (interpreted as integer) is set, otherwise 0.</source>
         <translation>Till 1 ma tha am pìos n de luach x (air a mhìneachadh mar shlànaighear) air a shuidheachadh, air neo 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="179" />
+        <location filename="../help/symbolic_help.py" line="197" />
         <source>Return the rounded value of x.</source>
         <translation>Till air ais luach cruinn x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="182" />
+        <location filename="../help/symbolic_help.py" line="200" />
         <source>MATHEMATICAL CONSTANTS</source>
         <translation>LEANMHUINN MHATHAIR</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="185" />
+        <location filename="../help/symbolic_help.py" line="203" />
         <source>Value</source>
         <translation>Luach</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="190" />
+        <location filename="../help/symbolic_help.py" line="208" />
         <source>PLOTTER EXTENSIONS</source>
         <translation>LAOIDHEAN PLOTAIR</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="194" />
+        <location filename="../help/symbolic_help.py" line="212" />
         <source>Note:  This section applies only to the Plotter
 Using math formulas in the plotter also allows to use the symbolic variables P and F (see Signals, Symbolic Assignments and the Plotter).</source>
         <translation>Nota: Chan eil an earrann seo a’ buntainn ach ris a’ Phlotaiche
 Le bhith a’ cleachdadh foirmlean matamataigeach anns a’ chuilbheart cuideachd leigidh sin na caochladairean samhlachail P agus F a chleachdadh (faic Comharran, Sònrachaidhean Samhlachail agus am Plotar).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="198" />
+        <location filename="../help/symbolic_help.py" line="216" />
         <source>The variables P1,..,P9 represent the results from plot #1,..,#9. You can perform calculations in a later plot on variables of an earlier plot. That way, the plot variables P1,..,P9 allow the cascading or intermediate results. For example, plot #3 can refer to the results of plot 1 using the variable P1.</source>
         <translation>Tha na caochladairean P1, ..,P9 a’ riochdachadh nan toraidhean bho chuilbheart #1,..,#9. Faodaidh tu àireamhachadh a dhèanamh ann an cuilbheart nas fhaide air adhart air caochladairean cuilbheart nas tràithe. San dòigh sin, tha na caochladairean plota P1, .., P9 a’ ceadachadh toraidhean casgach no eadar-mheadhanach. Mar eisimpleir, faodaidh cuilbheart #3 iomradh a thoirt air toraidhean cuilbheart 1 a’ cleachdadh an caochladair P1.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="199" />
+        <location filename="../help/symbolic_help.py" line="217" />
         <source>F1 refers to the previous result of the actual formula to realize a feedback loop. This is useful in filter designs. Similarly, F2 refers to the second previous result etc.</source>
         <translation>Tha F1 a’ toirt iomradh air an toradh a bh’ ann roimhe den fhìor fhoirmle gus lùb fios-air-ais a thoirt gu buil. Tha seo feumail ann an dealbhadh sìoltachain. San aon dòigh, tha F2 a’ toirt iomradh air an dàrna toradh roimhe msaa.</translation>
     </message>
@@ -12068,9 +12068,110 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
 </context><context>
     <name>Label</name>
     <message>
-        <location filename="../artisanlib/events.py" line="4076" />
-        <location filename="../artisanlib/events.py" line="1148" />
-        <location filename="../artisanlib/events.py" line="829" />
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/roast_properties.py" line="894" />
+        <location filename="../artisanlib/roast_properties.py" line="244" />
+        <location filename="../artisanlib/roast_properties.py" line="164" />
+        <location filename="../plus/schedule.py" line="2096" />
+        <location filename="../plus/blend.py" line="210" />
+        <source>Weight</source>
+        <translation>Cuideam</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="217" />
+        <location filename="../artisanlib/dashboard.py" line="322" />
+        <location filename="../artisanlib/roast_properties.py" line="1129" />
+        <location filename="../artisanlib/roast_properties.py" line="883" />
+        <location filename="../plus/blend.py" line="401" />
+        <source>Beans</source>
+        <translation>Pònairean</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="246" />
+        <location filename="../artisanlib/roast_properties.py" line="1817" />
+        <location filename="../plus/schedule.py" line="2120" />
+        <source>Yield</source>
+        <translation>Toradh</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="24029" />
+        <location filename="../artisanlib/roast_properties.py" line="1816" />
+        <location filename="../plus/schedule.py" line="2131" />
+        <source>Defects</source>
+        <translation>Sgàinidhean</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/roast_properties.py" line="1008" />
+        <location filename="../plus/schedule.py" line="2142" />
+        <source>Density</source>
+        <translation>Dùmhlachd</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/roast_properties.py" line="1102" />
+        <location filename="../artisanlib/events.py" line="481" />
+        <location filename="../plus/schedule.py" line="2153" />
+        <source>Color</source>
+        <translation>Dath</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/roast_properties.py" line="1142" />
+        <location filename="../plus/schedule.py" line="2164" />
+        <source>Moisture</source>
+        <translation>Taiseachd</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="228" />
+        <location filename="../artisanlib/roast_properties.py" line="1221" />
+        <location filename="../plus/schedule.py" line="2175" />
+        <location filename="../plus/schedule.py" line="2174" />
+        <source>Roasting Notes</source>
+        <translation>Notaichean ròstadh</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2180" />
+        <source>Score</source>
+        <translation>Sgòr</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="229" />
+        <location filename="../plus/schedule.py" line="2181" />
+        <source>Cupping Score</source>
+        <translation>Sgòr Cupping</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="230" />
+        <location filename="../artisanlib/roast_properties.py" line="1228" />
+        <location filename="../plus/schedule.py" line="2188" />
+        <location filename="../plus/schedule.py" line="2187" />
+        <source>Cupping Notes</source>
+        <translation>Notaichean cupping</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/devices.py" line="2122" />
+        <location filename="../artisanlib/roast_properties.py" line="893" />
+        <location filename="../artisanlib/roast_properties.py" line="308" />
+        <location filename="../plus/schedule.py" line="4279" />
+        <location filename="../plus/schedule.py" line="2277" />
+        <source>Roasted</source>
+        <translation>Ròsta</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/devices.py" line="2111" />
+        <location filename="../artisanlib/roast_properties.py" line="892" />
+        <location filename="../artisanlib/roast_properties.py" line="228" />
+        <location filename="../plus/schedule.py" line="4277" />
+        <source>Green</source>
+        <translation>Uaine</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="4087" />
+        <location filename="../artisanlib/events.py" line="1153" />
+        <location filename="../artisanlib/events.py" line="834" />
         <location filename="../artisanlib/pid_dialogs.py" line="590" />
         <location filename="../artisanlib/pid_dialogs.py" line="527" />
         <location filename="../artisanlib/pid_dialogs.py" line="367" />
@@ -12082,9 +12183,9 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4075" />
-        <location filename="../artisanlib/events.py" line="1146" />
-        <location filename="../artisanlib/events.py" line="827" />
+        <location filename="../artisanlib/events.py" line="4086" />
+        <location filename="../artisanlib/events.py" line="1151" />
+        <location filename="../artisanlib/events.py" line="832" />
         <location filename="../artisanlib/pid_dialogs.py" line="581" />
         <location filename="../artisanlib/pid_dialogs.py" line="517" />
         <location filename="../artisanlib/pid_dialogs.py" line="366" />
@@ -12106,8 +12207,8 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>CLÀR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1150" />
-        <location filename="../artisanlib/events.py" line="833" />
+        <location filename="../artisanlib/events.py" line="1155" />
+        <location filename="../artisanlib/events.py" line="838" />
         <location filename="../artisanlib/axis.py" line="275" />
         <location filename="../artisanlib/axis.py" line="264" />
         <location filename="../artisanlib/axis.py" line="224" />
@@ -12121,7 +12222,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>Stoidhle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="846" />
+        <location filename="../artisanlib/main.py" line="847" />
         <location filename="../artisanlib/axis.py" line="315" />
         <source>Width</source>
         <translation>Leud</translation>
@@ -12144,7 +12245,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>Iomall</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="843" />
+        <location filename="../artisanlib/main.py" line="844" />
         <location filename="../artisanlib/wheels.py" line="133" />
         <source>Line</source>
         <translation>Loidhne</translation>
@@ -12160,19 +12261,19 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>dg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18155" />
-        <location filename="../artisanlib/canvas.py" line="18145" />
-        <location filename="../artisanlib/canvas.py" line="8857" />
-        <location filename="../artisanlib/canvas.py" line="8801" />
-        <location filename="../artisanlib/main.py" line="19016" />
-        <location filename="../artisanlib/main.py" line="6062" />
-        <location filename="../artisanlib/main.py" line="6056" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6008" />
-        <location filename="../artisanlib/main.py" line="6002" />
-        <location filename="../artisanlib/main.py" line="3346" />
-        <location filename="../artisanlib/main.py" line="3100" />
-        <location filename="../artisanlib/main.py" line="3090" />
+        <location filename="../artisanlib/canvas.py" line="18172" />
+        <location filename="../artisanlib/canvas.py" line="18162" />
+        <location filename="../artisanlib/canvas.py" line="8863" />
+        <location filename="../artisanlib/canvas.py" line="8807" />
+        <location filename="../artisanlib/main.py" line="19031" />
+        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6060" />
+        <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6012" />
+        <location filename="../artisanlib/main.py" line="6006" />
+        <location filename="../artisanlib/main.py" line="3347" />
+        <location filename="../artisanlib/main.py" line="3101" />
+        <location filename="../artisanlib/main.py" line="3091" />
         <location filename="../artisanlib/curves.py" line="2373" />
         <location filename="../artisanlib/curves.py" line="1700" />
         <location filename="../artisanlib/curves.py" line="1454" />
@@ -12183,29 +12284,29 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/curves.py" line="365" />
         <location filename="../artisanlib/designer.py" line="273" />
         <location filename="../artisanlib/designer.py" line="89" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="317" />
         <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="312" />
-        <location filename="../artisanlib/events.py" line="310" />
         <location filename="../artisanlib/comm.py" line="211" />
         <location filename="../artisanlib/comparator.py" line="862" />
         <source>BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18152" />
-        <location filename="../artisanlib/canvas.py" line="18141" />
-        <location filename="../artisanlib/canvas.py" line="8830" />
-        <location filename="../artisanlib/canvas.py" line="8779" />
-        <location filename="../artisanlib/main.py" line="19009" />
-        <location filename="../artisanlib/main.py" line="6059" />
-        <location filename="../artisanlib/main.py" line="6053" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6011" />
-        <location filename="../artisanlib/main.py" line="6005" />
-        <location filename="../artisanlib/main.py" line="3345" />
-        <location filename="../artisanlib/main.py" line="3095" />
-        <location filename="../artisanlib/main.py" line="3085" />
+        <location filename="../artisanlib/canvas.py" line="18169" />
+        <location filename="../artisanlib/canvas.py" line="18158" />
+        <location filename="../artisanlib/canvas.py" line="8836" />
+        <location filename="../artisanlib/canvas.py" line="8785" />
+        <location filename="../artisanlib/main.py" line="19024" />
+        <location filename="../artisanlib/main.py" line="6063" />
+        <location filename="../artisanlib/main.py" line="6057" />
+        <location filename="../artisanlib/main.py" line="6033" />
+        <location filename="../artisanlib/main.py" line="6015" />
+        <location filename="../artisanlib/main.py" line="6009" />
+        <location filename="../artisanlib/main.py" line="3346" />
+        <location filename="../artisanlib/main.py" line="3096" />
+        <location filename="../artisanlib/main.py" line="3086" />
         <location filename="../artisanlib/curves.py" line="2368" />
         <location filename="../artisanlib/curves.py" line="1709" />
         <location filename="../artisanlib/curves.py" line="1450" />
@@ -12216,8 +12317,8 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/curves.py" line="360" />
         <location filename="../artisanlib/designer.py" line="272" />
         <location filename="../artisanlib/designer.py" line="91" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="315" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="320" />
         <location filename="../artisanlib/comparator.py" line="878" />
         <source>ET</source>
         <translation type="unfinished" />
@@ -12234,19 +12335,19 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>Co-thaobhadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18514" />
-        <location filename="../artisanlib/canvas.py" line="14291" />
-        <location filename="../artisanlib/canvas.py" line="14224" />
-        <location filename="../artisanlib/canvas.py" line="11890" />
-        <location filename="../artisanlib/canvas.py" line="11569" />
-        <location filename="../artisanlib/canvas.py" line="8306" />
-        <location filename="../artisanlib/canvas.py" line="8301" />
+        <location filename="../artisanlib/canvas.py" line="18531" />
+        <location filename="../artisanlib/canvas.py" line="14305" />
+        <location filename="../artisanlib/canvas.py" line="14236" />
+        <location filename="../artisanlib/canvas.py" line="11896" />
+        <location filename="../artisanlib/canvas.py" line="11575" />
+        <location filename="../artisanlib/canvas.py" line="8312" />
+        <location filename="../artisanlib/canvas.py" line="8307" />
         <location filename="../artisanlib/canvas.py" line="3967" />
         <location filename="../artisanlib/canvas.py" line="952" />
         <location filename="../artisanlib/transposer.py" line="1254" />
         <location filename="../artisanlib/devices.py" line="1226" />
-        <location filename="../artisanlib/alarms.py" line="992" />
-        <location filename="../artisanlib/alarms.py" line="922" />
+        <location filename="../artisanlib/alarms.py" line="1022" />
+        <location filename="../artisanlib/alarms.py" line="952" />
         <location filename="../artisanlib/statistics.py" line="110" />
         <location filename="../artisanlib/curves.py" line="2254" />
         <location filename="../artisanlib/designer.py" line="713" />
@@ -12257,26 +12358,26 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/background.py" line="1099" />
         <location filename="../artisanlib/background.py" line="117" />
         <location filename="../artisanlib/ports.py" line="1460" />
-        <location filename="../artisanlib/events.py" line="1428" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
-        <location filename="../artisanlib/events.py" line="597" />
-        <location filename="../artisanlib/events.py" line="594" />
-        <location filename="../artisanlib/events.py" line="591" />
+        <location filename="../artisanlib/events.py" line="1433" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
+        <location filename="../artisanlib/events.py" line="602" />
+        <location filename="../artisanlib/events.py" line="599" />
+        <location filename="../artisanlib/events.py" line="596" />
         <location filename="../artisanlib/pid_dialogs.py" line="899" />
         <location filename="../artisanlib/comparator.py" line="1037" />
         <source>CHARGE</source>
         <translation>ATHARRACHADH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8147" />
-        <location filename="../artisanlib/main.py" line="8141" />
-        <location filename="../artisanlib/main.py" line="7974" />
-        <location filename="../artisanlib/main.py" line="7942" />
-        <location filename="../artisanlib/main.py" line="3473" />
+        <location filename="../artisanlib/main.py" line="8146" />
+        <location filename="../artisanlib/main.py" line="8140" />
+        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="3474" />
         <location filename="../artisanlib/statistics.py" line="111" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="642" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="647" />
         <location filename="../artisanlib/comparator.py" line="1038" />
         <source>TP</source>
         <translation type="unfinished" />
@@ -12284,12 +12385,12 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="953" />
         <location filename="../artisanlib/devices.py" line="1227" />
-        <location filename="../artisanlib/main.py" line="8148" />
-        <location filename="../artisanlib/main.py" line="8034" />
-        <location filename="../artisanlib/main.py" line="8032" />
-        <location filename="../artisanlib/main.py" line="8020" />
-        <location filename="../artisanlib/main.py" line="7999" />
-        <location filename="../artisanlib/main.py" line="3491" />
+        <location filename="../artisanlib/main.py" line="8147" />
+        <location filename="../artisanlib/main.py" line="8033" />
+        <location filename="../artisanlib/main.py" line="8031" />
+        <location filename="../artisanlib/main.py" line="8019" />
+        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="3492" />
         <location filename="../artisanlib/background.py" line="118" />
         <location filename="../artisanlib/ports.py" line="1532" />
         <location filename="../artisanlib/comparator.py" line="1039" />
@@ -12299,15 +12400,15 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="954" />
         <location filename="../artisanlib/devices.py" line="1228" />
-        <location filename="../artisanlib/main.py" line="8149" />
-        <location filename="../artisanlib/main.py" line="8112" />
-        <location filename="../artisanlib/main.py" line="8108" />
-        <location filename="../artisanlib/main.py" line="8104" />
-        <location filename="../artisanlib/main.py" line="8085" />
-        <location filename="../artisanlib/main.py" line="8069" />
-        <location filename="../artisanlib/main.py" line="7919" />
-        <location filename="../artisanlib/main.py" line="7910" />
-        <location filename="../artisanlib/main.py" line="3509" />
+        <location filename="../artisanlib/main.py" line="8148" />
+        <location filename="../artisanlib/main.py" line="8111" />
+        <location filename="../artisanlib/main.py" line="8107" />
+        <location filename="../artisanlib/main.py" line="8103" />
+        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="7918" />
+        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="3510" />
         <location filename="../artisanlib/background.py" line="119" />
         <location filename="../artisanlib/ports.py" line="1534" />
         <location filename="../artisanlib/comparator.py" line="1040" />
@@ -12342,15 +12443,15 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18532" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
+        <location filename="../artisanlib/canvas.py" line="18549" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
         <location filename="../artisanlib/canvas.py" line="3973" />
         <location filename="../artisanlib/canvas.py" line="958" />
         <location filename="../artisanlib/transposer.py" line="1258" />
         <location filename="../artisanlib/transposer.py" line="1183" />
         <location filename="../artisanlib/devices.py" line="1232" />
-        <location filename="../artisanlib/alarms.py" line="989" />
-        <location filename="../artisanlib/alarms.py" line="929" />
+        <location filename="../artisanlib/alarms.py" line="1019" />
+        <location filename="../artisanlib/alarms.py" line="959" />
         <location filename="../artisanlib/curves.py" line="2261" />
         <location filename="../artisanlib/designer.py" line="719" />
         <location filename="../artisanlib/designer.py" line="426" />
@@ -12360,10 +12461,10 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/background.py" line="1117" />
         <location filename="../artisanlib/background.py" line="123" />
         <location filename="../artisanlib/ports.py" line="1462" />
-        <location filename="../artisanlib/events.py" line="1512" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="623" />
-        <location filename="../artisanlib/events.py" line="620" />
+        <location filename="../artisanlib/events.py" line="1517" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="625" />
         <location filename="../artisanlib/pid_dialogs.py" line="896" />
         <location filename="../artisanlib/comparator.py" line="1044" />
         <source>DROP</source>
@@ -12376,20 +12477,20 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>/ min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26817" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26832" />
         <location filename="../artisanlib/ports.py" line="1228" />
         <location filename="../artisanlib/ports.py" line="735" />
-        <location filename="../artisanlib/events.py" line="1540" />
+        <location filename="../artisanlib/events.py" line="1545" />
         <location filename="../artisanlib/comparator.py" line="1600" />
         <source>ON</source>
         <translation>AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23488" />
-        <location filename="../artisanlib/main.py" line="22119" />
-        <location filename="../artisanlib/main.py" line="6044" />
+        <location filename="../artisanlib/main.py" line="23503" />
+        <location filename="../artisanlib/main.py" line="22134" />
+        <location filename="../artisanlib/main.py" line="6048" />
         <location filename="../artisanlib/statistics.py" line="211" />
         <location filename="../artisanlib/dashboard.py" line="315" />
         <location filename="../artisanlib/roast_properties.py" line="836" />
@@ -12408,12 +12509,12 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8373" />
-        <location filename="../artisanlib/main.py" line="3789" />
+        <location filename="../artisanlib/main.py" line="8372" />
+        <location filename="../artisanlib/main.py" line="3790" />
         <location filename="../artisanlib/ports.py" line="1137" />
         <location filename="../artisanlib/ports.py" line="645" />
-        <location filename="../artisanlib/events.py" line="838" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
+        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4882" />
         <location filename="../artisanlib/pid_dialogs.py" line="471" />
         <location filename="../artisanlib/pid_dialogs.py" line="191" />
         <source>SV</source>
@@ -12447,7 +12548,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>àicheil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6117" />
+        <location filename="../artisanlib/main.py" line="6121" />
         <location filename="../artisanlib/pid_dialogs.py" line="505" />
         <location filename="../artisanlib/pid_dialogs.py" line="364" />
         <source>Slider</source>
@@ -12465,8 +12566,8 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="486" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2985" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2161" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2986" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2162" />
         <location filename="../artisanlib/pid_dialogs.py" line="481" />
         <source>Lookahead</source>
         <translation>Ceann sùil</translation>
@@ -12573,7 +12674,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="842" />
+        <location filename="../artisanlib/main.py" line="843" />
         <location filename="../artisanlib/alarms.py" line="183" />
         <location filename="../artisanlib/roast_properties.py" line="3085" />
         <location filename="../artisanlib/roast_properties.py" line="3084" />
@@ -12584,12 +12685,12 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>Leubail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18517" />
+        <location filename="../artisanlib/canvas.py" line="18534" />
         <location filename="../artisanlib/canvas.py" line="3968" />
         <location filename="../artisanlib/transposer.py" line="1255" />
         <location filename="../artisanlib/transposer.py" line="1180" />
-        <location filename="../artisanlib/alarms.py" line="984" />
-        <location filename="../artisanlib/alarms.py" line="924" />
+        <location filename="../artisanlib/alarms.py" line="1014" />
+        <location filename="../artisanlib/alarms.py" line="954" />
         <location filename="../artisanlib/statistics.py" line="112" />
         <location filename="../artisanlib/curves.py" line="2256" />
         <location filename="../artisanlib/curves.py" line="1087" />
@@ -12600,18 +12701,18 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4661" />
         <location filename="../artisanlib/roast_properties.py" line="629" />
         <location filename="../artisanlib/background.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="1442" />
+        <location filename="../artisanlib/events.py" line="1447" />
         <location filename="../artisanlib/pid_dialogs.py" line="891" />
         <source>DRY END</source>
         <translation>CRÌOCH DEIREANNACH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18520" />
+        <location filename="../artisanlib/canvas.py" line="18537" />
         <location filename="../artisanlib/canvas.py" line="3969" />
         <location filename="../artisanlib/transposer.py" line="1256" />
         <location filename="../artisanlib/transposer.py" line="1181" />
-        <location filename="../artisanlib/alarms.py" line="985" />
-        <location filename="../artisanlib/alarms.py" line="925" />
+        <location filename="../artisanlib/alarms.py" line="1015" />
+        <location filename="../artisanlib/alarms.py" line="955" />
         <location filename="../artisanlib/statistics.py" line="113" />
         <location filename="../artisanlib/curves.py" line="2257" />
         <location filename="../artisanlib/designer.py" line="715" />
@@ -12620,16 +12721,16 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4664" />
         <location filename="../artisanlib/roast_properties.py" line="645" />
         <location filename="../artisanlib/background.py" line="1105" />
-        <location filename="../artisanlib/events.py" line="1456" />
+        <location filename="../artisanlib/events.py" line="1461" />
         <location filename="../artisanlib/pid_dialogs.py" line="892" />
         <source>FC START</source>
         <translation>TÒRR FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18523" />
+        <location filename="../artisanlib/canvas.py" line="18540" />
         <location filename="../artisanlib/canvas.py" line="3970" />
-        <location filename="../artisanlib/alarms.py" line="986" />
-        <location filename="../artisanlib/alarms.py" line="926" />
+        <location filename="../artisanlib/alarms.py" line="1016" />
+        <location filename="../artisanlib/alarms.py" line="956" />
         <location filename="../artisanlib/curves.py" line="2258" />
         <location filename="../artisanlib/designer.py" line="716" />
         <location filename="../artisanlib/designer.py" line="423" />
@@ -12637,18 +12738,18 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4667" />
         <location filename="../artisanlib/roast_properties.py" line="662" />
         <location filename="../artisanlib/background.py" line="1108" />
-        <location filename="../artisanlib/events.py" line="1470" />
+        <location filename="../artisanlib/events.py" line="1475" />
         <location filename="../artisanlib/pid_dialogs.py" line="893" />
         <source>FC END</source>
         <translation>CRÌOCH FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18526" />
+        <location filename="../artisanlib/canvas.py" line="18543" />
         <location filename="../artisanlib/canvas.py" line="3971" />
         <location filename="../artisanlib/transposer.py" line="1257" />
         <location filename="../artisanlib/transposer.py" line="1182" />
-        <location filename="../artisanlib/alarms.py" line="987" />
-        <location filename="../artisanlib/alarms.py" line="927" />
+        <location filename="../artisanlib/alarms.py" line="1017" />
+        <location filename="../artisanlib/alarms.py" line="957" />
         <location filename="../artisanlib/curves.py" line="2259" />
         <location filename="../artisanlib/designer.py" line="717" />
         <location filename="../artisanlib/designer.py" line="424" />
@@ -12656,16 +12757,16 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4670" />
         <location filename="../artisanlib/roast_properties.py" line="678" />
         <location filename="../artisanlib/background.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="1484" />
+        <location filename="../artisanlib/events.py" line="1489" />
         <location filename="../artisanlib/pid_dialogs.py" line="894" />
         <source>SC START</source>
         <translation>SC TÒISEACH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18529" />
+        <location filename="../artisanlib/canvas.py" line="18546" />
         <location filename="../artisanlib/canvas.py" line="3972" />
-        <location filename="../artisanlib/alarms.py" line="988" />
-        <location filename="../artisanlib/alarms.py" line="928" />
+        <location filename="../artisanlib/alarms.py" line="1018" />
+        <location filename="../artisanlib/alarms.py" line="958" />
         <location filename="../artisanlib/curves.py" line="2260" />
         <location filename="../artisanlib/designer.py" line="718" />
         <location filename="../artisanlib/designer.py" line="425" />
@@ -12673,157 +12774,157 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4673" />
         <location filename="../artisanlib/roast_properties.py" line="694" />
         <location filename="../artisanlib/background.py" line="1114" />
-        <location filename="../artisanlib/events.py" line="1498" />
+        <location filename="../artisanlib/events.py" line="1503" />
         <location filename="../artisanlib/pid_dialogs.py" line="895" />
         <source>SC END</source>
         <translation>SC CRÌOCH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1998" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(1-4)</source>
         <translation>Ramp Soak HH: MM &lt;BR&gt; (1-4)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2001" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(5-8)</source>
         <translation>Ramp Soak HH: MM &lt;BR&gt; (5-8)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2003" />
         <source>Ramp/Soak Pattern</source>
         <translation>Pàtran Ramp / Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3054" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2042" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3055" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2043" />
         <source>SV Buttons</source>
         <translation>Putanan SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3057" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2045" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2046" />
         <source>SV Slider</source>
         <translation>Sleamhnachadh SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2056" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
         <source>WARNING</source>
         <translation>RABHADH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
         <source>Writing eeprom memory</source>
         <translation>A ’sgrìobhadh cuimhne eeprom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
         <source>&lt;u&gt;Max life&lt;/u&gt; 10,000 writes</source>
         <translation>&lt;u&gt; Max life &lt;/u&gt; 10,000 a ’sgrìobhadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
         <source>Infinite read life.</source>
         <translation>Beatha leughaidh gun chrìoch.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
         <source>After &lt;u&gt;writing&lt;/u&gt; an adjustment,&lt;br&gt;never power down the pid&lt;br&gt;for the next 5 seconds &lt;br&gt;or the pid may never recover.</source>
         <translation>Às deidh &lt;u&gt; sgrìobhadh &lt;/u&gt; atharrachadh, cha toir &lt;br&gt; a-riamh cumhachd sìos am pid &lt;br&gt; airson na h-ath 5 diogan &lt;br&gt; no is dòcha nach fhaigh am pid seachad air ais.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2063" />
         <source>Read operations manual</source>
         <translation>Leugh leabhar-làimhe obrachaidhean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3215" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3216" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2107" />
         <source>NOTE: BT Thermocouple type is not stored in the Artisan settings</source>
         <translation>NOTA: Chan eil seòrsa BT Thermocouple air a stòradh anns na roghainnean Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3264" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2141" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3265" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2142" />
         <source>Artisan uses 1 decimal point</source>
         <translation>Bidh Artisan a ’cleachdadh 1 phuing deicheach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3380" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2239" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3381" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2240" />
         <source>ET Thermocouple type</source>
         <translation>Seòrsa ET Thermocouple</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3387" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2247" />
         <source>BT Thermocouple type</source>
         <translation>Seòrsa BT Thermocouple</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2853" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2854" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(1-7)</source>
         <translation>Ramp Soak (MM: SS) &lt;br&gt; (1-7)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2859" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2860" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(8-16)</source>
         <translation>Ramp Soak (MM: SS) &lt;br&gt; (8-16)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2919" />
         <source>Pattern</source>
         <translation>Pàtran</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2991" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2992" />
         <source>SV (7-0)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3118" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2998" />
         <source>Write</source>
         <translation>Sgrìobh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3068" />
         <source>SV min</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3075" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3076" />
         <source>SV max</source>
         <translation>SV air a char as àirde</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1169" />
         <location filename="../artisanlib/ports.py" line="677" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3100" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3101" />
         <source>P</source>
         <translation>P.</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1176" />
         <location filename="../artisanlib/ports.py" line="684" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3107" />
         <source>I</source>
         <translation>I.</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1183" />
         <location filename="../artisanlib/ports.py" line="691" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3112" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3113" />
         <source>D</source>
         <translation>D.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3266" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3267" />
         <source>Artisan Fuji PXG uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Bidh Artisan Fuji PXG a ’cleachdadh GEÀRR-CHUNNTAS: aonadan SECONDS ann an Ramp / Soaks</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3268" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3269" />
         <source>Artisan Fuji PXF uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Bidh Artisan Fuji PXF a ’cleachdadh GEÀRR-CHUNNTAS: aonadan SECONDS ann an Ramp / Soaks</translation>
     </message>
@@ -12843,152 +12944,145 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>Nuair a tha thu a ’clàradh:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="173" />
+        <location filename="../artisanlib/events.py" line="178" />
         <source>Show</source>
         <translation>Seall</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="177" />
+        <location filename="../artisanlib/events.py" line="182" />
         <source>Annotation</source>
         <translation>Mìneachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="182" />
+        <location filename="../artisanlib/events.py" line="187" />
         <source>Example before FCs</source>
         <translation>Eisimpleir ro FCan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="186" />
+        <location filename="../artisanlib/events.py" line="191" />
         <source>Example after FCs</source>
         <translation>Eisimpleir às deidh FCan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="264" />
+        <location filename="../artisanlib/events.py" line="269" />
         <source>Allowed Annotation Overlap</source>
         <translation>For-cheadachadh ceadaichte ceadaichte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6014" />
-        <location filename="../artisanlib/events.py" line="340" />
+        <location filename="../artisanlib/main.py" line="6018" />
+        <location filename="../artisanlib/events.py" line="345" />
         <source>Markers</source>
         <translation>Comharran</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2153" />
-        <location filename="../artisanlib/roast_properties.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="476" />
-        <source>Color</source>
-        <translation>Dath</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="478" />
+        <location filename="../artisanlib/events.py" line="483" />
         <source>Text Color</source>
         <translation>Dath teacsa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="848" />
+        <location filename="../artisanlib/main.py" line="849" />
         <location filename="../artisanlib/designer.py" line="85" />
-        <location filename="../artisanlib/events.py" line="480" />
+        <location filename="../artisanlib/events.py" line="485" />
         <source>Marker</source>
         <translation>Comharra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="482" />
+        <location filename="../artisanlib/events.py" line="487" />
         <source>Thickness</source>
         <translation>Tiugh</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1471" />
-        <location filename="../artisanlib/events.py" line="484" />
+        <location filename="../artisanlib/events.py" line="489" />
         <source>Opacity</source>
         <translation>Neo-sheasmhachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="850" />
-        <location filename="../artisanlib/events.py" line="486" />
+        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/events.py" line="491" />
         <source>Size</source>
         <translation>Meud</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26842" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/events.py" line="1602" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26857" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/events.py" line="1607" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
         <source>START</source>
         <translation>TÒRR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15903" />
-        <location filename="../artisanlib/canvas.py" line="15894" />
-        <location filename="../artisanlib/events.py" line="647" />
+        <location filename="../artisanlib/canvas.py" line="15921" />
+        <location filename="../artisanlib/canvas.py" line="15912" />
+        <location filename="../artisanlib/events.py" line="652" />
         <source>MET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="675" />
+        <location filename="../artisanlib/events.py" line="680" />
         <source>Max Buttons Per Row</source>
         <translation>Max Buttons gach sreath</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="683" />
+        <location filename="../artisanlib/events.py" line="688" />
         <source>Button Size</source>
         <translation>Meud Putan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="762" />
+        <location filename="../artisanlib/events.py" line="767" />
         <source>Color Pattern</source>
         <translation>Pàtran dath</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="781" />
+        <location filename="../artisanlib/events.py" line="786" />
         <source>current:</source>
         <translation>gnàthach:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6111" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6115" />
         <location filename="../artisanlib/roast_properties.py" line="3071" />
         <location filename="../artisanlib/ports.py" line="1527" />
-        <location filename="../artisanlib/events.py" line="1142" />
-        <location filename="../artisanlib/events.py" line="816" />
+        <location filename="../artisanlib/events.py" line="1147" />
+        <location filename="../artisanlib/events.py" line="821" />
         <source>Event</source>
         <translation>Tachartas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="835" />
-        <location filename="../artisanlib/events.py" line="818" />
+        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="823" />
         <source>Action</source>
         <translation>Gnìomh</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="820" />
+        <location filename="../artisanlib/events.py" line="825" />
         <source>Command</source>
         <translation>Òrdugh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4080" />
-        <location filename="../artisanlib/events.py" line="823" />
+        <location filename="../artisanlib/events.py" line="4091" />
+        <location filename="../artisanlib/events.py" line="828" />
         <source>Offset</source>
         <translation>Co-rèiteachadh</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1049" />
-        <location filename="../artisanlib/events.py" line="4079" />
-        <location filename="../artisanlib/events.py" line="825" />
+        <location filename="../artisanlib/events.py" line="4090" />
+        <location filename="../artisanlib/events.py" line="830" />
         <source>Factor</source>
         <translation>Factar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="831" />
+        <location filename="../artisanlib/events.py" line="836" />
         <source>Bernoulli</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="841" />
+        <location filename="../artisanlib/events.py" line="846" />
         <source>Temp</source>
         <translation>Teòthachd</translation>
     </message>
@@ -12997,60 +13091,60 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="3086" />
         <location filename="../artisanlib/roast_properties.py" line="3067" />
         <location filename="../artisanlib/roast_properties.py" line="128" />
-        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/events.py" line="848" />
         <source>Unit</source>
         <translation>Aonad</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3091" />
         <location filename="../artisanlib/roast_properties.py" line="3090" />
-        <location filename="../artisanlib/events.py" line="1144" />
+        <location filename="../artisanlib/events.py" line="1149" />
         <source>Source</source>
         <translation>Stòr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1318" />
+        <location filename="../artisanlib/events.py" line="1323" />
         <source>Cluster</source>
         <translation>Braisle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26816" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26831" />
         <location filename="../artisanlib/ports.py" line="1224" />
         <location filename="../artisanlib/ports.py" line="731" />
-        <location filename="../artisanlib/events.py" line="1563" />
+        <location filename="../artisanlib/events.py" line="1568" />
         <source>OFF</source>
         <translation>AIRSON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1590" />
+        <location filename="../artisanlib/events.py" line="1595" />
         <source>RESET</source>
         <translation>ATH-SHUIDHICH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12954" />
-        <location filename="../artisanlib/main.py" line="12511" />
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="12949" />
+        <location filename="../artisanlib/main.py" line="12512" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>Event button</source>
         <translation>Putan tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>its text</source>
         <translation>an teacsa aige</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4077" />
+        <location filename="../artisanlib/events.py" line="4088" />
         <source>Slider Value</source>
         <translation>Luach sleamhnag</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4078" />
+        <location filename="../artisanlib/events.py" line="4089" />
         <source>Target Value</source>
         <translation>Luach Targaid</translation>
     </message>
@@ -13082,7 +13176,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>DB #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7332" />
         <location filename="../artisanlib/curves.py" line="1134" />
         <location filename="../artisanlib/ports.py" line="1046" />
         <location filename="../artisanlib/ports.py" line="271" />
@@ -13397,41 +13491,11 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2096" />
-        <location filename="../plus/blend.py" line="210" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/roast_properties.py" line="894" />
-        <location filename="../artisanlib/roast_properties.py" line="244" />
-        <location filename="../artisanlib/roast_properties.py" line="164" />
-        <source>Weight</source>
-        <translation>Cuideam</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="969" />
         <location filename="../artisanlib/roast_properties.py" line="261" />
         <location filename="../artisanlib/roast_properties.py" line="181" />
         <source>Volume</source>
         <translation>Toirt</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4277" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/devices.py" line="2111" />
-        <location filename="../artisanlib/roast_properties.py" line="892" />
-        <location filename="../artisanlib/roast_properties.py" line="228" />
-        <source>Green</source>
-        <translation>Uaine</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4279" />
-        <location filename="../plus/schedule.py" line="2277" />
-        <location filename="../artisanlib/devices.py" line="2122" />
-        <location filename="../artisanlib/roast_properties.py" line="893" />
-        <location filename="../artisanlib/roast_properties.py" line="308" />
-        <source>Roasted</source>
-        <translation>Ròsta</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="852" />
@@ -13443,22 +13507,6 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="857" />
         <source>Batch</source>
         <translation>Baisc</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="401" />
-        <location filename="../artisanlib/statistics.py" line="217" />
-        <location filename="../artisanlib/dashboard.py" line="322" />
-        <location filename="../artisanlib/roast_properties.py" line="1129" />
-        <location filename="../artisanlib/roast_properties.py" line="883" />
-        <source>Beans</source>
-        <translation>Pònairean</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2142" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/roast_properties.py" line="1008" />
-        <source>Density</source>
-        <translation>Dùmhlachd</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1082" />
@@ -13476,13 +13524,6 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>Grunnd</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2164" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/roast_properties.py" line="1142" />
-        <source>Moisture</source>
-        <translation>Taiseachd</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="1172" />
         <location filename="../artisanlib/roast_properties.py" line="1143" />
         <source>%</source>
@@ -13492,22 +13533,6 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1170" />
         <source>Ambient Conditions</source>
         <translation>Suidheachadh àrainneachd</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2175" />
-        <location filename="../plus/schedule.py" line="2174" />
-        <location filename="../artisanlib/statistics.py" line="228" />
-        <location filename="../artisanlib/roast_properties.py" line="1221" />
-        <source>Roasting Notes</source>
-        <translation>Notaichean ròstadh</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2188" />
-        <location filename="../plus/schedule.py" line="2187" />
-        <location filename="../artisanlib/statistics.py" line="230" />
-        <location filename="../artisanlib/roast_properties.py" line="1228" />
-        <source>Cupping Notes</source>
-        <translation>Notaichean cupping</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1429" />
@@ -13525,20 +13550,6 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1433" />
         <source>Blend</source>
         <translation>Measgachadh</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2131" />
-        <location filename="../artisanlib/main.py" line="24014" />
-        <location filename="../artisanlib/roast_properties.py" line="1816" />
-        <source>Defects</source>
-        <translation>Sgàinidhean</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2120" />
-        <location filename="../artisanlib/statistics.py" line="246" />
-        <location filename="../artisanlib/roast_properties.py" line="1817" />
-        <source>Yield</source>
-        <translation>Toradh</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="2053" />
@@ -13623,7 +13634,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>(mm: ss)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7328" />
+        <location filename="../artisanlib/main.py" line="7333" />
         <location filename="../artisanlib/roast_properties.py" line="3114" />
         <source>Duration</source>
         <translation>Faid</translation>
@@ -13646,7 +13657,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16027" />
+        <location filename="../artisanlib/canvas.py" line="16049" />
         <location filename="../artisanlib/roast_properties.py" line="3766" />
         <location filename="../artisanlib/roast_properties.py" line="3761" />
         <location filename="../artisanlib/roast_properties.py" line="3737" />
@@ -13688,7 +13699,7 @@ Feumaidh ath-ghoiridean meur-chlàr a bhith à comas (ENTER)</translation>
         <translation>Modail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5852" />
+        <location filename="../artisanlib/main.py" line="5856" />
         <location filename="../artisanlib/roast_properties.py" line="4339" />
         <source>Heating</source>
         <translation>Teasachadh</translation>
@@ -13806,7 +13817,7 @@ LCDs Uile</translation>
         <translation>Àireamh mhearachdan a chaidh a lorg {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="1253" />
+        <location filename="../artisanlib/main.py" line="1254" />
         <location filename="../artisanlib/designer.py" line="87" />
         <source>Time</source>
         <translation>Ùine</translation>
@@ -14082,12 +14093,6 @@ LCDs Uile</translation>
         <translation>Ròstair</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2181" />
-        <location filename="../artisanlib/statistics.py" line="229" />
-        <source>Cupping Score</source>
-        <translation>Sgòr Cupping</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/statistics.py" line="243" />
         <source>Cupping Correction</source>
         <translation>Ceartachadh Cupping</translation>
@@ -14160,60 +14165,60 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
         <translation>Seata rabhaidh gnàthach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1022" />
-        <location filename="../artisanlib/alarms.py" line="542" />
+        <location filename="../artisanlib/alarms.py" line="1052" />
+        <location filename="../artisanlib/alarms.py" line="544" />
         <source>Enter description</source>
         <translation>Cuir a-steach tuairisgeul</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3105" />
+        <location filename="../artisanlib/main.py" line="3106" />
         <location filename="../artisanlib/large_lcds.py" line="621" />
         <source>PID SV</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3109" />
+        <location filename="../artisanlib/main.py" line="3110" />
         <location filename="../artisanlib/large_lcds.py" line="629" />
         <source>PID %</source>
         <translation>PID%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="844" />
+        <location filename="../artisanlib/main.py" line="845" />
         <source>Line style</source>
         <translation>Stoidhle loidhne</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="845" />
+        <location filename="../artisanlib/main.py" line="846" />
         <source>Draw style</source>
         <translation>Tarraing stoidhle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="847" />
+        <location filename="../artisanlib/main.py" line="848" />
         <source>Color (RGBA)</source>
         <translation>Dath (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="849" />
+        <location filename="../artisanlib/main.py" line="850" />
         <source>Symbol</source>
         <translation>Ìomhaigh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/main.py" line="852" />
         <source>Face color (RGBA)</source>
         <translation>Dath aghaidh (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="852" />
+        <location filename="../artisanlib/main.py" line="853" />
         <source>Edge color (RGBA)</source>
         <translation>Dath iomall (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15891" />
-        <location filename="../artisanlib/main.py" line="7824" />
-        <location filename="../artisanlib/main.py" line="6936" />
-        <location filename="../artisanlib/main.py" line="6934" />
-        <location filename="../artisanlib/main.py" line="3518" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15909" />
+        <location filename="../artisanlib/main.py" line="7823" />
+        <location filename="../artisanlib/main.py" line="6942" />
+        <location filename="../artisanlib/main.py" line="6940" />
+        <location filename="../artisanlib/main.py" line="3519" />
         <source>AUC</source>
         <translation type="unfinished" />
     </message>
@@ -14222,444 +14227,444 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
         <location filename="../artisanlib/canvas.py" line="2421" />
         <location filename="../artisanlib/devices.py" line="3659" />
         <location filename="../artisanlib/devices.py" line="3645" />
-        <location filename="../artisanlib/main.py" line="6117" />
-        <location filename="../artisanlib/main.py" line="6111" />
-        <location filename="../artisanlib/main.py" line="6102" />
-        <location filename="../artisanlib/main.py" line="6095" />
-        <location filename="../artisanlib/main.py" line="6069" />
+        <location filename="../artisanlib/main.py" line="6121" />
+        <location filename="../artisanlib/main.py" line="6115" />
+        <location filename="../artisanlib/main.py" line="6106" />
+        <location filename="../artisanlib/main.py" line="6099" />
+        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6040" />
+        <location filename="../artisanlib/main.py" line="6037" />
         <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6034" />
         <location filename="../artisanlib/main.py" line="6033" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6030" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6027" />
-        <location filename="../artisanlib/main.py" line="6024" />
-        <location filename="../artisanlib/main.py" line="6021" />
-        <location filename="../artisanlib/main.py" line="6018" />
-        <location filename="../artisanlib/main.py" line="6015" />
-        <location filename="../artisanlib/main.py" line="6012" />
-        <location filename="../artisanlib/main.py" line="6009" />
-        <location filename="../artisanlib/main.py" line="6006" />
-        <location filename="../artisanlib/main.py" line="6003" />
+        <location filename="../artisanlib/main.py" line="6031" />
+        <location filename="../artisanlib/main.py" line="6028" />
+        <location filename="../artisanlib/main.py" line="6025" />
+        <location filename="../artisanlib/main.py" line="6022" />
+        <location filename="../artisanlib/main.py" line="6019" />
+        <location filename="../artisanlib/main.py" line="6016" />
+        <location filename="../artisanlib/main.py" line="6013" />
+        <location filename="../artisanlib/main.py" line="6010" />
+        <location filename="../artisanlib/main.py" line="6007" />
         <source>Background</source>
         <translation>Cùl-fhiosrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6017" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6021" />
         <source>Text</source>
         <translation>Teacs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6020" />
+        <location filename="../artisanlib/main.py" line="6024" />
         <source>Time Guide</source>
         <translation>Stiùireadh ùine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6023" />
+        <location filename="../artisanlib/main.py" line="6027" />
         <source>Background ET</source>
         <translation>Cùl-fhiosrachadh ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6026" />
+        <location filename="../artisanlib/main.py" line="6030" />
         <source>Background BT</source>
         <translation>Cùl-fhiosrachadh BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6035" />
+        <location filename="../artisanlib/main.py" line="6039" />
         <source>Background Extra</source>
         <translation>Cùl-fhiosrachadh a bharrachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6038" />
+        <location filename="../artisanlib/main.py" line="6042" />
         <source>X Label</source>
         <translation>Leubail X</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6045" />
-        <location filename="../artisanlib/main.py" line="6042" />
-        <location filename="../artisanlib/main.py" line="6039" />
+        <location filename="../artisanlib/main.py" line="6049" />
+        <location filename="../artisanlib/main.py" line="6046" />
+        <location filename="../artisanlib/main.py" line="6043" />
         <source>Canvas</source>
         <translation>Canabhas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6041" />
+        <location filename="../artisanlib/main.py" line="6045" />
         <source>Y Label</source>
         <translation>Leubail Y</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6047" />
+        <location filename="../artisanlib/main.py" line="6051" />
         <source>SpecialEventText</source>
         <translation>Teagasg Tachartas Sònraichte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6048" />
+        <location filename="../artisanlib/main.py" line="6052" />
         <source>SpecialEventBox</source>
         <translation>Bogsa Tachartas Sònraichte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6050" />
+        <location filename="../artisanlib/main.py" line="6054" />
         <source>Bg SpecialEventText</source>
         <translation>Teacsa Tachartais Shònraichte Bg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6051" />
+        <location filename="../artisanlib/main.py" line="6055" />
         <source>Bg SpecialEventBox</source>
         <translation>Bg Tachartas Sònraichte</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3660" />
         <location filename="../artisanlib/devices.py" line="3646" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6105" />
-        <location filename="../artisanlib/main.py" line="6098" />
-        <location filename="../artisanlib/main.py" line="6063" />
-        <location filename="../artisanlib/main.py" line="6060" />
-        <location filename="../artisanlib/main.py" line="6057" />
-        <location filename="../artisanlib/main.py" line="6054" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6109" />
+        <location filename="../artisanlib/main.py" line="6102" />
+        <location filename="../artisanlib/main.py" line="6067" />
+        <location filename="../artisanlib/main.py" line="6064" />
+        <location filename="../artisanlib/main.py" line="6061" />
+        <location filename="../artisanlib/main.py" line="6058" />
         <source>Legend bkgnd</source>
         <translation>Uirsgeul bkgnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6065" />
+        <location filename="../artisanlib/main.py" line="6069" />
         <source>MET Text</source>
         <translation>Teacs MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6068" />
-        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6070" />
         <source>MET Box</source>
         <translation>Bogsa MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6076" />
         <source>Timer LCD Digits</source>
         <translation>Digers LCD timer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6077" />
         <source>Timer LCD Background</source>
         <translation>Cùl-fhiosrachadh LCD Timer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6081" />
-        <location filename="../artisanlib/main.py" line="6075" />
+        <location filename="../artisanlib/main.py" line="6085" />
+        <location filename="../artisanlib/main.py" line="6079" />
         <source>ET LCD Digits</source>
         <translation>Digitichean ET LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6082" />
-        <location filename="../artisanlib/main.py" line="6076" />
+        <location filename="../artisanlib/main.py" line="6086" />
+        <location filename="../artisanlib/main.py" line="6080" />
         <source>ET LCD Background</source>
         <translation>Cùl-fhiosrachadh ET LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6084" />
-        <location filename="../artisanlib/main.py" line="6078" />
+        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6082" />
         <source>BT LCD Digits</source>
         <translation>Digitichean BT LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6085" />
-        <location filename="../artisanlib/main.py" line="6079" />
+        <location filename="../artisanlib/main.py" line="6089" />
+        <location filename="../artisanlib/main.py" line="6083" />
         <source>BT LCD Background</source>
         <translation>Cùl-fhiosrachadh BT LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6087" />
+        <location filename="../artisanlib/main.py" line="6091" />
         <source>Extra/PID LCD Digits</source>
         <translation>Digitichean LCD a bharrachd / PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6092" />
         <source>Extra/PID LCD Background</source>
         <translation>Cùl-fhiosrachadh LCD a bharrachd / PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6938" />
+        <location filename="../artisanlib/main.py" line="6944" />
         <source>AUC FCs</source>
         <translation>FCan AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17429" />
-        <location filename="../artisanlib/main.py" line="27521" />
-        <location filename="../artisanlib/main.py" line="7305" />
+        <location filename="../artisanlib/canvas.py" line="17446" />
+        <location filename="../artisanlib/main.py" line="27536" />
+        <location filename="../artisanlib/main.py" line="7310" />
         <source>ln()</source>
         <translation>ln ()</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27519" />
-        <location filename="../artisanlib/main.py" line="27517" />
-        <location filename="../artisanlib/main.py" line="7308" />
-        <location filename="../artisanlib/main.py" line="7307" />
+        <location filename="../artisanlib/main.py" line="27534" />
+        <location filename="../artisanlib/main.py" line="27532" />
+        <location filename="../artisanlib/main.py" line="7313" />
+        <location filename="../artisanlib/main.py" line="7312" />
         <source>x</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27515" />
-        <location filename="../artisanlib/main.py" line="27466" />
-        <location filename="../artisanlib/main.py" line="7309" />
+        <location filename="../artisanlib/main.py" line="27530" />
+        <location filename="../artisanlib/main.py" line="27481" />
+        <location filename="../artisanlib/main.py" line="7314" />
         <source>Bkgnd</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7320" />
-        <location filename="../artisanlib/main.py" line="7316" />
-        <location filename="../artisanlib/main.py" line="7312" />
+        <location filename="../artisanlib/main.py" line="7325" />
+        <location filename="../artisanlib/main.py" line="7321" />
+        <location filename="../artisanlib/main.py" line="7317" />
         <source>On</source>
         <translation type="unfinished">Air adhart</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7322" />
-        <location filename="../artisanlib/main.py" line="7318" />
-        <location filename="../artisanlib/main.py" line="7314" />
+        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7323" />
+        <location filename="../artisanlib/main.py" line="7319" />
         <source>Off</source>
         <translation type="unfinished">Air falbh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7329" />
+        <location filename="../artisanlib/main.py" line="7334" />
         <source>Max Delta</source>
         <translation>Delta as àirde</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7330" />
+        <location filename="../artisanlib/main.py" line="7335" />
         <source>Swing</source>
         <translation>Bualadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7331" />
+        <location filename="../artisanlib/main.py" line="7336" />
         <source>ABC/secs</source>
         <translation>ABC / secs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7342" />
+        <location filename="../artisanlib/main.py" line="7347" />
         <source>Segment Analysis (rise, crash and flick)</source>
         <translation>Mion-sgrùdadh Segment (àrdachadh, tubaist agus flick)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7347" />
+        <location filename="../artisanlib/main.py" line="7352" />
         <source>Background Align</source>
         <translation>Co-thaobhadh cùl-raon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7361" />
+        <location filename="../artisanlib/main.py" line="7366" />
         <source>Curve Fit</source>
         <translation>Fit lùbte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Samples Threshold</source>
         <translation>Tràille sampaill</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Delta Threshold</source>
         <translation>Delta stairsnich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Sample rate (secs)</source>
         <translation>Ìre sampaill (secs)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Smooth Curves/Spikes</source>
         <translation>Curves / Spikes Smooth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Delta Span/Smoothing</source>
         <translation>Rèis Delta/Rèidheachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Polyfit/Optimal Smoothing</source>
         <translation>Polyfit / smoothing as fheàrr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Fit RoRoR (C/min/min)</source>
         <translation>Fit RoRoR (C / min / min)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Actual RoR at FCs</source>
         <translation>Fìor RoR aig FCan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="7908" />
         <source>ALL FINISHING MODE</source>
         <translation>A H-UILE DUINE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8074" />
-        <location filename="../artisanlib/main.py" line="7928" />
+        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="7927" />
         <source>DEV%</source>
         <translation>DEV %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8144" />
-        <location filename="../artisanlib/main.py" line="7960" />
+        <location filename="../artisanlib/main.py" line="8143" />
+        <location filename="../artisanlib/main.py" line="7959" />
         <source>DRY%</source>
         <translation>TIRIM %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8103" />
         <location filename="../artisanlib/main.py" line="8102" />
-        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="8101" />
         <location filename="../artisanlib/main.py" line="8067" />
-        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="8066" />
+        <location filename="../artisanlib/main.py" line="7997" />
         <source>TIME MODE</source>
         <translation>MODAN TÒRR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8107" />
         <location filename="../artisanlib/main.py" line="8106" />
-        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="8105" />
         <location filename="../artisanlib/main.py" line="8072" />
-        <location filename="../artisanlib/main.py" line="8002" />
+        <location filename="../artisanlib/main.py" line="8071" />
+        <location filename="../artisanlib/main.py" line="8001" />
         <source>PERCENTAGE MODE</source>
         <translation>MODE PERCENTAGE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8011" />
+        <location filename="../artisanlib/main.py" line="8010" />
         <source>RAMP%</source>
         <translation>RAMP %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8111" />
         <location filename="../artisanlib/main.py" line="8110" />
-        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8109" />
         <location filename="../artisanlib/main.py" line="8083" />
-        <location filename="../artisanlib/main.py" line="8014" />
+        <location filename="../artisanlib/main.py" line="8082" />
+        <location filename="../artisanlib/main.py" line="8013" />
         <source>TEMP MODE</source>
         <translation>MODE TEMP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23906" />
+        <location filename="../artisanlib/main.py" line="23921" />
         <source>/m</source>
         <translation>/ m</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23922" />
+        <location filename="../artisanlib/main.py" line="23937" />
         <source>greens</source>
         <translation>uaine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23926" />
+        <location filename="../artisanlib/main.py" line="23941" />
         <source>roasted</source>
         <translation>ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26821" />
-        <location filename="../artisanlib/main.py" line="26820" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26836" />
+        <location filename="../artisanlib/main.py" line="26835" />
         <source>AUTO</source>
         <translation>CÀR-FHÈIN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26833" />
-        <location filename="../artisanlib/main.py" line="26821" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26848" />
+        <location filename="../artisanlib/main.py" line="26836" />
         <source>MANUAL</source>
         <translation>LAOIDH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26822" />
+        <location filename="../artisanlib/main.py" line="26837" />
         <source>FLAP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26824" />
-        <location filename="../artisanlib/main.py" line="26823" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26839" />
+        <location filename="../artisanlib/main.py" line="26838" />
         <source>CLOSE</source>
         <translation>CLÀR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26835" />
-        <location filename="../artisanlib/main.py" line="26824" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26850" />
+        <location filename="../artisanlib/main.py" line="26839" />
         <source>OPEN</source>
         <translation>FOSGLADH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26825" />
+        <location filename="../artisanlib/main.py" line="26840" />
         <source>CONTROL</source>
         <translation type="unfinished">RIAGHLADH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26826" />
+        <location filename="../artisanlib/main.py" line="26841" />
         <source>DISCHARGE</source>
         <translation>LAOIDHEAN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26828" />
+        <location filename="../artisanlib/main.py" line="26843" />
         <source>HEATING</source>
         <translation>HEATING</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26829" />
+        <location filename="../artisanlib/main.py" line="26844" />
         <source>STIRRER</source>
         <translation>STÒRAIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26830" />
+        <location filename="../artisanlib/main.py" line="26845" />
         <source>FILL</source>
         <translation>LAOIDH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26832" />
+        <location filename="../artisanlib/main.py" line="26847" />
         <source>COOLING</source>
         <translation>COOLADH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/main.py" line="26852" />
         <source>STOP</source>
         <translation>STAD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26841" />
+        <location filename="../artisanlib/main.py" line="26856" />
         <source>RELEASE</source>
         <translation>LAOIDH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27508" />
+        <location filename="../artisanlib/main.py" line="27523" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
         <translation>Freagarrach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27509" />
+        <location filename="../artisanlib/main.py" line="27524" />
         <source>RMSE BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27510" />
+        <location filename="../artisanlib/main.py" line="27525" />
         <source>MSE BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15893" />
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15911" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>RoR</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>@FCs</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27512" />
+        <location filename="../artisanlib/main.py" line="27527" />
         <source>Max+/Max- RoR</source>
         <translation>Max + / Max- RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27522" />
+        <location filename="../artisanlib/main.py" line="27537" />
         <source>Curve Fit Analysis</source>
         <translation>Mion-sgrùdadh Freagarrachd Lùb</translation>
     </message>
@@ -15023,104 +15028,104 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
         <translation>TARRAINGEACH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9490" />
+        <location filename="../artisanlib/canvas.py" line="9496" />
         <source>BackgroundXT</source>
         <translation>Cùl-fhiosrachadhXT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9549" />
+        <location filename="../artisanlib/canvas.py" line="9555" />
         <source>BackgroundYT</source>
         <translation>Cùl-fhiosrachadhYT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18120" />
-        <location filename="../artisanlib/canvas.py" line="9583" />
+        <location filename="../artisanlib/canvas.py" line="18137" />
+        <location filename="../artisanlib/canvas.py" line="9589" />
         <source>BackgroundET</source>
         <translation>Cùl-fhiosrachadhET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18124" />
-        <location filename="../artisanlib/canvas.py" line="9614" />
+        <location filename="../artisanlib/canvas.py" line="18141" />
+        <location filename="../artisanlib/canvas.py" line="9620" />
         <source>BackgroundBT</source>
         <translation>Cùl-fhiosrachadhBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9640" />
+        <location filename="../artisanlib/canvas.py" line="9646" />
         <source>BackgroundDeltaET</source>
         <translation>Cùl-fhiosrachadhDeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9659" />
+        <location filename="../artisanlib/canvas.py" line="9665" />
         <source>BackgroundDeltaBT</source>
         <translation>Cùl-fhiosrachadhDeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11075" />
+        <location filename="../artisanlib/canvas.py" line="11081" />
         <source>ETprojection</source>
         <translation>ET ro-mheasadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11082" />
+        <location filename="../artisanlib/canvas.py" line="11088" />
         <source>DeltaETprojection</source>
         <translation>ro-mheasadh DeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11088" />
+        <location filename="../artisanlib/canvas.py" line="11094" />
         <source>BTprojection</source>
         <translation>Ro-mheasadh BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11095" />
+        <location filename="../artisanlib/canvas.py" line="11101" />
         <source>DeltaBTprojection</source>
         <translation>Ro-mheasadh DeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11099" />
+        <location filename="../artisanlib/canvas.py" line="11105" />
         <source>TIMEguide</source>
         <translation>TIGHMORA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11104" />
+        <location filename="../artisanlib/canvas.py" line="11110" />
         <source>AUCguide</source>
         <translation>Stiùireadh AUC</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="103" />
-        <location filename="../artisanlib/canvas.py" line="12680" />
-        <location filename="../artisanlib/canvas.py" line="12515" />
-        <location filename="../artisanlib/canvas.py" line="11740" />
+        <location filename="../artisanlib/canvas.py" line="12689" />
+        <location filename="../artisanlib/canvas.py" line="12521" />
+        <location filename="../artisanlib/canvas.py" line="11746" />
         <source>Correction</source>
         <translation>Ceartachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15685" />
+        <location filename="../artisanlib/canvas.py" line="15699" />
         <source>Event #&lt;b&gt;{0} &lt;/b&gt;</source>
         <translation>Tachartas # &lt;b&gt; {0} &lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15906" />
-        <location filename="../artisanlib/canvas.py" line="15897" />
+        <location filename="../artisanlib/canvas.py" line="15924" />
+        <location filename="../artisanlib/canvas.py" line="15915" />
         <source>CM</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15908" />
-        <location filename="../artisanlib/canvas.py" line="15899" />
+        <location filename="../artisanlib/canvas.py" line="15926" />
+        <location filename="../artisanlib/canvas.py" line="15917" />
         <source>FC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18091" />
+        <location filename="../artisanlib/canvas.py" line="18108" />
         <source>Designer</source>
         <translation>Dealbhaiche</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18925" />
+        <location filename="../artisanlib/canvas.py" line="18942" />
         <source>BT {0} {1}/min for {2}</source>
         <translation>BT {0} {1} / min airson {2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18938" />
+        <location filename="../artisanlib/canvas.py" line="18955" />
         <source>ET {0} {1}/min for {2}</source>
         <translation>ET {0} {1} / min airson {2}</translation>
     </message>
@@ -15143,11 +15148,6 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
         <location filename="../artisanlib/cup_profile.py" line="160" />
         <source>Aspect Ratio</source>
         <translation>Co-mheas Taobh</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2180" />
-        <source>Score</source>
-        <translation>Sgòr</translation>
     </message>
     <message>
         <source>Open Completed Roast in Viewer</source>
@@ -15200,662 +15200,662 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
 </context><context>
     <name>MAC_APPLICATION_MENU</name>
     <message>
-        <location filename="../artisanlib/main.py" line="2017" />
+        <location filename="../artisanlib/main.py" line="2018" />
         <source>Services</source>
         <translation>Seirbheisean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2018" />
+        <location filename="../artisanlib/main.py" line="2019" />
         <source>Hide {0}</source>
         <translation>Falaich {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2019" />
+        <location filename="../artisanlib/main.py" line="2020" />
         <source>Hide Others</source>
         <translation>Cuir am falach feadhainn eile</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2020" />
+        <location filename="../artisanlib/main.py" line="2021" />
         <source>Show All</source>
         <translation>Seall na h-uile</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2021" />
+        <location filename="../artisanlib/main.py" line="2022" />
         <source>Preferences...</source>
         <translation>Roghainnean ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2387" />
-        <location filename="../artisanlib/main.py" line="2022" />
+        <location filename="../artisanlib/main.py" line="2388" />
+        <location filename="../artisanlib/main.py" line="2023" />
         <source>Quit {0}</source>
         <translation>Fàg {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2710" />
-        <location filename="../artisanlib/main.py" line="2708" />
-        <location filename="../artisanlib/main.py" line="2023" />
+        <location filename="../artisanlib/main.py" line="2711" />
+        <location filename="../artisanlib/main.py" line="2709" />
+        <location filename="../artisanlib/main.py" line="2024" />
         <source>About {0}</source>
         <translation>Mu {0}</translation>
     </message>
 </context><context>
     <name>Marker</name>
     <message>
-        <location filename="../artisanlib/events.py" line="431" />
+        <location filename="../artisanlib/events.py" line="436" />
         <source>Circle</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="432" />
+        <location filename="../artisanlib/events.py" line="437" />
         <source>Square</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="433" />
+        <location filename="../artisanlib/events.py" line="438" />
         <source>Pentagon</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="434" />
+        <location filename="../artisanlib/events.py" line="439" />
         <source>Diamond</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="435" />
+        <location filename="../artisanlib/events.py" line="440" />
         <source>Star</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="436" />
+        <location filename="../artisanlib/events.py" line="441" />
         <source>Hexagon 1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="437" />
+        <location filename="../artisanlib/events.py" line="442" />
         <source>Hexagon 2</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="438" />
+        <location filename="../artisanlib/events.py" line="443" />
         <source>+</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="439" />
+        <location filename="../artisanlib/events.py" line="444" />
         <source>x</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="440" />
+        <location filename="../artisanlib/events.py" line="445" />
         <source>None</source>
         <translation type="unfinished">Chan eil gin</translation>
     </message>
 </context><context>
     <name>Menu</name>
     <message>
-        <location filename="../artisanlib/main.py" line="4081" />
+        <location filename="../artisanlib/main.py" line="2660" />
+        <location filename="../plus/schedule.py" line="2530" />
+        <source>Schedule</source>
+        <translation>Plana</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="4082" />
         <location filename="../artisanlib/pid_dialogs.py" line="807" />
         <source>Config</source>
         <translation>Rèiteachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4069" />
-        <location filename="../artisanlib/main.py" line="2328" />
+        <location filename="../artisanlib/main.py" line="4070" />
+        <location filename="../artisanlib/main.py" line="2329" />
         <location filename="../artisanlib/dashboard.py" line="314" />
         <source>Roast</source>
         <translation>Ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2586" />
+        <location filename="../artisanlib/main.py" line="2587" />
         <location filename="../artisanlib/dashboard.py" line="350" />
         <source>Comparator</source>
         <translation>Coimeasar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2591" />
+        <location filename="../artisanlib/main.py" line="2592" />
         <location filename="../artisanlib/dashboard.py" line="364" />
         <source>Designer</source>
         <translation>Dealbhaiche</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2666" />
+        <location filename="../artisanlib/main.py" line="2667" />
         <location filename="../artisanlib/large_lcds.py" line="393" />
         <source>Main LCDs</source>
         <translation>Prìomh LCDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2672" />
+        <location filename="../artisanlib/main.py" line="2673" />
         <location filename="../artisanlib/large_lcds.py" line="560" />
         <source>Delta LCDs</source>
         <translation>LCDan Delta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2677" />
+        <location filename="../artisanlib/main.py" line="2678" />
         <location filename="../artisanlib/large_lcds.py" line="614" />
         <source>PID LCDs</source>
         <translation>LCDs PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2682" />
+        <location filename="../artisanlib/main.py" line="2683" />
         <location filename="../artisanlib/large_lcds.py" line="662" />
         <source>Extra LCDs</source>
         <translation>LCDs a bharrachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2687" />
+        <location filename="../artisanlib/main.py" line="2688" />
         <location filename="../artisanlib/large_lcds.py" line="784" />
         <source>Phases LCDs</source>
         <translation>Ceumannan LCDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2692" />
+        <location filename="../artisanlib/main.py" line="2693" />
         <location filename="../artisanlib/large_lcds.py" line="890" />
         <source>Scale LCDs</source>
         <translation>Sgèile LCDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5449" />
-        <location filename="../artisanlib/main.py" line="2039" />
+        <location filename="../artisanlib/main.py" line="5451" />
+        <location filename="../artisanlib/main.py" line="2040" />
         <source>New</source>
         <translation>Ùr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2043" />
+        <location filename="../artisanlib/main.py" line="2044" />
         <source>Open...</source>
         <translation>Fosgailte ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2050" />
+        <location filename="../artisanlib/main.py" line="2051" />
         <source>Open Recent</source>
         <translation>Fosgailte o chionn ghoirid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2060" />
+        <location filename="../artisanlib/main.py" line="2061" />
         <source>Import</source>
         <translation>Ion-phortaich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2147" />
+        <location filename="../artisanlib/main.py" line="2148" />
         <source>Convert From</source>
         <translation>Tionndaidh Bho</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2201" />
+        <location filename="../artisanlib/main.py" line="2202" />
         <source>Save</source>
         <translation>Sàbhail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2207" />
+        <location filename="../artisanlib/main.py" line="2208" />
         <source>Save As...</source>
         <translation>Sàbhail Mar ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2214" />
+        <location filename="../artisanlib/main.py" line="2215" />
         <source>Save a Copy As...</source>
         <translation>Sàbhail leth-bhreac mar ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2217" />
+        <location filename="../artisanlib/main.py" line="2218" />
         <source>Export</source>
         <translation>Às-mhalairt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2260" />
-        <location filename="../artisanlib/main.py" line="2220" />
+        <location filename="../artisanlib/main.py" line="2261" />
+        <location filename="../artisanlib/main.py" line="2221" />
         <source>artisan CSV...</source>
         <translation>CSV luchd-ciùird...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2264" />
-        <location filename="../artisanlib/main.py" line="2224" />
+        <location filename="../artisanlib/main.py" line="2265" />
+        <location filename="../artisanlib/main.py" line="2225" />
         <source>artisan JSON...</source>
         <translation>JSON neach-ciùird...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2365" />
-        <location filename="../artisanlib/main.py" line="2350" />
-        <location filename="../artisanlib/main.py" line="2284" />
-        <location filename="../artisanlib/main.py" line="2230" />
+        <location filename="../artisanlib/main.py" line="2366" />
+        <location filename="../artisanlib/main.py" line="2351" />
+        <location filename="../artisanlib/main.py" line="2285" />
+        <location filename="../artisanlib/main.py" line="2231" />
         <source>Excel...</source>
         <translation>Excel ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2248" />
+        <location filename="../artisanlib/main.py" line="2249" />
         <source>Convert To</source>
         <translation>Tionndadh gu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2250" />
+        <location filename="../artisanlib/main.py" line="2251" />
         <source>Fahrenheit...</source>
         <translation>Fahrenheit ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2254" />
+        <location filename="../artisanlib/main.py" line="2255" />
         <source>Celsius...</source>
         <translation>Celsius ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2319" />
-        <location filename="../artisanlib/main.py" line="2290" />
+        <location filename="../artisanlib/main.py" line="2320" />
+        <location filename="../artisanlib/main.py" line="2291" />
         <source>PNG...</source>
         <translation>PNG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2294" />
+        <location filename="../artisanlib/main.py" line="2295" />
         <source>JPEG...</source>
         <translation>JPEG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2298" />
+        <location filename="../artisanlib/main.py" line="2299" />
         <source>SVG...</source>
         <translation>SVG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2370" />
-        <location filename="../artisanlib/main.py" line="2356" />
-        <location filename="../artisanlib/main.py" line="2341" />
-        <location filename="../artisanlib/main.py" line="2330" />
-        <location filename="../artisanlib/main.py" line="2302" />
+        <location filename="../artisanlib/main.py" line="2371" />
+        <location filename="../artisanlib/main.py" line="2357" />
+        <location filename="../artisanlib/main.py" line="2342" />
+        <location filename="../artisanlib/main.py" line="2331" />
+        <location filename="../artisanlib/main.py" line="2303" />
         <source>PDF...</source>
         <translation>PDF ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2306" />
+        <location filename="../artisanlib/main.py" line="2307" />
         <source>Roast Report PDF...</source>
         <translation>Aithisg ròsta PDF ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2310" />
+        <location filename="../artisanlib/main.py" line="2311" />
         <source>Save Graph</source>
         <translation>Sàbhail Graf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2327" />
+        <location filename="../artisanlib/main.py" line="2328" />
         <source>Report</source>
         <translation>Aithisg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2359" />
-        <location filename="../artisanlib/main.py" line="2344" />
-        <location filename="../artisanlib/main.py" line="2334" />
+        <location filename="../artisanlib/main.py" line="2360" />
+        <location filename="../artisanlib/main.py" line="2345" />
+        <location filename="../artisanlib/main.py" line="2335" />
         <source>Web...</source>
         <translation>Lìn ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2339" />
+        <location filename="../artisanlib/main.py" line="2340" />
         <source>Batches</source>
         <translation>Baidsean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2362" />
-        <location filename="../artisanlib/main.py" line="2347" />
+        <location filename="../artisanlib/main.py" line="2363" />
+        <location filename="../artisanlib/main.py" line="2348" />
         <source>CSV...</source>
         <translation>CSV ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2354" />
+        <location filename="../artisanlib/main.py" line="2355" />
         <source>Ranking</source>
         <translation>A ’rangachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2377" />
+        <location filename="../artisanlib/main.py" line="2378" />
         <source>Print...</source>
         <translation>Clò-bhuail ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2393" />
+        <location filename="../artisanlib/main.py" line="2394" />
         <source>Cut</source>
         <translation>Gearr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2396" />
+        <location filename="../artisanlib/main.py" line="2397" />
         <source>Copy</source>
         <translation>Leth-bhreac</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2399" />
+        <location filename="../artisanlib/main.py" line="2400" />
         <source>Paste</source>
         <translation>Cuir a-steach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2404" />
+        <location filename="../artisanlib/main.py" line="2405" />
         <source>Properties...</source>
         <translation>Togalaichean ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2409" />
+        <location filename="../artisanlib/main.py" line="2410" />
         <source>Template...</source>
         <translation>Teamplaid...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2413" />
+        <location filename="../artisanlib/main.py" line="2414" />
         <source>Cup Profile...</source>
         <translation>Pròifil Cupa ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2416" />
+        <location filename="../artisanlib/main.py" line="2417" />
         <source>Switch Profiles</source>
         <translation>Pròifilean Switch</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2420" />
+        <location filename="../artisanlib/main.py" line="2421" />
         <source>Switch ET&lt;-&gt;BT</source>
         <translation>Switch ET &lt;-&gt; BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2426" />
+        <location filename="../artisanlib/main.py" line="2427" />
         <source>Machine</source>
         <translation>Inneal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2431" />
+        <location filename="../artisanlib/main.py" line="2432" />
         <source>Machine Display Name</source>
         <translation>Ainm Taisbeanaidh an Inneil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2434" />
+        <location filename="../artisanlib/main.py" line="2435" />
         <source>Device...</source>
         <translation>Inneal ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2438" />
+        <location filename="../artisanlib/main.py" line="2439" />
         <source>Port...</source>
         <translation>Port ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2441" />
+        <location filename="../artisanlib/main.py" line="2442" />
         <source>Sampling...</source>
         <translation>Samplachadh ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2444" />
+        <location filename="../artisanlib/main.py" line="2445" />
         <source>Curves...</source>
         <translation>Curves ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2448" />
+        <location filename="../artisanlib/main.py" line="2449" />
         <source>Events...</source>
         <translation>Tachartasan ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2452" />
+        <location filename="../artisanlib/main.py" line="2453" />
         <source>Alarms...</source>
         <translation>Alarms ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2460" />
+        <location filename="../artisanlib/main.py" line="2461" />
         <source>Phases...</source>
         <translation>Ceumannan ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2463" />
+        <location filename="../artisanlib/main.py" line="2464" />
         <source>Statistics...</source>
         <translation>Staitistig ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2466" />
+        <location filename="../artisanlib/main.py" line="2467" />
         <source>Axes...</source>
         <translation>Axes ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2470" />
+        <location filename="../artisanlib/main.py" line="2471" />
         <source>Colors...</source>
         <translation>Dathan ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2473" />
+        <location filename="../artisanlib/main.py" line="2474" />
         <source>Themes</source>
         <translation>Cuspairean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2479" />
+        <location filename="../artisanlib/main.py" line="2480" />
         <source>Autosave...</source>
         <translation>Autosave ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2482" />
+        <location filename="../artisanlib/main.py" line="2483" />
         <source>Batch...</source>
         <translation>Baisc ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2485" />
+        <location filename="../artisanlib/main.py" line="2486" />
         <source>Temperature</source>
         <translation>Teòthachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2489" />
+        <location filename="../artisanlib/main.py" line="2490" />
         <source>Fahrenheit Mode</source>
         <translation>Modh Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2492" />
+        <location filename="../artisanlib/main.py" line="2493" />
         <source>Celsius Mode</source>
         <translation>Modh Celsius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2496" />
+        <location filename="../artisanlib/main.py" line="2497" />
         <source>Language</source>
         <translation>Cànan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4271" />
-        <location filename="../artisanlib/main.py" line="2539" />
+        <location filename="../artisanlib/main.py" line="4272" />
+        <location filename="../artisanlib/main.py" line="2540" />
         <source>Mode</source>
         <translation type="unfinished">Modh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4265" />
-        <location filename="../artisanlib/main.py" line="2540" />
+        <location filename="../artisanlib/main.py" line="4266" />
+        <location filename="../artisanlib/main.py" line="2541" />
         <source>Production</source>
         <translation>Riochdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4269" />
-        <location filename="../artisanlib/main.py" line="2546" />
+        <location filename="../artisanlib/main.py" line="4270" />
+        <location filename="../artisanlib/main.py" line="2547" />
         <source>Standard</source>
         <translation type="unfinished">Inbhe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4267" />
-        <location filename="../artisanlib/main.py" line="2552" />
+        <location filename="../artisanlib/main.py" line="4268" />
+        <location filename="../artisanlib/main.py" line="2553" />
         <source>Expert</source>
         <translation>Eòlaiche</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2561" />
+        <location filename="../artisanlib/main.py" line="2562" />
         <source>Analyzer</source>
         <translation>Mion-sgrùdaire</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2562" />
+        <location filename="../artisanlib/main.py" line="2563" />
         <source>Auto All</source>
         <translation>Auto Uile</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2573" />
-        <location filename="../artisanlib/main.py" line="2570" />
-        <location filename="../artisanlib/main.py" line="2567" />
+        <location filename="../artisanlib/main.py" line="2574" />
+        <location filename="../artisanlib/main.py" line="2571" />
+        <location filename="../artisanlib/main.py" line="2568" />
         <source>Fit BT to</source>
         <translation>Fit BT gu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2577" />
+        <location filename="../artisanlib/main.py" line="2578" />
         <source>Fit BT to Bkgnd</source>
         <translation>Cuir BT gu Bkgnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2581" />
+        <location filename="../artisanlib/main.py" line="2582" />
         <source>Clear results</source>
         <translation>Toraidhean soilleir</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2596" />
+        <location filename="../artisanlib/main.py" line="2597" />
         <source>Simulator</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2601" />
+        <location filename="../artisanlib/main.py" line="2602" />
         <source>Wheel Graph</source>
         <translation>Graf cuibhle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2606" />
+        <location filename="../artisanlib/main.py" line="2607" />
         <source>Transposer</source>
         <translation>Tar-chuir</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2609" />
+        <location filename="../artisanlib/main.py" line="2610" />
         <source>Convert Profile Temperature</source>
         <translation>Tionndadh teòthachd pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2610" />
+        <location filename="../artisanlib/main.py" line="2611" />
         <source>Convert to Fahrenheit</source>
         <translation>Tionndadh gu Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2613" />
+        <location filename="../artisanlib/main.py" line="2614" />
         <source>Convert to Celsius</source>
         <translation>Tionndadh gu Celsius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2624" />
+        <location filename="../artisanlib/main.py" line="2625" />
         <source>Calculator</source>
         <translation>Àireamhair</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2629" />
+        <location filename="../artisanlib/main.py" line="2630" />
         <source>Controls</source>
         <translation>Smachdan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2635" />
+        <location filename="../artisanlib/main.py" line="2636" />
         <source>Readings</source>
         <translation>Leughaidhean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2641" />
+        <location filename="../artisanlib/main.py" line="2642" />
         <source>Events Editor</source>
         <translation>Deasaiche Tachartasan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2647" />
+        <location filename="../artisanlib/main.py" line="2648" />
         <source>Buttons</source>
         <translation>Putanan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2653" />
+        <location filename="../artisanlib/main.py" line="2654" />
         <source>Sliders</source>
         <translation>Sleamhnagan</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2530" />
-        <location filename="../artisanlib/main.py" line="2659" />
-        <source>Schedule</source>
-        <translation>Plana</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="2697" />
+        <location filename="../artisanlib/main.py" line="2698" />
         <source>Full Screen</source>
         <translation>Sgrion Làn</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2716" />
+        <location filename="../artisanlib/main.py" line="2717" />
         <source>About Qt</source>
         <translation>Mu Qt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2720" />
+        <location filename="../artisanlib/main.py" line="2721" />
         <source>Documentation</source>
         <translation>Sgrìobhainnean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2726" />
+        <location filename="../artisanlib/main.py" line="2727" />
         <source>Keyboard Shortcuts</source>
         <translation>Ath-ghoirid meur-chlàr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2729" />
+        <location filename="../artisanlib/main.py" line="2730" />
         <source>Check for Updates</source>
         <translation>Thoir sùil airson ùrachaidhean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2733" />
+        <location filename="../artisanlib/main.py" line="2734" />
         <source>Errors</source>
         <translation>Mearachdan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2736" />
+        <location filename="../artisanlib/main.py" line="2737" />
         <source>Messages</source>
         <translation>Brathan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2739" />
+        <location filename="../artisanlib/main.py" line="2740" />
         <source>Serial</source>
         <translation>Sreathach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2743" />
+        <location filename="../artisanlib/main.py" line="2744" />
         <source>Platform</source>
         <translation>Àrd-ùrlar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2749" />
+        <location filename="../artisanlib/main.py" line="2750" />
         <source>Load Settings...</source>
         <translation>Luchdaich roghainnean ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2753" />
+        <location filename="../artisanlib/main.py" line="2754" />
         <source>Load Recent Settings</source>
         <translation>Luchdaich roghainnean o chionn ghoirid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2758" />
+        <location filename="../artisanlib/main.py" line="2759" />
         <source>Save Settings...</source>
         <translation>Sàbhail roghainnean ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2762" />
+        <location filename="../artisanlib/main.py" line="2763" />
         <source>Factory Reset</source>
         <translation>Ath-shuidheachadh factaraidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4033" />
+        <location filename="../artisanlib/main.py" line="4034" />
         <source>File</source>
         <translation>Faidhle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4062" />
+        <location filename="../artisanlib/main.py" line="4063" />
         <source>Edit</source>
         <translation>Deasaich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4119" />
+        <location filename="../artisanlib/main.py" line="4120" />
         <source>Tools</source>
         <translation>Innealan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4138" />
+        <location filename="../artisanlib/main.py" line="4139" />
         <source>View</source>
         <translation>Sealladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4173" />
+        <location filename="../artisanlib/main.py" line="4174" />
         <source>Help</source>
         <translation>Cuideachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5952" />
+        <location filename="../artisanlib/main.py" line="5956" />
         <source>Load Theme...</source>
         <translation>Cuspair Luchdaich ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5956" />
+        <location filename="../artisanlib/main.py" line="5960" />
         <source>Save Theme...</source>
         <translation>Sàbhail Cuspair ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24792" />
-        <location filename="../artisanlib/main.py" line="24791" />
+        <location filename="../artisanlib/main.py" line="24807" />
+        <location filename="../artisanlib/main.py" line="24806" />
         <source>Machine Name</source>
         <translation>Ainm an inneil</translation>
     </message>
@@ -15914,6 +15914,62 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
 </context><context>
     <name>Message</name>
     <message>
+        <location filename="../plus/schedule.py" line="1563" />
+        <source>Register the currently loaded roast profile in the selected entry.
+This will overwrite some roast properties.</source>
+        <translation>Clàraich am pròifil ròsta a tha air a luchdachadh an-dràsta san inntrigeadh taghte. Sgrìobhaidh seo thairis air cuid de fheartan ròsta.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="1564" />
+        <source>Register Roast</source>
+        <translation>Clàraich Roast</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2587" />
+        <source>Scheduler started</source>
+        <translation>Thòisich an clàr-ama</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2957" />
+        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
+        <translation>Cha atharraich ròstaichean an clàr-ama fhad ‘s a tha uinneag a’ chlàir-ama dùinte.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2958" />
+        <source>Close Scheduler</source>
+        <translation>Dùin an clàr-ama</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3016" />
+        <source>Scheduler stopped</source>
+        <translation>Sguir an clàr-ama</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3748" />
+        <location filename="../plus/schedule.py" line="3327" />
+        <source>Updating completed roast properties failed</source>
+        <translation>Dh'fhàillig ùrachadh nan togalaichean ròsta crìochnaichte</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3920" />
+        <location filename="../plus/schedule.py" line="3446" />
+        <source>1 batch</source>
+        <translation>1 baidse</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3935" />
+        <location filename="../plus/schedule.py" line="3926" />
+        <location filename="../plus/schedule.py" line="3454" />
+        <location filename="../plus/schedule.py" line="3448" />
+        <source>{} batches</source>
+        <translation>{} baidsean</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3814" />
+        <source>Fetching completed roast properties failed</source>
+        <translation>Dh'fhàillig le bhith a' faighinn thogalaichean ròsta crìochnaichte</translation>
+    </message>
+    <message>
         <location filename="../artisanlib/axis.py" line="924" />
         <source>xlimit = ({2},{3}) ylimit = ({0},{1}) zlimit = ({4},{5})</source>
         <translation />
@@ -15929,56 +15985,56 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
         <translation>Graf cuibhle air a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19067" />
+        <location filename="../artisanlib/canvas.py" line="19084" />
         <location filename="../artisanlib/wheels.py" line="830" />
         <source>Open Wheel Graph</source>
         <translation>Graf Cuibhle Fosgailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13131" />
-        <location filename="../artisanlib/canvas.py" line="13114" />
-        <location filename="../artisanlib/canvas.py" line="13101" />
-        <location filename="../artisanlib/canvas.py" line="13088" />
-        <location filename="../artisanlib/canvas.py" line="13082" />
-        <location filename="../artisanlib/canvas.py" line="13061" />
-        <location filename="../artisanlib/canvas.py" line="13053" />
-        <location filename="../artisanlib/canvas.py" line="13038" />
-        <location filename="../artisanlib/canvas.py" line="13019" />
-        <location filename="../artisanlib/main.py" line="4301" />
+        <location filename="../artisanlib/canvas.py" line="13143" />
+        <location filename="../artisanlib/canvas.py" line="13126" />
+        <location filename="../artisanlib/canvas.py" line="13113" />
+        <location filename="../artisanlib/canvas.py" line="13100" />
+        <location filename="../artisanlib/canvas.py" line="13094" />
+        <location filename="../artisanlib/canvas.py" line="13073" />
+        <location filename="../artisanlib/canvas.py" line="13065" />
+        <location filename="../artisanlib/canvas.py" line="13050" />
+        <location filename="../artisanlib/canvas.py" line="13031" />
+        <location filename="../artisanlib/main.py" line="4302" />
         <location filename="../artisanlib/mqttport.py" line="101" />
-        <location filename="../artisanlib/comm.py" line="1867" />
-        <location filename="../artisanlib/comm.py" line="1122" />
-        <location filename="../artisanlib/wsport.py" line="293" />
+        <location filename="../artisanlib/comm.py" line="1871" />
+        <location filename="../artisanlib/comm.py" line="1126" />
+        <location filename="../artisanlib/wsport.py" line="296" />
         <source>{} connected</source>
         <translation>{} ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13132" />
-        <location filename="../artisanlib/canvas.py" line="13115" />
-        <location filename="../artisanlib/canvas.py" line="13102" />
-        <location filename="../artisanlib/canvas.py" line="13089" />
-        <location filename="../artisanlib/canvas.py" line="13083" />
-        <location filename="../artisanlib/canvas.py" line="13062" />
-        <location filename="../artisanlib/canvas.py" line="13054" />
-        <location filename="../artisanlib/canvas.py" line="13039" />
-        <location filename="../artisanlib/canvas.py" line="13020" />
-        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/canvas.py" line="13144" />
+        <location filename="../artisanlib/canvas.py" line="13127" />
+        <location filename="../artisanlib/canvas.py" line="13114" />
+        <location filename="../artisanlib/canvas.py" line="13101" />
+        <location filename="../artisanlib/canvas.py" line="13095" />
+        <location filename="../artisanlib/canvas.py" line="13074" />
+        <location filename="../artisanlib/canvas.py" line="13066" />
+        <location filename="../artisanlib/canvas.py" line="13051" />
+        <location filename="../artisanlib/canvas.py" line="13032" />
+        <location filename="../artisanlib/main.py" line="4309" />
         <location filename="../artisanlib/mqttport.py" line="129" />
-        <location filename="../artisanlib/comm.py" line="1868" />
-        <location filename="../artisanlib/comm.py" line="1123" />
-        <location filename="../artisanlib/wsport.py" line="344" />
-        <location filename="../artisanlib/wsport.py" line="329" />
-        <location filename="../artisanlib/wsport.py" line="322" />
+        <location filename="../artisanlib/comm.py" line="1872" />
+        <location filename="../artisanlib/comm.py" line="1127" />
+        <location filename="../artisanlib/wsport.py" line="347" />
+        <location filename="../artisanlib/wsport.py" line="332" />
+        <location filename="../artisanlib/wsport.py" line="325" />
         <source>{} disconnected</source>
         <translation>{} air a dhì-cheangal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27949" />
-        <location filename="../artisanlib/main.py" line="15667" />
-        <location filename="../artisanlib/main.py" line="14738" />
-        <location filename="../artisanlib/main.py" line="14714" />
-        <location filename="../artisanlib/main.py" line="13845" />
-        <location filename="../artisanlib/comparator.py" line="2073" />
+        <location filename="../artisanlib/main.py" line="27964" />
+        <location filename="../artisanlib/main.py" line="15672" />
+        <location filename="../artisanlib/main.py" line="14743" />
+        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="13850" />
+        <location filename="../artisanlib/comparator.py" line="2074" />
         <source>Invalid artisan format</source>
         <translation>Cruth neach-ciùird mì-dhligheach</translation>
     </message>
@@ -15988,203 +16044,203 @@ Nas lugha de nodan: lùb nas sìmplidh ach dh’ fhaodadh e mion-fhiosrachadh a 
         <translation>Luchdaich Ramp / Clàr Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1546" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1547" />
         <source>Save Ramp/Soak Table</source>
         <translation>Sàbhail Ramp / Soak Table</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4452" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4446" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4416" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4410" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2517" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2511" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2505" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2499" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2493" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2487" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2481" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2475" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4498" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4486" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4474" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4462" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4450" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4438" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4414" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2563" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2539" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2515" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2503" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>OFF</source>
         <translation>AIRSON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
         <location filename="../artisanlib/pid_dialogs.py" line="4466" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
         <location filename="../artisanlib/pid_dialogs.py" line="4460" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
         <location filename="../artisanlib/pid_dialogs.py" line="4418" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
         <location filename="../artisanlib/pid_dialogs.py" line="4412" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
         <location filename="../artisanlib/pid_dialogs.py" line="2531" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
         <location filename="../artisanlib/pid_dialogs.py" line="2525" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
         <location filename="../artisanlib/pid_dialogs.py" line="2483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
         <location filename="../artisanlib/pid_dialogs.py" line="2477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>CONTINUOUS CONTROL</source>
         <translation>RIAGHLADH LEANMHUINN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4488" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4482" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4476" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4470" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4464" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4458" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2565" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2559" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2553" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2547" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2541" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2535" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2529" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2523" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4504" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4492" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4480" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4468" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4456" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4444" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4420" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2557" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2545" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2533" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2521" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2509" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2497" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2485" />
         <source>ON</source>
         <translation>AIR</translation>
     </message>
     <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
         <location filename="../artisanlib/pid_dialogs.py" line="4502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
         <location filename="../artisanlib/pid_dialogs.py" line="4496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
         <location filename="../artisanlib/pid_dialogs.py" line="4454" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
         <location filename="../artisanlib/pid_dialogs.py" line="4448" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
         <location filename="../artisanlib/pid_dialogs.py" line="2567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
         <location filename="../artisanlib/pid_dialogs.py" line="2561" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
         <location filename="../artisanlib/pid_dialogs.py" line="2519" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
         <location filename="../artisanlib/pid_dialogs.py" line="2513" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
         <source>STANDBY MODE</source>
         <translation>MODE STANDBY</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2571" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
         <source>The rampsoak-mode tells how to start and end the ramp/soak</source>
         <translation>Tha am modh rampsoak ag innse mar a thòisicheas agus a chuireas tu crìoch air an ramp / bog</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
         <source>Your rampsoak mode in this pid is:</source>
         <translation>Is e am modh rampsoak agad sa pid seo:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2574" />
         <source>Mode = {0}</source>
         <translation>Modh = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2575" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
         <source>Start to run from PV value: {0}</source>
         <translation>Tòisich a' ruith bho luach PV: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
         <source>End output status at the end of ramp/soak: {0}</source>
         <translation>Inbhe toraidh deireannach aig deireadh rampa/soak: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
         <source>Output status while ramp/soak operation set to OFF: {0}</source>
         <translation>Inbhe toraidh fhad 's a tha an obair rampa/bogaidh air a chur gu OFF: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2579" />
         <source>
 Repeat Operation at the end: {0}</source>
         <translation>
 Dèan a-rithist an gnìomh aig an deireadh: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2580" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
         <source>Recommended Mode = 0</source>
         <translation>Modh a thathar a’ moladh = 0</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
         <source>If you need to change it, change it now and come back later</source>
         <translation>Ma dh'fheumas tu atharrachadh, atharraich e a-nis agus till air ais nas fhaide air adhart</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
         <source>Use the Parameter Loader Software by Fuji if you need to
 
 </source>
@@ -16193,281 +16249,281 @@ Dèan a-rithist an gnìomh aig an deireadh: {0}</translation>
 </translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2584" />
         <source>Continue?</source>
         <translation>Lean air adhart?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4696" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2591" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4697" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2592" />
         <source>Ramp Soak start-end mode</source>
         <translation>Modh tòiseachaidh Ramp Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3479" />
         <source>Load PID Settings</source>
         <translation>Luchdaich sìos roghainnean PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3560" />
         <source>Error writing PID RS value {0}</source>
         <translation>Mearachd a’ sgrìobhadh luach PID RS {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3570" />
         <source>Save PID Settings</source>
         <translation>Sàbhail roghainnean PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3782" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
         <source>Current sv = {0}. Change now to sv = {1}?</source>
         <translation>An-dràsta sv = {0}. Atharraich an-dràsta gu sv = {1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3870" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3784" />
         <source>Change svN</source>
         <translation>Atharraich svN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3868" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
         <source>Current pid = {0}. Change now to pid ={1}?</source>
         <translation>Pid làithreach = {0}. Atharraich an-dràsta gu pid ={1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4019" />
+        <location filename="../artisanlib/comm.py" line="4023" />
         <source>Phidget Temperature Sensor IR attached</source>
         <translation>Sensor Teòthachd Phidget IR ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4022" />
+        <location filename="../artisanlib/comm.py" line="4026" />
         <source>Phidget Temperature Sensor 1-input attached</source>
         <translation>Sensor Teòthachd Phidget 1-chur a-steach ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4025" />
+        <location filename="../artisanlib/comm.py" line="4029" />
         <source>Phidget Isolated Thermocouple 1-input attached</source>
         <translation>Thermocouple iomallach Phidget 1-chur a-steach ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4031" />
+        <location filename="../artisanlib/comm.py" line="4035" />
         <source>Phidget VINT RTD 1-input attached</source>
         <translation>Phidget VINT RTD 1-chur a-steach ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4043" />
+        <location filename="../artisanlib/comm.py" line="4047" />
         <source>Phidget Temperature Sensor IR detached</source>
         <translation>Sensor Teòthachd Phidget IR dealaichte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4045" />
+        <location filename="../artisanlib/comm.py" line="4049" />
         <source>Phidget Temperature Sensor 1-input detached</source>
         <translation>Sensor Teòthachd Phidget 1-chur a-steach air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4047" />
+        <location filename="../artisanlib/comm.py" line="4051" />
         <source>Phidget Isolated Thermocouple 1-input detached</source>
         <translation>Thermocouple iomallach Phidget 1-chur a-steach air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4049" />
+        <location filename="../artisanlib/comm.py" line="4053" />
         <source>Phidget VINT RTD 1-input detached</source>
         <translation>Phidget VINT RTD 1-chur a-steach air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4337" />
+        <location filename="../artisanlib/comm.py" line="4341" />
         <source>Phidget Temperature Sensor 4-input attached</source>
         <translation>Sensor Teòthachd Phidget 4-chur a-steach ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4348" />
+        <location filename="../artisanlib/comm.py" line="4352" />
         <source>Phidget Temperature Sensor 4-input detached</source>
         <translation>Sensor Teòthachd Phidget 4-chur a-steach air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4648" />
+        <location filename="../artisanlib/comm.py" line="4652" />
         <source>Phidget 1046 attached</source>
         <translation>Phidget 1046 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4650" />
+        <location filename="../artisanlib/comm.py" line="4654" />
         <source>Phidget DAQ1500 attached</source>
         <translation>Phidget DAQ1500 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4662" />
+        <location filename="../artisanlib/comm.py" line="4666" />
         <source>Phidget 1046 detached</source>
         <translation>Phidget 1046 saor an asgaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4664" />
+        <location filename="../artisanlib/comm.py" line="4668" />
         <source>Phidget DAQ1500 detached</source>
         <translation>Phidget DAQ1500 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6347" />
+        <location filename="../artisanlib/comm.py" line="6351" />
         <source>Phidget IO 2/2/2 attached</source>
         <translation>Phidget IO 2/2/2 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6349" />
+        <location filename="../artisanlib/comm.py" line="6353" />
         <source>Phidget IO 6/6/6 attached</source>
         <translation>Phidget IO 6/6/6 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6351" />
+        <location filename="../artisanlib/comm.py" line="6355" />
         <source>Phidget IO 8/8/8 attached</source>
         <translation>Phidget IO 8/8/8 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6353" />
+        <location filename="../artisanlib/comm.py" line="6357" />
         <source>Phidget DAQ1000 attached</source>
         <translation>Phidget DAQ1000 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6355" />
+        <location filename="../artisanlib/comm.py" line="6359" />
         <source>Phidget DAQ1200 attached</source>
         <translation>Phidget DAQ1200 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6357" />
+        <location filename="../artisanlib/comm.py" line="6361" />
         <source>Phidget DAQ1300 attached</source>
         <translation>Phidget DAQ1300 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6359" />
+        <location filename="../artisanlib/comm.py" line="6363" />
         <source>Phidget DAQ1301 attached</source>
         <translation>Phidget DAQ1301 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6361" />
+        <location filename="../artisanlib/comm.py" line="6365" />
         <source>Phidget DAQ1400 attached</source>
         <translation>Phidget DAQ1400 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6363" />
+        <location filename="../artisanlib/comm.py" line="6367" />
         <source>Phidget VCP1000 attached</source>
         <translation>Phidget VCP1000 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6365" />
+        <location filename="../artisanlib/comm.py" line="6369" />
         <source>Phidget VCP1001 attached</source>
         <translation>Phidget VCP1001 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6367" />
+        <location filename="../artisanlib/comm.py" line="6371" />
         <source>Phidget VCP1002 attached</source>
         <translation>Phidget VCP1002 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6369" />
+        <location filename="../artisanlib/comm.py" line="6373" />
         <source>Phidget IO attached</source>
         <translation>Phidget IO ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6381" />
+        <location filename="../artisanlib/comm.py" line="6385" />
         <source>Phidget IO 2/2/2 detached</source>
         <translation>Phidget IO 2/2/2 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6383" />
+        <location filename="../artisanlib/comm.py" line="6387" />
         <source>Phidget IO 6/6/6 detached</source>
         <translation>Phidget IO 6/6/6 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6385" />
+        <location filename="../artisanlib/comm.py" line="6389" />
         <source>Phidget IO 8/8/8 detached</source>
         <translation>Phidget IO 8/8/8 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6387" />
+        <location filename="../artisanlib/comm.py" line="6391" />
         <source>Phidget DAQ1000 detached</source>
         <translation>Phidget DAQ1000 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6389" />
+        <location filename="../artisanlib/comm.py" line="6393" />
         <source>Phidget DAQ1200 detached</source>
         <translation>Phidget DAQ1200 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6391" />
+        <location filename="../artisanlib/comm.py" line="6395" />
         <source>Phidget DAQ1300 detached</source>
         <translation>Phidget DAQ1300 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6393" />
+        <location filename="../artisanlib/comm.py" line="6397" />
         <source>Phidget DAQ1301 detached</source>
         <translation>Phidget DAQ1301 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6395" />
+        <location filename="../artisanlib/comm.py" line="6399" />
         <source>Phidget DAQ1400 detached</source>
         <translation>Phidget DAQ1400 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6397" />
+        <location filename="../artisanlib/comm.py" line="6401" />
         <source>Phidget VCP1000 detached</source>
         <translation>Phidget VCP1000 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6399" />
+        <location filename="../artisanlib/comm.py" line="6403" />
         <source>Phidget VCP1001 detached</source>
         <translation>Phidget VCP1001 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6401" />
+        <location filename="../artisanlib/comm.py" line="6405" />
         <source>Phidget VCP1002 detached</source>
         <translation>Phidget VCP1002 air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6403" />
+        <location filename="../artisanlib/comm.py" line="6407" />
         <source>Phidget IO detached</source>
         <translation>Phidget IO air leth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6708" />
+        <location filename="../artisanlib/comm.py" line="6712" />
         <source>Yocto Thermocouple attached</source>
         <translation>Yocto Thermocouple ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6710" />
+        <location filename="../artisanlib/comm.py" line="6714" />
         <source>Yocto IR attached</source>
         <translation>Yocto IR ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6767" />
+        <location filename="../artisanlib/comm.py" line="6771" />
         <source>Yocto PT100 attached</source>
         <translation>Yocto PT100 ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6868" />
-        <location filename="../artisanlib/comm.py" line="6806" />
+        <location filename="../artisanlib/comm.py" line="6872" />
+        <location filename="../artisanlib/comm.py" line="6810" />
         <source>Yocto Sensor attached</source>
         <translation>Yocto Sensor ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6812" />
+        <location filename="../artisanlib/comm.py" line="6816" />
         <source>Yocto Watt Power attached</source>
         <translation>Yocto Watt Power ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6818" />
+        <location filename="../artisanlib/comm.py" line="6822" />
         <source>Yocto Watt Energy attached</source>
         <translation>Yocto Watt Energy ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6835" />
+        <location filename="../artisanlib/comm.py" line="6839" />
         <source>Yocto Watt Voltage attached</source>
         <translation>Yocto Watt Voltage ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6852" />
+        <location filename="../artisanlib/comm.py" line="6856" />
         <source>Yocto Watt Current attached</source>
         <translation>Yocto Watt An-dràsta ceangailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7137" />
+        <location filename="../artisanlib/comm.py" line="7141" />
         <source>TC4 initialized</source>
         <translation>TC4 air a thòiseachadh</translation>
     </message>
@@ -16491,23 +16547,23 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
 AIRE: Thèid dàta clàraichte a ghlanadh às aonais dearbhaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2164" />
+        <location filename="../artisanlib/events.py" line="2169" />
         <source>Load Palettes</source>
         <translation>Luchdaich Palettes</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="699" />
-        <location filename="../artisanlib/events.py" line="3184" />
+        <location filename="../artisanlib/events.py" line="3189" />
         <source>Event Button table copied to clipboard</source>
         <translation>Clàr Putan Tachartas air a chopaigeadh chun bhòrd bhidio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3954" />
+        <location filename="../artisanlib/events.py" line="3965" />
         <source>Event configuration saved</source>
         <translation>Chaidh rèiteachadh an tachartais a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3968" />
+        <location filename="../artisanlib/events.py" line="3979" />
         <source>Found empty event type box</source>
         <translation>Lorgar bogsa seòrsa tachartas falamh</translation>
     </message>
@@ -16542,7 +16598,7 @@ AIRE: Thèid dàta clàraichte a ghlanadh às aonais dearbhaidh</translation>
         <translation>Taic ath-chluich air a chuir air dòigh aig {0} diog</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12615" />
+        <location filename="../artisanlib/main.py" line="12616" />
         <location filename="../artisanlib/background.py" line="899" />
         <source>Load Background Roast Template</source>
         <translation>Luchdaich Teamplaid Ròsta Cùl-fhiosrachaidh</translation>
@@ -16769,13 +16825,13 @@ AIRE: Thèid dàta clàraichte a ghlanadh às aonais dearbhaidh</translation>
         <translation>Dh’ fhaodadh eadar-ama samplachaidh teann leantainn gu neo-sheasmhachd air cuid de dh’ innealan. Tha sinn a’ moladh co-dhiù 1s.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27755" />
+        <location filename="../artisanlib/main.py" line="27770" />
         <location filename="../artisanlib/curves.py" line="1888" />
         <source>Incompatible variables found in {}</source>
         <translation>Caochladairean neo-fhreagarrach air an lorg ann an {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27756" />
+        <location filename="../artisanlib/main.py" line="27771" />
         <location filename="../artisanlib/curves.py" line="1889" />
         <source>Assignment problem</source>
         <translation>Duilgheadas sònrachadh</translation>
@@ -16821,8 +16877,8 @@ AIRE: Thèid dàta clàraichte a ghlanadh às aonais dearbhaidh</translation>
         <translation>Dh'fhàillig an ceangal S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5823" />
-        <location filename="../artisanlib/main.py" line="5630" />
+        <location filename="../artisanlib/main.py" line="5827" />
+        <location filename="../artisanlib/main.py" line="5632" />
         <location filename="../artisanlib/dialogs.py" line="671" />
         <source>Warning</source>
         <translation>Rabhadh</translation>
@@ -16833,7 +16889,7 @@ AIRE: Thèid dàta clàraichte a ghlanadh às aonais dearbhaidh</translation>
         <translation>Fiosrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5800" />
+        <location filename="../artisanlib/main.py" line="5804" />
         <location filename="../artisanlib/dialogs.py" line="1136" />
         <source>Port Configuration</source>
         <translation>Rèiteachadh Port</translation>
@@ -16844,648 +16900,648 @@ AIRE: Thèid dàta clàraichte a ghlanadh às aonais dearbhaidh</translation>
         <translation>Port Port</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12620" />
-        <location filename="../artisanlib/alarms.py" line="693" />
+        <location filename="../artisanlib/main.py" line="12621" />
+        <location filename="../artisanlib/alarms.py" line="699" />
         <source>Load Alarms</source>
         <translation>Luchdaich a-nuas alarms</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="737" />
+        <location filename="../artisanlib/alarms.py" line="767" />
         <source>Error loading alarm file</source>
         <translation>Thachair mearachd le luchdachadh an fhaidhle rabhaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="743" />
+        <location filename="../artisanlib/alarms.py" line="773" />
         <source>Save Alarms</source>
         <translation>Sàbhail Alarms</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1237" />
+        <location filename="../artisanlib/alarms.py" line="1267" />
         <source>Alarm table copied to clipboard</source>
         <translation>Clàr rabhaidh air a chopaigeadh chun bhòrd bhidio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="378" />
-        <location filename="../artisanlib/main.py" line="360" />
+        <location filename="../artisanlib/main.py" line="376" />
+        <location filename="../artisanlib/main.py" line="358" />
         <source>URL open profile: {0}</source>
         <translation>Pròifil fosgailte URL: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26439" />
-        <location filename="../artisanlib/main.py" line="26432" />
-        <location filename="../artisanlib/main.py" line="26426" />
-        <location filename="../artisanlib/main.py" line="26420" />
-        <location filename="../artisanlib/main.py" line="26414" />
-        <location filename="../artisanlib/main.py" line="26408" />
-        <location filename="../artisanlib/main.py" line="26402" />
-        <location filename="../artisanlib/main.py" line="26396" />
-        <location filename="../artisanlib/main.py" line="26390" />
-        <location filename="../artisanlib/main.py" line="26384" />
-        <location filename="../artisanlib/main.py" line="26378" />
-        <location filename="../artisanlib/main.py" line="26372" />
-        <location filename="../artisanlib/main.py" line="26366" />
-        <location filename="../artisanlib/main.py" line="26360" />
-        <location filename="../artisanlib/main.py" line="26354" />
-        <location filename="../artisanlib/main.py" line="26348" />
-        <location filename="../artisanlib/main.py" line="26140" />
-        <location filename="../artisanlib/main.py" line="26074" />
-        <location filename="../artisanlib/main.py" line="17908" />
+        <location filename="../artisanlib/main.py" line="26454" />
+        <location filename="../artisanlib/main.py" line="26447" />
+        <location filename="../artisanlib/main.py" line="26441" />
+        <location filename="../artisanlib/main.py" line="26435" />
+        <location filename="../artisanlib/main.py" line="26429" />
+        <location filename="../artisanlib/main.py" line="26423" />
+        <location filename="../artisanlib/main.py" line="26417" />
+        <location filename="../artisanlib/main.py" line="26411" />
+        <location filename="../artisanlib/main.py" line="26405" />
+        <location filename="../artisanlib/main.py" line="26399" />
+        <location filename="../artisanlib/main.py" line="26393" />
+        <location filename="../artisanlib/main.py" line="26387" />
+        <location filename="../artisanlib/main.py" line="26381" />
+        <location filename="../artisanlib/main.py" line="26375" />
+        <location filename="../artisanlib/main.py" line="26369" />
+        <location filename="../artisanlib/main.py" line="26363" />
+        <location filename="../artisanlib/main.py" line="26155" />
+        <location filename="../artisanlib/main.py" line="26089" />
+        <location filename="../artisanlib/main.py" line="17915" />
+        <location filename="../artisanlib/main.py" line="17910" />
         <location filename="../artisanlib/main.py" line="17903" />
-        <location filename="../artisanlib/main.py" line="17896" />
-        <location filename="../artisanlib/main.py" line="431" />
-        <location filename="../artisanlib/main.py" line="426" />
-        <location filename="../artisanlib/main.py" line="421" />
-        <location filename="../artisanlib/main.py" line="416" />
+        <location filename="../artisanlib/main.py" line="432" />
+        <location filename="../artisanlib/main.py" line="427" />
+        <location filename="../artisanlib/main.py" line="422" />
+        <location filename="../artisanlib/main.py" line="417" />
         <source>Import {}</source>
         <translation>Cuir a-steach {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11037" />
-        <location filename="../artisanlib/main.py" line="1005" />
+        <location filename="../artisanlib/main.py" line="11038" />
+        <location filename="../artisanlib/main.py" line="1006" />
         <source>follow on</source>
         <translation>lean air adhart</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11040" />
-        <location filename="../artisanlib/main.py" line="1007" />
+        <location filename="../artisanlib/main.py" line="11041" />
+        <location filename="../artisanlib/main.py" line="1008" />
         <source>follow off</source>
         <translation>lean air falbh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22212" />
-        <location filename="../artisanlib/main.py" line="22173" />
-        <location filename="../artisanlib/main.py" line="2369" />
+        <location filename="../artisanlib/main.py" line="22227" />
+        <location filename="../artisanlib/main.py" line="22188" />
+        <location filename="../artisanlib/main.py" line="2370" />
         <source>Save Statistics</source>
         <translation>Sàbhail Staitistig</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3904" />
+        <location filename="../artisanlib/main.py" line="3905" />
         <source>Welcome to the artisanViewer!</source>
         <translation>Fàilte don ArtisanViewer!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3905" />
+        <location filename="../artisanlib/main.py" line="3906" />
         <source>This is a one time message to introduce you to the artisanViewer.</source>
         <translation>Is e teachdaireachd aon-uaire a tha seo gus an artisanViewer a thoirt a-steach dhut.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3906" />
+        <location filename="../artisanlib/main.py" line="3907" />
         <source>The artisanViewer opens whenever a copy of artisan is already running.</source>
         <translation>Bidh an artisanViewer a’ fosgladh nuair a bhios leth-bhreac de artisan a’ ruith mu thràth.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3907" />
+        <location filename="../artisanlib/main.py" line="3908" />
         <source>artisanViewer will preserve all your configuration settings when you exit so they will automatically be available the next time you start artisanViewer.</source>
         <translation>Glèidhidh artisanViewer na roghainnean rèiteachaidh agad uile nuair a dh’fhàgas tu agus mar sin bidh iad rim faighinn gu fèin-ghluasadach an ath thuras a thòisicheas tu artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3908" />
+        <location filename="../artisanlib/main.py" line="3909" />
         <source>Caution, the only way to share settings between artisan and artisanViewer is to explicitly save and load them using 'Help&gt;Save Settings' and 'Help&gt;Load Settings'.</source>
         <translation>Rabhadh, ’s e an aon dòigh air roghainnean a cho-roinn eadar artisan agus artisanViewer an sàbhaladh agus an luchdachadh gu sònraichte le bhith a’ cleachdadh ‘Help&gt;Save Settings’ agus ‘Help&gt;Load Settings’.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3909" />
+        <location filename="../artisanlib/main.py" line="3910" />
         <source>Enjoy using artisanViewer,</source>
         <translation>Tlachd a ghabhail air a bhith a’ cleachdadh artisanViewer,</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3910" />
+        <location filename="../artisanlib/main.py" line="3911" />
         <source>The artisan team</source>
         <translation>An sgioba luchd-ciùird</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3912" />
+        <location filename="../artisanlib/main.py" line="3913" />
         <source>One time message about artisanViewer</source>
         <translation>Teachdaireachd aon-ùine mu artisanViewer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4009" />
+        <location filename="../artisanlib/main.py" line="4010" />
         <source>Load background image</source>
         <translation>Luchdaich ìomhaigh cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5562" />
+        <location filename="../artisanlib/main.py" line="5564" />
         <source>Configure for {0}?</source>
         <translation>Rèitich airson {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5563" />
+        <location filename="../artisanlib/main.py" line="5565" />
         <source>Adjust Settings</source>
         <translation>Atharraich roghainnean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5602" />
+        <location filename="../artisanlib/main.py" line="5604" />
         <source>Ambient</source>
         <translation>Àrainneachdail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5603" />
+        <location filename="../artisanlib/main.py" line="5605" />
         <source>Elevation (MASL)</source>
         <translation>Àrdachadh (MASL)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7671" />
-        <location filename="../artisanlib/main.py" line="5933" />
-        <location filename="../artisanlib/main.py" line="5665" />
-        <location filename="../artisanlib/main.py" line="5617" />
+        <location filename="../artisanlib/canvas.py" line="7674" />
+        <location filename="../artisanlib/main.py" line="5937" />
+        <location filename="../artisanlib/main.py" line="5669" />
+        <location filename="../artisanlib/main.py" line="5619" />
         <source>Action canceled</source>
         <translation>Gnìomh air a chur dheth</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="4812" />
         <location filename="../artisanlib/devices.py" line="4549" />
-        <location filename="../artisanlib/main.py" line="5820" />
-        <location filename="../artisanlib/main.py" line="5627" />
+        <location filename="../artisanlib/main.py" line="5824" />
+        <location filename="../artisanlib/main.py" line="5629" />
         <source>Bluetootooth access denied</source>
         <translation>Chaidh ruigsinneachd Bluetooth a dhiùltadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5851" />
-        <location filename="../artisanlib/main.py" line="5828" />
-        <location filename="../artisanlib/main.py" line="5782" />
-        <location filename="../artisanlib/main.py" line="5758" />
-        <location filename="../artisanlib/main.py" line="5734" />
-        <location filename="../artisanlib/main.py" line="5709" />
-        <location filename="../artisanlib/main.py" line="5684" />
+        <location filename="../artisanlib/main.py" line="5855" />
+        <location filename="../artisanlib/main.py" line="5832" />
+        <location filename="../artisanlib/main.py" line="5786" />
+        <location filename="../artisanlib/main.py" line="5762" />
+        <location filename="../artisanlib/main.py" line="5738" />
+        <location filename="../artisanlib/main.py" line="5713" />
+        <location filename="../artisanlib/main.py" line="5688" />
         <source>Machine</source>
         <translation>Inneal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5783" />
-        <location filename="../artisanlib/main.py" line="5759" />
-        <location filename="../artisanlib/main.py" line="5735" />
-        <location filename="../artisanlib/main.py" line="5710" />
-        <location filename="../artisanlib/main.py" line="5685" />
+        <location filename="../artisanlib/main.py" line="5787" />
+        <location filename="../artisanlib/main.py" line="5763" />
+        <location filename="../artisanlib/main.py" line="5739" />
+        <location filename="../artisanlib/main.py" line="5714" />
+        <location filename="../artisanlib/main.py" line="5689" />
         <source>Network name or IP address</source>
         <translation>Ainm lìonra no seòladh IP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5829" />
+        <location filename="../artisanlib/main.py" line="5833" />
         <source>Machine Capacity (kg)</source>
         <translation>Comas inneal (kg)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5907" />
+        <location filename="../artisanlib/main.py" line="5911" />
         <source>Energy loads configured for {0} {1}kg</source>
         <translation>Luchdan lùtha air an rèiteachadh airson {0} {1}kg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5908" />
+        <location filename="../artisanlib/main.py" line="5912" />
         <source>artisan configured for {0}</source>
         <translation>neach-ealain air a rèiteachadh airson {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5913" />
+        <location filename="../artisanlib/main.py" line="5917" />
         <source>Configured</source>
         <translation>Air a rèiteachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25440" />
-        <location filename="../artisanlib/main.py" line="5984" />
+        <location filename="../artisanlib/main.py" line="25455" />
+        <location filename="../artisanlib/main.py" line="5988" />
         <source>Load theme {0}?</source>
         <translation>Luchdaich cuspair {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25447" />
-        <location filename="../artisanlib/main.py" line="5995" />
+        <location filename="../artisanlib/main.py" line="25462" />
+        <location filename="../artisanlib/main.py" line="5999" />
         <source>Loaded theme {0}</source>
         <translation>Cuspair air a luchdachadh {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6195" />
+        <location filename="../artisanlib/main.py" line="6199" />
         <source>Detected a color pair that may be hard to see: </source>
         <translation>Lorg sinn paidhir dath a dh’ fhaodadh a bhith duilich fhaicinn:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27946" />
-        <location filename="../artisanlib/main.py" line="27886" />
-        <location filename="../artisanlib/main.py" line="6908" />
+        <location filename="../artisanlib/main.py" line="27961" />
+        <location filename="../artisanlib/main.py" line="27901" />
+        <location filename="../artisanlib/main.py" line="6914" />
         <source>Simulator started @{}x</source>
         <translation>Thòisich simuladair @{}x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6919" />
+        <location filename="../artisanlib/main.py" line="6925" />
         <source>super on</source>
         <translation>super air</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6922" />
+        <location filename="../artisanlib/main.py" line="6928" />
         <source>super off</source>
         <translation>super dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9305" />
+        <location filename="../artisanlib/main.py" line="9306" />
         <source>Failed to toggle ({})</source>
         <translation>Dh’fhàillig tionndadh ({})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9326" />
+        <location filename="../artisanlib/main.py" line="9327" />
         <source>Pulse out of range (%d)</source>
         <translation>Pulse a-mach às an raon (%d)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9619" />
+        <location filename="../artisanlib/main.py" line="9620" />
         <source>IO Command {}] unknown</source>
         <translation>Òrdugh IO {}] neo-aithnichte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10140" />
+        <location filename="../artisanlib/main.py" line="10141" />
         <source>Alarms on</source>
         <translation>Alarms air adhart</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10143" />
+        <location filename="../artisanlib/main.py" line="10144" />
         <source>Alarms off</source>
         <translation>Alarms dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10152" />
+        <location filename="../artisanlib/main.py" line="10153" />
         <source>autoCHARGE on</source>
         <translation>autoCHARGE air</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10155" />
+        <location filename="../artisanlib/main.py" line="10156" />
         <source>autoCHARGE off</source>
         <translation>autoCHARGE dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10164" />
+        <location filename="../artisanlib/main.py" line="10165" />
         <source>autoDROP on</source>
         <translation>autoDROP air adhart</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10167" />
+        <location filename="../artisanlib/main.py" line="10168" />
         <source>autoDROP off</source>
         <translation>autoDROP dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25128" />
-        <location filename="../artisanlib/main.py" line="10215" />
-        <location filename="../artisanlib/main.py" line="10193" />
+        <location filename="../artisanlib/main.py" line="25143" />
+        <location filename="../artisanlib/main.py" line="10216" />
+        <location filename="../artisanlib/main.py" line="10194" />
         <source>PID set to OFF</source>
         <translation>PID air a chuir dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25132" />
-        <location filename="../artisanlib/main.py" line="10212" />
-        <location filename="../artisanlib/main.py" line="10202" />
+        <location filename="../artisanlib/main.py" line="25147" />
+        <location filename="../artisanlib/main.py" line="10213" />
+        <location filename="../artisanlib/main.py" line="10203" />
         <source>PID set to ON</source>
         <translation>PID air a shuidheachadh gu ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10240" />
-        <location filename="../artisanlib/main.py" line="10228" />
+        <location filename="../artisanlib/main.py" line="10241" />
+        <location filename="../artisanlib/main.py" line="10229" />
         <source>PID mode manual</source>
         <translation>Stiùireadh modh PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10243" />
-        <location filename="../artisanlib/main.py" line="10232" />
+        <location filename="../artisanlib/main.py" line="10244" />
+        <location filename="../artisanlib/main.py" line="10233" />
         <source>PID mode Ramp/Soak</source>
         <translation>Modh PID Ramp / Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10246" />
-        <location filename="../artisanlib/main.py" line="10236" />
+        <location filename="../artisanlib/main.py" line="10247" />
+        <location filename="../artisanlib/main.py" line="10237" />
         <source>PID mode background</source>
         <translation>Cùl-fhiosrachadh modh PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10256" />
+        <location filename="../artisanlib/main.py" line="10257" />
         <source>playback off</source>
         <translation>ath-chluich dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10260" />
+        <location filename="../artisanlib/main.py" line="10261" />
         <source>playback by time</source>
         <translation>ath-chluich le ùine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10264" />
+        <location filename="../artisanlib/main.py" line="10265" />
         <source>playback by BT</source>
         <translation>ath-chluich le BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10268" />
+        <location filename="../artisanlib/main.py" line="10269" />
         <source>playback by ET</source>
         <translation>ath-chluich le ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10272" />
+        <location filename="../artisanlib/main.py" line="10273" />
         <source>playback by time/BT</source>
         <translation>ath-chluich a rèir ùine/BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10276" />
+        <location filename="../artisanlib/main.py" line="10277" />
         <source>playback by time/ET</source>
         <translation>ath-chluich a rèir ùine/ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10287" />
+        <location filename="../artisanlib/main.py" line="10288" />
         <source>playback DROP off</source>
         <translation>ath-chluich a’ leigeil dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10291" />
+        <location filename="../artisanlib/main.py" line="10292" />
         <source>playback DROP by time</source>
         <translation>ath-chluich DROP a rèir ùine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10295" />
+        <location filename="../artisanlib/main.py" line="10296" />
         <source>playback DROP by BT</source>
         <translation>ath-chluich DROP le BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10299" />
+        <location filename="../artisanlib/main.py" line="10300" />
         <source>playback DROP by ET</source>
         <translation>ath-chluich DROP le ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10408" />
+        <location filename="../artisanlib/main.py" line="10409" />
         <source>Notifications on</source>
         <translation>Brathan air</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10411" />
+        <location filename="../artisanlib/main.py" line="10412" />
         <source>Notifications off</source>
         <translation>Brathan dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10511" />
+        <location filename="../artisanlib/main.py" line="10512" />
         <source>PID SV buttons on</source>
         <translation>Putanan PID SV air</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10515" />
+        <location filename="../artisanlib/main.py" line="10516" />
         <source>PID SV buttons off</source>
         <translation>Putanan PID SV dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12687" />
-        <location filename="../artisanlib/main.py" line="12684" />
-        <location filename="../artisanlib/main.py" line="12670" />
-        <location filename="../artisanlib/main.py" line="12667" />
-        <location filename="../artisanlib/main.py" line="10849" />
-        <location filename="../artisanlib/main.py" line="10846" />
+        <location filename="../artisanlib/main.py" line="12688" />
+        <location filename="../artisanlib/main.py" line="12685" />
+        <location filename="../artisanlib/main.py" line="12671" />
+        <location filename="../artisanlib/main.py" line="12668" />
+        <location filename="../artisanlib/main.py" line="10850" />
+        <location filename="../artisanlib/main.py" line="10847" />
         <source>PID Lookahead: {0}</source>
         <translation>Sealladh PID: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10857" />
+        <location filename="../artisanlib/main.py" line="10858" />
         <source>Replay Lookahead: {0}</source>
         <translation>Ath-chluich Sealladh Ro-làimh: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10905" />
+        <location filename="../artisanlib/main.py" line="10906" />
         <source>Keep ON enabled</source>
         <translation>Cùm ON air a chomasachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10908" />
+        <location filename="../artisanlib/main.py" line="10909" />
         <source>Keep ON disable</source>
         <translation>Cùm ON à comas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11736" />
+        <location filename="../artisanlib/main.py" line="11737" />
         <source>Do you want to reset all settings?
 ArtisanViewer has to be restarted!</source>
         <translation>A bheil thu airson na roghainnean uile ath-shuidheachadh?
 Feumaidh tu ArtisanViewer ath-thòiseachadh!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11738" />
+        <location filename="../artisanlib/main.py" line="11739" />
         <source>Do you want to reset all settings?
 Artisan has to be restarted!</source>
         <translation>A bheil thu airson na roghainnean uile ath-shuidheachadh?
 Feumaidh tu Artisan ath-thòiseachadh!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11757" />
+        <location filename="../artisanlib/main.py" line="11758" />
         <source>Factory Reset</source>
         <translation>Ath-shuidheachadh factaraidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12444" />
+        <location filename="../artisanlib/main.py" line="12445" />
         <source>Show full foreground curve ON</source>
         <translation>Seall lùb làn-aghaidh AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12446" />
+        <location filename="../artisanlib/main.py" line="12447" />
         <source>Show full foreground curve OFF</source>
         <translation>Seall lùb làn-aghaidh dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12458" />
+        <location filename="../artisanlib/main.py" line="12459" />
         <source>Show full background curve ON</source>
         <translation>Seall lùb cùl-fhiosrachaidh slàn AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12460" />
+        <location filename="../artisanlib/main.py" line="12461" />
         <source>Show full background curve OFF</source>
         <translation>Seall lùb cùl-fhiosrachaidh slàn dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12581" />
+        <location filename="../artisanlib/main.py" line="12582" />
         <source>Auto Axis Graph Mode: Roast</source>
         <translation>Modh Graf Axis Auto: Ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12583" />
+        <location filename="../artisanlib/main.py" line="12584" />
         <source>Auto Axis Graph Mode: BBP+Roast</source>
         <translation>Modh Graf Axis Auto: BBP + Ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12585" />
+        <location filename="../artisanlib/main.py" line="12586" />
         <source>Auto Axis Graph Mode: BBP</source>
         <translation>Modh Graf Axis Auto: BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12591" />
+        <location filename="../artisanlib/main.py" line="12592" />
         <source>Auto Axis Graph Mode is off</source>
         <translation>Tha Modh Grafa Axis Fèin-ghluasadach dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12651" />
-        <location filename="../artisanlib/main.py" line="12635" />
+        <location filename="../artisanlib/main.py" line="12652" />
+        <location filename="../artisanlib/main.py" line="12636" />
         <source>PID Mode: Ramp/Soak</source>
         <translation>Modh PID: Ramp / Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12653" />
-        <location filename="../artisanlib/main.py" line="12640" />
+        <location filename="../artisanlib/main.py" line="12654" />
+        <location filename="../artisanlib/main.py" line="12641" />
         <source>PID Mode: Background</source>
         <translation>Modh PID: Cùl-fhiosrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12649" />
-        <location filename="../artisanlib/main.py" line="12644" />
+        <location filename="../artisanlib/main.py" line="12650" />
+        <location filename="../artisanlib/main.py" line="12645" />
         <source>PID Mode: Manual</source>
         <translation>Modh PID: Stiùireadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25916" />
-        <location filename="../artisanlib/main.py" line="12807" />
+        <location filename="../artisanlib/main.py" line="25931" />
+        <location filename="../artisanlib/main.py" line="12808" />
         <source>Exit Designer?</source>
         <translation>Dealbhaiche fàgail?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12897" />
+        <location filename="../artisanlib/main.py" line="12892" />
         <source>LCD cursor on profile data</source>
         <translation>Cursor LCD air dàta pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12900" />
+        <location filename="../artisanlib/main.py" line="12895" />
         <source>LCD cursor on template data</source>
         <translation>Cursor LCD air dàta teamplaid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12903" />
+        <location filename="../artisanlib/main.py" line="12898" />
         <source>LCD cursor OFF</source>
         <translation>Cursor LCD OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13125" />
+        <location filename="../artisanlib/main.py" line="13120" />
         <source>Keyboard moves turned ON</source>
         <translation>Tionndaidhean meur-chlàr AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13133" />
+        <location filename="../artisanlib/main.py" line="13128" />
         <source>Keyboard moves turned OFF</source>
         <translation>Gluasadan meur-chlàr dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13467" />
+        <location filename="../artisanlib/main.py" line="13472" />
         <source>Profile {0} saved in: {1}</source>
         <translation>Pròifil {0} air a shàbhaladh ann an: {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13471" />
+        <location filename="../artisanlib/main.py" line="13476" />
         <source>Autosave path does not exist. Autosave failed.</source>
         <translation>Chan eil slighe Autosave ann. Dh'fhàillig sàbhaladh fèin-obrachail.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13608" />
+        <location filename="../artisanlib/main.py" line="13613" />
         <source>Event #{0}:  {1} has been updated</source>
         <translation>Tachartas #{0}: Chaidh {1} ùrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13686" />
+        <location filename="../artisanlib/main.py" line="13691" />
         <source>Select</source>
         <translation>Tagh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13713" />
-        <location filename="../artisanlib/main.py" line="13701" />
+        <location filename="../artisanlib/main.py" line="13718" />
+        <location filename="../artisanlib/main.py" line="13706" />
         <source>Open</source>
         <translation>Fosgailte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13715" />
+        <location filename="../artisanlib/main.py" line="13720" />
         <source>URL</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13734" />
+        <location filename="../artisanlib/main.py" line="13739" />
         <source>Save</source>
         <translation>Sàbhail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13751" />
+        <location filename="../artisanlib/main.py" line="13756" />
         <source>Select Directory</source>
         <translation>Tagh Directory</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13789" />
+        <location filename="../artisanlib/main.py" line="13794" />
         <source>NEW ROAST canceled: incomplete profile lacking CHARGE and DROP found</source>
         <translation>NEW ROAST air a chuir dheth: ìomhaigh neo-choileanta le dìth CHARGE agus DROP air a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13794" />
+        <location filename="../artisanlib/main.py" line="13799" />
         <source>NEW ROAST canceled: incomplete profile lacking DROP found</source>
         <translation>NEW ROAST air a chuir dheth: ìomhaigh neo-choileanta le dìth DROP air a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13810" />
+        <location filename="../artisanlib/main.py" line="13815" />
         <source>New roast has started</source>
         <translation>Tha ròst ùr air tòiseachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13956" />
+        <location filename="../artisanlib/main.py" line="13961" />
         <source>{0}  loaded </source>
         <translation>{0} air a luchdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14222" />
+        <location filename="../artisanlib/main.py" line="14227" />
         <source>No profile data.  ET/BT not recalculated</source>
         <translation>Gun dàta pròifil. Cha deach ET/BT ath-àireamhachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14225" />
+        <location filename="../artisanlib/main.py" line="14230" />
         <source>Problem with the profile data.  ET/BT not recalculated</source>
         <translation>Duilgheadas leis an dàta pròifil. Cha deach ET/BT ath-àireamhachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14351" />
-        <location filename="../artisanlib/main.py" line="14347" />
+        <location filename="../artisanlib/main.py" line="14356" />
+        <location filename="../artisanlib/main.py" line="14352" />
         <source>Loading background template failed</source>
         <translation>Dh’fhàillig luchdachadh teamplaid cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14374" />
+        <location filename="../artisanlib/main.py" line="14379" />
         <source>Reading background profile...</source>
         <translation>A’ leughadh pròifil cùl-fhiosrachaidh...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14699" />
+        <location filename="../artisanlib/main.py" line="14704" />
         <source>Background {0} loaded successfully {1}</source>
         <translation>Chaidh cùl-fhiosrachadh {0} a luchdachadh gu soirbheachail {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="14724" />
         <source>Not a genuine artisan profile</source>
         <translation>Chan e pròifil neach-ciùird fìor a th' ann</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14724" />
+        <location filename="../artisanlib/main.py" line="14729" />
         <source>Modified artisan profile</source>
         <translation>Pròifil neach-ciùird atharraichte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14980" />
-        <location filename="../artisanlib/main.py" line="14870" />
-        <location filename="../artisanlib/main.py" line="14857" />
+        <location filename="../artisanlib/main.py" line="14985" />
+        <location filename="../artisanlib/main.py" line="14875" />
+        <location filename="../artisanlib/main.py" line="14862" />
         <source>{} file saved successfully</source>
         <translation>Chaidh faidhle {} a shàbhaladh gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14929" />
-        <location filename="../artisanlib/main.py" line="14907" />
+        <location filename="../artisanlib/main.py" line="14934" />
+        <location filename="../artisanlib/main.py" line="14912" />
         <source>artisan JSON file loaded successfully</source>
         <translation>Chaidh faidhle JSON artisan a luchdachadh gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14982" />
+        <location filename="../artisanlib/main.py" line="14987" />
         <source>Empty {} file not saved</source>
         <translation>Cha deach am faidhle {} falamh a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15633" />
+        <location filename="../artisanlib/main.py" line="15638" />
         <source>Not a genuine Artisan profile. Load it anyway?</source>
         <translation>Chan e pròifil fìor Artisan a th’ ann. Luchdaich a-nuas e co-dhiù?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15654" />
-        <location filename="../artisanlib/main.py" line="15634" />
+        <location filename="../artisanlib/main.py" line="15659" />
+        <location filename="../artisanlib/main.py" line="15639" />
         <source>Load Profile</source>
         <translation>Luchdaich Pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15653" />
+        <location filename="../artisanlib/main.py" line="15658" />
         <source>Modified Artisan profile. Load it anyway?</source>
         <translation>Pròifil an Neach-ciùird atharraichte. Luchdaich a-nuas e co-dhiù?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15713" />
+        <location filename="../artisanlib/main.py" line="15718" />
         <source>To fully load this profile the extra device configuration needs to be modified.
 
 Overwrite your extra device definitions using the values from the profile?
@@ -17498,375 +17554,375 @@ Sgrìobh thairis air na mìneachaidhean inneal a bharrachd agad a’ cleachdadh 
 Tha e ciallach na roghainnean gnàthach agad a shàbhaladh ro làimh tro Help &gt;&gt; Save Settings.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15719" />
+        <location filename="../artisanlib/main.py" line="15724" />
         <source>Found a different set of extra devices</source>
         <translation>Lorg seata eadar-dhealaichte de dh'innealan a bharrachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17337" />
+        <location filename="../artisanlib/main.py" line="17344" />
         <source>Save Profile</source>
         <translation>Sàbhail Pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17347" />
+        <location filename="../artisanlib/main.py" line="17354" />
         <source>Profile saved</source>
         <translation>Pròifil air a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25498" />
-        <location filename="../artisanlib/main.py" line="25421" />
-        <location filename="../artisanlib/main.py" line="25353" />
-        <location filename="../artisanlib/main.py" line="25279" />
-        <location filename="../artisanlib/main.py" line="17868" />
-        <location filename="../artisanlib/main.py" line="17391" />
-        <location filename="../artisanlib/main.py" line="17375" />
-        <location filename="../artisanlib/main.py" line="17373" />
+        <location filename="../artisanlib/main.py" line="25513" />
+        <location filename="../artisanlib/main.py" line="25436" />
+        <location filename="../artisanlib/main.py" line="25368" />
+        <location filename="../artisanlib/main.py" line="25294" />
+        <location filename="../artisanlib/main.py" line="17875" />
+        <location filename="../artisanlib/main.py" line="17398" />
+        <location filename="../artisanlib/main.py" line="17382" />
+        <location filename="../artisanlib/main.py" line="17380" />
         <source>Cancelled</source>
         <translation>Air a chur dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17389" />
+        <location filename="../artisanlib/main.py" line="17396" />
         <source>Readings exported</source>
         <translation>Leughaidhean air an às-mhalairt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23808" />
-        <location filename="../artisanlib/main.py" line="23559" />
-        <location filename="../artisanlib/main.py" line="23548" />
-        <location filename="../artisanlib/main.py" line="23517" />
-        <location filename="../artisanlib/main.py" line="22293" />
-        <location filename="../artisanlib/main.py" line="22232" />
-        <location filename="../artisanlib/main.py" line="22135" />
-        <location filename="../artisanlib/main.py" line="17414" />
-        <location filename="../artisanlib/main.py" line="17409" />
-        <location filename="../artisanlib/main.py" line="17404" />
-        <location filename="../artisanlib/main.py" line="17399" />
+        <location filename="../artisanlib/main.py" line="23823" />
+        <location filename="../artisanlib/main.py" line="23574" />
+        <location filename="../artisanlib/main.py" line="23563" />
+        <location filename="../artisanlib/main.py" line="23532" />
+        <location filename="../artisanlib/main.py" line="22308" />
+        <location filename="../artisanlib/main.py" line="22247" />
+        <location filename="../artisanlib/main.py" line="22150" />
+        <location filename="../artisanlib/main.py" line="17421" />
+        <location filename="../artisanlib/main.py" line="17416" />
+        <location filename="../artisanlib/main.py" line="17411" />
+        <location filename="../artisanlib/main.py" line="17406" />
         <source>Export {}</source>
         <translation>Às-mhalairt {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17821" />
-        <location filename="../artisanlib/main.py" line="17768" />
-        <location filename="../artisanlib/main.py" line="17727" />
-        <location filename="../artisanlib/main.py" line="17664" />
-        <location filename="../artisanlib/main.py" line="17579" />
-        <location filename="../artisanlib/main.py" line="17522" />
+        <location filename="../artisanlib/main.py" line="17828" />
+        <location filename="../artisanlib/main.py" line="17775" />
+        <location filename="../artisanlib/main.py" line="17734" />
+        <location filename="../artisanlib/main.py" line="17671" />
+        <location filename="../artisanlib/main.py" line="17586" />
+        <location filename="../artisanlib/main.py" line="17529" />
         <source>Converting...</source>
         <translation>Ag iompachadh...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17843" />
-        <location filename="../artisanlib/main.py" line="17790" />
-        <location filename="../artisanlib/main.py" line="17749" />
-        <location filename="../artisanlib/main.py" line="17696" />
-        <location filename="../artisanlib/main.py" line="17601" />
-        <location filename="../artisanlib/main.py" line="17558" />
-        <location filename="../artisanlib/main.py" line="17556" />
+        <location filename="../artisanlib/main.py" line="17850" />
+        <location filename="../artisanlib/main.py" line="17797" />
+        <location filename="../artisanlib/main.py" line="17756" />
+        <location filename="../artisanlib/main.py" line="17703" />
+        <location filename="../artisanlib/main.py" line="17608" />
+        <location filename="../artisanlib/main.py" line="17565" />
+        <location filename="../artisanlib/main.py" line="17563" />
         <source>Target file {0} exists. {1} not converted.</source>
         <translation>Tha am faidhle targaid {0} ann. {1} nach deach iompachadh.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17864" />
+        <location filename="../artisanlib/main.py" line="17871" />
         <source>Readings imported</source>
         <translation>Leughaidhean air an toirt a-steach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17866" />
+        <location filename="../artisanlib/main.py" line="17873" />
         <source>Import failed</source>
         <translation>Dh’fhàillig an t-in-mhalairt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18097" />
+        <location filename="../artisanlib/main.py" line="18104" />
         <source>Your batch counter is currently turned off. Turn it on and set it to {} from the settings file to be imported?</source>
         <translation>Tha an cunntair baidse agad dheth an-dràsta. Cuir air e agus suidhich e gu {} bhon fhaidhle roghainnean airson a thoirt a-steach?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18099" />
+        <location filename="../artisanlib/main.py" line="18106" />
         <source>Your batch counter is set to {}. Turn it off as in the settings file to be imported?</source>
         <translation>Tha cunntair a’ bhaidse agad air a shuidheachadh gu {}. Cuir dheth e mar a tha san fhaidhle roghainnean a tha ri thoirt a-steach?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18101" />
+        <location filename="../artisanlib/main.py" line="18108" />
         <source>Overwrite your current batch counter {} by {} from the settings file to be imported?</source>
         <translation>A bheil thu airson {} a sgrìobhadh thairis air a’ chunntair baidse làithreach agad {} bhon fhaidhle roghainnean a tha ri thoirt a-steach?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18105" />
+        <location filename="../artisanlib/main.py" line="18112" />
         <source>Batch Counter</source>
         <translation type="unfinished">Counter baisc</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18107" />
+        <location filename="../artisanlib/main.py" line="18114" />
         <source>Load Settings canceled</source>
         <translation>Chaidh na roghainnean luchdaidh a chur dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22217" />
-        <location filename="../artisanlib/main.py" line="22178" />
+        <location filename="../artisanlib/main.py" line="22232" />
+        <location filename="../artisanlib/main.py" line="22193" />
         <source>Statistics Saved</source>
         <translation>Staitistig air a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22200" />
+        <location filename="../artisanlib/main.py" line="22215" />
         <source>No statistics found</source>
         <translation>Cha deach staitistig a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22396" />
+        <location filename="../artisanlib/main.py" line="22411" />
         <source>Excel Production Report exported to {0}</source>
         <translation>Aithisg Riochdachaidh Excel air às-mhalairt gu {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23202" />
+        <location filename="../artisanlib/main.py" line="23217" />
         <source>Ranking graphs are only generated up to {0} profiles</source>
         <translation>Cha tèid grafaichean rangachaidh a chruthachadh ach suas ri {0} pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23419" />
+        <location filename="../artisanlib/main.py" line="23434" />
         <source>Profile missing DRY event</source>
         <translation>Pròifil tachartas DRY a dhìth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23434" />
+        <location filename="../artisanlib/main.py" line="23449" />
         <source>Profile missing phase events</source>
         <translation>Pròifil de thachartasan ìre a tha a dhìth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23726" />
+        <location filename="../artisanlib/main.py" line="23741" />
         <source>CSV Ranking Report exported to {0}</source>
         <translation>Aithisg Rangachaidh CSV air a às-mhalairt gu {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23794" />
+        <location filename="../artisanlib/main.py" line="23809" />
         <source>Excel Ranking Report exported to {0}</source>
         <translation>Aithisg Rangachadh Excel air a às-mhalairt gu {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25079" />
+        <location filename="../artisanlib/main.py" line="25094" />
         <source>Hottop control turned off</source>
         <translation>Chuir smachd hottop dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25106" />
+        <location filename="../artisanlib/main.py" line="25121" />
         <source>Hottop control turned on</source>
         <translation>Tionndaidh smachd hottop air</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25113" />
+        <location filename="../artisanlib/main.py" line="25128" />
         <source>To control a Hottop you need to activate the super user mode via a right click on the timer LCD first!</source>
         <translation>Gus smachd a chumail air Hottop feumaidh tu am modh sàr-chleachdaiche a chuir an gnìomh le bhith a’ cliogadh deas air an timer LCD an toiseach!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25393" />
-        <location filename="../artisanlib/main.py" line="25323" />
+        <location filename="../artisanlib/main.py" line="25408" />
+        <location filename="../artisanlib/main.py" line="25338" />
         <source>Settings not found</source>
         <translation>Cha deach na roghainnean a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25333" />
+        <location filename="../artisanlib/main.py" line="25348" />
         <source>artisan-settings</source>
         <translation>suidheachaidhean-ciùird</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25334" />
+        <location filename="../artisanlib/main.py" line="25349" />
         <source>Save Settings</source>
         <translation>Sàbhail roghainnean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25338" />
+        <location filename="../artisanlib/main.py" line="25353" />
         <source>Settings saved</source>
         <translation>Roghainnean air an sàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25400" />
+        <location filename="../artisanlib/main.py" line="25415" />
         <source>artisan-theme</source>
         <translation>cuspair-ciùird</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25401" />
+        <location filename="../artisanlib/main.py" line="25416" />
         <source>Save Theme</source>
         <translation>Sàbhail Cuspair</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25404" />
+        <location filename="../artisanlib/main.py" line="25419" />
         <source>Theme saved</source>
         <translation>Cuspair air a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25432" />
+        <location filename="../artisanlib/main.py" line="25447" />
         <source>Load Theme</source>
         <translation>Luchdaich Theme</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25464" />
+        <location filename="../artisanlib/main.py" line="25479" />
         <source>Theme loaded</source>
         <translation>Cuspair air a luchdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25834" />
+        <location filename="../artisanlib/main.py" line="25849" />
         <source>Background profile removed</source>
         <translation>Pròifil cùl-fhiosrachaidh air a thoirt air falbh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25918" />
+        <location filename="../artisanlib/main.py" line="25933" />
         <source>Exit Wheel Graph?</source>
         <translation>Graf na Cuibhle Fàg?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25947" />
+        <location filename="../artisanlib/main.py" line="25962" />
         <source>Save as background roast template?</source>
         <translation>Sàbhail mar theamplaid ròsta cùl-fhiosrachaidh?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25956" />
+        <location filename="../artisanlib/main.py" line="25971" />
         <source>Save Background Roast Template</source>
         <translation>Sàbhail Teamplaid Ròsta Cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarm Config</source>
         <translation>Config rabhaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarms are not available for device None</source>
         <translation>Chan eil rabhaidh ri fhaighinn airson inneal Chan eil gin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26029" />
+        <location filename="../artisanlib/main.py" line="26044" />
         <source>Switching the language needs a restart. Restart now?</source>
         <translation>Feumaidh atharrachadh a’ chànain ath-thòiseachadh. Ath-thòiseachadh a-nis?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26030" />
+        <location filename="../artisanlib/main.py" line="26045" />
         <source>Restart</source>
         <translation>Ath-thòisich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26124" />
+        <location filename="../artisanlib/main.py" line="26139" />
         <source>K202 file loaded successfully</source>
         <translation>K202 air a luchdachadh gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26204" />
+        <location filename="../artisanlib/main.py" line="26219" />
         <source>K204 file loaded successfully</source>
         <translation>K204 air a luchdachadh gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26331" />
-        <location filename="../artisanlib/main.py" line="26285" />
+        <location filename="../artisanlib/main.py" line="26346" />
+        <location filename="../artisanlib/main.py" line="26300" />
         <source>{0} imported</source>
         <translation>{0} air a thoirt a-steach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26288" />
+        <location filename="../artisanlib/main.py" line="26303" />
         <source>an error occurred on importing {0}</source>
         <translation>thachair mearachd le toirt a-steach {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26488" />
+        <location filename="../artisanlib/main.py" line="26503" />
         <source>HH506RA file loaded successfully</source>
         <translation>Chaidh faidhle HH506RA a luchdachadh gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26568" />
+        <location filename="../artisanlib/main.py" line="26583" />
         <source>Save Graph as</source>
         <translation>Sàbhail an graf mar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26629" />
+        <location filename="../artisanlib/main.py" line="26644" />
         <source>{0}  size({1},{2}) saved</source>
         <translation>{0} meud ({1},{2}) air a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26640" />
+        <location filename="../artisanlib/main.py" line="26655" />
         <source>Save Graph as PDF</source>
         <translation>Sàbhail an graf mar pdf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26642" />
+        <location filename="../artisanlib/main.py" line="26657" />
         <source>Save Graph as SVG</source>
         <translation>Sàbhail Graf mar SVG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26681" />
+        <location filename="../artisanlib/main.py" line="26696" />
         <source>{0} saved</source>
         <translation>{0} air a shàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26742" />
+        <location filename="../artisanlib/main.py" line="26757" />
         <source>Wheel {0} loaded</source>
         <translation>Cuibhle {0} air a luchdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26745" />
+        <location filename="../artisanlib/main.py" line="26760" />
         <source>Invalid Wheel graph format</source>
         <translation>Cruth graf cuibhle mì-dhligheach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27004" />
+        <location filename="../artisanlib/main.py" line="27019" />
         <source>Buttons copied to Palette #</source>
         <translation>Putanan air an lethbhreacadh gu Palette #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27069" />
+        <location filename="../artisanlib/main.py" line="27084" />
         <source>Palette #%i restored</source>
         <translation>Ath-shuidhich am paileas #%i</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27074" />
+        <location filename="../artisanlib/main.py" line="27089" />
         <source>Palette #%i empty</source>
         <translation>Paidhle #%i falamh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27099" />
+        <location filename="../artisanlib/main.py" line="27114" />
         <source>Save Palettes</source>
         <translation>Sàbhail Palettes</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27103" />
+        <location filename="../artisanlib/main.py" line="27118" />
         <source>Palettes saved</source>
         <translation>Palettes air an sàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27240" />
+        <location filename="../artisanlib/main.py" line="27255" />
         <source>Palettes loaded</source>
         <translation>Palettes air an luchdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27243" />
+        <location filename="../artisanlib/main.py" line="27258" />
         <source>Invalid palettes file format</source>
         <translation>Fòrmat faidhle palettes mì-dhligheach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27281" />
+        <location filename="../artisanlib/main.py" line="27296" />
         <source>Alarms loaded</source>
         <translation>Alarm air a luchdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27359" />
+        <location filename="../artisanlib/main.py" line="27374" />
         <source>Fitting curves...</source>
         <translation>A 'suidheachadh curves ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27622" />
+        <location filename="../artisanlib/main.py" line="27637" />
         <source>Warning: The start of the analysis interval of interest is earlier than the start of curve fitting.
 Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Rabhadh: Tha toiseach an eadar-ama mion-sgrùdadh ùidh nas tràithe na toiseach suidheachadh lùbte.
 Ceartaich seo air an tab Config&gt; Curves&gt; Analyze.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27623" />
+        <location filename="../artisanlib/main.py" line="27638" />
         <source>Analysis earlier than Curve fit</source>
         <translation>Mion-sgrùdadh nas tràithe na Curve fit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27904" />
+        <location filename="../artisanlib/main.py" line="27919" />
         <source>Simulator stopped</source>
         <translation>Simulator air stad</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="28237" />
+        <location filename="../artisanlib/main.py" line="28252" />
         <source>debug logging ON</source>
         <translation>logadh deasbaid AIR</translation>
     </message>
@@ -18083,392 +18139,392 @@ Ceartaich seo air an tab Config&gt; Curves&gt; Analyze.</translation>
         <translation>Sanas rabhaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5986" />
+        <location filename="../artisanlib/canvas.py" line="5989" />
         <source>Alarm is calling: {0}</source>
         <translation>Tha inneal-rabhaidh a' gairm: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5988" />
+        <location filename="../artisanlib/canvas.py" line="5991" />
         <source>Calling alarm failed on {0}</source>
         <translation>Dh'fhàillig a' ghairm rabhaidh air {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6003" />
+        <location filename="../artisanlib/canvas.py" line="6006" />
         <source>Alarm trigger button error, description '{0}' not a number</source>
         <translation>Mearachd le putan brosnachaidh an rabhaidh, tuairisgeul '{0}' chan e àireamh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6031" />
+        <location filename="../artisanlib/canvas.py" line="6034" />
         <source>Alarm trigger slider error, description '{0}' not a valid number [0-100]</source>
         <translation>Mearachd sleamhnachan brosnachaidh rabhaidh, chan eil an tuairisgeul ‘{0}’ na àireamh dligheach [0-100]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6113" />
+        <location filename="../artisanlib/canvas.py" line="6116" />
         <source>Alarm trigger SV slider error, description '{0}' not a valid number</source>
         <translation>Mearachd sleamhnachan SV brosnachaidh inneal-rabhaidh, chan e àireamh dligheach a tha san tuairisgeul ‘{0}’</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6133" />
+        <location filename="../artisanlib/canvas.py" line="6136" />
         <source>Alarm {0} triggered</source>
         <translation>Alarm {0} air a phiobrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7650" />
+        <location filename="../artisanlib/canvas.py" line="7653" />
         <source>Save profile?</source>
         <translation>Sàbhail pròifil?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7663" />
+        <location filename="../artisanlib/canvas.py" line="7666" />
         <source>Profile unsaved</source>
         <translation>Pròifil gun sàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="8145" />
+        <location filename="../artisanlib/canvas.py" line="8151" />
         <source>Scope has been reset</source>
         <translation>Chaidh an raon ath-shuidheachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11493" />
+        <location filename="../artisanlib/canvas.py" line="11499" />
         <source>Load Image File</source>
         <translation>Luchdaich suas Image File</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11500" />
+        <location filename="../artisanlib/canvas.py" line="11506" />
         <source>Loaded watermark image {0}</source>
         <translation>Dealbh comharra-uisge air a luchdachadh {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11511" />
+        <location filename="../artisanlib/canvas.py" line="11517" />
         <source>Unable to load watermark image {0}</source>
         <translation>Cha ghabh dealbh comharra-uisge {0} a luchdadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12216" />
+        <location filename="../artisanlib/canvas.py" line="12222" />
         <source>Convert profile data to Fahrenheit?</source>
         <translation>Tionndaidh dàta pròifil gu Fahrenheit?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12321" />
-        <location filename="../artisanlib/canvas.py" line="12271" />
-        <location filename="../artisanlib/canvas.py" line="12264" />
-        <location filename="../artisanlib/canvas.py" line="12217" />
+        <location filename="../artisanlib/canvas.py" line="12327" />
+        <location filename="../artisanlib/canvas.py" line="12277" />
+        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12223" />
         <source>Convert Profile Temperature</source>
         <translation>Tionndadh teòthachd pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12259" />
+        <location filename="../artisanlib/canvas.py" line="12265" />
         <source>Profile changed to Fahrenheit</source>
         <translation>Dh'atharraich pròifil gu Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12263" />
+        <location filename="../artisanlib/canvas.py" line="12269" />
         <source>Unable to comply. You already are in Fahrenheit</source>
         <translation>Cha ghabh gèilleadh. Tha thu mar-thà ann am Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12322" />
-        <location filename="../artisanlib/canvas.py" line="12265" />
+        <location filename="../artisanlib/canvas.py" line="12328" />
+        <location filename="../artisanlib/canvas.py" line="12271" />
         <source>Profile not changed</source>
         <translation>Pròifil nach deach atharrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12276" />
         <source>Convert profile data to Celsius?</source>
         <translation>Tionndaidh dàta pròifil gu Celsius?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12316" />
+        <location filename="../artisanlib/canvas.py" line="12322" />
         <source>Profile changed to Celsius</source>
         <translation>Chaidh pròifil atharrachadh gu Celsius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12320" />
+        <location filename="../artisanlib/canvas.py" line="12326" />
         <source>Unable to comply. You already are in Celsius</source>
         <translation>Cha ghabh gèilleadh. Tha thu ann an Celsius mu thràth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12332" />
+        <location filename="../artisanlib/canvas.py" line="12338" />
         <source>No profile data found</source>
         <translation>Cha deach dàta pròifil a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12333" />
+        <location filename="../artisanlib/canvas.py" line="12339" />
         <source>Convert Profile Scale</source>
         <translation>Tionndadh Sgèile Pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12360" />
-        <location filename="../artisanlib/canvas.py" line="12344" />
+        <location filename="../artisanlib/canvas.py" line="12366" />
+        <location filename="../artisanlib/canvas.py" line="12350" />
         <source>Colors set to defaults</source>
         <translation>Dathan air an suidheachadh gu roghainnean bunaiteach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12348" />
+        <location filename="../artisanlib/canvas.py" line="12354" />
         <source>Colors set to Default Theme</source>
         <translation>Dathan air an suidheachadh gu Cuspair bunaiteach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12363" />
+        <location filename="../artisanlib/canvas.py" line="12369" />
         <source>Colors set to grey</source>
         <translation>Dathan air an suidheachadh gu liath</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="316" />
-        <location filename="../artisanlib/canvas.py" line="12571" />
+        <location filename="../artisanlib/canvas.py" line="12580" />
         <source>Background does not match number of labels</source>
         <translation>Chan eil an cùl-fhiosrachadh a rèir àireamh nan leubail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12834" />
+        <location filename="../artisanlib/canvas.py" line="12846" />
         <source>Phidget service discovery started...</source>
         <translation>Thòisich lorg seirbheis Phidget...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13105" />
-        <location filename="../artisanlib/canvas.py" line="13092" />
+        <location filename="../artisanlib/canvas.py" line="13117" />
+        <location filename="../artisanlib/canvas.py" line="13104" />
         <source>scanning for device</source>
         <translation>scan airson inneal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13160" />
+        <location filename="../artisanlib/canvas.py" line="13172" />
         <source>Scope monitoring...</source>
         <translation>Sgrùdadh farsaingeachd ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13367" />
+        <location filename="../artisanlib/canvas.py" line="13379" />
         <source>Scope stopped</source>
         <translation>Sguir an raon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13675" />
+        <location filename="../artisanlib/canvas.py" line="13687" />
         <source>Humidity: {}%</source>
         <translation>Taiseachd: {}%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13683" />
+        <location filename="../artisanlib/canvas.py" line="13695" />
         <source>Temperature: {}{}</source>
         <translation>Teòthachd: {}{}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13689" />
+        <location filename="../artisanlib/canvas.py" line="13701" />
         <source>Pressure: {}hPa</source>
         <translation>Brùthadh: {}hPa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14008" />
+        <location filename="../artisanlib/canvas.py" line="14020" />
         <source>Scope recording...</source>
         <translation>Clàradh raon...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14117" />
+        <location filename="../artisanlib/canvas.py" line="14129" />
         <source>Scope recording stopped</source>
         <translation>Sguir clàradh farsaingeachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14161" />
+        <location filename="../artisanlib/canvas.py" line="14173" />
         <source>artisan platform needs to know the beans you are roasting</source>
         <translation>Feumaidh àrd-ùrlar luchd-ciùird fios a bhith aca dè na pònairean a tha thu a’ ròstadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14263" />
+        <location filename="../artisanlib/canvas.py" line="14277" />
         <source>Not enough data collected yet. Try again in a few seconds</source>
         <translation>Chan eil dàta gu leòr air a chruinneachadh fhathast. Feuch ris a-rithist ann am beagan dhiog</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14323" />
+        <location filename="../artisanlib/canvas.py" line="14337" />
         <source>CHARGE: Scope is not recording</source>
         <translation>CHARGE: Chan eil farsaingeachd a’ clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14348" />
+        <location filename="../artisanlib/canvas.py" line="14362" />
         <source>Roast time starts now 00:00 BT = {0}</source>
         <translation>Ùine ròsta a' tòiseachadh a-nis 00:00 BT = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14382" />
+        <location filename="../artisanlib/canvas.py" line="14396" />
         <source>[TP] recorded at {0} BT = {1}</source>
         <translation>[TP] air a chlàradh aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14468" />
+        <location filename="../artisanlib/canvas.py" line="14482" />
         <source>DRY END: Scope is not recording</source>
         <translation>CRÌOCH DRY: Chan eil an raon a' clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14504" />
+        <location filename="../artisanlib/canvas.py" line="14518" />
         <source>[DRY END] recorded at {0} BT = {1}</source>
         <translation>[DRY END] air a chlàradh aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14597" />
         <source>FC START: Scope is not recording</source>
         <translation>FC START: Chan eil farsaingeachd a’ clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14621" />
+        <location filename="../artisanlib/canvas.py" line="14635" />
         <source>[FC START] recorded at {0} BT = {1}</source>
         <translation>[FC START] air a chlàradh aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14691" />
+        <location filename="../artisanlib/canvas.py" line="14705" />
         <source>FC END: Scope is not recording</source>
         <translation>FC CRÌOCH: Chan eil farsaingeachd a’ clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14733" />
+        <location filename="../artisanlib/canvas.py" line="14747" />
         <source>[FC END] recorded at {0} BT = {1}</source>
         <translation>[FC END] air a chlàradh aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14803" />
+        <location filename="../artisanlib/canvas.py" line="14817" />
         <source>SC START: Scope is not recording</source>
         <translation>SC START: Chan eil an raon a' clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14851" />
+        <location filename="../artisanlib/canvas.py" line="14865" />
         <source>[SC START] recorded at {0} BT = {1}</source>
         <translation>[SC START] air a chlàradh aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14921" />
+        <location filename="../artisanlib/canvas.py" line="14935" />
         <source>SC END: Scope is not recording</source>
         <translation>SC CRÌOCH: Chan eil an raon a' clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14968" />
+        <location filename="../artisanlib/canvas.py" line="14982" />
         <source>[SC END] recorded at {0} BT = {1}</source>
         <translation>[SC END] air a chlàradh aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14977" />
+        <location filename="../artisanlib/canvas.py" line="14991" />
         <source>Uploaded to {} platform</source>
         <translation>Air a luchdachadh suas gu àrd-ùrlar {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14979" />
+        <location filename="../artisanlib/canvas.py" line="14993" />
         <source>Upload to {} platform failed</source>
         <translation>Dh’fhàillig luchdachadh suas gu àrd-ùrlar {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15148" />
+        <location filename="../artisanlib/canvas.py" line="15162" />
         <source>DROP: Scope is not recording</source>
         <translation>DROP: Chan eil farsaingeachd a’ clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15201" />
+        <location filename="../artisanlib/canvas.py" line="15215" />
         <source>Roast ended at {0} BT = {1}</source>
         <translation>Chrìochnaich ròsta aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15283" />
+        <location filename="../artisanlib/canvas.py" line="15297" />
         <source>COOL: Scope is not recording</source>
         <translation>COOL: Chan eil farsaingeachd a’ clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15332" />
+        <location filename="../artisanlib/canvas.py" line="15346" />
         <source>[COOL END] recorded at {0} BT = {1}</source>
         <translation>[COOL END] air a chlàradh aig {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15732" />
-        <location filename="../artisanlib/canvas.py" line="15682" />
+        <location filename="../artisanlib/canvas.py" line="15746" />
+        <location filename="../artisanlib/canvas.py" line="15696" />
         <source>Event # {0} recorded at BT = {1}{2} Time = {3}</source>
         <translation>Tachartas # {0} air a chlàradh aig BT = {1}{2} Ùine = {3}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15702" />
+        <location filename="../artisanlib/canvas.py" line="15716" />
         <source>Timer is OFF</source>
         <translation>Tha an timer OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17187" />
+        <location filename="../artisanlib/canvas.py" line="17204" />
         <source>Unable to move background</source>
         <translation>Cha ghabh an cùl-raon a ghluasad</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17239" />
+        <location filename="../artisanlib/canvas.py" line="17256" />
         <source>No finished profile found</source>
         <translation>Cha deach pròifil chrìochnaichte a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17256" />
+        <location filename="../artisanlib/canvas.py" line="17273" />
         <source>Polynomial coefficients (Horner form):</source>
         <translation>Co-èifeachdan polynomial (foirm Horner):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17258" />
+        <location filename="../artisanlib/canvas.py" line="17275" />
         <source>Knots:</source>
         <translation>Snaidhmean:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17260" />
+        <location filename="../artisanlib/canvas.py" line="17277" />
         <source>Residual:</source>
         <translation>air fhàgail:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17262" />
+        <location filename="../artisanlib/canvas.py" line="17279" />
         <source>Roots:</source>
         <translation>Freumhan:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17266" />
+        <location filename="../artisanlib/canvas.py" line="17283" />
         <source>Profile information</source>
         <translation>Fiosrachadh pròifil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17763" />
+        <location filename="../artisanlib/canvas.py" line="17780" />
         <source>Save Points</source>
         <translation>Sàbhail puingean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17772" />
+        <location filename="../artisanlib/canvas.py" line="17789" />
         <source>Points saved</source>
         <translation>Puingean air an sàbhaladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17782" />
+        <location filename="../artisanlib/canvas.py" line="17799" />
         <source>Load Points</source>
         <translation>Puingean luchdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17795" />
+        <location filename="../artisanlib/canvas.py" line="17812" />
         <source>Points loaded</source>
         <translation>Puingean air an luchdachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17878" />
+        <location filename="../artisanlib/canvas.py" line="17895" />
         <source>Unable to start designer.
 Profile missing [CHARGE] or [DROP]</source>
         <translation>Cha ghabh an dealbhaiche a thòiseachadh.
 Pròifil a dhìth [CHARGE] no [DROP]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17879" />
+        <location filename="../artisanlib/canvas.py" line="17896" />
         <source>Designer Init</source>
         <translation>Dealbhadair Init</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18857" />
+        <location filename="../artisanlib/canvas.py" line="18874" />
         <source>New profile created</source>
         <translation>Pròifil ùr air a chruthachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19081" />
+        <location filename="../artisanlib/canvas.py" line="19098" />
         <source> added to cupping notes</source>
         <translation> air a chur ri notaichean cupping</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19092" />
+        <location filename="../artisanlib/canvas.py" line="19109" />
         <source> added to roasting notes</source>
         <translation> air a chur ri notaichean ròstadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19364" />
+        <location filename="../artisanlib/canvas.py" line="19381" />
         <source>Mouse Cross ON: move mouse around</source>
         <translation>Crois na luchaige AIR: gluais an luchag timcheall</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19409" />
+        <location filename="../artisanlib/canvas.py" line="19426" />
         <source>Mouse cross OFF</source>
         <translation>Crois na luchaige OFF</translation>
     </message>
@@ -18492,62 +18548,6 @@ Pròifil a dhìth [CHARGE] no [DROP]</translation>
         <location filename="../artisanlib/cup_profile.py" line="312" />
         <source>Background profile not found</source>
         <translation>Cha deach pròifil cùl-fhiosrachaidh a lorg</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1563" />
-        <source>Register the currently loaded roast profile in the selected entry.
-This will overwrite some roast properties.</source>
-        <translation>Clàraich am pròifil ròsta a tha air a luchdachadh an-dràsta san inntrigeadh taghte. Sgrìobhaidh seo thairis air cuid de fheartan ròsta.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1564" />
-        <source>Register Roast</source>
-        <translation>Clàraich Roast</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2587" />
-        <source>Scheduler started</source>
-        <translation>Thòisich an clàr-ama</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2957" />
-        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
-        <translation>Cha atharraich ròstaichean an clàr-ama fhad ‘s a tha uinneag a’ chlàir-ama dùinte.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2958" />
-        <source>Close Scheduler</source>
-        <translation>Dùin an clàr-ama</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3016" />
-        <source>Scheduler stopped</source>
-        <translation>Sguir an clàr-ama</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3748" />
-        <location filename="../plus/schedule.py" line="3327" />
-        <source>Updating completed roast properties failed</source>
-        <translation>Dh'fhàillig ùrachadh nan togalaichean ròsta crìochnaichte</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3920" />
-        <location filename="../plus/schedule.py" line="3446" />
-        <source>1 batch</source>
-        <translation>1 baidse</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3935" />
-        <location filename="../plus/schedule.py" line="3926" />
-        <location filename="../plus/schedule.py" line="3454" />
-        <location filename="../plus/schedule.py" line="3448" />
-        <source>{} batches</source>
-        <translation>{} baidsean</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3814" />
-        <source>Fetching completed roast properties failed</source>
-        <translation>Dh'fhàillig le bhith a' faighinn thogalaichean ròsta crìochnaichte</translation>
     </message>
     <message>
         <source>Uploaded to {}</source>
@@ -18946,69 +18946,6 @@ Lean air adhart?</translation>
 </context><context>
     <name>Plus</name>
     <message>
-        <location filename="../artisanlib/mqttport.py" line="221" />
-        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
-        <translation>Mearachd Keyring: Dèan cinnteach gu bheil gnome-keyring air a stàladh.</translation>
-    </message>
-    <message>
-        <location filename="../plus/login.py" line="94" />
-        <location filename="../plus/schedule.py" line="2484" />
-        <location filename="../artisanlib/main.py" line="5117" />
-        <location filename="../artisanlib/dashboard.py" line="336" />
-        <source>Sign in to your artisan account</source>
-        <translation>Log a-steach don chunntas neach-ciùird agad</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/dashboard.py" line="337" />
-        <source>Links to selected beans, blend and space on the platform</source>
-        <translation>Ceanglaichean gu pònairean taghte, measgachadh agus àite air an àrd-ùrlar</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1156" />
-        <source>debug logging ON</source>
-        <translation>logadh deasbaid AIR</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1157" />
-        <source>debug logging OFF</source>
-        <translation>debug logadh OFF</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1171" />
-        <source>1 day left</source>
-        <translation>1 latha air fhàgail</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1173" />
-        <source>{} days left</source>
-        <translation>{} latha air fhàgail</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1175" />
-        <source>Paid until</source>
-        <translation>Pàigheadh gus</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1203" />
-        <source>Please visit our {0}shop{1} to extend your subscription</source>
-        <translation>Feuch an tadhal thu air a ’bhùth {0} againn {1} gus an fho-sgrìobhadh agad a leudachadh</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1220" />
-        <source>Do you want to extend your subscription?</source>
-        <translation>A bheil thu airson an fho-sgrìobhadh agad a leudachadh?</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ends on</source>
-        <translation>Thig an fho-sgrìobhadh agad gu crìch</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ended on</source>
-        <translation>Thàinig an fho-sgrìobhadh agad gu crìch air adhart</translation>
-    </message>
-    <message>
         <location filename="../plus/queue.py" line="148" />
         <source>Roast successfully uploaded to the artisan platform</source>
         <translation>Ròsta air a luchdachadh suas gu soirbheachail chun àrd-ùrlar luchd-ciùird</translation>
@@ -19184,6 +19121,14 @@ Lean air adhart?</translation>
         <translation>Clàr-ama ròstaidh air ùrachadh!</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="5119" />
+        <location filename="../artisanlib/dashboard.py" line="336" />
+        <location filename="../plus/login.py" line="94" />
+        <location filename="../plus/schedule.py" line="2484" />
+        <source>Sign in to your artisan account</source>
+        <translation>Log a-steach don chunntas neach-ciùird agad</translation>
+    </message>
+    <message>
         <location filename="../plus/schedule.py" line="3506" />
         <source>List only items scheduled for the current user {}</source>
         <translation>Liostaich dìreach nithean a tha clàraichte airson a' chleachdaiche làithreach {}</translation>
@@ -19227,6 +19172,61 @@ Lean air adhart?</translation>
         <location filename="../plus/login.py" line="137" />
         <source>Email</source>
         <translation>Post-d</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/mqttport.py" line="221" />
+        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
+        <translation>Mearachd Keyring: Dèan cinnteach gu bheil gnome-keyring air a stàladh.</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="337" />
+        <source>Links to selected beans, blend and space on the platform</source>
+        <translation>Ceanglaichean gu pònairean taghte, measgachadh agus àite air an àrd-ùrlar</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1157" />
+        <source>debug logging ON</source>
+        <translation>logadh deasbaid AIR</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1158" />
+        <source>debug logging OFF</source>
+        <translation>debug logadh OFF</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1172" />
+        <source>1 day left</source>
+        <translation>1 latha air fhàgail</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1174" />
+        <source>{} days left</source>
+        <translation>{} latha air fhàgail</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1176" />
+        <source>Paid until</source>
+        <translation>Pàigheadh gus</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1204" />
+        <source>Please visit our {0}shop{1} to extend your subscription</source>
+        <translation>Feuch an tadhal thu air a ’bhùth {0} againn {1} gus an fho-sgrìobhadh agad a leudachadh</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1221" />
+        <source>Do you want to extend your subscription?</source>
+        <translation>A bheil thu airson an fho-sgrìobhadh agad a leudachadh?</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ends on</source>
+        <translation>Thig an fho-sgrìobhadh agad gu crìch</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ended on</source>
+        <translation>Thàinig an fho-sgrìobhadh agad gu crìch air adhart</translation>
     </message>
     <message>
         <source>Register</source>
@@ -19317,58 +19317,58 @@ Lean air adhart?</translation>
 </context><context>
     <name>Scope Annotation</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14373" />
-        <location filename="../artisanlib/canvas.py" line="8330" />
-        <location filename="../artisanlib/canvas.py" line="8318" />
+        <location filename="../artisanlib/canvas.py" line="14387" />
+        <location filename="../artisanlib/canvas.py" line="8336" />
+        <location filename="../artisanlib/canvas.py" line="8324" />
         <source>TP {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14452" />
-        <location filename="../artisanlib/canvas.py" line="14418" />
-        <location filename="../artisanlib/canvas.py" line="8344" />
+        <location filename="../artisanlib/canvas.py" line="14466" />
+        <location filename="../artisanlib/canvas.py" line="14432" />
+        <location filename="../artisanlib/canvas.py" line="8350" />
         <source>DE {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14569" />
-        <location filename="../artisanlib/canvas.py" line="14535" />
-        <location filename="../artisanlib/canvas.py" line="8359" />
+        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14549" />
+        <location filename="../artisanlib/canvas.py" line="8365" />
         <source>FCs {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14679" />
-        <location filename="../artisanlib/canvas.py" line="14648" />
-        <location filename="../artisanlib/canvas.py" line="8373" />
+        <location filename="../artisanlib/canvas.py" line="14693" />
+        <location filename="../artisanlib/canvas.py" line="14662" />
+        <location filename="../artisanlib/canvas.py" line="8379" />
         <source>FCe {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14791" />
-        <location filename="../artisanlib/canvas.py" line="14761" />
-        <location filename="../artisanlib/canvas.py" line="8395" />
+        <location filename="../artisanlib/canvas.py" line="14805" />
+        <location filename="../artisanlib/canvas.py" line="14775" />
+        <location filename="../artisanlib/canvas.py" line="8401" />
         <source>SCs {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14909" />
-        <location filename="../artisanlib/canvas.py" line="14879" />
-        <location filename="../artisanlib/canvas.py" line="8409" />
+        <location filename="../artisanlib/canvas.py" line="14923" />
+        <location filename="../artisanlib/canvas.py" line="14893" />
+        <location filename="../artisanlib/canvas.py" line="8415" />
         <source>SCe {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15088" />
-        <location filename="../artisanlib/canvas.py" line="15044" />
-        <location filename="../artisanlib/canvas.py" line="11888" />
-        <location filename="../artisanlib/canvas.py" line="8443" />
+        <location filename="../artisanlib/canvas.py" line="15102" />
+        <location filename="../artisanlib/canvas.py" line="15058" />
+        <location filename="../artisanlib/canvas.py" line="11894" />
+        <location filename="../artisanlib/canvas.py" line="8449" />
         <source>DROP {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15271" />
-        <location filename="../artisanlib/canvas.py" line="15239" />
+        <location filename="../artisanlib/canvas.py" line="15285" />
+        <location filename="../artisanlib/canvas.py" line="15253" />
         <source>CE {0}</source>
         <translation type="unfinished" />
     </message>
@@ -19379,13 +19379,12 @@ Lean air adhart?</translation>
 </context><context>
     <name>Scope Title</name>
     <message>
-        <location filename="../plus/schedule.py" line="3125" />
-        <location filename="../artisanlib/canvas.py" line="8690" />
-        <location filename="../artisanlib/canvas.py" line="7878" />
+        <location filename="../artisanlib/canvas.py" line="8696" />
+        <location filename="../artisanlib/canvas.py" line="7884" />
         <location filename="../artisanlib/canvas.py" line="989" />
-        <location filename="../artisanlib/main.py" line="15924" />
-        <location filename="../artisanlib/main.py" line="14610" />
-        <location filename="../artisanlib/main.py" line="13178" />
+        <location filename="../artisanlib/main.py" line="15929" />
+        <location filename="../artisanlib/main.py" line="14615" />
+        <location filename="../artisanlib/main.py" line="13176" />
         <location filename="../artisanlib/dashboard.py" line="1391" />
         <location filename="../artisanlib/dashboard.py" line="1303" />
         <location filename="../artisanlib/dashboard.py" line="798" />
@@ -19394,343 +19393,344 @@ Lean air adhart?</translation>
         <location filename="../artisanlib/roast_properties.py" line="2618" />
         <location filename="../artisanlib/roast_properties.py" line="2273" />
         <location filename="../artisanlib/roast_properties.py" line="2260" />
-        <location filename="../artisanlib/orbiter.py" line="599" />
+        <location filename="../artisanlib/orbiter.py" line="674" />
         <location filename="../artisanlib/hibean.py" line="75" />
         <location filename="../artisanlib/roastpath.py" line="58" />
+        <location filename="../plus/schedule.py" line="3125" />
         <source>Roaster Scope</source>
         <translation type="unfinished" />
     </message>
 </context><context>
     <name>StatusBar</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1850" />
         <source>Decimal position successfully set to 1</source>
         <translation>Chaidh suidheachadh deicheach a shuidheachadh gu soirbheachail gu 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1852" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1853" />
         <source>Problem setting decimal position</source>
         <translation>Duilgheadas a’ suidheachadh suidheachadh deicheach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1906" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1907" />
         <source>Thermocouple type successfully set</source>
         <translation>Seòrsa thermocouple air a shuidheachadh gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1909" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1910" />
         <source>Problem setting thermocouple type</source>
         <translation>Duilgheadas a 'suidheachadh seòrsa thermocouple</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2007" />
         <source>Ready</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4675" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2373" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4676" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2374" />
         <source>setting autotune...</source>
         <translation>suidheachadh fèin-tune...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4708" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2385" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4709" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2386" />
         <source>Autotune successfully turned OFF</source>
         <translation>Chaidh Autotune a chuir dheth gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4711" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4712" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2389" />
         <source>Autotune successfully turned ON</source>
         <translation>Shoirbhich le tionndadh fèin-tune AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2406" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2407" />
         <source>wait...</source>
         <translation>fuirich...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2410" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2411" />
         <source>PID OFF</source>
         <translation type="unfinished" />
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1528" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2412" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2413" />
         <source>PID ON</source>
         <translation type="unfinished">PID AIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2431" />
         <source>SV successfully set to {0}</source>
         <translation>Shoirbhich le SV a shuidheachadh gu {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2451" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2452" />
         <source>Empty SV box</source>
         <translation>Bogsa SV falamh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2461" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2462" />
         <source>Unable to read SV</source>
         <translation>Cha ghabh SV a leughadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4546" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2609" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4547" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2610" />
         <source>Ramp/Soak operation cancelled</source>
         <translation>Obrachadh Ramp/Soak air a chuir dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2612" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
         <source>No RX data</source>
         <translation>Gun dàta RX</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2635" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4568" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2614" />
         <source>RS ON</source>
         <translation>RS AIRSON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2623" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2624" />
         <source>Need to change pattern mode...</source>
         <translation>Feum air modh pàtrain atharrachadh...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4558" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2627" />
         <source>Pattern has been changed. Wait 5 secs.</source>
         <translation>Tha am pàtran air atharrachadh. Fuirich 5 diogan.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2628" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4561" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2629" />
         <source>Pattern could not be changed</source>
         <translation>Cha b' urrainn dhuinn am pàtran atharrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4589" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4590" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2653" />
         <source>RampSoak could not be changed</source>
         <translation>Cha b' urrainn RampSoak atharrachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4592" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2659" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4593" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2660" />
         <source>RS OFF</source>
         <translation>RS AIRSON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4651" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2666" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2667" />
         <source>Reading Ramp/Soak {0} ...</source>
         <translation>A' leughadh Ramp/Soak {0} ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4656" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2671" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4657" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2672" />
         <source>problem reading Ramp/Soak</source>
         <translation>duilgheadas a’ leughadh Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4659" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2674" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4660" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2675" />
         <source>Finished reading Ramp/Soak val.</source>
         <translation>Crìochnaichte a’ leughadh Ramp/Soak val.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2723" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2724" />
         <source>Finished reading pid values</source>
         <translation>Crìochnaichte leughadh luachan pid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4863" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2830" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4864" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2831" />
         <source>Ramp/Soak successfully written</source>
         <translation>Ramp/Soak air a sgrìobhadh gu soirbheachail</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3627" />
         <source>Time Units successfully set to MM:SS</source>
         <translation>Chaidh Aonadan Ùine a shuidheachadh gu soirbheachail gu MM:SS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3629" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3630" />
         <source>Problem setting time units</source>
         <translation>Duilgheadas a’ suidheachadh aonadan ùine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3797" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3798" />
         <source>SV{0} set to {1}</source>
         <translation>SV{0} air a shuidheachadh gu {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3801" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3802" />
         <source>Problem setting SV</source>
         <translation>Duilgheadas le suidheachadh SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3805" />
         <source>Cancelled svN change</source>
         <translation>Atharrachadh svN air a chuir dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3822" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3823" />
         <source>PID already using sv{0}</source>
         <translation>PID mu thràth a' cleachdadh sv{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3825" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3826" />
         <source>setNsv(): bad response</source>
         <translation>setNsv(): droch fhreagairt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3882" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3883" />
         <source>pid changed to {0}</source>
         <translation>pid air atharrachadh gu {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3885" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3886" />
         <source>setNpid(): bad confirmation</source>
         <translation>setNpid (): droch dhearbhadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3890" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3891" />
         <source>Cancelled pid change</source>
         <translation>Atharrachadh pid air a chuir dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3915" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3916" />
         <source>PID was already using pid {0}</source>
         <translation>Bha PID a' cleachdadh pid {0} mu thràth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3919" />
         <source>setNpid(): Unable to set pid {0} </source>
         <translation>setNpid(): Cha ghabh pid {0} a shuidheachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4039" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4032" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4025" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4018" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4011" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4004" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4040" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4033" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4026" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4005" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3998" />
         <source>SV{0} successfully set to {1}</source>
         <translation>Shoirbhich le SV{0} a shuidheachadh gu {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4048" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4049" />
         <source>setsv(): Unable to set SV</source>
         <translation>setsv(): Cha ghabh suidheachadh SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="374" />
         <location filename="../artisanlib/pid_control.py" line="329" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4183" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4175" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4167" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4159" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4151" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4143" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4184" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4176" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4152" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4144" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4136" />
         <source>pid #{0} successfully set to ({1},{2},{3})</source>
         <translation>pid #{0} air a shuidheachadh gu soirbheachail gu ({1},{2},{3})</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="381" />
         <location filename="../artisanlib/pid_control.py" line="336" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4191" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4192" />
         <source>pid command failed. Bad data at pid{0} (8,8,8): ({1},{2},{3}) </source>
         <translation>Dh'fhàillig an àithne pid. Droch dàta aig pid{0} (8,8,8): ({1},{2},{3})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4206" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4207" />
         <source>sending commands for p{0} i{1} d{2}</source>
         <translation>a' cur òrdughan airson p{0} i{1} d{2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4294" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4295" />
         <source>getallpid(): Unable to read pid values</source>
         <translation>getallpid(): Cha ghabh luachan pid a leughadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4322" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4323" />
         <source>PID is using pid = {0}</source>
         <translation>Tha PID a' cleachdadh pid = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4325" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4326" />
         <source>getallpid(): Unable to read current sv</source>
         <translation>getallpid(): Cha ghabh leughadh sv</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4403" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4404" />
         <source>PID is using SV = {0}</source>
         <translation>Tha PID a' cleachdadh SV = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4637" />
         <source>PID set to OFF</source>
         <translation>PID air a chuir dheth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4638" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4639" />
         <source>PID set to ON</source>
         <translation>PID air a shuidheachadh gu ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4641" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
         <source>Unable</source>
         <translation>Cha ghabh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4643" />
         <source>No data received</source>
         <translation>Cha d’ fhuaireadh dàta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4686" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4687" />
         <source>Current pid = {0}. Proceed with autotune command?</source>
         <translation>Pid làithreach = {0}. Lean air adhart leis an àithne fèin-tune?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4713" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4714" />
         <source>UNABLE to set Autotune</source>
         <translation>CHAN EIL Autotune a shuidheachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4776" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
         <source>SV</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
         <source>Ramp (MM:SS)</source>
         <translation>Rampa (MM: SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4779" />
         <source>Soak (MM:SS)</source>
         <translation>Soak (MM: SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4880" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
         <source>Work in Progress</source>
         <translation>Obair a' dol air adhart</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4917" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4918" />
         <source>SV =</source>
         <translation type="unfinished" />
     </message>
@@ -19770,8 +19770,18 @@ Lean air adhart?</translation>
 </context><context>
     <name>Tab</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2275" />
+        <location filename="../plus/schedule.py" line="2423" />
+        <source>To-Do</source>
+        <translation>Ri dhèanamh</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2424" />
+        <source>Completed</source>
+        <translation>Air a chrìochnachadh</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="3429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2276" />
         <location filename="../artisanlib/pid_dialogs.py" line="1023" />
         <source>PID</source>
         <translation type="unfinished" />
@@ -19782,69 +19792,69 @@ Lean air adhart?</translation>
         <translation>Ramp / Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2262" />
         <location filename="../artisanlib/pid_dialogs.py" line="1141" />
         <source>RS</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2264" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2265" />
         <source>SV</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2278" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2279" />
         <source>Set RS</source>
         <translation>Suidhich RS</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1842" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2281" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2282" />
         <source>Extra</source>
         <translation>A bharrachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4898" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4899" />
         <source>General</source>
         <translation>Coitcheann</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="593" />
-        <location filename="../artisanlib/events.py" line="1939" />
+        <location filename="../artisanlib/events.py" line="1944" />
         <source>Config</source>
         <translation>Rèiteachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1946" />
+        <location filename="../artisanlib/events.py" line="1951" />
         <source>Buttons</source>
         <translation>Putanan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1952" />
+        <location filename="../artisanlib/events.py" line="1957" />
         <source>Sliders</source>
         <translation>Sleamhnagan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1958" />
+        <location filename="../artisanlib/events.py" line="1963" />
         <source>Quantifiers</source>
         <translation>Meudan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1965" />
+        <location filename="../artisanlib/events.py" line="1970" />
         <source>Palettes</source>
         <translation>Pailitean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1973" />
+        <location filename="../artisanlib/events.py" line="1978" />
         <source>Style</source>
         <translation>Stoidhle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1977" />
+        <location filename="../artisanlib/events.py" line="1982" />
         <source>Annotations</source>
         <translation>notaichean</translation>
     </message>
@@ -19953,8 +19963,8 @@ Lean air adhart?</translation>
         <translation>Seataichean rabhaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4307" />
-        <location filename="../artisanlib/main.py" line="4300" />
+        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/main.py" line="4301" />
         <source>Scale</source>
         <translation>Sgèile</translation>
     </message>
@@ -19994,16 +20004,6 @@ Lean air adhart?</translation>
         <translation>LCDan</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2423" />
-        <source>To-Do</source>
-        <translation>Ri dhèanamh</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2424" />
-        <source>Completed</source>
-        <translation>Air a chrìochnachadh</translation>
-    </message>
-    <message>
         <source>WebSocket</source>
         <translation type="vanished">Socaid-lìn</translation>
     </message>
@@ -20015,7 +20015,7 @@ Lean air adhart?</translation>
     <name>Table</name>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="276" />
-        <location filename="../artisanlib/events.py" line="2952" />
+        <location filename="../artisanlib/events.py" line="2957" />
         <location filename="../artisanlib/wheels.py" line="336" />
         <source>Label</source>
         <translation>Leubail</translation>
@@ -20031,7 +20031,7 @@ Lean air adhart?</translation>
         <translation>Leud</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2959" />
+        <location filename="../artisanlib/events.py" line="2964" />
         <location filename="../artisanlib/wheels.py" line="575" />
         <location filename="../artisanlib/wheels.py" line="339" />
         <source>Color</source>
@@ -20079,7 +20079,7 @@ Lean air adhart?</translation>
         <translation>Pàtran dath</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2746" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
         <location filename="../artisanlib/pid_dialogs.py" line="1047" />
         <location filename="../artisanlib/pid_dialogs.py" line="876" />
         <source>SV</source>
@@ -20098,71 +20098,71 @@ Lean air adhart?</translation>
         <translation>Bog</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1085" />
-        <location filename="../artisanlib/events.py" line="2956" />
+        <location filename="../artisanlib/alarms.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="2961" />
         <location filename="../artisanlib/pid_dialogs.py" line="1050" />
         <location filename="../artisanlib/pid_dialogs.py" line="879" />
         <source>Action</source>
         <translation>Gnìomh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1086" />
+        <location filename="../artisanlib/alarms.py" line="1116" />
         <location filename="../artisanlib/pid_dialogs.py" line="1051" />
         <location filename="../artisanlib/pid_dialogs.py" line="880" />
         <source>Beep</source>
         <translation>Bìp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1087" />
+        <location filename="../artisanlib/alarms.py" line="1117" />
         <location filename="../artisanlib/roast_properties.py" line="4732" />
         <location filename="../artisanlib/background.py" line="944" />
-        <location filename="../artisanlib/events.py" line="4180" />
-        <location filename="../artisanlib/events.py" line="2953" />
+        <location filename="../artisanlib/events.py" line="4191" />
+        <location filename="../artisanlib/events.py" line="2958" />
         <location filename="../artisanlib/pid_dialogs.py" line="1052" />
         <location filename="../artisanlib/pid_dialogs.py" line="881" />
         <source>Description</source>
         <translation>Tuairisgeul</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
         <source>Ramp HH:MM</source>
         <translation>Ramp HH: MM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2749" />
         <source>Soak HH:MM</source>
         <translation>Soak HH: MM</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4733" />
         <location filename="../artisanlib/background.py" line="945" />
-        <location filename="../artisanlib/events.py" line="4183" />
-        <location filename="../artisanlib/events.py" line="2954" />
+        <location filename="../artisanlib/events.py" line="4194" />
+        <location filename="../artisanlib/events.py" line="2959" />
         <source>Type</source>
         <translation>Seòrsa</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="277" />
-        <location filename="../artisanlib/alarms.py" line="1084" />
+        <location filename="../artisanlib/alarms.py" line="1114" />
         <location filename="../artisanlib/roast_properties.py" line="4734" />
         <location filename="../artisanlib/background.py" line="946" />
-        <location filename="../artisanlib/events.py" line="4189" />
-        <location filename="../artisanlib/events.py" line="2955" />
+        <location filename="../artisanlib/events.py" line="4200" />
+        <location filename="../artisanlib/events.py" line="2960" />
         <source>Value</source>
         <translation>Luach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2957" />
+        <location filename="../artisanlib/events.py" line="2962" />
         <source>Documentation</source>
         <translation>Sgrìobhainnean</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2958" />
+        <location filename="../artisanlib/events.py" line="2963" />
         <source>Visibility</source>
         <translation>Faicsinneachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2960" />
+        <location filename="../artisanlib/events.py" line="2965" />
         <source>Text Color</source>
         <translation>Dath teacsa</translation>
     </message>
@@ -20204,7 +20204,7 @@ Lean air adhart?</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="223" />
-        <location filename="../artisanlib/alarms.py" line="1081" />
+        <location filename="../artisanlib/alarms.py" line="1111" />
         <location filename="../artisanlib/curves.py" line="150" />
         <location filename="../artisanlib/roast_properties.py" line="4729" />
         <location filename="../artisanlib/roast_properties.py" line="4570" />
@@ -20240,7 +20240,7 @@ Lean air adhart?</translation>
         <translation>Luchdaich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1082" />
+        <location filename="../artisanlib/alarms.py" line="1112" />
         <location filename="../artisanlib/roast_properties.py" line="3042" />
         <source>Source</source>
         <translation>Stòr</translation>
@@ -20319,32 +20319,32 @@ Lean air adhart?</translation>
         <translation>Cuideam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1076" />
+        <location filename="../artisanlib/alarms.py" line="1106" />
         <source>Nr</source>
         <translation type="unfinished">Thanr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1077" />
+        <location filename="../artisanlib/alarms.py" line="1107" />
         <source>Status</source>
         <translation>Inbhe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1078" />
+        <location filename="../artisanlib/alarms.py" line="1108" />
         <source>If Alarm</source>
         <translation>Ma tha Alarm</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1079" />
+        <location filename="../artisanlib/alarms.py" line="1109" />
         <source>But Not</source>
         <translation>Ach Chan eil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1080" />
+        <location filename="../artisanlib/alarms.py" line="1110" />
         <source>From</source>
         <translation>Bho</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1083" />
+        <location filename="../artisanlib/alarms.py" line="1113" />
         <source>Condition</source>
         <translation>Suidheachadh</translation>
     </message>
@@ -20693,43 +20693,63 @@ Lean air adhart?</translation>
 </context><context>
     <name>Toolbar</name>
     <message>
-        <location filename="../artisanlib/main.py" line="755" />
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="756" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Home</source>
         <translation>Dachaigh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="756" />
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="757" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back</source>
         <translation>Air ais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="757" />
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="758" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward</source>
         <translation>Air adhart</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="758" />
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="759" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan</source>
         <translation>Pana</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="759" />
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="760" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom</source>
         <translation>Gluais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="907" />
-        <location filename="../artisanlib/main.py" line="793" />
+        <location filename="../artisanlib/main.py" line="908" />
+        <location filename="../artisanlib/main.py" line="794" />
         <source>Lines</source>
         <translation>Sreathan</translation>
     </message>
 </context><context>
     <name>Tooltip</name>
+    <message>
+        <location filename="../plus/blend.py" line="204" />
+        <source>add a component</source>
+        <translation>cuir pàirt ris</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2320" />
+        <source>Update schedule</source>
+        <translation>Clàr-ama ùrachaidh</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2323" />
+        <source>Open scale task display green</source>
+        <translation>Taisbeanadh gnìomh sgèile fosgailte uaine</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2326" />
+        <source>Open scale task display roasted</source>
+        <translation>Taisbeanadh gnìomh sgèile fosgailte air a ròstadh</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="95" />
         <source>100% event values in step mode are aligned with the given y-axis value or the lowest phases limit if left empty</source>
@@ -21150,122 +21170,122 @@ air a thòiseachadh leis a’ PID</translation>
         <translation>Suidhich an eòlaire gus na faidhlichean sàbhalaidh a stòradh cuideachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="230" />
-        <location filename="../artisanlib/events.py" line="222" />
-        <location filename="../artisanlib/events.py" line="214" />
-        <location filename="../artisanlib/events.py" line="206" />
+        <location filename="../artisanlib/events.py" line="235" />
+        <location filename="../artisanlib/events.py" line="227" />
+        <location filename="../artisanlib/events.py" line="219" />
+        <location filename="../artisanlib/events.py" line="211" />
         <source>Definition string for special event annotation</source>
         <translation>Sreath mìneachaidh airson nota tachartas sònraichte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="303" />
+        <location filename="../artisanlib/events.py" line="308" />
         <source>Display a button that registers events during the roast</source>
         <translation>Seall putan a chlàras tachartasan tron ​​ròsta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="308" />
+        <location filename="../artisanlib/events.py" line="313" />
         <source>Display roast events time and temperature on {} curve</source>
         <comment>Display roast events time and temperature on BT curve</comment>
         <translation>Seall àm is teòthachd thachartasan ròsta air {} lùb</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="313" />
+        <location filename="../artisanlib/events.py" line="318" />
         <source>Show event type 5 flags anchored on {}, when un-ticked they anchor to the greater of {} or {}</source>
         <comment>Show event type 5 flags anchored on BT, when un-ticked they anchor to the greater of ET or BT</comment>
         <translation>Seall brataichean an t-seòrsa tachartais 5 air acair air {}, nuair nach cuir iad diog riutha bidh iad air acair dhan fhear as motha de {} no {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="325" />
         <source>Custom events are drawn using the temperature scale</source>
         <translation>Bidh tachartasan gnàthaichte air an tarraing a’ cleachdadh an sgèile teòthachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="324" />
+        <location filename="../artisanlib/events.py" line="329" />
         <source>Custom event descriptions are shown instead of type/value tags</source>
         <translation>Tha tuairisgeulan tachartais gnàthaichte air an sealltainn an àite tagaichean seòrsa / luach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="334" />
+        <location filename="../artisanlib/events.py" line="339" />
         <source>Length of text in event marks</source>
         <translation>Fad an teacsa ann an comharran tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="349" />
+        <location filename="../artisanlib/events.py" line="354" />
         <source>Choose display style of custom events</source>
         <translation>Tagh stoidhle taisbeanaidh de thachartasan àbhaisteach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="372" />
-        <location filename="../artisanlib/events.py" line="371" />
-        <location filename="../artisanlib/events.py" line="370" />
-        <location filename="../artisanlib/events.py" line="369" />
-        <location filename="../artisanlib/events.py" line="368" />
+        <location filename="../artisanlib/events.py" line="377" />
+        <location filename="../artisanlib/events.py" line="376" />
+        <location filename="../artisanlib/events.py" line="375" />
+        <location filename="../artisanlib/events.py" line="374" />
+        <location filename="../artisanlib/events.py" line="373" />
         <source>Tick to display events of type {}</source>
         <comment>Tick to display events of type 1</comment>
         <translation>Cuir diog gus tachartasan dhen t-seòrsa {} a thaisbeanadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="400" />
-        <location filename="../artisanlib/events.py" line="399" />
-        <location filename="../artisanlib/events.py" line="398" />
-        <location filename="../artisanlib/events.py" line="397" />
-        <location filename="../artisanlib/events.py" line="396" />
+        <location filename="../artisanlib/events.py" line="405" />
+        <location filename="../artisanlib/events.py" line="404" />
+        <location filename="../artisanlib/events.py" line="403" />
+        <location filename="../artisanlib/events.py" line="402" />
+        <location filename="../artisanlib/events.py" line="401" />
         <source>Event type label</source>
         <translation>Leubail seòrsa tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="592" />
+        <location filename="../artisanlib/events.py" line="597" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of CHARGE</comment>
         <translation>Dearbhadh fèin-obrachail de {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="598" />
+        <location filename="../artisanlib/events.py" line="603" />
         <source>Countdown timer that sets {} after {}</source>
         <comment>Countdown timer that sets CHARGE after START</comment>
         <translation>Uaireadair cunntais sìos a shocraicheas {} às dèidh {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="610" />
+        <location filename="../artisanlib/events.py" line="615" />
         <source>Countdown seconds from {} to {}</source>
         <comment>Countdown seconds from START to CHARGE</comment>
         <translation>Cunnt sìos diogan bho {} gu {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="621" />
+        <location filename="../artisanlib/events.py" line="626" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of DROP</comment>
         <translation>Dearbhadh fèin-obrachail de {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="640" />
-        <location filename="../artisanlib/events.py" line="630" />
+        <location filename="../artisanlib/events.py" line="645" />
+        <location filename="../artisanlib/events.py" line="635" />
         <source>Detection sensitivity</source>
         <translation>Mothachadh lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="643" />
+        <location filename="../artisanlib/events.py" line="648" />
         <source>Show marker at the turning point</source>
         <translation>Seall comharraiche aig an àite tionndaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="648" />
+        <location filename="../artisanlib/events.py" line="653" />
         <source>Show marker at Maximum {} between {} and {}</source>
         <comment>Show marker at Maximum ET between TP and DROP</comment>
         <translation>Seall comharradh aig {} as àirde eadar {} agus {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="661" />
         <source>During roast display a vertical line at the current time</source>
         <translation>Rè ròst seall loidhne dhìreach aig an àm seo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="693" />
+        <location filename="../artisanlib/events.py" line="698" />
         <source>Invert color of last button pressed</source>
         <translation>Cuir a-steach dath a’ phutan mu dheireadh air a bhrùthadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="697" />
+        <location filename="../artisanlib/events.py" line="702" />
         <source>Show custom event button specification as button tooltip</source>
         <translation>Seall sònrachadh putan tachartais àbhaisteach mar inneal putan</translation>
     </message>
@@ -21279,57 +21299,57 @@ air a thòiseachadh leis a’ PID</translation>
         <location filename="../artisanlib/roast_properties.py" line="810" />
         <location filename="../artisanlib/background.py" line="252" />
         <location filename="../artisanlib/background.py" line="233" />
-        <location filename="../artisanlib/events.py" line="720" />
+        <location filename="../artisanlib/events.py" line="725" />
         <source>Copy table to clipboard, OPTION or ALT click for tabular text</source>
         <translation>Dèan lethbhreac den bhòrd gu clipboard, OPTION no ALT cliog airson teacsa clàir</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="727" />
+        <location filename="../artisanlib/events.py" line="732" />
         <source>Add new extra Event button</source>
         <translation>Cuir putan Tachartas ùr a bharrachd ris</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="735" />
+        <location filename="../artisanlib/events.py" line="740" />
         <source>Delete the last extra Event button</source>
         <translation>Sguab às am putan Tachartas a bharrachd mu dheireadh</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="152" />
         <location filename="../artisanlib/ports.py" line="853" />
-        <location filename="../artisanlib/events.py" line="751" />
+        <location filename="../artisanlib/events.py" line="756" />
         <source>Show help</source>
         <translation>Seall cuideachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/events.py" line="814" />
         <source>Backup all palettes to a text file</source>
         <translation>Dèan cùl-taic de na paileatan gu faidhle teacsa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="810" />
+        <location filename="../artisanlib/events.py" line="815" />
         <source>Restore all palettes from a text file</source>
         <translation>Thoir air ais a h-uile paileas bho fhaidhle teacsa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="837" />
+        <location filename="../artisanlib/events.py" line="842" />
         <source>Triggered quantifier fires slider action</source>
         <translation>Bidh tomhas-tomhais brosnachaidh a’ losgadh gnìomh sleamhnag</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="845" />
         <source>No processing delay if source delivers the set value (SV) instead of the process value (PV)</source>
         <translation>Gun dàil giollachd ma tha an stòr a’ lìbhrigeadh an luach suidhichte (SV) an àite luach a’ phròiseis (PV)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="891" />
-        <location filename="../artisanlib/events.py" line="883" />
-        <location filename="../artisanlib/events.py" line="875" />
-        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="896" />
+        <location filename="../artisanlib/events.py" line="888" />
+        <location filename="../artisanlib/events.py" line="880" />
+        <location filename="../artisanlib/events.py" line="872" />
         <source>Action Type</source>
         <translation>Seòrsa Gnìomh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1030" />
+        <location filename="../artisanlib/events.py" line="1035" />
         <source>Applies the Bernoulli's gas law to the values computed
 by applying the given factor and offset to the slider value
 assuming that the gas pressure and not the gas flow is controlled.
@@ -21341,70 +21361,87 @@ a’ gabhail ris gu bheil cuideam a’ ghasa agus chan e sruthadh a’ ghasa fo 
 Gus teas (no sruthadh a’ ghasa) a lùghdachadh 50%, feumar cuideam a’ ghasa a lùghdachadh 4 uiread.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1188" />
-        <location filename="../artisanlib/events.py" line="1182" />
-        <location filename="../artisanlib/events.py" line="1176" />
-        <location filename="../artisanlib/events.py" line="1170" />
+        <location filename="../artisanlib/events.py" line="1193" />
+        <location filename="../artisanlib/events.py" line="1187" />
+        <location filename="../artisanlib/events.py" line="1181" />
+        <location filename="../artisanlib/events.py" line="1175" />
+        <location filename="../artisanlib/events.py" line="1070" />
         <location filename="../artisanlib/events.py" line="1065" />
         <location filename="../artisanlib/events.py" line="1060" />
         <location filename="../artisanlib/events.py" line="1055" />
-        <location filename="../artisanlib/events.py" line="1050" />
         <source>Step Size</source>
         <translation>Meud Ceum</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1070" />
+        <location filename="../artisanlib/events.py" line="1075" />
         <source>Slider values interpreted as temperatures</source>
         <translation>Tha luachan sleamhnag air am mìneachadh mar teòthachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1088" />
+        <location filename="../artisanlib/events.py" line="1093" />
         <source>Unit to be added to generated event descriptions</source>
         <translation>Aonad ri chur ri tuairisgeulan tachartais gineadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="1121" />
         <source>Move slider under focus using the up/down cursor keys</source>
         <translation>Gluais sleamhnachan fo fhòcas a’ cleachdadh na h-iuchraichean cùrsair suas/sìos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1119" />
+        <location filename="../artisanlib/events.py" line="1124" />
         <source>Group Slider 1 with Slider 4 and Slider 2 with Slider 3</source>
         <translation>Sleamhnag buidhne 1 le Slider 4 agus Slider 2 le Slider 3</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1216" />
         <location filename="../artisanlib/events.py" line="1211" />
         <location filename="../artisanlib/events.py" line="1206" />
         <location filename="../artisanlib/events.py" line="1201" />
-        <location filename="../artisanlib/events.py" line="1196" />
         <source>fire slider action</source>
         <translation>gnìomh sleamhnag teine</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1236" />
         <location filename="../artisanlib/events.py" line="1231" />
         <location filename="../artisanlib/events.py" line="1226" />
         <location filename="../artisanlib/events.py" line="1221" />
-        <location filename="../artisanlib/events.py" line="1216" />
         <source>If source is a Set Value quantification gets never blocked</source>
         <translation>Mas e an stòr a th’ ann an luach stèidhichte cha tèid casg a chuir air àireamhachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1528" />
-        <location filename="../artisanlib/events.py" line="1514" />
-        <location filename="../artisanlib/events.py" line="1500" />
-        <location filename="../artisanlib/events.py" line="1486" />
-        <location filename="../artisanlib/events.py" line="1472" />
-        <location filename="../artisanlib/events.py" line="1458" />
-        <location filename="../artisanlib/events.py" line="1443" />
-        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="1533" />
+        <location filename="../artisanlib/events.py" line="1519" />
+        <location filename="../artisanlib/events.py" line="1505" />
+        <location filename="../artisanlib/events.py" line="1491" />
+        <location filename="../artisanlib/events.py" line="1477" />
+        <location filename="../artisanlib/events.py" line="1463" />
+        <location filename="../artisanlib/events.py" line="1448" />
+        <location filename="../artisanlib/events.py" line="1435" />
         <source>Display the button during roast</source>
         <translation>Seall am putan aig àm ròstadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1604" />
-        <location filename="../artisanlib/events.py" line="1592" />
-        <location filename="../artisanlib/events.py" line="1553" />
-        <location filename="../artisanlib/events.py" line="1542" />
+        <location filename="../artisanlib/events.py" line="1609" />
+        <location filename="../artisanlib/events.py" line="1597" />
+        <location filename="../artisanlib/events.py" line="1558" />
+        <location filename="../artisanlib/events.py" line="1547" />
+        <location filename="../artisanlib/events.py" line="1535" />
+        <location filename="../artisanlib/events.py" line="1521" />
+        <location filename="../artisanlib/events.py" line="1507" />
+        <location filename="../artisanlib/events.py" line="1493" />
+        <location filename="../artisanlib/events.py" line="1479" />
+        <location filename="../artisanlib/events.py" line="1465" />
+        <location filename="../artisanlib/events.py" line="1451" />
+        <location filename="../artisanlib/events.py" line="1437" />
+        <source>Action type to fire when the button is clicked</source>
+        <translation>Seòrsa gnìomh ri losgadh nuair a thèid am putan a bhriogadh</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1618" />
+        <location filename="../artisanlib/events.py" line="1606" />
+        <location filename="../artisanlib/events.py" line="1567" />
+        <location filename="../artisanlib/events.py" line="1556" />
+        <location filename="../artisanlib/events.py" line="1544" />
         <location filename="../artisanlib/events.py" line="1530" />
         <location filename="../artisanlib/events.py" line="1516" />
         <location filename="../artisanlib/events.py" line="1502" />
@@ -21412,43 +21449,26 @@ Gus teas (no sruthadh a’ ghasa) a lùghdachadh 50%, feumar cuideam a’ ghasa 
         <location filename="../artisanlib/events.py" line="1474" />
         <location filename="../artisanlib/events.py" line="1460" />
         <location filename="../artisanlib/events.py" line="1446" />
-        <location filename="../artisanlib/events.py" line="1432" />
-        <source>Action type to fire when the button is clicked</source>
-        <translation>Seòrsa gnìomh ri losgadh nuair a thèid am putan a bhriogadh</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1613" />
-        <location filename="../artisanlib/events.py" line="1601" />
-        <location filename="../artisanlib/events.py" line="1562" />
-        <location filename="../artisanlib/events.py" line="1551" />
-        <location filename="../artisanlib/events.py" line="1539" />
-        <location filename="../artisanlib/events.py" line="1525" />
-        <location filename="../artisanlib/events.py" line="1511" />
-        <location filename="../artisanlib/events.py" line="1497" />
-        <location filename="../artisanlib/events.py" line="1483" />
-        <location filename="../artisanlib/events.py" line="1469" />
-        <location filename="../artisanlib/events.py" line="1455" />
-        <location filename="../artisanlib/events.py" line="1441" />
         <source>Event action command</source>
         <translation>Òrdugh gnìomh tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1565" />
+        <location filename="../artisanlib/events.py" line="1570" />
         <source>Sampling action type</source>
         <translation>Seòrsa gnìomh samplachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1577" />
+        <location filename="../artisanlib/events.py" line="1582" />
         <source>Sampling action command</source>
         <translation>Òrdugh gnìomh samplachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1579" />
+        <location filename="../artisanlib/events.py" line="1584" />
         <source>Run the sampling action synchronously ({}) every sampling interval or select a repating time interval to run it asynchronously while sampling</source>
         <translation>Ruith an gnìomh samplaidh gu sioncronach ({}) gach eadar-ama samplachaidh no tagh eadar-ama ath-aithris gus a ruith gu neo-shioncronach fhad ‘s a tha thu a’ samplachadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1657" />
+        <location filename="../artisanlib/events.py" line="1662" />
         <source>Undoing of event markers by pressing the corresponding main event button again</source>
         <translation>A’ cur às do chomharran tachartais le bhith a’ putadh air a’ phrìomh phutan tachartais co-fhreagarrach a-rithist</translation>
     </message>
@@ -21561,7 +21581,7 @@ specified by the lookahead</source>
         <translation>Nuair a thèid rampadh a dhèanamh, thèid luach an rampaidh a ghabhail le cothromachadh ùine dearbhach air a shònrachadh leis an t-sealladh ro-làimh.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roest.py" line="488" />
+        <location filename="../artisanlib/roest.py" line="486" />
         <source>Update machines</source>
         <translation>Ùraich innealan</translation>
     </message>
@@ -22298,292 +22318,292 @@ Unchecked: Fits a smooth spline to preserve curve shape.</source>
         <translation>Àireamh phuingean smachd airson a bhith a’ freagairt spline</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="709" />
+        <location filename="../artisanlib/main.py" line="710" />
         <source>Connect to plus service</source>
         <translation>Ceangail ri seirbheis plus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="710" />
+        <location filename="../artisanlib/main.py" line="711" />
         <source>Subscription</source>
         <translation>Fo-sgrìobhadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="712" />
+        <location filename="../artisanlib/main.py" line="713" />
         <source>View Dashboard</source>
         <translation>Seall an Deas-bhòrd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Reset original view / activate follow mode</source>
         <translation>Ath-shuidhich an sealladh tùsail / cuir modh leanmhainn an gnìomh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back to  previous view</source>
         <translation>Air ais chun t-sealladh roimhe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward to next view</source>
         <translation>Air adhart chun ath shealladh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan axes with left mouse, zoom with right</source>
         <translation>Tuaghan pan leis an luchag chlì, gluais leis an taobh dheas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom to rectangle</source>
         <translation>Gluais gu ceart-cheàrnach</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="795" />
+        <location filename="../artisanlib/main.py" line="796" />
         <source>Line styles</source>
         <translation>Stoidhlichean loidhne</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="806" />
+        <location filename="../artisanlib/main.py" line="807" />
         <source>View graph</source>
         <translation>Seall graf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="809" />
+        <location filename="../artisanlib/main.py" line="810" />
         <source>View dashboard</source>
         <translation>Seall an deas-bhòrd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13366" />
-        <location filename="../artisanlib/main.py" line="2869" />
+        <location filename="../artisanlib/canvas.py" line="13378" />
+        <location filename="../artisanlib/main.py" line="2870" />
         <source>Start monitoring</source>
         <translation>Tòisich a 'cumail sùil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2881" />
+        <location filename="../artisanlib/main.py" line="2882" />
         <source>Start recording</source>
         <translation type="unfinished">Tòisich a ’clàradh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2893" />
+        <location filename="../artisanlib/main.py" line="2894" />
         <source>Reset</source>
         <translation type="unfinished">Ath-shuidhich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2930" />
+        <location filename="../artisanlib/main.py" line="2931" />
         <source>Charge</source>
         <translation>Cìs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2935" />
+        <location filename="../artisanlib/main.py" line="2936" />
         <source>First Crack Start</source>
         <translation>A 'chiad Crack Start</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2939" />
+        <location filename="../artisanlib/main.py" line="2940" />
         <source>First Crack End</source>
         <translation>A 'chiad Chrìochnachadh Crack</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2943" />
+        <location filename="../artisanlib/main.py" line="2944" />
         <source>Second Crack Start</source>
         <translation>Dàrna Crack Tòisich</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2947" />
+        <location filename="../artisanlib/main.py" line="2948" />
         <source>Second Crack End</source>
         <translation>An dàrna crìoch crack</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2952" />
+        <location filename="../artisanlib/main.py" line="2953" />
         <source>Drop</source>
         <translation>Leig às</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2957" />
+        <location filename="../artisanlib/main.py" line="2958" />
         <source>Event</source>
         <translation type="unfinished">Tachartas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2964" />
+        <location filename="../artisanlib/main.py" line="2965" />
         <source>Increases the current SV value by 5</source>
         <translation>Ag àrdachadh luach SV gnàthach le 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2968" />
+        <location filename="../artisanlib/main.py" line="2969" />
         <source>Increases the current SV value by 10</source>
         <translation>Ag àrdachadh luach SV gnàthach le 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2972" />
+        <location filename="../artisanlib/main.py" line="2973" />
         <source>Increases the current SV value by 20</source>
         <translation>Àrdachadh luach SV gnàthach le 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2976" />
+        <location filename="../artisanlib/main.py" line="2977" />
         <source>Decreases the current SV value by 20</source>
         <translation>Lùghdaich an luach SV làithreach le 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2980" />
+        <location filename="../artisanlib/main.py" line="2981" />
         <source>Decreases the current SV value by 10</source>
         <translation>Lùghdaich an luach SV làithreach le 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2984" />
+        <location filename="../artisanlib/main.py" line="2985" />
         <source>Decreases the current SV value by 5</source>
         <translation>Lùghdaich an luach SV làithreach le 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3014" />
+        <location filename="../artisanlib/main.py" line="3015" />
         <source>Dry End</source>
         <translation>Deireadh tioram</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3019" />
+        <location filename="../artisanlib/main.py" line="3020" />
         <source>Cool End</source>
         <translation>Deireadh Cool</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3070" />
+        <location filename="../artisanlib/main.py" line="3071" />
         <source>Timer</source>
         <translation>Uaireadair</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3071" />
+        <location filename="../artisanlib/main.py" line="3072" />
         <source>ET Temperature</source>
         <translation>ET Teòthachd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3072" />
+        <location filename="../artisanlib/main.py" line="3073" />
         <source>BT Temperature</source>
         <translation>Teòthachd BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3073" />
+        <location filename="../artisanlib/main.py" line="3074" />
         <source>ET/time (degrees/min)</source>
         <translation>ET/ùine (ceumannan/mion)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3074" />
+        <location filename="../artisanlib/main.py" line="3075" />
         <source>BT/time (degrees/min)</source>
         <translation>BT/ùine (ceumannan/mion)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3075" />
+        <location filename="../artisanlib/main.py" line="3076" />
         <source>Value of SV in PID</source>
         <translation>Luach SV ann am PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3076" />
+        <location filename="../artisanlib/main.py" line="3077" />
         <source>PID power %</source>
         <translation>Cumhachd PID %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3184" />
+        <location filename="../artisanlib/main.py" line="3185" />
         <source>Number of events found</source>
         <translation>An àireamh de thachartasan a chaidh a lorg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3199" />
+        <location filename="../artisanlib/main.py" line="3200" />
         <source>Type of event</source>
         <translation>Seòrsa tachartas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3207" />
+        <location filename="../artisanlib/main.py" line="3208" />
         <source>Value of event</source>
         <translation>Luach an tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3220" />
+        <location filename="../artisanlib/main.py" line="3221" />
         <source>Updates the event</source>
         <translation>Ag ùrachadh an tachartais</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3555" />
+        <location filename="../artisanlib/main.py" line="3556" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE</source>
         <translation>Ìre LCDs: cliog deas gus rothaireachd tro TIME, PERCENTAGE agus TEMP MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5105" />
+        <location filename="../artisanlib/main.py" line="5107" />
         <source>Syncing with the artisan platform</source>
         <translation>A’ sioncronachadh leis an àrd-ùrlar artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5114" />
-        <location filename="../artisanlib/main.py" line="5108" />
+        <location filename="../artisanlib/main.py" line="5116" />
+        <location filename="../artisanlib/main.py" line="5110" />
         <source>Disconnect from the artisan platform</source>
         <translation>Dì-cheangail bhon àrd-ùrlar ciùird</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5111" />
+        <location filename="../artisanlib/main.py" line="5113" />
         <source>Upload to the artisan platform</source>
         <translation>Luchdaich suas chun àrd-ùrlar neach-ciùird</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7904" />
+        <location filename="../artisanlib/main.py" line="7903" />
         <source>Phase LCDs
 Currently in ALL FINISHING MODE</source>
         <translation>Ìre LCDs
 An-dràsta anns a h-uile modh crìochnachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="7940" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TIME MODE</source>
         <translation>Ìre LCDs: cliog deas gus rothaireachd tro TIME, PERCENTAGE agus TEMP MODE
 An-dràsta ann an TIME MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7959" />
+        <location filename="../artisanlib/main.py" line="7958" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in PERCENTAGE MODE</source>
         <translation>Ìre LCDs: cliog deas gus rothaireachd tro TIME, PERCENTAGE agus TEMP MODE
 An-dràsta ann an PERCENTAGE MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7972" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TEMP MODE</source>
         <translation>Ìre LCDs: cliog deas gus rothaireachd tro TIME, PERCENTAGE agus TEMP MODE
 An-dràsta ann an TEMP MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25747" />
+        <location filename="../artisanlib/main.py" line="25762" />
         <source>Set background image</source>
         <translation>Suidhich ìomhaigh cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25748" />
+        <location filename="../artisanlib/main.py" line="25763" />
         <source>Remove background image</source>
         <translation>Thoir air falbh ìomhaigh cùl-fhiosrachaidh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26963" />
+        <location filename="../artisanlib/main.py" line="26978" />
         <source>&lt;b&gt;Label&lt;/b&gt;= </source>
         <translation>&lt;b&gt;Label&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26964" />
+        <location filename="../artisanlib/main.py" line="26979" />
         <source>&lt;b&gt;Description &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Tuairisgeul&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26965" />
+        <location filename="../artisanlib/main.py" line="26980" />
         <source>&lt;b&gt;Type &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Seòrsa&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26967" />
+        <location filename="../artisanlib/main.py" line="26982" />
         <source>&lt;b&gt;Value &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Luach&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26969" />
+        <location filename="../artisanlib/main.py" line="26984" />
         <source>&lt;b&gt;Documentation &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Sgrìobhadh&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26970" />
+        <location filename="../artisanlib/main.py" line="26985" />
         <source>&lt;b&gt;Button# &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Putan#&lt;/b&gt;=</translation>
     </message>
@@ -22765,12 +22785,12 @@ a’ leigeil le barrachd bhaidsean a bhith air an cur ris</translation>
         <translation>Eisimpleir: 100 + x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13178" />
+        <location filename="../artisanlib/canvas.py" line="13190" />
         <source>Stop monitoring</source>
         <translation>Cuir stad air sgrùdadh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14015" />
+        <location filename="../artisanlib/canvas.py" line="14027" />
         <source>Stop recording</source>
         <translation>Cuir stad air clàradh</translation>
     </message>
@@ -22843,26 +22863,6 @@ a’ leigeil le barrachd bhaidsean a bhith air an cur ris</translation>
         <location filename="../artisanlib/cup_profile.py" line="163" />
         <source>Graph aspect ratio</source>
         <translation>Co-mheas taobh grafa</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="204" />
-        <source>add a component</source>
-        <translation>cuir pàirt ris</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2320" />
-        <source>Update schedule</source>
-        <translation>Clàr-ama ùrachaidh</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2323" />
-        <source>Open scale task display green</source>
-        <translation>Taisbeanadh gnìomh sgèile fosgailte uaine</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2326" />
-        <source>Open scale task display roasted</source>
-        <translation>Taisbeanadh gnìomh sgèile fosgailte air a ròstadh</translation>
     </message>
     <message>
         <source>ON/OFF logs serial communication</source>

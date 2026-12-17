@@ -193,6 +193,9 @@ class ScaleManager(QObject):
     reserve_scale2_signal = pyqtSignal()
     release_scale2_signal = pyqtSignal()
 
+    #
+
+    emit_last_weight_signal = pyqtSignal()
     disconnect_all_signal = pyqtSignal()
     connect_all_signal = pyqtSignal(bool) # if argument is True, device logging is activated for scales
 
@@ -247,6 +250,7 @@ class ScaleManager(QObject):
         self.reserve_scale2_signal.connect(self.reserve_scale2_slot, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg]
         self.release_scale2_signal.connect(self.release_scale2_slot, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg]
 
+        self.emit_last_weight_signal.connect(self.emit_last_weight_signal_slot, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg]
         self.disconnect_all_signal.connect(self.disconnect_all_slot, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg]
         self.connect_all_signal.connect(self.connect_all_slot, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg]
 
@@ -468,6 +472,11 @@ class ScaleManager(QObject):
     def get_scale1_last_weight(self) -> int|None:
         return self.scale1_last_weight_sent
 
+    def scale1_emit_last_weight(self) -> None:
+        last_weight = self.get_scale1_last_weight()
+        if last_weight is not None:
+            self.scale1_weight_changed_signal.emit(last_weight)
+
 
 
 #- scale 2
@@ -644,6 +653,11 @@ class ScaleManager(QObject):
     def get_scale2_last_weight(self) -> int|None:
         return self.scale2_last_weight_sent
 
+    def scale2_emit_last_weight(self) -> None:
+        last_weight = self.get_scale2_last_weight()
+        if last_weight is not None:
+            self.scale2_weight_changed_signal.emit(last_weight)
+
 #--
 
 
@@ -679,13 +693,22 @@ class ScaleManager(QObject):
         scale.disconnect_scale()
 
     @pyqtSlot()
+    def emit_last_weight_signal_slot(self) -> None:
+        if self.scale1 is not None and self.scale1.is_connected():
+            self.scale1_emit_last_weight()
+        if self.scale2 is not None and self.scale2.is_connected():
+            self.scale2_emit_last_weight()
+
+    @pyqtSlot()
     def disconnect_all_slot(self) -> None:
+        _log.debug('ScaleManager disconnect all')
         for scale in (self.scale1, self.scale2):
             if scale is not None:
                 self._disconnect_scale(scale)
 
     @pyqtSlot(bool)
     def connect_all_slot(self, device_logging:bool) -> None:
+        _log.debug('ScaleManager connect all')
         self.connect_scale1_slot(device_logging)
         libtime.sleep(0.2)
         self.connect_scale2_slot(device_logging)

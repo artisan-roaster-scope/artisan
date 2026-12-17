@@ -160,6 +160,12 @@ class SETTING_ITEM(IntEnum):
 
 @unique
 class RESOLUTION_SETTING(IntEnum):
+    FINE = 0 # COSMO-S: 0.1g / COSMO-L: 1g (default)
+    MEDIUM = 1 # COSMO-S: 1g / COSMO-L: 10g
+    COARSE = 2 # COSMO-S: 2g / COSMO-L: 20g
+
+@unique
+class RESOLUTION_COSMO_S(IntEnum):
     ONE_GRAM = 0 # default
     TEN_GRAM = 1
     TWENTY_GRAM = 2
@@ -685,7 +691,7 @@ class AcaiaProtocol:
             value:float = ((payload[3] & 0xff) << 24) + \
                     ((payload[2] & 0xff) << 16) + ((payload[1] & 0xff) << 8) + (payload[0] & 0xff)
 
-            factor = payload[4]
+            factor = payload[4] # n_dp
 
             if factor == FACTOR.TEN:
                 value /= 10

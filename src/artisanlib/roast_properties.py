@@ -2915,6 +2915,9 @@ class editGraphDlg(ArtisanResizeablDialog):
                 converted = convertWeight(wi,o,i)
                 txt = f'{float2floatWeightVolume(converted):g}'
                 le.setPlaceholderText(txt)
+        # inform external displays to update
+        self.aw.weight_unit_changed()
+        self.update_scale_weight()
 
         self.calculated_density()
 #PLUS

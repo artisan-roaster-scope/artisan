@@ -14,42 +14,42 @@
         <translation>Lisenssi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24725" />
+        <location filename="../artisanlib/main.py" line="24740" />
         <source>There was a problem retrieving the latest version information.  Please check your Internet connection, try again later, or check manually.</source>
         <translation>Uusimpien versiotietojen noutamisessa oli ongelma. Tarkista Internet-yhteys, yritä myöhemmin uudelleen tai tarkista manuaalisesti.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24737" />
+        <location filename="../artisanlib/main.py" line="24752" />
         <source>A new release is available.</source>
         <translation>Uusi julkaisu on saatavana.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24739" />
+        <location filename="../artisanlib/main.py" line="24754" />
         <source>Show Change list</source>
         <translation>Näytä muutosluettelo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24741" />
+        <location filename="../artisanlib/main.py" line="24756" />
         <source>Download Release</source>
         <translation>Lataa julkaisu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24743" />
+        <location filename="../artisanlib/main.py" line="24758" />
         <source>You are using the latest release.</source>
         <translation>Käytät uusinta versiota.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You are using a beta continuous build.</source>
         <translation>Käytät jatkuvaa betaversiota.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You will see a notice here once a new official release is available.</source>
         <translation>Näet ilmoituksen täällä, kun uusi virallinen julkaisu on saatavilla.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24758" />
+        <location filename="../artisanlib/main.py" line="24773" />
         <source>Update status</source>
         <translation>Päivitä status</translation>
     </message>
@@ -68,13 +68,13 @@
 </context><context>
     <name>AddlInfo</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11531" />
+        <location filename="../artisanlib/canvas.py" line="11537" />
         <location filename="../artisanlib/statistics.py" line="213" />
         <source>Roast of the Day</source>
         <translation>Päivän paisti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11608" />
+        <location filename="../artisanlib/canvas.py" line="11614" />
         <location filename="../artisanlib/statistics.py" line="218" />
         <source>Screen Size</source>
         <translation>Näytön koko</translation>
@@ -90,90 +90,141 @@
         <translation>Kosteuden vihreä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11626" />
+        <location filename="../artisanlib/canvas.py" line="11632" />
         <location filename="../artisanlib/statistics.py" line="221" />
         <source>Batch Size</source>
         <translation>Erän koko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11634" />
+        <location filename="../artisanlib/canvas.py" line="11640" />
         <location filename="../artisanlib/statistics.py" line="222" />
         <source>Density Roasted</source>
         <translation>Tiheys paahdettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11638" />
+        <location filename="../artisanlib/canvas.py" line="11644" />
         <location filename="../artisanlib/statistics.py" line="223" />
         <source>Moisture Roasted</source>
         <translation>Kosteus paahdettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11642" />
+        <location filename="../artisanlib/canvas.py" line="11648" />
         <location filename="../artisanlib/statistics.py" line="224" />
         <source>Ground Color</source>
         <translation>Pohjaväri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11646" />
+        <location filename="../artisanlib/canvas.py" line="11652" />
         <location filename="../artisanlib/statistics.py" line="225" />
         <source>Energy</source>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11652" />
+        <location filename="../artisanlib/canvas.py" line="11658" />
         <location filename="../artisanlib/statistics.py" line="226" />
         <source>CO2</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11684" />
+        <location filename="../artisanlib/canvas.py" line="11690" />
         <location filename="../artisanlib/statistics.py" line="232" />
         <source>Weight Roasted</source>
         <translation>Paino paahdettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11688" />
+        <location filename="../artisanlib/canvas.py" line="11694" />
         <location filename="../artisanlib/statistics.py" line="233" />
         <source>Weight Loss</source>
         <translation>Painonpudotus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11571" />
+        <location filename="../artisanlib/canvas.py" line="11577" />
         <source>From</source>
         <translation>Alkaen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11572" />
+        <location filename="../artisanlib/canvas.py" line="11578" />
         <source>Bottom</source>
         <translation>Pohja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11657" />
+        <location filename="../artisanlib/canvas.py" line="11663" />
         <source>AUC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11745" />
+        <location filename="../artisanlib/canvas.py" line="11751" />
         <source>Defects Weight</source>
         <translation>Viat Paino</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11750" />
+        <location filename="../artisanlib/canvas.py" line="11756" />
         <source>Defects Loss</source>
         <translation>Vikojen menetys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11755" />
+        <location filename="../artisanlib/canvas.py" line="11761" />
         <source>Yield</source>
         <translation>Tuotto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11761" />
+        <location filename="../artisanlib/canvas.py" line="11767" />
         <source>Total Loss</source>
         <translation>Totaalinen tappio</translation>
     </message>
 </context><context>
     <name>Button</name>
+    <message>
+        <location filename="../artisanlib/transposer.py" line="147" />
+        <location filename="../artisanlib/designer.py" line="296" />
+        <location filename="../artisanlib/roast_properties.py" line="6110" />
+        <location filename="../artisanlib/events.py" line="4143" />
+        <location filename="../artisanlib/events.py" line="1316" />
+        <location filename="../plus/blend.py" line="147" />
+        <source>Apply</source>
+        <translation>Käytä</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1248" />
+        <location filename="../artisanlib/dialogs.py" line="981" />
+        <location filename="../artisanlib/dialogs.py" line="916" />
+        <location filename="../artisanlib/dialogs.py" line="827" />
+        <location filename="../artisanlib/dialogs.py" line="761" />
+        <location filename="../artisanlib/dialogs.py" line="656" />
+        <location filename="../artisanlib/dialogs.py" line="617" />
+        <location filename="../artisanlib/dialogs.py" line="123" />
+        <location filename="../artisanlib/comm.py" line="228" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3181" />
+        <location filename="../plus/blend.py" line="165" />
+        <source>Cancel</source>
+        <translation>Peruuttaa</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2012" />
+        <source>CREATE SCHEDULE</source>
+        <translation>LUO AIKATAULU</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1570" />
+        <location filename="../artisanlib/dialogs.py" line="1247" />
+        <location filename="../artisanlib/dialogs.py" line="655" />
+        <location filename="../artisanlib/dialogs.py" line="606" />
+        <location filename="../artisanlib/dialogs.py" line="195" />
+        <location filename="../artisanlib/dialogs.py" line="122" />
+        <location filename="../artisanlib/comm.py" line="227" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2029" />
+        <location filename="../artisanlib/pid_dialogs.py" line="991" />
+        <location filename="../plus/schedule.py" line="2390" />
+        <source>OK</source>
+        <translation />
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="321" />
+        <location filename="../plus/schedule.py" line="2481" />
+        <source>LOGIN TO UNLOCK</source>
+        <translation>KIRJAUDU AVAAKSESI LUKITUS</translation>
+    </message>
     <message>
         <location filename="../artisanlib/colors.py" line="594" />
         <location filename="../artisanlib/designer.py" line="304" />
@@ -211,7 +262,7 @@
         <location filename="../artisanlib/dialogs.py" line="1232" />
         <location filename="../artisanlib/statistics.py" line="304" />
         <location filename="../artisanlib/roast_properties.py" line="794" />
-        <location filename="../artisanlib/events.py" line="723" />
+        <location filename="../artisanlib/events.py" line="728" />
         <location filename="../artisanlib/comparator.py" line="1006" />
         <location filename="../artisanlib/wheels.py" line="162" />
         <source>Add</source>
@@ -224,7 +275,7 @@
         <location filename="../artisanlib/dialogs.py" line="1237" />
         <location filename="../artisanlib/statistics.py" line="312" />
         <location filename="../artisanlib/roast_properties.py" line="800" />
-        <location filename="../artisanlib/events.py" line="731" />
+        <location filename="../artisanlib/events.py" line="736" />
         <location filename="../artisanlib/comparator.py" line="1012" />
         <location filename="../artisanlib/wheels.py" line="169" />
         <source>Delete</source>
@@ -259,12 +310,12 @@
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1309" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4807" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3235" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3230" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2778" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2121" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4808" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3236" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3231" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2779" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2122" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2120" />
         <location filename="../artisanlib/pid_dialogs.py" line="483" />
         <location filename="../artisanlib/pid_dialogs.py" line="323" />
         <source>Set</source>
@@ -275,8 +326,8 @@
         <location filename="../artisanlib/curves.py" line="1485" />
         <location filename="../artisanlib/dashboard.py" line="354" />
         <location filename="../artisanlib/background.py" line="95" />
-        <location filename="../artisanlib/events.py" line="804" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2903" />
+        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2904" />
         <location filename="../artisanlib/pid_dialogs.py" line="961" />
         <source>Load</source>
         <translation>Ladata</translation>
@@ -285,26 +336,11 @@
         <location filename="../artisanlib/alarms.py" line="137" />
         <location filename="../artisanlib/dialogs.py" line="826" />
         <location filename="../artisanlib/dialogs.py" line="753" />
-        <location filename="../artisanlib/events.py" line="799" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2908" />
+        <location filename="../artisanlib/events.py" line="804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2909" />
         <location filename="../artisanlib/pid_dialogs.py" line="968" />
         <source>Save</source>
         <translation>Tallentaa</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2390" />
-        <location filename="../artisanlib/dialogs.py" line="1570" />
-        <location filename="../artisanlib/dialogs.py" line="1247" />
-        <location filename="../artisanlib/dialogs.py" line="655" />
-        <location filename="../artisanlib/dialogs.py" line="606" />
-        <location filename="../artisanlib/dialogs.py" line="195" />
-        <location filename="../artisanlib/dialogs.py" line="122" />
-        <location filename="../artisanlib/comm.py" line="227" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2928" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2028" />
-        <location filename="../artisanlib/pid_dialogs.py" line="991" />
-        <source>OK</source>
-        <translation />
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="993" />
@@ -322,224 +358,209 @@
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2017" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2018" />
         <source>Read Ra/So values</source>
         <translation>Lue Ra / So-arvot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2924" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2925" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2020" />
         <source>RampSoak ON</source>
         <translation>Ramppi Liota PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2926" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2021" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2927" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2022" />
         <source>RampSoak OFF</source>
         <translation>RampSoak POIS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2023" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2930" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2024" />
         <source>PID OFF</source>
         <translation>PID POIS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2931" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2025" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2932" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2026" />
         <source>PID ON</source>
         <translation>PID PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2039" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2040" />
         <source>Write SV</source>
         <translation>Kirjoita SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2050" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2051" />
         <source>Read SV</source>
         <translation>Lue SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2068" />
         <source>Set p</source>
         <translation>Aseta s</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2069" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2070" />
         <source>Set i</source>
         <translation>Aseta i</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2071" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2072" />
         <source>Set d</source>
         <translation>Aseta d</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3176" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2087" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3177" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2088" />
         <source>Autotune ON</source>
         <translation>Automaattinen viritys päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3178" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2089" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3179" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2090" />
         <source>Autotune OFF</source>
         <translation>Automaattinen viritys pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2091" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2092" />
         <source>Read PID Values</source>
         <translation>Lue PID-arvot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4885" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3245" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3240" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2125" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2123" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3241" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2126" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2124" />
         <source>Read</source>
         <translation>Lukea</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3258" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3259" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2136" />
         <source>Set ET PID to 1 decimal point</source>
         <translation>Aseta ET PID 1 desimaalin tarkkuudella</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3260" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2137" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2138" />
         <source>Set BT PID to 1 decimal point</source>
         <translation>Aseta BT PID 1 desimaalipisteeseen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2914" />
         <source>Write All</source>
         <translation>Kirjoita kaikki</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2920" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2921" />
         <source>Read RS values</source>
         <translation>Lue RS-arvot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2922" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2923" />
         <source>Write RS values</source>
         <translation>Kirjoita RS-arvot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3000" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3001" />
         <source>Write SV1</source>
         <translation>Kirjoita SV1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3003" />
         <source>Write SV2</source>
         <translation>Kirjoita SV2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3004" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3005" />
         <source>Write SV3</source>
         <translation>Kirjoita SV3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3007" />
         <source>Write SV4</source>
         <translation>Kirjoita SV4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3008" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3009" />
         <source>Write SV5</source>
         <translation>Kirjoita SV5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3010" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3011" />
         <source>Write SV6</source>
         <translation>Kirjoita SV6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3013" />
         <source>Write SV7</source>
         <translation>Kirjoita SV7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3083" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3084" />
         <source>Read SV (7-0)</source>
         <translation>Lue SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3085" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3086" />
         <source>Write SV (7-0)</source>
         <translation>Kirjoita SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3158" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3159" />
         <source>pid 1</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3161" />
         <source>pid 2</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3162" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3163" />
         <source>pid 3</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3164" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3165" />
         <source>pid 4</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3166" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3167" />
         <source>pid 5</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3169" />
         <source>pid 6</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3170" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3171" />
         <source>pid 7</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3172" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3173" />
         <source>Read PIDs</source>
         <translation>Lue PID-tunnukset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3174" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3175" />
         <source>Write PIDs</source>
         <translation>Kirjoita PID-tunnukset</translation>
     </message>
     <message>
-        <location filename="../plus/blend.py" line="165" />
-        <location filename="../artisanlib/dialogs.py" line="1248" />
-        <location filename="../artisanlib/dialogs.py" line="981" />
-        <location filename="../artisanlib/dialogs.py" line="916" />
-        <location filename="../artisanlib/dialogs.py" line="827" />
-        <location filename="../artisanlib/dialogs.py" line="761" />
-        <location filename="../artisanlib/dialogs.py" line="656" />
-        <location filename="../artisanlib/dialogs.py" line="617" />
-        <location filename="../artisanlib/dialogs.py" line="123" />
-        <location filename="../artisanlib/comm.py" line="228" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3180" />
-        <source>Cancel</source>
-        <translation>Peruuttaa</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3262" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3263" />
         <source>Set ET PID to MM:SS time units</source>
         <translation>Aseta ET PID -asetukseksi MM: SS-aikayksiköt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4887" />
         <source>Write</source>
         <translation>Kirjoittaa</translation>
     </message>
@@ -551,9 +572,9 @@
         <location filename="../artisanlib/curves.py" line="933" />
         <location filename="../artisanlib/roast_properties.py" line="3008" />
         <location filename="../artisanlib/ports.py" line="854" />
-        <location filename="../artisanlib/events.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="754" />
-        <location filename="../artisanlib/events.py" line="279" />
+        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="759" />
+        <location filename="../artisanlib/events.py" line="284" />
         <location filename="../artisanlib/autosave.py" line="96" />
         <source>Help</source>
         <translation>auta</translation>
@@ -574,36 +595,26 @@
         <location filename="../artisanlib/roast_properties.py" line="806" />
         <location filename="../artisanlib/background.py" line="248" />
         <location filename="../artisanlib/background.py" line="229" />
-        <location filename="../artisanlib/events.py" line="716" />
+        <location filename="../artisanlib/events.py" line="721" />
         <source>Copy table</source>
         <translation type="unfinished">Kopioi taulukko</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="108" />
         <location filename="../artisanlib/statistics.py" line="320" />
-        <location filename="../artisanlib/events.py" line="739" />
+        <location filename="../artisanlib/events.py" line="744" />
         <source>Insert</source>
         <translation>Lisää</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="771" />
+        <location filename="../artisanlib/events.py" line="776" />
         <source>Store Palette</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="776" />
+        <location filename="../artisanlib/events.py" line="781" />
         <source>Activate Palette</source>
         <translation>Aktivoi paletti</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="147" />
-        <location filename="../artisanlib/transposer.py" line="147" />
-        <location filename="../artisanlib/designer.py" line="296" />
-        <location filename="../artisanlib/roast_properties.py" line="6110" />
-        <location filename="../artisanlib/events.py" line="4132" />
-        <location filename="../artisanlib/events.py" line="1311" />
-        <source>Apply</source>
-        <translation>Käytä</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="384" />
@@ -694,7 +705,7 @@
         <translation>tuotto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3217" />
+        <location filename="../artisanlib/main.py" line="3218" />
         <location filename="../artisanlib/roast_properties.py" line="1328" />
         <source>Update</source>
         <translation>Päivittää</translation>
@@ -710,12 +721,6 @@
         <location filename="../artisanlib/dashboard.py" line="318" />
         <source>Compare</source>
         <translation>Vertaa</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2481" />
-        <location filename="../artisanlib/dashboard.py" line="321" />
-        <source>LOGIN TO UNLOCK</source>
-        <translation>KIRJAUDU AVAAKSESI LUKITUS</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="356" />
@@ -857,117 +862,117 @@ Lisälaite</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="192" />
-        <location filename="../artisanlib/main.py" line="2373" />
+        <location filename="../artisanlib/main.py" line="2374" />
         <source>Text</source>
         <translation>Teksti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13368" />
-        <location filename="../artisanlib/canvas.py" line="7845" />
-        <location filename="../artisanlib/main.py" line="2868" />
+        <location filename="../artisanlib/canvas.py" line="13380" />
+        <location filename="../artisanlib/canvas.py" line="7851" />
+        <location filename="../artisanlib/main.py" line="2869" />
         <source>ON</source>
         <translation>PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14118" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
-        <location filename="../artisanlib/canvas.py" line="7851" />
-        <location filename="../artisanlib/main.py" line="2880" />
+        <location filename="../artisanlib/canvas.py" line="14130" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
+        <location filename="../artisanlib/canvas.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="2881" />
         <source>START</source>
         <translation>ALKAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2892" />
+        <location filename="../artisanlib/main.py" line="2893" />
         <source>RESET</source>
         <translation>NOLLAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2902" />
+        <location filename="../artisanlib/main.py" line="2903" />
         <source>CONTROL</source>
         <translation>HALLINTA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2929" />
+        <location filename="../artisanlib/main.py" line="2930" />
         <source>CHARGE</source>
         <translation>LATAUS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2934" />
+        <location filename="../artisanlib/main.py" line="2935" />
         <source>FC
 START</source>
         <translation>FC
 ALKAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2938" />
+        <location filename="../artisanlib/main.py" line="2939" />
         <source>FC
 END</source>
         <translation>FC
 LOPPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2942" />
+        <location filename="../artisanlib/main.py" line="2943" />
         <source>SC
 START</source>
         <translation>SC
 ALKAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2946" />
+        <location filename="../artisanlib/main.py" line="2947" />
         <source>SC
 END</source>
         <translation>SC
 LOPPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2951" />
+        <location filename="../artisanlib/main.py" line="2952" />
         <source>DROP</source>
         <translation>PUDOTA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2956" />
+        <location filename="../artisanlib/main.py" line="2957" />
         <source>EVENT</source>
         <translation>TAPAHTUMA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2963" />
+        <location filename="../artisanlib/main.py" line="2964" />
         <source>SV +5</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2967" />
+        <location filename="../artisanlib/main.py" line="2968" />
         <source>SV +10</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2971" />
+        <location filename="../artisanlib/main.py" line="2972" />
         <source>SV +20</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2975" />
+        <location filename="../artisanlib/main.py" line="2976" />
         <source>SV -20</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2979" />
+        <location filename="../artisanlib/main.py" line="2980" />
         <source>SV -10</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2983" />
+        <location filename="../artisanlib/main.py" line="2984" />
         <source>SV -5</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3013" />
+        <location filename="../artisanlib/main.py" line="3014" />
         <source>DRY
 END</source>
         <translation>KUIVA
 LOPPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3018" />
+        <location filename="../artisanlib/main.py" line="3019" />
         <source>COOL
 END</source>
         <translation>VIILEÄ
@@ -987,25 +992,25 @@ LOPPU</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="172" />
-        <location filename="../artisanlib/canvas.py" line="11714" />
+        <location filename="../artisanlib/canvas.py" line="11720" />
         <source>Finishing Phase</source>
         <translation>Viimeinen vaihe</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="167" />
-        <location filename="../artisanlib/canvas.py" line="11722" />
+        <location filename="../artisanlib/canvas.py" line="11728" />
         <source>Maillard Phase</source>
         <translation>Maillard-vaihe</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="162" />
-        <location filename="../artisanlib/canvas.py" line="11729" />
+        <location filename="../artisanlib/canvas.py" line="11735" />
         <source>Drying Phase</source>
         <translation>Kuivausvaihe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14014" />
-        <location filename="../artisanlib/canvas.py" line="13177" />
+        <location filename="../artisanlib/canvas.py" line="14026" />
+        <location filename="../artisanlib/canvas.py" line="13189" />
         <source>OFF</source>
         <translation>VINOSSA</translation>
     </message>
@@ -1175,11 +1180,6 @@ LOPPU</translation>
         <translation>Tallenna PDF</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2012" />
-        <source>CREATE SCHEDULE</source>
-        <translation>LUO AIKATAULU</translation>
-    </message>
-    <message>
         <source>Activate Palette &gt;&gt;</source>
         <translation type="vanished">Aktivoi paletti &gt;&gt;</translation>
     </message>
@@ -1245,6 +1245,17 @@ LOPPU</translation>
     </message>
 </context><context>
     <name>CheckBox</name>
+    <message>
+        <location filename="../artisanlib/curves.py" line="1128" />
+        <location filename="../artisanlib/curves.py" line="1033" />
+        <location filename="../artisanlib/curves.py" line="1027" />
+        <location filename="../artisanlib/curves.py" line="1017" />
+        <location filename="../artisanlib/curves.py" line="999" />
+        <location filename="../artisanlib/background.py" line="74" />
+        <location filename="../plus/schedule.py" line="1605" />
+        <source>Show</source>
+        <translation>Näytä</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="187" />
         <source>Expand</source>
@@ -1326,8 +1337,8 @@ LOPPU</translation>
         <translation>Lataa mallista</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2971" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2147" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2972" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2148" />
         <source>Follow Template</source>
         <translation>Seuraa mallia</translation>
     </message>
@@ -1348,65 +1359,65 @@ LOPPU</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="75" />
-        <location filename="../artisanlib/events.py" line="306" />
+        <location filename="../artisanlib/events.py" line="311" />
         <source>Annotations</source>
         <translation>Merkinnät</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="312" />
+        <location filename="../artisanlib/events.py" line="317" />
         <source>Show on {}</source>
         <comment>Show on BT</comment>
         <translation>Näytä {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="319" />
+        <location filename="../artisanlib/events.py" line="324" />
         <source>Snap</source>
         <translation>Napsahtaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="323" />
+        <location filename="../artisanlib/events.py" line="328" />
         <source>Descr.</source>
         <translation>Kuvaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="597" />
+        <location filename="../artisanlib/events.py" line="602" />
         <source>{} Timer</source>
         <comment>CHARGE Timer</comment>
         <translation>{} Ajastin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="655" />
+        <location filename="../artisanlib/events.py" line="660" />
         <source>Time Guide</source>
         <translation>Näytä aikaopas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="692" />
+        <location filename="../artisanlib/events.py" line="697" />
         <source>Mark Last Pressed</source>
         <translation>Merkitse viimeksi painettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="696" />
+        <location filename="../artisanlib/events.py" line="701" />
         <source>Tooltips</source>
         <translation>Työkaluvinkit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="794" />
+        <location filename="../artisanlib/events.py" line="799" />
         <source>Switch Using Number Keys + Cmd</source>
         <translation>Vaihda numeronäppäimillä + Cmd</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="84" />
-        <location filename="../artisanlib/events.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="1120" />
         <source>Keyboard Control</source>
         <translation>Näppäimistön ohjaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1118" />
+        <location filename="../artisanlib/events.py" line="1123" />
         <source>Alternative Layout</source>
         <translation>Vaihtoehtoinen asettelu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1656" />
+        <location filename="../artisanlib/events.py" line="1661" />
         <source>UNDO</source>
         <translation>PERUUTA</translation>
     </message>
@@ -1439,17 +1450,6 @@ LOPPU</translation>
         <location filename="../artisanlib/ports.py" line="1472" />
         <source>OFF on DROP</source>
         <translation>POIS PÄÄLTÄ DROP</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1605" />
-        <location filename="../artisanlib/curves.py" line="1128" />
-        <location filename="../artisanlib/curves.py" line="1033" />
-        <location filename="../artisanlib/curves.py" line="1027" />
-        <location filename="../artisanlib/curves.py" line="1017" />
-        <location filename="../artisanlib/curves.py" line="999" />
-        <location filename="../artisanlib/background.py" line="74" />
-        <source>Show</source>
-        <translation>Näytä</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="431" />
@@ -1514,61 +1514,61 @@ LOPPU</translation>
         <translation>Näytä aina</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24130" />
+        <location filename="../artisanlib/main.py" line="24145" />
         <location filename="../artisanlib/roast_properties.py" line="1235" />
         <source>Heavy FC</source>
         <translation>Raskas FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24132" />
+        <location filename="../artisanlib/main.py" line="24147" />
         <location filename="../artisanlib/roast_properties.py" line="1238" />
         <source>Low FC</source>
         <translation>Matala FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24134" />
+        <location filename="../artisanlib/main.py" line="24149" />
         <location filename="../artisanlib/roast_properties.py" line="1241" />
         <source>Light Cut</source>
         <translation>Kevyt leikkaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24136" />
+        <location filename="../artisanlib/main.py" line="24151" />
         <location filename="../artisanlib/roast_properties.py" line="1244" />
         <source>Dark Cut</source>
         <translation>Tumma leikkaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24138" />
+        <location filename="../artisanlib/main.py" line="24153" />
         <location filename="../artisanlib/roast_properties.py" line="1247" />
         <source>Drops</source>
         <translation>Pisarat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24140" />
+        <location filename="../artisanlib/main.py" line="24155" />
         <location filename="../artisanlib/roast_properties.py" line="1250" />
         <source>Oily</source>
         <translation>Öljyinen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24142" />
+        <location filename="../artisanlib/main.py" line="24157" />
         <location filename="../artisanlib/roast_properties.py" line="1253" />
         <source>Uneven</source>
         <translation>Epätasainen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24144" />
+        <location filename="../artisanlib/main.py" line="24159" />
         <location filename="../artisanlib/roast_properties.py" line="1255" />
         <source>Tipping</source>
         <translation>Kaataminen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24146" />
+        <location filename="../artisanlib/main.py" line="24161" />
         <location filename="../artisanlib/roast_properties.py" line="1257" />
         <source>Scorching</source>
         <translation>Paahtava</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24148" />
+        <location filename="../artisanlib/main.py" line="24163" />
         <location filename="../artisanlib/roast_properties.py" line="1259" />
         <source>Divots</source>
         <translation>Divotit</translation>
@@ -1976,32 +1976,32 @@ LOPPU</translation>
         <translation>Säteittäinen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="976" />
+        <location filename="../artisanlib/alarms.py" line="1006" />
         <location filename="../artisanlib/pid_dialogs.py" line="883" />
         <source>Pop Up</source>
         <translation>Ponnahdusikkuna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="977" />
-        <location filename="../artisanlib/events.py" line="1407" />
-        <location filename="../artisanlib/events.py" line="849" />
-        <location filename="../artisanlib/events.py" line="136" />
+        <location filename="../artisanlib/alarms.py" line="1007" />
+        <location filename="../artisanlib/events.py" line="1412" />
+        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="141" />
         <location filename="../artisanlib/pid_dialogs.py" line="884" />
         <source>Call Program</source>
         <translation>Puheluohjelma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="978" />
-        <location filename="../artisanlib/events.py" line="302" />
+        <location filename="../artisanlib/alarms.py" line="1008" />
+        <location filename="../artisanlib/events.py" line="307" />
         <location filename="../artisanlib/pid_dialogs.py" line="885" />
         <source>Event Button</source>
         <translation>Tapahtumapainike</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="982" />
-        <location filename="../artisanlib/alarms.py" line="981" />
-        <location filename="../artisanlib/alarms.py" line="980" />
-        <location filename="../artisanlib/alarms.py" line="979" />
+        <location filename="../artisanlib/alarms.py" line="1012" />
+        <location filename="../artisanlib/alarms.py" line="1011" />
+        <location filename="../artisanlib/alarms.py" line="1010" />
+        <location filename="../artisanlib/alarms.py" line="1009" />
         <location filename="../artisanlib/pid_dialogs.py" line="889" />
         <location filename="../artisanlib/pid_dialogs.py" line="888" />
         <location filename="../artisanlib/pid_dialogs.py" line="887" />
@@ -2010,297 +2010,297 @@ LOPPU</translation>
         <translation>Liukusäädin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="983" />
-        <location filename="../artisanlib/alarms.py" line="921" />
+        <location filename="../artisanlib/alarms.py" line="1013" />
+        <location filename="../artisanlib/alarms.py" line="951" />
         <location filename="../artisanlib/pid_dialogs.py" line="890" />
         <source>START</source>
         <translation>ALKAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18535" />
-        <location filename="../artisanlib/alarms.py" line="990" />
-        <location filename="../artisanlib/alarms.py" line="930" />
+        <location filename="../artisanlib/canvas.py" line="18552" />
+        <location filename="../artisanlib/alarms.py" line="1020" />
+        <location filename="../artisanlib/alarms.py" line="960" />
         <location filename="../artisanlib/curves.py" line="2262" />
         <location filename="../artisanlib/roast_properties.py" line="4679" />
         <location filename="../artisanlib/roast_properties.py" line="726" />
         <location filename="../artisanlib/background.py" line="1120" />
-        <location filename="../artisanlib/events.py" line="1526" />
+        <location filename="../artisanlib/events.py" line="1531" />
         <location filename="../artisanlib/pid_dialogs.py" line="897" />
         <source>COOL END</source>
         <translation>JÄÄHDYTYS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="991" />
-        <location filename="../artisanlib/events.py" line="2980" />
+        <location filename="../artisanlib/alarms.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="2985" />
         <location filename="../artisanlib/pid_dialogs.py" line="898" />
         <source>OFF</source>
         <translation>VINOSSA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="993" />
+        <location filename="../artisanlib/alarms.py" line="1023" />
         <location filename="../artisanlib/pid_dialogs.py" line="900" />
         <source>RampSoak ON</source>
         <translation>Ramppi Liota PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="994" />
+        <location filename="../artisanlib/alarms.py" line="1024" />
         <location filename="../artisanlib/pid_dialogs.py" line="901" />
         <source>RampSoak OFF</source>
         <translation type="unfinished">RampSoak POIS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="995" />
+        <location filename="../artisanlib/alarms.py" line="1025" />
         <location filename="../artisanlib/pid_dialogs.py" line="902" />
         <source>PID ON</source>
         <translation>PID PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="996" />
+        <location filename="../artisanlib/alarms.py" line="1026" />
         <location filename="../artisanlib/pid_dialogs.py" line="903" />
         <source>PID OFF</source>
         <translation>PID POIS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="997" />
+        <location filename="../artisanlib/alarms.py" line="1027" />
         <location filename="../artisanlib/pid_dialogs.py" line="904" />
         <source>SV</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12482" />
-        <location filename="../artisanlib/alarms.py" line="998" />
+        <location filename="../artisanlib/main.py" line="12483" />
+        <location filename="../artisanlib/alarms.py" line="1028" />
         <location filename="../artisanlib/pid_dialogs.py" line="905" />
         <source>Playback ON</source>
         <translation>Toisto PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12484" />
-        <location filename="../artisanlib/alarms.py" line="999" />
+        <location filename="../artisanlib/main.py" line="12485" />
+        <location filename="../artisanlib/alarms.py" line="1029" />
         <location filename="../artisanlib/pid_dialogs.py" line="906" />
         <source>Playback OFF</source>
         <translation>Toisto POIS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1000" />
+        <location filename="../artisanlib/alarms.py" line="1030" />
         <location filename="../artisanlib/pid_dialogs.py" line="907" />
         <source>Set Canvas Color</source>
         <translation>Aseta kankaan väri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1001" />
+        <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="908" />
         <source>Reset Canvas Color</source>
         <translation>Nollaa kankaan väri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1406" />
-        <location filename="../artisanlib/events.py" line="846" />
-        <location filename="../artisanlib/events.py" line="135" />
+        <location filename="../artisanlib/events.py" line="1411" />
+        <location filename="../artisanlib/events.py" line="851" />
+        <location filename="../artisanlib/events.py" line="140" />
         <source>Serial Command</source>
         <translation>Sarjakomento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="137" />
+        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="142" />
         <source>Multiple Event</source>
         <translation>Useita tapahtumia</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1408" />
-        <location filename="../artisanlib/events.py" line="847" />
-        <location filename="../artisanlib/events.py" line="138" />
-        <source>Modbus Command</source>
-        <translation>Modbus-komento</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1409" />
-        <location filename="../artisanlib/events.py" line="848" />
-        <location filename="../artisanlib/events.py" line="139" />
-        <source>DTA Command</source>
-        <translation>DTA-komento</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1410" />
-        <location filename="../artisanlib/events.py" line="856" />
-        <location filename="../artisanlib/events.py" line="140" />
-        <source>IO Command</source>
-        <translation>IO-komento</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1411" />
-        <location filename="../artisanlib/events.py" line="850" />
-        <location filename="../artisanlib/events.py" line="141" />
-        <source>Hottop Heater</source>
-        <translation>Lämmitin Hottop</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1412" />
-        <location filename="../artisanlib/events.py" line="851" />
-        <location filename="../artisanlib/events.py" line="142" />
-        <source>Hottop Fan</source>
-        <translation>Hottop-tuuletin</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1413" />
         <location filename="../artisanlib/events.py" line="852" />
         <location filename="../artisanlib/events.py" line="143" />
-        <source>Hottop Command</source>
-        <translation>Hottop-komento</translation>
+        <source>Modbus Command</source>
+        <translation>Modbus-komento</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1414" />
+        <location filename="../artisanlib/events.py" line="853" />
         <location filename="../artisanlib/events.py" line="144" />
-        <source>p-i-d</source>
-        <translation />
+        <source>DTA Command</source>
+        <translation>DTA-komento</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1415" />
-        <location filename="../artisanlib/events.py" line="853" />
+        <location filename="../artisanlib/events.py" line="861" />
         <location filename="../artisanlib/events.py" line="145" />
-        <source>Fuji Command</source>
-        <translation>Fuji-komento</translation>
+        <source>IO Command</source>
+        <translation>IO-komento</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1416" />
-        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="855" />
         <location filename="../artisanlib/events.py" line="146" />
-        <source>PWM Command</source>
-        <translation>PWM-komento</translation>
+        <source>Hottop Heater</source>
+        <translation>Lämmitin Hottop</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1417" />
-        <location filename="../artisanlib/events.py" line="855" />
+        <location filename="../artisanlib/events.py" line="856" />
         <location filename="../artisanlib/events.py" line="147" />
-        <source>VOUT Command</source>
-        <translation>VOUT-komento</translation>
+        <source>Hottop Fan</source>
+        <translation>Hottop-tuuletin</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1418" />
         <location filename="../artisanlib/events.py" line="857" />
         <location filename="../artisanlib/events.py" line="148" />
+        <source>Hottop Command</source>
+        <translation>Hottop-komento</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1419" />
+        <location filename="../artisanlib/events.py" line="149" />
+        <source>p-i-d</source>
+        <translation />
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1420" />
+        <location filename="../artisanlib/events.py" line="858" />
+        <location filename="../artisanlib/events.py" line="150" />
+        <source>Fuji Command</source>
+        <translation>Fuji-komento</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1421" />
+        <location filename="../artisanlib/events.py" line="859" />
+        <location filename="../artisanlib/events.py" line="151" />
+        <source>PWM Command</source>
+        <translation>PWM-komento</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1422" />
+        <location filename="../artisanlib/events.py" line="860" />
+        <location filename="../artisanlib/events.py" line="152" />
+        <source>VOUT Command</source>
+        <translation>VOUT-komento</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1423" />
+        <location filename="../artisanlib/events.py" line="862" />
+        <location filename="../artisanlib/events.py" line="153" />
         <source>S7 Command</source>
         <translation>S7-komento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1419" />
-        <location filename="../artisanlib/events.py" line="858" />
-        <location filename="../artisanlib/events.py" line="149" />
+        <location filename="../artisanlib/events.py" line="1424" />
+        <location filename="../artisanlib/events.py" line="863" />
+        <location filename="../artisanlib/events.py" line="154" />
         <source>Aillio R1 Heater</source>
         <translation>Aillio R1 -lämmitin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1420" />
-        <location filename="../artisanlib/events.py" line="859" />
-        <location filename="../artisanlib/events.py" line="150" />
+        <location filename="../artisanlib/events.py" line="1425" />
+        <location filename="../artisanlib/events.py" line="864" />
+        <location filename="../artisanlib/events.py" line="155" />
         <source>Aillio R1 Fan</source>
         <translation>Aillio R1 -tuuletin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1421" />
-        <location filename="../artisanlib/events.py" line="860" />
-        <location filename="../artisanlib/events.py" line="151" />
+        <location filename="../artisanlib/events.py" line="1426" />
+        <location filename="../artisanlib/events.py" line="865" />
+        <location filename="../artisanlib/events.py" line="156" />
         <source>Aillio R1 Drum</source>
         <translation>Aillio R1 -rumpu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1422" />
-        <location filename="../artisanlib/events.py" line="152" />
+        <location filename="../artisanlib/events.py" line="1427" />
+        <location filename="../artisanlib/events.py" line="157" />
         <source>Aillio R1 Command</source>
         <translation>Aillio R1 -komento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1423" />
-        <location filename="../artisanlib/events.py" line="861" />
-        <location filename="../artisanlib/events.py" line="153" />
+        <location filename="../artisanlib/events.py" line="1428" />
+        <location filename="../artisanlib/events.py" line="866" />
+        <location filename="../artisanlib/events.py" line="158" />
         <source>Artisan Command</source>
         <translation>Käsityöläiskomento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1424" />
-        <location filename="../artisanlib/events.py" line="862" />
-        <location filename="../artisanlib/events.py" line="154" />
+        <location filename="../artisanlib/events.py" line="1429" />
+        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="159" />
         <source>RC Command</source>
         <translation>RC-komento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1426" />
-        <location filename="../artisanlib/events.py" line="863" />
-        <location filename="../artisanlib/events.py" line="155" />
+        <location filename="../artisanlib/events.py" line="1431" />
+        <location filename="../artisanlib/events.py" line="868" />
+        <location filename="../artisanlib/events.py" line="160" />
         <source>WebSocket Command</source>
         <translation>WebSocket-komento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="864" />
-        <location filename="../artisanlib/events.py" line="156" />
+        <location filename="../artisanlib/events.py" line="869" />
+        <location filename="../artisanlib/events.py" line="161" />
         <source>Stepper Command</source>
         <translation>Stepper-komento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="342" />
+        <location filename="../artisanlib/events.py" line="347" />
         <source>Flag</source>
         <translation>Lippu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="343" />
+        <location filename="../artisanlib/events.py" line="348" />
         <source>Bar</source>
         <translation>Baari</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="344" />
+        <location filename="../artisanlib/events.py" line="349" />
         <source>Step</source>
         <translation>Vaihe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="345" />
+        <location filename="../artisanlib/events.py" line="350" />
         <source>Step+</source>
         <translation>Vaihe +</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="346" />
+        <location filename="../artisanlib/events.py" line="351" />
         <source>Combo</source>
         <translation>Yhdistelmä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Standard</source>
         <translation>Vakio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Sensitive</source>
         <translation>Herkkä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="686" />
+        <location filename="../artisanlib/events.py" line="691" />
         <source>tiny</source>
         <translation>pikkuruinen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="687" />
+        <location filename="../artisanlib/events.py" line="692" />
         <source>small</source>
         <translation>pieni</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="688" />
+        <location filename="../artisanlib/events.py" line="693" />
         <source>large</source>
         <translation>suuri</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2377" />
-        <location filename="../artisanlib/events.py" line="1235" />
+        <location filename="../artisanlib/events.py" line="1240" />
         <source>ET</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2378" />
-        <location filename="../artisanlib/events.py" line="1236" />
+        <location filename="../artisanlib/events.py" line="1241" />
         <source>BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="920" />
-        <location filename="../artisanlib/alarms.py" line="889" />
-        <location filename="../artisanlib/events.py" line="2981" />
+        <location filename="../artisanlib/alarms.py" line="950" />
+        <location filename="../artisanlib/alarms.py" line="919" />
+        <location filename="../artisanlib/events.py" line="2986" />
         <source>ON</source>
         <translation>PÄÄLLÄ</translation>
     </message>
@@ -2442,12 +2442,12 @@ LOPPU</translation>
         <translation>Paino Vihreä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="923" />
+        <location filename="../artisanlib/alarms.py" line="953" />
         <source>TP</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="931" />
+        <location filename="../artisanlib/alarms.py" line="961" />
         <source>If Alarm</source>
         <translation>Jos hälytys</translation>
     </message>
@@ -2567,57 +2567,6 @@ LOPPU</translation>
 </context><context>
     <name>Contextual Menu</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18304" />
-        <source>Add point</source>
-        <translation>Lisää piste</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18308" />
-        <source>Remove point</source>
-        <translation>Poista piste</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18314" />
-        <source>Load points</source>
-        <translation>Latauspisteet</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18318" />
-        <source>Save points</source>
-        <translation>Tallenna pisteitä</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18324" />
-        <source>Reset</source>
-        <translation type="unfinished">Nollaa</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18328" />
-        <source>Config...</source>
-        <translation>Konfig...</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19142" />
-        <location filename="../artisanlib/canvas.py" line="18334" />
-        <source>Exit</source>
-        <translation>Uloskäynti</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19126" />
-        <source>Add to cupping notes</source>
-        <translation>Lisää kuppausmuistiinpanoihin</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19130" />
-        <source>Add to roasting notes</source>
-        <translation>Lisää paahtamiseen</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19136" />
-        <source>Edit</source>
-        <translation>Muokata</translation>
-    </message>
-    <message>
         <location filename="../plus/schedule.py" line="1579" />
         <source>All batches prepared</source>
         <translation>Kaikki erät valmisteltuina</translation>
@@ -2646,6 +2595,57 @@ LOPPU</translation>
         <location filename="../plus/schedule.py" line="1609" />
         <source>Hide</source>
         <translation>Piilottaa</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18321" />
+        <source>Add point</source>
+        <translation>Lisää piste</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18325" />
+        <source>Remove point</source>
+        <translation>Poista piste</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18331" />
+        <source>Load points</source>
+        <translation>Latauspisteet</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18335" />
+        <source>Save points</source>
+        <translation>Tallenna pisteitä</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18341" />
+        <source>Reset</source>
+        <translation type="unfinished">Nollaa</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18345" />
+        <source>Config...</source>
+        <translation>Konfig...</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19159" />
+        <location filename="../artisanlib/canvas.py" line="18351" />
+        <source>Exit</source>
+        <translation>Uloskäynti</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19143" />
+        <source>Add to cupping notes</source>
+        <translation>Lisää kuppausmuistiinpanoihin</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19147" />
+        <source>Add to roasting notes</source>
+        <translation>Lisää paahtamiseen</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19153" />
+        <source>Edit</source>
+        <translation>Muokata</translation>
     </message>
     <message>
         <source>Reset Designer</source>
@@ -3991,98 +3991,98 @@ LOPPU</translation>
 </context><context>
     <name>Error Message</name>
     <message>
-        <location filename="../artisanlib/main.py" line="27285" />
-        <location filename="../artisanlib/main.py" line="27248" />
-        <location filename="../artisanlib/main.py" line="27105" />
-        <location filename="../artisanlib/main.py" line="26753" />
-        <location filename="../artisanlib/main.py" line="26683" />
-        <location filename="../artisanlib/main.py" line="26632" />
-        <location filename="../artisanlib/main.py" line="26491" />
-        <location filename="../artisanlib/main.py" line="26335" />
-        <location filename="../artisanlib/main.py" line="26207" />
-        <location filename="../artisanlib/main.py" line="26127" />
-        <location filename="../artisanlib/main.py" line="24113" />
-        <location filename="../artisanlib/main.py" line="23538" />
-        <location filename="../artisanlib/main.py" line="22157" />
-        <location filename="../artisanlib/main.py" line="17394" />
-        <location filename="../artisanlib/main.py" line="14709" />
-        <location filename="../artisanlib/main.py" line="13973" />
+        <location filename="../artisanlib/main.py" line="27300" />
+        <location filename="../artisanlib/main.py" line="27263" />
+        <location filename="../artisanlib/main.py" line="27120" />
+        <location filename="../artisanlib/main.py" line="26768" />
+        <location filename="../artisanlib/main.py" line="26698" />
+        <location filename="../artisanlib/main.py" line="26647" />
+        <location filename="../artisanlib/main.py" line="26506" />
+        <location filename="../artisanlib/main.py" line="26350" />
+        <location filename="../artisanlib/main.py" line="26222" />
+        <location filename="../artisanlib/main.py" line="26142" />
+        <location filename="../artisanlib/main.py" line="24128" />
+        <location filename="../artisanlib/main.py" line="23553" />
+        <location filename="../artisanlib/main.py" line="22172" />
+        <location filename="../artisanlib/main.py" line="17401" />
+        <location filename="../artisanlib/main.py" line="14714" />
+        <location filename="../artisanlib/main.py" line="13978" />
         <location filename="../artisanlib/wheels.py" line="826" />
         <source>IO Error:</source>
         <translation>IO-virhe:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19316" />
-        <location filename="../artisanlib/canvas.py" line="18866" />
-        <location filename="../artisanlib/canvas.py" line="18752" />
-        <location filename="../artisanlib/canvas.py" line="18710" />
-        <location filename="../artisanlib/canvas.py" line="18605" />
-        <location filename="../artisanlib/canvas.py" line="18587" />
-        <location filename="../artisanlib/canvas.py" line="17799" />
-        <location filename="../artisanlib/canvas.py" line="17776" />
-        <location filename="../artisanlib/canvas.py" line="17488" />
-        <location filename="../artisanlib/canvas.py" line="17462" />
-        <location filename="../artisanlib/canvas.py" line="17277" />
-        <location filename="../artisanlib/canvas.py" line="17114" />
-        <location filename="../artisanlib/canvas.py" line="17057" />
-        <location filename="../artisanlib/canvas.py" line="17027" />
-        <location filename="../artisanlib/canvas.py" line="16394" />
-        <location filename="../artisanlib/canvas.py" line="16354" />
-        <location filename="../artisanlib/canvas.py" line="16089" />
-        <location filename="../artisanlib/canvas.py" line="15800" />
-        <location filename="../artisanlib/canvas.py" line="15706" />
-        <location filename="../artisanlib/canvas.py" line="15477" />
-        <location filename="../artisanlib/canvas.py" line="15288" />
-        <location filename="../artisanlib/canvas.py" line="15153" />
-        <location filename="../artisanlib/canvas.py" line="14926" />
-        <location filename="../artisanlib/canvas.py" line="14808" />
-        <location filename="../artisanlib/canvas.py" line="14696" />
-        <location filename="../artisanlib/canvas.py" line="14588" />
-        <location filename="../artisanlib/canvas.py" line="14473" />
-        <location filename="../artisanlib/canvas.py" line="14388" />
-        <location filename="../artisanlib/canvas.py" line="14328" />
-        <location filename="../artisanlib/canvas.py" line="14133" />
-        <location filename="../artisanlib/canvas.py" line="14065" />
-        <location filename="../artisanlib/canvas.py" line="13495" />
-        <location filename="../artisanlib/canvas.py" line="13438" />
-        <location filename="../artisanlib/canvas.py" line="13208" />
-        <location filename="../artisanlib/canvas.py" line="13109" />
-        <location filename="../artisanlib/canvas.py" line="13096" />
-        <location filename="../artisanlib/canvas.py" line="11999" />
-        <location filename="../artisanlib/canvas.py" line="11763" />
-        <location filename="../artisanlib/canvas.py" line="11517" />
-        <location filename="../artisanlib/canvas.py" line="11476" />
-        <location filename="../artisanlib/canvas.py" line="11431" />
-        <location filename="../artisanlib/canvas.py" line="11176" />
-        <location filename="../artisanlib/canvas.py" line="11114" />
-        <location filename="../artisanlib/canvas.py" line="10870" />
-        <location filename="../artisanlib/canvas.py" line="10812" />
-        <location filename="../artisanlib/canvas.py" line="10431" />
-        <location filename="../artisanlib/canvas.py" line="10391" />
-        <location filename="../artisanlib/canvas.py" line="10351" />
-        <location filename="../artisanlib/canvas.py" line="10310" />
-        <location filename="../artisanlib/canvas.py" line="9859" />
-        <location filename="../artisanlib/canvas.py" line="9823" />
-        <location filename="../artisanlib/canvas.py" line="9787" />
-        <location filename="../artisanlib/canvas.py" line="9751" />
-        <location filename="../artisanlib/canvas.py" line="8971" />
-        <location filename="../artisanlib/canvas.py" line="8917" />
-        <location filename="../artisanlib/canvas.py" line="8573" />
-        <location filename="../artisanlib/canvas.py" line="8500" />
-        <location filename="../artisanlib/canvas.py" line="8085" />
-        <location filename="../artisanlib/canvas.py" line="7740" />
-        <location filename="../artisanlib/canvas.py" line="7488" />
-        <location filename="../artisanlib/canvas.py" line="6669" />
-        <location filename="../artisanlib/canvas.py" line="6483" />
-        <location filename="../artisanlib/canvas.py" line="6155" />
-        <location filename="../artisanlib/canvas.py" line="6137" />
-        <location filename="../artisanlib/canvas.py" line="6112" />
-        <location filename="../artisanlib/canvas.py" line="5755" />
-        <location filename="../artisanlib/canvas.py" line="5628" />
-        <location filename="../artisanlib/canvas.py" line="5614" />
-        <location filename="../artisanlib/canvas.py" line="5171" />
-        <location filename="../artisanlib/canvas.py" line="5158" />
-        <location filename="../artisanlib/canvas.py" line="4386" />
+        <location filename="../artisanlib/canvas.py" line="19333" />
+        <location filename="../artisanlib/canvas.py" line="18883" />
+        <location filename="../artisanlib/canvas.py" line="18769" />
+        <location filename="../artisanlib/canvas.py" line="18727" />
+        <location filename="../artisanlib/canvas.py" line="18622" />
+        <location filename="../artisanlib/canvas.py" line="18604" />
+        <location filename="../artisanlib/canvas.py" line="17816" />
+        <location filename="../artisanlib/canvas.py" line="17793" />
+        <location filename="../artisanlib/canvas.py" line="17505" />
+        <location filename="../artisanlib/canvas.py" line="17479" />
+        <location filename="../artisanlib/canvas.py" line="17294" />
+        <location filename="../artisanlib/canvas.py" line="17131" />
+        <location filename="../artisanlib/canvas.py" line="17074" />
+        <location filename="../artisanlib/canvas.py" line="17044" />
+        <location filename="../artisanlib/canvas.py" line="16411" />
+        <location filename="../artisanlib/canvas.py" line="16371" />
+        <location filename="../artisanlib/canvas.py" line="16112" />
+        <location filename="../artisanlib/canvas.py" line="15814" />
+        <location filename="../artisanlib/canvas.py" line="15720" />
+        <location filename="../artisanlib/canvas.py" line="15491" />
+        <location filename="../artisanlib/canvas.py" line="15302" />
+        <location filename="../artisanlib/canvas.py" line="15167" />
+        <location filename="../artisanlib/canvas.py" line="14940" />
+        <location filename="../artisanlib/canvas.py" line="14822" />
+        <location filename="../artisanlib/canvas.py" line="14710" />
+        <location filename="../artisanlib/canvas.py" line="14602" />
+        <location filename="../artisanlib/canvas.py" line="14487" />
+        <location filename="../artisanlib/canvas.py" line="14402" />
+        <location filename="../artisanlib/canvas.py" line="14342" />
+        <location filename="../artisanlib/canvas.py" line="14145" />
+        <location filename="../artisanlib/canvas.py" line="14077" />
+        <location filename="../artisanlib/canvas.py" line="13507" />
+        <location filename="../artisanlib/canvas.py" line="13450" />
+        <location filename="../artisanlib/canvas.py" line="13220" />
+        <location filename="../artisanlib/canvas.py" line="13121" />
+        <location filename="../artisanlib/canvas.py" line="13108" />
+        <location filename="../artisanlib/canvas.py" line="12005" />
+        <location filename="../artisanlib/canvas.py" line="11769" />
+        <location filename="../artisanlib/canvas.py" line="11523" />
+        <location filename="../artisanlib/canvas.py" line="11482" />
+        <location filename="../artisanlib/canvas.py" line="11437" />
+        <location filename="../artisanlib/canvas.py" line="11182" />
+        <location filename="../artisanlib/canvas.py" line="11120" />
+        <location filename="../artisanlib/canvas.py" line="10876" />
+        <location filename="../artisanlib/canvas.py" line="10818" />
+        <location filename="../artisanlib/canvas.py" line="10437" />
+        <location filename="../artisanlib/canvas.py" line="10397" />
+        <location filename="../artisanlib/canvas.py" line="10357" />
+        <location filename="../artisanlib/canvas.py" line="10316" />
+        <location filename="../artisanlib/canvas.py" line="9865" />
+        <location filename="../artisanlib/canvas.py" line="9829" />
+        <location filename="../artisanlib/canvas.py" line="9793" />
+        <location filename="../artisanlib/canvas.py" line="9757" />
+        <location filename="../artisanlib/canvas.py" line="8977" />
+        <location filename="../artisanlib/canvas.py" line="8923" />
+        <location filename="../artisanlib/canvas.py" line="8579" />
+        <location filename="../artisanlib/canvas.py" line="8506" />
+        <location filename="../artisanlib/canvas.py" line="8091" />
+        <location filename="../artisanlib/canvas.py" line="7743" />
+        <location filename="../artisanlib/canvas.py" line="7491" />
+        <location filename="../artisanlib/canvas.py" line="6672" />
+        <location filename="../artisanlib/canvas.py" line="6486" />
+        <location filename="../artisanlib/canvas.py" line="6158" />
+        <location filename="../artisanlib/canvas.py" line="6140" />
+        <location filename="../artisanlib/canvas.py" line="6115" />
+        <location filename="../artisanlib/canvas.py" line="5757" />
+        <location filename="../artisanlib/canvas.py" line="5630" />
+        <location filename="../artisanlib/canvas.py" line="5616" />
+        <location filename="../artisanlib/canvas.py" line="5173" />
+        <location filename="../artisanlib/canvas.py" line="5160" />
+        <location filename="../artisanlib/canvas.py" line="4388" />
         <location filename="../artisanlib/canvas.py" line="4014" />
         <location filename="../artisanlib/canvas.py" line="3583" />
         <location filename="../artisanlib/canvas.py" line="3136" />
@@ -4096,82 +4096,82 @@ LOPPU</translation>
         <location filename="../artisanlib/devices.py" line="3370" />
         <location filename="../artisanlib/devices.py" line="3355" />
         <location filename="../artisanlib/devices.py" line="3157" />
-        <location filename="../artisanlib/main.py" line="27829" />
-        <location filename="../artisanlib/main.py" line="27720" />
-        <location filename="../artisanlib/main.py" line="27544" />
-        <location filename="../artisanlib/main.py" line="27530" />
-        <location filename="../artisanlib/main.py" line="27290" />
-        <location filename="../artisanlib/main.py" line="27253" />
-        <location filename="../artisanlib/main.py" line="26763" />
-        <location filename="../artisanlib/main.py" line="26497" />
-        <location filename="../artisanlib/main.py" line="26341" />
-        <location filename="../artisanlib/main.py" line="26294" />
-        <location filename="../artisanlib/main.py" line="26213" />
-        <location filename="../artisanlib/main.py" line="26133" />
-        <location filename="../artisanlib/main.py" line="25502" />
-        <location filename="../artisanlib/main.py" line="25283" />
-        <location filename="../artisanlib/main.py" line="24756" />
-        <location filename="../artisanlib/main.py" line="24602" />
-        <location filename="../artisanlib/main.py" line="24124" />
-        <location filename="../artisanlib/main.py" line="23802" />
-        <location filename="../artisanlib/main.py" line="23797" />
-        <location filename="../artisanlib/main.py" line="23728" />
-        <location filename="../artisanlib/main.py" line="23712" />
-        <location filename="../artisanlib/main.py" line="23467" />
-        <location filename="../artisanlib/main.py" line="23311" />
-        <location filename="../artisanlib/main.py" line="23176" />
-        <location filename="../artisanlib/main.py" line="22800" />
-        <location filename="../artisanlib/main.py" line="22400" />
-        <location filename="../artisanlib/main.py" line="22222" />
-        <location filename="../artisanlib/main.py" line="22183" />
-        <location filename="../artisanlib/main.py" line="22164" />
-        <location filename="../artisanlib/main.py" line="20230" />
-        <location filename="../artisanlib/main.py" line="17872" />
-        <location filename="../artisanlib/main.py" line="17380" />
-        <location filename="../artisanlib/main.py" line="17300" />
-        <location filename="../artisanlib/main.py" line="17281" />
-        <location filename="../artisanlib/main.py" line="17266" />
-        <location filename="../artisanlib/main.py" line="16990" />
-        <location filename="../artisanlib/main.py" line="16977" />
-        <location filename="../artisanlib/main.py" line="16923" />
-        <location filename="../artisanlib/main.py" line="16907" />
-        <location filename="../artisanlib/main.py" line="16796" />
-        <location filename="../artisanlib/main.py" line="16772" />
-        <location filename="../artisanlib/main.py" line="16754" />
-        <location filename="../artisanlib/main.py" line="15174" />
-        <location filename="../artisanlib/main.py" line="14986" />
-        <location filename="../artisanlib/main.py" line="14973" />
-        <location filename="../artisanlib/main.py" line="14934" />
-        <location filename="../artisanlib/main.py" line="14912" />
-        <location filename="../artisanlib/main.py" line="14875" />
-        <location filename="../artisanlib/main.py" line="14862" />
-        <location filename="../artisanlib/main.py" line="14735" />
-        <location filename="../artisanlib/main.py" line="14307" />
-        <location filename="../artisanlib/main.py" line="14256" />
-        <location filename="../artisanlib/main.py" line="14215" />
-        <location filename="../artisanlib/main.py" line="13991" />
-        <location filename="../artisanlib/main.py" line="13824" />
-        <location filename="../artisanlib/main.py" line="13563" />
-        <location filename="../artisanlib/main.py" line="9631" />
-        <location filename="../artisanlib/main.py" line="8895" />
-        <location filename="../artisanlib/main.py" line="8596" />
-        <location filename="../artisanlib/main.py" line="8218" />
-        <location filename="../artisanlib/main.py" line="8157" />
-        <location filename="../artisanlib/main.py" line="7858" />
-        <location filename="../artisanlib/main.py" line="7504" />
-        <location filename="../artisanlib/main.py" line="7373" />
-        <location filename="../artisanlib/main.py" line="6611" />
-        <location filename="../artisanlib/main.py" line="6222" />
-        <location filename="../artisanlib/main.py" line="6202" />
-        <location filename="../artisanlib/main.py" line="6168" />
-        <location filename="../artisanlib/main.py" line="6132" />
-        <location filename="../artisanlib/main.py" line="5415" />
-        <location filename="../artisanlib/main.py" line="5136" />
-        <location filename="../artisanlib/main.py" line="1279" />
-        <location filename="../artisanlib/alarms.py" line="1137" />
-        <location filename="../artisanlib/alarms.py" line="868" />
+        <location filename="../artisanlib/main.py" line="27844" />
+        <location filename="../artisanlib/main.py" line="27735" />
+        <location filename="../artisanlib/main.py" line="27559" />
+        <location filename="../artisanlib/main.py" line="27545" />
+        <location filename="../artisanlib/main.py" line="27305" />
+        <location filename="../artisanlib/main.py" line="27268" />
+        <location filename="../artisanlib/main.py" line="26778" />
+        <location filename="../artisanlib/main.py" line="26512" />
+        <location filename="../artisanlib/main.py" line="26356" />
+        <location filename="../artisanlib/main.py" line="26309" />
+        <location filename="../artisanlib/main.py" line="26228" />
+        <location filename="../artisanlib/main.py" line="26148" />
+        <location filename="../artisanlib/main.py" line="25517" />
+        <location filename="../artisanlib/main.py" line="25298" />
+        <location filename="../artisanlib/main.py" line="24771" />
+        <location filename="../artisanlib/main.py" line="24617" />
+        <location filename="../artisanlib/main.py" line="24139" />
+        <location filename="../artisanlib/main.py" line="23817" />
+        <location filename="../artisanlib/main.py" line="23812" />
+        <location filename="../artisanlib/main.py" line="23743" />
+        <location filename="../artisanlib/main.py" line="23727" />
+        <location filename="../artisanlib/main.py" line="23482" />
+        <location filename="../artisanlib/main.py" line="23326" />
+        <location filename="../artisanlib/main.py" line="23191" />
+        <location filename="../artisanlib/main.py" line="22815" />
+        <location filename="../artisanlib/main.py" line="22415" />
+        <location filename="../artisanlib/main.py" line="22237" />
+        <location filename="../artisanlib/main.py" line="22198" />
+        <location filename="../artisanlib/main.py" line="22179" />
+        <location filename="../artisanlib/main.py" line="20245" />
+        <location filename="../artisanlib/main.py" line="17879" />
+        <location filename="../artisanlib/main.py" line="17387" />
+        <location filename="../artisanlib/main.py" line="17307" />
+        <location filename="../artisanlib/main.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="17273" />
+        <location filename="../artisanlib/main.py" line="16997" />
+        <location filename="../artisanlib/main.py" line="16984" />
+        <location filename="../artisanlib/main.py" line="16930" />
+        <location filename="../artisanlib/main.py" line="16914" />
+        <location filename="../artisanlib/main.py" line="16801" />
+        <location filename="../artisanlib/main.py" line="16777" />
+        <location filename="../artisanlib/main.py" line="16759" />
+        <location filename="../artisanlib/main.py" line="15179" />
+        <location filename="../artisanlib/main.py" line="14991" />
+        <location filename="../artisanlib/main.py" line="14978" />
+        <location filename="../artisanlib/main.py" line="14939" />
+        <location filename="../artisanlib/main.py" line="14917" />
+        <location filename="../artisanlib/main.py" line="14880" />
+        <location filename="../artisanlib/main.py" line="14867" />
+        <location filename="../artisanlib/main.py" line="14740" />
+        <location filename="../artisanlib/main.py" line="14312" />
+        <location filename="../artisanlib/main.py" line="14261" />
+        <location filename="../artisanlib/main.py" line="14220" />
+        <location filename="../artisanlib/main.py" line="13996" />
+        <location filename="../artisanlib/main.py" line="13829" />
+        <location filename="../artisanlib/main.py" line="13568" />
+        <location filename="../artisanlib/main.py" line="9632" />
+        <location filename="../artisanlib/main.py" line="8896" />
+        <location filename="../artisanlib/main.py" line="8595" />
+        <location filename="../artisanlib/main.py" line="8217" />
+        <location filename="../artisanlib/main.py" line="8156" />
+        <location filename="../artisanlib/main.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="7509" />
+        <location filename="../artisanlib/main.py" line="7378" />
+        <location filename="../artisanlib/main.py" line="6615" />
+        <location filename="../artisanlib/main.py" line="6226" />
+        <location filename="../artisanlib/main.py" line="6206" />
+        <location filename="../artisanlib/main.py" line="6172" />
+        <location filename="../artisanlib/main.py" line="6136" />
+        <location filename="../artisanlib/main.py" line="5417" />
+        <location filename="../artisanlib/main.py" line="5138" />
+        <location filename="../artisanlib/main.py" line="1280" />
+        <location filename="../artisanlib/alarms.py" line="1167" />
+        <location filename="../artisanlib/alarms.py" line="898" />
+        <location filename="../artisanlib/alarms.py" line="798" />
         <location filename="../artisanlib/alarms.py" line="768" />
-        <location filename="../artisanlib/alarms.py" line="738" />
         <location filename="../artisanlib/statistics.py" line="808" />
         <location filename="../artisanlib/curves.py" line="2633" />
         <location filename="../artisanlib/curves.py" line="2573" />
@@ -4195,63 +4195,63 @@ LOPPU</translation>
         <location filename="../artisanlib/roast_properties.py" line="2726" />
         <location filename="../artisanlib/ports.py" line="2051" />
         <location filename="../artisanlib/ports.py" line="2005" />
-        <location filename="../artisanlib/events.py" line="3971" />
-        <location filename="../artisanlib/comm.py" line="7588" />
-        <location filename="../artisanlib/comm.py" line="7559" />
-        <location filename="../artisanlib/comm.py" line="7448" />
-        <location filename="../artisanlib/comm.py" line="7263" />
-        <location filename="../artisanlib/comm.py" line="7049" />
-        <location filename="../artisanlib/comm.py" line="6574" />
-        <location filename="../artisanlib/comm.py" line="4762" />
-        <location filename="../artisanlib/comm.py" line="4545" />
-        <location filename="../artisanlib/comm.py" line="4475" />
-        <location filename="../artisanlib/comm.py" line="4225" />
-        <location filename="../artisanlib/comm.py" line="4103" />
-        <location filename="../artisanlib/comm.py" line="3873" />
-        <location filename="../artisanlib/comm.py" line="3789" />
-        <location filename="../artisanlib/comm.py" line="3726" />
-        <location filename="../artisanlib/comm.py" line="3677" />
-        <location filename="../artisanlib/comm.py" line="3632" />
-        <location filename="../artisanlib/comm.py" line="3572" />
-        <location filename="../artisanlib/comm.py" line="3519" />
-        <location filename="../artisanlib/comm.py" line="3458" />
-        <location filename="../artisanlib/comm.py" line="3413" />
-        <location filename="../artisanlib/comm.py" line="3205" />
-        <location filename="../artisanlib/comm.py" line="3168" />
-        <location filename="../artisanlib/comm.py" line="3141" />
-        <location filename="../artisanlib/comm.py" line="3100" />
-        <location filename="../artisanlib/comm.py" line="3077" />
-        <location filename="../artisanlib/comm.py" line="3023" />
-        <location filename="../artisanlib/comm.py" line="2975" />
-        <location filename="../artisanlib/comm.py" line="2543" />
-        <location filename="../artisanlib/comm.py" line="1031" />
+        <location filename="../artisanlib/events.py" line="3982" />
+        <location filename="../artisanlib/comm.py" line="7592" />
+        <location filename="../artisanlib/comm.py" line="7563" />
+        <location filename="../artisanlib/comm.py" line="7452" />
+        <location filename="../artisanlib/comm.py" line="7267" />
+        <location filename="../artisanlib/comm.py" line="7053" />
+        <location filename="../artisanlib/comm.py" line="6578" />
+        <location filename="../artisanlib/comm.py" line="4766" />
+        <location filename="../artisanlib/comm.py" line="4549" />
+        <location filename="../artisanlib/comm.py" line="4479" />
+        <location filename="../artisanlib/comm.py" line="4229" />
+        <location filename="../artisanlib/comm.py" line="4107" />
+        <location filename="../artisanlib/comm.py" line="3877" />
+        <location filename="../artisanlib/comm.py" line="3793" />
+        <location filename="../artisanlib/comm.py" line="3730" />
+        <location filename="../artisanlib/comm.py" line="3681" />
+        <location filename="../artisanlib/comm.py" line="3636" />
+        <location filename="../artisanlib/comm.py" line="3576" />
+        <location filename="../artisanlib/comm.py" line="3523" />
+        <location filename="../artisanlib/comm.py" line="3462" />
+        <location filename="../artisanlib/comm.py" line="3417" />
+        <location filename="../artisanlib/comm.py" line="3209" />
+        <location filename="../artisanlib/comm.py" line="3172" />
+        <location filename="../artisanlib/comm.py" line="3145" />
+        <location filename="../artisanlib/comm.py" line="3104" />
+        <location filename="../artisanlib/comm.py" line="3081" />
+        <location filename="../artisanlib/comm.py" line="3027" />
+        <location filename="../artisanlib/comm.py" line="2979" />
+        <location filename="../artisanlib/comm.py" line="2547" />
+        <location filename="../artisanlib/comm.py" line="1035" />
         <location filename="../artisanlib/comm.py" line="655" />
         <location filename="../artisanlib/comm.py" line="651" />
         <location filename="../artisanlib/comm.py" line="647" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4645" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3607" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3540" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2654" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2420" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2415" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2392" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2390" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1979" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1912" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1855" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1569" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4646" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3608" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3541" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2655" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2448" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2421" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2416" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2393" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2391" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1980" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1856" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1570" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1538" />
         <location filename="../artisanlib/comparator.py" line="1630" />
-        <location filename="../artisanlib/wsport.py" line="413" />
+        <location filename="../artisanlib/wsport.py" line="425" />
         <source>Exception:</source>
         <translation>Poikkeus:</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1059" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4865" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2832" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4866" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2833" />
         <source>Segment values could not be written into PID</source>
         <translation>Segmenttien arvoja ei voitu kirjoittaa PID:hen</translation>
     </message>
@@ -4273,140 +4273,140 @@ LOPPU</translation>
         <translation>RX-tietoja ei vastaanotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7666" />
-        <location filename="../artisanlib/comm.py" line="7658" />
-        <location filename="../artisanlib/comm.py" line="7641" />
-        <location filename="../artisanlib/comm.py" line="2842" />
-        <location filename="../artisanlib/comm.py" line="970" />
+        <location filename="../artisanlib/comm.py" line="7670" />
+        <location filename="../artisanlib/comm.py" line="7662" />
+        <location filename="../artisanlib/comm.py" line="7645" />
+        <location filename="../artisanlib/comm.py" line="2846" />
+        <location filename="../artisanlib/comm.py" line="974" />
         <location filename="../artisanlib/comm.py" line="670" />
         <source>Serial Exception:</source>
         <translation>Sarjapoikkeus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="964" />
+        <location filename="../artisanlib/comm.py" line="968" />
         <source>DTAcommand(): {0} bytes received but 15 needed</source>
         <translation>DTAcommand(): {0} tavua vastaanotettu, mutta 15 tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="1033" />
+        <location filename="../artisanlib/comm.py" line="1037" />
         <source>callprogram() received:</source>
         <translation>callprogram() vastaanotettu:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2520" />
+        <location filename="../artisanlib/comm.py" line="2524" />
         <source>Extech755pressure(): conversion error, {0} bytes received</source>
         <translation>Extech755pressure(): muunnosvirhe, {0} tavua vastaanotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2531" />
+        <location filename="../artisanlib/comm.py" line="2535" />
         <source>Extech755pressure(): {0} bytes received but 10 needed</source>
         <translation>Extech755pressure(): {0} tavua vastaanotettu, mutta 10 tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2842" />
+        <location filename="../artisanlib/comm.py" line="2846" />
         <source>Unable to open serial port</source>
         <translation>Sarjaportin avaaminen ei onnistu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2969" />
+        <location filename="../artisanlib/comm.py" line="2973" />
         <source>MS6514temperature(): {0} bytes received but 18 needed</source>
         <translation>MS6514temperature(): {0} tavua vastaanotettu, mutta 18 tavua tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3017" />
+        <location filename="../artisanlib/comm.py" line="3021" />
         <source>DT301temperature(): {0} bytes received but 11 needed</source>
         <translation>DT301temperature(): {0} tavua vastaanotettu, mutta 11 tavua tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3135" />
+        <location filename="../artisanlib/comm.py" line="3139" />
         <source>HH806AUtemperature(): {0} bytes received</source>
         <translation>HH806AUtemperature(): {0} tavua vastaanotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3181" />
+        <location filename="../artisanlib/comm.py" line="3185" />
         <source>HH806Wtemperature(): Unable to initiate device</source>
         <translation>HH806Wtemperature(): Laitetta ei voi käynnistää</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3408" />
+        <location filename="../artisanlib/comm.py" line="3412" />
         <source>HH506RAGetID: {0} bytes received but 5 needed</source>
         <translation>HH506RAGetID: {0} tavua vastaanotettu, mutta 5 tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3427" />
+        <location filename="../artisanlib/comm.py" line="3431" />
         <source>HH506RAtemperature(): Unable to get id from HH506RA device </source>
         <translation>HH506RAtemperature(): Tunnuksia ei saada HH506RA-laitteesta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3452" />
+        <location filename="../artisanlib/comm.py" line="3456" />
         <source>HH506RAtemperature(): {0} bytes received but 14 needed</source>
         <translation>HH506RAtemperature(): {0} tavua vastaanotettu, mutta 14 tavua tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3511" />
+        <location filename="../artisanlib/comm.py" line="3515" />
         <source>TA612C(): {0} bytes received but 13 needed</source>
         <translation>TA612C(): {0} tavua vastaanotettu, mutta 13 tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3564" />
+        <location filename="../artisanlib/comm.py" line="3568" />
         <source>CENTER302temperature(): {0} bytes received but 7 needed</source>
         <translation>CENTER302temperature(): {0} tavua vastaanotettu, mutta 7 tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3624" />
+        <location filename="../artisanlib/comm.py" line="3628" />
         <source>CENTER303temperature(): {0} bytes received but 8 needed</source>
         <translation>CENTER303temperature(): {0} tavua vastaanotettu, mutta 8 tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3668" />
+        <location filename="../artisanlib/comm.py" line="3672" />
         <source>VOLTCRAFTPL125T2temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T2temperature(): {0} tavua vastaanotettu, mutta 26 tavua tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3717" />
+        <location filename="../artisanlib/comm.py" line="3721" />
         <source>VOLTCRAFTPL125T4temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T4temperature(): {0} tavua vastaanotettu, mutta 26 tavua tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3780" />
+        <location filename="../artisanlib/comm.py" line="3784" />
         <source>CENTER306temperature(): {0} bytes received but 10 needed</source>
         <translation>CENTER306temperature(): {0} tavua vastaanotettu, mutta 10 tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3867" />
+        <location filename="../artisanlib/comm.py" line="3871" />
         <source>CENTER309temperature(): {0} bytes received but 45 needed</source>
         <translation>CENTER309temperature(): {0} tavua vastaanotettu, mutta 45 tavua tarvitaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7108" />
+        <location filename="../artisanlib/comm.py" line="7112" />
         <source>Arduino could not set channels</source>
         <translation>Arduino ei voinut asettaa kanavia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7124" />
+        <location filename="../artisanlib/comm.py" line="7128" />
         <source>Arduino could not set temperature unit</source>
         <translation>Arduino ei voinut asettaa lämpötilayksikköä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7134" />
+        <location filename="../artisanlib/comm.py" line="7138" />
         <source>Arduino could not set filters</source>
         <translation>Arduino ei voinut asettaa suodattimia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19310" />
-        <location filename="../artisanlib/canvas.py" line="18861" />
-        <location filename="../artisanlib/canvas.py" line="17483" />
-        <location filename="../artisanlib/canvas.py" line="17457" />
-        <location filename="../artisanlib/canvas.py" line="17271" />
-        <location filename="../artisanlib/main.py" line="26758" />
-        <location filename="../artisanlib/main.py" line="26493" />
-        <location filename="../artisanlib/main.py" line="26337" />
-        <location filename="../artisanlib/main.py" line="26209" />
-        <location filename="../artisanlib/main.py" line="26129" />
-        <location filename="../artisanlib/main.py" line="14729" />
-        <location filename="../artisanlib/main.py" line="13987" />
-        <location filename="../artisanlib/comm.py" line="7542" />
-        <location filename="../artisanlib/comm.py" line="7439" />
+        <location filename="../artisanlib/canvas.py" line="19327" />
+        <location filename="../artisanlib/canvas.py" line="18878" />
+        <location filename="../artisanlib/canvas.py" line="17500" />
+        <location filename="../artisanlib/canvas.py" line="17474" />
+        <location filename="../artisanlib/canvas.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="26773" />
+        <location filename="../artisanlib/main.py" line="26508" />
+        <location filename="../artisanlib/main.py" line="26352" />
+        <location filename="../artisanlib/main.py" line="26224" />
+        <location filename="../artisanlib/main.py" line="26144" />
+        <location filename="../artisanlib/main.py" line="14734" />
+        <location filename="../artisanlib/main.py" line="13992" />
+        <location filename="../artisanlib/comm.py" line="7546" />
+        <location filename="../artisanlib/comm.py" line="7443" />
         <source>Value Error:</source>
         <translation>Arvovirhe:</translation>
     </message>
@@ -4451,25 +4451,25 @@ LOPPU</translation>
         <translation>Modbus-virhe: yhdistäminen epäonnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="767" />
-        <location filename="../artisanlib/modbusport.py" line="741" />
-        <location filename="../artisanlib/modbusport.py" line="716" />
-        <location filename="../artisanlib/modbusport.py" line="689" />
-        <location filename="../artisanlib/modbusport.py" line="653" />
-        <location filename="../artisanlib/modbusport.py" line="622" />
-        <location filename="../artisanlib/modbusport.py" line="580" />
-        <location filename="../artisanlib/modbusport.py" line="556" />
+        <location filename="../artisanlib/modbusport.py" line="768" />
+        <location filename="../artisanlib/modbusport.py" line="742" />
+        <location filename="../artisanlib/modbusport.py" line="717" />
+        <location filename="../artisanlib/modbusport.py" line="690" />
+        <location filename="../artisanlib/modbusport.py" line="654" />
+        <location filename="../artisanlib/modbusport.py" line="623" />
+        <location filename="../artisanlib/modbusport.py" line="581" />
+        <location filename="../artisanlib/modbusport.py" line="557" />
         <location filename="../artisanlib/modbusport.py" line="385" />
         <source>Modbus Error:</source>
         <translation>Modbus-virhe:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="1085" />
-        <location filename="../artisanlib/modbusport.py" line="1041" />
-        <location filename="../artisanlib/modbusport.py" line="995" />
-        <location filename="../artisanlib/modbusport.py" line="909" />
-        <location filename="../artisanlib/modbusport.py" line="868" />
-        <location filename="../artisanlib/modbusport.py" line="531" />
+        <location filename="../artisanlib/modbusport.py" line="1086" />
+        <location filename="../artisanlib/modbusport.py" line="1042" />
+        <location filename="../artisanlib/modbusport.py" line="996" />
+        <location filename="../artisanlib/modbusport.py" line="910" />
+        <location filename="../artisanlib/modbusport.py" line="869" />
+        <location filename="../artisanlib/modbusport.py" line="532" />
         <source>Modbus Communication Error</source>
         <translation>Modbus-yhteysvirhe</translation>
     </message>
@@ -4505,166 +4505,173 @@ LOPPU</translation>
         <translation>Polyfit: profiilitietoja ei ole saatavilla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="743" />
-        <location filename="../artisanlib/s7port.py" line="649" />
-        <location filename="../artisanlib/s7port.py" line="555" />
-        <location filename="../artisanlib/s7port.py" line="353" />
+        <location filename="../artisanlib/s7port.py" line="749" />
+        <location filename="../artisanlib/s7port.py" line="655" />
+        <location filename="../artisanlib/s7port.py" line="561" />
+        <location filename="../artisanlib/s7port.py" line="366" />
         <source>S7 Communication Resumed</source>
         <translation>S7-yhteys jatkui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="364" />
+        <location filename="../artisanlib/s7port.py" line="370" />
         <source>readActiveRegisters() S7 Communication Error</source>
         <translation>readActiveRegisters() S7 -viestintävirhe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="750" />
-        <location filename="../artisanlib/s7port.py" line="656" />
-        <location filename="../artisanlib/s7port.py" line="562" />
-        <location filename="../artisanlib/s7port.py" line="491" />
-        <location filename="../artisanlib/s7port.py" line="459" />
-        <location filename="../artisanlib/s7port.py" line="426" />
-        <location filename="../artisanlib/s7port.py" line="394" />
-        <source>S7 Error: connecting to PLC failed</source>
-        <translation>S7 Virhe: yhteyden muodostaminen PLC:hen epäonnistui</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/s7port.py" line="757" />
-        <location filename="../artisanlib/s7port.py" line="664" />
-        <location filename="../artisanlib/s7port.py" line="569" />
+        <location filename="../artisanlib/s7port.py" line="756" />
+        <location filename="../artisanlib/s7port.py" line="662" />
+        <location filename="../artisanlib/s7port.py" line="568" />
         <location filename="../artisanlib/s7port.py" line="497" />
         <location filename="../artisanlib/s7port.py" line="465" />
         <location filename="../artisanlib/s7port.py" line="432" />
         <location filename="../artisanlib/s7port.py" line="400" />
+        <source>S7 Error: connecting to PLC failed</source>
+        <translation>S7 Virhe: yhteyden muodostaminen PLC:hen epäonnistui</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/s7port.py" line="763" />
+        <location filename="../artisanlib/s7port.py" line="670" />
+        <location filename="../artisanlib/s7port.py" line="575" />
+        <location filename="../artisanlib/s7port.py" line="503" />
+        <location filename="../artisanlib/s7port.py" line="471" />
+        <location filename="../artisanlib/s7port.py" line="438" />
+        <location filename="../artisanlib/s7port.py" line="406" />
         <source>S7 Communication Error</source>
         <translation>S7 tiedonsiirtovirhe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="16679" />
-        <location filename="../artisanlib/main.py" line="16594" />
-        <location filename="../artisanlib/main.py" line="13493" />
-        <location filename="../artisanlib/main.py" line="13418" />
+        <location filename="../artisanlib/main.py" line="16684" />
+        <location filename="../artisanlib/main.py" line="16599" />
+        <location filename="../artisanlib/main.py" line="13498" />
+        <location filename="../artisanlib/main.py" line="13423" />
         <source>Error:</source>
         <translation>Virhe:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18058" />
+        <location filename="../artisanlib/main.py" line="18065" />
         <source>Exception: {} not a valid settings file</source>
         <translation>Poikkeus: {} ei ole kelvollinen asetustiedosto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18081" />
+        <location filename="../artisanlib/main.py" line="18088" />
         <source>Exception: {} not a Genuine Artisan settings file</source>
         <translation>Poikkeus: {} ei ole aito käsityöläisasetustiedosto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19818" />
+        <location filename="../artisanlib/main.py" line="19833" />
         <source>Failed to load settings</source>
         <translation>Asetusten lataaminen epäonnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
-        <location filename="../artisanlib/main.py" line="19819" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
+        <location filename="../artisanlib/main.py" line="19834" />
         <source>Error</source>
         <translation>Virhe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19862" />
+        <location filename="../artisanlib/main.py" line="19877" />
         <source>Exception: WebLCDs not supported by this build</source>
         <translation type="unfinished">Poikkeus: WebLCD:t, joita tämä koontiversio ei tue</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19868" />
+        <location filename="../artisanlib/main.py" line="19883" />
         <source>Could not start WebLCDs. Selected port might be busy.</source>
         <translation>WebLCD-levyjä ei voitu käynnistää. Valittu portti saattaa olla varattu.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19913" />
+        <location filename="../artisanlib/main.py" line="19928" />
         <source>Exception: Task Green remote display not supported by this build</source>
         <translation>Poikkeus: Tämä koonti ei tue Task Green -etänäyttöä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19919" />
+        <location filename="../artisanlib/main.py" line="19934" />
         <source>Could not start Task Green remote display. Selected port might be busy.</source>
         <translation>Ei voitu käynnistää Task Green -kaukosäädinnäyttöä. Valittu portti saattaa olla varattu.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19964" />
+        <location filename="../artisanlib/main.py" line="19979" />
         <source>Exception: Task Roasted remote display not supported by this build</source>
         <translation>Poikkeus: Tehtävä Tämä koonti ei tue paahdettua etänäyttöä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19970" />
+        <location filename="../artisanlib/main.py" line="19985" />
         <source>Could not start Task Roasted remote display. Selected port might be busy.</source>
         <translation>Ei voitu käynnistää Task Roasted -etänäyttöä. Valittu portti saattaa olla varattu.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
         <source>Failed to save settings</source>
         <translation>Asetusten tallentaminen epäonnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23392" />
-        <location filename="../artisanlib/main.py" line="23004" />
+        <location filename="../artisanlib/main.py" line="23407" />
+        <location filename="../artisanlib/main.py" line="23019" />
         <source>Exception (probably due to an empty profile):</source>
         <translation>Poikkeus (luultavasti tyhjästä profiilista johtuvan):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27340" />
+        <location filename="../artisanlib/main.py" line="27355" />
         <source>Analyze: CHARGE event required, none found</source>
         <translation>Analysoi: CHARGE-tapahtuma vaaditaan, yhtään ei löydy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27344" />
+        <location filename="../artisanlib/main.py" line="27359" />
         <source>Analyze: DROP event required, none found</source>
         <translation>Analysoi: DROP-tapahtuma vaaditaan, yhtään ei löydy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27435" />
+        <location filename="../artisanlib/main.py" line="27450" />
         <source>Analyze: no background profile data available</source>
         <translation>Analysoi: taustaprofiilitietoja ei ole saatavilla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27441" />
+        <location filename="../artisanlib/main.py" line="27456" />
         <source>Analyze: background profile requires CHARGE and DROP events</source>
         <translation>Analysoi: taustaprofiili vaatii CHARGE- ja DROP-tapahtumia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11764" />
+        <location filename="../artisanlib/canvas.py" line="11770" />
         <source>Unexpected value for n, got</source>
         <translation>Odottamaton arvo n:lle, sain</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12929" />
+        <location filename="../artisanlib/canvas.py" line="12941" />
         <source>Exception: phidgetServer couldn't be added. Verify that the Phidget driver is correctly installed!</source>
         <translation>Poikkeus: phidgetServeriä ei voitu lisätä. Varmista, että Phidget-ohjain on asennettu oikein!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12937" />
+        <location filename="../artisanlib/canvas.py" line="12949" />
         <source>Exception: PhidgetManager couldn't be started. Verify that the Phidget driver is correctly installed!</source>
         <translation>Poikkeus: PhidgetManageria ei voitu käynnistää. Varmista, että Phidget-ohjain on asennettu oikein!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13549" />
-        <location filename="../artisanlib/canvas.py" line="13523" />
+        <location filename="../artisanlib/canvas.py" line="13561" />
+        <location filename="../artisanlib/canvas.py" line="13535" />
         <source>Unstable meter data</source>
         <translation>Epävakaat mittaritiedot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17423" />
+        <location filename="../artisanlib/canvas.py" line="17440" />
         <source>Error in lnRegression:</source>
         <translation>Virhe lnRegressiossa:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18233" />
-        <location filename="../artisanlib/canvas.py" line="18229" />
+        <location filename="../artisanlib/canvas.py" line="18250" />
+        <location filename="../artisanlib/canvas.py" line="18246" />
         <source>Exception: redrawdesigner() Roast events may be out of order. Resetting Designer.</source>
         <translation>Poikkeus: redrawdesigner() Roast-tapahtumat voivat olla epäkunnossa. Suunnittelijan nollaus.</translation>
     </message>
 </context><context>
     <name>Form Caption</name>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="973" />
+        <location filename="../artisanlib/roast_properties.py" line="1861" />
+        <location filename="../plus/blend.py" line="140" />
+        <source>Custom Blend</source>
+        <translation>Mukautettu sekoitus</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="81" />
         <source>Axes</source>
@@ -4701,22 +4708,22 @@ LOPPU</translation>
         <translation>PID-ohjaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1992" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1993" />
         <source>Fuji PXR PID Control</source>
         <translation>Fuji PXR PID-ohjaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2845" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2846" />
         <source>Fuji PXG PID Control</source>
         <translation>Fuji PXG PID-ohjaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2847" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
         <source>Fuji PXF PID Control</source>
         <translation>Fuji PXF PID-ohjaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4877" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4878" />
         <source>Delta DTA PID Control</source>
         <translation>Delta DTA PID -ohjaus</translation>
     </message>
@@ -4746,40 +4753,40 @@ LOPPU</translation>
         <translation>Tallenna automaattisesti polku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="161" />
+        <location filename="../artisanlib/events.py" line="166" />
         <source>Events</source>
         <translation>Tapahtumat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4112" />
-        <location filename="../artisanlib/events.py" line="1024" />
-        <location filename="../artisanlib/events.py" line="1016" />
-        <location filename="../artisanlib/events.py" line="1009" />
-        <location filename="../artisanlib/events.py" line="1000" />
+        <location filename="../artisanlib/events.py" line="4123" />
+        <location filename="../artisanlib/events.py" line="1029" />
+        <location filename="../artisanlib/events.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="1014" />
+        <location filename="../artisanlib/events.py" line="1005" />
         <source>Slider Calculator</source>
         <translation>Liukusäädin Laskin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3989" />
+        <location filename="../artisanlib/events.py" line="4000" />
         <source>Event Custom Buttons Help</source>
         <translation>Tapahtuman mukautetut painikkeet auttavat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3998" />
+        <location filename="../artisanlib/events.py" line="4009" />
         <source>Event Custom Sliders Help</source>
         <translation>Tapahtuman mukautetut liukusäätimet auttavat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4007" />
+        <location filename="../artisanlib/events.py" line="4018" />
         <source>Event Annotations Help</source>
         <translation>Tapahtumamerkintöjen ohje</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13531" />
-        <location filename="../artisanlib/main.py" line="3177" />
+        <location filename="../artisanlib/main.py" line="13536" />
+        <location filename="../artisanlib/main.py" line="3178" />
         <location filename="../artisanlib/calculator.py" line="71" />
         <location filename="../artisanlib/calculator.py" line="69" />
-        <location filename="../artisanlib/events.py" line="4171" />
+        <location filename="../artisanlib/events.py" line="4182" />
         <source>Event</source>
         <translation>Tapahtuma</translation>
     </message>
@@ -4827,13 +4834,6 @@ LOPPU</translation>
         <location filename="../artisanlib/roast_properties.py" line="521" />
         <source>Roast Properties</source>
         <translation>Paahdetut ominaisuudet</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="140" />
-        <location filename="../artisanlib/dashboard.py" line="973" />
-        <location filename="../artisanlib/roast_properties.py" line="1861" />
-        <source>Custom Blend</source>
-        <translation>Mukautettu sekoitus</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4401" />
@@ -4919,12 +4919,12 @@ LOPPU</translation>
         <translation>Hälytykset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1245" />
+        <location filename="../artisanlib/alarms.py" line="1275" />
         <source>Alarms Help</source>
         <translation>Hälytykset auttavat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13503" />
+        <location filename="../artisanlib/main.py" line="13508" />
         <source>Keyboard Shortcuts Help</source>
         <translation>Pikanäppäinten ohje</translation>
     </message>
@@ -5028,28 +5028,28 @@ LOPPU</translation>
         <translation>Velvollisuus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1345" />
+        <location filename="../artisanlib/events.py" line="1350" />
         <source>Automatic Marking</source>
         <translation>Automaattinen merkintä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1403" />
+        <location filename="../artisanlib/events.py" line="1408" />
         <source>Event Types</source>
         <translation>Tapahtumatyypit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1669" />
+        <location filename="../artisanlib/events.py" line="1674" />
         <source>Default Buttons</source>
         <translation>Oletuspainikkeet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1683" />
+        <location filename="../artisanlib/events.py" line="1688" />
         <source>Sampling</source>
         <translation>Näytteenotto</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="265" />
-        <location filename="../artisanlib/events.py" line="1757" />
+        <location filename="../artisanlib/events.py" line="1762" />
         <source>Management</source>
         <translation>Johto</translation>
     </message>
@@ -5136,15 +5136,15 @@ LOPPU</translation>
         <translation>Toisto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16021" />
-        <location filename="../artisanlib/canvas.py" line="15959" />
+        <location filename="../artisanlib/canvas.py" line="16043" />
+        <location filename="../artisanlib/canvas.py" line="15977" />
         <location filename="../artisanlib/roast_properties.py" line="3016" />
         <source>Energy</source>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16022" />
-        <location filename="../artisanlib/canvas.py" line="15960" />
+        <location filename="../artisanlib/canvas.py" line="16044" />
+        <location filename="../artisanlib/canvas.py" line="15978" />
         <location filename="../artisanlib/roast_properties.py" line="3017" />
         <source>CO2</source>
         <translation type="unfinished" />
@@ -5311,12 +5311,12 @@ LOPPU</translation>
         <translation>Mittakaava {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19893" />
+        <location filename="../artisanlib/main.py" line="19908" />
         <source>Task Green</source>
         <translation>Vihreä tehtävä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19944" />
+        <location filename="../artisanlib/main.py" line="19959" />
         <source>Task Roasted</source>
         <translation>Tehtävä paahdettu</translation>
     </message>
@@ -5438,15 +5438,15 @@ LOPPU</translation>
 </context><context>
     <name>HTML Report Template</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11691" />
-        <location filename="../artisanlib/main.py" line="22684" />
+        <location filename="../artisanlib/canvas.py" line="11697" />
+        <location filename="../artisanlib/main.py" line="22699" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
         <translation>BBP kokonaisaika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11694" />
-        <location filename="../artisanlib/main.py" line="22685" />
+        <location filename="../artisanlib/canvas.py" line="11700" />
+        <location filename="../artisanlib/main.py" line="22700" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
         <translation>BBP Pohjalämpötila</translation>
@@ -5462,1468 +5462,1468 @@ LOPPU</translation>
         <translation>BBP Tiivistelmä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11736" />
-        <location filename="../artisanlib/main.py" line="22582" />
+        <location filename="../artisanlib/canvas.py" line="11742" />
+        <location filename="../artisanlib/main.py" line="22597" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
         <translation type="unfinished">Koko väri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22563" />
-        <location filename="../artisanlib/main.py" line="22315" />
-        <location filename="../artisanlib/main.py" line="15051" />
+        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22330" />
+        <location filename="../artisanlib/main.py" line="15056" />
         <source>Profile</source>
         <translation type="unfinished">Profiili</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22109" />
+        <location filename="../artisanlib/main.py" line="22124" />
         <source>Roast Batches</source>
         <translation>Paahdetut erät</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22561" />
-        <location filename="../artisanlib/main.py" line="22310" />
-        <location filename="../artisanlib/main.py" line="22117" />
+        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22325" />
+        <location filename="../artisanlib/main.py" line="22132" />
         <source>Batch</source>
         <translation type="unfinished">Erä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23487" />
-        <location filename="../artisanlib/main.py" line="22118" />
+        <location filename="../artisanlib/main.py" line="23502" />
+        <location filename="../artisanlib/main.py" line="22133" />
         <source>Date</source>
         <translation type="unfinished">Päivämäärä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22651" />
-        <location filename="../artisanlib/main.py" line="22318" />
-        <location filename="../artisanlib/main.py" line="22120" />
+        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22333" />
+        <location filename="../artisanlib/main.py" line="22135" />
         <source>Beans</source>
         <translation type="unfinished">Pavut</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23489" />
-        <location filename="../artisanlib/main.py" line="22321" />
-        <location filename="../artisanlib/main.py" line="22121" />
+        <location filename="../artisanlib/main.py" line="23504" />
+        <location filename="../artisanlib/main.py" line="22336" />
+        <location filename="../artisanlib/main.py" line="22136" />
         <source>In</source>
         <translation>Sisään</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22323" />
-        <location filename="../artisanlib/main.py" line="22122" />
+        <location filename="../artisanlib/main.py" line="22338" />
+        <location filename="../artisanlib/main.py" line="22137" />
         <source>Out</source>
         <translation>Ulos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23490" />
-        <location filename="../artisanlib/main.py" line="22325" />
-        <location filename="../artisanlib/main.py" line="22123" />
+        <location filename="../artisanlib/main.py" line="23505" />
+        <location filename="../artisanlib/main.py" line="22340" />
+        <location filename="../artisanlib/main.py" line="22138" />
         <source>Loss</source>
         <translation>Menetys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22376" />
-        <location filename="../artisanlib/main.py" line="22126" />
+        <location filename="../artisanlib/main.py" line="22391" />
+        <location filename="../artisanlib/main.py" line="22141" />
         <source>SUM</source>
         <translation>SUMMA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22304" />
-        <location filename="../artisanlib/main.py" line="22138" />
+        <location filename="../artisanlib/main.py" line="22319" />
+        <location filename="../artisanlib/main.py" line="22153" />
         <source>Production Report</source>
         <translation>Tuotantoraportti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22562" />
-        <location filename="../artisanlib/main.py" line="22312" />
+        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22327" />
         <source>Time</source>
         <translation type="unfinished">Aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22327" />
+        <location filename="../artisanlib/main.py" line="22342" />
         <source>Defects</source>
         <translation>Vikoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22329" />
+        <location filename="../artisanlib/main.py" line="22344" />
         <source>Defects Loss</source>
         <translation>Vikojen menetys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22634" />
-        <location filename="../artisanlib/main.py" line="22564" />
+        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22579" />
         <source>Weight In</source>
         <translation>Punnitus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22589" />
-        <location filename="../artisanlib/main.py" line="22565" />
+        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22580" />
         <source>CHARGE BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22596" />
-        <location filename="../artisanlib/main.py" line="22566" />
+        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22581" />
         <source>FCs Time</source>
         <translation>FC:n aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22598" />
-        <location filename="../artisanlib/main.py" line="22567" />
+        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22582" />
         <source>FCs BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22608" />
-        <location filename="../artisanlib/main.py" line="22568" />
+        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22583" />
         <source>DROP Time</source>
         <translation>DROP Aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22610" />
-        <location filename="../artisanlib/main.py" line="22569" />
+        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22584" />
         <source>DROP BT</source>
         <translation>PUDOTA BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22570" />
+        <location filename="../artisanlib/main.py" line="22585" />
         <source>Dry Percent</source>
         <translation>Kuiva prosentti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22571" />
+        <location filename="../artisanlib/main.py" line="22586" />
         <source>MAI Percent</source>
         <translation>MAI-prosentti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22572" />
+        <location filename="../artisanlib/main.py" line="22587" />
         <source>Dev Percent</source>
         <translation>Kehittäjäprosentti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22628" />
-        <location filename="../artisanlib/main.py" line="22573" />
+        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22588" />
         <source>AUC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22636" />
-        <location filename="../artisanlib/main.py" line="22574" />
+        <location filename="../artisanlib/main.py" line="22651" />
+        <location filename="../artisanlib/main.py" line="22589" />
         <source>Weight Loss</source>
         <translation>Painonpudotus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23491" />
-        <location filename="../artisanlib/main.py" line="22575" />
+        <location filename="../artisanlib/main.py" line="23506" />
+        <location filename="../artisanlib/main.py" line="22590" />
         <source>Color</source>
         <translation type="unfinished">Väri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22591" />
         <source>Cupping</source>
         <translation>Kuppaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22592" />
         <source>Roaster</source>
         <translation>Paahdin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22593" />
         <source>Capacity</source>
         <translation>Kapasiteetti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22579" />
+        <location filename="../artisanlib/main.py" line="22594" />
         <source>Operator</source>
         <translation type="unfinished">Operaattori</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22580" />
+        <location filename="../artisanlib/main.py" line="22595" />
         <source>Organization</source>
         <translation type="unfinished">Organisaatio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22581" />
+        <location filename="../artisanlib/main.py" line="22596" />
         <source>Drum Speed</source>
         <translation type="unfinished">Rummun nopeus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22583" />
+        <location filename="../artisanlib/main.py" line="22598" />
         <source>Ground Color</source>
         <translation type="unfinished">Pohjaväri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22584" />
+        <location filename="../artisanlib/main.py" line="22599" />
         <source>Color System</source>
         <translation>Värijärjestelmä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22585" />
+        <location filename="../artisanlib/main.py" line="22600" />
         <source>Screen Min</source>
         <translation>Näytön min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22586" />
+        <location filename="../artisanlib/main.py" line="22601" />
         <source>Screen Max</source>
         <translation>Näyttö max</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22587" />
+        <location filename="../artisanlib/main.py" line="22602" />
         <source>Bean Temp</source>
         <translation>Pavun lämpötila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22588" />
+        <location filename="../artisanlib/main.py" line="22603" />
         <source>CHARGE ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22590" />
+        <location filename="../artisanlib/main.py" line="22605" />
         <source>TP Time</source>
         <translation>TP aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22591" />
+        <location filename="../artisanlib/main.py" line="22606" />
         <source>TP ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22592" />
+        <location filename="../artisanlib/main.py" line="22607" />
         <source>TP BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22593" />
+        <location filename="../artisanlib/main.py" line="22608" />
         <source>DRY Time</source>
         <translation>KUIVUUSaika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22594" />
+        <location filename="../artisanlib/main.py" line="22609" />
         <source>DRY ET</source>
         <translation>KUIVA ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22595" />
+        <location filename="../artisanlib/main.py" line="22610" />
         <source>DRY BT</source>
         <translation>KUIVA BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22597" />
+        <location filename="../artisanlib/main.py" line="22612" />
         <source>FCs ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22599" />
+        <location filename="../artisanlib/main.py" line="22614" />
         <source>FCe Time</source>
         <translation>FCe aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22600" />
+        <location filename="../artisanlib/main.py" line="22615" />
         <source>FCe ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22601" />
+        <location filename="../artisanlib/main.py" line="22616" />
         <source>FCe BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22602" />
+        <location filename="../artisanlib/main.py" line="22617" />
         <source>SCs Time</source>
         <translation>SC:n aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22603" />
+        <location filename="../artisanlib/main.py" line="22618" />
         <source>SCs ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22619" />
         <source>SCs BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22605" />
+        <location filename="../artisanlib/main.py" line="22620" />
         <source>SCe Time</source>
         <translation>SCe aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22606" />
+        <location filename="../artisanlib/main.py" line="22621" />
         <source>SCe ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22607" />
+        <location filename="../artisanlib/main.py" line="22622" />
         <source>SCe BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22609" />
+        <location filename="../artisanlib/main.py" line="22624" />
         <source>DROP ET</source>
         <translation>PUDOTA ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22626" />
         <source>COOL Time</source>
         <translation>COOL Aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22612" />
+        <location filename="../artisanlib/main.py" line="22627" />
         <source>COOL ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22628" />
         <source>COOL BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22614" />
+        <location filename="../artisanlib/main.py" line="22629" />
         <source>Total Time</source>
         <translation>Kokonaisaika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22615" />
+        <location filename="../artisanlib/main.py" line="22630" />
         <source>Dry Phase Time</source>
         <translation>Kuivavaiheen aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22616" />
+        <location filename="../artisanlib/main.py" line="22631" />
         <source>Mid Phase Time</source>
         <translation>Keskivaiheen aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22617" />
+        <location filename="../artisanlib/main.py" line="22632" />
         <source>Finish Phase Time</source>
         <translation>Loppuvaiheen aika</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22618" />
+        <location filename="../artisanlib/main.py" line="22633" />
         <source>Dry Phase RoR</source>
         <translation>Kuiva vaihe RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22619" />
+        <location filename="../artisanlib/main.py" line="22634" />
         <source>Mid Phase RoR</source>
         <translation>Keskivaiheen RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22620" />
+        <location filename="../artisanlib/main.py" line="22635" />
         <source>Finish Phase RoR</source>
         <translation>Lopeta vaihe RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22621" />
+        <location filename="../artisanlib/main.py" line="22636" />
         <source>Dry Phase Delta BT</source>
         <translation>Kuivavaihe Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22622" />
+        <location filename="../artisanlib/main.py" line="22637" />
         <source>Mid Phase Delta BT</source>
         <translation>Keskivaiheen Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22638" />
         <source>Finish Phase Delta BT</source>
         <translation>Viimeistelyvaihe Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22624" />
+        <location filename="../artisanlib/main.py" line="22639" />
         <source>Finish Phase Rise</source>
         <translation>Lopeta nousuvaihe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22640" />
         <source>Total RoR</source>
         <translation>Yhteensä RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22626" />
+        <location filename="../artisanlib/main.py" line="22641" />
         <source>FCs RoR</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22627" />
+        <location filename="../artisanlib/main.py" line="22642" />
         <source>MET</source>
         <translation type="unfinished">TAVANNUT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22629" />
+        <location filename="../artisanlib/main.py" line="22644" />
         <source>AUC Begin</source>
         <translation>AUC Aloita</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22630" />
+        <location filename="../artisanlib/main.py" line="22645" />
         <source>AUC Base</source>
         <translation>AUC-pohja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22631" />
+        <location filename="../artisanlib/main.py" line="22646" />
         <source>Dry Phase AUC</source>
         <translation>Kuiva vaihe AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22632" />
+        <location filename="../artisanlib/main.py" line="22647" />
         <source>Mid Phase AUC</source>
         <translation>Keskivaiheen AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22633" />
+        <location filename="../artisanlib/main.py" line="22648" />
         <source>Finish Phase AUC</source>
         <translation>Lopeta vaihe AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22635" />
+        <location filename="../artisanlib/main.py" line="22650" />
         <source>Weight Out</source>
         <translation>Paino pois</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22637" />
+        <location filename="../artisanlib/main.py" line="22652" />
         <source>Defects Weight</source>
         <translation>Viat Paino</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22638" />
+        <location filename="../artisanlib/main.py" line="22653" />
         <source>Defect Loss</source>
         <translation>Vian menetys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22639" />
+        <location filename="../artisanlib/main.py" line="22654" />
         <source>Volume In</source>
         <translation>Äänenvoimakkuus sisään</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22640" />
+        <location filename="../artisanlib/main.py" line="22655" />
         <source>Volume Out</source>
         <translation>Äänenvoimakkuus pois</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22641" />
+        <location filename="../artisanlib/main.py" line="22656" />
         <source>Volume Gain</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22642" />
+        <location filename="../artisanlib/main.py" line="22657" />
         <source>Green Density</source>
         <translation>Vihreä tiheys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22658" />
         <source>Roasted Density</source>
         <translation>Paahdettu tiheys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22644" />
+        <location filename="../artisanlib/main.py" line="22659" />
         <source>Moisture Greens</source>
         <translation>Kosteus Vihreät</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22645" />
+        <location filename="../artisanlib/main.py" line="22660" />
         <source>Moisture Roasted</source>
         <translation type="unfinished">Kosteus paahdettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22646" />
+        <location filename="../artisanlib/main.py" line="22661" />
         <source>Moisture Loss</source>
         <translation>Kosteuden menetys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22647" />
+        <location filename="../artisanlib/main.py" line="22662" />
         <source>Organic Loss</source>
         <translation>Orgaaninen menetys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22648" />
+        <location filename="../artisanlib/main.py" line="22663" />
         <source>Ambient Humidity</source>
         <translation>Ympäristön kosteus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22664" />
         <source>Ambient Pressure</source>
         <translation>Ympäristön paine</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22650" />
+        <location filename="../artisanlib/main.py" line="22665" />
         <source>Ambient Temperature</source>
         <translation>Ympäristön lämpötila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24079" />
-        <location filename="../artisanlib/main.py" line="22652" />
+        <location filename="../artisanlib/main.py" line="24094" />
+        <location filename="../artisanlib/main.py" line="22667" />
         <source>Roasting Notes</source>
         <translation type="unfinished">Paahtamisohjeet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24088" />
-        <location filename="../artisanlib/main.py" line="22653" />
+        <location filename="../artisanlib/main.py" line="24103" />
+        <location filename="../artisanlib/main.py" line="22668" />
         <source>Cupping Notes</source>
         <translation type="unfinished">Kupitukset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22654" />
+        <location filename="../artisanlib/main.py" line="22669" />
         <source>Heavy FC</source>
         <translation type="unfinished">Raskas FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22655" />
+        <location filename="../artisanlib/main.py" line="22670" />
         <source>Low FC</source>
         <translation type="unfinished">Matala FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22656" />
+        <location filename="../artisanlib/main.py" line="22671" />
         <source>Light Cut</source>
         <translation type="unfinished">Kevyt leikkaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22657" />
+        <location filename="../artisanlib/main.py" line="22672" />
         <source>Dark Cut</source>
         <translation type="unfinished">Tumma leikkaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22658" />
+        <location filename="../artisanlib/main.py" line="22673" />
         <source>Drops</source>
         <translation type="unfinished">Pisarat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22659" />
+        <location filename="../artisanlib/main.py" line="22674" />
         <source>Oily</source>
         <translation type="unfinished">Öljyinen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22660" />
+        <location filename="../artisanlib/main.py" line="22675" />
         <source>Uneven</source>
         <translation type="unfinished">Epätasainen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22661" />
+        <location filename="../artisanlib/main.py" line="22676" />
         <source>Tipping</source>
         <translation type="unfinished">Kaataminen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22662" />
+        <location filename="../artisanlib/main.py" line="22677" />
         <source>Scorching</source>
         <translation type="unfinished">Paahtava</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22663" />
+        <location filename="../artisanlib/main.py" line="22678" />
         <source>Divots</source>
         <translation type="unfinished">Divotit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22664" />
+        <location filename="../artisanlib/main.py" line="22679" />
         <source>Mode</source>
         <translation type="unfinished">Tila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22665" />
+        <location filename="../artisanlib/main.py" line="22680" />
         <source>BTU Batch</source>
         <translation>BTU erä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22681" />
         <source>BTU Batch per green kg</source>
         <translation>BTU Erä viherkiloa kohden</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22667" />
+        <location filename="../artisanlib/main.py" line="22682" />
         <source>CO2 Batch</source>
         <translation>CO2 erä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22668" />
+        <location filename="../artisanlib/main.py" line="22683" />
         <source>BTU Preheat</source>
         <translation>BTU esilämmitys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22669" />
+        <location filename="../artisanlib/main.py" line="22684" />
         <source>CO2 Preheat</source>
         <translation>CO2 Esilämmitys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22670" />
+        <location filename="../artisanlib/main.py" line="22685" />
         <source>BTU BBP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22671" />
+        <location filename="../artisanlib/main.py" line="22686" />
         <source>CO2 BBP</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22672" />
+        <location filename="../artisanlib/main.py" line="22687" />
         <source>BTU Cooling</source>
         <translation>BTU jäähdytys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22673" />
+        <location filename="../artisanlib/main.py" line="22688" />
         <source>CO2 Cooling</source>
         <translation>CO2 jäähdytys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22674" />
+        <location filename="../artisanlib/main.py" line="22689" />
         <source>BTU Roast</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22675" />
+        <location filename="../artisanlib/main.py" line="22690" />
         <source>BTU Roast per green kg</source>
         <translation>BTU Roast per vihreä kg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22676" />
+        <location filename="../artisanlib/main.py" line="22691" />
         <source>CO2 Roast</source>
         <translation>CO2 paahdettua</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22677" />
+        <location filename="../artisanlib/main.py" line="22692" />
         <source>CO2 Batch per green kg</source>
         <translation>CO2 Erä vihreää kg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22678" />
+        <location filename="../artisanlib/main.py" line="22693" />
         <source>BTU LPG</source>
         <translation>BTU nestekaasu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22679" />
+        <location filename="../artisanlib/main.py" line="22694" />
         <source>BTU NG</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22680" />
+        <location filename="../artisanlib/main.py" line="22695" />
         <source>BTU ELEC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22681" />
+        <location filename="../artisanlib/main.py" line="22696" />
         <source>Efficiency Batch</source>
         <translation>Tehokkuuserä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22682" />
+        <location filename="../artisanlib/main.py" line="22697" />
         <source>Efficiency Roast</source>
         <translation>Tehokkuuspaahto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22683" />
+        <location filename="../artisanlib/main.py" line="22698" />
         <source>BBP Begin</source>
         <translation>BBP Aloita</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22686" />
+        <location filename="../artisanlib/main.py" line="22701" />
         <source>BBP Begin to Bottom Time</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22687" />
+        <location filename="../artisanlib/main.py" line="22702" />
         <source>BBP Bottom to CHARGE Time</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22688" />
+        <location filename="../artisanlib/main.py" line="22703" />
         <source>BBP Begin to Bottom RoR</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22689" />
+        <location filename="../artisanlib/main.py" line="22704" />
         <source>BBP Bottom to CHARGE RoR</source>
         <translation>BBP Alhaalta CHARGE RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22691" />
+        <location filename="../artisanlib/main.py" line="22706" />
         <source>File Name</source>
         <translation>Tiedoston nimi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23572" />
-        <location filename="../artisanlib/main.py" line="23520" />
-        <location filename="../artisanlib/main.py" line="23203" />
+        <location filename="../artisanlib/main.py" line="23587" />
+        <location filename="../artisanlib/main.py" line="23535" />
+        <location filename="../artisanlib/main.py" line="23218" />
         <source>Ranking Report</source>
         <translation type="unfinished">Ranking-raportti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23486" />
+        <location filename="../artisanlib/main.py" line="23501" />
         <source>Roast Ranking</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23740" />
+        <location filename="../artisanlib/main.py" line="23755" />
         <source>AVG</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24094" />
-        <location filename="../artisanlib/main.py" line="24007" />
+        <location filename="../artisanlib/main.py" line="24109" />
+        <location filename="../artisanlib/main.py" line="24022" />
         <source>Roasting Report</source>
         <translation>Paahtoraportti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24008" />
+        <location filename="../artisanlib/main.py" line="24023" />
         <source>Date:</source>
         <translation>Päivämäärä:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24010" />
+        <location filename="../artisanlib/main.py" line="24025" />
         <source>Beans:</source>
         <translation>Pavut:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24012" />
+        <location filename="../artisanlib/main.py" line="24027" />
         <source>Weight:</source>
         <translation>Paino:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24016" />
+        <location filename="../artisanlib/main.py" line="24031" />
         <source>Volume:</source>
         <translation>Äänenvoimakkuus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24018" />
+        <location filename="../artisanlib/main.py" line="24033" />
         <source>Roaster:</source>
         <translation>Paahdin:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24020" />
+        <location filename="../artisanlib/main.py" line="24035" />
         <source>Operator:</source>
         <translation>Operaattori:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24022" />
+        <location filename="../artisanlib/main.py" line="24037" />
         <source>Organization:</source>
         <translation>Organisaatio:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11665" />
-        <location filename="../artisanlib/main.py" line="24024" />
+        <location filename="../artisanlib/canvas.py" line="11671" />
+        <location filename="../artisanlib/main.py" line="24039" />
         <source>Cupping:</source>
         <translation>Kuppaus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24026" />
+        <location filename="../artisanlib/main.py" line="24041" />
         <source>Color:</source>
         <translation>Väri:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24028" />
+        <location filename="../artisanlib/main.py" line="24043" />
         <source>Energy:</source>
         <translation>Energia:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24030" />
+        <location filename="../artisanlib/main.py" line="24045" />
         <source>CO2:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24032" />
+        <location filename="../artisanlib/main.py" line="24047" />
         <source>CHARGE:</source>
         <translation>VELOITUS:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24034" />
+        <location filename="../artisanlib/main.py" line="24049" />
         <source>Size:</source>
         <translation>Koko:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24037" />
+        <location filename="../artisanlib/main.py" line="24052" />
         <source>Density:</source>
         <translation>Tiheys:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24039" />
+        <location filename="../artisanlib/main.py" line="24054" />
         <source>Moisture:</source>
         <translation>Kosteus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24041" />
+        <location filename="../artisanlib/main.py" line="24056" />
         <source>Ambient:</source>
         <translation>Ympäristö:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24043" />
+        <location filename="../artisanlib/main.py" line="24058" />
         <source>TP:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24045" />
+        <location filename="../artisanlib/main.py" line="24060" />
         <source>DRY:</source>
         <translation>KUIVA:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24047" />
+        <location filename="../artisanlib/main.py" line="24062" />
         <source>FCs:</source>
         <translation>FC:t:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24049" />
+        <location filename="../artisanlib/main.py" line="24064" />
         <source>FCe:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24051" />
+        <location filename="../artisanlib/main.py" line="24066" />
         <source>SCs:</source>
         <translation>SC:t:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24053" />
+        <location filename="../artisanlib/main.py" line="24068" />
         <source>SCe:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24055" />
+        <location filename="../artisanlib/main.py" line="24070" />
         <source>DROP:</source>
         <translation>PUDOTA:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24057" />
+        <location filename="../artisanlib/main.py" line="24072" />
         <source>COOL:</source>
         <translation>VIILEÄ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24059" />
+        <location filename="../artisanlib/main.py" line="24074" />
         <source>MET:</source>
         <translation>TAVANNUT:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24061" />
+        <location filename="../artisanlib/main.py" line="24076" />
         <source>CM:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24063" />
+        <location filename="../artisanlib/main.py" line="24078" />
         <source>Drying:</source>
         <translation>Kuivaus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24065" />
+        <location filename="../artisanlib/main.py" line="24080" />
         <source>Maillard:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24067" />
+        <location filename="../artisanlib/main.py" line="24082" />
         <source>Finishing:</source>
         <translation>Viimeistely:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24069" />
+        <location filename="../artisanlib/main.py" line="24084" />
         <source>Cooling:</source>
         <translation>Jäähdytys:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24071" />
+        <location filename="../artisanlib/main.py" line="24086" />
         <source>Background:</source>
         <translation>Tausta:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24073" />
+        <location filename="../artisanlib/main.py" line="24088" />
         <source>Alarms:</source>
         <translation>Hälytykset:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24075" />
+        <location filename="../artisanlib/main.py" line="24090" />
         <source>RoR:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24077" />
+        <location filename="../artisanlib/main.py" line="24092" />
         <source>AUC:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24085" />
+        <location filename="../artisanlib/main.py" line="24100" />
         <source>Events</source>
         <translation type="unfinished">Tapahtumat</translation>
     </message>
 </context><context>
     <name>HelpDlg</name>
     <message>
-        <location filename="../help/alarms_help.py" line="14" />
+        <location filename="../help/alarms_help.py" line="32" />
         <source>ALARMS</source>
         <translation>HÄLYTYKSET</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="18" />
+        <location filename="../help/alarms_help.py" line="36" />
         <source>Each alarm is only triggered once.
 Alarms are scanned in order from the top of the table to the bottom.</source>
         <translation>Jokainen hälytys laukeaa vain kerran.
 Hälytykset skannataan järjestyksessä taulukon ylhäältä alas.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Field</source>
         <translation>Ala</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="162" />
-        <location filename="../help/symbolic_help.py" line="151" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/symbolic_help.py" line="21" />
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="17" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="38" />
-        <location filename="../help/alarms_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="180" />
+        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="56" />
+        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Description</source>
         <translation type="unfinished">Kuvaus</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Nr</source>
         <translation type="unfinished">Nro</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Alarm number for reference.</source>
         <translation>Hälytysnumero viitteeksi.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Status</source>
         <translation type="unfinished">Tila</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Activate or Deactivate the alarm.</source>
         <translation>Ota hälytys käyttöön tai poista se käytöstä.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>If Alarm</source>
         <translation type="unfinished">Jos hälytys</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>Alarm triggered only if the alarm with the given number was triggered before. Use 0 for no guard.</source>
         <translation>Hälytys laukeaa vain, jos annetulla numerolla oleva hälytys on lauennut aiemmin. Käytä 0, jos et ole vartijaa.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>But Not</source>
         <translation type="unfinished">Mutta ei</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>Alarm triggered only if the alarm with the given number was not triggered before. Use 0 for no guard.</source>
         <translation>Hälytys laukeaa vain, jos annetulla numerolla olevaa hälytystä ei ole lauennut aiemmin. Käytä 0, jos et ole vartijaa.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>From</source>
         <translation type="unfinished">Alkaen</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>Alarm only triggered after the given event.</source>
         <translation>Hälytys laukeaa vasta tietyn tapahtuman jälkeen.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>Time</source>
         <translation type="unfinished">Aika</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>If not 00:00, alarm is triggered mm:ss after the event "From" happens.</source>
         <translation>Jos ei 00:00, hälytys laukeaa mm:ss tapahtuman "From" jälkeen.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>Source</source>
         <translation type="unfinished">Lähde</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>The observed temperature source.</source>
         <translation>Havaittu lämpötilalähde.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Condition</source>
         <translation type="unfinished">Kunto</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Alarm is triggered if source rises above or below the specified temperature.</source>
         <translation>Hälytys laukeaa, jos lähde nousee määritellyn lämpötilan ylä- tai alapuolelle.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>Temp</source>
         <translation type="unfinished">Lämpötila</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>The specified temperature limit.</source>
         <translation>Määritetty lämpötilaraja.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
+        <location filename="../help/eventsliders_help.py" line="55" />
         <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="19" />
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
-        <location filename="../help/alarms_help.py" line="61" />
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>Action</source>
         <translation type="unfinished">Toiminta</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>The action to be triggered if all conditions are fulfilled.</source>
         <translation>Toiminto, joka käynnistetään, jos kaikki ehdot täyttyvät.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="32" />
+        <location filename="../help/alarms_help.py" line="50" />
         <source>Commands for alarms with an action go here.  Anything after a &amp;#39;#&amp;#39; character is considered a comment and is ignored when processing the alarm.</source>
         <translation>Hälytysten komennot, joissa on toiminto, tulevat tähän. Kaikki &amp;#&amp;#;-merkin jälkeiset merkinnät tulkitaan kommenteiksi ja niitä ei oteta huomioon hälytystä käsiteltäessä.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="53" />
         <source>ALARM CONFIGURATION OPTIONS</source>
         <translation>HÄLYTYKSEN ASETUSVAIHTOEHDOT</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/alarms_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/alarms_help.py" line="56" />
         <source>Option</source>
         <translation>Vaihtoehto</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Add</source>
         <translation type="unfinished">Lisätä</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Adds a new alarm to the bottom of the table.</source>
         <translation>Lisää uuden hälytyksen taulukon alaosaan.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Insert</source>
         <translation type="unfinished">Lisää</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Inserts a new alarm above the selected alarm.</source>
         <translation>Lisää uuden hälytyksen valitun hälytyksen yläpuolelle.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Delete</source>
         <translation type="unfinished">Poistaa</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Deletes the selected alarm.</source>
         <translation>Poistaa valitun hälytyksen.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy Table</source>
         <translation type="unfinished">Kopioi taulukko</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy the alarm table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Kopioi hälytystaulukko sarkaimilla erotetussa muodossa leikepöydälle. Optio- tai ALT-napsauttamalla voit kopioida taulukkomuodon leikepöydälle.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>All On</source>
         <translation type="unfinished">Kaikki päällä</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>Enables all alarms.</source>
         <translation>Ottaa kaikki hälytykset käyttöön.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>All Off</source>
         <translation type="unfinished">Kaikki</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>Disables all alarms.</source>
         <translation>Poistaa kaikki hälytykset käytöstä.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load</source>
         <translation type="unfinished">Ladata</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load alarm definition from a file.</source>
         <translation>Lataa hälytyksen määritelmä tiedostosta.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save</source>
         <translation type="unfinished">Tallentaa</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save the alarm definitions to a file.</source>
         <translation>Tallenna hälytysmääritykset tiedostoon.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clear</source>
         <translation type="unfinished">Asia selvä</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clears all alarms from the table.</source>
         <translation>Tyhjentää kaikki hälytykset taulukosta.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Help</source>
         <translation type="unfinished">auta</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Opens this window.</source>
         <translation>Avaa tämän ikkunan.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>Load from Profile</source>
         <translation>Lataa profiilista</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>when ticked will replace the alarm table when loading a profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>kun rasti, korvaa hälytystaulukon profiilia ladattaessa profiiliin tallennetuilla hälytyksillä. Jos profiilissa ei ole hälytyksiä, hälytystaulukko tyhjennetään.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>Load from Background</source>
         <translation>Lataa taustasta</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>when ticked will replace the alarm table when loading a background profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>kun rasti, korvaa hälytystaulukon taustaprofiilia ladattaessa profiiliin tallennetuilla hälytyksillä. Jos profiilissa ei ole hälytyksiä, hälytystaulukko tyhjennetään.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>PopUp TimeOut</source>
         <translation>Ponnahdusikkunoiden aikakatkaisu</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>A PopUp will automatically close after this time if the OK button has not been clicked.</source>
         <translation>Ponnahdusikkuna sulkeutuu automaattisesti tämän ajan kuluttua, jos OK-painiketta ei ole napsautettu.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="54" />
+        <location filename="../help/alarms_help.py" line="72" />
         <source>Alarm Actions</source>
         <translation>Hälytystoiminnot</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="76" />
         <source>Enter the Command into the Description field of the Alarm.</source>
         <translation>Kirjoita Komento Hälytyksen Kuvaus-kenttään.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="20" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Command</source>
         <translation type="unfinished">Komento</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Meaning</source>
         <translation>Merkitys</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>Pop Up</source>
         <translation type="unfinished">Ponnahdusikkuna</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>&lt;text&gt;</source>
         <translation>&lt;teksti&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>the text to  be displayed in the pop up</source>
         <translation>ponnahdusikkunassa näkyvä teksti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>Call Program</source>
         <translation type="unfinished">Puheluohjelma</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>A program/script path (absolute or relative)</source>
         <translation>Ohjelman/komentosarjan polku (absoluuttinen tai suhteellinen)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>start an external program</source>
         <translation>käynnistää ulkoinen ohjelma</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>Event Button</source>
         <translation type="unfinished">Tapahtumapainike</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>&lt;button number&gt;[&gt;&lt;value&gt;],..,&lt;button number&gt;[&gt;&lt;value&gt;]</source>
         <translation>&lt;painikkeen numero&gt;[&gt;&lt;arvo&gt;],..,&lt;painikkeen numero&gt;[&gt;&lt;arvo&gt;]</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>triggers the button optional overwriting the button value with &lt;value&gt; (eg. ‘1&gt;10,2,3&gt;100’); the button number comes from the Events Buttons configuration</source>
         <translation>laukaisee painikkeen ja korvaa painikkeen arvon valinnaisesti &lt;arvolla&gt; (esim. '1&gt;10,2,3&gt;100'); painikkeen numero tulee Tapahtumat-painikkeet-määrityksestä</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>Slider &lt;1&gt;</source>
         <translation>Liukusäädin &lt;1&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
-        <location filename="../help/alarms_help.py" line="67" />
-        <location filename="../help/alarms_help.py" line="66" />
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="86" />
+        <location filename="../help/alarms_help.py" line="85" />
+        <location filename="../help/alarms_help.py" line="84" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>&lt;value&gt;</source>
         <translation>&lt;arvo&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>set the slider for special event nr. 1 to the value</source>
         <translation>aseta liukusäädin erikoistapahtumalle nro. 1 arvoon</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>Slider &lt;2&gt;</source>
         <translation>Liukusäädin &lt;2&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>set the slider for special event nr. 2 to the value</source>
         <translation>aseta liukusäädin erikoistapahtumalle nro. 2 arvoon</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>Slider &lt;3&gt;</source>
         <translation>Liukusäädin &lt;3&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>set the slider for special event nr. 3 to the value</source>
         <translation>aseta liukusäädin erikoistapahtumalle nro. 3 arvoon</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>Slider &lt;4&gt;</source>
         <translation>Liukusäädin &lt;4&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>set the slider for special event nr. 4 to the value</source>
         <translation>aseta liukusäädin erikoistapahtumalle nro. 4 arvoon</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>START</source>
         <translation type="unfinished">ALKAA</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>trigger START</source>
         <translation>laukaista START</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>DRY</source>
         <translation type="unfinished">KUIVA</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>trigger the DRY event</source>
         <translation>käynnistää DRY-tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>FCs</source>
         <translation type="unfinished">FC: t</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>trigger the FCs event</source>
         <translation>käynnistää FCs-tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>FCe</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>trigger the FCe event</source>
         <translation>käynnistää FCe-tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>SCs</source>
         <translation type="unfinished">SC: t</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>trigger the SCs event</source>
         <translation>käynnistää SCs-tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>SCe</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>trigger the SCe event</source>
         <translation>käynnistää SCe-tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>DROP</source>
         <translation type="unfinished">PUDOTA</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>trigger the DROP event</source>
         <translation>käynnistää DROP-tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>COOL END</source>
         <translation type="unfinished">JÄÄHDYTYS</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>trigger the COOL END event</source>
         <translation>käynnistää COOL END -tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>OFF</source>
         <translation type="unfinished">VINOSSA</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>trigger OFF</source>
         <translation>laukaista</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>CHARGE</source>
         <translation type="unfinished">LATAUS</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>trigger the CHARGE event</source>
         <translation>käynnistää CHARGE-tapahtuman</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>RampSoak ON</source>
         <translation type="unfinished">Ramppi Liota PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>turns PID on and switches to RampSoak mode</source>
         <translation>ottaa PID:n käyttöön ja vaihtaa RampSoak-tilaan</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>RampSoak OFF</source>
         <translation>RampSoak POIS</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>turns PID off and switches to manual mode</source>
         <translation>sammuttaa PID:n ja vaihtaa manuaaliseen tilaan</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>Set Canvas Color</source>
         <translation type="unfinished">Aseta kankaan väri</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>&lt;color&gt;</source>
         <translation>&lt;väri&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>sets the canvas to &lt;color&gt;, can be in hex format, e.g. "#ffaa55" or a color name, e.g. "blue"</source>
         <translation>asettaa kankaalle &lt;väri&gt;, voi olla hex-muodossa, esim. "#ffaa55" tai värin nimi, esim. "sininen"</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>Reset Canvas Color</source>
         <translation type="unfinished">Nollaa kankaan väri</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>reset the canvas color to the color specified in Config&gt;&gt;Colors
 canvas color resets automatically at OFF</source>
         <translation>palauta kangasväri Config&gt;&gt; Colors -kohdassa määritettyyn väriin
 kankaan väri palautuu automaattisesti pois päältä</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="14" />
+        <location filename="../help/programs_help.py" line="32" />
         <source>EXTERNAL PROGRAMS</source>
         <translation>ULKOISET OHJELMAT</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Link external programs that print temperature when called.  This allows to connect meters that use any program language.
 
 Artisan will start the program each sample period.  The program output must be to stdout (like when using print statements).  The program must exit and must not be persistent.</source>
@@ -6932,137 +6932,137 @@ Artisan will start the program each sample period.  The program output must be t
 Artisan aloittaa ohjelman jokaisella näytejaksolla. Ohjelman tulosteen tulee olla stdout (kuten print-käskyjä käytettäessä). Ohjelman on poistuttava, eikä se saa olla jatkuvaa.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>If only one temperature is provided it will be interpreted as BT.  If more than one temperature is provided the values are order dependent with ET first and BT second.</source>
         <translation>Jos tarjotaan vain yksi lämpötila, se tulkitaan BT:ksi. Jos annetaan useampi kuin yksi lämpötila, arvot ovat järjestyksen mukaan ET ensin ja BT toiseksi.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Data may also be provided to the "Program" extra devices.  Extra device "Program" are the first two values, typically ET and BT.  "Program 34" are the third and fourth values.  Up to 10 values may be supplied.</source>
         <translation>Tietoja voidaan toimittaa myös "Ohjelman" lisälaitteisiin. Lisälaite "Ohjelma" ovat kaksi ensimmäistä arvoa, tyypillisesti ET ja BT. "Ohjelma 34" ovat kolmas ja neljäs arvo. Enintään 10 arvoa voidaan toimittaa.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for single temperature (BT):
 "100.4" (note: "" not needed)</source>
         <translation>Esimerkki yhden lämpötilan (BT) ohjelmasta tarvittavasta lähdöstä:
 "100.4" (huomautus: "" ei tarvita)</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT)
 "200.4,100.4" (note: temperatures are separated by a comma "ET,BT")</source>
         <translation>Esimerkki ohjelmasta tarvittavasta lähdöstä kaksoislämpötilalle (ET,BT)
 "200.4,100.4" (huomautus: lämpötilat erotetaan toisistaan pilkulla "ET,BT")</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT) and extra devices (Program and Program 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</source>
         <translation>Esimerkki ohjelmasta tarvittavasta lähdöstä kaksoislämpötilalle (ET,BT) ja lisälaitteille (ohjelma ja ohjelma 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Example of a file written in Python called test.py:</source>
         <translation>Esimerkki Pythonissa kirjoitetusta tiedostosta test.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: print a string with two numbers separated by a comma</source>
         <translation>#kommentti: tulosta merkkijono, jossa on kaksi pilkulla erotettua numeroa</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#!/usr/bin/env python</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>print("237.1,100.4")</source>
         <translation>tulosta("237.1,100.4")</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Note: In many cases the path to the Python or other language executatable should be provided along with the external program path.  On Windows it is  advised to enclose the paths with quotation marks if there are any spaces, and use forward slashes &amp;#39;/&amp;#39; in the path.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</source>
         <translation>Huomautus: Monissa tapauksissa polku Python- tai muun kielen suoritettavaan tiedostoon tulee antaa ulkoisen ohjelmapolun kanssa. Windowsissa on suositeltavaa sulkea polut lainausmerkeillä, jos niissä on välilyöntejä, ja käyttää vinoviivaa &amp;#39;/&amp;#39; polulla.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Under Output a script can be specified which is called per sample interval with 4 arguments, ET, BT, Background ET and Background BT</source>
         <translation> Output-kohdassa voidaan määrittää skripti, jota kutsutaan näytevälillä 4 argumentilla, ET, BT, tausta ET ja tausta BT</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> the output script also called if Prog is not selected as input source</source>
         <translation> lähtöskripti kutsutaan myös, jos Prog ei ole valittu tulolähteeksi</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Example of a file written in Python called out.py:</source>
         <translation> Esimerkki Pythonissa kirjoitetusta tiedostosta, jota kutsutaan out.py:ksi:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: adds the script arguments ET, BT, ETB, BTB to "/tmp/out.txt"</source>
         <translation>#comment: lisää komentosarjaargumentit ET, BT, ETB, BTB tiedostoon "/tmp/out.txt"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>import sys</source>
         <translation>tuonti sys</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>ET, BT, ETB, BTB = sys.argv[1:]</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>with open("/tmp/out.txt", "w+") as file:</source>
         <translation>jossa open("/tmp/out.txt", "w+") tiedostona:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</source>
         <translation>file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="14" />
+        <location filename="../help/keyboardshortcuts_help.py" line="32" />
         <source>KEYBOARD SHORTCUTS</source>
         <translation>NÄPPÄIMISTÖN PIKAPAINIKKEET</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
         <source>Keys</source>
         <translation>Avaimet</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="18" />
+        <location filename="../help/keyboardshortcuts_help.py" line="36" />
         <source>Turns ON/OFF Keyboard Shortcuts</source>
         <translation>Ottaa pikanäppäimet käyttöön/pois päältä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="19" />
+        <location filename="../help/keyboardshortcuts_help.py" line="37" />
         <source>Starts recording</source>
         <translation>Aloittaa tallennuksen</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="20" />
+        <location filename="../help/keyboardshortcuts_help.py" line="38" />
         <source>Turns artisan OFF</source>
         <translation>Sammuttaa käsityöläisen</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="21" />
+        <location filename="../help/keyboardshortcuts_help.py" line="39" />
         <source>Turns artisan ON</source>
         <translation>Kytkee käsityöläisen päälle</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="22" />
+        <location filename="../help/keyboardshortcuts_help.py" line="40" />
         <source>When Keyboard Shortcuts are ON chooses the current button
 When Keyboard Shortcuts are OFF adds a custom event
 When Meter=NONE opens dialog to manually enter temperatures during roast
@@ -7073,1110 +7073,1110 @@ Kun Mittari=EI MITÄÄN, avaa valintaikkunan lämpötilojen manuaaliseen syött�
 Kun PÄÄLLÄ, aloittaa tallennuksen.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="23" />
+        <location filename="../help/keyboardshortcuts_help.py" line="41" />
         <source>Change roast event key focus (when Keyboard Shortcuts are ON)</source>
         <translation>Vaihda paistotapahtuman näppäinkohdistus (kun pikanäppäimet ovat käytössä)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="24" />
+        <location filename="../help/keyboardshortcuts_help.py" line="42" />
         <source>Move background (when sliders not visible or when Config&gt;&gt; Events&gt;&gt; Sliders tab&gt;&gt; Keyboard Control is not selected)</source>
         <translation>Siirrä taustaa (kun liukusäätimiä ei näy tai kun Config&gt;&gt; Events&gt;&gt; Sliders-välilehti&gt;&gt; Keyboard Control ei ole valittuna)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="25" />
+        <location filename="../help/keyboardshortcuts_help.py" line="43" />
         <source>Autosave</source>
         <translation type="unfinished">Automaattinen tallennus</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="26" />
+        <location filename="../help/keyboardshortcuts_help.py" line="44" />
         <source>Autosave + RESET + START</source>
         <translation>Automaattinen tallennus + RESET + START</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="27" />
+        <location filename="../help/keyboardshortcuts_help.py" line="45" />
         <source>Toggle mouse cross lines</source>
         <translation>Vaihda hiiren poikkiviivat</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="28" />
+        <location filename="../help/keyboardshortcuts_help.py" line="46" />
         <source>Toggle auto axis mode between Roast, BBP+Roast and BBP</source>
         <translation>Vaihda automaattinen akselitila paahdetun, BBP+paahdin ja BBP:n välillä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="29" />
+        <location filename="../help/keyboardshortcuts_help.py" line="47" />
         <source>Toggle xy cursor mode (off/temp/delta)</source>
         <translation>Vaihda xy-kursoritila (pois/lämpö/delta)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="30" />
+        <location filename="../help/keyboardshortcuts_help.py" line="48" />
         <source>Toggle xy cursor clamp mode (off/BT/ET/BTB/ETB)</source>
         <translation>Vaihda xy kohdistimen kiinnitystila (pois/BT/ET/BTB/ETB)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="49" />
         <source>Toggle LCD cursor (off/profile/background)</source>
         <translation>Vaihda LCD-kohdistin (pois/profiili/tausta)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="32" />
+        <location filename="../help/keyboardshortcuts_help.py" line="50" />
         <source>Shows/Hides Controls</source>
         <translation>Näyttää/piilottaa säätimet</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="33" />
+        <location filename="../help/keyboardshortcuts_help.py" line="51" />
         <source>Shows/Hides LCD Readings</source>
         <translation>Näyttää/piilottaa LCD-lukemat</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="34" />
+        <location filename="../help/keyboardshortcuts_help.py" line="52" />
         <source>Shows/Hides Mini Event editor</source>
         <translation>Näyttää/piilottaa Mini-tapahtumaeditorin</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="53" />
         <source>Shows/Hides Event Buttons</source>
         <translation>Näyttää/piilottaa tapahtumapainikkeet</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="36" />
+        <location filename="../help/keyboardshortcuts_help.py" line="54" />
         <source>Shows/Hides Extra Event Buttons</source>
         <translation>Näyttää/piilottaa ylimääräiset tapahtumapainikkeet</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="37" />
+        <location filename="../help/keyboardshortcuts_help.py" line="55" />
         <source>Shows/Hides Event Sliders</source>
         <translation>Näyttää/piilottaa tapahtuman liukusäätimet</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="38" />
+        <location filename="../help/keyboardshortcuts_help.py" line="56" />
         <source>Toggle PID mode</source>
         <translation>Vaihda PID-tilaa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="39" />
+        <location filename="../help/keyboardshortcuts_help.py" line="57" />
         <source>Load background profile</source>
         <translation>Lataa taustaprofiili</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="40" />
+        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Remove background profile</source>
         <translation>Poista taustaprofiili</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="41" />
+        <location filename="../help/keyboardshortcuts_help.py" line="59" />
         <source>Toggle foreground curves “show full”</source>
         <translation>Vaihda etualan käyrät "näytä täysi"</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="42" />
+        <location filename="../help/keyboardshortcuts_help.py" line="60" />
         <source>Toggle background curves “show full”</source>
         <translation>Vaihda taustakäyrät "näytä täysi"</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="43" />
+        <location filename="../help/keyboardshortcuts_help.py" line="61" />
         <source>Load alarms
 (Expert and Standard modes)</source>
         <translation>Lataa hälytykset
 (Asiantuntija- ja Vakiotilat)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="44" />
+        <location filename="../help/keyboardshortcuts_help.py" line="62" />
         <source>Changes Event Button Palettes
 (Can be disabled or enabled in Expert mode Config&gt;&gt; Events&gt;&gt; Palettes&gt;&gt; Switch Using Number Keys and Cmd)</source>
         <translation>Muuttaa tapahtumapainikkeiden paletteja
 (Voidaan poistaa käytöstä tai ottaa käyttöön asiantuntijatilassa kohdassa Määritys&gt;&gt; Tapahtumat&gt;&gt; Paletit&gt;&gt; Vaihda numeronäppäimillä ja komentopainikkeella)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="45" />
+        <location filename="../help/keyboardshortcuts_help.py" line="63" />
         <source>Application ScreenShot
 (Expert and Standard modes)</source>
         <translation>Sovelluksen näyttökuva
 (Asiantuntija- ja Vakiotilat)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="64" />
         <source>Desktop ScreenShot
 (Expert and Standard modes)</source>
         <translation>Työpöydän näyttökuva
 (Asiantuntija- ja Vakiotilat)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="47" />
+        <location filename="../help/keyboardshortcuts_help.py" line="65" />
         <source>Quick Special Event Entry.  The keys q,w,e, and r correspond to special events 1,2,3 and 4. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Nopea sisäänpääsy erikoistapahtumaan.  Näppäimet q,w,e ja r vastaavat erikoistapahtumia 1,2,3 ja 4. Uusi &lt;arvo&gt; määritetään ENTER/RETURN-näppäimellä. Viimeinen numero voidaan poistaa askelpalauttimella.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="48" />
+        <location filename="../help/keyboardshortcuts_help.py" line="66" />
         <source>Quick PID SV Entry. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Nopea PID SV -syöttö. Uusi &lt;arvo&gt; määritetään ENTER/RETURN-näppäimellä. Viimeinen numero voidaan poistaa askelpalauttimella.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="49" />
+        <location filename="../help/keyboardshortcuts_help.py" line="67" />
         <source>Fire custom event button action. Value is a two digit number indicating the button number.</source>
         <translation>Käynnistä mukautettu tapahtumapainiketoiminto. Arvo on kaksinumeroinen numero, joka ilmaisee painikkeen numeron.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="50" />
+        <location filename="../help/keyboardshortcuts_help.py" line="68" />
         <source>Full Screen Mode</source>
         <translation>Koko näytön tila</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="53" />
+        <location filename="../help/keyboardshortcuts_help.py" line="71" />
         <source>ADDITIONAL SHORTCUTS</source>
         <translation>LISÄOHJEET</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Key/mouse stroke(s)</source>
         <translation>Näppäimen/hiiren vedot</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Where</source>
         <translation>Missä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Additional Information</source>
         <translation>lisäinformaatio</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>⌘+F [Mac]
 CTRL+F [Win]</source>
         <translation>⌘+F [Mac]
 CTRL+F [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Move cursor to the Search box</source>
         <translation>Siirrä kohdistin hakukenttään</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Return/Enter key to execute the search</source>
         <translation>Return/Enter-näppäin suorittaa haun</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Click on Roast Title</source>
         <translation>Klikkaa paahtootsikkoa</translation>
     </message>
     <message>
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <location filename="../help/keyboardshortcuts_help.py" line="79" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Graph</source>
         <translation type="unfinished">Kaavio</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Open Roast Properties</source>
         <translation>Avoimet paahto-ominaisuudet</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Double click on Roast Title</source>
         <translation>Kaksoisnapsauta Roast Title</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Open the roast on the artisan platform</source>
         <translation>Avaa paisti artesaanialustalla</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Requires an account on the artisan platform</source>
         <translation>Vaatii tilin käsityöläisalustalla</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Double click on Background Profile Title</source>
         <translation>Kaksoisnapsauta taustaprofiilin otsikkoa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Graph &amp; Designer</source>
         <translation>Graafi ja suunnittelija</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Toggle Show/Hide Background Profile</source>
         <translation>Vaihda Näytä/Piilota taustaprofiili</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Only when a Background profile is loaded</source>
         <translation>Vain kun taustaprofiili on ladattu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>OPTION click on Background Profile Title  [Mac]
 ALT click on Background Profile Title [Win]</source>
         <translation>OPTION napsauta Taustaprofiilin otsikkoa [Mac]
 ALT napsauta Taustaprofiilin otsikkoa [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>Toggle Playback Events</source>
         <translation>Toistotapahtumat päälle/pois</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Double click on Graph canvas</source>
         <translation>Kaksoisnapsauta kaaviopohjaa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Auto zoom out to show min and max of temperature curves
 Double click again to zoom in to original view</source>
         <translation>Automaattinen zoomaus ulos näyttääksesi lämpötilakäyrien minimi- ja maksimiarvot
 Kaksoisnapsauta uudelleen zoomataksesi alkuperäiseen näkymään</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Right click on BT curve</source>
         <translation>Napsauta hiiren kakkospainikkeella BT-käyrää</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Place or re-place events</source>
         <translation>Sijoita tai sijoita tapahtumat uudelleen</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Right click on timer</source>
         <translation>Napsauta ajastinta hiiren oikealla painikkeella</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Toggle super mode</source>
         <translation>Vaihda supertilaa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Right click on characteristics line below graph</source>
         <translation>Napsauta hiiren kakkospainikkeella kaavion alla olevaa ominaisuusriviä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Toggle set of characteristics displayed</source>
         <translation>Vaihda näytettävät ominaisuudet</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Characteristics must be enabled in Config&gt;&gt; Statistics</source>
         <translation>Ominaisuudet on otettava käyttöön kohdassa Config&gt;&gt; Statistics</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Click on artisan account button (when not red)</source>
         <translation>Klikkaa käsityöläistilin painiketta (kun se ei ole punainen)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Toggle connect/disconnect to the artisan platform</source>
         <translation>Yhdistä/katkaise yhteys käsityöläisalustaan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Click on artisan account button (when it is red)</source>
         <translation>Klikkaa käsityöläistilin painiketta (kun se on punainen)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Sync the roast with the artisan platform</source>
         <translation>Synkronoi paahto artesaanialustan kanssa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>⌘ click on artisan account button [Mac]
 CTRL click on artisan account button [Win]</source>
         <translation>⌘ napsauta käsityöläistilin painiketta [Mac]
 CTRL-napsauta käsityöläistilin painiketta [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>When connected to the platform, disconnect and clear credentials</source>
         <translation>Kun olet yhteydessä alustaan, katkaise yhteys ja tyhjennä tunnistetiedot</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>OPTION click on artisan account button [Mac]
 ALT click on artisan account button [Win]</source>
         <translation>OPTION napsauta käsityöläistilin painiketta [Mac]
 ALT napsauta käsityöläistilin painiketta [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>Generate email message with Artisan Logs</source>
         <translation>Luo sähköpostiviesti Artisan Logsin avulla</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>⌘+OPTION click on artisan account button [Mac]
 CTRL+ALT click on artisan account button [Win]</source>
         <translation>⌘+OPTION napsauta käsityöläistilin painiketta [Mac]
 CTRL+ALT napsauta käsityöläistilin painiketta [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>Toggle debug logging mode</source>
         <translation>Vaihda virheenkorjauslokitilaa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>OPTION File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Win]</source>
         <translation>OPTION-tiedosto&gt;&gt; Uusi&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT-tiedosto&gt;&gt; Uusi&gt;&gt; &lt;recent-roast&gt; [Voit]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>Sets roast properties to &lt;recent-roast&gt; without starting a new roast</source>
         <translation>Asettaa paahtoominaisuuksiksi &lt;recent-roast&gt; aloittamatta uutta paistamista</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Click on LCD</source>
         <translation>Napsauta LCD-painiketta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Hide or Show corresponding Curve</source>
         <translation>Piilota tai näytä vastaava käyrä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>In OFF state this changes the Artisan Settings, in ON/START states the change is temporary until OFF state</source>
         <translation>OFF-tilassa tämä muuttaa käsityöläisasetuksia, ON/START-tiloissa muutos on väliaikainen, kunnes OFF-tilaan siirrytään.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Click on label in the Legend</source>
         <translation>Napsauta selitteen etikettiä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Only in OFF state when the Legend is displayed</source>
         <translation>Vain OFF-tilassa, kun selite on näkyvissä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>OPTION click &amp;#39;RESET&amp;#39; Button [Mac]
 ALT click &amp;#39;RESET&amp;#39; Button [Win]</source>
         <translation>OPTION napsauta &amp;#39;PALAUTA&amp;#39; Painike [Mac]
 ALT napsauta &amp;#39;PALAUTA&amp;#39; Painike [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>Detach IO Phidgets</source>
         <translation>Irrota IO Phidgets</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>⌘ click &amp;#39;CONTROL&amp;#39; Button [Mac]
 CTRL click &amp;#39;CONTROL&amp;#39; Button [Win]</source>
         <translation>⌘ napsauta &amp;#39;CONTROL&amp;#39; Painike [Mac]
 CTRL-napsauta &amp;#39;CONTROL&amp;#39; Painike [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Toggle PID Standby on and off</source>
         <translation>Kytke PID-valmiustila päälle ja pois päältä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Device = Fuji or Delta</source>
         <translation>Laite = Fuji tai Delta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Opens PID dialog</source>
         <translation>Avaa PID-valintaikkunan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Device = Hottop</source>
         <translation>Laite = Hottop</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Toggle PID</source>
         <translation>Vaihda PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Device = &lt;all others&gt;, Control enabled in Expert mode: Config&gt;&gt; Device</source>
         <translation>Laite = &lt;kaikki muut&gt;, Ohjaus käytössä asiantuntijatilassa: Määritys&gt;&gt; Laite</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>PLUS, MINUS</source>
         <translation>PLUS, MIINUS</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>Increase or Decrease PID lookahead</source>
         <translation>Lisää tai vähennä PID-ennakointia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>⌘+PLUS, ⌘+MINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Win]</source>
         <translation>⌘+PLUS, ⌘+MIINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MIINUS [Voit]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Increase or Decrease Graph Resolution %</source>
         <translation>Suurenna tai vähennä kuvaajan resoluutiota %</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Same as Config&gt;&gt; Curves&gt;&gt; UI tab&gt;&gt; Graph % +/-</source>
         <translation>Sama kuin Config&gt;&gt; Curves&gt;&gt; UI-välilehti&gt;&gt; Graph % +/-</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Click on a custom Event</source>
         <translation>Napsauta mukautettua tapahtumaa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Select a custom Event</source>
         <translation>Valitse mukautettu tapahtuma</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Event time highlighted with vertical yellow line</source>
         <translation>Tapahtuman aika korostettu pystysuoralla keltaisella viivalla</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Graph when Event selected</source>
         <translation>Kaavio, kun tapahtuma on valittu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Increase or Decrease Event value</source>
         <translation>Tapahtuman arvon lisääminen tai vähentäminen</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>BACKSPACE</source>
         <translation>ASKELPALAUTIN</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>Delete the selected Event</source>
         <translation>Poista valittu tapahtuma</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>ESC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>Deselect the custom Event</source>
         <translation>Poista mukautetun tapahtuman valinta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Any dialog</source>
         <translation>Mikä tahansa dialogi</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Closes the dialog</source>
         <translation>Sulkee valintaikkunan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Full-screen mode</source>
         <translation>Koko näytön tila</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Ends full-screen mode</source>
         <translation>Lopettaa koko näytön tilan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>ESC or SHIFT+SPACE</source>
         <translation>ESC tai SHIFT+VÄLILYÖNTI</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Graph / dashboard</source>
         <translation>Kaavio / kojelauta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Toggles between graph and dashboard</source>
         <translation>Vaihtaa kaavion ja koontinäytön välillä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>TAB</source>
         <translation>SARKAIN</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Graph when Sliders visible</source>
         <translation>Kaavio, kun liukusäätimet ovat näkyvissä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Sequence slider select</source>
         <translation>Valitse sarjan liukusäädin</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be turned off (ENTER)</source>
         <translation>Edellyttää, että näppäimistöohjaus on käytössä asiantuntijatilassa: Määritys&gt;&gt; Tapahtumat&gt;&gt; Liukusäätimet
 Pikanäppäinten on oltava pois päältä (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>UP,DOWN,RIGHT,LEFT</source>
         <translation>YLÖS, ALAS, OIKEA, VASEN</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>Increment selected slider up or down by step amount</source>
         <translation>Kasvata valittua liukusäädintä ylös- tai alaspäin askelmäärällä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Win]</source>
         <translation>OPTION+YLÖS, OPTION+ALAS [Mac]
 PAGEUP, PAGEDOWN [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>Increment selected slider up or down by 10</source>
         <translation>Kasvata valittua liukusäädintä ylös tai alas 10:llä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>HOME,END</source>
         <translation>KOTI, LOPPU</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Set selected slider to minimum or maximum value</source>
         <translation>Aseta valittu liukusäädin minimi- tai enimmäisarvoon</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Edellyttää, että näppäimistöohjaus on käytössä asiantuntijatilassa: Määritys&gt;&gt; Tapahtumat&gt;&gt; Liukusäätimet
 Pikanäppäinten on oltava pois käytöstä (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Click on timer</source>
         <translation>Napsauta ajastinta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator
 (Expert mode)</source>
         <translation>Simulaattori
 (Asiantuntijatila)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Toggle Pause/Continue Simulation</source>
         <translation>Valitse Tauko/Jatka simulointia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator speed may be changed while paused (hold shift  (1x), OPTION/ALT (2x) or COMMAND/CTRL (4x) on restart).</source>
         <translation>Simulaattorin nopeutta voidaan muuttaa tauon aikana (pidä shift-näppäintä (1x), OPTION/ALT-näppäintä (2x) tai COMMAND/CTRL-näppäintä (4x) pohjassa uudelleenkäynnistyksen yhteydessä).</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>OPTION Tools&gt;&gt;Simulator [Mac]
 ALT Tools&gt;&gt;Simulator [Win]</source>
         <translation>OPTION Työkalut&gt;&gt; Simulaattori [Mac]
 ALT-työkalut&gt;&gt; Simulaattori [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Graph/Simulator
 (Expert mode)</source>
         <translation>Graafi/simulaattori
 (Asiantuntijatila)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Start or change Simulator speed to 2x mode</source>
         <translation>Käynnistä tai muuta simulaattorin nopeus 2x-tilaan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>⌘ Tools&gt;&gt;Simulator [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</source>
         <translation>⌘ Työkalut&gt;&gt; Simulaattori [Mac]
 CTRL-työkalut&gt;&gt; Simulaattori [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>Start or change Simulator speed to 4x mode</source>
         <translation>Käynnistä tai muuta simulaattorin nopeus 4x-tilaan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>⌘+L [Mac]
 CTRL+L [Win]</source>
         <translation>⌘+L [Mac]
 CTRL+L [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Roast Properties Roast tab
 (Expert and Standard modes)</source>
         <translation>Paahdon ominaisuudet Paahtaus-välilehti (Asiantuntija- ja Vakiotilat)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Open volume calculator</source>
         <translation>Avaa tilavuuslaskin</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>OPTION click Stock [Mac]
 ALT click Stock [Win]</source>
         <translation>OPTION napsauta Osake [Mac]
 ALT click Osake [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Roast Properties Roast tab</source>
         <translation>Roast Properties Roast-välilehti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Show inventory stock in alternate weight unit from artisan setting (imperial &lt;-&gt; metric)</source>
         <translation>Näytä varastosaldo vaihtoehtoisessa painoyksikössä käsityöläisasetuksista (brittiläinen &lt;-&gt; metrinen)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Requires a connection to the artisan platform</source>
         <translation>Vaatii yhteyden Artisan-alustalle</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>OPTION click  &amp;#39;+&amp;#39;  button [Mac]
 ALT click  &amp;#39;+&amp;#39;  button [Win]</source>
         <translation>OPTION napsauta &amp;#39;+&amp;#39; painike [Mac]
 ALT-napsauta &amp;#39;+&amp;#39; painike [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>Adds Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole, and Color Ground to the recent roast</source>
         <translation>Lisää äskettäin paahdetun painon, paahdetun tilavuuden, kosteuspaahdetun, ColorWholen ja värijauheen</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>⌘+I [Mac]
 CTRL+I [Win]</source>
         <translation>⌘+I [Mac]
 CTRL+I [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Adds scale weight to Green Weight field (same action as &amp;#39;in&amp;#39; button)</source>
         <translation>Lisää asteikon painon vihreään paino -kenttään (sama toiminto kuin &amp;#39;painikkeessa)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Requires a connected scale</source>
         <translation>Vaatii kytketyn vaa'an</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>⌘+O [Mac]
 CTRL+O [Win]</source>
         <translation>⌘+O [Mac]
 CTRL+O [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>Adds scale weight to Roasted Weight field (same action as &amp;#39;out&amp;#39; button)</source>
         <translation>Lisää vaa'an painon paahdetun painon kenttään (sama toiminto kuin &amp;#39;ulos-painike)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>⌘+P [Mac]
 CTRL+P [Win]</source>
         <translation>⌘+P [Mac]
 CTRL+P [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>Clear accumulated scale weight preview display (same as clicking on the preview display)</source>
         <translation>Tyhjennä kertyneen vaa'an painon esikatselunäyttö (sama kuin esikatselunäytön napsauttaminen)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Enter</source>
         <translation>Tulla sisään</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Roast Properties Roast Tab
 Volume Calculator Unit, Green Unit  Weight or Roasted Unit Weight field</source>
         <translation>Roast Properties Roast Tab
 Tilavuuslaskurin yksikkö, Vihreä yksikön paino tai Paahdetun yksikön paino -kenttä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Overwrite with current scale weight (same action as &amp;#39;unit&amp;#39;, &amp;#39;in&amp;#39;, &amp;#39;out&amp;#39; buttons)</source>
         <translation>Korvaa nykyisellä vaakapainolla (sama toiminto kuin &amp;#39;yksikkö&amp;#39;-, &amp;#39;sisään&amp;#39;-, &amp;#39;ulos&amp;#39;-painikkeet)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Roast Properties Roast tab
 Green Weight  or Roasted Weight field</source>
         <translation>Roast Properties Roast-välilehti
 Vihreä paino tai paahdetun painon kenttä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Overwrite with current scale weight</source>
         <translation>Korvaa nykyisellä vaakapainolla</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>⌘+C [Mac]
 CTRL+C [Win]</source>
         <translation>⌘+C [Mac]
 CTRL+C [voitto]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Roast Properties Data tab</source>
         <translation>Roast Properties Data -välilehti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Copy table</source>
         <translation>Kopioi taulukko</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Click on Energy / CO2 result area</source>
         <translation>Napsauta Energia / CO2-tulosaluetta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Roast Properties Energy tab</source>
         <translation>Paahtoominaisuudet Energia-välilehti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Toggle &amp;#39;per kg green coffee&amp;#39; result for Batch or Roast</source>
         <translation>Toggle &amp;#39;per kg vihreää kahvia&amp;#39; tulos erälle tai paahdetulle</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>OPTION click &amp;#39;Copy Table&amp;#39; Button [Mac]
 ALT click &amp;#39;Copy Table&amp;#39; Button [Win]</source>
         <translation>OPTION napsauta &amp;#39;Kopioi taulukko&amp;#39; Painike [Mac]
 ALT napsauta &amp;#39;Kopioi taulukko&amp;#39; Painike [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>Various</source>
         <translation>Eri</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>For various tables this copies the table in tabular form</source>
         <translation>Eri taulukoita varten tämä kopioi taulukon taulukkomuodossa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Click on Home Icon
 While recording only</source>
         <translation>Napsauta Koti-kuvaketta
 Vain tallennuksen aikana</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Navigation Toolbar</source>
         <translation>Navigointityökalupalkki</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Toggle Zoom Follow (automatic panning)</source>
         <translation>Vaihda zoomausseuraa (automaattinen panorointi)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Zoom action while recording sets Follow ON</source>
         <translation>Zoomaustoiminto tallennuksen aikana asettaa Seuraa PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Hold Shift+Option [Mac]
 Hold Shift+Alt [Win]</source>
         <translation>Pidä Vaihto + Optio [Mac]
 Pidä Shift + Alt [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>When starting Artisan</source>
         <translation>Kun aloitat Artisanin</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Skip Settings Load</source>
         <translation>Ohita asetusten lataus</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>When quitting Artisan</source>
         <translation>Kun lopetat Artisanin</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>Skip Settings Save</source>
         <translation>Ohita asetukset Tallenna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>When opening a profile (.alog file)</source>
         <translation>Profiilia avattaessa (.alog-tiedosto)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>Skip creating settings cache and ask user to apply existing settings or settings from profile</source>
         <translation>Ohita asetusvälimuistin luominen ja pyydä käyttäjää ottamaan käyttöön olemassa olevat asetukset tai profiilin asetukset</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="129" />
         <source>MENU SHORTCUTS</source>
         <translation>VALIKKO PIKAVALINNAT</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
         <source>Menu</source>
         <translation>Valikko</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>File</source>
         <translation type="unfinished">Tiedosto</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>Open</source>
         <translation type="unfinished">Avata</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
         <source>Save As...</source>
         <translation type="unfinished">Tallenna nimellä...</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
         <source>Print</source>
         <translation>Tulosta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Edit</source>
         <translation type="unfinished">Muokata</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Cut</source>
         <translation type="unfinished">Leikata</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
         <source>Copy</source>
         <translation type="unfinished">Kopio</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
         <source>Paste</source>
         <translation type="unfinished">Liitä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Roast</source>
         <translation type="unfinished">Paisti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Open Roast Properties dialog</source>
         <translation>Avaa Roast Properties -valintaikkuna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
         <source>Open Profile Background dialog</source>
         <translation>Avaa Profiilin tausta -valintaikkuna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Roast
 (Expert and Standard modes)</source>
         <translation>Paahto
 (Asiantunteva ja Vakio-tilat)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Switch Profiles (Foreground&lt;=&gt;Background)</source>
         <translation>Vaihda profiileja (etualalla&lt;=&gt;taustalla)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Config
 (Expert mode)</source>
         <translation>Määritys
 (Asiantuntijatila)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Open Devices dialog</source>
         <translation>Avaa Laitteet-valintaikkuna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
         <source>Open Curves dialog</source>
         <translation>Avaa Käyrät-valintaikkuna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Config
 (Expert and Standard modes)</source>
         <translation>Määritys
 (Asiantuntija- ja Vakiotilat)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Open Events dialog</source>
         <translation>Avaa Tapahtumat-valintaikkuna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
         <source>Open Alarms dialog</source>
         <translation>Avaa Hälytykset-valintaikkuna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
         <source>Open Axes dialog</source>
         <translation>Avaa Akselit-valintaikkuna</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Tools
 (Expert mode)</source>
         <translation>Työkalut
 (Asiantuntijatila)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Analyzer Auto All</source>
         <translation>Analysaattori Auto Kaikki</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
         <source>Analyzer Clear Results</source>
         <translation>Analysaattorin selkeät tulokset</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>View</source>
         <translation type="unfinished">Näytä</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>Show/Hide Large Main LCDs</source>
         <translation>Näytä/piilota suuret LCD-näytöt</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
         <source>Toggle Full Screen Mode</source>
         <translation>Koko näytön tilan vaihto</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
         <source>Open QuickStart Guide in the system browser</source>
         <translation>Avaa Pika-aloitusopas järjestelmän selaimessa</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="14" />
+        <location filename="../help/transposer_help.py" line="32" />
         <source>TRANSPOSER</source>
         <translation>TRANSPOSOITIN</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="18" />
+        <location filename="../help/transposer_help.py" line="36" />
         <source>The Transposer allows to map the current profile w.r.t. the time and temperature axis by setting targets time and temperature at major events like yellow point (DRY END) or first crack (FC START) or for time transformations also by target phases duration. Temperature transformation are only applied to the bean temperature (BT) curve while time transformations are applied to the whole profile.
 
 Three different mapping methods are available to compute from the current profile and the given targets a resulting profile. The linear and quadratic mappings are continuous functions while the discrete option is defined stepwise between the given source/target pairs and extended at the borders
@@ -8189,12 +8189,12 @@ Käytettävissä on kolme erilaista kartoitusmenetelmää, joilla voidaan laskea
 "Käytä"-painikkeen painaminen ottaa nykyisen lasketun kartoituksen ladattuihin profiiliin tarkastusta varten. "Palauta" palauttaa alkuperäisen profiilin muotoon. Transposerista poistuminen "OK":lla soveltaa nykyistä kartoitusta profiiliin. Transposerista poistuminen "Peruuta"-painikkeella palaa muuttumattomaan alun perin ladattuihin profiiliin.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="21" />
+        <location filename="../help/transposer_help.py" line="39" />
         <source>EXAMPLE 1: ADJUST TOTAL ROAST TIME</source>
         <translation>ESIMERKKI 1: SÄÄDÄ KOKONAISPAAHTOAIKA</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="25" />
+        <location filename="../help/transposer_help.py" line="43" />
         <source>You might want to re-roast a profile, but extended/restricted to a total length of 10:00. 
 
 Load the profile and start the Transposer under Tools. Enter our target roast time of "10:00" minutes into the target DROP field under Time and select "linear" as mapping. Check the resulting times of the main events in the time tables last row, press "Apply" to view the transposed profile in the graph. If you are happy with the result, press "OK" and save the newly generated transposed profile such that you can use it as a template for future roasts.</source>
@@ -8203,12 +8203,12 @@ Load the profile and start the Transposer under Tools. Enter our target roast ti
 Lataa profiili ja käynnistä Transposer kohdasta Työkalut. Syötä tavoitepaahtoaikamme "10:00" minuuttia Time DROP -kenttään ja valitse kartoitukseksi "lineaarinen". Tarkista päätapahtumien tuloksena saadut ajat aikataulukon viimeiseltä riviltä, paina "Käytä" nähdäksesi transponoidun profiilin kaaviossa. Jos olet tyytyväinen tulokseen, paina "OK" ja tallenna juuri luotu transponoitu profiili, jotta voit käyttää sitä mallina tulevia paistia varten.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="28" />
+        <location filename="../help/transposer_help.py" line="46" />
         <source>EXAMPLE 2: MAP BETWEEN TWO ROASTING MACHINES</source>
         <translation>ESIMERKKI 2: KARTTA KAHDEN PAAISTUSKONEEN VÄLILLÄ</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="32" />
+        <location filename="../help/transposer_help.py" line="50" />
         <source>Transpose temperature readings from your smaller machine to your larger machine assuming on your larger machine the DRY and FC START events happen at different temperatures than on your smaller one.
 
 Load the profile recorded on the smaller machine and open the Transposer. Select the linear mapping and put the DRY and FC START target temperatures as observed on your larger machine into the into the corresponding fields under BT. Underneath the table you see the calculated symbolic formula that can be copy-pasted into the BT symbolic formula under Config &gt;&gt; Devices to adjust the computed mapping automatically while roasting on your smaller machine to see the temperature reading as you expect them on the larger machine.</source>
@@ -8217,1133 +8217,1133 @@ Load the profile recorded on the smaller machine and open the Transposer. Select
 Lataa pienempään koneeseen tallennettu profiili ja avaa Transposer. Valitse lineaarinen kartoitus ja aseta DRY- ja FC START -tavoitelämpötilat suuremmassa koneessasi vastaaviin BT-kenttään. Taulukon alla näet lasketun symbolisen kaavan, joka voidaan kopioida ja liittää BT:n symboliseen kaavaan kohdassa Config &gt;&gt; Devices säätääksesi lasketun kartoituksen automaattisesti paahtamisen aikana pienemmällä koneellasi, jotta näet lämpötilalukeman sellaisina kuin odotat isommassa koneessa. .</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="14" />
+        <location filename="../help/eventsliders_help.py" line="32" />
         <source>EVENT CUSTOM SLIDERS</source>
         <translation>TAPAHTUMAN MUKAUTETUT LIUKUT</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="17" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="35" />
         <source>Column</source>
         <translation>Sarake</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Event</source>
         <translation type="unfinished">Tapahtuma</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Hide or show the corresponding slider.</source>
         <translation>Piilota tai näytä vastaava liukusäädin.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="19" />
+        <location filename="../help/eventsliders_help.py" line="37" />
         <source>Perform an action on the slider release.</source>
         <translation>Suorita toiminto liukusäätimellä.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="20" />
+        <location filename="../help/eventsliders_help.py" line="38" />
         <source>Command to perform, depends on the Action type. (&amp;#39;{}&amp;#39; is replaced by the slider value*Factor + Offset)</source>
         <translation>Suoritettava komento riippuu toimintotyypistä. (&amp;#39;{}&amp;#39; korvataan liukusäätimellä arvo*kerroin + siirtymä)</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset to be added to the Slider value (after scaling by Factor).</source>
         <translation>Liukusäätimen arvoon lisättävä siirtymä (kertoimella skaalauksen jälkeen).</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Factor</source>
         <translation type="unfinished">Tekijä</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Scale factor, Slider value is multiplied by this value.</source>
         <translation>Skaalauskerroin, liukusäätimen arvo kerrotaan tällä arvolla.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Min</source>
         <translation>Minimi</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Sets the minimum value for the range of the slider.</source>
         <translation>Asettaa liukusäätimen alueen vähimmäisarvon.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Max</source>
         <translation type="unfinished">Maks</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Sets the maximum value for the range of the slider.</source>
         <translation>Asettaa liukusäätimen alueen enimmäisarvon.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>Course</source>
         <translation>Kurssi</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>When ticked the slider moves in steps of 10.</source>
         <translation>Kun se on rastitettu, liukusäädin liikkuu 10 askeleen.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
+        <location filename="../help/eventsliders_help.py" line="44" />
         <source>Should be ticked when the slider&amp;#39;s value is a temperature to allow Artisan to properly scale the value between Centigrade and Fahrenheit.</source>
         <translation>Pitäisi valita, kun liukusäätimen arvo on lämpötila, jotta Artisan voi skaalata arvon oikein Celsius- ja Fahrenheitin välillä.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/energy_help.py" line="64" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Unit</source>
         <translation type="unfinished">Yksikkö</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Optional text used in annotations to the the units used for the slider value.</source>
         <translation>Valinnainen teksti, jota käytetään liukusäätimen arvona käytettyjen yksiköiden huomautuksissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="90" />
-        <location filename="../help/eventsliders_help.py" line="30" />
+        <location filename="../help/eventbuttons_help.py" line="108" />
+        <location filename="../help/eventsliders_help.py" line="48" />
         <source>COMMANDS</source>
         <translation>KOMENNOT</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by (value*factor + offset). In all slider command actions, but for IO, VOUT, S7 and RC Commands, the bound value is converted from a float to an int.
 </source>
         <translation>Huomautus: "{}" voidaan käyttää paikkamerkkinä, se korvataan (arvo*tekijä + offset). Kaikissa liukusäätimen komentotoiminnoissa, paitsi IO-, VOUT-, S7- ja RC-komentoissa, sidottu arvo muunnetaan floatista int-arvoksi.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: The placeholders {ET}, {BT}, {time}, {ETB}, {BTB}, and {WEIGHTin} will be substituted by the current ET, BT, time, ET background, BT background value, and batch size (in g) in Serial/Artisan/CallProgram/MODBUS/S7/WebSocket commands
 </source>
         <translation>Huomautus: Paikkamerkit {ET}, {BT}, {time}, {ETB}, {BTB} ja {WEIGHTin} korvataan nykyisellä ET, BT, aika, ET-tausta, BT-taustaarvo ja eräkoko. (g) Serial/Artisan/CallProgram/MODBUS/S7/WebSocket-komennoissa
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Huomautus: komennot voidaan järjestellä puolipisteillä erotettuina, kuten "&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;"
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Huomautus: PHIDGET-komentoissa valinnainen parametri &lt;sn&gt; on muotoa &lt;hub_serial&gt;[:&lt;hub_port&gt;] sallii viitata tiettyyn Phidget HUBiin sen sarjanumeron perusteella ja valinnaisesti määrittämällä portin numeron, johon osoitettu moduuli on kytketty. .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in YOCTOPUCE commands, the optional parameters &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Huomautus: YOCTOPUCE-komennoissa valinnaiset parametrit &lt;sn&gt; sisältävät joko moduulin sarjanumeron tai sen nimen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>Serial Command</source>
         <translation type="unfinished">Sarjakomento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>ASCII serial command or binary a2b_uu(serial command)</source>
         <translation>ASCII-sarjakomento tai binaarikomento a2b_uu(sarjakomento)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>Modbus Command</source>
         <translation type="unfinished">Modbus-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>variable holding the last value read via MODBUS</source>
         <translation>muuttuja, jolla on viimeinen MODBUS-väylän kautta luettu arvo</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="276" />
-        <location filename="../help/eventbuttons_help.py" line="195" />
-        <location filename="../help/eventbuttons_help.py" line="175" />
-        <location filename="../help/eventbuttons_help.py" line="172" />
-        <location filename="../help/eventbuttons_help.py" line="144" />
-        <location filename="../help/eventbuttons_help.py" line="103" />
-        <location filename="../help/eventsliders_help.py" line="184" />
-        <location filename="../help/eventsliders_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="107" />
-        <location filename="../help/eventsliders_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="79" />
-        <location filename="../help/eventsliders_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="294" />
+        <location filename="../help/eventbuttons_help.py" line="213" />
+        <location filename="../help/eventbuttons_help.py" line="193" />
+        <location filename="../help/eventbuttons_help.py" line="190" />
+        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="121" />
+        <location filename="../help/eventsliders_help.py" line="202" />
+        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventsliders_help.py" line="58" />
         <source>sleep: add a delay of &lt;float&gt; seconds</source>
         <translation>uni: lisää &lt;float&gt; sekunnin viive</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="177" />
-        <location filename="../help/eventbuttons_help.py" line="105" />
-        <location filename="../help/eventsliders_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="195" />
+        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventsliders_help.py" line="59" />
         <source>sets calling button to “pressed” if argument is 1 or True</source>
         <translation>asettaa kutsupainikkeen "painatuksi", jos argumentti on 1 tai True</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="42" />
+        <location filename="../help/eventsliders_help.py" line="60" />
         <source>reads register from device deviceID using function 3 (Read Multiple Holding Registers). The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee rekisterin laitteen laitetunnuksesta funktiolla 3 (Read Multiple Holding Registers). Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="108" />
-        <location filename="../help/eventsliders_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="126" />
+        <location filename="../help/eventsliders_help.py" line="61" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee yhden 16-bittisen rekisterin laitteen laitetunnuksesta funktiolla 3 (Read Multiple Holding Registers) tulkittuna etumerkillisenä kokonaislukuna. Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="109" />
-        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/eventbuttons_help.py" line="127" />
+        <location filename="../help/eventsliders_help.py" line="62" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee yhden 16-bittisen rekisterin laitteen laitetunnuksesta käyttäen funktiota 3 (Read Multiple Holding Registers), joka tulkitaan BCD:nä. Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="110" />
-        <location filename="../help/eventsliders_help.py" line="45" />
+        <location filename="../help/eventbuttons_help.py" line="128" />
+        <location filename="../help/eventsliders_help.py" line="63" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee kaksi 16-bittistä rekisteriä laitteen laitetunnuksesta funktiolla 3 (Read Multiple Holding Registers) tulkittuna etumerkittömäksi kokonaisluvuksi. Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="111" />
-        <location filename="../help/eventsliders_help.py" line="46" />
+        <location filename="../help/eventbuttons_help.py" line="129" />
+        <location filename="../help/eventsliders_help.py" line="64" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee kaksi 16-bittistä rekisteriä laitteen laitetunnuksesta käyttämällä funktiota 3 (Read Multiple Holding Registers) tulkittuna etumerkillisenä kokonaislukuna. Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="112" />
-        <location filename="../help/eventsliders_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="130" />
+        <location filename="../help/eventsliders_help.py" line="65" />
         <source>reads 2 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee kaksi 16-bittistä rekisteriä laitteen laitetunnuksesta funktiolla 3 (Read Multiple Holding Registers) tulkittuna BCD:nä. Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="113" />
-        <location filename="../help/eventsliders_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="131" />
+        <location filename="../help/eventsliders_help.py" line="66" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as float. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee kaksi 16-bittistä rekisteriä laitteen laitetunnuksesta funktiolla 3 (Read Multiple Holding Registers), jotka tulkitaan liukulukuksi. Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="114" />
-        <location filename="../help/eventsliders_help.py" line="49" />
+        <location filename="../help/eventbuttons_help.py" line="132" />
+        <location filename="../help/eventsliders_help.py" line="67" />
         <source>DEPRECATED: use writeSingle for MODBUS function 6 (int) or writeWord for function 16 (float)</source>
         <translation>VANHENTUNUT: käytä writeSingle-funktiota MODBUS-funktiolle 6 (int) tai writeWord-funktiolle 16 (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="68" />
         <source>write coil: MODBUS function 5</source>
         <translation>kirjoituskela: MODBUS-toiminto 5</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="69" />
         <source>write coils: MODBUS function 15</source>
         <translation>kirjoituskelat: MODBUS-toiminto 15</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source> </source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="117" />
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="135" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source>mask write register: MODBUS function 22 or simulates function 22 with function 6 and the given value value</source>
         <translation>maskin kirjoitusrekisteri: MODBUS-funktio 22 tai simuloi funktiota 22 funktiolla 6 ja annetulla arvolla</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="118" />
-        <location filename="../help/eventsliders_help.py" line="53" />
+        <location filename="../help/eventbuttons_help.py" line="136" />
+        <location filename="../help/eventsliders_help.py" line="71" />
         <source>write registers: MODBUS function 16</source>
         <translation>kirjoittaa rekistereitä: MODBUS-toiminto 16</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="54" />
+        <location filename="../help/eventsliders_help.py" line="72" />
         <source>write 16bit BCD encoded value to register of device with deviceID </source>
         <translation>kirjoita 16-bittinen BCD-koodattu arvo laitteen rekisteriin, jonka tunniste on laitetunnus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="120" />
-        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="138" />
+        <location filename="../help/eventsliders_help.py" line="73" />
         <source>write 32bit float to two 16bit int registers: MODBUS function 16</source>
         <translation>kirjoittaa 32-bittinen float kahteen 16-bittiseen int-rekisteriin: MODBUS-toiminto 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="121" />
-        <location filename="../help/eventsliders_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="139" />
+        <location filename="../help/eventsliders_help.py" line="74" />
         <source>write 32bit integer to two 16bit int registers: MODBUS function 16</source>
         <translation>kirjoita 32-bittinen kokonaisluku kahteen 16-bittiseen int-rekisteriin: MODBUS-funktio 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="75" />
         <source>write 16bit integer to a single 16bit register: MODBUS function 6 (int)</source>
         <translation>kirjoita 16-bittinen kokonaisluku yhteen 16-bittiseen rekisteriin: MODBUS-funktio 6 (int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>DTA Command</source>
         <translation type="unfinished">DTA-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. </source>
         <translation>Lisää dataosoite: arvo, esim. 4701:1000 ja sv on 100.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Kerro aina 10:llä, jos arvo Yksikkö: 0,1 / esim. 4719:0 lopettaa lämmityksen</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="59" />
+        <location filename="../help/eventsliders_help.py" line="77" />
         <source>start and external program</source>
         <translation>käynnistys ja ulkoinen ohjelma</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>Hottop Heater</source>
         <translation type="unfinished">Lämmitin Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>sets heater to value</source>
         <translation>asettaa lämmittimen arvoon</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>Hottop Fan</source>
         <translation type="unfinished">Hottop-tuuletin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>sets fan to value</source>
         <translation>asettaa tuulettimen arvoon</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>Hottop Command</source>
         <translation type="unfinished">Hottop-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>with n={0 ,1},h={0,..100},f={0,..10}</source>
         <translation>jossa n={0 ,1},h={0,..100},f={0,..10}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="156" />
-        <location filename="../help/eventsliders_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="174" />
+        <location filename="../help/eventsliders_help.py" line="81" />
         <source>Fuji Command</source>
         <translation type="unfinished">Fuji-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PWM Command</source>
         <translation type="unfinished">PWM-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PHIDGET PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET PWM -lähtö: &lt;arvo&gt; in [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="158" />
-        <location filename="../help/eventsliders_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="176" />
+        <location filename="../help/eventsliders_help.py" line="83" />
         <source>PHIDGET PWM Frequency: &lt;value&gt; in Hz</source>
         <translation>PHIDGET PWM -taajuus: &lt;arvo&gt; hertseinä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="159" />
-        <location filename="../help/eventsliders_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="84" />
         <source>PHIDGET PWM Output: toggles &lt;channel&gt;</source>
         <translation>PHIDGET PWM -lähtö: vaihtaa &lt;kanavaa&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="160" />
-        <location filename="../help/eventsliders_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="178" />
+        <location filename="../help/eventsliders_help.py" line="85" />
         <source>PHIDGET PWM Output: turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET PWM -lähtö: kytke &lt;kanava&gt; päälle &lt;millis&gt; millisekuntia</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="68" />
+        <location filename="../help/eventsliders_help.py" line="86" />
         <source>PHIDGET HUB PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM -lähtö: &lt;arvo&gt; in [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="69" />
+        <location filename="../help/eventsliders_help.py" line="87" />
         <source>PHIDGET HUB PWM Output: toggles &lt;channel&gt;</source>
         <translation>PHIDGET HUB PWM -lähtö: vaihtaa &lt;kanavaa&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="70" />
+        <location filename="../help/eventsliders_help.py" line="88" />
         <source>PHIDGET HUB PWM Output:  turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET HUB PWM -lähtö: kytke &lt;kanava&gt; päälle &lt;millis&gt; millisekuntia</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="164" />
-        <location filename="../help/eventsliders_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="182" />
+        <location filename="../help/eventsliders_help.py" line="89" />
         <source>YOCTOPUCE PWM Output: PWM running state</source>
         <translation>YOCTOPUCE PWM -lähtö: PWM:n toimintatila</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="165" />
-        <location filename="../help/eventsliders_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="183" />
+        <location filename="../help/eventsliders_help.py" line="90" />
         <source>YOCTOPUCE PWM Output: set PWM frequency to f (Hz)</source>
         <translation>YOCTOPUCE PWM -lähtö: aseta PWM-taajuus f (Hz)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="166" />
-        <location filename="../help/eventsliders_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventsliders_help.py" line="91" />
         <source>YOCTOPUCE PWM Output: set PWM period with the duty cycle in % as a float [0.0-100.0]</source>
         <translation>YOCTOPUCE PWM -lähtö: aseta PWM-jakso käyttöjaksolla % kellukkeena [0,0-100,0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="167" />
-        <location filename="../help/eventsliders_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="185" />
+        <location filename="../help/eventsliders_help.py" line="92" />
         <source>YOCTOPUCE PWM Output: changes progressively the PWM to the specified value over the given time interval</source>
         <translation>YOCTOPUCE PWM -lähtö: muuttaa PWM:n asteittain määritettyyn arvoon tietyn ajanjakson aikana</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>VOUT Command</source>
         <translation type="unfinished">VOUT-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for r5V and r=10 for 10V)</source>
         <translation>PHIDGET OUTPUT -moduuleille: asettaa jännitealueen (r=5 r5V:lle ja r=10 10V:lle)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="169" />
-        <location filename="../help/eventsliders_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="187" />
+        <location filename="../help/eventsliders_help.py" line="94" />
         <source>for PHIDGET OUTPUT modules: set analog output channel n to output voltage value v in V (eg. 5.5 for 5.5V)</source>
         <translation>PHIDGET OUTPUT -moduuleille: aseta analoginen lähtökanava n lähtöjännitteen arvoon v V (esim. 5,5 5,5 V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="170" />
-        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="188" />
+        <location filename="../help/eventsliders_help.py" line="95" />
         <source>for YOCTOPUCE VOLTAGE OUT modules with c the channel (1 or 2),v the voltage as float [0.0-10.0]</source>
         <translation>YOCTOPUCE VOLTAGE OUT -moduuleille, joissa c kanava (1 tai 2),v jännite kelluvana [0.0-10.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="171" />
-        <location filename="../help/eventsliders_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventsliders_help.py" line="96" />
         <source>for YOCTOPUCE CURRENT OUT modules with c the current as float [3.0-21.0]</source>
         <translation>YOCTOPUCE CURRENT OUT -moduuleille, joissa c virta on kelluva [3.0-21.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>IO Command</source>
         <translation type="unfinished">IO-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="126" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="144" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>PHIDGET Binary Output: switches channel c off (b=0) and on (b=1)</source>
         <translation>PHIDGET-binäärilähtö: kytkee kanavan c pois päältä (b=0) ja päälle (b=1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="127" />
-        <location filename="../help/eventsliders_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="145" />
+        <location filename="../help/eventsliders_help.py" line="99" />
         <source>PHIDGET Binary Output: toggles channel c</source>
         <translation>PHIDGET Binäärilähtö: vaihtaa kanavaa c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="128" />
-        <location filename="../help/eventsliders_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="146" />
+        <location filename="../help/eventsliders_help.py" line="100" />
         <source>PHIDGET Binary Output: sets the output of channel c to on for time t in milliseconds</source>
         <translation>PHIDGET Binary Output: asettaa kanavan c lähdön päälle ajalle t millisekunteina</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="129" />
-        <location filename="../help/eventsliders_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="147" />
+        <location filename="../help/eventsliders_help.py" line="101" />
         <source>PHIDGET Voltage Output: sets voltage output of channel c to v (float)</source>
         <translation>PHIDGET Voltage Output: asettaa kanavan c jännitteen v:ksi (kelluke)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="130" />
-        <location filename="../help/eventsliders_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="102" />
         <source>PHIDGET DCMotor: sets acceleration of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: asettaa kanavan c kiihtyvyyden v:ksi (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="131" />
-        <location filename="../help/eventsliders_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="149" />
+        <location filename="../help/eventsliders_help.py" line="103" />
         <source>PHIDGET DCMotor: sets target velocity of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: asettaa kanavan c tavoitenopeuden v:ksi (kelluke)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="132" />
-        <location filename="../help/eventsliders_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="150" />
+        <location filename="../help/eventsliders_help.py" line="104" />
         <source>PHIDGET DCMotor: sets current limit of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: asettaa kanavan c nykyisen rajan arvoon v (kelluke)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="133" />
-        <location filename="../help/eventsliders_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="151" />
+        <location filename="../help/eventsliders_help.py" line="105" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module on</source>
         <translation>YOCTOPUCE Relelähtö: kytke relemoduulin kanava c päälle</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="134" />
-        <location filename="../help/eventsliders_help.py" line="88" />
+        <location filename="../help/eventbuttons_help.py" line="152" />
+        <location filename="../help/eventsliders_help.py" line="106" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module off</source>
         <translation>YOCTOPUCE Relelähtö: kytke relemoduulin kanava c pois päältä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="135" />
-        <location filename="../help/eventsliders_help.py" line="89" />
+        <location filename="../help/eventbuttons_help.py" line="153" />
+        <location filename="../help/eventsliders_help.py" line="107" />
         <source>YOCTOPUCE Relay Output: switches channel c of the relay module off (b=0) and on (b=1)</source>
         <translation>YOCTOPUCE Relelähtö: kytkee relemoduulin kanavan c pois päältä (b=0) ja päälle (b=1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="136" />
-        <location filename="../help/eventsliders_help.py" line="90" />
+        <location filename="../help/eventbuttons_help.py" line="154" />
+        <location filename="../help/eventsliders_help.py" line="108" />
         <source>YOCTOPUCE Relay Output: toggle the state of channel c</source>
         <translation>YOCTOPUCE Relelähtö: vaihda kanavan c tilaa</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="137" />
-        <location filename="../help/eventsliders_help.py" line="91" />
+        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventsliders_help.py" line="109" />
         <source>YOCTOPUCE Relay Output: pulse the channel c on after a delay of delay milliseconds for the duration of duration milliseconds</source>
         <translation>YOCTOPUCE-relelähtö: pulssi kanavaa c päälle millisekuntien viiveen jälkeen keston millisekuntien ajan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="138" />
-        <location filename="../help/eventsliders_help.py" line="92" />
+        <location filename="../help/eventbuttons_help.py" line="156" />
+        <location filename="../help/eventsliders_help.py" line="110" />
         <source>YOCTOPUCE resets the power counter of the Yocto-Watt module</source>
         <translation>YOCTOPUCE nollaa Yocto-Watt-moduulin teholaskurin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="139" />
-        <location filename="../help/eventsliders_help.py" line="93" />
+        <location filename="../help/eventbuttons_help.py" line="157" />
+        <location filename="../help/eventsliders_help.py" line="111" />
         <source>move slider c to value v</source>
         <translation>siirrä liukusäädintä c arvoon v</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="140" />
-        <location filename="../help/eventsliders_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="158" />
+        <location filename="../help/eventsliders_help.py" line="112" />
         <source>switches PHIDGET Binary Output channel c off (b=0) and on (b=1) and sets button i to pressed or normal depending on the value b</source>
         <translation>kytkee PHIDGETin binaarilähtökanavan c pois päältä (b=0) ja päälle (b=1) ja asettaa painikkeen i painettuun tai normaaliin arvosta b riippuen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="277" />
-        <location filename="../help/eventbuttons_help.py" line="176" />
-        <location filename="../help/eventbuttons_help.py" line="141" />
-        <location filename="../help/eventbuttons_help.py" line="104" />
-        <location filename="../help/eventsliders_help.py" line="95" />
+        <location filename="../help/eventbuttons_help.py" line="295" />
+        <location filename="../help/eventbuttons_help.py" line="194" />
+        <location filename="../help/eventbuttons_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="122" />
+        <location filename="../help/eventsliders_help.py" line="113" />
         <source>sets button i to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>asettaa painikkeen i painetuksi, jos arvo b on kyllä, tosi, t tai 1, muuten normaaliksi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="142" />
-        <location filename="../help/eventsliders_help.py" line="96" />
+        <location filename="../help/eventbuttons_help.py" line="160" />
+        <location filename="../help/eventsliders_help.py" line="114" />
         <source>sets button to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>asettaa painikkeen painettavaksi, jos arvo b on kyllä, tosi, t tai 1, muuten normaaliksi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="279" />
-        <location filename="../help/eventbuttons_help.py" line="228" />
-        <location filename="../help/eventbuttons_help.py" line="178" />
-        <location filename="../help/eventbuttons_help.py" line="143" />
-        <location filename="../help/eventbuttons_help.py" line="106" />
-        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventbuttons_help.py" line="297" />
+        <location filename="../help/eventbuttons_help.py" line="246" />
+        <location filename="../help/eventbuttons_help.py" line="196" />
+        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventsliders_help.py" line="115" />
         <source>toggles the state of the button</source>
         <translation>vaihtaa painikkeen tilan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="145" />
-        <location filename="../help/eventsliders_help.py" line="99" />
+        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventsliders_help.py" line="117" />
         <source>sends integer &lt;value&gt; to &lt;target&gt; register specified by as byte in hex notation like “fa” via the Santoker Network protocol</source>
         <translation>lähettää kokonaisluvun &lt;arvo&gt; &lt;target&gt;-rekisteriin, joka on määritelty tavuna heksadesimaalimuodossa, kuten "fa" Santoker Network -protokollan kautta</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="146" />
-        <location filename="../help/eventsliders_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="164" />
+        <location filename="../help/eventsliders_help.py" line="118" />
         <source>sends &lt;value&gt; to &lt;target&gt; via the Kaleido Serial or Network protocol</source>
         <translation>lähettää &lt;arvon&gt;:lle &lt;target&gt; Kaleido-sarja- tai verkkoprotokollan kautta</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="147" />
-        <location filename="../help/eventsliders_help.py" line="101" />
+        <location filename="../help/eventbuttons_help.py" line="165" />
+        <location filename="../help/eventsliders_help.py" line="119" />
         <source>sends &lt;cmd&gt; (1byte in HEX) and optional &lt;value&gt; (0-65535) and &lt;param&gt; (0-255) to Orbiter</source>
         <translation>lähettää &lt;cmd&gt;-arvon (1 tavu heksadesimaalimuodossa) ja valinnaiset &lt;value&gt;-arvot (0-65535) ja &lt;param&gt;-arvot (0-255) Orbiterille</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="148" />
-        <location filename="../help/eventsliders_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="166" />
+        <location filename="../help/eventsliders_help.py" line="120" />
         <source>sends &lt;msg&gt; to the BLE connected RoastSeeNEXT device</source>
         <translation>lähettää &lt;msg&gt;-viestin BLE-yhteydellä varustettuun RoastSeeNEXT-laitteeseen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="149" />
-        <location filename="../help/eventsliders_help.py" line="103" />
+        <location filename="../help/eventbuttons_help.py" line="167" />
+        <location filename="../help/eventsliders_help.py" line="121" />
         <source>sends &lt;target&gt; command like ‘heat’ and ‘fan’, with optional int &lt;value&gt;</source>
         <translation>lähettää &lt;target&gt;-komennon kuten ‘heat’ ja ‘fan’, valinnaisella int &lt;value&gt;-komennolla</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="150" />
-        <location filename="../help/eventsliders_help.py" line="104" />
+        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventsliders_help.py" line="122" />
         <source>switches Shelly plug number &lt;n&gt; ON if b is true or 1, and OFF otherwise</source>
         <translation>kytkee Shelly-pistokkeen numeron &lt;n&gt; päälle, jos b on tosi tai 1, ja pois päältä muuten</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="151" />
-        <location filename="../help/eventsliders_help.py" line="105" />
+        <location filename="../help/eventbuttons_help.py" line="169" />
+        <location filename="../help/eventsliders_help.py" line="123" />
         <source>converts the given data to JSON and publishes it on the MQTT server to the given topic</source>
         <translation>muuntaa annetun datan JSON-muotoon ja julkaisee sen MQTT-palvelimella annettuun aiheeseen liittyen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>S7 Command</source>
         <translation type="unfinished">S7-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>variable holding the last value read via S7</source>
         <translation>muuttuja, jolla on viimeinen S7:n kautta luettu arvo</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="278" />
-        <location filename="../help/eventsliders_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="108" />
+        <location filename="../help/eventbuttons_help.py" line="296" />
+        <location filename="../help/eventsliders_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="126" />
         <source>sets calling button to “pressed” if argument evaluates to 1 or True</source>
         <translation>asettaa kutsupainikkeen "painatuksi", jos argumentin arvo on 1 tai tosi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="179" />
-        <location filename="../help/eventsliders_help.py" line="109" />
+        <location filename="../help/eventbuttons_help.py" line="197" />
+        <location filename="../help/eventsliders_help.py" line="127" />
         <source>read bool from S7 DB</source>
         <translation>lue bool S7 DB:stä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="180" />
-        <location filename="../help/eventsliders_help.py" line="110" />
+        <location filename="../help/eventbuttons_help.py" line="198" />
+        <location filename="../help/eventsliders_help.py" line="128" />
         <source>read int from S7 DB</source>
         <translation>lue int S7 DB:stä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="181" />
-        <location filename="../help/eventsliders_help.py" line="111" />
+        <location filename="../help/eventbuttons_help.py" line="199" />
+        <location filename="../help/eventsliders_help.py" line="129" />
         <source>read float from S7 DB</source>
         <translation>lue float S7 DB:stä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="182" />
-        <location filename="../help/eventsliders_help.py" line="112" />
+        <location filename="../help/eventbuttons_help.py" line="200" />
+        <location filename="../help/eventsliders_help.py" line="130" />
         <source>write bool to S7 DB</source>
         <translation>kirjoita bool S7 DB:hen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="183" />
-        <location filename="../help/eventsliders_help.py" line="113" />
+        <location filename="../help/eventbuttons_help.py" line="201" />
+        <location filename="../help/eventsliders_help.py" line="131" />
         <source>write int to S7 DB</source>
         <translation>kirjoita S7 DB:hen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="114" />
+        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="132" />
         <source>write float to S7 DB</source>
         <translation>kirjoita float S7 DB:hen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventsliders_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventsliders_help.py" line="133" />
         <source>Aillio R1 Heater</source>
         <translation type="unfinished">Aillio R1 -lämmitin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventsliders_help.py" line="134" />
         <source>Aillio R1 Fan</source>
         <translation type="unfinished">Aillio R1 -tuuletin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>Aillio R1 Drum</source>
         <translation type="unfinished">Aillio R1 -rumpu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>sets drum speed to value</source>
         <translation>asettaa rummun nopeuden arvoon</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>Artisan Command</source>
         <translation type="unfinished">Käsityöläiskomento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="192" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="210" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>enables/disables alarms</source>
         <translation>ottaa käyttöön/poistaa hälytykset</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="191" />
-        <location filename="../help/eventsliders_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="209" />
+        <location filename="../help/eventsliders_help.py" line="137" />
         <source>enables/disables alarm number n</source>
         <translation>ottaa käyttöön/poistaa hälytyksen numero n</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="193" />
-        <location filename="../help/eventsliders_help.py" line="120" />
+        <location filename="../help/eventbuttons_help.py" line="211" />
+        <location filename="../help/eventsliders_help.py" line="138" />
         <source>enables/disables autoCHARGE</source>
         <translation>ottaa käyttöön/poistaa automaattisen latauksen käytöstä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="194" />
-        <location filename="../help/eventsliders_help.py" line="121" />
+        <location filename="../help/eventbuttons_help.py" line="212" />
+        <location filename="../help/eventsliders_help.py" line="139" />
         <source>enables/disables autoDROP</source>
         <translation>ottaa käyttöön/poistaa käytöstä autoDROPin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="196" />
-        <location filename="../help/eventsliders_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="214" />
+        <location filename="../help/eventsliders_help.py" line="141" />
         <source>tare channel &lt;int&gt; with 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</source>
         <translation>taarakanava &lt;int&gt; 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="197" />
-        <location filename="../help/eventsliders_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="215" />
+        <location filename="../help/eventsliders_help.py" line="142" />
         <source>turns PID on</source>
         <translation>ottaa PID:n käyttöön</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="198" />
-        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventbuttons_help.py" line="216" />
+        <location filename="../help/eventsliders_help.py" line="143" />
         <source>turns PID off</source>
         <translation>sammuttaa PID:n</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="199" />
-        <location filename="../help/eventsliders_help.py" line="126" />
+        <location filename="../help/eventbuttons_help.py" line="217" />
+        <location filename="../help/eventsliders_help.py" line="144" />
         <source>toggles the PID state</source>
         <translation>vaihtaa PID-tilan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="200" />
-        <location filename="../help/eventsliders_help.py" line="127" />
+        <location filename="../help/eventbuttons_help.py" line="218" />
+        <location filename="../help/eventsliders_help.py" line="145" />
         <source>sets PID mode to 0: manual, 1: RS, 2: background follow</source>
         <translation>asettaa PID-tilan arvoon 0: manuaalinen, 1: RS, 2: taustaseuranta</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="201" />
-        <location filename="../help/eventsliders_help.py" line="128" />
+        <location filename="../help/eventbuttons_help.py" line="219" />
+        <location filename="../help/eventsliders_help.py" line="146" />
         <source>sets the p-i-d parameters of the PID</source>
         <translation>asettaa PID:n p-i-d-parametrit</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="202" />
-        <location filename="../help/eventsliders_help.py" line="129" />
+        <location filename="../help/eventbuttons_help.py" line="220" />
+        <location filename="../help/eventsliders_help.py" line="147" />
         <source>sets the beta and gamma parameters of the PID</source>
         <translation>asettaa PID:n beeta- ja gammaparametrit</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="208" />
-        <location filename="../help/eventsliders_help.py" line="130" />
+        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventsliders_help.py" line="148" />
         <source>increases or decreases the current target SV value by &lt;float&gt;</source>
         <translation>lisää tai vähentää nykyistä tavoitearvoa &lt;float&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="209" />
-        <location filename="../help/eventsliders_help.py" line="131" />
+        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventsliders_help.py" line="149" />
         <source>sets the PID target set value SV</source>
         <translation>asettaa PID-tavoitteen asetusarvon SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="210" />
-        <location filename="../help/eventsliders_help.py" line="132" />
+        <location filename="../help/eventbuttons_help.py" line="228" />
+        <location filename="../help/eventsliders_help.py" line="150" />
         <source>sets the PID target set value SV given in C</source>
         <translation>asettaa C:ssä annetun PID-tavoiteasetusarvon SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="211" />
-        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventsliders_help.py" line="151" />
         <source>toggles the visibility of the PID SV buttons</source>
         <translation>vaihtaa PID SV -painikkeiden näkyvyyttä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="212" />
-        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventbuttons_help.py" line="230" />
+        <location filename="../help/eventsliders_help.py" line="152" />
         <source>activates the PID Ramp-Soak pattern number &lt;rs&gt; (1-based!) or the one labeled &lt;rs&gt;</source>
         <translation>aktivoi PID Ramp-Soak -kuvion numeron &lt;rs&gt; (1-pohjaisen!) tai numeron &lt;rs&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="213" />
-        <location filename="../help/eventsliders_help.py" line="135" />
+        <location filename="../help/eventbuttons_help.py" line="231" />
+        <location filename="../help/eventsliders_help.py" line="153" />
         <source>selects the PID input source with &lt;n&gt; 0: BT, 1: ET (Software PID); &lt;n&gt; in {0,..,3} (Arduino PID)</source>
         <translation>valitsee PID-tulolähteen komennolla &lt;n&gt; 0: BT, 1: ET (ohjelmiston PID); &lt;n&gt; in {0,...,3} (Arduino PID)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="214" />
-        <location filename="../help/eventsliders_help.py" line="136" />
+        <location filename="../help/eventbuttons_help.py" line="232" />
+        <location filename="../help/eventsliders_help.py" line="154" />
         <source>sets the PID lookahead in seconds</source>
         <translation>asettaa PID-ennakoinnin sekunneissa</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="215" />
-        <location filename="../help/eventsliders_help.py" line="137" />
+        <location filename="../help/eventbuttons_help.py" line="233" />
+        <location filename="../help/eventsliders_help.py" line="155" />
         <source>sets the PID positive target range minium</source>
         <translation>asettaa PID:n positiivisen tavoitealueen minimin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="216" />
-        <location filename="../help/eventsliders_help.py" line="138" />
+        <location filename="../help/eventbuttons_help.py" line="234" />
+        <location filename="../help/eventsliders_help.py" line="156" />
         <source>sets the PID positive target range maximum</source>
         <translation>asettaa PID:n positiivisen kohdealueen maksimin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="217" />
-        <location filename="../help/eventsliders_help.py" line="139" />
+        <location filename="../help/eventbuttons_help.py" line="235" />
+        <location filename="../help/eventsliders_help.py" line="157" />
         <source>sets the PID negative target range minium</source>
         <translation>asettaa PID:n negatiivisen kohdealueen minimin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="218" />
-        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventbuttons_help.py" line="236" />
+        <location filename="../help/eventsliders_help.py" line="158" />
         <source>sets the PID negative target range maximum</source>
         <translation>asettaa PID:n negatiivisen kohdealueen maksimin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="219" />
-        <location filename="../help/eventsliders_help.py" line="141" />
+        <location filename="../help/eventbuttons_help.py" line="237" />
+        <location filename="../help/eventsliders_help.py" line="159" />
         <source>sets the Ramping Event Replay lookahead in seconds</source>
         <translation>asettaa nousevan tapahtuman toiston ennakoinnin sekunneissa</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="220" />
-        <location filename="../help/eventsliders_help.py" line="142" />
+        <location filename="../help/eventbuttons_help.py" line="238" />
+        <location filename="../help/eventsliders_help.py" line="160" />
         <source>shows popup with message &lt;msg&gt; which optionally automatically closes after &lt;int&gt; seconds</source>
         <translation>näyttää ponnahdusikkunan, jossa on viesti &lt;msg&gt;, joka valinnaisesti sulkeutuu automaattisesti &lt;int&gt; sekunnin kuluttua</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="221" />
-        <location filename="../help/eventsliders_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="239" />
+        <location filename="../help/eventsliders_help.py" line="161" />
         <source>shows message &lt;msg&gt; in the message line</source>
         <translation>näyttää viestin &lt;msg&gt; viestirivillä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="222" />
-        <location filename="../help/eventsliders_help.py" line="144" />
+        <location filename="../help/eventbuttons_help.py" line="240" />
+        <location filename="../help/eventsliders_help.py" line="162" />
         <source>enables/disables notifications; while disabled issued notifications are ignored</source>
         <translation>ottaa käyttöön/poistaa ilmoitukset; käytöstä poistetut ilmoitukset ohitetaan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="223" />
-        <location filename="../help/eventsliders_help.py" line="145" />
+        <location filename="../help/eventbuttons_help.py" line="241" />
+        <location filename="../help/eventsliders_help.py" line="163" />
         <source>sends notification with title &lt;title&gt; and optional message &lt;msg&gt;</source>
         <translation>lähettää ilmoituksen otsikolla &lt;title&gt; ja valinnaisella viestillä &lt;msg&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="224" />
-        <location filename="../help/eventsliders_help.py" line="146" />
+        <location filename="../help/eventbuttons_help.py" line="242" />
+        <location filename="../help/eventsliders_help.py" line="164" />
         <source>sets canvas color to the RGB-hex &lt;color&gt; like #27f1d3</source>
         <translation>asettaa kankaan värin RGB-heksaan &lt;väriin&gt;, kuten #27f1d3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="225" />
-        <location filename="../help/eventsliders_help.py" line="147" />
+        <location filename="../help/eventbuttons_help.py" line="243" />
+        <location filename="../help/eventsliders_help.py" line="165" />
         <source>resets canvas color</source>
         <translation>nollaa kankaan värin</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="166" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } </source>
         <translation>aktivoi painikkeen &lt;nimi&gt; kohdasta { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF }</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="230" />
-        <location filename="../help/eventsliders_help.py" line="149" />
+        <location filename="../help/eventbuttons_help.py" line="248" />
+        <location filename="../help/eventsliders_help.py" line="167" />
         <source>activates palette &lt;p&gt; with &lt;p&gt; either a number 0-9 or a palette label</source>
         <translation>aktivoi paletin &lt;p&gt;, jossa on &lt;p&gt; joko numero 0-9 tai paletin nimi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="231" />
-        <location filename="../help/eventsliders_help.py" line="150" />
+        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventsliders_help.py" line="168" />
         <source>sets playback mode to 0: off, 1: time, 2: BT, 3: ET; 4: BT/time; 5: ET/time</source>
         <translation>asettaa toistotilan arvoon 0: pois päältä, 1: aika, 2: BT, 3: ET; 4: BT/aika; 5: ET/aika</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="232" />
-        <location filename="../help/eventsliders_help.py" line="151" />
+        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventsliders_help.py" line="169" />
         <source>sets playback DROP mode to 0: off, 1: time, 2: BT, 3: ET</source>
         <translation>asettaa toiston DROP-tilan arvoon 0: pois päältä, 1: aika, 2: BT, 3: ET</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="233" />
-        <location filename="../help/eventsliders_help.py" line="152" />
+        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventsliders_help.py" line="170" />
         <source>toggles playback per event type n from {1,2,3,4}</source>
         <translation>vaihtaa toiston tapahtumatyypin n mukaan arvosta 1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="234" />
-        <location filename="../help/eventsliders_help.py" line="153" />
+        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventsliders_help.py" line="171" />
         <source>toggles playback ramping per event type n from {1,2,3,4}</source>
         <translation>vaihtaa toiston rampauksen tapahtumatyypin n mukaan arvosta 1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="235" />
-        <location filename="../help/eventsliders_help.py" line="154" />
+        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventsliders_help.py" line="172" />
         <source>show/hide slider per event type n from {1,2,3,4}; n=5 toggles the PID SV slider visibility</source>
         <translation>näytä/piilota liukusäädin tapahtumatyypin n mukaan välillä {1,2,3,4}; n=5 vaihtaa PID SV -liukusäätimen näkyvyyttä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="236" />
-        <location filename="../help/eventsliders_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventsliders_help.py" line="173" />
         <source>activate/deactivate quantification per event type n from {1,2,3,4}</source>
         <translation>aktivoi/deaktivoi kvantifiointi tapahtumatyypin n mukaan alkaen {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="237" />
-        <location filename="../help/eventsliders_help.py" line="156" />
+        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventsliders_help.py" line="174" />
         <source>set the batch size to the given value. If the value is negative, the batch size is taken from the background profile, if any is loaded</source>
         <translation>aseta eräkoko annettuun arvoon. Jos arvo on negatiivinen, eräkoko otetaan taustaprofiilista, jos sellainen on ladattu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="238" />
-        <location filename="../help/eventsliders_help.py" line="157" />
+        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventsliders_help.py" line="175" />
         <source>opens the Roast Properties dialog</source>
         <translation>avaa Roast Properties -valintaikkunan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="239" />
-        <location filename="../help/eventsliders_help.py" line="158" />
+        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventsliders_help.py" line="176" />
         <source>loads the .alog profile at the given filepath as background profile</source>
         <translation>lataa .alog-profiilin annetulla tiedostopolulla taustaprofiiliksi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="240" />
-        <location filename="../help/eventsliders_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventsliders_help.py" line="177" />
         <source>clears the current background profile</source>
         <translation>tyhjentää nykyisen taustaprofiilin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="241" />
-        <location filename="../help/eventsliders_help.py" line="160" />
+        <location filename="../help/eventbuttons_help.py" line="259" />
+        <location filename="../help/eventsliders_help.py" line="178" />
         <source>activates the alarmset with the given number or label</source>
         <translation>aktivoi hälytyssarjan annetulla numerolla tai tunnisteella</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="242" />
-        <location filename="../help/eventsliders_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="260" />
+        <location filename="../help/eventsliders_help.py" line="179" />
         <source>moves the background profile the indicated number of steps towards &lt;direction&gt;, with &lt;direction&gt; one of up, down, left, right</source>
         <translation>siirtää taustaprofiilia ilmoitetun määrän askelia kohti &lt;suuntaa&gt;, jossa &lt;suunta&gt; yksi seuraavista: ylös, alas, vasemmalle, oikealle</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="243" />
-        <location filename="../help/eventsliders_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="261" />
+        <location filename="../help/eventsliders_help.py" line="180" />
         <source>enables/disables keyboard mode</source>
         <translation>ottaa käyttöön/poistaa näppäimistötilan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="244" />
-        <location filename="../help/eventsliders_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="262" />
+        <location filename="../help/eventsliders_help.py" line="181" />
         <source>enables/disables the Keep ON flag</source>
         <translation>ottaa käyttöön/poistaa käytöstä Keep ON -lipun</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="245" />
-        <location filename="../help/eventsliders_help.py" line="164" />
+        <location filename="../help/eventbuttons_help.py" line="263" />
+        <location filename="../help/eventsliders_help.py" line="182" />
         <source>shows/hides the curve indicated by &lt;name&gt; which is one of { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</source>
         <translation>näyttää/piilottaa &lt;nimi&gt; osoittaman käyrän, joka on yksi seuraavista: { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="246" />
-        <location filename="../help/eventsliders_help.py" line="165" />
+        <location filename="../help/eventbuttons_help.py" line="264" />
+        <location filename="../help/eventsliders_help.py" line="183" />
         <source>shows/hides the &lt;curve&gt; (one of {T1,T2}) of the zero-based &lt;extra_device&gt; number</source>
         <translation>näyttää/piilottaa &lt;käyrän&gt; (yksi {T1,T2}) nollaperusteisesta &lt;lisälaite&gt;-numerosta</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="247" />
-        <location filename="../help/eventsliders_help.py" line="166" />
+        <location filename="../help/eventbuttons_help.py" line="265" />
+        <location filename="../help/eventsliders_help.py" line="184" />
         <source>shows/hides the events of &lt;event_type&gt; in [1,..,5]</source>
         <translation>näyttää/piilottaa &lt;tapahtumatyypin&gt; tapahtumat kohteissa [1,..,5]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="248" />
-        <location filename="../help/eventsliders_help.py" line="167" />
+        <location filename="../help/eventbuttons_help.py" line="266" />
+        <location filename="../help/eventsliders_help.py" line="185" />
         <source>shows/hides the events of the background profile</source>
         <translation>näyttää/piilottaa taustaprofiilin tapahtumat</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>RC Command</source>
         <translation type="unfinished">RC-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>for PHIDGET RC modules: sets the min/max pulse width in microseconds</source>
         <translation>PHIDGET RC -moduuleille: asettaa pulssin minimi-/maksimileveyden mikrosekunteina</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="260" />
-        <location filename="../help/eventsliders_help.py" line="169" />
+        <location filename="../help/eventbuttons_help.py" line="278" />
+        <location filename="../help/eventsliders_help.py" line="187" />
         <source>for PHIDGET RC modules: sets the min/max position</source>
         <translation>PHIDGET RC -moduuleille: asettaa min/max-asennon</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="261" />
-        <location filename="../help/eventsliders_help.py" line="170" />
+        <location filename="../help/eventbuttons_help.py" line="279" />
+        <location filename="../help/eventsliders_help.py" line="188" />
         <source>for PHIDGET RC modules: engage (b=1) or disengage (b = 0)</source>
         <translation>PHIDGET RC -moduuleille: kytke (b = 1) tai irrota (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="262" />
-        <location filename="../help/eventsliders_help.py" line="171" />
+        <location filename="../help/eventbuttons_help.py" line="280" />
+        <location filename="../help/eventsliders_help.py" line="189" />
         <source>for PHIDGET RC modules: activates or deactivates the speed ramping state</source>
         <translation>PHIDGET RC -moduuleille: aktivoi tai deaktivoi nopeuden ramppitilan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="263" />
-        <location filename="../help/eventsliders_help.py" line="172" />
+        <location filename="../help/eventbuttons_help.py" line="281" />
+        <location filename="../help/eventsliders_help.py" line="190" />
         <source>for PHIDGET RC modules: set the voltage to one of 5, 6 or 7.4 in Volt</source>
         <translation>PHIDGET RC -moduuleille: aseta jännite 5, 6 tai 7,4 volttia</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="264" />
-        <location filename="../help/eventsliders_help.py" line="173" />
+        <location filename="../help/eventbuttons_help.py" line="282" />
+        <location filename="../help/eventsliders_help.py" line="191" />
         <source>for PHIDGET RC modules: set the acceleration</source>
         <translation>PHIDGET RC -moduuleille: aseta kiihtyvyys</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="265" />
-        <location filename="../help/eventsliders_help.py" line="174" />
+        <location filename="../help/eventbuttons_help.py" line="283" />
+        <location filename="../help/eventsliders_help.py" line="192" />
         <source>for PHIDGET RC modules: set the velocity</source>
         <translation>PHIDGET RC -moduuleille: aseta nopeus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="266" />
-        <location filename="../help/eventsliders_help.py" line="175" />
+        <location filename="../help/eventbuttons_help.py" line="284" />
+        <location filename="../help/eventsliders_help.py" line="193" />
         <source>for PHIDGET RC modules: set the target position</source>
         <translation>PHIDGET RC -moduuleille: aseta kohdesijainti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="267" />
-        <location filename="../help/eventsliders_help.py" line="176" />
+        <location filename="../help/eventbuttons_help.py" line="285" />
+        <location filename="../help/eventsliders_help.py" line="194" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, b a bool (eg. enabled(0,1) or enabled(0,True))</source>
         <translation>YOCTOPUCE RC -moduuleille: c:int kanavalla, b a bool (esim. enabled(0,1) tai enabled(0,True))</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="195" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms</source>
         <translation>YOCTOPUCE RC -moduuleille: c:int kanava, p:int kohdesijainti, valinnainen t kesto ms</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="269" />
-        <location filename="../help/eventsliders_help.py" line="178" />
+        <location filename="../help/eventbuttons_help.py" line="287" />
+        <location filename="../help/eventsliders_help.py" line="196" />
         <source>for YOCTOPUCE RC modules: with n an int [0..65000] in us</source>
         <translation>YOCTOPUCE RC -moduuleille: n an int [0..65000] meissä</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="270" />
-        <location filename="../help/eventsliders_help.py" line="179" />
+        <location filename="../help/eventbuttons_help.py" line="288" />
+        <location filename="../help/eventsliders_help.py" line="197" />
         <source>for YOCTOPUCE RC modules: with r an int in %</source>
         <translation>YOCTOPUCE RC -moduuleille: r an int prosentteina</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>Stepper Command</source>
         <translation type="unfinished">Stepper-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>for PHIDGET Stepper Motors: set the target position</source>
         <translation>PHIDGET Stepper Motors: aseta kohdesijainti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="272" />
-        <location filename="../help/eventsliders_help.py" line="181" />
+        <location filename="../help/eventbuttons_help.py" line="290" />
+        <location filename="../help/eventsliders_help.py" line="199" />
         <source>for PHIDGET Stepper Motors: set the rescale factor</source>
         <translation>PHIDGET Stepper Motors: aseta uudelleenskaalauskerroin</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="273" />
-        <location filename="../help/eventsliders_help.py" line="182" />
+        <location filename="../help/eventbuttons_help.py" line="291" />
+        <location filename="../help/eventsliders_help.py" line="200" />
         <source>for PHIDGET Stepper Motors: engage (b=1) or disengage (b = 0)</source>
         <translation>PHIDGET Stepper Motors: kytke (b = 1) tai irrota (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>WebSocket Command</source>
         <translation type="unfinished">WebSocket-komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="275" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="293" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>If {} substitutions are used, json brackets need to be duplicated to escape them like in send({{ “value”: {}}})</source>
         <translation>Jos käytetään {} korvausta, json-sulut on monistettava, jotta ne voidaan välttää, kuten send({{ “value”: {}}})</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="280" />
-        <location filename="../help/eventsliders_help.py" line="186" />
+        <location filename="../help/eventbuttons_help.py" line="298" />
+        <location filename="../help/eventsliders_help.py" line="204" />
         <source>if the `&lt;json&gt;` text respects the JSON format it is send to the connected WebSocket server and the response is bound to the variable `_`</source>
         <translation>jos &lt;json&gt;-teksti noudattaa JSON-muotoa, se lähetetään yhdistetylle WebSocket-palvelimelle ja vastaus on sidottu muuttujaan `_`</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="14" />
-        <location filename="../help/mqtt_help.py" line="14" />
-        <location filename="../help/modbus_help.py" line="14" />
+        <location filename="../help/s7_help.py" line="32" />
+        <location filename="../help/mqtt_help.py" line="32" />
+        <location filename="../help/modbus_help.py" line="32" />
         <source>PORTS CONFIGURATION</source>
         <translation>PORTIT KOKOONPANO</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="17" />
+        <location filename="../help/modbus_help.py" line="35" />
         <source>MODBUS SETTINGS</source>
         <translation>MODBUS-ASETUKSET</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="18" />
+        <location filename="../help/modbus_help.py" line="36" />
         <source>The MODBUS serial protocols RTU, ASCII, and Binary is using the specified serial port parameters. The MODBUS IP protocol on TCP and UDP is respecting the host IP and port.</source>
         <translation>MODBUS-sarjaprotokollat RTU, ASCII ja Binary käyttävät määritettyjä sarjaporttiparametreja. TCP:n ja UDP:n MODBUS IP -protokolla noudattaa isäntä-IP:tä ja porttia.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="19" />
+        <location filename="../help/modbus_help.py" line="37" />
         <source>The inputs 1+2 configure the MODBUS device, inputs 3+4 configure the MODBUS_34 device and so on.
 Inputs with the device id set to 0 are turned off.</source>
         <translation>Tulot 1+2 konfiguroivat MODBUS-laitteen, tulot 3+4 konfiguroivat MODBUS_34-laitteen ja niin edelleen.
@@ -9351,7 +9351,7 @@ Inputs with the device id set to 0 are turned off.</source>
 Tulotulot, joiden laitetunnus on asetettu arvoon 0, kytketään pois päältä.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="20" />
+        <location filename="../help/modbus_help.py" line="38" />
         <source>Function 1 (Read Coils): registers 0 to 65535 corresponding to numbers 000001 to 065536
 Function 2 (Read Discrete Inputs): registers 0 to 65535 corresponding to numbers 100001 to 165536
 Function 3 (Read Multiple Holding Registers): registers 0 to 65535 corresponding to numbers 400001 to 465536
@@ -9362,709 +9362,709 @@ Funktio 3 (lukea useita säilytysrekisterejä): rekisterit 0-65535, jotka vastaa
 Funktio 4 (Lue syöttörekisterit): rekisterit 0-65535, jotka vastaavat numeroita 300001-365536</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="21" />
+        <location filename="../help/modbus_help.py" line="39" />
         <source>Dividers 1/10 and 1/100 can be set to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Jakajat 1/10 ja 1/100 voidaan asettaa luomaan uudelleen desimaalit floatista, jotka siirretään kokonaislukuina kerrottuna 10:llä tai 100:lla. Esim. arvo 145,2 voidaan lähettää 1452:na, joka muutetaan takaisin arvoksi 145,2 1/10-jakajalla.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="21" />
-        <location filename="../help/modbus_help.py" line="22" />
+        <location filename="../help/s7_help.py" line="39" />
+        <location filename="../help/modbus_help.py" line="40" />
         <source>Temperature readings are automatically converted based on the specified unit per input channel.</source>
         <translation>Lämpötilalukemat muunnetaan automaattisesti tulokanavakohtaisen määritetyn yksikön mukaan.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="23" />
+        <location filename="../help/modbus_help.py" line="41" />
         <source>If a 32bit decoder is set two succeeding 16bit registers are requested and the received 4 bytes are interpreted using the byte and word order as specified by the corresponding flag.</source>
         <translation>Jos 32-bittinen dekooderi on asetettu, pyydetään kahta peräkkäistä 16-bittistä rekisteriä ja vastaanotetut 4 tavua tulkitaan käyttämällä vastaavan lipun määrittelemää tavu- ja sanajärjestystä.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="24" />
+        <location filename="../help/modbus_help.py" line="42" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). MODBUS commands can be specified to turn the PID  on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available MODBUS write commands.</source>
         <translation>PID-säätöikkunassa voidaan käyttää kytkettyä PID-säädintä käyttämällä annettuja PID-rekistereitä p-i-d-parametrien ja asetusarvon (SV) asettamiseen. PID-säätöikkunasta voidaan määrittää MODBUS-komentoja PID-säätimen kytkemiseksi päälle ja pois päältä. Katso käytettävissä olevien MODBUS-kirjoituskomentojen dokumentaatio Tapahtumat-ikkunan ohjesivulta.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="25" />
+        <location filename="../help/modbus_help.py" line="43" />
         <source>The Scan button opens a simple MODBUS scanner to search for data holding registers in the connected device.</source>
         <translation>Scan-painike avaa yksinkertaisen MODBUS-skannerin, joka etsii liitetyn laitteen datarekistereitä.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="26" />
+        <location filename="../help/modbus_help.py" line="44" />
         <source>Refer to the User Manual of your MODBUS device for information specific to the setup required for your device.</source>
         <translation>Katso MODBUS-laitteesi käyttöoppaasta tietoja laitteellesi vaadituista asetuksista.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="17" />
+        <location filename="../help/mqtt_help.py" line="35" />
         <source>MQTT SETTINGS</source>
         <translation>MQTT-ASETUKSET</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="18" />
+        <location filename="../help/mqtt_help.py" line="36" />
         <source>The MQTT communication is respecting the broker&amp;#39;s host IP and port for communication over TCP or WebSockets using the MQTT protocol v3.1, v3.1.1, or v5. Encryption can be enabled by ticking the TLS option. Connect timeout and keepalive periods can be configured in seconds, and access credentials can be set.</source>
         <translation>MQTT-tiedonsiirto kunnioittaa välittäjän isäntä-IP-osoitetta ja porttia TCP- tai WebSockets-tiedonsiirrossa käyttäen MQTT-protokollaa v3.1, v3.1.1 tai v5. Salaus voidaan ottaa käyttöön valitsemalla TLS-vaihtoehto. Yhteyden aikakatkaisu- ja säilytysajat voidaan määrittää sekunneissa, ja käyttöoikeudet voidaan asettaa.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="19" />
+        <location filename="../help/mqtt_help.py" line="37" />
         <source>Artisan establishes a connection with the broker and subscribes to the specified topics if the ON button is pressed. Each input extracts its data from the payloads received for the main topic or, if provided, the input-specific topics. For each input, a JMESPath (jmespath.org) expression is used to determine how to extract the data for that input is extracted from the received payload.</source>
         <translation>Artisan muodostaa yhteyden välittäjään ja tilaa määritetyt aiheet, jos ON-painiketta painetaan. Jokainen syöte poimii tietonsa pääaiheen vastaanotetuista hyötykuormista tai, jos annettu, syötekohtaisista aiheista. Jokaiselle syötteelle käytetään JMESPath (jmespath.org) -lauseketta, joka määrittää, miten kyseisen syötteen tiedot poimitaan vastaanotetusta hyötykuormasta.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="20" />
+        <location filename="../help/mqtt_help.py" line="38" />
         <source>For example, for the payload {"foo": {"bar": [1, 2]}}, the JMESPath expression foo.bar[0] will result in the value 1.</source>
         <translation>Esimerkiksi hyötykuormalle {"foo": {"bar": [1, 2]}} JMESPath-lauseke foo.bar[0] antaa tulokseksi arvon 1.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="22" />
-        <location filename="../help/mqtt_help.py" line="21" />
+        <location filename="../help/s7_help.py" line="40" />
+        <location filename="../help/mqtt_help.py" line="39" />
         <source>If mode is set to C or F, readings are automatically converted to the temperature unit set for display.</source>
         <translation>Jos tilaksi on asetettu C tai F, lukemat muunnetaan automaattisesti näyttöön asetetuksi lämpötilayksiköksi.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="14" />
+        <location filename="../help/eventbuttons_help.py" line="32" />
         <source>EVENT CUSTOM BUTTONS</source>
         <translation>TAPAHTUMAN MUKAUTETUT PAINIKKEET</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="18" />
+        <location filename="../help/eventbuttons_help.py" line="36" />
         <source>Button numbers can be drag and dropped to a new position. While holding the ALT key (Windows) / OPTION (macOS) buttons are swapped
 </source>
         <translation>Painikkeiden numeroita voidaan vetää ja pudottaa uuteen paikkaan. Kun pidät ALT-näppäintä (Windows) / OPTION (macOS) painettuna, painikkeet vaihdetaan
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Button Label</source>
         <translation>Painikkeen etiketti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Enter \n to create labels with multiple lines. \t is substituted by the event type.</source>
         <translation>Kirjoita \n luodaksesi tarroja, joissa on useita rivejä. \t korvataan tapahtumatyypillä.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Event Description</source>
         <translation>Tapahtuman kuvaus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Description of the Event to be recorded.</source>
         <translation>Kuvaus tallennettavasta tapahtumasta.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event Type</source>
         <translation>Tapahtumatyyppi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event type to be recorded or leave blank for no event. '±' types add a chosen offset (positive or negative) to the present value of the chosen event.</source>
         <translation>Tallennettava tapahtumatyyppi tai jätä tyhjäksi, jos tapahtumaa ei ole. '±'-tyypit lisäävät valitun poikkeaman (positiivisen tai negatiivisen) valitun tapahtuman nykyarvoon.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Event Value</source>
         <translation>Tapahtuman arvo</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Value of event (1-100) to be recorded.</source>
         <translation>Tallennettavan tapahtuman arvo (1-100).</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
         <source>Perform an action at the time of the event.</source>
         <translation>Suorita toiminto tapahtuman aikana.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>Documentation</source>
         <translation type="unfinished">Dokumentointi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>The action Command.  Depends on the action type, &amp;#39;{}&amp;#39; is replaced by the event value and the offset in case of a ± event type.</source>
         <translation>Toimintakomento. Riippuu toimintotyypistä, &amp;#39;{}&amp;#39; korvataan tapahtuman arvolla ja offsetilla, jos tapahtumatyyppi on ±.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Button Visibility</source>
         <translation>Painikkeiden näkyvyys</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Hides/shows individual button.</source>
         <translation>Piilottaa/näyttää yksittäisen painikkeen.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="31" />
+        <location filename="../help/eventbuttons_help.py" line="49" />
         <source>EVENT BUTTONS CONFIGURATION OPTIONS</source>
         <translation>TAPAHTUMAPAINIKKEIDEN ASETUSVAIHTOEHDOT</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Max buttons per row</source>
         <translation type="unfinished">Enintään painikkeita riviä kohden</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Sets a maximum number of buttons to display on a single row.</source>
         <translation>Asettaa yhdellä rivillä näytettävien painikkeiden enimmäismäärän.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Button size</source>
         <translation type="unfinished">Napin koko</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Sets a size for the buttons.  Choices are tiny, small and large.</source>
         <translation>Asettaa painikkeiden koon. Vaihtoehdot ovat pieniä, pieniä ja suuria.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Color Pattern</source>
         <translation type="unfinished">Värikuvio</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Applies one of 99 autogenerated color patterns to the buttons.  Set to "0" to manually choose the button colors.</source>
         <translation>Käyttää yhtä 99 automaattisesti luodusta värikuviosta painikkeisiin. Aseta "0" valitaksesi painikkeiden värit manuaalisesti.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Mark Last Pressed</source>
         <translation>Merkitse viimeksi painettu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Invert state and color of last button pressed</source>
         <translation>Käännä viimeksi painetun painikkeen tila ja väri</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Tooltips</source>
         <translation type="unfinished">Työkaluvinkit</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Show button specification as tooltips on hovering a button</source>
         <translation>Näytä painikkeen määritykset työkaluvihjeinä, kun painiketta pidetään</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
         <source>Adds a new button to the bottom of the table.</source>
         <translation>Lisää uuden painikkeen taulukon alaosaan.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
         <source>Inserts a new button above the selected button.</source>
         <translation>Lisää uuden painikkeen valitun painikkeen yläpuolelle.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
         <source>Deletes the selected button.</source>
         <translation>Poistaa valitun painikkeen.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
         <source>Copy the button table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Kopioi painiketaulukko sarkaimilla erotetussa muodossa leikepöydälle. Optio- tai ALT-napsauttamalla voit kopioida taulukkomuodon leikepöydälle.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="65" />
         <source>LABELS</source>
         <translation>TARROJA</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="69" />
         <source>The following substitutions are applied to button labels
 </source>
         <translation>Seuraavat korvaukset koskevat painikkeiden tarroja
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>String</source>
         <translation>merkkijono</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>Substitution</source>
         <translation>Korvaus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="73" />
         <source>New line character</source>
         <translation>Uusi rivihahmo</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="74" />
         <source>Event name (translated if using default event names)</source>
         <translation>Tapahtuman nimi (käännetty, jos käytetään oletusarvoisia tapahtumien nimiä)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="75" />
         <source>Event type 1</source>
         <translation>Tapahtumatyyppi 1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="76" />
         <source>Event type 2</source>
         <translation>Tapahtumatyyppi 2</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/eventbuttons_help.py" line="77" />
         <source>Event type 3</source>
         <translation>Tapahtumatyyppi 3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="78" />
         <source>Event type 4</source>
         <translation>Tapahtumatyyppi 4</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="79" />
         <source>OFF (translated)</source>
         <translation>OFF (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="80" />
         <source>ON (translated)</source>
         <translation>PÄÄLLÄ (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="81" />
         <source>OFF (translated, respecting button state)</source>
         <translation>OFF (käännetty, painikkeen tilan mukaan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="82" />
         <source>ON (translated, respecting button state)</source>
         <translation>PÄÄLLÄ (käännetty, painikkeen tilan mukaan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="83" />
         <source>STOP (translated)</source>
         <translation>STOP (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="84" />
         <source>START (translated)</source>
         <translation>ALOITA (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="85" />
         <source>STOP (translated, respecting button state)</source>
         <translation>STOP (käännetty, painikkeen tilaa kunnioittaen)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="68" />
+        <location filename="../help/eventbuttons_help.py" line="86" />
         <source>START (translated, respecting button state)</source>
         <translation>ALOITA (käännetty, painikkeen tilaa kunnioittaen)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="69" />
+        <location filename="../help/eventbuttons_help.py" line="87" />
         <source>CLOSE (translated)</source>
         <translation>SULJE (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="70" />
+        <location filename="../help/eventbuttons_help.py" line="88" />
         <source>OPEN (translated)</source>
         <translation>AUKI (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="89" />
         <source>CLOSE (translated, respecting button state)</source>
         <translation>SULJE (käännetty, painikkeen tilaa kunnioittaen)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="90" />
         <source>OPEN (translated, respecting button state)</source>
         <translation>AUKI (käännetty, painikkeen tilaa kunnioittaen)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="91" />
         <source>AUTO (translated)</source>
         <translation>AUTO (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="92" />
         <source>MANUAL (translated)</source>
         <translation>MANUAALINEN (käännetty)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="93" />
         <source>AUTO (translated, respecting button state)</source>
         <translation>AUTO (käännetty, painikkeen tilan mukaan)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="94" />
         <source>MANUAL (translated, respecting button state)</source>
         <translation>MANUAALINEN (käännetty, painikkeen tilaa kunnioittaen)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="95" />
         <source>STIRRER</source>
         <translation>SEKOITUS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="96" />
         <source>FILL</source>
         <translation>TÄYTTÄÄ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="79" />
+        <location filename="../help/eventbuttons_help.py" line="97" />
         <source>DISCHARGE</source>
         <translation>PYSÄYTÄ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="98" />
         <source>RELEASE</source>
         <translation>PALAUTA</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="99" />
         <source>HEATING</source>
         <translation type="unfinished">LÄMMITYS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="100" />
         <source>COOLING</source>
         <translation type="unfinished">JÄÄHDYTYS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="101" />
         <source>FLAP</source>
         <translation>LÄPPÄ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="102" />
         <source>CONTROL</source>
         <translation type="unfinished">HALLINTA</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="103" />
         <source>event value</source>
         <translation>tapahtuman arvo</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="104" />
         <source>event value interpreted as temperature in Fahrenheit converted to the current temperature mode</source>
         <translation>tapahtuman arvo, joka tulkitaan lämpötilaksi Fahrenheitinä, muunnetaan nykyiseen lämpötilatilaan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="105" />
         <source>event value interpreted as temperature in Celsius converted to the current temperature mode</source>
         <translation>tapahtuman arvo tulkitaan lämpötilaksi celsiusasteina muutettuna nykyiseen lämpötilatilaan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by the current button value plus the offset for ± event types.  If a placeholder occurs several times in a description/command, all those occurrences are replaced by the value.
 </source>
         <translation>Huomautus: "{}" voidaan käyttää paikkamerkkinä, se korvataan nykyisellä painikkeen arvolla plus ±-tapahtumatyyppien siirtymä. Jos paikkamerkki esiintyy useita kertoja kuvauksessa/komennossa, kaikki nämä esiintymät korvataan arvolla.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: Commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Huomautus: Komennot voidaan järjestellä puolipisteillä erotettuina, kuten "&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;"
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: All characters given as documentation to a Serial Command action are sent as one string to the connected device. If the device can interpret this string as separate commands separated by semicolon this is fine. Otherwise you can use a Multiple Event referencing a number of event buttons (using a comma separated list of event button numbers as documentation string) where each of the referenced event buttons issues one of the commands via a corresponding Serial Command action. Those event buttons can be hidden thus having the same effect as if the Serial Command allowed a sequence of commands.
 </source>
         <translation>Huomautus: Kaikki sarjakomentotoiminnon dokumentaationa annetut merkit lähetetään yhtenä merkkijonona yhdistettyyn laitteeseen. Jos laite voi tulkita tämän merkkijonon erillisiksi komennoiksi, jotka erotetaan puolipisteellä, tämä on hyvä. Muussa tapauksessa voit käyttää useita tapahtumia, jotka viittaavat useisiin tapahtumapainikkeisiin (käyttäen tapahtumapainikkeiden numeroiden pilkuilla erotettua luetteloa dokumentaatiomerkkijonona), jossa jokainen viitattu tapahtumapainike antaa yhden komennoista vastaavan sarjakomentotoiminnon kautta. Nämä tapahtumapainikkeet voidaan piilottaa, jolloin niillä on sama vaikutus kuin jos Serial Command sallisi komentosarjan.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Huomautus: PHIDGET-komennoissa valinnainen parametri &lt;sn&gt; on muotoa &lt;hub_serial&gt;[:&lt;hub_port&gt;] sallii viitata tiettyyn Phidget HUBiin sen sarjanumeron perusteella ja valinnaisesti määrittämällä portin numeron, johon osoitettu moduuli on kytketty. .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In YOCTOPUCE commands, the optional parameter &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Huomautus: YOCTOPUCE-komentoissa valinnainen parametri &lt;sn&gt; sisältää joko moduulin sarjanumeron tai sen nimen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>Multiple Event</source>
         <translation type="unfinished">Useita tapahtumia</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>button numbers or sleep(&lt;float&gt;) separated by a comma: 1,2,sleep(2.5), 3..</source>
         <translation>painikkeiden numerot tai uni (&lt;kelluke&gt;) pilkulla erotettuna: 1,2,sleep(2.5), 3..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>triggers other buttons</source>
         <translation>laukaisee muita painikkeita</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventbuttons_help.py" line="174" />
-        <location filename="../help/eventbuttons_help.py" line="125" />
-        <location filename="../help/eventbuttons_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventbuttons_help.py" line="192" />
+        <location filename="../help/eventbuttons_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="120" />
         <source>variable holding the last state of the button pressed (1 or 0)</source>
         <translation>muuttuja, joka pitää painikkeen viimeistä tilaa painettuna (1 tai 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="107" />
+        <location filename="../help/eventbuttons_help.py" line="125" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>lukee yhden 16-bittisen rekisterin laitteen laitetunnuksesta funktiolla 3 (Read Multiple Holding Registers), joka tulkitaan etumerkittömäksi kokonaisluvuksi. Tulos sidotaan paikkamerkkiin `_`, joten sitä voidaan käyttää myöhemmissä komennoissa.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="137" />
         <source>write 16bit BCD encoded value to register of device with DeviceID</source>
         <translation>kirjoita 16-bittinen BCD-koodattu arvo laitteen rekisteriin, jossa on DeviceID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. 
 Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Lisää dataosoite: arvo, esim. 4701:1000 ja sv on 100.
 Kerro aina 10:llä, jos arvo Yksikkö: 0,1 / esim. 4719:0 lopettaa lämmityksen</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
         <source>variable holding the last result value</source>
         <translation>muuttuja, jolla on viimeinen tulosarvo</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>p-i-d</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>configures PID to the values &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</source>
         <translation>määrittää PID:n arvoihin &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="179" />
         <source>PHIDGET HUB PWM Output ON port &lt;port&gt; to  &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM -lähtö PÄÄLLÄ portti &lt;portti&gt; arvoon &lt;arvo&gt; kohdassa [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="180" />
         <source>PHIDGET HUB PWM Output: toggles &lt;port&gt;</source>
         <translation>PHIDGET HUB PWM -lähtö: vaihtaa &lt;portti&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="181" />
         <source>PHIDGET HUB PWM Output:  turn &lt;port&gt; ON for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET HUB PWM -lähtö: kytke &lt;portti&gt; PÄÄLLE &lt;millis&gt; millisekuntia</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for 5V and r=10 for 10V)</source>
         <translation>PHIDGET OUTPUT -moduuleille: asettaa jännitealueen (r=5 5V:lle ja r=10 10V:lle)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventbuttons_help.py" line="202" />
         <source>write value where bits are replaced by those from orMask at positions where andMask bits are not set</source>
         <translation>kirjoitusarvo, jossa bitit korvataan orMaskin biteillä paikoissa, joissa andMask-bittejä ei ole asetettu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Aillio R1 Command</source>
         <translation type="unfinished">Aillio R1 -komento</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Sends PRS command</source>
         <translation>Lähettää PRS-komennon</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventbuttons_help.py" line="221" />
         <source>sets derivative filter size;  0 &lt;= n &lt; 6 (n:int)</source>
         <translation>asettaa derivaattasuodattimen koon; 0 &lt;= n &lt; 6 (n:int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="222" />
         <source>sets derivative limit (Dlimit); n &gt;= 0</source>
         <translation>asettaa derivaatan rajan (Dlimit); n &gt;= 0</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="223" />
         <source>sets integral limit factor; 0&lt;=n&lt;=1 (n:float)</source>
         <translation>asettaa integraalirajakertoimen; 0&lt;=n&lt;=1 (n:liukuluku)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventbuttons_help.py" line="224" />
         <source>toggles integral windup prevention</source>
         <translation>kytkee integroidun windup-eston päälle/pois</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="207" />
+        <location filename="../help/eventbuttons_help.py" line="225" />
         <source>toggles integral reset on target</source>
         <translation>kytkee integraalin nollauksen päälle kohteessa</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventbuttons_help.py" line="244" />
         <source>sets button i to pressed if value of b is yes, true, t, or 1, otherwise to normal</source>
         <translation>asettaa painikkeen i painetuksi, jos b:n arvo on kyllä, tosi, t tai 1, muuten normaaliksi</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventbuttons_help.py" line="245" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; sets calling button to “pressed” if argument is 1 or True</source>
         <translation>aktivoi painikkeen &lt;nimi&gt; kohdasta { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; asettaa kutsupainikkeen "painatuksi", jos argumentti on 1 tai True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventbuttons_help.py" line="247" />
         <source>sets button i to visible if value of b is yes, true, t, or 1, otherwise to hidden</source>
         <translation>asettaa painikkeen i näkyväksi, jos b:n arvo on kyllä, tosi, t tai 1, muuten piilotettu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventbuttons_help.py" line="267" />
         <source>zooms the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>zoomaa kanvasta vaakasuunnassa kertoimella &lt;x&gt; ja pystysuunnassa valinnaisella &lt;y&gt;-kertoimella. &lt;y&gt;:n oletusarvo on &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventbuttons_help.py" line="268" />
         <source>pans the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. A factor 0 does not apply any panning, a factor 1 moves by one full screen to the left/bottom, a factor -1 by one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>panoroi kanvasta vaakasuunnassa kertoimella &lt;x&gt; ja valinnaisella &lt;y&gt; pystysuunnassa. Kertoimella 0 ei käytetä panorointia, kertoimella 1 siirretään yhden täyden näytön verran vasemmalle/alas ja kertoimella -1 yhden täyden näytön verran oikealle/ylös. &lt;y&gt;-arvon oletusarvo on &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventbuttons_help.py" line="269" />
         <source>centers canvas and then applies panning according to the given x/y parameters in horizontal and vertical direction. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. If &lt;clamp&gt; is 0 the canvas is centered w.r.t. both axis limits. If not recording, and &lt;clamp&gt; i -1 the canvas is centered only horizontally wr.t. its x-axis limits and with clamp in {1,..,4} w.r.t. to both axis limits. While recording if &lt;clamp&gt; is -1 the canvas is centered horizontally to the current time, if 1 also centered to current BT, 2 current ET, 3 current BT RoR, 4 current ET RoR. &lt;clamp&gt; defaults to -1 if xy-cursor widget is clamped to any temp or RoR curve (z-key), 0 if zoom follow is OFF and xy-cursor not clamped, 1-4 if zoom follow is ON and xy-cursor not clamped, centering on the value zoom followed.</source>
         <translation>keskittää kankaan ja käyttää sitten panorointia annettujen x/y-parametrien mukaisesti vaaka- ja pystysuunnassa. 0: ei panorointia, 1: panoroi kanvaa yhden täyden näytön vasemmalle/alas, -1: panoroi kanvaasia yhden täyden näytön oikealle/ylös. Jos &lt;clamp&gt; on 0, kangas keskitetään molempien akselien rajojen suhteen. Jos tallennusta ei tapahdu ja &lt;clamp&gt; on -1, kangas keskitetään vain vaakasuunnassa x-akselin rajojen suhteen ja puristimella {1,..,4} molempien akselien rajojen suhteen. Tallennuksen aikana, jos &lt;clamp&gt; on -1, kangas keskitetään vaakasuunnassa nykyiseen aikaan. Jos 1 keskitetään myös nykyiseen BT:hen, 2 nykyiseen ET:hen, 3 nykyiseen BT:hen RoR:iin, 4 nykyiseen ET:hen RoR:iin. &lt;clamp&gt;-arvo on oletusarvoisesti -1, jos xy-kursoriwidget on lukittu mihin tahansa lämpötila- tai RoR-käyrään (z-näppäin), 0, jos zoomausseuranta on POIS PÄÄLTÄ ja xy-kursoria ei ole lukittu, 1–4, jos zoomausseuranta on PÄÄLLÄ ja xy-kursoria ei ole lukittu, keskittäen zoomausseuranta-arvon mukaan.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventbuttons_help.py" line="270" />
         <source>set xy cursor clamp mode (shortcut key z) to 0: off, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</source>
         <translation>aseta xy-kohdistimen kiinnitystila (pikanäppäin z) arvoon 0: pois päältä, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventbuttons_help.py" line="271" />
         <source>enables/disables follow mode</source>
         <translation>ottaa käyttöön/poistaa käytöstä seuraamistilan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventbuttons_help.py" line="272" />
         <source>sets additional panning in horizontal and vertical direction, applied in follow mode after the centering. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Asettaa lisäpanoroinnin vaaka- ja pystysuunnassa, jota käytetään seurantatilassa keskittämisen jälkeen. 0: ei panorointia, 1: panoroi kanvasta yhden täyden näytön vasemmalle/alas, -1: panoroi kanvasta yhden täyden näytön oikealle/ylös. &lt;y&gt; on oletusarvoisesti &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventbuttons_help.py" line="273" />
         <source>toolbar home action</source>
         <translation>työkalupalkin aloitussivun toiminto</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventbuttons_help.py" line="274" />
         <source>toolbar back action</source>
         <translation>työkalupalkin paluutoiminto</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventbuttons_help.py" line="275" />
         <source>toolbar forward action</source>
         <translation>työkalupalkin eteenpäin suuntautuva toiminto</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventbuttons_help.py" line="276" />
         <source>show/hides dashboard; without argument visibility is toggled</source>
         <translation>näytä/piilota kojelauta; ilman argumenttia näkyvyys on kytketty päälle/pois</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="268" />
+        <location filename="../help/eventbuttons_help.py" line="286" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms, sn the optional modules serial number or logical name</source>
         <translation>YOCTOPUCE RC -moduuleille: c:int kanava, p:int kohdesijainti, valinnainen t kesto ms, sn valinnaisten moduulien sarjanumero tai looginen nimi</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="17" />
+        <location filename="../help/s7_help.py" line="35" />
         <source>S7 SETTINGS</source>
         <translation>S7 ASETUKSET</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="18" />
+        <location filename="../help/s7_help.py" line="36" />
         <source>The Siemens S7 is respecting the host IP and port.</source>
         <translation>Siemens S7 kunnioittaa isäntä-IP:tä ja porttia.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="19" />
+        <location filename="../help/s7_help.py" line="37" />
         <source>The inputs 1+2 configure the S7 device, inputs 3+4 configure the S7_34 device and so on.
 Inputs with the area set to the empty input are turned off.</source>
         <translation>Tulot 1+2 konfiguroivat S7-laitteen, tulot 3+4 konfiguroivat S7_34-laitteen ja niin edelleen.
 Tulot, joiden alue on asetettu tyhjäksi tuloksi, kytketään pois päältä.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="20" />
+        <location filename="../help/s7_help.py" line="38" />
         <source>Factors 1/10 and 1/100 can be set as dividers to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Tekijät 1/10 ja 1/100 voidaan asettaa jakajiksi luomaan uudelleen kelluvien desimaalilukuja, jotka siirretään kokonaislukuina kerrottuna 10:llä tai 100:lla. Esim. arvo 145,2 voidaan lähettää 1452:na, joka muutetaan takaisin arvoksi 145,2 1/10-jakajalla.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="23" />
+        <location filename="../help/s7_help.py" line="41" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). S7 commands can be specified to turn the PID on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available S7 write commands.</source>
         <translation>PID-säätöikkunassa voidaan käyttää kytkettyä PID-säädintä käyttämällä annettuja PID-rekistereitä p-i-d-parametrien ja asetusarvon (SV) asettamiseen. S7-komennot voidaan määrittää PID-säädön kytkemiseksi päälle ja pois päältä kyseisestä PID-säätöikkunasta. Katso käytettävissä olevien S7-kirjoituskomentojen dokumentaatio Tapahtumat-ikkunan ohjesivulta.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="24" />
+        <location filename="../help/s7_help.py" line="42" />
         <source>The Scan button opens a simple S7 scanner to search for data holding registers in the connected device.</source>
         <translation>Skannauspainike avaa yksinkertaisen S7-skannerin, jolla voi etsiä liitetyn laitteen datarekistereitä.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="25" />
+        <location filename="../help/s7_help.py" line="43" />
         <source>Refer to the User Manual of your S7 device for information specific to the setup required for your device.</source>
         <translation>Katso S7-laitteesi käyttöoppaasta lisätietoja laitteesi vaatimasta asetuksesta.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="14" />
+        <location filename="../help/eventannotations_help.py" line="32" />
         <source>EVENT ANNOTATIONS</source>
         <translation>TAPAHTUMAN MERKINNÄT</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Prefix Field</source>
         <translation>Etuliitteen kenttä</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Example</source>
         <translation>Esimerkki</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="18" />
+        <location filename="../help/eventannotations_help.py" line="36" />
         <source>The value of Event</source>
         <translation>Tapahtuman arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/eventannotations_help.py" line="19" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/eventannotations_help.py" line="37" />
         <source>ET value</source>
         <translation>ET-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/eventannotations_help.py" line="20" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/eventannotations_help.py" line="38" />
         <source>BT value</source>
         <translation>BT arvo</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="21" />
+        <location filename="../help/eventannotations_help.py" line="39" />
         <source>The Description field of the Event</source>
         <translation>Tapahtuman kuvaus -kenttä</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="22" />
+        <location filename="../help/eventannotations_help.py" line="40" />
         <source>The Type field of the Event</source>
         <translation>Tapahtuman tyyppi -kenttä</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="23" />
+        <location filename="../help/eventannotations_help.py" line="41" />
         <source>The value of the Slider Unit for this Event</source>
         <translation>Liukusäätimen yksikön arvo tälle tapahtumalle</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="24" />
+        <location filename="../help/eventannotations_help.py" line="42" />
         <source>Number of seconds before or after CHARGE 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10073,7 +10073,7 @@ Ennen CHARGE näyttää negatiivista
 Näyttää &amp;#39;*&amp;#39; kun CHARGE-tapahtumaa ei ole</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="25" />
+        <location filename="../help/eventannotations_help.py" line="43" />
         <source>Time before or after CHARGE in min:sec 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10082,7 +10082,7 @@ Ennen CHARGE näyttää negatiivista
 Näyttää &amp;#39;*&amp;#39; kun CHARGE-tapahtumaa ei ole</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="26" />
+        <location filename="../help/eventannotations_help.py" line="44" />
         <source>Number of seconds before or after FCs 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10093,7 +10093,7 @@ Negatiivinen arvo ennen FC:tä
 Näyttää &amp;#39;*&amp;#39; kun FCs-tapahtumaa ei ole</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="27" />
+        <location filename="../help/eventannotations_help.py" line="45" />
         <source>Time after FCs in min:sec 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10104,7 +10104,7 @@ Negatiivinen arvo ennen FC:tä
 Näyttää &amp;#39;*&amp;#39; kun FCs-tapahtumaa ei ole</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="28" />
+        <location filename="../help/eventannotations_help.py" line="46" />
         <source>Number of seconds before FCs 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10115,7 +10115,7 @@ Vain positiivinen arvo
 Näyttää &amp;#39;*&amp;#39; FC:n jälkeen tai kun FC-tapahtumaa ei ole</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="29" />
+        <location filename="../help/eventannotations_help.py" line="47" />
         <source>Time before FCs  in min:sec 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10126,80 +10126,80 @@ Vain positiivinen arvo
 Näyttää &amp;#39;*&amp;#39; FC:n jälkeen tai kun FC-tapahtumaa ei ole</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="30" />
+        <location filename="../help/eventannotations_help.py" line="48" />
         <source>Development time ratio (percent). Note: DTR=0 before FCs 
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</source>
         <translation>Kehittämisaikasuhde (prosenttia). Huomautus: DTR=0 ennen FC:itä
 100*(t{tapahtuma}-t{FCs})/(t{FCs}-t{CHARGE})</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="31" />
+        <location filename="../help/eventannotations_help.py" line="49" />
         <source>The degree symbol</source>
         <translation>Tutkinnon symboli</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="32" />
+        <location filename="../help/eventannotations_help.py" line="50" />
         <source>Temperature mode (&amp;#39;C&amp;#39; or &amp;#39;F&amp;#39;)</source>
         <translation>Lämpötilatila (&amp;#39;C&amp;#39; tai &amp;#39;F&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="33" />
+        <location filename="../help/eventannotations_help.py" line="51" />
         <source>Degree symbol with Temperature mode</source>
         <translation>Aste-symboli lämpötilatilassa</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="34" />
+        <location filename="../help/eventannotations_help.py" line="52" />
         <source>ET RoR value
 Displays &amp;#39;--&amp;#39; when the RoR value is not available.</source>
         <translation>ET RoR-arvo
 Näyttää &amp;#39;--&amp;#39; kun RoR-arvo ei ole käytettävissä.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/eventannotations_help.py" line="53" />
         <source>BT RoR value
 Shows &amp;#39;--&amp;#39; when the RoR value Is not available.</source>
         <translation>BT RoR arvo
 Näyttää &amp;#39;--&amp;#39; kun RoR-arvo ei ole käytettävissä.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="36" />
+        <location filename="../help/eventannotations_help.py" line="54" />
         <source>RoR units
 Shorthand for &amp;#39;~deg~mode/min&amp;#39;</source>
         <translation>RoR-yksiköt
 Lyhyesti &amp;#39;~deg~mode/min&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="37" />
+        <location filename="../help/eventannotations_help.py" line="55" />
         <source>ET RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>ET RoR yksiköillä
 Kenttä on piilotettu, kun RoR-arvo ei ole käytettävissä.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="38" />
+        <location filename="../help/eventannotations_help.py" line="56" />
         <source>BT RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>BT RoR yksiköillä
 Kenttä on piilotettu, kun RoR-arvo ei ole käytettävissä.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="39" />
+        <location filename="../help/eventannotations_help.py" line="57" />
         <source>Quote symbol</source>
         <translation>Lainaussymboli</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="40" />
+        <location filename="../help/eventannotations_help.py" line="58" />
         <source>Single quote symbol</source>
         <translation>Yhden lainauksen symboli</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="123" />
-        <location filename="../help/eventannotations_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="141" />
+        <location filename="../help/eventannotations_help.py" line="61" />
         <source>EXAMPLES</source>
         <translation>ESIMERKKEJÄ</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="47" />
+        <location filename="../help/eventannotations_help.py" line="65" />
         <source>Assumptions:  The event value is 50.  In the case of Gas the value 50 corresponds to either 5.0kPh or 50%.  
 For a sensory milestone (see notes above) the value 50 corresponds to the "Hay" aroma.</source>
         <translation>Oletukset: Tapahtuman arvo on 50. Kaasun tapauksessa arvo 50 vastaa joko 5,0 kPh tai 50 %.
@@ -10207,62 +10207,62 @@ For a sensory milestone (see notes above) the value 50 corresponds to the "Hay" 
 Aistihavaintojen virstanpylvään (katso yllä olevat huomautukset) osalta arvo 50 vastaa "heinän" tuoksua.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Annotation Field</source>
         <translation>Merkintäkenttä</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Displays</source>
         <translation>Näytöt</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas ~E @~Y2~degmode</source>
         <translation>Kaasu ~E @~Y2~degmode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas 50 @340°F</source>
         <translation>Kaasu 50 @340°F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas ~E% @~Y2~mode</source>
         <translation>Kaasu ~E% @~Y2~tila</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas 50% @340F</source>
         <translation>Kaasu 50% @340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas ~E/10kPh @~Y2~mode</source>
         <translation>Kaasu ~E/10kPh @~Y2~tila</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas 5.0kPh @340F</source>
         <translation>Kaasu 5.0kPh @340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas ~E/10kPh @~Y2~mode and ~R2~degmin</source>
         <translation>Kaasu ~E/10kPh @~Y2~tilassa ja ~R2~degmin</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas 5.0kPh @340F and 32.8°F/min</source>
         <translation>Kaasu 5,0kPh @340F ja 32,8°F/min</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</source>
         <translation>Kaasu ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Before FCs:
 Gas 50% @340 °F
 
@@ -10275,12 +10275,12 @@ FC:n jälkeen:
 Kaasu 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs sec before FCs`&amp;#39;"@~DTR% DTR"</source>
         <translation>Kaasu ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs s ennen FCs`&amp;#39;"@~DTR% DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>More than 90 seconds before FCs:
 Gas 50% @340 °F
 
@@ -10299,52 +10299,52 @@ FC:n jälkeen:
 Kaasu 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>{20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} @~Y2~degmode</source>
         <translation>{20Tuore leikattu ruoho|50Heinä|80Leivän leivonta|100A piste} @~Y2~degmode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>Hay @340 °F</source>
         <translation>Heinää @340 °F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="60" />
+        <location filename="../help/eventannotations_help.py" line="78" />
         <source>NOTES:</source>
         <translation>HUOM:</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="64" />
+        <location filename="../help/eventannotations_help.py" line="82" />
         <source>Event annotations apply only for &amp;#39;Step&amp;#39; and &amp;#39;Step+&amp;#39; Events settings</source>
         <translation>Tapahtuman merkinnät koskevat vain &amp;#39;Step&amp;#39; ja &amp;#39;Step+&amp;#39; Tapahtuma-asetukset</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="65" />
+        <location filename="../help/eventannotations_help.py" line="83" />
         <source>Anything between double quotes " will show only after FCs. Example: "~E1 @~DTR%"</source>
         <translation>Mikä tahansa lainausmerkkien välissä näkyy vain FC:n jälkeen. Esimerkki: "~E1 @~DTR%"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="66" />
+        <location filename="../help/eventannotations_help.py" line="84" />
         <source>Anything between single quotes &amp;#39; will show only before FCs. Example: &amp;#39;~E1 @~degmode&amp;#39;</source>
         <translation>Mikä tahansa lainausmerkkien välissä &amp;#39; näkyy vain ennen FC:tä. Esimerkki: &amp;#39;~E1 @~degmode&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="67" />
+        <location filename="../help/eventannotations_help.py" line="85" />
         <source>Anything between back ticks ` will show only within 90 seconds before FCs. Example: `~E1 `FCs~dFCs sec`</source>
         <translation>Kaikki takamerkkien ` välissä näkyy vain 90 sekunnin sisällä ennen FC:tä. Esimerkki: `~E1 `FCs~dFCs sec`</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="68" />
+        <location filename="../help/eventannotations_help.py" line="86" />
         <source>When combining back ticks with single or double quotes the back ticks should be inside the quotes.</source>
         <translation>Kun yhdistät takamerkkejä kerta- tai kaksoislainausmerkkeihin, takamerkkien tulee olla lainausmerkkien sisällä.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="69" />
+        <location filename="../help/eventannotations_help.py" line="87" />
         <source>Background event annotations can be seen during a roast when &amp;#39;Annotations&amp;#39; is checked in the Profile Background window.</source>
         <translation>Taustatapahtumien merkinnät voidaan nähdä paahtamisen aikana, kun &amp;#39;Annotations&amp;#39; on valittuna Profiilin tausta -ikkunassa.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="70" />
+        <location filename="../help/eventannotations_help.py" line="88" />
         <source>Simple scaling of the event value is possible. Use a single math operator (&amp;#39;*&amp;#39;, &amp;#39;/&amp;#39;, &amp;#39;+&amp;#39; or &amp;#39;-&amp;#39;) immediately following the field name "E". For example: 
 &amp;#39;~E/10&amp;#39; will divide the E value by 10. 
 &amp;#39;~E+5&amp;#39; adds 5 to the the value of E.</source>
@@ -10353,7 +10353,7 @@ Kaasu 50% @12% DTR</translation>
 &amp;#39;~E+5&amp;#39; lisää 5:n E:n arvoon.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="71" />
+        <location filename="../help/eventannotations_help.py" line="89" />
         <source>Another style of annotations allows to replace an event&amp;#39;s numeric value with a text string, known as a nominal value. One example where this can be useful is when an event is used to record sensory milestones. The value 20 might be used for &amp;#39;Fresh Cut Grass&amp;#39; aroma, 50 for &amp;#39;Hay&amp;#39;, 80 for &amp;#39;Baking Bread&amp;#39;, and 100 to represent the &amp;#39;A Point&amp;#39;.  
 
 This form of annotation must be enclosed in curly brackets &amp;#39;{}&amp;#39;. Entries are numeric values immediately followed by their nominal representation text.  Entries are separated by the vertical bar &amp;#39;|&amp;#39;. The following Annotation string implements this example.   
@@ -10368,17 +10368,17 @@ Tämän tyyppinen huomautus on suljettava hakasulkeissa &amp;#39;{}&amp;#39;. Me
 Huomaa, että jos tapahtuman arvo ei vastaa mitään Annotation määritelmän arvoa, palautetaan tyhjä merkkijono. Yllä olevassa esimerkissä tapahtuman arvo 30 palauttaa tyhjän merkkijonon. Helpoin tapa varmistaa näiden arvojen vastaavuus on käyttää tapahtuman mukautettuja painikkeita.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="72" />
+        <location filename="../help/eventannotations_help.py" line="90" />
         <source>When annotations overlap to the point they can not be read, try reducing the value of the &amp;#39;Allowed Annotation Overlap&amp;#39; found on the Annotations configuration page.  The default value for this setting is 100%.</source>
         <translation>Kun merkinnät menevät päällekkäin niin paljon, että niitä ei voida lukea, yritä pienentää &amp;#39;Sallittu merkintöjen päällekkäisyys&amp;#39; löytyy Annotations-määrityssivulta. Tämän asetuksen oletusarvo on 100 %.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="14" />
+        <location filename="../help/energy_help.py" line="32" />
         <source>Energy and CO2 Calculator</source>
         <translation>Energia- ja CO2-laskin</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>The Energy tab displays a roast&amp;#39;s energy consumption.   CO2 emissions are also calculated to monitor the impact of the roasting operation.  Settings must be made for each energy load.  Loads are the main burners, motors and blowers, and an afterburner if one is used.  The energy used for pre-heating, between batch, and roaster cooling protocols are included in the calculations, and settings are available for them as well.
 
 Note that pre-heating and roaster cooling energy values are applied to the first roast of a roasting session.  Between batch energies are applied to every roast except the first.  Tick the "Between batches after Pre-Heating box to apply the between batch value to the first roast.
@@ -10391,112 +10391,112 @@ Huomaa, että esilämmitys- ja paahtimen jäähdytysenergia-arvoja sovelletaan p
 Noudata alla olevia vaiheita asettaaksesi paistokoneen ja jälkipolttimen energiankulutus.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>Blank entries  are the same as a zero entry.  Negative values are not allowed.</source>
         <translation>Tyhjät merkinnät ovat samat kuin nolla. Negatiiviset arvot eivät ole sallittuja.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="22" />
+        <location filename="../help/energy_help.py" line="40" />
         <source>Once you set up the Loads sub-tab and the Protocols sub-tab, it is a good idea to click "Save Defaults" on both  sub-tabs (they are saved separately).  When loading a profile with existing energy values, the profile settings will be read and will overwrite the values on the Loads and Profiles sub-tabs.  Having them saved as defaults allow for them to be quickly restored by clicking "Restore Defaults" on each sub-tab.</source>
         <translation>Kun olet määrittänyt Loads-alivälilehden ja Protokollat-alivälilehden, on hyvä idea napsauttaa "Tallenna oletukset" molemmilla alivälilehdillä (ne tallennetaan erikseen). Kun profiili ladataan olemassa olevilla energia-arvoilla, profiilin asetukset luetaan ja ne korvaavat Kuormat- ja Profiilit-alivälilehtien arvot. Kun ne on tallennettu oletusarvoiksi, ne voidaan palauttaa nopeasti napsauttamalla "Palauta oletukset" jokaisessa alivälilehdessä.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="25" />
+        <location filename="../help/energy_help.py" line="43" />
         <source>1. Details Sub-Tab</source>
         <translation>1. Tiedot-alivälilehti</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="29" />
+        <location filename="../help/energy_help.py" line="47" />
         <source>This sub-tab shows a detailed table of the energy consumption and CO2 production data for the roast.  The values in this table are based on current Profile and the settings made on the Loads and Protocols sub-tabs.  Columns may be sorted by clicking on the column title.  To return to original sort click on the &amp;#39;Kind&amp;#39; column title.</source>
         <translation>Tämä alavälilehti näyttää yksityiskohtaisen taulukon paistin energiankulutuksesta ja CO2-tuotannosta. Tämän taulukon arvot perustuvat nykyiseen profiiliin ja Kuormat- ja Protokollat-alivälilehdillä tehtyihin asetuksiin. Sarakkeet voidaan lajitella klikkaamalla sarakkeen otsikkoa. Palaa alkuperäiseen lajitteluun napsauttamalla &amp;#39;Kind&amp;#39; sarakkeen otsikko.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Results in</source>
         <translation type="unfinished">Johtaa</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Choose the energy units for the summary displays and the Details sub-tab.</source>
         <translation>Valitse energiayksiköt yhteenvetonäytöille ja Tiedot-alivälilehdelle.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="36" />
+        <location filename="../help/energy_help.py" line="54" />
         <source>2. Loads Sub-Tab</source>
         <translation>2. Lataa alivälilehden</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Begin by making entries on the Loads sub-tab  to define the sources of energy used by this roast. It might be a good idea to save those settings as defaults to be used to calculate the energy consumption of future roasts</source>
         <translation>Aloita kirjoittamalla merkintöjä Loads-alivälilehdelle määrittääksesi tämän paistin käyttämät energialähteet. Saattaa olla hyvä idea tallentaa nämä asetukset oletusarvoiksi tulevien paistien energiankulutuksen laskemiseen</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Power ratings for up to four energy loads may be entered.  Loads will be the main burners or heaters, motors and blowers, and the afterburner if one is used.  Enter one load per line.  Motors and blowers that run continuously may be aggregated and entered as one load.</source>
         <translation>Teholuokitus voidaan syöttää enintään neljälle energiakuormitukselle. Kuormat ovat pääpolttimet tai lämmittimet, moottorit ja puhaltimet sekä jälkipoltin, jos sellaista käytetään. Syötä yksi kuorma riviä kohden. Jatkuvasti käyvät moottorit ja puhaltimet voidaan yhdistää ja syöttää yhtenä kuormana.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Loads are assumed to run continuously. Variable loads, such as the main burner setting, can be recorded in Artisan using one of the four special events.  The settings can be captured from a button, slider or in some cases read directly from the roaster.  The load setup allows linking a load to one of these events.  The energy calculator will then determine the setting percentage and the duration of the setting to calculate the energy consumed.</source>
         <translation>Kuormien oletetaan kulkevan jatkuvasti. Muuttuvat kuormat, kuten pääpolttimen asetus, voidaan tallentaa Artisanissa käyttämällä yhtä neljästä erikoistapahtumasta. Asetukset voidaan tallentaa painikkeesta, liukusäätimestä tai joissain tapauksissa lukea suoraan paahtimesta. Latausasetus mahdollistaa kuorman linkittämisen yhteen näistä tapahtumista. Energialaskin määrittää sitten asetusprosentin ja asetuksen keston kulutetun energian laskemiseksi.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Burner entries require knowing the power rating of the burner.  Roasting machine manufacturer&amp;#39;s typically provide this information.  If this information can not be found for your machine this table provides approximate values based on roaster capacities.  https://docs.artisan.tools/desktop/resources/ratings/</source>
         <translation>Polttimen merkintöihin vaaditaan polttimen tehoarvon tunteminen. Paahtokoneiden valmistajat yleensä ilmoittavat nämä tiedot. Jos näitä tietoja ei löydy laitteellesi, tämä taulukko näyttää likimääräiset arvot paahtimen kapasiteetin perusteella. https://docs.artisan.tools/desktop/resources/ratings/</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy Meters</source>
         <translation>Energiamittarit</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Artisan allows the direct reading of 2 energy meters to support the use of measured energy consumption values in place of estimated values defined by the Loads. These energy meters could measure gas or electricity. As an energy meter the instantaneous power reading must be accumulated over a period of time.  Energy readings are typically in kWh or BTU, though other units are supported.  Artisan will use the Meter reading at the start of recording and end of recording to calculate energy consumption for the roast batch.  Intermediate reads at major roast events are also used in presenting phase energy consumption.</source>
         <translation>Artisan mahdollistaa kahden energiamittarin suoran lukemisen, mikä tukee mitattujen energiankulutusarvojen käyttöä kuormien määrittelemien arvioitujen arvojen sijaan. Nämä energiamittarit voivat mitata kaasua tai sähköä. Energiamittarina hetkellinen tehonlukema on kerättävä tietyn ajanjakson ajalta. Energialukemat ovat tyypillisesti kWh- tai BTU-yksiköissä, vaikka muitakin yksiköitä tuetaan. Artisan käyttää mittarin lukemaa tallennuksen alussa ja lopussa laskeakseen paahtoerän energiankulutuksen. Myös tärkeimpien paahtotapahtumien välilukemia käytetään vaiheen energiankulutuksen esittämiseen.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy meter data must be recorded in an Extra Device (Config&gt;&gt; Devices&gt;&gt; Extra devices tab).  The Extra Device is then used as the Source for the meter in the Energy tab.  Connectivity to the meter is typically via MODBUS. Some devices, like the YoctoWatt, have direct connection support in Artisan.  The data recorded in the Extra Device must be scaled to one of the units supported in the Energy tab such as kWh, BTU, kJ, kCal or therms (thm).  For instance, an electricity meter that returns energy readings in Wh that must be scaled to kWh buy using the symbolic equation "x/1000".</source>
         <translation>Energiamittarin tiedot on tallennettava Lisälaitteeseen (Määritykset&gt;&gt; Laitteet&gt;&gt; Lisälaitteet-välilehti). Lisälaitetta käytetään sitten mittarin lähteenä Energia-välilehdellä. Yhteys mittariin tapahtuu tyypillisesti MODBUS-väylän kautta. Joillakin laitteilla, kuten YoctoWattilla, on suora yhteys Artisanissa. Lisälaitteeseen tallennetut tiedot on skaalattava johonkin Energia-välilehdellä tuettuihin yksiköihin, kuten kWh, BTU, kJ, kCal tai therms (thm). Esimerkiksi sähkömittari, joka palauttaa energialukemat wattitunteina, on skaalattava kWh-arvoiksi symbolisen yhtälön "x/1000" avulla.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Label</source>
         <translation type="unfinished">Tarra</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Enter your personal description for this burner.  Examples are &amp;#39;Main&amp;#39; and &amp;#39;Afterburner&amp;#39;.</source>
         <translation>Anna henkilökohtainen kuvauksesi tälle polttimelle. Esimerkkejä ovat &amp;#39;Main&amp;#39; ja &amp;#39;Afterburner&amp;#39;.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>Rating</source>
         <translation type="unfinished">Luokitus</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>This is the power rating of the load.  Choose the units in the next column.</source>
         <translation>Tämä on kuorman teholuokitus. Valitse yksiköt seuraavasta sarakkeesta.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
+        <location filename="../help/energy_help.py" line="64" />
         <source>Select the appropriate power unit. Some manufacturers incorrectly use BTU.  In that case use BTU/h for the unit.</source>
         <translation>Valitse sopiva tehoyksikkö. Jotkut valmistajat käyttävät BTU:ta väärin. Käytä siinä tapauksessa BTU/h yksikköä varten.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Fuel</source>
         <translation>Polttoaine</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Select the type of fuel used by this load  &amp;#39;Elec&amp;#39; is assumed to be electricity generated from dirty coal.  There is a setting below to adjust for renewable clean energy sources.</source>
         <translation>Valitse tämän kuorman käyttämä polttoainetyyppi &amp;#39;Elec&amp;#39; sen oletetaan olevan likaisesta hiilestä tuotettua sähköä. Alla on asetus uusiutuvien puhtaiden energialähteiden mukauttamiseksi.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
+        <location filename="../help/energy_help.py" line="66" />
         <source>Special Events are often used to record load settings, such as a burner setting, in the roast profile.  Select the Event that corresponds to the load setting here.  
 
 When blank the load is assumed to be at a constant setting, which is the percent &amp;#39;Value 100%&amp;#39; multiplied by the rating.  A 10 kW load at &amp;#39;100% Value&amp;#39;= 60 would thus be 10 kW * 60% = 6 kW. Continuous loads are typically motors and blowers and the afterburner.</source>
@@ -10505,150 +10505,150 @@ When blank the load is assumed to be at a constant setting, which is the percent
 Tyhjänä kuorman oletetaan olevan vakioasetuksessa, joka on prosenttiosuus &amp;#39;Arvo 100%&amp;#39; kerrottuna arvosanalla. 10 kW:n kuorma "100 %:n arvolla" = 60 olisi siis 10 kW * 60 % = 6 kW. Jatkuvat kuormat ovat tyypillisesti moottoreita ja puhaltimia sekä jälkipoltin.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>Pressure %</source>
         <translation type="unfinished">Paine%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>For gas loads tick this box when  the readings are made in units of pressure.  Some roasters and some controllers provide readings in heat energy.  When the readings are made in heat energy leave this box unticked.</source>
         <translation>Kaasukuormien kohdalla rastita tämä ruutu, kun lukemat on tehty paineyksiköissä. Jotkut paahtimet ja jotkut säätimet antavat lämpöenergian lukemia. Kun lukemat tehdään lämpöenergialla, jätä tämä ruutu valitsematta.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>Value 0%</source>
         <translation>Arvo 0 %</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>When an Event is selected in the previous column this value can be set to match the 0% burner setting to the event setting.  In most cases a 0 Event value will correspond to the 0% load setting.</source>
         <translation>Kun tapahtuma on valittu edellisessä sarakkeessa, tämä arvo voidaan asettaa vastaamaan 0 % polttimen asetusta tapahtumaasetuksen kanssa. Useimmissa tapauksissa 0 Tapahtuma-arvo vastaa 0 % kuormitusasetusta.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>Value 100%</source>
         <translation>Arvo 100 %</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>When an Event is selected this value can be set to match the 100% load setting to the event setting.  This is useful when the 100% load setting is recorded as a different number in the Event.  For instance, maybe the burner event is recorded as 10x the kPa reading on the gas manometer.  An event value of 35 is recoded to signify 3.5 kPa, which is 50% pressure.  If the 100% burner setting corresponds to 7 kPa then the &amp;#39;Value 100%&amp;#39; should be set to 70, which is 7 * 10  = 70.  Thus 3.5 kPa will be seen by he energy calculator as 50%.  For pressure readings be sure to tick the Pressure box.  Heat energy readings are normally 0%-100% and do not require any adjustment to this  setting.</source>
         <translation>Kun Tapahtuma on valittuna, tämä arvo voidaan asettaa vastaamaan 100 % kuormitusasetusta tapahtumaasetuksen kanssa. Tämä on hyödyllistä, kun 100 % kuormitus on tallennettu eri numeroksi tapahtumaan. Esimerkiksi, ehkä poltintapahtuma kirjataan 10x kPa-lukemaan kaasumanometriin. Tapahtumaarvo 35 koodataan uudelleen merkitsemään 3,5 kPa, mikä on 50 % painetta. Jos 100 % polttimen asetus vastaa 7 kPa:ta, &amp;#39;Arvo 100 %&amp;#39; tulee asettaa arvoon 70, mikä on 7 * 10 = 70. Näin ollen energialaskin näkee 3,5 kPa:n 50 %:ksi. Varmista painelukemien kohdalla rasti Paine-ruutuun. Lämpöenergialukemat ovat normaalisti 0–100 %, eivätkä ne vaadi säätöä tähän asetukseen.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>Meter Label</source>
         <translation>Mittarin etiketti</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>A user defined label for the meter.</source>
         <translation>Käyttäjän määrittämä etiketti mittarille.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>Meter Unit</source>
         <translation>Mittariyksikkö</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>The energy unit for the data read from the Extra Device.</source>
         <translation>Lisälaitteesta luettujen tietojen energiayksikkö.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>Meter Type</source>
         <translation>Mittarin tyyppi</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>The type of fuel measured by this meter.</source>
         <translation>Tällä mittarilla mitattu polttoainetyyppi.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>Meter Source</source>
         <translation>Mittarin lähde</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>The Extra Device holding the scaled energy data.</source>
         <translation>Lisälaite, joka sisältää skaalattuja energiatietoja.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>Electric Energy Mix</source>
         <translation>Sähköenergian sekoitus</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>This setting allows to set a mix of renewable energy that sources the electric loads.  0% assumes all the energy comes from burning dirty coal and maximizes the CO2 in the calculations.  100% assumes the energy comes only from renewable sources with no CO2 produced.</source>
         <translation>Tämä asetus mahdollistaa uusiutuvan energian yhdistelmän asettamisen, joka tuottaa sähkökuorman. 0 % olettaa, että kaikki energia tulee likaisen hiilen polttamisesta ja maksimoi CO2:n laskelmissa. 100 % olettaa, että energia tulee vain uusiutuvista lähteistä ilman hiilidioksidia.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>Gas Energy Mix</source>
         <translation>Kaasuenergian sekoitus</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>This setting allows to set a mix of bio gas in the NG source.  0% thus means no bio gas.  100% bio gas is estimated to reduce GHG emissions by approximately 24%.</source>
         <translation>Tämä asetus mahdollistaa biokaasuseoksen asettamisen maakaasulähteeseen.  0 % tarkoittaa siis, ettei biokaasua ole.  100 % biokaasun arvioidaan vähentävän kasvihuonekaasupäästöjä noin 24 %.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="95" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Save Defaults</source>
         <translation type="unfinished">Tallenna oletukset</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later. The default values will be stored when saving settings (Help&gt;Save Settings) to a file.</source>
         <translation>Tallentaa tämän alivälilehden nykyiset asetukset oletusarvoiksi myöhemmin käytettäväksi. Oletusarvot tallennetaan, kun asetukset (Ohje&gt;Tallenna asetukset) tallennetaan tiedostoon.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Restore Defaults</source>
         <translation type="unfinished">Palauttaa oletukset</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Overwrites the values on this sub-tab with those stored as the defaults.  When a profile with energy settings is opened, the values on this tab will be read from the profile.   They will be overwritten when clicking Restore Defaults.</source>
         <translation>Korvaa tämän alivälilehden arvot oletusarvoiksi tallennetuilla arvoilla. Kun energia-asetukset sisältävä profiili avataan, tämän välilehden arvot luetaan profiilista. Ne korvataan, kun napsautat Palauta oletukset.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="62" />
+        <location filename="../help/energy_help.py" line="80" />
         <source>3. Protocol Sub-Tab</source>
         <translation>3. Protokolla-alivälilehti</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Protocol settings allow including Pre-Heating, Between Batch (BBP) and Cooling protocol energy consumption.  There are two ways to specify these values.  The first assumes a constant load setting for a defined period of time.  An example for pre-heating is to set a Duration of 45:00 (45 minutes) at 30% Burner setting.  Percentages must be entered with the percent sign (30%).  When a percentage is entered  a corresponding Duration must be entered.</source>
         <translation>Protokolla-asetukset mahdollistavat esilämmityksen, erän välissä (BBP) ja jäähdytysprotokollan energiankulutuksen. Nämä arvot voidaan määrittää kahdella tavalla. Ensimmäinen olettaa vakiokuormitusasetuksen tietyn ajanjakson ajan. Esimerkki esilämmityksestä on asettaa Kesto 45:00 (45 minuuttia) 30 % polttimen asetuksella. Prosentit on syötettävä prosenttimerkillä (30 %). Kun prosenttiosuus syötetään, on syötettävä vastaava Kesto.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The second type of entry is a "measured" energy value.  This can be any value greater than 1.0.  Artisan can inspect the open profile to determine energy values for each Load that is associated with an Event on the Loads sub-tab.  Click the [...] button for each Protocol to auto fill the Measured Energy fields.   The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Toinen merkintätyyppi on "mitattu" energia-arvo. Tämä voi olla mikä tahansa arvo, joka on suurempi kuin 1,0. Artisan voi tarkastaa avoimen profiilin määrittääkseen energia-arvot kullekin kuormalle, joka liittyy tapahtumaan Kuormat-alivälilehdellä. Napsauta [...]-painiketta kunkin protokollan kohdalla täyttääksesi Mitattu energia -kentät automaattisesti. Artisan-mittaukset esilämmityksestä ja erien välillä tehdään profiilin alusta LATAAMISEEN. Jos CHARGE-tapahtumaa ei ole, mittaus suoritetaan profiilin alusta loppuun. Esilämmityksen ja erien välillä mitatut arvot ovat samat. Varmista, että et käytä samaa profiilia molempien arvojen syöttämiseen. Jäähdytysenergia mitataan DROP:sta profiilin loppuun. Jos DROP-tapahtumaa ei ole, mittaus alkaa CHARGE. Jos CHARGE-tapahtumaa ei ole, mittaus tapahtuu profiilin alusta loppuun.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>To use the Artisan energy measurement feature you will need to record one or more profiles that include the protocol of interest.  For example, to measure the Pre-Heating energy, START recording when the roaster is turned on.  Let Artisan record the entire pre-heating procedure.  At the end of the pre-heating you can either STOP recording the profile or go forward with the roast.  The CHARGE event will mark the end of pre-heating when Artisan measures the pre-heat energy.  Similarly a Between Batches protocol can be recorded with START followed by a normal roast.  A Cooling protocol would be captured by not turning the Artisan recording OFF until the roaster is fully cooled.</source>
         <translation>Jotta voit käyttää Artisan-energianmittausominaisuutta, sinun on tallennettava yksi tai useampi profiili, joka sisältää kiinnostavan protokollan. Esimerkiksi esilämmitysenergian mittaamiseksi ALOITA tallennus, kun paahdin käynnistetään. Anna Artisanin tallentaa koko esilämmitystoimenpiteen. Esilämmityksen lopussa voit joko LOPETA profiilin tallennuksen tai jatkaa paistia. CHARGE-tapahtuma merkitsee esilämmityksen päättymistä, kun Artisan mittaa esilämmitysenergian. Vastaavasti Between Batches -protokolla voidaan tallentaa START-toiminnolla, jota seuraa normaali paistaminen. Jäähdytysprotokolla tallennettaisiin, jos Artisan-tallennusta ei kytkettäisi pois päältä ennen kuin paahdin on täysin jäähtynyt.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Artisan-mittaukset esilämmityksestä ja erien välillä tehdään profiilin alusta LATAAMISEEN. Jos CHARGE-tapahtumaa ei ole, mittaus suoritetaan profiilin alusta loppuun. Esilämmityksen ja erien välillä mitatut arvot ovat samat. Varmista, että et käytä samaa profiilia molempien arvojen syöttämiseen. Jäähdytysenergia mitataan DROP:sta profiilin loppuun. Jos DROP-tapahtumaa ei ole, mittaus alkaa CHARGE. Jos CHARGE-tapahtumaa ei ole, mittaus tapahtuu profiilin alusta loppuun.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>Pre-Heating</source>
         <translation type="unfinished">Esilämmitys</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>This row sets the values for pre-heating energy.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10657,12 +10657,12 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Esilämmitysenergiaa käytetään vain paahtojakson ensimmäiseen erään.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>Between Batches</source>
         <translation type="unfinished">Erien välillä</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>This row sets the values for between batches protocol for the roasting session.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Between Batches energy is applied to each batch of the roasting session, except the first batch.  Tick the &amp;#39;Between Batches after Pre-Heating&amp;#39; box to apply Between Batches energies to the first batch of the session too.</source>
@@ -10671,12 +10671,12 @@ Between Batches energy is applied to each batch of the roasting session, except 
 Erien välissä energiaa käytetään jokaiseen paahtoerään ensimmäistä erää lukuun ottamatta. Valitse &amp;#39;Erien välillä esilämmityksen jälkeen&amp;#39; -ruutuun, jossa voit käyttää Between Batches -energiaa myös istunnon ensimmäiseen erään.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>Cooling</source>
         <translation type="unfinished">Jäähdytys</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>This row sets the values for the energy used for cooling.  Most common loads are motors and blowers that consume energy during the roaster cool down period.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10685,1143 +10685,1143 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Esilämmitysenergiaa käytetään vain paahtojakson ensimmäiseen erään.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>Duration</source>
         <translation type="unfinished">Kesto</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>The length (mm:ss) of protocol.  It is used with a burner&amp;#39;s percentage setting to calculate the energy consumed  by that burner.  When a percentage entry is made for the burner, the Duration field must be set.</source>
         <translation>Protokollan pituus (mm:ss). Sitä käytetään polttimen prosenttiasetuksen kanssa laskemaan polttimen kuluttaman energian. Kun polttimelle tehdään prosenttisyöttö, Kesto-kenttä on asetettava.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>Measured Energy or Output %</source>
         <translation type="unfinished">Mitattu energia tai tuotos%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>The value is either the measured energy for the protocol or the burner constant percentage setting for the length of the Duration field.</source>
         <translation>Arvo on joko protokollan mitattu energia tai polttimen vakioprosenttiasetus Kesto-kentän pituudelle.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Measure Profile [...]</source>
         <translation>Mittaa profiili [...]</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Energy is measured from the open profile for each load where an event is specified on the Loads tab.  Click OK to auto fill in the associated Measured Energy field.</source>
         <translation>Energia mitataan avoimesta profiilista jokaiselle kuormalle, jossa tapahtuma on määritetty Kuormat-välilehdellä. Napsauta OK täyttääksesi siihen liittyvän Mitattu energia -kentän automaattisesti.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>Between Batches after Pre-Heating</source>
         <translation type="unfinished">Erien välillä esilämmityksen jälkeen</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>This box should be ticked when a Between Batches protocol run is done after the Pre-heating and before the roast.</source>
         <translation>Tämä ruutu tulee valita, kun Between Batches -protokollaajo suoritetaan esilämmityksen jälkeen ja ennen paistamista.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
+        <location filename="../help/energy_help.py" line="95" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later.  The default values will be stored when saving settings (Help&gt;Save Settings) to a file.  </source>
         <translation>Tallentaa tämän alivälilehden nykyiset asetukset oletusarvoina, jotka palautetaan myöhemmin. Oletusarvot tallennetaan tallennettaessa asetuksia (Ohje&gt;Tallenna asetukset) tiedostoon.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="14" />
+        <location filename="../help/autosave_help.py" line="32" />
         <source>AUTOSAVE DIALOG</source>
         <translation>AUTOMAATTINEN TALLENNUS -VALIKKO</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="35" />
         <source>Dialog Field</source>
         <translation>Dialogikenttä</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Autosave [a]</source>
         <translation type="unfinished">Automaattinen tallennus [a]</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Turn Autosave ON or OFF.  When sampling, the keyboard &amp;#39;a&amp;#39; will save the profile at that moment.
 NOTE: Files with the same file name will be silently overwritten.  Use ~currdatetime in the file name prefix to get unique file names.</source>
         <translation>Ota automaattinen tallennus käyttöön tai poista se käytöstä. Näytteenotossa näppäimistö &amp;#39;a&amp;#39; tallentaa profiilin sillä hetkellä.
 HUOMAA: Tiedostot, joilla on sama tiedostonimi, korvataan äänettömästi. Käytä tiedostonimen etuliitteessä ~currdatetime saadaksesi yksilölliset tiedostonimet.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>Add to recent file list</source>
         <translation type="unfinished">Lisää uusimpaan tiedostoluetteloon</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>When checked, Autosaved files will be added to the Files&gt;&gt; Open Recent files list.</source>
         <translation>Kun tämä on valittuna, automaattisesti tallennetut tiedostot lisätään Tiedostot&gt;&gt; Avaa viimeisimmät tiedostot -luetteloon.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>File Name Prefix</source>
         <translation type="unfinished">Tiedostonimen etuliite</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>Defines the file name to use for Autosave.  See the Autosave Fields section below.</source>
         <translation>Määrittää automaattisessa tallennuksessa käytettävän tiedostonimen. Katso Automaattinen kentät -osio alla.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Preview:</source>
         <translation type="unfinished">Esikatselu:</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Shows an example of the file name based on the File Name Prefix field.
 A &amp;#39;While Recording:&amp;#39; example will also be shown if the file name will be different when the scope is sampling.</source>
         <translation>Näyttää esimerkin tiedostonimestä Tiedostonimen etuliite -kentän perusteella.
 A &amp;#39;Nauhoituksen aikana:&amp;#39; esimerkki näytetään myös, jos tiedoston nimi on erilainen, kun laajuus on otanta.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Path</source>
         <translation type="unfinished">Polku</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Where to store the Autosaved files.</source>
         <translation>Mihin automaattisesti tallennetut tiedostot tallennetaan.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Save Also</source>
         <translation>Tallenna myös</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Allows to save an additional file.  Choose the file type from the pull-down menu.</source>
         <translation>Mahdollistaa lisätiedoston tallentamisen. Valitse tiedostotyyppi avattavasta valikosta.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
+        <location filename="../help/autosave_help.py" line="42" />
         <source>Where to store the additional files.</source>
         <translation>Mihin lisätiedostot tallennetaan.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="27" />
+        <location filename="../help/autosave_help.py" line="45" />
         <source>AUTOSAVE FIELDS</source>
         <translation>TALLENNA KENTÄT AUTOMAATTISESTI</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="31" />
+        <location filename="../help/autosave_help.py" line="49" />
         <source>The batch prefix set in Config&gt;Batch&gt;Prefix</source>
         <translation>Erän etuliite, joka on asetettu kohdassa Config&gt; Batch&gt; Prefix</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="32" />
+        <location filename="../help/autosave_help.py" line="50" />
         <source>The current batch number</source>
         <translation>Nykyinen eränumero</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="33" />
+        <location filename="../help/autosave_help.py" line="51" />
         <source>Same as "~batchprefix~batchnum"</source>
         <translation>Sama kuin "~ batchprefix~patchnum"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="34" />
+        <location filename="../help/autosave_help.py" line="52" />
         <source>The current batch position, or "Roast of the Day"</source>
         <translation>Nykyinen erän sijainti tai "Päivän paisti"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/autosave_help.py" line="53" />
         <source>Same as Batch field in Roast Properties
 "~batchprefix~batchnum (~batchposition)"</source>
         <translation>Sama kuin Erä-kenttä Roast Propertiesissa
 "~ eräetuliite ~ eränumero (~ erän sijainti)"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="36" />
+        <location filename="../help/autosave_help.py" line="54" />
         <source>From Roast&gt;Properties&gt;Title</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Title</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="37" />
+        <location filename="../help/autosave_help.py" line="55" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Beans field.
 From Roast&gt;Properties&gt;Beans</source>
         <translation>Korvaa "nn" arvolla 10, 15, 20, 25 tai 30 näyttääksesi Pavut-kentän ensimmäiset "nn"-merkit.
 Kohdasta Roast&gt; Properties&gt; Beans</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="38" />
+        <location filename="../help/autosave_help.py" line="56" />
         <source>The entire first line From Roast&gt;Properties&gt;Beans</source>
         <translation>Koko ensimmäinen rivi kohdasta Roast&gt;Properties&gt; Beans</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="39" />
+        <location filename="../help/autosave_help.py" line="57" />
         <source>Roast date in format yy-MM-dd</source>
         <translation>Paahtopäivä muodossa vv-KK-pp</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="40" />
+        <location filename="../help/autosave_help.py" line="58" />
         <source>Roast date in format yyyy-MM-dd</source>
         <translation>Paahtopäivä muodossa vvvv-KK-pp</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="41" />
+        <location filename="../help/autosave_help.py" line="59" />
         <source>Roast time in format hhmm</source>
         <translation>Paistoaika muodossa hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="60" />
         <source>Roast date and time in format yy-MM-dd_hhmm</source>
         <translation>Paistamispäivämäärä ja -aika muodossa vv-KK-pp_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="61" />
         <source>Roast date and time in format yyyy-MM-dd_hhmm</source>
         <translation>Paistamispäivämäärä ja -aika muodossa vvvv-KK-pp_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="44" />
+        <location filename="../help/autosave_help.py" line="62" />
         <source>Roast year in format yyyy</source>
         <translation>Paahtovuosi muodossa yyyy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="45" />
+        <location filename="../help/autosave_help.py" line="63" />
         <source>Roast year in format yy</source>
         <translation>Paahtovuosi muodossa yy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="46" />
+        <location filename="../help/autosave_help.py" line="64" />
         <source>Roast month in format MMM (localized)</source>
         <translation>Paahtokuukausi muodossa MMM (lokalisoitu)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="47" />
+        <location filename="../help/autosave_help.py" line="65" />
         <source>Roast month in format MM</source>
         <translation>Paahtokuukausi muodossa MM</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/autosave_help.py" line="66" />
         <source>Roast day in format ddd (localized)</source>
         <translation>Paahtopäivä muodossa ddd (lokalisoitu)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="49" />
+        <location filename="../help/autosave_help.py" line="67" />
         <source>Roast day in format dd</source>
         <translation>Paistipäivä muodossa dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="50" />
+        <location filename="../help/autosave_help.py" line="68" />
         <source>Roast hour in format hh</source>
         <translation>Paahtoaika muodossa hh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="51" />
+        <location filename="../help/autosave_help.py" line="69" />
         <source>Roast minute in format mm</source>
         <translation>Paahto minuutti muodossa mm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="52" />
+        <location filename="../help/autosave_help.py" line="70" />
         <source>Current date and time with seconds in format yy-MM-dd_hhmmss. Not the same as roast time.</source>
         <translation>Nykyinen päivämäärä ja aika sekunteina muodossa vv-KK-pp_tthhmmss. Ei sama kuin paistoaika.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="53" />
+        <location filename="../help/autosave_help.py" line="71" />
         <source>From Roast&gt;Properties&gt;Operator</source>
         <translation>Valitse Roast&gt;Properties&gt;Operator</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="54" />
+        <location filename="../help/autosave_help.py" line="72" />
         <source>From Roast&gt;Properties&gt;Organization</source>
         <translation>Valitse Roast&gt;Properties&gt;Organization</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="55" />
+        <location filename="../help/autosave_help.py" line="73" />
         <source>From Roast&gt;Properties&gt;Machine</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Machine</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="56" />
+        <location filename="../help/autosave_help.py" line="74" />
         <source>From Roast&gt;Properties&gt;Weight Green</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Weight Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="57" />
+        <location filename="../help/autosave_help.py" line="75" />
         <source>From Roast&gt;Properties&gt;Weight Roasted</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Weight Roasted</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="58" />
+        <location filename="../help/autosave_help.py" line="76" />
         <source>From Roast&gt;Properties&gt;Weight</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Weight</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="59" />
+        <location filename="../help/autosave_help.py" line="77" />
         <source>Calculated weight loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Laskettu painonpudotus prosentteina ("-"-merkkiä ei näy, se voidaan lisätä manuaalisesti kentän eteen haluttaessa)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="60" />
+        <location filename="../help/autosave_help.py" line="78" />
         <source>From Roast&gt;Properties&gt;Volume Green</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Volume Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="79" />
         <source>From Roast&gt;Properties&gt;Volume Roasted</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Volume Roasted</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="62" />
+        <location filename="../help/autosave_help.py" line="80" />
         <source>From Roast&gt;Properties&gt;Volume</source>
         <translation>Valitse Roast&gt; Properties&gt; Volume</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="63" />
+        <location filename="../help/autosave_help.py" line="81" />
         <source>Calculated volume gain in percent</source>
         <translation>Laskettu äänenvoimakkuuden lisäys prosentteina</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="64" />
+        <location filename="../help/autosave_help.py" line="82" />
         <source>From Roast&gt;Properties&gt;Density Green</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Density Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="65" />
+        <location filename="../help/autosave_help.py" line="83" />
         <source>From Roast&gt;Properties&gt;Density Roasted</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Density Roasted</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="66" />
+        <location filename="../help/autosave_help.py" line="84" />
         <source>From Roast&gt;Properties&gt;Density</source>
         <translation>Kohdasta Roast &gt; Properties &gt; Density</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="67" />
+        <location filename="../help/autosave_help.py" line="85" />
         <source>Calculated density loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Laskettu tiheyshäviö prosentteina ("-"-merkkiä ei näy, se voidaan lisätä manuaalisesti kentän eteen haluttaessa)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="68" />
+        <location filename="../help/autosave_help.py" line="86" />
         <source>From Roast&gt;Properties&gt;Moisture Green</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Moisture Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="69" />
+        <location filename="../help/autosave_help.py" line="87" />
         <source>From Roast&gt;Properties&gt;Defects</source>
         <translation>Kohdasta Roast&gt; Properties&gt; Defects</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="70" />
+        <location filename="../help/autosave_help.py" line="88" />
         <source>From Roast&gt;Properties&gt;Yield</source>
         <translation>Kohdasta Roast &gt; Properties &gt; Yield</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="71" />
+        <location filename="../help/autosave_help.py" line="89" />
         <source>Calculated defects loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Laskettu vikahäviö prosentteina ("-"-merkkiä ei näy, se voidaan lisätä manuaalisesti kentän eteen haluttaessa)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="72" />
+        <location filename="../help/autosave_help.py" line="90" />
         <source>Calculated total loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Laskettu kokonaishäviö prosentteina ("-"-merkkiä ei näy, se voidaan haluttaessa lisätä manuaalisesti kentän eteen)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="73" />
+        <location filename="../help/autosave_help.py" line="91" />
         <source>From Roast&gt;Properties&gt;Moisture Roasted</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Moisture Roasted</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="74" />
+        <location filename="../help/autosave_help.py" line="92" />
         <source>Calculated moisture loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Laskettu kosteushäviö prosentteina ("-"-merkkiä ei näy, se voidaan lisätä manuaalisesti pellon eteen haluttaessa)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="75" />
+        <location filename="../help/autosave_help.py" line="93" />
         <source>From Roast&gt;Properties&gt;Drum Speed</source>
         <translation>Valitse Roast&gt; Properties&gt; Drum Speed</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="76" />
+        <location filename="../help/autosave_help.py" line="94" />
         <source>From Roast&gt;Properties&gt;Color Whole</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Color Whole</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="77" />
+        <location filename="../help/autosave_help.py" line="95" />
         <source>From Roast&gt;Properties&gt;Color Ground</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Color Ground</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="78" />
+        <location filename="../help/autosave_help.py" line="96" />
         <source>From Roast&gt;Properties&gt;Color System</source>
         <translation>Valitse Paahto&gt;Ominaisuudet&gt;Värijärjestelmä</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="79" />
+        <location filename="../help/autosave_help.py" line="97" />
         <source>From Roast&gt;Properties&gt;Screen Min</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Screen Min</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="80" />
+        <location filename="../help/autosave_help.py" line="98" />
         <source>From Roast&gt;Properties&gt;Screen Max</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Screen Max</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="81" />
+        <location filename="../help/autosave_help.py" line="99" />
         <source>From Roast&gt;Properties&gt;(Green) Beans Temperature</source>
         <translation>Kohdasta Paisti&gt;Ominaisuudet&gt;(Vihreät) pavut Lämpötila</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="82" />
+        <location filename="../help/autosave_help.py" line="100" />
         <source>From Roast&gt;Properties&gt;Ambient Temperature</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Ambient Temperature</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="83" />
+        <location filename="../help/autosave_help.py" line="101" />
         <source>From Roast&gt;Properties&gt;Ambient Humidity</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Ambient Humidity</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="102" />
         <source>From Roast&gt;Properties&gt;Ambient Pressure</source>
         <translation>Kohdasta Roast&gt;Properties&gt;Ambient Pressure</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="85" />
+        <location filename="../help/autosave_help.py" line="103" />
         <source>Calculated time from FCs to DROP in seconds</source>
         <translation>Laskettu aika FC:stä DROP:iin sekunneissa</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="86" />
+        <location filename="../help/autosave_help.py" line="104" />
         <source>Calculated time from FCs to DROP in min_secs</source>
         <translation>Laskettu aika FC:stä DROP:iin min_s</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="87" />
+        <location filename="../help/autosave_help.py" line="105" />
         <source>From Profile Statistics - DTR (in percent)</source>
         <translation>Profiilitilastoista - DTR (prosentteina)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="88" />
+        <location filename="../help/autosave_help.py" line="106" />
         <source>From the Profile Statistics - AUC</source>
         <translation>Profiilitilastoista - AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="89" />
+        <location filename="../help/autosave_help.py" line="107" />
         <source>From the Profile Statistics - AUC Base</source>
         <translation>Profiilitilastoista - AUC-pohja</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="90" />
+        <location filename="../help/autosave_help.py" line="108" />
         <source>From Config&gt;Temperature - the current temperature mode C or F</source>
         <translation>Kohdasta Config&gt;Temperature - nykyinen lämpötilatila C tai F</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="91" />
+        <location filename="../help/autosave_help.py" line="109" />
         <source>From the Profile - ET at CHARGE</source>
         <translation>Profiilista - ET osoitteessa CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="92" />
+        <location filename="../help/autosave_help.py" line="110" />
         <source>From the Profile - BT at CHARGE</source>
         <translation>Profiilista - BT hintaan CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="93" />
+        <location filename="../help/autosave_help.py" line="111" />
         <source>From the Profile - ET at FCs</source>
         <translation>Profiilista - ET at FCs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="94" />
+        <location filename="../help/autosave_help.py" line="112" />
         <source>From the Profile -BT at FCs</source>
         <translation>Profiilista -BT at FCs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="95" />
+        <location filename="../help/autosave_help.py" line="113" />
         <source>From the Profile - FCs time in seconds</source>
         <translation>Profiilista - FC-aika sekunneissa</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="96" />
+        <location filename="../help/autosave_help.py" line="114" />
         <source>From the Profile - FCs time in min_secs</source>
         <translation>Profiilista - FC-aika min_s</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="97" />
+        <location filename="../help/autosave_help.py" line="115" />
         <source>From the Profile - ET at DROP</source>
         <translation>Profiilista - ET at DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="98" />
+        <location filename="../help/autosave_help.py" line="116" />
         <source>From the Profile - BT at DROP</source>
         <translation>Profiilista - BT at DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="99" />
+        <location filename="../help/autosave_help.py" line="117" />
         <source>From the Profile - DROP time in seconds</source>
         <translation>Profiilista - DROP-aika sekunneissa</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="100" />
+        <location filename="../help/autosave_help.py" line="118" />
         <source>From the Profile - DROP time in min_secs</source>
         <translation>Profiilista - DROP-aika min_s</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="101" />
+        <location filename="../help/autosave_help.py" line="119" />
         <source>From the Profile - BT temperature change from TP to DRY</source>
         <translation>Profiilista - BT lämpötilan muutos TP:stä DRY:hen</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="102" />
+        <location filename="../help/autosave_help.py" line="120" />
         <source>From the Profile - BT temperature change from DRY to FCs</source>
         <translation>Profiilista - BT:n lämpötilan muutos DRY:stä FC:iin</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="103" />
+        <location filename="../help/autosave_help.py" line="121" />
         <source>From the Profile - BT temperature change from FCs to DROP</source>
         <translation>Profiilista - BT:n lämpötilan muutos FC:stä DROP:iin</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="104" />
+        <location filename="../help/autosave_help.py" line="122" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Roasting Notes field.
 From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Korvaa "nn" 10:llä, 15:llä, 20:lla, 25:llä tai 30:lla näyttääksesi paahtomuistiinpanot-kentän ensimmäiset "nn"-merkit.
 Valitse Roast&gt; Properties&gt; Roasting Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="105" />
+        <location filename="../help/autosave_help.py" line="123" />
         <source>The entire first line From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Koko ensimmäinen rivi From Roast&gt; Properties&gt; Roasting Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="106" />
+        <location filename="../help/autosave_help.py" line="124" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Cupping Notes field.
 From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Korvaa "nn" 10:llä, 15:llä, 20:lla, 25:llä tai 30:lla näyttääksesi Cupping Notes -kentän ensimmäiset "nn"-merkit.
 Kohdasta Roast&gt;Properties&gt;Cupping Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="107" />
+        <location filename="../help/autosave_help.py" line="125" />
         <source>The entire first line From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Koko ensimmäinen rivi kohdasta Roast&gt;Properties&gt;Cupping Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="108" />
+        <location filename="../help/autosave_help.py" line="126" />
         <source>From the Profile Energy Use - Total energy used by the batch in BTU</source>
         <translation>Profiilista Energiankäyttö - Erän käyttämä kokonaisenergia BTU:na</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="109" />
+        <location filename="../help/autosave_help.py" line="127" />
         <source>From the Profile Energy Use - CO2 produced by the batch in g</source>
         <translation>Profiilista Energiankäyttö - Erän tuottama CO2 g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="110" />
+        <location filename="../help/autosave_help.py" line="128" />
         <source>From the Profile Energy Use - Energy used during preheat in BTU</source>
         <translation>Profiilista Energiankäyttö - Esilämmityksen aikana käytetty energia BTU:ssa</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="111" />
+        <location filename="../help/autosave_help.py" line="129" />
         <source>From the Profile Energy Use - CO2 produced during preheat in g</source>
         <translation>Profiilista Energiankäyttö - Esilämmityksen aikana tuotettu CO2 g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="112" />
+        <location filename="../help/autosave_help.py" line="130" />
         <source>From the Profile Energy Use - Energy used during Between Batch Protocol in BTU</source>
         <translation>Profiilista Energiankäyttö - Energia, joka on käytetty Between Batch Protocol -protokollan aikana BTU:ssa</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="113" />
+        <location filename="../help/autosave_help.py" line="131" />
         <source>From the Profile Energy Use - CO2 produced during Between Batch Protocol in g</source>
         <translation>Profiilista Energiankäyttö - Between Batch Protocolin aikana tuotettu CO2 g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="114" />
+        <location filename="../help/autosave_help.py" line="132" />
         <source>From the Profile Energy Use - Energy used from CHARGE to DROP in BTU</source>
         <translation>Profiilista Energiankäyttö - Energia, joka on käytetty CHARGE:sta pudotukseen BTU:ssa</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="115" />
+        <location filename="../help/autosave_help.py" line="133" />
         <source>From the Profile Energy Use - CO2 produced from CHARGE to DROP in g</source>
         <translation>Profiilista Energiankäyttö - CO2 tuotettu CHARGE:sta DROP:iin g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="116" />
+        <location filename="../help/autosave_help.py" line="134" />
         <source>From the Profile Energy Use - CO2 produced per kg of green beans in g</source>
         <translation>Profiilista Energiankäyttö - CO2 tuotettu kilogrammaa vihreitä papuja kohden g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="127" />
+        <location filename="../help/autosave_help.py" line="145" />
         <source>Data used to replace the fields in the Autosave File Name Prefix are pulled from the current Roast Properties.</source>
         <translation>Automaattisen tallennuksen tiedostonimen etuliitteen kenttien korvaamiseen käytetyt tiedot otetaan nykyisistä paahto-ominaisuuksista.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Autosave Field</source>
         <translation>Automaattisen tallennuksen kenttä</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Example File Name</source>
         <translation>Esimerkkitiedoston nimi</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="14" />
+        <location filename="../help/symbolic_help.py" line="32" />
         <source>SYMBOLIC VARIABLES</source>
         <translation>SYMBOLISET MUUTTUJAT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="18" />
+        <location filename="../help/symbolic_help.py" line="36" />
         <source>Note: All symbolic variables are case sensitive!</source>
         <translation>Huomautus: Kaikki symboliset muuttujat ovat kirjainkokoherkkiä!</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="185" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="203" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Symbol</source>
         <translation type="unfinished">Symboli</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Can  shift?
 (see below)</source>
         <translation>Voiko vaihtaa?
 (Katso alempaa)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Absolute time (seconds) from begin of recording (not only the time after CHARGE!)</source>
         <translation>Absoluuttinen aika (sekunteina) tallennuksen alusta (ei vain aikaa CHARGE:n jälkeen!)</translation>
     </message>
     <message>
+        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="54" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <location filename="../help/symbolic_help.py" line="52" />
         <location filename="../help/symbolic_help.py" line="51" />
         <location filename="../help/symbolic_help.py" line="50" />
         <location filename="../help/symbolic_help.py" line="49" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="36" />
-        <location filename="../help/symbolic_help.py" line="35" />
-        <location filename="../help/symbolic_help.py" line="34" />
-        <location filename="../help/symbolic_help.py" line="33" />
-        <location filename="../help/symbolic_help.py" line="32" />
-        <location filename="../help/symbolic_help.py" line="31" />
-        <location filename="../help/symbolic_help.py" line="30" />
-        <location filename="../help/symbolic_help.py" line="29" />
-        <location filename="../help/symbolic_help.py" line="28" />
-        <location filename="../help/symbolic_help.py" line="27" />
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/symbolic_help.py" line="23" />
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="48" />
+        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Yes</source>
         <translation>Joo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="23" />
+        <location filename="../help/symbolic_help.py" line="41" />
         <source>Absolute time (seconds) from begin of recording of the background profile</source>
         <translation>Absoluuttinen aika (sekunteina) taustaprofiilin tallennuksen alusta</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="24" />
+        <location filename="../help/symbolic_help.py" line="42" />
         <source>Current channel reading (not available in the Plotter)</source>
         <translation>Nykyinen kanavan luku (ei käytettävissä piirturissa)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="27" />
+        <location filename="../help/symbolic_help.py" line="45" />
         <source>Extra #1 T1 value</source>
         <translation>Ylimääräinen #1 T1-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="28" />
+        <location filename="../help/symbolic_help.py" line="46" />
         <source>Extra #1 T2 value</source>
         <translation>Ylimääräinen #1 T2-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="29" />
+        <location filename="../help/symbolic_help.py" line="47" />
         <source>Extra #2 T1 value</source>
         <translation>Ylimääräinen #2 T1-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="30" />
+        <location filename="../help/symbolic_help.py" line="48" />
         <source>Extra #2 T2 value</source>
         <translation>Ylimääräinen #2 T2-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="43" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="31" />
+        <location filename="../help/symbolic_help.py" line="61" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="49" />
         <source>...and so forth</source>
         <translation>...ja niin edelleen</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="32" />
+        <location filename="../help/symbolic_help.py" line="50" />
         <source>ET background</source>
         <translation>ET tausta</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="33" />
+        <location filename="../help/symbolic_help.py" line="51" />
         <source>BT background</source>
         <translation>BT tausta</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="34" />
+        <location filename="../help/symbolic_help.py" line="52" />
         <source>ExtraBackground #1-A</source>
         <translation>Lisätausta #1-A</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="35" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <source>ExtraBackground #1-B</source>
         <translation>Lisätausta #1-B</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="36" />
+        <location filename="../help/symbolic_help.py" line="54" />
         <source>ExtraBackground #2-A</source>
         <translation>Lisätausta #2-A</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="38" />
+        <location filename="../help/symbolic_help.py" line="56" />
         <source>ET tare value</source>
         <translation>ET taara-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/symbolic_help.py" line="57" />
         <source>BT tare value</source>
         <translation>BT taara-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="40" />
+        <location filename="../help/symbolic_help.py" line="58" />
         <source>Extra Device #1 channel 1 tare value</source>
         <translation>Lisälaite #1 kanavan 1 taara-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="59" />
         <source>Extra Device #1 channel 2 tare value</source>
         <translation>Lisälaite #1 kanavan 2 taara-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="42" />
+        <location filename="../help/symbolic_help.py" line="60" />
         <source>Extra Device #2 channel 1 tare value</source>
         <translation>Lisälaite #2 kanavan 1 taara-arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="62" />
         <source>Last event value of the first event type</source>
         <translation>Ensimmäisen tapahtumatyypin viimeinen tapahtumaarvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="63" />
         <source>Last event value of the second event type</source>
         <translation>Toisen tapahtumatyypin viimeinen tapahtumaarvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="64" />
         <source>Last event value of the third event type</source>
         <translation>Kolmannen tapahtumatyypin viimeinen tapahtumaarvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="65" />
         <source>Last event value of the fourth event type</source>
         <translation>Neljännen tapahtumatyypin viimeinen tapahtumaarvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="49" />
+        <location filename="../help/symbolic_help.py" line="67" />
         <source>ET rate of rise (smoothed)</source>
         <translation>ET-nousunopeus (tasoitettu)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="50" />
+        <location filename="../help/symbolic_help.py" line="68" />
         <source>BT rate of rise  (smoothed)</source>
         <translation>BT:n nousuvauhti (tasoitettu)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="51" />
+        <location filename="../help/symbolic_help.py" line="69" />
         <source>Background ET rate of rise  (smoothed)</source>
         <translation>ET-taustan nousuvauhti (tasoitettu)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="52" />
+        <location filename="../help/symbolic_help.py" line="70" />
         <source>Background BT rate of rise  (smoothed)</source>
         <translation>BT:n taustanousu (tasoitettu)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="56" />
+        <location filename="../help/symbolic_help.py" line="74" />
         <source>Note: Smoothing is normally applied to all Extra Devices.  Smoothing is not applied when an Extra Device symbolic equation includes a rate of rise variable (R1, R2, RB1 or RB2).  Rate of rise variables already have smoothing applied.</source>
         <translation>Huomautus: Tasoitusta käytetään normaalisti kaikkiin ylimääräisiin laitteisiin. Tasoitusta ei käytetä, kun ylimääräisen laitteen symbolinen yhtälö sisältää nousunopeusmuuttujan (R1, R2, RB1 tai RB2). Nousunopeusmuuttujille on jo käytetty tasoitusta.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="59" />
+        <location filename="../help/symbolic_help.py" line="77" />
         <source>SHIFTED SYMBOLIC VARIABLES</source>
         <translation>SIIRTYMÄT SYMBOLISET MUUTTUJAT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>The symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; evaluate to the current value of a sequence of values that define a roast profile. To access earlier or later values one can apply a shift value.</source>
         <translation>Symboliset muuttujat t, b, Yn, Bn ja R evaluoituvat paahtoprofiilin määrittävän arvojen sarjan nykyiseksi arvoksi. Voit käyttää aikaisempia tai myöhempiä arvoja käyttämällä siirtoarvoa.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>
 For example, while "Y2" returns the current bean temperature (BT), "Y2[-1]" returns the previous BT temperature and "Y2[-2]" the one before that. Formulas used in the Plotter are applied in sequence to all values, thus there "Y2" points to the current BT temperature processed, "Y2[-1]" the previous BT temperature processed and "Y2[+1]" the next BT temperature to be processed. A positive shift is only available in the Plotter, obviously not during recording.</source>
         <translation>
 Esimerkiksi kun "Y2" palauttaa papujen nykyisen lämpötilan (BT), "Y2[-1]" palauttaa edellisen BT-lämpötilan ja "Y2[-2]" sitä edeltävän. Piirturissa käytettyjä kaavoja sovelletaan järjestyksessä kaikkiin arvoihin, joten siellä "Y2" osoittaa nykyistä käsiteltyä BT-lämpötilaa, "Y2[-1]" edellistä käsiteltyä BT-lämpötilaa ja "Y2[+1]" seuraavaa BT-lämpötilaa käsiteltäväksi. Positiivinen muutos on käytettävissä vain Plotterissa, ei tietenkään tallennuksen aikana.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="85" />
         <source>Time one index ahead (plotter only)</source>
         <translation>Aika yhden indeksin edellä (vain piirturi)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="86" />
         <source>Time three indexes delayed</source>
         <translation>Aika kolme indeksiä myöhässä</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="87" />
         <source>ET value delayed by 2 indexes</source>
         <translation>ET-arvo viivästyy 2 indeksillä</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="88" />
         <source>BT value index advanced by one index (plotter only)</source>
         <translation>BT-arvoindeksi lisätty yhdellä indeksillä (vain piirturi)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="71" />
+        <location filename="../help/symbolic_help.py" line="89" />
         <source>ExtraBackground #1-B delayed 6 indexes</source>
         <translation>ExtraBackground #1-B viivästynyt 6 indeksiä</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="72" />
+        <location filename="../help/symbolic_help.py" line="90" />
         <source>ExtraBackground #2-A advanced 2 indexes (plotter only)</source>
         <translation>ExtraBackground #2 - Lisäasetukset 2 indeksit (vain piirturi)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="73" />
+        <location filename="../help/symbolic_help.py" line="91" />
         <source>ET rate of rise delayed two indexes</source>
         <translation>ET-nousu viivästytti kahta indeksiä</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="76" />
+        <location filename="../help/symbolic_help.py" line="94" />
         <source>INDEXED SYMBOLIC VARIABLES</source>
         <translation>INDEKSOIDUT SYMBOLISET MUUTTUJAT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt;</source>
         <translation>t, b, Yn, Bn ja Rn</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>Previously recorded data assigned to the symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; can also directly accessed by index. "Y2{0}" evaluates to the first recorded bean temperature (BT) and "Y2{CHARGE}" to the bean temperature at CHARGE. Additionally, the symbolic variable b can be used to access the recording time at a certain index of the background profile. Thus "b{CHARGE}" returns the recording time at CHARGE of the background profile.</source>
         <translation>Aiemmin tallennettuihin symbolisiin muuttujiin t, b, Y&lt;n&gt;, B&lt;n&gt; ja R&lt;n&gt; annettuihin tietoihin pääsee myös suoraan indeksillä. "Y2{0}" laskee ensimmäisen tallennetun papulämpötilan (BT) ja "Y2{CHARGE}" määrittää papujen lämpötilan kohdassa CHARGE. Lisäksi symbolisella muuttujalla b voidaan päästä käsiksi tallennusaikaan taustaprofiilin tietyllä indeksillä. Siten "b{CHARGE}" palauttaa taustaprofiilin tallennusajan CHARGE.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="83" />
+        <location filename="../help/symbolic_help.py" line="101" />
         <source>AXIS MAPPING</source>
         <translation>AKSELIkartoitus</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="87" />
+        <location filename="../help/symbolic_help.py" line="105" />
         <source>Scaling factor from RoR to Temp axis. The range of the temperature scale divided by the range of the delta scale.</source>
         <translation>Skaalauskerroin RoR-akselilta Temp-akselille. Lämpötila-asteikon alue jaettuna delta-asteikon alueella.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="88" />
+        <location filename="../help/symbolic_help.py" line="106" />
         <source>Offset from RoR to Temp axis.</source>
         <translation>Siirtymä RoR:sta Temp-akseliin.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="92" />
+        <location filename="../help/symbolic_help.py" line="110" />
         <source>Note: RoR values r can be scaled to the temperature axis using a linear approximation of the form "r*k + o". As the variables k and o depend on the actual axis settings which can be changed by the user without triggering a recomputation, those variable are less useful for use in a recording, but useful in the Plotter to plot w.r.t. the RoR y-axis instead of the temperature y-axis.</source>
         <translation>Huomautus: RoR-arvot r voidaan skaalata lämpötila-akselille käyttämällä lineaarista approksimaatiota muotoa "r*k + o". Koska muuttujat k ja o riippuvat todellisista akseliasetuksista, joita käyttäjä voi muuttaa ilman uudelleenlaskentaa, nämä muuttujat ovat vähemmän hyödyllisiä käytettäviksi tallennuksessa, mutta hyödyllisiä Plotterissa w.r.t. RoR y-akseli lämpötilan y-akselin sijaan.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="95" />
+        <location filename="../help/symbolic_help.py" line="113" />
         <source>EVENT INDEX and TIME DELTA</source>
         <translation>TAPAHTUMAN INDEKSI ja AJAN DELTA</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="99" />
+        <location filename="../help/symbolic_help.py" line="117" />
         <source>Index of the corresponding event of the profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Profiilin vastaavan tapahtuman indeksi ajan ja arvojen hakemiseksi vastaavista tietorakenteista. Arvioi -1, jos sitä ei ole asetettu.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="100" />
+        <location filename="../help/symbolic_help.py" line="118" />
         <source>Index of the corresponding event of the background profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Taustaprofiilin vastaavan tapahtuman indeksi ajan ja arvojen hakemiseksi vastaavista tietorakenteista. Arvioi -1, jos sitä ei ole asetettu.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="102" />
+        <location filename="../help/symbolic_help.py" line="120" />
         <source>Time distance in seconds after the corresponding event. Thus dCHARGE is bound to the current roast time (after CHARGE) in seconds while t is bound to the time in seconds from the start of the recording.</source>
         <translation>Aikaetäisyys sekunteina vastaavan tapahtuman jälkeen. Siten dCHARGE on sidottu nykyiseen paahtoaikaan (CHARGE:n jälkeen) sekunneissa, kun taas t on sidottu aikaan sekunteina tallennuksen alusta.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="105" />
+        <location filename="../help/symbolic_help.py" line="123" />
         <source>AREA UNDER THE CURVE (AUC)</source>
         <translation>KÄYRÄN ALAINEN ALUE (AUC)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="109" />
+        <location filename="../help/symbolic_help.py" line="127" />
         <source>AUC base temperature (could be from the selected event, if set)</source>
         <translation>AUC-peruslämpötila (voi olla valitusta tapahtumasta, jos se on asetettu)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="110" />
+        <location filename="../help/symbolic_help.py" line="128" />
         <source>AUC target value (could be from the background profile, if set)</source>
         <translation>AUC-tavoitearvo (voi olla taustaprofiilista, jos se on asetettu)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="111" />
+        <location filename="../help/symbolic_help.py" line="129" />
         <source>the current AUC value. -1 if none available.</source>
         <translation>nykyinen AUC-arvo. -1, jos sellaista ei ole saatavilla.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="114" />
+        <location filename="../help/symbolic_help.py" line="132" />
         <source>PREDICTIONS</source>
         <translation>ENNUSTUKSET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="118" />
+        <location filename="../help/symbolic_help.py" line="136" />
         <source>Prediction of the time distance to the DRY event based on the current RoR. Evaluates to -1 on negative RoR and to 0 if the DRY event is already set.</source>
         <translation>DRY-tapahtuman aikaetäisyyden ennuste nykyisen RoR:n perusteella. Arvioi -1 negatiivisen RoR:n kohdalla ja 0:ksi, jos DRY-tapahtuma on jo asetettu.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="119" />
+        <location filename="../help/symbolic_help.py" line="137" />
         <source>Same as pDRY, just for the FCs event.</source>
         <translation>Sama kuin pDRY, vain FCs-tapahtumaa varten.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>Note: The same rules as for the corresponding PhasesLCDs apply to pDRY and pFCs:</source>
         <translation>Huomautus: Samat säännöt kuin vastaavia PhasesLCD:itä koskevat pDRY- ja pFC:t:</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is no background profile the DRY or FCs bean temperature used for the prediction is taken from the Config&gt;Phases setup.</source>
         <translation>
 Jos taustaprofiilia ei ole, ennustukseen käytetty DRY- tai FCs-papujen lämpötila otetaan Config&gt; Phases -asetuksista.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is a background profile and there is DRY or FCs event in the background profile, the DRY or FCs bean temperature used for the prediction is taken from the background profile.</source>
         <translation>
 Jos taustaprofiili on olemassa ja taustaprofiilissa on DRY- tai FCs-tapahtuma, ennustukseen käytetty DRY- tai FCs-pavun lämpötila otetaan taustaprofiilista.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 Exception to the above for DRY only: if AutoDRY is checked the DRY temperature used for the prediction is taken from the Config&gt;Phases setup.  This does not apply to FCs and AutoFCs.</source>
         <translation>
 Poikkeus yllä olevaan vain DRY:lle: jos AutoDRY on valittuna, ennustukseen käytetty DRY-lämpötila otetaan Config&gt; Phases -asetuksista. Tämä ei koske FC- ja AutoFC-laitteita.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 The prediction value is the calculated time in seconds to reach the DRY or FCs temperature.</source>
         <translation>
 Ennustearvo on sekunteina laskettu aika DRY- tai FCs-lämpötilan saavuttamiseen.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="144" />
         <source>AMBIENT</source>
         <translation>YMPÄRISTÖTILA</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="130" />
+        <location filename="../help/symbolic_help.py" line="148" />
         <source>ambient temperature (default 0)</source>
         <translation>ympäristön lämpötila (oletus 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="131" />
+        <location filename="../help/symbolic_help.py" line="149" />
         <source>ambient humidity (default 0)</source>
         <translation>ympäristön kosteus (oletus 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="132" />
+        <location filename="../help/symbolic_help.py" line="150" />
         <source>ambient pressure (default 0)</source>
         <translation>ympäristön paine (oletus 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="136" />
+        <location filename="../help/symbolic_help.py" line="154" />
         <source>Note: The data is (re-)sampled some seconds after the start of recording</source>
         <translation>Huomautus: Tiedoista (uudelleen)näyte otetaan muutaman sekunnin kuluttua tallennuksen alkamisesta</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="139" />
+        <location filename="../help/symbolic_help.py" line="157" />
         <source>ROAST PROPERTIES</source>
         <translation>PAAISTON OMINAISUUDET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="143" />
+        <location filename="../help/symbolic_help.py" line="161" />
         <source>batch size (g)</source>
         <translation>eräkoko (g)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="144" />
+        <location filename="../help/symbolic_help.py" line="162" />
         <source>green moisture (%)</source>
         <translation>vihreä kosteus (%)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="145" />
+        <location filename="../help/symbolic_help.py" line="163" />
         <source>temperature unit (Celsius: 0, Fahrenheit: 1)</source>
         <translation>lämpötilayksikkö (Celsius: 0, Fahrenheit: 1)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="148" />
+        <location filename="../help/symbolic_help.py" line="166" />
         <source>EXPRESSIONS</source>
         <translation>LAUMAT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="151" />
+        <location filename="../help/symbolic_help.py" line="169" />
         <source>Expression</source>
         <translation>Ilmaisu</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="152" />
+        <location filename="../help/symbolic_help.py" line="170" />
         <source>Conditional. Evaluates to the value of the expression &lt;true-expr&gt; if the condition &lt;cond&gt; holds, otherwise to the value of the expression &lt;false-expr&gt;. The rules of Python are applied to decide if a value holds or not. Thus the boolean values "True" and "False" have the obvious semantic. Any number unequal to 0 evaluates to True and 0 evaluates to False. The value "None" is also evaluated to False.</source>
         <translation>Ehdollinen. Arvioi lausekkeen &lt;tosi-lause&gt; arvoksi, jos ehto &lt;ehto&gt; pätee, muussa tapauksessa lausekkeen &lt;false-expr&gt; arvoksi. Pythonin sääntöjä sovelletaan päättämään, onko arvo voimassa vai ei. Siten boolen arvoilla "True" ja "False" on ilmeinen semantiikka. Mikä tahansa luku, joka ei ole yhtä suuri kuin 0, on tosi ja 0 epätosi. Arvo "Ei mitään" lasketaan myös arvoksi False.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="156" />
+        <location filename="../help/symbolic_help.py" line="174" />
         <source>Note: If any of the referenced symbolic variables contained in a symbolic expression evaluates to the error value -1, the whole expression evaluates to -1. This can be prevented by surrounding the whole expression by regular brackets. Thus, with Y1 evaluating to -1, the expression "Y1 + 1" evaluates to -1, but "(Y1 + 1)" evaluates to 0.</source>
         <translation>Huomautus: Jos jokin symbolisen lausekkeen sisältämistä viitatuista symbolisista muuttujista antaa virhearvon -1, koko lauseke antaa tulokseksi -1. Tämä voidaan estää ympäröimällä koko lauseke tavallisilla hakasulkeilla. Näin ollen, kun Y1 antaa tulokseksi -1, lauseke "Y1 + 1" antaa tulokseksi -1, mutta "(Y1 + 1)" antaa tulokseksi 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="159" />
+        <location filename="../help/symbolic_help.py" line="177" />
         <source>MATHEMATICAL FORMULAS</source>
         <translation>MATEMAATISET KAAVAT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="162" />
+        <location filename="../help/symbolic_help.py" line="180" />
         <source>Formula</source>
         <translation>Kaava</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="163" />
+        <location filename="../help/symbolic_help.py" line="181" />
         <source>Return the absolute value of x.</source>
         <translation>Palauttaa x:n itseisarvon.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="164" />
+        <location filename="../help/symbolic_help.py" line="182" />
         <source>Return the arc cosine (measured in radians) of x.</source>
         <translation>Palauttaa x:n kaarikosinin (radiaaneina mitattuna).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="165" />
+        <location filename="../help/symbolic_help.py" line="183" />
         <source>Return the arc sine (measured in radians) of x.</source>
         <translation>Palauttaa x:n arcsini (radiaaneina mitattuna).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="166" />
+        <location filename="../help/symbolic_help.py" line="184" />
         <source>Return the arc tangent (measured in radians) of x.</source>
         <translation>Palauttaa x:n arctangentin (radiaaneina mitattuna).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="167" />
+        <location filename="../help/symbolic_help.py" line="185" />
         <source>Return the cosine of x (measured in radians).</source>
         <translation>Palauttaa x:n kosini (mitattuna radiaaneina).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="168" />
+        <location filename="../help/symbolic_help.py" line="186" />
         <source>Convert angle x from radians to degrees.</source>
         <translation>Muunna kulma x radiaaneista asteina.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="187" />
         <source>Return e raised to the power of x.</source>
         <translation>Palauta e korotettuna x:n potenssiin.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="170" />
+        <location filename="../help/symbolic_help.py" line="188" />
         <source>Return the logarithm of x to the given base.</source>
         <translation>Palauta x:n logaritmi annettuun kantaan.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="171" />
+        <location filename="../help/symbolic_help.py" line="189" />
         <source>Return the minimum of the given values.</source>
         <translation>Palauta annetuista arvoista minimi.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="172" />
+        <location filename="../help/symbolic_help.py" line="190" />
         <source>Return the maximum of the given values.</source>
         <translation>Palauta annetuista arvoista suurin.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="173" />
+        <location filename="../help/symbolic_help.py" line="191" />
         <source>Return x**y (x to the power of y).</source>
         <translation>Palauta x**y (x y:n potenssiin).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="174" />
+        <location filename="../help/symbolic_help.py" line="192" />
         <source>Convert angle x from degrees to radians.</source>
         <translation>Muunna kulma x asteista radiaaneiksi.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="175" />
+        <location filename="../help/symbolic_help.py" line="193" />
         <source>Return the sine of x (measured in radians).</source>
         <translation>Palauttaa x:n sini (mitattuna radiaaneina).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="176" />
+        <location filename="../help/symbolic_help.py" line="194" />
         <source>Return the square root of x.</source>
         <translation>Palauta x:n neliöjuuri.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="177" />
+        <location filename="../help/symbolic_help.py" line="195" />
         <source>Return the tangent of x (measured in radians).</source>
         <translation>Palauttaa x:n tangentin (radiaaneina mitattuna).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="178" />
+        <location filename="../help/symbolic_help.py" line="196" />
         <source>Return 1 if the bit n of value x (interpreted as integer) is set, otherwise 0.</source>
         <translation>Palauttaa 1, jos bitti n arvon x (tulkitaan kokonaislukuna) on asetettu, muussa tapauksessa 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="179" />
+        <location filename="../help/symbolic_help.py" line="197" />
         <source>Return the rounded value of x.</source>
         <translation>Palauttaa x:n pyöristetty arvon.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="182" />
+        <location filename="../help/symbolic_help.py" line="200" />
         <source>MATHEMATICAL CONSTANTS</source>
         <translation>MATEMAATISET VAKIOT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="185" />
+        <location filename="../help/symbolic_help.py" line="203" />
         <source>Value</source>
         <translation type="unfinished">Arvo</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="190" />
+        <location filename="../help/symbolic_help.py" line="208" />
         <source>PLOTTER EXTENSIONS</source>
         <translation>PLOTTERIN LAAJENNUKSET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="194" />
+        <location filename="../help/symbolic_help.py" line="212" />
         <source>Note:  This section applies only to the Plotter
 Using math formulas in the plotter also allows to use the symbolic variables P and F (see Signals, Symbolic Assignments and the Plotter).</source>
         <translation>Huomautus: Tämä osio koskee vain piirturia
 Matemaattisten kaavojen käyttö plotterissa mahdollistaa myös symbolisten muuttujien P ja F käytön (katso Signaalit, Symbolitehtävät ja Piirturi).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="198" />
+        <location filename="../help/symbolic_help.py" line="216" />
         <source>The variables P1,..,P9 represent the results from plot #1,..,#9. You can perform calculations in a later plot on variables of an earlier plot. That way, the plot variables P1,..,P9 allow the cascading or intermediate results. For example, plot #3 can refer to the results of plot 1 using the variable P1.</source>
         <translation>Muuttujat P1,...,P9 edustavat tuloksia kaaviosta #1,...,#9. Voit suorittaa laskelmia myöhemmässä kaaviossa aikaisemman kaavion muuttujille. Tällä tavalla kuvaajamuuttujat P1,...,P9 sallivat peräkkäiset tai välitulokset. Esimerkiksi kuvaaja #3 voi viitata kuvaajan 1 tuloksiin käyttämällä muuttujaa P1.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="199" />
+        <location filename="../help/symbolic_help.py" line="217" />
         <source>F1 refers to the previous result of the actual formula to realize a feedback loop. This is useful in filter designs. Similarly, F2 refers to the second previous result etc.</source>
         <translation>F1 viittaa todellisen kaavan edelliseen tulokseen takaisinkytkentäsilmukan toteuttamiseksi. Tästä on hyötyä suodatinmalleissa. Vastaavasti F2 viittaa toiseen edelliseen tulokseen jne.</translation>
     </message>
@@ -12077,9 +12077,110 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
 </context><context>
     <name>Label</name>
     <message>
-        <location filename="../artisanlib/events.py" line="4076" />
-        <location filename="../artisanlib/events.py" line="1148" />
-        <location filename="../artisanlib/events.py" line="829" />
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/roast_properties.py" line="894" />
+        <location filename="../artisanlib/roast_properties.py" line="244" />
+        <location filename="../artisanlib/roast_properties.py" line="164" />
+        <location filename="../plus/schedule.py" line="2096" />
+        <location filename="../plus/blend.py" line="210" />
+        <source>Weight</source>
+        <translation>Paino</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="217" />
+        <location filename="../artisanlib/dashboard.py" line="322" />
+        <location filename="../artisanlib/roast_properties.py" line="1129" />
+        <location filename="../artisanlib/roast_properties.py" line="883" />
+        <location filename="../plus/blend.py" line="401" />
+        <source>Beans</source>
+        <translation>Pavut</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="246" />
+        <location filename="../artisanlib/roast_properties.py" line="1817" />
+        <location filename="../plus/schedule.py" line="2120" />
+        <source>Yield</source>
+        <translation>Tuotto</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="24029" />
+        <location filename="../artisanlib/roast_properties.py" line="1816" />
+        <location filename="../plus/schedule.py" line="2131" />
+        <source>Defects</source>
+        <translation>Vikoja</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/roast_properties.py" line="1008" />
+        <location filename="../plus/schedule.py" line="2142" />
+        <source>Density</source>
+        <translation>Tiheys</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/roast_properties.py" line="1102" />
+        <location filename="../artisanlib/events.py" line="481" />
+        <location filename="../plus/schedule.py" line="2153" />
+        <source>Color</source>
+        <translation>Väri</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/roast_properties.py" line="1142" />
+        <location filename="../plus/schedule.py" line="2164" />
+        <source>Moisture</source>
+        <translation>Kosteus</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="228" />
+        <location filename="../artisanlib/roast_properties.py" line="1221" />
+        <location filename="../plus/schedule.py" line="2175" />
+        <location filename="../plus/schedule.py" line="2174" />
+        <source>Roasting Notes</source>
+        <translation>Paahtamisohjeet</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2180" />
+        <source>Score</source>
+        <translation>Pisteet</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="229" />
+        <location filename="../plus/schedule.py" line="2181" />
+        <source>Cupping Score</source>
+        <translation>Kuppauspisteet</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="230" />
+        <location filename="../artisanlib/roast_properties.py" line="1228" />
+        <location filename="../plus/schedule.py" line="2188" />
+        <location filename="../plus/schedule.py" line="2187" />
+        <source>Cupping Notes</source>
+        <translation>Kupitukset</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/devices.py" line="2122" />
+        <location filename="../artisanlib/roast_properties.py" line="893" />
+        <location filename="../artisanlib/roast_properties.py" line="308" />
+        <location filename="../plus/schedule.py" line="4279" />
+        <location filename="../plus/schedule.py" line="2277" />
+        <source>Roasted</source>
+        <translation>Paahdettu</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/devices.py" line="2111" />
+        <location filename="../artisanlib/roast_properties.py" line="892" />
+        <location filename="../artisanlib/roast_properties.py" line="228" />
+        <location filename="../plus/schedule.py" line="4277" />
+        <source>Green</source>
+        <translation>Vihreä</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="4087" />
+        <location filename="../artisanlib/events.py" line="1153" />
+        <location filename="../artisanlib/events.py" line="834" />
         <location filename="../artisanlib/pid_dialogs.py" line="590" />
         <location filename="../artisanlib/pid_dialogs.py" line="527" />
         <location filename="../artisanlib/pid_dialogs.py" line="367" />
@@ -12091,9 +12192,9 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Maks</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4075" />
-        <location filename="../artisanlib/events.py" line="1146" />
-        <location filename="../artisanlib/events.py" line="827" />
+        <location filename="../artisanlib/events.py" line="4086" />
+        <location filename="../artisanlib/events.py" line="1151" />
+        <location filename="../artisanlib/events.py" line="832" />
         <location filename="../artisanlib/pid_dialogs.py" line="581" />
         <location filename="../artisanlib/pid_dialogs.py" line="517" />
         <location filename="../artisanlib/pid_dialogs.py" line="366" />
@@ -12115,8 +12216,8 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>ENNÄTYS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1150" />
-        <location filename="../artisanlib/events.py" line="833" />
+        <location filename="../artisanlib/events.py" line="1155" />
+        <location filename="../artisanlib/events.py" line="838" />
         <location filename="../artisanlib/axis.py" line="275" />
         <location filename="../artisanlib/axis.py" line="264" />
         <location filename="../artisanlib/axis.py" line="224" />
@@ -12130,7 +12231,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Tyyli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="846" />
+        <location filename="../artisanlib/main.py" line="847" />
         <location filename="../artisanlib/axis.py" line="315" />
         <source>Width</source>
         <translation>Leveys</translation>
@@ -12153,7 +12254,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Reuna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="843" />
+        <location filename="../artisanlib/main.py" line="844" />
         <location filename="../artisanlib/wheels.py" line="133" />
         <source>Line</source>
         <translation>Linja</translation>
@@ -12169,19 +12270,19 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18155" />
-        <location filename="../artisanlib/canvas.py" line="18145" />
-        <location filename="../artisanlib/canvas.py" line="8857" />
-        <location filename="../artisanlib/canvas.py" line="8801" />
-        <location filename="../artisanlib/main.py" line="19016" />
-        <location filename="../artisanlib/main.py" line="6062" />
-        <location filename="../artisanlib/main.py" line="6056" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6008" />
-        <location filename="../artisanlib/main.py" line="6002" />
-        <location filename="../artisanlib/main.py" line="3346" />
-        <location filename="../artisanlib/main.py" line="3100" />
-        <location filename="../artisanlib/main.py" line="3090" />
+        <location filename="../artisanlib/canvas.py" line="18172" />
+        <location filename="../artisanlib/canvas.py" line="18162" />
+        <location filename="../artisanlib/canvas.py" line="8863" />
+        <location filename="../artisanlib/canvas.py" line="8807" />
+        <location filename="../artisanlib/main.py" line="19031" />
+        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6060" />
+        <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6012" />
+        <location filename="../artisanlib/main.py" line="6006" />
+        <location filename="../artisanlib/main.py" line="3347" />
+        <location filename="../artisanlib/main.py" line="3101" />
+        <location filename="../artisanlib/main.py" line="3091" />
         <location filename="../artisanlib/curves.py" line="2373" />
         <location filename="../artisanlib/curves.py" line="1700" />
         <location filename="../artisanlib/curves.py" line="1454" />
@@ -12192,29 +12293,29 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/curves.py" line="365" />
         <location filename="../artisanlib/designer.py" line="273" />
         <location filename="../artisanlib/designer.py" line="89" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="317" />
         <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="312" />
-        <location filename="../artisanlib/events.py" line="310" />
         <location filename="../artisanlib/comm.py" line="211" />
         <location filename="../artisanlib/comparator.py" line="862" />
         <source>BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18152" />
-        <location filename="../artisanlib/canvas.py" line="18141" />
-        <location filename="../artisanlib/canvas.py" line="8830" />
-        <location filename="../artisanlib/canvas.py" line="8779" />
-        <location filename="../artisanlib/main.py" line="19009" />
-        <location filename="../artisanlib/main.py" line="6059" />
-        <location filename="../artisanlib/main.py" line="6053" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6011" />
-        <location filename="../artisanlib/main.py" line="6005" />
-        <location filename="../artisanlib/main.py" line="3345" />
-        <location filename="../artisanlib/main.py" line="3095" />
-        <location filename="../artisanlib/main.py" line="3085" />
+        <location filename="../artisanlib/canvas.py" line="18169" />
+        <location filename="../artisanlib/canvas.py" line="18158" />
+        <location filename="../artisanlib/canvas.py" line="8836" />
+        <location filename="../artisanlib/canvas.py" line="8785" />
+        <location filename="../artisanlib/main.py" line="19024" />
+        <location filename="../artisanlib/main.py" line="6063" />
+        <location filename="../artisanlib/main.py" line="6057" />
+        <location filename="../artisanlib/main.py" line="6033" />
+        <location filename="../artisanlib/main.py" line="6015" />
+        <location filename="../artisanlib/main.py" line="6009" />
+        <location filename="../artisanlib/main.py" line="3346" />
+        <location filename="../artisanlib/main.py" line="3096" />
+        <location filename="../artisanlib/main.py" line="3086" />
         <location filename="../artisanlib/curves.py" line="2368" />
         <location filename="../artisanlib/curves.py" line="1709" />
         <location filename="../artisanlib/curves.py" line="1450" />
@@ -12225,8 +12326,8 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/curves.py" line="360" />
         <location filename="../artisanlib/designer.py" line="272" />
         <location filename="../artisanlib/designer.py" line="91" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="315" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="320" />
         <location filename="../artisanlib/comparator.py" line="878" />
         <source>ET</source>
         <translation />
@@ -12243,19 +12344,19 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Kohdistaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18514" />
-        <location filename="../artisanlib/canvas.py" line="14291" />
-        <location filename="../artisanlib/canvas.py" line="14224" />
-        <location filename="../artisanlib/canvas.py" line="11890" />
-        <location filename="../artisanlib/canvas.py" line="11569" />
-        <location filename="../artisanlib/canvas.py" line="8306" />
-        <location filename="../artisanlib/canvas.py" line="8301" />
+        <location filename="../artisanlib/canvas.py" line="18531" />
+        <location filename="../artisanlib/canvas.py" line="14305" />
+        <location filename="../artisanlib/canvas.py" line="14236" />
+        <location filename="../artisanlib/canvas.py" line="11896" />
+        <location filename="../artisanlib/canvas.py" line="11575" />
+        <location filename="../artisanlib/canvas.py" line="8312" />
+        <location filename="../artisanlib/canvas.py" line="8307" />
         <location filename="../artisanlib/canvas.py" line="3967" />
         <location filename="../artisanlib/canvas.py" line="952" />
         <location filename="../artisanlib/transposer.py" line="1254" />
         <location filename="../artisanlib/devices.py" line="1226" />
-        <location filename="../artisanlib/alarms.py" line="992" />
-        <location filename="../artisanlib/alarms.py" line="922" />
+        <location filename="../artisanlib/alarms.py" line="1022" />
+        <location filename="../artisanlib/alarms.py" line="952" />
         <location filename="../artisanlib/statistics.py" line="110" />
         <location filename="../artisanlib/curves.py" line="2254" />
         <location filename="../artisanlib/designer.py" line="713" />
@@ -12266,26 +12367,26 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/background.py" line="1099" />
         <location filename="../artisanlib/background.py" line="117" />
         <location filename="../artisanlib/ports.py" line="1460" />
-        <location filename="../artisanlib/events.py" line="1428" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
-        <location filename="../artisanlib/events.py" line="597" />
-        <location filename="../artisanlib/events.py" line="594" />
-        <location filename="../artisanlib/events.py" line="591" />
+        <location filename="../artisanlib/events.py" line="1433" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
+        <location filename="../artisanlib/events.py" line="602" />
+        <location filename="../artisanlib/events.py" line="599" />
+        <location filename="../artisanlib/events.py" line="596" />
         <location filename="../artisanlib/pid_dialogs.py" line="899" />
         <location filename="../artisanlib/comparator.py" line="1037" />
         <source>CHARGE</source>
         <translation>LATAUS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8147" />
-        <location filename="../artisanlib/main.py" line="8141" />
-        <location filename="../artisanlib/main.py" line="7974" />
-        <location filename="../artisanlib/main.py" line="7942" />
-        <location filename="../artisanlib/main.py" line="3473" />
+        <location filename="../artisanlib/main.py" line="8146" />
+        <location filename="../artisanlib/main.py" line="8140" />
+        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="3474" />
         <location filename="../artisanlib/statistics.py" line="111" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="642" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="647" />
         <location filename="../artisanlib/comparator.py" line="1038" />
         <source>TP</source>
         <translation />
@@ -12293,12 +12394,12 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="953" />
         <location filename="../artisanlib/devices.py" line="1227" />
-        <location filename="../artisanlib/main.py" line="8148" />
-        <location filename="../artisanlib/main.py" line="8034" />
-        <location filename="../artisanlib/main.py" line="8032" />
-        <location filename="../artisanlib/main.py" line="8020" />
-        <location filename="../artisanlib/main.py" line="7999" />
-        <location filename="../artisanlib/main.py" line="3491" />
+        <location filename="../artisanlib/main.py" line="8147" />
+        <location filename="../artisanlib/main.py" line="8033" />
+        <location filename="../artisanlib/main.py" line="8031" />
+        <location filename="../artisanlib/main.py" line="8019" />
+        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="3492" />
         <location filename="../artisanlib/background.py" line="118" />
         <location filename="../artisanlib/ports.py" line="1532" />
         <location filename="../artisanlib/comparator.py" line="1039" />
@@ -12308,15 +12409,15 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="954" />
         <location filename="../artisanlib/devices.py" line="1228" />
-        <location filename="../artisanlib/main.py" line="8149" />
-        <location filename="../artisanlib/main.py" line="8112" />
-        <location filename="../artisanlib/main.py" line="8108" />
-        <location filename="../artisanlib/main.py" line="8104" />
-        <location filename="../artisanlib/main.py" line="8085" />
-        <location filename="../artisanlib/main.py" line="8069" />
-        <location filename="../artisanlib/main.py" line="7919" />
-        <location filename="../artisanlib/main.py" line="7910" />
-        <location filename="../artisanlib/main.py" line="3509" />
+        <location filename="../artisanlib/main.py" line="8148" />
+        <location filename="../artisanlib/main.py" line="8111" />
+        <location filename="../artisanlib/main.py" line="8107" />
+        <location filename="../artisanlib/main.py" line="8103" />
+        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="7918" />
+        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="3510" />
         <location filename="../artisanlib/background.py" line="119" />
         <location filename="../artisanlib/ports.py" line="1534" />
         <location filename="../artisanlib/comparator.py" line="1040" />
@@ -12351,15 +12452,15 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18532" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
+        <location filename="../artisanlib/canvas.py" line="18549" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
         <location filename="../artisanlib/canvas.py" line="3973" />
         <location filename="../artisanlib/canvas.py" line="958" />
         <location filename="../artisanlib/transposer.py" line="1258" />
         <location filename="../artisanlib/transposer.py" line="1183" />
         <location filename="../artisanlib/devices.py" line="1232" />
-        <location filename="../artisanlib/alarms.py" line="989" />
-        <location filename="../artisanlib/alarms.py" line="929" />
+        <location filename="../artisanlib/alarms.py" line="1019" />
+        <location filename="../artisanlib/alarms.py" line="959" />
         <location filename="../artisanlib/curves.py" line="2261" />
         <location filename="../artisanlib/designer.py" line="719" />
         <location filename="../artisanlib/designer.py" line="426" />
@@ -12369,10 +12470,10 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/background.py" line="1117" />
         <location filename="../artisanlib/background.py" line="123" />
         <location filename="../artisanlib/ports.py" line="1462" />
-        <location filename="../artisanlib/events.py" line="1512" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="623" />
-        <location filename="../artisanlib/events.py" line="620" />
+        <location filename="../artisanlib/events.py" line="1517" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="625" />
         <location filename="../artisanlib/pid_dialogs.py" line="896" />
         <location filename="../artisanlib/comparator.py" line="1044" />
         <source>DROP</source>
@@ -12385,20 +12486,20 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>/ min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26817" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26832" />
         <location filename="../artisanlib/ports.py" line="1228" />
         <location filename="../artisanlib/ports.py" line="735" />
-        <location filename="../artisanlib/events.py" line="1540" />
+        <location filename="../artisanlib/events.py" line="1545" />
         <location filename="../artisanlib/comparator.py" line="1600" />
         <source>ON</source>
         <translation>PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23488" />
-        <location filename="../artisanlib/main.py" line="22119" />
-        <location filename="../artisanlib/main.py" line="6044" />
+        <location filename="../artisanlib/main.py" line="23503" />
+        <location filename="../artisanlib/main.py" line="22134" />
+        <location filename="../artisanlib/main.py" line="6048" />
         <location filename="../artisanlib/statistics.py" line="211" />
         <location filename="../artisanlib/dashboard.py" line="315" />
         <location filename="../artisanlib/roast_properties.py" line="836" />
@@ -12417,12 +12518,12 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8373" />
-        <location filename="../artisanlib/main.py" line="3789" />
+        <location filename="../artisanlib/main.py" line="8372" />
+        <location filename="../artisanlib/main.py" line="3790" />
         <location filename="../artisanlib/ports.py" line="1137" />
         <location filename="../artisanlib/ports.py" line="645" />
-        <location filename="../artisanlib/events.py" line="838" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
+        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4882" />
         <location filename="../artisanlib/pid_dialogs.py" line="471" />
         <location filename="../artisanlib/pid_dialogs.py" line="191" />
         <source>SV</source>
@@ -12456,7 +12557,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Negatiivinen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6117" />
+        <location filename="../artisanlib/main.py" line="6121" />
         <location filename="../artisanlib/pid_dialogs.py" line="505" />
         <location filename="../artisanlib/pid_dialogs.py" line="364" />
         <source>Slider</source>
@@ -12474,8 +12575,8 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="486" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2985" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2161" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2986" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2162" />
         <location filename="../artisanlib/pid_dialogs.py" line="481" />
         <source>Lookahead</source>
         <translation>Katsoa eteenpäin</translation>
@@ -12582,7 +12683,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="842" />
+        <location filename="../artisanlib/main.py" line="843" />
         <location filename="../artisanlib/alarms.py" line="183" />
         <location filename="../artisanlib/roast_properties.py" line="3085" />
         <location filename="../artisanlib/roast_properties.py" line="3084" />
@@ -12593,12 +12694,12 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Tarra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18517" />
+        <location filename="../artisanlib/canvas.py" line="18534" />
         <location filename="../artisanlib/canvas.py" line="3968" />
         <location filename="../artisanlib/transposer.py" line="1255" />
         <location filename="../artisanlib/transposer.py" line="1180" />
-        <location filename="../artisanlib/alarms.py" line="984" />
-        <location filename="../artisanlib/alarms.py" line="924" />
+        <location filename="../artisanlib/alarms.py" line="1014" />
+        <location filename="../artisanlib/alarms.py" line="954" />
         <location filename="../artisanlib/statistics.py" line="112" />
         <location filename="../artisanlib/curves.py" line="2256" />
         <location filename="../artisanlib/curves.py" line="1087" />
@@ -12609,18 +12710,18 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4661" />
         <location filename="../artisanlib/roast_properties.py" line="629" />
         <location filename="../artisanlib/background.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="1442" />
+        <location filename="../artisanlib/events.py" line="1447" />
         <location filename="../artisanlib/pid_dialogs.py" line="891" />
         <source>DRY END</source>
         <translation>KUIVA LOPPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18520" />
+        <location filename="../artisanlib/canvas.py" line="18537" />
         <location filename="../artisanlib/canvas.py" line="3969" />
         <location filename="../artisanlib/transposer.py" line="1256" />
         <location filename="../artisanlib/transposer.py" line="1181" />
-        <location filename="../artisanlib/alarms.py" line="985" />
-        <location filename="../artisanlib/alarms.py" line="925" />
+        <location filename="../artisanlib/alarms.py" line="1015" />
+        <location filename="../artisanlib/alarms.py" line="955" />
         <location filename="../artisanlib/statistics.py" line="113" />
         <location filename="../artisanlib/curves.py" line="2257" />
         <location filename="../artisanlib/designer.py" line="715" />
@@ -12629,16 +12730,16 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4664" />
         <location filename="../artisanlib/roast_properties.py" line="645" />
         <location filename="../artisanlib/background.py" line="1105" />
-        <location filename="../artisanlib/events.py" line="1456" />
+        <location filename="../artisanlib/events.py" line="1461" />
         <location filename="../artisanlib/pid_dialogs.py" line="892" />
         <source>FC START</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18523" />
+        <location filename="../artisanlib/canvas.py" line="18540" />
         <location filename="../artisanlib/canvas.py" line="3970" />
-        <location filename="../artisanlib/alarms.py" line="986" />
-        <location filename="../artisanlib/alarms.py" line="926" />
+        <location filename="../artisanlib/alarms.py" line="1016" />
+        <location filename="../artisanlib/alarms.py" line="956" />
         <location filename="../artisanlib/curves.py" line="2258" />
         <location filename="../artisanlib/designer.py" line="716" />
         <location filename="../artisanlib/designer.py" line="423" />
@@ -12646,18 +12747,18 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4667" />
         <location filename="../artisanlib/roast_properties.py" line="662" />
         <location filename="../artisanlib/background.py" line="1108" />
-        <location filename="../artisanlib/events.py" line="1470" />
+        <location filename="../artisanlib/events.py" line="1475" />
         <location filename="../artisanlib/pid_dialogs.py" line="893" />
         <source>FC END</source>
         <translation>FC LOPPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18526" />
+        <location filename="../artisanlib/canvas.py" line="18543" />
         <location filename="../artisanlib/canvas.py" line="3971" />
         <location filename="../artisanlib/transposer.py" line="1257" />
         <location filename="../artisanlib/transposer.py" line="1182" />
-        <location filename="../artisanlib/alarms.py" line="987" />
-        <location filename="../artisanlib/alarms.py" line="927" />
+        <location filename="../artisanlib/alarms.py" line="1017" />
+        <location filename="../artisanlib/alarms.py" line="957" />
         <location filename="../artisanlib/curves.py" line="2259" />
         <location filename="../artisanlib/designer.py" line="717" />
         <location filename="../artisanlib/designer.py" line="424" />
@@ -12665,16 +12766,16 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4670" />
         <location filename="../artisanlib/roast_properties.py" line="678" />
         <location filename="../artisanlib/background.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="1484" />
+        <location filename="../artisanlib/events.py" line="1489" />
         <location filename="../artisanlib/pid_dialogs.py" line="894" />
         <source>SC START</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18529" />
+        <location filename="../artisanlib/canvas.py" line="18546" />
         <location filename="../artisanlib/canvas.py" line="3972" />
-        <location filename="../artisanlib/alarms.py" line="988" />
-        <location filename="../artisanlib/alarms.py" line="928" />
+        <location filename="../artisanlib/alarms.py" line="1018" />
+        <location filename="../artisanlib/alarms.py" line="958" />
         <location filename="../artisanlib/curves.py" line="2260" />
         <location filename="../artisanlib/designer.py" line="718" />
         <location filename="../artisanlib/designer.py" line="425" />
@@ -12682,157 +12783,157 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4673" />
         <location filename="../artisanlib/roast_properties.py" line="694" />
         <location filename="../artisanlib/background.py" line="1114" />
-        <location filename="../artisanlib/events.py" line="1498" />
+        <location filename="../artisanlib/events.py" line="1503" />
         <location filename="../artisanlib/pid_dialogs.py" line="895" />
         <source>SC END</source>
         <translation>SC LOPPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1998" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(1-4)</source>
         <translation>Rampin liotus HH: MM &lt;BR&gt; (1-4)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2001" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(5-8)</source>
         <translation>Rampin liotus HH: MM &lt;BR&gt; (5-8)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2003" />
         <source>Ramp/Soak Pattern</source>
         <translation>Ramppi / liotuskuvio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3054" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2042" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3055" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2043" />
         <source>SV Buttons</source>
         <translation>SV-painikkeet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3057" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2045" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2046" />
         <source>SV Slider</source>
         <translation>SV-liukusäädin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2056" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
         <source>WARNING</source>
         <translation>VAROITUS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
         <source>Writing eeprom memory</source>
         <translation>Eeprom-muistin kirjoittaminen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
         <source>&lt;u&gt;Max life&lt;/u&gt; 10,000 writes</source>
         <translation>&lt;u&gt; Enimmäiskäyttöikä &lt;/u&gt; 10000 kirjoitusta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
         <source>Infinite read life.</source>
         <translation>Ääretön lukea elämää.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
         <source>After &lt;u&gt;writing&lt;/u&gt; an adjustment,&lt;br&gt;never power down the pid&lt;br&gt;for the next 5 seconds &lt;br&gt;or the pid may never recover.</source>
         <translation>&lt;u&gt; Kirjoitettuasi &lt;/u&gt; säätöön, &lt;br&gt; älä koskaan sammuta pid-painiketta seuraavien 5 sekunnin ajan.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2063" />
         <source>Read operations manual</source>
         <translation>Lue käyttöohje</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3215" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3216" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2107" />
         <source>NOTE: BT Thermocouple type is not stored in the Artisan settings</source>
         <translation>HUOMAUTUS: BT-lämpöparityyppiä ei ole tallennettu Artisan-asetuksiin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3264" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2141" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3265" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2142" />
         <source>Artisan uses 1 decimal point</source>
         <translation>Käsityöläinen käyttää yhtä desimaalia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3380" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2239" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3381" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2240" />
         <source>ET Thermocouple type</source>
         <translation>ET-termoelementtityyppi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3387" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2247" />
         <source>BT Thermocouple type</source>
         <translation>BT-termoelementtityyppi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2853" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2854" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(1-7)</source>
         <translation>Rampin liotus (MM: SS) &lt;br&gt; (1-7)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2859" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2860" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(8-16)</source>
         <translation>Rampin liotus (MM: SS) &lt;br&gt; (8-16)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2919" />
         <source>Pattern</source>
         <translation>Kuvio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2991" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2992" />
         <source>SV (7-0)</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3118" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2998" />
         <source>Write</source>
         <translation>Kirjoittaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3068" />
         <source>SV min</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3075" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3076" />
         <source>SV max</source>
         <translation>SV maks</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1169" />
         <location filename="../artisanlib/ports.py" line="677" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3100" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3101" />
         <source>P</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1176" />
         <location filename="../artisanlib/ports.py" line="684" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3107" />
         <source>I</source>
         <translation>Minä</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1183" />
         <location filename="../artisanlib/ports.py" line="691" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3112" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3113" />
         <source>D</source>
         <translation>D.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3266" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3267" />
         <source>Artisan Fuji PXG uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Artisan Fuji PXG käyttää MINUTES: SECONDS yksikköä Ramp / Soaksissa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3268" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3269" />
         <source>Artisan Fuji PXF uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Artisan Fuji PXF käyttää MINUTES: SECONDS yksikköä Ramp / Soaksissa</translation>
     </message>
@@ -12852,152 +12953,145 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Tallennuksen aikana:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="173" />
+        <location filename="../artisanlib/events.py" line="178" />
         <source>Show</source>
         <translation>Näytä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="177" />
+        <location filename="../artisanlib/events.py" line="182" />
         <source>Annotation</source>
         <translation>Huomautus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="182" />
+        <location filename="../artisanlib/events.py" line="187" />
         <source>Example before FCs</source>
         <translation>Esimerkki ennen FC: itä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="186" />
+        <location filename="../artisanlib/events.py" line="191" />
         <source>Example after FCs</source>
         <translation>Esimerkki FC: n jälkeen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="264" />
+        <location filename="../artisanlib/events.py" line="269" />
         <source>Allowed Annotation Overlap</source>
         <translation>Sallittu merkinnän päällekkäisyys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6014" />
-        <location filename="../artisanlib/events.py" line="340" />
+        <location filename="../artisanlib/main.py" line="6018" />
+        <location filename="../artisanlib/events.py" line="345" />
         <source>Markers</source>
         <translation>Tussit</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2153" />
-        <location filename="../artisanlib/roast_properties.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="476" />
-        <source>Color</source>
-        <translation>Väri</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="478" />
+        <location filename="../artisanlib/events.py" line="483" />
         <source>Text Color</source>
         <translation>Tekstin väri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="848" />
+        <location filename="../artisanlib/main.py" line="849" />
         <location filename="../artisanlib/designer.py" line="85" />
-        <location filename="../artisanlib/events.py" line="480" />
+        <location filename="../artisanlib/events.py" line="485" />
         <source>Marker</source>
         <translation>Merkki</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="482" />
+        <location filename="../artisanlib/events.py" line="487" />
         <source>Thickness</source>
         <translation>Paksuus</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1471" />
-        <location filename="../artisanlib/events.py" line="484" />
+        <location filename="../artisanlib/events.py" line="489" />
         <source>Opacity</source>
         <translation>Opasiteetti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="850" />
-        <location filename="../artisanlib/events.py" line="486" />
+        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/events.py" line="491" />
         <source>Size</source>
         <translation>Koko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26842" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/events.py" line="1602" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26857" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/events.py" line="1607" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
         <source>START</source>
         <translation>ALKAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15903" />
-        <location filename="../artisanlib/canvas.py" line="15894" />
-        <location filename="../artisanlib/events.py" line="647" />
+        <location filename="../artisanlib/canvas.py" line="15921" />
+        <location filename="../artisanlib/canvas.py" line="15912" />
+        <location filename="../artisanlib/events.py" line="652" />
         <source>MET</source>
         <translation>TAVANNUT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="675" />
+        <location filename="../artisanlib/events.py" line="680" />
         <source>Max Buttons Per Row</source>
         <translation>Painikkeiden enimmäismäärä riviä kohden</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="683" />
+        <location filename="../artisanlib/events.py" line="688" />
         <source>Button Size</source>
         <translation>Painikkeen koko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="762" />
+        <location filename="../artisanlib/events.py" line="767" />
         <source>Color Pattern</source>
         <translation>Värikuvio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="781" />
+        <location filename="../artisanlib/events.py" line="786" />
         <source>current:</source>
         <translation>nykyinen:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6111" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6115" />
         <location filename="../artisanlib/roast_properties.py" line="3071" />
         <location filename="../artisanlib/ports.py" line="1527" />
-        <location filename="../artisanlib/events.py" line="1142" />
-        <location filename="../artisanlib/events.py" line="816" />
+        <location filename="../artisanlib/events.py" line="1147" />
+        <location filename="../artisanlib/events.py" line="821" />
         <source>Event</source>
         <translation>Tapahtuma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="835" />
-        <location filename="../artisanlib/events.py" line="818" />
+        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="823" />
         <source>Action</source>
         <translation>Toiminta</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="820" />
+        <location filename="../artisanlib/events.py" line="825" />
         <source>Command</source>
         <translation>Komento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4080" />
-        <location filename="../artisanlib/events.py" line="823" />
+        <location filename="../artisanlib/events.py" line="4091" />
+        <location filename="../artisanlib/events.py" line="828" />
         <source>Offset</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1049" />
-        <location filename="../artisanlib/events.py" line="4079" />
-        <location filename="../artisanlib/events.py" line="825" />
+        <location filename="../artisanlib/events.py" line="4090" />
+        <location filename="../artisanlib/events.py" line="830" />
         <source>Factor</source>
         <translation>Tekijä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="831" />
+        <location filename="../artisanlib/events.py" line="836" />
         <source>Bernoulli</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="841" />
+        <location filename="../artisanlib/events.py" line="846" />
         <source>Temp</source>
         <translation>Lämpötila</translation>
     </message>
@@ -13006,60 +13100,60 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="3086" />
         <location filename="../artisanlib/roast_properties.py" line="3067" />
         <location filename="../artisanlib/roast_properties.py" line="128" />
-        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/events.py" line="848" />
         <source>Unit</source>
         <translation>Yksikkö</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3091" />
         <location filename="../artisanlib/roast_properties.py" line="3090" />
-        <location filename="../artisanlib/events.py" line="1144" />
+        <location filename="../artisanlib/events.py" line="1149" />
         <source>Source</source>
         <translation>Lähde</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1318" />
+        <location filename="../artisanlib/events.py" line="1323" />
         <source>Cluster</source>
         <translation>Klusteri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26816" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26831" />
         <location filename="../artisanlib/ports.py" line="1224" />
         <location filename="../artisanlib/ports.py" line="731" />
-        <location filename="../artisanlib/events.py" line="1563" />
+        <location filename="../artisanlib/events.py" line="1568" />
         <source>OFF</source>
         <translation>VINOSSA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1590" />
+        <location filename="../artisanlib/events.py" line="1595" />
         <source>RESET</source>
         <translation>NOLLAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12954" />
-        <location filename="../artisanlib/main.py" line="12511" />
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="12949" />
+        <location filename="../artisanlib/main.py" line="12512" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>Event button</source>
         <translation>Tapahtuma-painike</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>its text</source>
         <translation>sen teksti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4077" />
+        <location filename="../artisanlib/events.py" line="4088" />
         <source>Slider Value</source>
         <translation>Liukusäätimen arvo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4078" />
+        <location filename="../artisanlib/events.py" line="4089" />
         <source>Target Value</source>
         <translation>Tavoitearvo</translation>
     </message>
@@ -13091,7 +13185,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>DB #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7332" />
         <location filename="../artisanlib/curves.py" line="1134" />
         <location filename="../artisanlib/ports.py" line="1046" />
         <location filename="../artisanlib/ports.py" line="271" />
@@ -13406,41 +13500,11 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation />
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2096" />
-        <location filename="../plus/blend.py" line="210" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/roast_properties.py" line="894" />
-        <location filename="../artisanlib/roast_properties.py" line="244" />
-        <location filename="../artisanlib/roast_properties.py" line="164" />
-        <source>Weight</source>
-        <translation>Paino</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="969" />
         <location filename="../artisanlib/roast_properties.py" line="261" />
         <location filename="../artisanlib/roast_properties.py" line="181" />
         <source>Volume</source>
         <translation>Äänenvoimakkuus</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4277" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/devices.py" line="2111" />
-        <location filename="../artisanlib/roast_properties.py" line="892" />
-        <location filename="../artisanlib/roast_properties.py" line="228" />
-        <source>Green</source>
-        <translation>Vihreä</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4279" />
-        <location filename="../plus/schedule.py" line="2277" />
-        <location filename="../artisanlib/devices.py" line="2122" />
-        <location filename="../artisanlib/roast_properties.py" line="893" />
-        <location filename="../artisanlib/roast_properties.py" line="308" />
-        <source>Roasted</source>
-        <translation>Paahdettu</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="852" />
@@ -13452,22 +13516,6 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="857" />
         <source>Batch</source>
         <translation>Erä</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="401" />
-        <location filename="../artisanlib/statistics.py" line="217" />
-        <location filename="../artisanlib/dashboard.py" line="322" />
-        <location filename="../artisanlib/roast_properties.py" line="1129" />
-        <location filename="../artisanlib/roast_properties.py" line="883" />
-        <source>Beans</source>
-        <translation>Pavut</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2142" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/roast_properties.py" line="1008" />
-        <source>Density</source>
-        <translation>Tiheys</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1082" />
@@ -13485,13 +13533,6 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Maa</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2164" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/roast_properties.py" line="1142" />
-        <source>Moisture</source>
-        <translation>Kosteus</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="1172" />
         <location filename="../artisanlib/roast_properties.py" line="1143" />
         <source>%</source>
@@ -13501,22 +13542,6 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1170" />
         <source>Ambient Conditions</source>
         <translation>Ympäristöolosuhteet</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2175" />
-        <location filename="../plus/schedule.py" line="2174" />
-        <location filename="../artisanlib/statistics.py" line="228" />
-        <location filename="../artisanlib/roast_properties.py" line="1221" />
-        <source>Roasting Notes</source>
-        <translation>Paahtamisohjeet</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2188" />
-        <location filename="../plus/schedule.py" line="2187" />
-        <location filename="../artisanlib/statistics.py" line="230" />
-        <location filename="../artisanlib/roast_properties.py" line="1228" />
-        <source>Cupping Notes</source>
-        <translation>Kupitukset</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1429" />
@@ -13534,20 +13559,6 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1433" />
         <source>Blend</source>
         <translation>Sekoitus</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2131" />
-        <location filename="../artisanlib/main.py" line="24014" />
-        <location filename="../artisanlib/roast_properties.py" line="1816" />
-        <source>Defects</source>
-        <translation>Vikoja</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2120" />
-        <location filename="../artisanlib/statistics.py" line="246" />
-        <location filename="../artisanlib/roast_properties.py" line="1817" />
-        <source>Yield</source>
-        <translation>Tuotto</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="2053" />
@@ -13632,7 +13643,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>(mm: ss)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7328" />
+        <location filename="../artisanlib/main.py" line="7333" />
         <location filename="../artisanlib/roast_properties.py" line="3114" />
         <source>Duration</source>
         <translation>Kesto</translation>
@@ -13655,7 +13666,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16027" />
+        <location filename="../artisanlib/canvas.py" line="16049" />
         <location filename="../artisanlib/roast_properties.py" line="3766" />
         <location filename="../artisanlib/roast_properties.py" line="3761" />
         <location filename="../artisanlib/roast_properties.py" line="3737" />
@@ -13697,7 +13708,7 @@ Pikanäppäimet on poistettava käytöstä (ENTER)</translation>
         <translation>Malli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5852" />
+        <location filename="../artisanlib/main.py" line="5856" />
         <location filename="../artisanlib/roast_properties.py" line="4339" />
         <source>Heating</source>
         <translation>Lämmitys</translation>
@@ -13815,7 +13826,7 @@ LCD-näytöt Kaikki</translation>
         <translation>Löydettyjen virheiden määrä {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="1253" />
+        <location filename="../artisanlib/main.py" line="1254" />
         <location filename="../artisanlib/designer.py" line="87" />
         <source>Time</source>
         <translation>Aika</translation>
@@ -14091,12 +14102,6 @@ LCD-näytöt Kaikki</translation>
         <translation>Paahdin</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2181" />
-        <location filename="../artisanlib/statistics.py" line="229" />
-        <source>Cupping Score</source>
-        <translation>Kuppauspisteet</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/statistics.py" line="243" />
         <source>Cupping Correction</source>
         <translation>Kupin korjaus</translation>
@@ -14169,60 +14174,60 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
         <translation>Nykyinen hälytyssarja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1022" />
-        <location filename="../artisanlib/alarms.py" line="542" />
+        <location filename="../artisanlib/alarms.py" line="1052" />
+        <location filename="../artisanlib/alarms.py" line="544" />
         <source>Enter description</source>
         <translation>Kirjoita kuvaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3105" />
+        <location filename="../artisanlib/main.py" line="3106" />
         <location filename="../artisanlib/large_lcds.py" line="621" />
         <source>PID SV</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3109" />
+        <location filename="../artisanlib/main.py" line="3110" />
         <location filename="../artisanlib/large_lcds.py" line="629" />
         <source>PID %</source>
         <translation>PID%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="844" />
+        <location filename="../artisanlib/main.py" line="845" />
         <source>Line style</source>
         <translation>Linjatyyli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="845" />
+        <location filename="../artisanlib/main.py" line="846" />
         <source>Draw style</source>
         <translation>Piirrä tyyli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="847" />
+        <location filename="../artisanlib/main.py" line="848" />
         <source>Color (RGBA)</source>
         <translation>Väri (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="849" />
+        <location filename="../artisanlib/main.py" line="850" />
         <source>Symbol</source>
         <translation>Symboli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/main.py" line="852" />
         <source>Face color (RGBA)</source>
         <translation>Kasvojen väri (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="852" />
+        <location filename="../artisanlib/main.py" line="853" />
         <source>Edge color (RGBA)</source>
         <translation>Reunan väri (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15891" />
-        <location filename="../artisanlib/main.py" line="7824" />
-        <location filename="../artisanlib/main.py" line="6936" />
-        <location filename="../artisanlib/main.py" line="6934" />
-        <location filename="../artisanlib/main.py" line="3518" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15909" />
+        <location filename="../artisanlib/main.py" line="7823" />
+        <location filename="../artisanlib/main.py" line="6942" />
+        <location filename="../artisanlib/main.py" line="6940" />
+        <location filename="../artisanlib/main.py" line="3519" />
         <source>AUC</source>
         <translation />
     </message>
@@ -14231,444 +14236,444 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
         <location filename="../artisanlib/canvas.py" line="2421" />
         <location filename="../artisanlib/devices.py" line="3659" />
         <location filename="../artisanlib/devices.py" line="3645" />
-        <location filename="../artisanlib/main.py" line="6117" />
-        <location filename="../artisanlib/main.py" line="6111" />
-        <location filename="../artisanlib/main.py" line="6102" />
-        <location filename="../artisanlib/main.py" line="6095" />
-        <location filename="../artisanlib/main.py" line="6069" />
+        <location filename="../artisanlib/main.py" line="6121" />
+        <location filename="../artisanlib/main.py" line="6115" />
+        <location filename="../artisanlib/main.py" line="6106" />
+        <location filename="../artisanlib/main.py" line="6099" />
+        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6040" />
+        <location filename="../artisanlib/main.py" line="6037" />
         <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6034" />
         <location filename="../artisanlib/main.py" line="6033" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6030" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6027" />
-        <location filename="../artisanlib/main.py" line="6024" />
-        <location filename="../artisanlib/main.py" line="6021" />
-        <location filename="../artisanlib/main.py" line="6018" />
-        <location filename="../artisanlib/main.py" line="6015" />
-        <location filename="../artisanlib/main.py" line="6012" />
-        <location filename="../artisanlib/main.py" line="6009" />
-        <location filename="../artisanlib/main.py" line="6006" />
-        <location filename="../artisanlib/main.py" line="6003" />
+        <location filename="../artisanlib/main.py" line="6031" />
+        <location filename="../artisanlib/main.py" line="6028" />
+        <location filename="../artisanlib/main.py" line="6025" />
+        <location filename="../artisanlib/main.py" line="6022" />
+        <location filename="../artisanlib/main.py" line="6019" />
+        <location filename="../artisanlib/main.py" line="6016" />
+        <location filename="../artisanlib/main.py" line="6013" />
+        <location filename="../artisanlib/main.py" line="6010" />
+        <location filename="../artisanlib/main.py" line="6007" />
         <source>Background</source>
         <translation>Tausta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6017" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6021" />
         <source>Text</source>
         <translation>Teksti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6020" />
+        <location filename="../artisanlib/main.py" line="6024" />
         <source>Time Guide</source>
         <translation>Aikaopas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6023" />
+        <location filename="../artisanlib/main.py" line="6027" />
         <source>Background ET</source>
         <translation>Tausta ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6026" />
+        <location filename="../artisanlib/main.py" line="6030" />
         <source>Background BT</source>
         <translation>Tausta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6035" />
+        <location filename="../artisanlib/main.py" line="6039" />
         <source>Background Extra</source>
         <translation>Tausta Extra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6038" />
+        <location filename="../artisanlib/main.py" line="6042" />
         <source>X Label</source>
         <translation>X Tarra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6045" />
-        <location filename="../artisanlib/main.py" line="6042" />
-        <location filename="../artisanlib/main.py" line="6039" />
+        <location filename="../artisanlib/main.py" line="6049" />
+        <location filename="../artisanlib/main.py" line="6046" />
+        <location filename="../artisanlib/main.py" line="6043" />
         <source>Canvas</source>
         <translation>Kangas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6041" />
+        <location filename="../artisanlib/main.py" line="6045" />
         <source>Y Label</source>
         <translation>Y-etiketti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6047" />
+        <location filename="../artisanlib/main.py" line="6051" />
         <source>SpecialEventText</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6048" />
+        <location filename="../artisanlib/main.py" line="6052" />
         <source>SpecialEventBox</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6050" />
+        <location filename="../artisanlib/main.py" line="6054" />
         <source>Bg SpecialEventText</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6051" />
+        <location filename="../artisanlib/main.py" line="6055" />
         <source>Bg SpecialEventBox</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3660" />
         <location filename="../artisanlib/devices.py" line="3646" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6105" />
-        <location filename="../artisanlib/main.py" line="6098" />
-        <location filename="../artisanlib/main.py" line="6063" />
-        <location filename="../artisanlib/main.py" line="6060" />
-        <location filename="../artisanlib/main.py" line="6057" />
-        <location filename="../artisanlib/main.py" line="6054" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6109" />
+        <location filename="../artisanlib/main.py" line="6102" />
+        <location filename="../artisanlib/main.py" line="6067" />
+        <location filename="../artisanlib/main.py" line="6064" />
+        <location filename="../artisanlib/main.py" line="6061" />
+        <location filename="../artisanlib/main.py" line="6058" />
         <source>Legend bkgnd</source>
         <translation>Selite bkgnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6065" />
+        <location filename="../artisanlib/main.py" line="6069" />
         <source>MET Text</source>
         <translation>MET-teksti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6068" />
-        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6070" />
         <source>MET Box</source>
         <translation>MET-laatikko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6076" />
         <source>Timer LCD Digits</source>
         <translation>Ajastimen LCD-numerot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6077" />
         <source>Timer LCD Background</source>
         <translation>Ajastimen LCD-taustakuva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6081" />
-        <location filename="../artisanlib/main.py" line="6075" />
+        <location filename="../artisanlib/main.py" line="6085" />
+        <location filename="../artisanlib/main.py" line="6079" />
         <source>ET LCD Digits</source>
         <translation>ET LCD-numerot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6082" />
-        <location filename="../artisanlib/main.py" line="6076" />
+        <location filename="../artisanlib/main.py" line="6086" />
+        <location filename="../artisanlib/main.py" line="6080" />
         <source>ET LCD Background</source>
         <translation>ET LCD -tausta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6084" />
-        <location filename="../artisanlib/main.py" line="6078" />
+        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6082" />
         <source>BT LCD Digits</source>
         <translation>BT LCD-numerot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6085" />
-        <location filename="../artisanlib/main.py" line="6079" />
+        <location filename="../artisanlib/main.py" line="6089" />
+        <location filename="../artisanlib/main.py" line="6083" />
         <source>BT LCD Background</source>
         <translation>BT LCD -tausta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6087" />
+        <location filename="../artisanlib/main.py" line="6091" />
         <source>Extra/PID LCD Digits</source>
         <translation>Extra / PID LCD-numerot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6092" />
         <source>Extra/PID LCD Background</source>
         <translation>Extra / PID LCD -tausta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6938" />
+        <location filename="../artisanlib/main.py" line="6944" />
         <source>AUC FCs</source>
         <translation>AUC FC: t</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17429" />
-        <location filename="../artisanlib/main.py" line="27521" />
-        <location filename="../artisanlib/main.py" line="7305" />
+        <location filename="../artisanlib/canvas.py" line="17446" />
+        <location filename="../artisanlib/main.py" line="27536" />
+        <location filename="../artisanlib/main.py" line="7310" />
         <source>ln()</source>
         <translation>ln ()</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27519" />
-        <location filename="../artisanlib/main.py" line="27517" />
-        <location filename="../artisanlib/main.py" line="7308" />
-        <location filename="../artisanlib/main.py" line="7307" />
+        <location filename="../artisanlib/main.py" line="27534" />
+        <location filename="../artisanlib/main.py" line="27532" />
+        <location filename="../artisanlib/main.py" line="7313" />
+        <location filename="../artisanlib/main.py" line="7312" />
         <source>x</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27515" />
-        <location filename="../artisanlib/main.py" line="27466" />
-        <location filename="../artisanlib/main.py" line="7309" />
+        <location filename="../artisanlib/main.py" line="27530" />
+        <location filename="../artisanlib/main.py" line="27481" />
+        <location filename="../artisanlib/main.py" line="7314" />
         <source>Bkgnd</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7320" />
-        <location filename="../artisanlib/main.py" line="7316" />
-        <location filename="../artisanlib/main.py" line="7312" />
+        <location filename="../artisanlib/main.py" line="7325" />
+        <location filename="../artisanlib/main.py" line="7321" />
+        <location filename="../artisanlib/main.py" line="7317" />
         <source>On</source>
         <translation>Päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7322" />
-        <location filename="../artisanlib/main.py" line="7318" />
-        <location filename="../artisanlib/main.py" line="7314" />
+        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7323" />
+        <location filename="../artisanlib/main.py" line="7319" />
         <source>Off</source>
         <translation>Vinossa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7329" />
+        <location filename="../artisanlib/main.py" line="7334" />
         <source>Max Delta</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7330" />
+        <location filename="../artisanlib/main.py" line="7335" />
         <source>Swing</source>
         <translation>Keinu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7331" />
+        <location filename="../artisanlib/main.py" line="7336" />
         <source>ABC/secs</source>
         <translation>ABC / s</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7342" />
+        <location filename="../artisanlib/main.py" line="7347" />
         <source>Segment Analysis (rise, crash and flick)</source>
         <translation>Segmenttianalyysi (nousu, kaatuminen ja pyyhkäisy)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7347" />
+        <location filename="../artisanlib/main.py" line="7352" />
         <source>Background Align</source>
         <translation>Tausta Tasaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7361" />
+        <location filename="../artisanlib/main.py" line="7366" />
         <source>Curve Fit</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Samples Threshold</source>
         <translation>Näytteiden kynnys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Delta Threshold</source>
         <translation>Delta-kynnys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Sample rate (secs)</source>
         <translation>Näytteenottotaajuus (s)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Smooth Curves/Spikes</source>
         <translation>Sileät käyrät / piikit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Delta Span/Smoothing</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Polyfit/Optimal Smoothing</source>
         <translation>Polyfit/Optimaalinen tasoitus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Fit RoRoR (C/min/min)</source>
         <translation>Sovita RoRoR (C / min / min)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Actual RoR at FCs</source>
         <translation>Todellinen RoR FC: llä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="7908" />
         <source>ALL FINISHING MODE</source>
         <translation>KAIKKI VIIMEISTELYTILA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8074" />
-        <location filename="../artisanlib/main.py" line="7928" />
+        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="7927" />
         <source>DEV%</source>
         <translation>DEV %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8144" />
-        <location filename="../artisanlib/main.py" line="7960" />
+        <location filename="../artisanlib/main.py" line="8143" />
+        <location filename="../artisanlib/main.py" line="7959" />
         <source>DRY%</source>
         <translation>KUIVA%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8103" />
         <location filename="../artisanlib/main.py" line="8102" />
-        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="8101" />
         <location filename="../artisanlib/main.py" line="8067" />
-        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="8066" />
+        <location filename="../artisanlib/main.py" line="7997" />
         <source>TIME MODE</source>
         <translation>AJATILA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8107" />
         <location filename="../artisanlib/main.py" line="8106" />
-        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="8105" />
         <location filename="../artisanlib/main.py" line="8072" />
-        <location filename="../artisanlib/main.py" line="8002" />
+        <location filename="../artisanlib/main.py" line="8071" />
+        <location filename="../artisanlib/main.py" line="8001" />
         <source>PERCENTAGE MODE</source>
         <translation>PROSENTTITILA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8011" />
+        <location filename="../artisanlib/main.py" line="8010" />
         <source>RAMP%</source>
         <translation>RAMPPI%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8111" />
         <location filename="../artisanlib/main.py" line="8110" />
-        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8109" />
         <location filename="../artisanlib/main.py" line="8083" />
-        <location filename="../artisanlib/main.py" line="8014" />
+        <location filename="../artisanlib/main.py" line="8082" />
+        <location filename="../artisanlib/main.py" line="8013" />
         <source>TEMP MODE</source>
         <translation>LÄMPÖTILA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23906" />
+        <location filename="../artisanlib/main.py" line="23921" />
         <source>/m</source>
         <translation>/ m</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23922" />
+        <location filename="../artisanlib/main.py" line="23937" />
         <source>greens</source>
         <translation>vihreät</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23926" />
+        <location filename="../artisanlib/main.py" line="23941" />
         <source>roasted</source>
         <translation>paahdettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26821" />
-        <location filename="../artisanlib/main.py" line="26820" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26836" />
+        <location filename="../artisanlib/main.py" line="26835" />
         <source>AUTO</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26833" />
-        <location filename="../artisanlib/main.py" line="26821" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26848" />
+        <location filename="../artisanlib/main.py" line="26836" />
         <source>MANUAL</source>
         <translation>MANUAALINEN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26822" />
+        <location filename="../artisanlib/main.py" line="26837" />
         <source>FLAP</source>
         <translation>LÄPPÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26824" />
-        <location filename="../artisanlib/main.py" line="26823" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26839" />
+        <location filename="../artisanlib/main.py" line="26838" />
         <source>CLOSE</source>
         <translation>KIINNI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26835" />
-        <location filename="../artisanlib/main.py" line="26824" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26850" />
+        <location filename="../artisanlib/main.py" line="26839" />
         <source>OPEN</source>
         <translation>AVATA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26825" />
+        <location filename="../artisanlib/main.py" line="26840" />
         <source>CONTROL</source>
         <translation type="unfinished">HALLINTA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26826" />
+        <location filename="../artisanlib/main.py" line="26841" />
         <source>DISCHARGE</source>
         <translation>PYSÄYTÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26828" />
+        <location filename="../artisanlib/main.py" line="26843" />
         <source>HEATING</source>
         <translation>LÄMMITYS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26829" />
+        <location filename="../artisanlib/main.py" line="26844" />
         <source>STIRRER</source>
         <translation>SEKOITUS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26830" />
+        <location filename="../artisanlib/main.py" line="26845" />
         <source>FILL</source>
         <translation>TÄYTTÄÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26832" />
+        <location filename="../artisanlib/main.py" line="26847" />
         <source>COOLING</source>
         <translation>JÄÄHDYTYS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/main.py" line="26852" />
         <source>STOP</source>
         <translation>LOPETTAA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26841" />
+        <location filename="../artisanlib/main.py" line="26856" />
         <source>RELEASE</source>
         <translation>PALAUTA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27508" />
+        <location filename="../artisanlib/main.py" line="27523" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
         <translation>Sopii</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27509" />
+        <location filename="../artisanlib/main.py" line="27524" />
         <source>RMSE BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27510" />
+        <location filename="../artisanlib/main.py" line="27525" />
         <source>MSE BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15893" />
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15911" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>RoR</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>@FCs</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27512" />
+        <location filename="../artisanlib/main.py" line="27527" />
         <source>Max+/Max- RoR</source>
         <translation>Max + / Max- RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27522" />
+        <location filename="../artisanlib/main.py" line="27537" />
         <source>Curve Fit Analysis</source>
         <translation>Käyrän sovitusanalyysi</translation>
     </message>
@@ -15032,104 +15037,104 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
         <translation>VIILEÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9490" />
+        <location filename="../artisanlib/canvas.py" line="9496" />
         <source>BackgroundXT</source>
         <translation>TaustaXT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9549" />
+        <location filename="../artisanlib/canvas.py" line="9555" />
         <source>BackgroundYT</source>
         <translation>TA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18120" />
-        <location filename="../artisanlib/canvas.py" line="9583" />
+        <location filename="../artisanlib/canvas.py" line="18137" />
+        <location filename="../artisanlib/canvas.py" line="9589" />
         <source>BackgroundET</source>
         <translation>TaustaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18124" />
-        <location filename="../artisanlib/canvas.py" line="9614" />
+        <location filename="../artisanlib/canvas.py" line="18141" />
+        <location filename="../artisanlib/canvas.py" line="9620" />
         <source>BackgroundBT</source>
         <translation>TaustaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9640" />
+        <location filename="../artisanlib/canvas.py" line="9646" />
         <source>BackgroundDeltaET</source>
         <translation>TaustaDeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9659" />
+        <location filename="../artisanlib/canvas.py" line="9665" />
         <source>BackgroundDeltaBT</source>
         <translation>TaustaDeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11075" />
+        <location filename="../artisanlib/canvas.py" line="11081" />
         <source>ETprojection</source>
         <translation>ETprojektio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11082" />
+        <location filename="../artisanlib/canvas.py" line="11088" />
         <source>DeltaETprojection</source>
         <translation>DeltaET-projektio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11088" />
+        <location filename="../artisanlib/canvas.py" line="11094" />
         <source>BTprojection</source>
         <translation>BT-projektio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11095" />
+        <location filename="../artisanlib/canvas.py" line="11101" />
         <source>DeltaBTprojection</source>
         <translation>DeltaBT-projektio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11099" />
+        <location filename="../artisanlib/canvas.py" line="11105" />
         <source>TIMEguide</source>
         <translation>AIKAopas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11104" />
+        <location filename="../artisanlib/canvas.py" line="11110" />
         <source>AUCguide</source>
         <translation>AUC-opas</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="103" />
-        <location filename="../artisanlib/canvas.py" line="12680" />
-        <location filename="../artisanlib/canvas.py" line="12515" />
-        <location filename="../artisanlib/canvas.py" line="11740" />
+        <location filename="../artisanlib/canvas.py" line="12689" />
+        <location filename="../artisanlib/canvas.py" line="12521" />
+        <location filename="../artisanlib/canvas.py" line="11746" />
         <source>Correction</source>
         <translation>Korjaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15685" />
+        <location filename="../artisanlib/canvas.py" line="15699" />
         <source>Event #&lt;b&gt;{0} &lt;/b&gt;</source>
         <translation>Tapahtuma # &lt;b&gt; {0} &lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15906" />
-        <location filename="../artisanlib/canvas.py" line="15897" />
+        <location filename="../artisanlib/canvas.py" line="15924" />
+        <location filename="../artisanlib/canvas.py" line="15915" />
         <source>CM</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15908" />
-        <location filename="../artisanlib/canvas.py" line="15899" />
+        <location filename="../artisanlib/canvas.py" line="15926" />
+        <location filename="../artisanlib/canvas.py" line="15917" />
         <source>FC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18091" />
+        <location filename="../artisanlib/canvas.py" line="18108" />
         <source>Designer</source>
         <translation>Suunnittelija</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18925" />
+        <location filename="../artisanlib/canvas.py" line="18942" />
         <source>BT {0} {1}/min for {2}</source>
         <translation>BT {0} {1} / min hintaan {2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18938" />
+        <location filename="../artisanlib/canvas.py" line="18955" />
         <source>ET {0} {1}/min for {2}</source>
         <translation>ET {0} {1} / min {2}</translation>
     </message>
@@ -15152,11 +15157,6 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
         <location filename="../artisanlib/cup_profile.py" line="160" />
         <source>Aspect Ratio</source>
         <translation>Kuvasuhde</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2180" />
-        <source>Score</source>
-        <translation>Pisteet</translation>
     </message>
     <message>
         <source>Open Completed Roast in Viewer</source>
@@ -15209,662 +15209,662 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
 </context><context>
     <name>MAC_APPLICATION_MENU</name>
     <message>
-        <location filename="../artisanlib/main.py" line="2017" />
+        <location filename="../artisanlib/main.py" line="2018" />
         <source>Services</source>
         <translation>Palvelut</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2018" />
+        <location filename="../artisanlib/main.py" line="2019" />
         <source>Hide {0}</source>
         <translation>Piilota {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2019" />
+        <location filename="../artisanlib/main.py" line="2020" />
         <source>Hide Others</source>
         <translation>Piilota muut</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2020" />
+        <location filename="../artisanlib/main.py" line="2021" />
         <source>Show All</source>
         <translation>Näytä kaikki</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2021" />
+        <location filename="../artisanlib/main.py" line="2022" />
         <source>Preferences...</source>
         <translation>Asetukset ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2387" />
-        <location filename="../artisanlib/main.py" line="2022" />
+        <location filename="../artisanlib/main.py" line="2388" />
+        <location filename="../artisanlib/main.py" line="2023" />
         <source>Quit {0}</source>
         <translation>Lopeta {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2710" />
-        <location filename="../artisanlib/main.py" line="2708" />
-        <location filename="../artisanlib/main.py" line="2023" />
+        <location filename="../artisanlib/main.py" line="2711" />
+        <location filename="../artisanlib/main.py" line="2709" />
+        <location filename="../artisanlib/main.py" line="2024" />
         <source>About {0}</source>
         <translation>Tietoja {0}</translation>
     </message>
 </context><context>
     <name>Marker</name>
     <message>
-        <location filename="../artisanlib/events.py" line="431" />
+        <location filename="../artisanlib/events.py" line="436" />
         <source>Circle</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="432" />
+        <location filename="../artisanlib/events.py" line="437" />
         <source>Square</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="433" />
+        <location filename="../artisanlib/events.py" line="438" />
         <source>Pentagon</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="434" />
+        <location filename="../artisanlib/events.py" line="439" />
         <source>Diamond</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="435" />
+        <location filename="../artisanlib/events.py" line="440" />
         <source>Star</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="436" />
+        <location filename="../artisanlib/events.py" line="441" />
         <source>Hexagon 1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="437" />
+        <location filename="../artisanlib/events.py" line="442" />
         <source>Hexagon 2</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="438" />
+        <location filename="../artisanlib/events.py" line="443" />
         <source>+</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="439" />
+        <location filename="../artisanlib/events.py" line="444" />
         <source>x</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="440" />
+        <location filename="../artisanlib/events.py" line="445" />
         <source>None</source>
         <translation type="unfinished">Ei mitään</translation>
     </message>
 </context><context>
     <name>Menu</name>
     <message>
-        <location filename="../artisanlib/main.py" line="4081" />
+        <location filename="../artisanlib/main.py" line="2660" />
+        <location filename="../plus/schedule.py" line="2530" />
+        <source>Schedule</source>
+        <translation>Suunnitelma</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="4082" />
         <location filename="../artisanlib/pid_dialogs.py" line="807" />
         <source>Config</source>
         <translation>Konfig</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4069" />
-        <location filename="../artisanlib/main.py" line="2328" />
+        <location filename="../artisanlib/main.py" line="4070" />
+        <location filename="../artisanlib/main.py" line="2329" />
         <location filename="../artisanlib/dashboard.py" line="314" />
         <source>Roast</source>
         <translation>Paisti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2586" />
+        <location filename="../artisanlib/main.py" line="2587" />
         <location filename="../artisanlib/dashboard.py" line="350" />
         <source>Comparator</source>
         <translation>Vertailija</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2591" />
+        <location filename="../artisanlib/main.py" line="2592" />
         <location filename="../artisanlib/dashboard.py" line="364" />
         <source>Designer</source>
         <translation>Suunnittelija</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2666" />
+        <location filename="../artisanlib/main.py" line="2667" />
         <location filename="../artisanlib/large_lcds.py" line="393" />
         <source>Main LCDs</source>
         <translation>Tärkeimmät LCD-näytöt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2672" />
+        <location filename="../artisanlib/main.py" line="2673" />
         <location filename="../artisanlib/large_lcds.py" line="560" />
         <source>Delta LCDs</source>
         <translation>Delta LCD -näytöt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2677" />
+        <location filename="../artisanlib/main.py" line="2678" />
         <location filename="../artisanlib/large_lcds.py" line="614" />
         <source>PID LCDs</source>
         <translation>PID-LCD-näytöt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2682" />
+        <location filename="../artisanlib/main.py" line="2683" />
         <location filename="../artisanlib/large_lcds.py" line="662" />
         <source>Extra LCDs</source>
         <translation>Ylimääräiset LCD-näytöt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2687" />
+        <location filename="../artisanlib/main.py" line="2688" />
         <location filename="../artisanlib/large_lcds.py" line="784" />
         <source>Phases LCDs</source>
         <translation>Vaihe LCD-näytöt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2692" />
+        <location filename="../artisanlib/main.py" line="2693" />
         <location filename="../artisanlib/large_lcds.py" line="890" />
         <source>Scale LCDs</source>
         <translation>Skaalatut LCD-näytöt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5449" />
-        <location filename="../artisanlib/main.py" line="2039" />
+        <location filename="../artisanlib/main.py" line="5451" />
+        <location filename="../artisanlib/main.py" line="2040" />
         <source>New</source>
         <translation>Uusi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2043" />
+        <location filename="../artisanlib/main.py" line="2044" />
         <source>Open...</source>
         <translation>Avata...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2050" />
+        <location filename="../artisanlib/main.py" line="2051" />
         <source>Open Recent</source>
         <translation>Avaa Viimeaikaiset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2060" />
+        <location filename="../artisanlib/main.py" line="2061" />
         <source>Import</source>
         <translation>Tuonti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2147" />
+        <location filename="../artisanlib/main.py" line="2148" />
         <source>Convert From</source>
         <translation>Muunna lähteestä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2201" />
+        <location filename="../artisanlib/main.py" line="2202" />
         <source>Save</source>
         <translation>Tallentaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2207" />
+        <location filename="../artisanlib/main.py" line="2208" />
         <source>Save As...</source>
         <translation>Tallenna nimellä...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2214" />
+        <location filename="../artisanlib/main.py" line="2215" />
         <source>Save a Copy As...</source>
         <translation>Tallenna kopio nimellä ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2217" />
+        <location filename="../artisanlib/main.py" line="2218" />
         <source>Export</source>
         <translation>Viedä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2260" />
-        <location filename="../artisanlib/main.py" line="2220" />
+        <location filename="../artisanlib/main.py" line="2261" />
+        <location filename="../artisanlib/main.py" line="2221" />
         <source>artisan CSV...</source>
         <translation>käsityöläinen CSV...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2264" />
-        <location filename="../artisanlib/main.py" line="2224" />
+        <location filename="../artisanlib/main.py" line="2265" />
+        <location filename="../artisanlib/main.py" line="2225" />
         <source>artisan JSON...</source>
         <translation>käsityöläinen JSON...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2365" />
-        <location filename="../artisanlib/main.py" line="2350" />
-        <location filename="../artisanlib/main.py" line="2284" />
-        <location filename="../artisanlib/main.py" line="2230" />
+        <location filename="../artisanlib/main.py" line="2366" />
+        <location filename="../artisanlib/main.py" line="2351" />
+        <location filename="../artisanlib/main.py" line="2285" />
+        <location filename="../artisanlib/main.py" line="2231" />
         <source>Excel...</source>
         <translation>Excel ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2248" />
+        <location filename="../artisanlib/main.py" line="2249" />
         <source>Convert To</source>
         <translation>Muuntaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2250" />
+        <location filename="../artisanlib/main.py" line="2251" />
         <source>Fahrenheit...</source>
         <translation>Fahrenheit ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2254" />
+        <location filename="../artisanlib/main.py" line="2255" />
         <source>Celsius...</source>
         <translation>Celsius ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2319" />
-        <location filename="../artisanlib/main.py" line="2290" />
+        <location filename="../artisanlib/main.py" line="2320" />
+        <location filename="../artisanlib/main.py" line="2291" />
         <source>PNG...</source>
         <translation>PNG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2294" />
+        <location filename="../artisanlib/main.py" line="2295" />
         <source>JPEG...</source>
         <translation>JPEG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2298" />
+        <location filename="../artisanlib/main.py" line="2299" />
         <source>SVG...</source>
         <translation>SVG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2370" />
-        <location filename="../artisanlib/main.py" line="2356" />
-        <location filename="../artisanlib/main.py" line="2341" />
-        <location filename="../artisanlib/main.py" line="2330" />
-        <location filename="../artisanlib/main.py" line="2302" />
+        <location filename="../artisanlib/main.py" line="2371" />
+        <location filename="../artisanlib/main.py" line="2357" />
+        <location filename="../artisanlib/main.py" line="2342" />
+        <location filename="../artisanlib/main.py" line="2331" />
+        <location filename="../artisanlib/main.py" line="2303" />
         <source>PDF...</source>
         <translation>PDF ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2306" />
+        <location filename="../artisanlib/main.py" line="2307" />
         <source>Roast Report PDF...</source>
         <translation>Paahtoraportti PDF...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2310" />
+        <location filename="../artisanlib/main.py" line="2311" />
         <source>Save Graph</source>
         <translation>Tallenna kaavio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2327" />
+        <location filename="../artisanlib/main.py" line="2328" />
         <source>Report</source>
         <translation>Raportti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2359" />
-        <location filename="../artisanlib/main.py" line="2344" />
-        <location filename="../artisanlib/main.py" line="2334" />
+        <location filename="../artisanlib/main.py" line="2360" />
+        <location filename="../artisanlib/main.py" line="2345" />
+        <location filename="../artisanlib/main.py" line="2335" />
         <source>Web...</source>
         <translation>Verkko ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2339" />
+        <location filename="../artisanlib/main.py" line="2340" />
         <source>Batches</source>
         <translation>Erät</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2362" />
-        <location filename="../artisanlib/main.py" line="2347" />
+        <location filename="../artisanlib/main.py" line="2363" />
+        <location filename="../artisanlib/main.py" line="2348" />
         <source>CSV...</source>
         <translation>CSV ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2354" />
+        <location filename="../artisanlib/main.py" line="2355" />
         <source>Ranking</source>
         <translation>Sijoitus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2377" />
+        <location filename="../artisanlib/main.py" line="2378" />
         <source>Print...</source>
         <translation>Tulosta...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2393" />
+        <location filename="../artisanlib/main.py" line="2394" />
         <source>Cut</source>
         <translation>Leikata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2396" />
+        <location filename="../artisanlib/main.py" line="2397" />
         <source>Copy</source>
         <translation>Kopio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2399" />
+        <location filename="../artisanlib/main.py" line="2400" />
         <source>Paste</source>
         <translation>Liitä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2404" />
+        <location filename="../artisanlib/main.py" line="2405" />
         <source>Properties...</source>
         <translation>Ominaisuudet ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2409" />
+        <location filename="../artisanlib/main.py" line="2410" />
         <source>Template...</source>
         <translation>Mallipohja...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2413" />
+        <location filename="../artisanlib/main.py" line="2414" />
         <source>Cup Profile...</source>
         <translation>Kupin profiili ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2416" />
+        <location filename="../artisanlib/main.py" line="2417" />
         <source>Switch Profiles</source>
         <translation>Vaihda profiileja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2420" />
+        <location filename="../artisanlib/main.py" line="2421" />
         <source>Switch ET&lt;-&gt;BT</source>
         <translation>Vaihda ET &lt;-&gt; BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2426" />
+        <location filename="../artisanlib/main.py" line="2427" />
         <source>Machine</source>
         <translation>Kone</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2431" />
+        <location filename="../artisanlib/main.py" line="2432" />
         <source>Machine Display Name</source>
         <translation>Koneen näyttönimi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2434" />
+        <location filename="../artisanlib/main.py" line="2435" />
         <source>Device...</source>
         <translation>Laite...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2438" />
+        <location filename="../artisanlib/main.py" line="2439" />
         <source>Port...</source>
         <translation>Satama ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2441" />
+        <location filename="../artisanlib/main.py" line="2442" />
         <source>Sampling...</source>
         <translation>Näytteenotto...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2444" />
+        <location filename="../artisanlib/main.py" line="2445" />
         <source>Curves...</source>
         <translation>Käyrät ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2448" />
+        <location filename="../artisanlib/main.py" line="2449" />
         <source>Events...</source>
         <translation>Tapahtumat...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2452" />
+        <location filename="../artisanlib/main.py" line="2453" />
         <source>Alarms...</source>
         <translation>Hälytykset ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2460" />
+        <location filename="../artisanlib/main.py" line="2461" />
         <source>Phases...</source>
         <translation>Vaiheet ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2463" />
+        <location filename="../artisanlib/main.py" line="2464" />
         <source>Statistics...</source>
         <translation>Tilastot ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2466" />
+        <location filename="../artisanlib/main.py" line="2467" />
         <source>Axes...</source>
         <translation>Kirveet ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2470" />
+        <location filename="../artisanlib/main.py" line="2471" />
         <source>Colors...</source>
         <translation>Värit ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2473" />
+        <location filename="../artisanlib/main.py" line="2474" />
         <source>Themes</source>
         <translation>Teemat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2479" />
+        <location filename="../artisanlib/main.py" line="2480" />
         <source>Autosave...</source>
         <translation>Automaattinen tallennus ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2482" />
+        <location filename="../artisanlib/main.py" line="2483" />
         <source>Batch...</source>
         <translation>Erä ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2485" />
+        <location filename="../artisanlib/main.py" line="2486" />
         <source>Temperature</source>
         <translation>Lämpötila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2489" />
+        <location filename="../artisanlib/main.py" line="2490" />
         <source>Fahrenheit Mode</source>
         <translation>Fahrenheit-tila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2492" />
+        <location filename="../artisanlib/main.py" line="2493" />
         <source>Celsius Mode</source>
         <translation>Celsius-tila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2496" />
+        <location filename="../artisanlib/main.py" line="2497" />
         <source>Language</source>
         <translation>Kieli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4271" />
-        <location filename="../artisanlib/main.py" line="2539" />
+        <location filename="../artisanlib/main.py" line="4272" />
+        <location filename="../artisanlib/main.py" line="2540" />
         <source>Mode</source>
         <translation type="unfinished">Tila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4265" />
-        <location filename="../artisanlib/main.py" line="2540" />
+        <location filename="../artisanlib/main.py" line="4266" />
+        <location filename="../artisanlib/main.py" line="2541" />
         <source>Production</source>
         <translation>Tuotanto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4269" />
-        <location filename="../artisanlib/main.py" line="2546" />
+        <location filename="../artisanlib/main.py" line="4270" />
+        <location filename="../artisanlib/main.py" line="2547" />
         <source>Standard</source>
         <translation type="unfinished">Vakio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4267" />
-        <location filename="../artisanlib/main.py" line="2552" />
+        <location filename="../artisanlib/main.py" line="4268" />
+        <location filename="../artisanlib/main.py" line="2553" />
         <source>Expert</source>
         <translation>Asiantuntija</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2561" />
+        <location filename="../artisanlib/main.py" line="2562" />
         <source>Analyzer</source>
         <translation>Analysaattori</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2562" />
+        <location filename="../artisanlib/main.py" line="2563" />
         <source>Auto All</source>
         <translation>Automaattinen kaikki</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2573" />
-        <location filename="../artisanlib/main.py" line="2570" />
-        <location filename="../artisanlib/main.py" line="2567" />
+        <location filename="../artisanlib/main.py" line="2574" />
+        <location filename="../artisanlib/main.py" line="2571" />
+        <location filename="../artisanlib/main.py" line="2568" />
         <source>Fit BT to</source>
         <translation>Sovita BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2577" />
+        <location filename="../artisanlib/main.py" line="2578" />
         <source>Fit BT to Bkgnd</source>
         <translation>Asenna BT Bkgnd: hen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2581" />
+        <location filename="../artisanlib/main.py" line="2582" />
         <source>Clear results</source>
         <translation>Selkeät tulokset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2596" />
+        <location filename="../artisanlib/main.py" line="2597" />
         <source>Simulator</source>
         <translation>Simulaattori</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2601" />
+        <location filename="../artisanlib/main.py" line="2602" />
         <source>Wheel Graph</source>
         <translation>Pyörän kaavio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2606" />
+        <location filename="../artisanlib/main.py" line="2607" />
         <source>Transposer</source>
         <translation>Transponoija</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2609" />
+        <location filename="../artisanlib/main.py" line="2610" />
         <source>Convert Profile Temperature</source>
         <translation>Muunna profiilin lämpötila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2610" />
+        <location filename="../artisanlib/main.py" line="2611" />
         <source>Convert to Fahrenheit</source>
         <translation>Muunna fahrenheitiksi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2613" />
+        <location filename="../artisanlib/main.py" line="2614" />
         <source>Convert to Celsius</source>
         <translation>Muunna Celsiukseksi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2624" />
+        <location filename="../artisanlib/main.py" line="2625" />
         <source>Calculator</source>
         <translation>Laskin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2629" />
+        <location filename="../artisanlib/main.py" line="2630" />
         <source>Controls</source>
         <translation>Ohjaimet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2635" />
+        <location filename="../artisanlib/main.py" line="2636" />
         <source>Readings</source>
         <translation>Lukemat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2641" />
+        <location filename="../artisanlib/main.py" line="2642" />
         <source>Events Editor</source>
         <translation>Tapahtumaeditori</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2647" />
+        <location filename="../artisanlib/main.py" line="2648" />
         <source>Buttons</source>
         <translation>Painikkeet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2653" />
+        <location filename="../artisanlib/main.py" line="2654" />
         <source>Sliders</source>
         <translation>Liukusäätimet</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2530" />
-        <location filename="../artisanlib/main.py" line="2659" />
-        <source>Schedule</source>
-        <translation>Suunnitelma</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="2697" />
+        <location filename="../artisanlib/main.py" line="2698" />
         <source>Full Screen</source>
         <translation>Koko näyttö</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2716" />
+        <location filename="../artisanlib/main.py" line="2717" />
         <source>About Qt</source>
         <translation>Tietoa henkilöstä Qt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2720" />
+        <location filename="../artisanlib/main.py" line="2721" />
         <source>Documentation</source>
         <translation>Dokumentointi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2726" />
+        <location filename="../artisanlib/main.py" line="2727" />
         <source>Keyboard Shortcuts</source>
         <translation>Pikanäppäimet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2729" />
+        <location filename="../artisanlib/main.py" line="2730" />
         <source>Check for Updates</source>
         <translation>Tarkista päivitykset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2733" />
+        <location filename="../artisanlib/main.py" line="2734" />
         <source>Errors</source>
         <translation>Virheet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2736" />
+        <location filename="../artisanlib/main.py" line="2737" />
         <source>Messages</source>
         <translation>Viestit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2739" />
+        <location filename="../artisanlib/main.py" line="2740" />
         <source>Serial</source>
         <translation>Sarja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2743" />
+        <location filename="../artisanlib/main.py" line="2744" />
         <source>Platform</source>
         <translation>Alusta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2749" />
+        <location filename="../artisanlib/main.py" line="2750" />
         <source>Load Settings...</source>
         <translation>Lataa asetukset ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2753" />
+        <location filename="../artisanlib/main.py" line="2754" />
         <source>Load Recent Settings</source>
         <translation>Lataa viimeisimmät asetukset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2758" />
+        <location filename="../artisanlib/main.py" line="2759" />
         <source>Save Settings...</source>
         <translation>Tallenna asetukset...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2762" />
+        <location filename="../artisanlib/main.py" line="2763" />
         <source>Factory Reset</source>
         <translation>Tehdasasetusten palautus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4033" />
+        <location filename="../artisanlib/main.py" line="4034" />
         <source>File</source>
         <translation>Tiedosto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4062" />
+        <location filename="../artisanlib/main.py" line="4063" />
         <source>Edit</source>
         <translation>Muokata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4119" />
+        <location filename="../artisanlib/main.py" line="4120" />
         <source>Tools</source>
         <translation>Työkalut</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4138" />
+        <location filename="../artisanlib/main.py" line="4139" />
         <source>View</source>
         <translation>Näytä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4173" />
+        <location filename="../artisanlib/main.py" line="4174" />
         <source>Help</source>
         <translation>auta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5952" />
+        <location filename="../artisanlib/main.py" line="5956" />
         <source>Load Theme...</source>
         <translation>Lataa teema ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5956" />
+        <location filename="../artisanlib/main.py" line="5960" />
         <source>Save Theme...</source>
         <translation>Tallenna teema ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24792" />
-        <location filename="../artisanlib/main.py" line="24791" />
+        <location filename="../artisanlib/main.py" line="24807" />
+        <location filename="../artisanlib/main.py" line="24806" />
         <source>Machine Name</source>
         <translation>Koneen nimi</translation>
     </message>
@@ -15895,6 +15895,63 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
 </context><context>
     <name>Message</name>
     <message>
+        <location filename="../plus/schedule.py" line="1563" />
+        <source>Register the currently loaded roast profile in the selected entry.
+This will overwrite some roast properties.</source>
+        <translation>Rekisteröi parhaillaan ladattu paahtoprofiili valittuun merkintään.
+Tämä korvaa osan paahto-ominaisuuksista.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="1564" />
+        <source>Register Roast</source>
+        <translation>Rekisteröidy Roast</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2587" />
+        <source>Scheduler started</source>
+        <translation>Aikataulu käynnistyi</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2957" />
+        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
+        <translation>Paahtopaistien aikataulu ei muutu aikatauluikkunan ollessa suljettuna.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2958" />
+        <source>Close Scheduler</source>
+        <translation>Sulje ajastin</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3016" />
+        <source>Scheduler stopped</source>
+        <translation>Ajastin pysähtyi</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3748" />
+        <location filename="../plus/schedule.py" line="3327" />
+        <source>Updating completed roast properties failed</source>
+        <translation>Valmiiden paahtoominaisuuksien päivittäminen epäonnistui</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3920" />
+        <location filename="../plus/schedule.py" line="3446" />
+        <source>1 batch</source>
+        <translation>1 erä</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3935" />
+        <location filename="../plus/schedule.py" line="3926" />
+        <location filename="../plus/schedule.py" line="3454" />
+        <location filename="../plus/schedule.py" line="3448" />
+        <source>{} batches</source>
+        <translation>{} erää</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3814" />
+        <source>Fetching completed roast properties failed</source>
+        <translation>Valmiiden paahtoominaisuuksien nouto epäonnistui</translation>
+    </message>
+    <message>
         <location filename="../artisanlib/axis.py" line="924" />
         <source>xlimit = ({2},{3}) ylimit = ({0},{1}) zlimit = ({4},{5})</source>
         <translation type="unfinished" />
@@ -15910,56 +15967,56 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
         <translation>Pyöräkaavio tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19067" />
+        <location filename="../artisanlib/canvas.py" line="19084" />
         <location filename="../artisanlib/wheels.py" line="830" />
         <source>Open Wheel Graph</source>
         <translation>Avaa Wheel Graph</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13131" />
-        <location filename="../artisanlib/canvas.py" line="13114" />
-        <location filename="../artisanlib/canvas.py" line="13101" />
-        <location filename="../artisanlib/canvas.py" line="13088" />
-        <location filename="../artisanlib/canvas.py" line="13082" />
-        <location filename="../artisanlib/canvas.py" line="13061" />
-        <location filename="../artisanlib/canvas.py" line="13053" />
-        <location filename="../artisanlib/canvas.py" line="13038" />
-        <location filename="../artisanlib/canvas.py" line="13019" />
-        <location filename="../artisanlib/main.py" line="4301" />
+        <location filename="../artisanlib/canvas.py" line="13143" />
+        <location filename="../artisanlib/canvas.py" line="13126" />
+        <location filename="../artisanlib/canvas.py" line="13113" />
+        <location filename="../artisanlib/canvas.py" line="13100" />
+        <location filename="../artisanlib/canvas.py" line="13094" />
+        <location filename="../artisanlib/canvas.py" line="13073" />
+        <location filename="../artisanlib/canvas.py" line="13065" />
+        <location filename="../artisanlib/canvas.py" line="13050" />
+        <location filename="../artisanlib/canvas.py" line="13031" />
+        <location filename="../artisanlib/main.py" line="4302" />
         <location filename="../artisanlib/mqttport.py" line="101" />
-        <location filename="../artisanlib/comm.py" line="1867" />
-        <location filename="../artisanlib/comm.py" line="1122" />
-        <location filename="../artisanlib/wsport.py" line="293" />
+        <location filename="../artisanlib/comm.py" line="1871" />
+        <location filename="../artisanlib/comm.py" line="1126" />
+        <location filename="../artisanlib/wsport.py" line="296" />
         <source>{} connected</source>
         <translation>{} yhdistetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13132" />
-        <location filename="../artisanlib/canvas.py" line="13115" />
-        <location filename="../artisanlib/canvas.py" line="13102" />
-        <location filename="../artisanlib/canvas.py" line="13089" />
-        <location filename="../artisanlib/canvas.py" line="13083" />
-        <location filename="../artisanlib/canvas.py" line="13062" />
-        <location filename="../artisanlib/canvas.py" line="13054" />
-        <location filename="../artisanlib/canvas.py" line="13039" />
-        <location filename="../artisanlib/canvas.py" line="13020" />
-        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/canvas.py" line="13144" />
+        <location filename="../artisanlib/canvas.py" line="13127" />
+        <location filename="../artisanlib/canvas.py" line="13114" />
+        <location filename="../artisanlib/canvas.py" line="13101" />
+        <location filename="../artisanlib/canvas.py" line="13095" />
+        <location filename="../artisanlib/canvas.py" line="13074" />
+        <location filename="../artisanlib/canvas.py" line="13066" />
+        <location filename="../artisanlib/canvas.py" line="13051" />
+        <location filename="../artisanlib/canvas.py" line="13032" />
+        <location filename="../artisanlib/main.py" line="4309" />
         <location filename="../artisanlib/mqttport.py" line="129" />
-        <location filename="../artisanlib/comm.py" line="1868" />
-        <location filename="../artisanlib/comm.py" line="1123" />
-        <location filename="../artisanlib/wsport.py" line="344" />
-        <location filename="../artisanlib/wsport.py" line="329" />
-        <location filename="../artisanlib/wsport.py" line="322" />
+        <location filename="../artisanlib/comm.py" line="1872" />
+        <location filename="../artisanlib/comm.py" line="1127" />
+        <location filename="../artisanlib/wsport.py" line="347" />
+        <location filename="../artisanlib/wsport.py" line="332" />
+        <location filename="../artisanlib/wsport.py" line="325" />
         <source>{} disconnected</source>
         <translation>{} katkaistu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27949" />
-        <location filename="../artisanlib/main.py" line="15667" />
-        <location filename="../artisanlib/main.py" line="14738" />
-        <location filename="../artisanlib/main.py" line="14714" />
-        <location filename="../artisanlib/main.py" line="13845" />
-        <location filename="../artisanlib/comparator.py" line="2073" />
+        <location filename="../artisanlib/main.py" line="27964" />
+        <location filename="../artisanlib/main.py" line="15672" />
+        <location filename="../artisanlib/main.py" line="14743" />
+        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="13850" />
+        <location filename="../artisanlib/comparator.py" line="2074" />
         <source>Invalid artisan format</source>
         <translation>Virheellinen artesaanimuoto</translation>
     </message>
@@ -15969,203 +16026,203 @@ Vähemmän solmuja: yksinkertaisempi käyrä, mutta yksityiskohtia voi kadota</t
         <translation>Kuormausramppi / liotuspöytä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1546" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1547" />
         <source>Save Ramp/Soak Table</source>
         <translation>Tallenna ramppi/vesipöytä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4452" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4446" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4416" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4410" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2517" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2511" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2505" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2499" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2493" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2487" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2481" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2475" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4498" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4486" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4474" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4462" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4450" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4438" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4414" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2563" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2539" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2515" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2503" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>OFF</source>
         <translation>VINOSSA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
         <location filename="../artisanlib/pid_dialogs.py" line="4466" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
         <location filename="../artisanlib/pid_dialogs.py" line="4460" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
         <location filename="../artisanlib/pid_dialogs.py" line="4418" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
         <location filename="../artisanlib/pid_dialogs.py" line="4412" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
         <location filename="../artisanlib/pid_dialogs.py" line="2531" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
         <location filename="../artisanlib/pid_dialogs.py" line="2525" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
         <location filename="../artisanlib/pid_dialogs.py" line="2483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
         <location filename="../artisanlib/pid_dialogs.py" line="2477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>CONTINUOUS CONTROL</source>
         <translation>JATKUVA HALLINTA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4488" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4482" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4476" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4470" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4464" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4458" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2565" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2559" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2553" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2547" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2541" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2535" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2529" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2523" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4504" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4492" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4480" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4468" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4456" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4444" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4420" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2557" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2545" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2533" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2521" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2509" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2497" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2485" />
         <source>ON</source>
         <translation>PÄÄLLÄ</translation>
     </message>
     <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
         <location filename="../artisanlib/pid_dialogs.py" line="4502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
         <location filename="../artisanlib/pid_dialogs.py" line="4496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
         <location filename="../artisanlib/pid_dialogs.py" line="4454" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
         <location filename="../artisanlib/pid_dialogs.py" line="4448" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
         <location filename="../artisanlib/pid_dialogs.py" line="2567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
         <location filename="../artisanlib/pid_dialogs.py" line="2561" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
         <location filename="../artisanlib/pid_dialogs.py" line="2519" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
         <location filename="../artisanlib/pid_dialogs.py" line="2513" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
         <source>STANDBY MODE</source>
         <translation>VALMIUSTILA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2571" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
         <source>The rampsoak-mode tells how to start and end the ramp/soak</source>
         <translation>Rampsoak-tila kertoo kuinka ramppi/soak aloitetaan ja lopetetaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
         <source>Your rampsoak mode in this pid is:</source>
         <translation>Rampsoak-tilasi tässä pid:ssä on:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2574" />
         <source>Mode = {0}</source>
         <translation>Tila = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2575" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
         <source>Start to run from PV value: {0}</source>
         <translation>Aloita suoritus PV-arvosta: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
         <source>End output status at the end of ramp/soak: {0}</source>
         <translation>Lähtötilan lopputila rampin/saakin lopussa: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
         <source>Output status while ramp/soak operation set to OFF: {0}</source>
         <translation>Ulostulon tila ramppi-/soak-toiminnon ollessa OFF: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2579" />
         <source>
 Repeat Operation at the end: {0}</source>
         <translation>
 Toista toiminto lopussa: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2580" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
         <source>Recommended Mode = 0</source>
         <translation>Suositeltu tila = 0</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
         <source>If you need to change it, change it now and come back later</source>
         <translation>Jos sinun on vaihdettava se, vaihda se nyt ja palaa myöhemmin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
         <source>Use the Parameter Loader Software by Fuji if you need to
 
 </source>
@@ -16174,281 +16231,281 @@ Toista toiminto lopussa: {0}</translation>
 </translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2584" />
         <source>Continue?</source>
         <translation>Jatkaa?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4696" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2591" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4697" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2592" />
         <source>Ramp Soak start-end mode</source>
         <translation>Ramp Soak aloitus-loppu -tila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3479" />
         <source>Load PID Settings</source>
         <translation>Lataa PID-asetukset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3560" />
         <source>Error writing PID RS value {0}</source>
         <translation>Virhe kirjoitettaessa PID RS -arvoa {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3570" />
         <source>Save PID Settings</source>
         <translation>Tallenna PID-asetukset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3782" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
         <source>Current sv = {0}. Change now to sv = {1}?</source>
         <translation>Nykyinen sv = {0}. Vaihdetaanko nyt muotoon sv = {1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3870" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3784" />
         <source>Change svN</source>
         <translation>Vaihda svN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3868" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
         <source>Current pid = {0}. Change now to pid ={1}?</source>
         <translation>Nykyinen pid = {0}. Vaihda nyt arvoon pid ={1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4019" />
+        <location filename="../artisanlib/comm.py" line="4023" />
         <source>Phidget Temperature Sensor IR attached</source>
         <translation>Phidget-lämpötila-anturi IR kiinnitetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4022" />
+        <location filename="../artisanlib/comm.py" line="4026" />
         <source>Phidget Temperature Sensor 1-input attached</source>
         <translation>Phidget-lämpötila-anturi 1-sisääntulo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4025" />
+        <location filename="../artisanlib/comm.py" line="4029" />
         <source>Phidget Isolated Thermocouple 1-input attached</source>
         <translation>Phidget Isolated Thermouple 1-tuloliitin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4031" />
+        <location filename="../artisanlib/comm.py" line="4035" />
         <source>Phidget VINT RTD 1-input attached</source>
         <translation>Phidget VINT RTD 1-tulo liitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4043" />
+        <location filename="../artisanlib/comm.py" line="4047" />
         <source>Phidget Temperature Sensor IR detached</source>
         <translation>Phidget-lämpötila-anturi IR irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4045" />
+        <location filename="../artisanlib/comm.py" line="4049" />
         <source>Phidget Temperature Sensor 1-input detached</source>
         <translation>Phidget-lämpötila-anturin 1-tulo irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4047" />
+        <location filename="../artisanlib/comm.py" line="4051" />
         <source>Phidget Isolated Thermocouple 1-input detached</source>
         <translation>Phidget Isolated Thermocouple 1-tulo irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4049" />
+        <location filename="../artisanlib/comm.py" line="4053" />
         <source>Phidget VINT RTD 1-input detached</source>
         <translation>Phidget VINT RTD 1-tulo irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4337" />
+        <location filename="../artisanlib/comm.py" line="4341" />
         <source>Phidget Temperature Sensor 4-input attached</source>
         <translation>Phidget-lämpötila-anturi 4-tuloinen kiinnitetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4348" />
+        <location filename="../artisanlib/comm.py" line="4352" />
         <source>Phidget Temperature Sensor 4-input detached</source>
         <translation>Phidget-lämpötila-anturi 4-tuloinen irti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4648" />
+        <location filename="../artisanlib/comm.py" line="4652" />
         <source>Phidget 1046 attached</source>
         <translation>Phidget 1046 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4650" />
+        <location filename="../artisanlib/comm.py" line="4654" />
         <source>Phidget DAQ1500 attached</source>
         <translation>Phidget DAQ1500 liitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4662" />
+        <location filename="../artisanlib/comm.py" line="4666" />
         <source>Phidget 1046 detached</source>
         <translation>Phidget 1046 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4664" />
+        <location filename="../artisanlib/comm.py" line="4668" />
         <source>Phidget DAQ1500 detached</source>
         <translation>Phidget DAQ1500 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6347" />
+        <location filename="../artisanlib/comm.py" line="6351" />
         <source>Phidget IO 2/2/2 attached</source>
         <translation>Phidget IO 2/2/2 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6349" />
+        <location filename="../artisanlib/comm.py" line="6353" />
         <source>Phidget IO 6/6/6 attached</source>
         <translation>Phidget IO 6/6/6 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6351" />
+        <location filename="../artisanlib/comm.py" line="6355" />
         <source>Phidget IO 8/8/8 attached</source>
         <translation>Phidget IO 8/8/8 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6353" />
+        <location filename="../artisanlib/comm.py" line="6357" />
         <source>Phidget DAQ1000 attached</source>
         <translation>Phidget DAQ1000 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6355" />
+        <location filename="../artisanlib/comm.py" line="6359" />
         <source>Phidget DAQ1200 attached</source>
         <translation>Phidget DAQ1200 liitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6357" />
+        <location filename="../artisanlib/comm.py" line="6361" />
         <source>Phidget DAQ1300 attached</source>
         <translation>Phidget DAQ1300 liitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6359" />
+        <location filename="../artisanlib/comm.py" line="6363" />
         <source>Phidget DAQ1301 attached</source>
         <translation>Phidget DAQ1301 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6361" />
+        <location filename="../artisanlib/comm.py" line="6365" />
         <source>Phidget DAQ1400 attached</source>
         <translation>Phidget DAQ1400 liitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6363" />
+        <location filename="../artisanlib/comm.py" line="6367" />
         <source>Phidget VCP1000 attached</source>
         <translation>Phidget VCP1000 liitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6365" />
+        <location filename="../artisanlib/comm.py" line="6369" />
         <source>Phidget VCP1001 attached</source>
         <translation>Phidget VCP1001 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6367" />
+        <location filename="../artisanlib/comm.py" line="6371" />
         <source>Phidget VCP1002 attached</source>
         <translation>Phidget VCP1002 liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6369" />
+        <location filename="../artisanlib/comm.py" line="6373" />
         <source>Phidget IO attached</source>
         <translation>Phidget IO liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6381" />
+        <location filename="../artisanlib/comm.py" line="6385" />
         <source>Phidget IO 2/2/2 detached</source>
         <translation>Phidget IO 2/2/2 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6383" />
+        <location filename="../artisanlib/comm.py" line="6387" />
         <source>Phidget IO 6/6/6 detached</source>
         <translation>Phidget IO 6/6/6 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6385" />
+        <location filename="../artisanlib/comm.py" line="6389" />
         <source>Phidget IO 8/8/8 detached</source>
         <translation>Phidget IO 8/8/8 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6387" />
+        <location filename="../artisanlib/comm.py" line="6391" />
         <source>Phidget DAQ1000 detached</source>
         <translation>Phidget DAQ1000 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6389" />
+        <location filename="../artisanlib/comm.py" line="6393" />
         <source>Phidget DAQ1200 detached</source>
         <translation>Phidget DAQ1200 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6391" />
+        <location filename="../artisanlib/comm.py" line="6395" />
         <source>Phidget DAQ1300 detached</source>
         <translation>Phidget DAQ1300 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6393" />
+        <location filename="../artisanlib/comm.py" line="6397" />
         <source>Phidget DAQ1301 detached</source>
         <translation>Phidget DAQ1301 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6395" />
+        <location filename="../artisanlib/comm.py" line="6399" />
         <source>Phidget DAQ1400 detached</source>
         <translation>Phidget DAQ1400 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6397" />
+        <location filename="../artisanlib/comm.py" line="6401" />
         <source>Phidget VCP1000 detached</source>
         <translation>Phidget VCP1000 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6399" />
+        <location filename="../artisanlib/comm.py" line="6403" />
         <source>Phidget VCP1001 detached</source>
         <translation>Phidget VCP1001 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6401" />
+        <location filename="../artisanlib/comm.py" line="6405" />
         <source>Phidget VCP1002 detached</source>
         <translation>Phidget VCP1002 irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6403" />
+        <location filename="../artisanlib/comm.py" line="6407" />
         <source>Phidget IO detached</source>
         <translation>Phidget IO irrotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6708" />
+        <location filename="../artisanlib/comm.py" line="6712" />
         <source>Yocto Thermocouple attached</source>
         <translation>Yocto-lämpöpari kiinnitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6710" />
+        <location filename="../artisanlib/comm.py" line="6714" />
         <source>Yocto IR attached</source>
         <translation>Yocto IR kiinnitetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6767" />
+        <location filename="../artisanlib/comm.py" line="6771" />
         <source>Yocto PT100 attached</source>
         <translation>Yocto PT100 kiinnitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6868" />
-        <location filename="../artisanlib/comm.py" line="6806" />
+        <location filename="../artisanlib/comm.py" line="6872" />
+        <location filename="../artisanlib/comm.py" line="6810" />
         <source>Yocto Sensor attached</source>
         <translation>Yocto-anturi kiinnitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6812" />
+        <location filename="../artisanlib/comm.py" line="6816" />
         <source>Yocto Watt Power attached</source>
         <translation>Yocto Watt Power kiinnitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6818" />
+        <location filename="../artisanlib/comm.py" line="6822" />
         <source>Yocto Watt Energy attached</source>
         <translation>Yocto Watt Energy liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6835" />
+        <location filename="../artisanlib/comm.py" line="6839" />
         <source>Yocto Watt Voltage attached</source>
         <translation>Yocto Watt -jännite kiinnitettynä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6852" />
+        <location filename="../artisanlib/comm.py" line="6856" />
         <source>Yocto Watt Current attached</source>
         <translation>Yocto Watt -virta liitteenä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7137" />
+        <location filename="../artisanlib/comm.py" line="7141" />
         <source>TC4 initialized</source>
         <translation>TC4 alustettu</translation>
     </message>
@@ -16472,23 +16529,23 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
 HUOMIO: Tallennetut tiedot poistetaan ilman vahvistusta.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2164" />
+        <location filename="../artisanlib/events.py" line="2169" />
         <source>Load Palettes</source>
         <translation>Lataa paletit</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="699" />
-        <location filename="../artisanlib/events.py" line="3184" />
+        <location filename="../artisanlib/events.py" line="3189" />
         <source>Event Button table copied to clipboard</source>
         <translation>Tapahtumapainiketaulukko kopioitiin leikepöydälle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3954" />
+        <location filename="../artisanlib/events.py" line="3965" />
         <source>Event configuration saved</source>
         <translation>Tapahtuman määritykset tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3968" />
+        <location filename="../artisanlib/events.py" line="3979" />
         <source>Found empty event type box</source>
         <translation>Tyhjä tapahtumatyyppiruutu löytyi</translation>
     </message>
@@ -16523,7 +16580,7 @@ HUOMIO: Tallennetut tiedot poistetaan ilman vahvistusta.</translation>
         <translation>Toistotuki asetettu PÄÄLLE {0} sekunnin kohdalla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12615" />
+        <location filename="../artisanlib/main.py" line="12616" />
         <location filename="../artisanlib/background.py" line="899" />
         <source>Load Background Roast Template</source>
         <translation>Lataa taustapaahtomalli</translation>
@@ -16750,13 +16807,13 @@ HUOMIO: Tallennetut tiedot poistetaan ilman vahvistusta.</translation>
         <translation>Tiukka näytteenottoväli saattaa johtaa epävakauteen joissakin koneissa. Suosittelemme vähintään 1 s.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27755" />
+        <location filename="../artisanlib/main.py" line="27770" />
         <location filename="../artisanlib/curves.py" line="1888" />
         <source>Incompatible variables found in {}</source>
         <translation>Yhteensopimattomia muuttujia löytyi {}:stä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27756" />
+        <location filename="../artisanlib/main.py" line="27771" />
         <location filename="../artisanlib/curves.py" line="1889" />
         <source>Assignment problem</source>
         <translation>Tehtävä ongelma</translation>
@@ -16802,8 +16859,8 @@ HUOMIO: Tallennetut tiedot poistetaan ilman vahvistusta.</translation>
         <translation>S7-yhteys epäonnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5823" />
-        <location filename="../artisanlib/main.py" line="5630" />
+        <location filename="../artisanlib/main.py" line="5827" />
+        <location filename="../artisanlib/main.py" line="5632" />
         <location filename="../artisanlib/dialogs.py" line="671" />
         <source>Warning</source>
         <translation>Varoitus</translation>
@@ -16814,7 +16871,7 @@ HUOMIO: Tallennetut tiedot poistetaan ilman vahvistusta.</translation>
         <translation>Tiedot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5800" />
+        <location filename="../artisanlib/main.py" line="5804" />
         <location filename="../artisanlib/dialogs.py" line="1136" />
         <source>Port Configuration</source>
         <translation>Portin konfigurointi</translation>
@@ -16825,648 +16882,648 @@ HUOMIO: Tallennetut tiedot poistetaan ilman vahvistusta.</translation>
         <translation>Tiedonsiirtoportti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12620" />
-        <location filename="../artisanlib/alarms.py" line="693" />
+        <location filename="../artisanlib/main.py" line="12621" />
+        <location filename="../artisanlib/alarms.py" line="699" />
         <source>Load Alarms</source>
         <translation>Lataa hälytykset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="737" />
+        <location filename="../artisanlib/alarms.py" line="767" />
         <source>Error loading alarm file</source>
         <translation>Virhe ladattaessa hälytystiedostoa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="743" />
+        <location filename="../artisanlib/alarms.py" line="773" />
         <source>Save Alarms</source>
         <translation>Tallenna hälytykset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1237" />
+        <location filename="../artisanlib/alarms.py" line="1267" />
         <source>Alarm table copied to clipboard</source>
         <translation>Hälytystaulukko kopioitu leikepöydälle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="378" />
-        <location filename="../artisanlib/main.py" line="360" />
+        <location filename="../artisanlib/main.py" line="376" />
+        <location filename="../artisanlib/main.py" line="358" />
         <source>URL open profile: {0}</source>
         <translation>URL-avaa profiili: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26439" />
-        <location filename="../artisanlib/main.py" line="26432" />
-        <location filename="../artisanlib/main.py" line="26426" />
-        <location filename="../artisanlib/main.py" line="26420" />
-        <location filename="../artisanlib/main.py" line="26414" />
-        <location filename="../artisanlib/main.py" line="26408" />
-        <location filename="../artisanlib/main.py" line="26402" />
-        <location filename="../artisanlib/main.py" line="26396" />
-        <location filename="../artisanlib/main.py" line="26390" />
-        <location filename="../artisanlib/main.py" line="26384" />
-        <location filename="../artisanlib/main.py" line="26378" />
-        <location filename="../artisanlib/main.py" line="26372" />
-        <location filename="../artisanlib/main.py" line="26366" />
-        <location filename="../artisanlib/main.py" line="26360" />
-        <location filename="../artisanlib/main.py" line="26354" />
-        <location filename="../artisanlib/main.py" line="26348" />
-        <location filename="../artisanlib/main.py" line="26140" />
-        <location filename="../artisanlib/main.py" line="26074" />
-        <location filename="../artisanlib/main.py" line="17908" />
+        <location filename="../artisanlib/main.py" line="26454" />
+        <location filename="../artisanlib/main.py" line="26447" />
+        <location filename="../artisanlib/main.py" line="26441" />
+        <location filename="../artisanlib/main.py" line="26435" />
+        <location filename="../artisanlib/main.py" line="26429" />
+        <location filename="../artisanlib/main.py" line="26423" />
+        <location filename="../artisanlib/main.py" line="26417" />
+        <location filename="../artisanlib/main.py" line="26411" />
+        <location filename="../artisanlib/main.py" line="26405" />
+        <location filename="../artisanlib/main.py" line="26399" />
+        <location filename="../artisanlib/main.py" line="26393" />
+        <location filename="../artisanlib/main.py" line="26387" />
+        <location filename="../artisanlib/main.py" line="26381" />
+        <location filename="../artisanlib/main.py" line="26375" />
+        <location filename="../artisanlib/main.py" line="26369" />
+        <location filename="../artisanlib/main.py" line="26363" />
+        <location filename="../artisanlib/main.py" line="26155" />
+        <location filename="../artisanlib/main.py" line="26089" />
+        <location filename="../artisanlib/main.py" line="17915" />
+        <location filename="../artisanlib/main.py" line="17910" />
         <location filename="../artisanlib/main.py" line="17903" />
-        <location filename="../artisanlib/main.py" line="17896" />
-        <location filename="../artisanlib/main.py" line="431" />
-        <location filename="../artisanlib/main.py" line="426" />
-        <location filename="../artisanlib/main.py" line="421" />
-        <location filename="../artisanlib/main.py" line="416" />
+        <location filename="../artisanlib/main.py" line="432" />
+        <location filename="../artisanlib/main.py" line="427" />
+        <location filename="../artisanlib/main.py" line="422" />
+        <location filename="../artisanlib/main.py" line="417" />
         <source>Import {}</source>
         <translation>Tuo {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11037" />
-        <location filename="../artisanlib/main.py" line="1005" />
+        <location filename="../artisanlib/main.py" line="11038" />
+        <location filename="../artisanlib/main.py" line="1006" />
         <source>follow on</source>
         <translation>seurata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11040" />
-        <location filename="../artisanlib/main.py" line="1007" />
+        <location filename="../artisanlib/main.py" line="11041" />
+        <location filename="../artisanlib/main.py" line="1008" />
         <source>follow off</source>
         <translation>seurata pois</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22212" />
-        <location filename="../artisanlib/main.py" line="22173" />
-        <location filename="../artisanlib/main.py" line="2369" />
+        <location filename="../artisanlib/main.py" line="22227" />
+        <location filename="../artisanlib/main.py" line="22188" />
+        <location filename="../artisanlib/main.py" line="2370" />
         <source>Save Statistics</source>
         <translation>Tallenna tilastot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3904" />
+        <location filename="../artisanlib/main.py" line="3905" />
         <source>Welcome to the artisanViewer!</source>
         <translation>Tervetuloa artisanVieweriin!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3905" />
+        <location filename="../artisanlib/main.py" line="3906" />
         <source>This is a one time message to introduce you to the artisanViewer.</source>
         <translation>Tämä on kertaluonteinen viesti, jolla esittelen sinulle artisanViewerin.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3906" />
+        <location filename="../artisanlib/main.py" line="3907" />
         <source>The artisanViewer opens whenever a copy of artisan is already running.</source>
         <translation>artisanViewer avautuu aina, kun Artisanin kopio on jo käynnissä.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3907" />
+        <location filename="../artisanlib/main.py" line="3908" />
         <source>artisanViewer will preserve all your configuration settings when you exit so they will automatically be available the next time you start artisanViewer.</source>
         <translation>artisanViewer säilyttää kaikki määritysasetuksesi sulkemisen jälkeen, joten ne ovat automaattisesti käytettävissä, kun käynnistät artisanViewerin seuraavan kerran.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3908" />
+        <location filename="../artisanlib/main.py" line="3909" />
         <source>Caution, the only way to share settings between artisan and artisanViewer is to explicitly save and load them using 'Help&gt;Save Settings' and 'Help&gt;Load Settings'.</source>
         <translation>Varoitus, ainoa tapa jakaa asetuksia Artisanin ja ArtisanViewerin välillä on tallentaa ja ladata ne erikseen valitsemalla 'Ohje &gt; Tallenna asetukset' ja 'Ohje &gt; Lataa asetukset'.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3909" />
+        <location filename="../artisanlib/main.py" line="3910" />
         <source>Enjoy using artisanViewer,</source>
         <translation>Nauti artisanViewerin käytöstä,</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3910" />
+        <location filename="../artisanlib/main.py" line="3911" />
         <source>The artisan team</source>
         <translation>Käsityöläistiimi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3912" />
+        <location filename="../artisanlib/main.py" line="3913" />
         <source>One time message about artisanViewer</source>
         <translation>Kertaluonteinen viesti artisanVieweristä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4009" />
+        <location filename="../artisanlib/main.py" line="4010" />
         <source>Load background image</source>
         <translation>Lataa taustakuva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5562" />
+        <location filename="../artisanlib/main.py" line="5564" />
         <source>Configure for {0}?</source>
         <translation>Määritä kohteelle {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5563" />
+        <location filename="../artisanlib/main.py" line="5565" />
         <source>Adjust Settings</source>
         <translation>Säädä asetuksia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5602" />
+        <location filename="../artisanlib/main.py" line="5604" />
         <source>Ambient</source>
         <translation>Tunnelma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5603" />
+        <location filename="../artisanlib/main.py" line="5605" />
         <source>Elevation (MASL)</source>
         <translation>Korkeus (MASL)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7671" />
-        <location filename="../artisanlib/main.py" line="5933" />
-        <location filename="../artisanlib/main.py" line="5665" />
-        <location filename="../artisanlib/main.py" line="5617" />
+        <location filename="../artisanlib/canvas.py" line="7674" />
+        <location filename="../artisanlib/main.py" line="5937" />
+        <location filename="../artisanlib/main.py" line="5669" />
+        <location filename="../artisanlib/main.py" line="5619" />
         <source>Action canceled</source>
         <translation>Toiminto peruttu</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="4812" />
         <location filename="../artisanlib/devices.py" line="4549" />
-        <location filename="../artisanlib/main.py" line="5820" />
-        <location filename="../artisanlib/main.py" line="5627" />
+        <location filename="../artisanlib/main.py" line="5824" />
+        <location filename="../artisanlib/main.py" line="5629" />
         <source>Bluetootooth access denied</source>
         <translation>Bluetooth-yhteys estetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5851" />
-        <location filename="../artisanlib/main.py" line="5828" />
-        <location filename="../artisanlib/main.py" line="5782" />
-        <location filename="../artisanlib/main.py" line="5758" />
-        <location filename="../artisanlib/main.py" line="5734" />
-        <location filename="../artisanlib/main.py" line="5709" />
-        <location filename="../artisanlib/main.py" line="5684" />
+        <location filename="../artisanlib/main.py" line="5855" />
+        <location filename="../artisanlib/main.py" line="5832" />
+        <location filename="../artisanlib/main.py" line="5786" />
+        <location filename="../artisanlib/main.py" line="5762" />
+        <location filename="../artisanlib/main.py" line="5738" />
+        <location filename="../artisanlib/main.py" line="5713" />
+        <location filename="../artisanlib/main.py" line="5688" />
         <source>Machine</source>
         <translation>Kone</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5783" />
-        <location filename="../artisanlib/main.py" line="5759" />
-        <location filename="../artisanlib/main.py" line="5735" />
-        <location filename="../artisanlib/main.py" line="5710" />
-        <location filename="../artisanlib/main.py" line="5685" />
+        <location filename="../artisanlib/main.py" line="5787" />
+        <location filename="../artisanlib/main.py" line="5763" />
+        <location filename="../artisanlib/main.py" line="5739" />
+        <location filename="../artisanlib/main.py" line="5714" />
+        <location filename="../artisanlib/main.py" line="5689" />
         <source>Network name or IP address</source>
         <translation>Verkon nimi tai IP-osoite</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5829" />
+        <location filename="../artisanlib/main.py" line="5833" />
         <source>Machine Capacity (kg)</source>
         <translation>Koneen kapasiteetti (kg)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5907" />
+        <location filename="../artisanlib/main.py" line="5911" />
         <source>Energy loads configured for {0} {1}kg</source>
         <translation>Energiakuormat määritetty {0} {1} kg:lle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5908" />
+        <location filename="../artisanlib/main.py" line="5912" />
         <source>artisan configured for {0}</source>
         <translation>käsityöläinen määritetty kohteelle {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5913" />
+        <location filename="../artisanlib/main.py" line="5917" />
         <source>Configured</source>
         <translation>Määritetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25440" />
-        <location filename="../artisanlib/main.py" line="5984" />
+        <location filename="../artisanlib/main.py" line="25455" />
+        <location filename="../artisanlib/main.py" line="5988" />
         <source>Load theme {0}?</source>
         <translation>Ladataanko teema {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25447" />
-        <location filename="../artisanlib/main.py" line="5995" />
+        <location filename="../artisanlib/main.py" line="25462" />
+        <location filename="../artisanlib/main.py" line="5999" />
         <source>Loaded theme {0}</source>
         <translation>Ladattu teema {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6195" />
+        <location filename="../artisanlib/main.py" line="6199" />
         <source>Detected a color pair that may be hard to see: </source>
         <translation>Havaittiin väripari, jota voi olla vaikea nähdä:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27946" />
-        <location filename="../artisanlib/main.py" line="27886" />
-        <location filename="../artisanlib/main.py" line="6908" />
+        <location filename="../artisanlib/main.py" line="27961" />
+        <location filename="../artisanlib/main.py" line="27901" />
+        <location filename="../artisanlib/main.py" line="6914" />
         <source>Simulator started @{}x</source>
         <translation>Simulaattori käynnistyi @{}x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6919" />
+        <location filename="../artisanlib/main.py" line="6925" />
         <source>super on</source>
         <translation>super päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6922" />
+        <location filename="../artisanlib/main.py" line="6928" />
         <source>super off</source>
         <translation>super pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9305" />
+        <location filename="../artisanlib/main.py" line="9306" />
         <source>Failed to toggle ({})</source>
         <translation>Vaihto epäonnistui ({})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9326" />
+        <location filename="../artisanlib/main.py" line="9327" />
         <source>Pulse out of range (%d)</source>
         <translation>Pulssi alueen ulkopuolella (%d)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9619" />
+        <location filename="../artisanlib/main.py" line="9620" />
         <source>IO Command {}] unknown</source>
         <translation>IO-komento {}] tuntematon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10140" />
+        <location filename="../artisanlib/main.py" line="10141" />
         <source>Alarms on</source>
         <translation>Hälytykset päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10143" />
+        <location filename="../artisanlib/main.py" line="10144" />
         <source>Alarms off</source>
         <translation>Hälytykset pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10152" />
+        <location filename="../artisanlib/main.py" line="10153" />
         <source>autoCHARGE on</source>
         <translation>automaattinen LATAUS päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10155" />
+        <location filename="../artisanlib/main.py" line="10156" />
         <source>autoCHARGE off</source>
         <translation>automaattilataus pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10164" />
+        <location filename="../artisanlib/main.py" line="10165" />
         <source>autoDROP on</source>
         <translation>autoDROP päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10167" />
+        <location filename="../artisanlib/main.py" line="10168" />
         <source>autoDROP off</source>
         <translation>autoDROP pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25128" />
-        <location filename="../artisanlib/main.py" line="10215" />
-        <location filename="../artisanlib/main.py" line="10193" />
+        <location filename="../artisanlib/main.py" line="25143" />
+        <location filename="../artisanlib/main.py" line="10216" />
+        <location filename="../artisanlib/main.py" line="10194" />
         <source>PID set to OFF</source>
         <translation>PID asetettu asentoon OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25132" />
-        <location filename="../artisanlib/main.py" line="10212" />
-        <location filename="../artisanlib/main.py" line="10202" />
+        <location filename="../artisanlib/main.py" line="25147" />
+        <location filename="../artisanlib/main.py" line="10213" />
+        <location filename="../artisanlib/main.py" line="10203" />
         <source>PID set to ON</source>
         <translation>PID asetettu asentoon ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10240" />
-        <location filename="../artisanlib/main.py" line="10228" />
+        <location filename="../artisanlib/main.py" line="10241" />
+        <location filename="../artisanlib/main.py" line="10229" />
         <source>PID mode manual</source>
         <translation>PID-tilan käsikirja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10243" />
-        <location filename="../artisanlib/main.py" line="10232" />
+        <location filename="../artisanlib/main.py" line="10244" />
+        <location filename="../artisanlib/main.py" line="10233" />
         <source>PID mode Ramp/Soak</source>
         <translation>PID-tila Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10246" />
-        <location filename="../artisanlib/main.py" line="10236" />
+        <location filename="../artisanlib/main.py" line="10247" />
+        <location filename="../artisanlib/main.py" line="10237" />
         <source>PID mode background</source>
         <translation>PID-tilan tausta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10256" />
+        <location filename="../artisanlib/main.py" line="10257" />
         <source>playback off</source>
         <translation>toisto pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10260" />
+        <location filename="../artisanlib/main.py" line="10261" />
         <source>playback by time</source>
         <translation>toisto ajan mukaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10264" />
+        <location filename="../artisanlib/main.py" line="10265" />
         <source>playback by BT</source>
         <translation>BT:n toisto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10268" />
+        <location filename="../artisanlib/main.py" line="10269" />
         <source>playback by ET</source>
         <translation>toisto ET:ltä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10272" />
+        <location filename="../artisanlib/main.py" line="10273" />
         <source>playback by time/BT</source>
         <translation>toisto ajan/BT:n mukaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10276" />
+        <location filename="../artisanlib/main.py" line="10277" />
         <source>playback by time/ET</source>
         <translation>toisto ajan/ET:n mukaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10287" />
+        <location filename="../artisanlib/main.py" line="10288" />
         <source>playback DROP off</source>
         <translation>toiston VÄHENNYS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10291" />
+        <location filename="../artisanlib/main.py" line="10292" />
         <source>playback DROP by time</source>
         <translation>toiston pudotus ajan mukaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10295" />
+        <location filename="../artisanlib/main.py" line="10296" />
         <source>playback DROP by BT</source>
         <translation>BT:n toiston pudotus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10299" />
+        <location filename="../artisanlib/main.py" line="10300" />
         <source>playback DROP by ET</source>
         <translation>toisto DROP, kirjoittanut ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10408" />
+        <location filename="../artisanlib/main.py" line="10409" />
         <source>Notifications on</source>
         <translation>Ilmoitukset päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10411" />
+        <location filename="../artisanlib/main.py" line="10412" />
         <source>Notifications off</source>
         <translation>Ilmoitukset pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10511" />
+        <location filename="../artisanlib/main.py" line="10512" />
         <source>PID SV buttons on</source>
         <translation>PID SV -painikkeet päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10515" />
+        <location filename="../artisanlib/main.py" line="10516" />
         <source>PID SV buttons off</source>
         <translation>PID SV -painikkeet pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12687" />
-        <location filename="../artisanlib/main.py" line="12684" />
-        <location filename="../artisanlib/main.py" line="12670" />
-        <location filename="../artisanlib/main.py" line="12667" />
-        <location filename="../artisanlib/main.py" line="10849" />
-        <location filename="../artisanlib/main.py" line="10846" />
+        <location filename="../artisanlib/main.py" line="12688" />
+        <location filename="../artisanlib/main.py" line="12685" />
+        <location filename="../artisanlib/main.py" line="12671" />
+        <location filename="../artisanlib/main.py" line="12668" />
+        <location filename="../artisanlib/main.py" line="10850" />
+        <location filename="../artisanlib/main.py" line="10847" />
         <source>PID Lookahead: {0}</source>
         <translation>PID-katselu: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10857" />
+        <location filename="../artisanlib/main.py" line="10858" />
         <source>Replay Lookahead: {0}</source>
         <translation>Toista ennakointi: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10905" />
+        <location filename="../artisanlib/main.py" line="10906" />
         <source>Keep ON enabled</source>
         <translation>Pidä PÄÄLLÄ käytössä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10908" />
+        <location filename="../artisanlib/main.py" line="10909" />
         <source>Keep ON disable</source>
         <translation>Pidä PÄÄLLÄ käytöstä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11736" />
+        <location filename="../artisanlib/main.py" line="11737" />
         <source>Do you want to reset all settings?
 ArtisanViewer has to be restarted!</source>
         <translation>Haluatko nollata kaikki asetukset?
 ArtisanViewer on käynnistettävä uudelleen!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11738" />
+        <location filename="../artisanlib/main.py" line="11739" />
         <source>Do you want to reset all settings?
 Artisan has to be restarted!</source>
         <translation>Haluatko nollata kaikki asetukset?
 Artisan on käynnistettävä uudelleen!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11757" />
+        <location filename="../artisanlib/main.py" line="11758" />
         <source>Factory Reset</source>
         <translation>Tehdasasetusten palautus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12444" />
+        <location filename="../artisanlib/main.py" line="12445" />
         <source>Show full foreground curve ON</source>
         <translation>Näytä koko etualan käyrä PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12446" />
+        <location filename="../artisanlib/main.py" line="12447" />
         <source>Show full foreground curve OFF</source>
         <translation>Näytä koko etualan käyrä POIS PÄÄLTÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12458" />
+        <location filename="../artisanlib/main.py" line="12459" />
         <source>Show full background curve ON</source>
         <translation>Näytä koko taustakäyrä PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12460" />
+        <location filename="../artisanlib/main.py" line="12461" />
         <source>Show full background curve OFF</source>
         <translation>Näytä koko taustakäyrä POIS PÄÄLTÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12581" />
+        <location filename="../artisanlib/main.py" line="12582" />
         <source>Auto Axis Graph Mode: Roast</source>
         <translation>Automaattinen akselikaaviotila: paahdettua</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12583" />
+        <location filename="../artisanlib/main.py" line="12584" />
         <source>Auto Axis Graph Mode: BBP+Roast</source>
         <translation>Automaattinen akselikaaviotila: BBP+paahde</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12585" />
+        <location filename="../artisanlib/main.py" line="12586" />
         <source>Auto Axis Graph Mode: BBP</source>
         <translation>Automaattinen akselikaaviotila: BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12591" />
+        <location filename="../artisanlib/main.py" line="12592" />
         <source>Auto Axis Graph Mode is off</source>
         <translation>Automaattisen akselin kaaviotila on pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12651" />
-        <location filename="../artisanlib/main.py" line="12635" />
+        <location filename="../artisanlib/main.py" line="12652" />
+        <location filename="../artisanlib/main.py" line="12636" />
         <source>PID Mode: Ramp/Soak</source>
         <translation>PID-tila: Ramppi/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12653" />
-        <location filename="../artisanlib/main.py" line="12640" />
+        <location filename="../artisanlib/main.py" line="12654" />
+        <location filename="../artisanlib/main.py" line="12641" />
         <source>PID Mode: Background</source>
         <translation>PID-tila: Tausta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12649" />
-        <location filename="../artisanlib/main.py" line="12644" />
+        <location filename="../artisanlib/main.py" line="12650" />
+        <location filename="../artisanlib/main.py" line="12645" />
         <source>PID Mode: Manual</source>
         <translation>PID-tila: Manuaalinen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25916" />
-        <location filename="../artisanlib/main.py" line="12807" />
+        <location filename="../artisanlib/main.py" line="25931" />
+        <location filename="../artisanlib/main.py" line="12808" />
         <source>Exit Designer?</source>
         <translation>Poistutaanko suunnittelijasta?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12897" />
+        <location filename="../artisanlib/main.py" line="12892" />
         <source>LCD cursor on profile data</source>
         <translation>LCD-osoitin profiilitietojen päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12900" />
+        <location filename="../artisanlib/main.py" line="12895" />
         <source>LCD cursor on template data</source>
         <translation>LCD-osoitin mallitietojen päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12903" />
+        <location filename="../artisanlib/main.py" line="12898" />
         <source>LCD cursor OFF</source>
         <translation>LCD-osoitin POIS PÄÄLTÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13125" />
+        <location filename="../artisanlib/main.py" line="13120" />
         <source>Keyboard moves turned ON</source>
         <translation>Näppäimistön liikkeet PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13133" />
+        <location filename="../artisanlib/main.py" line="13128" />
         <source>Keyboard moves turned OFF</source>
         <translation>Näppäimistön liikkeet on kytketty pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13467" />
+        <location filename="../artisanlib/main.py" line="13472" />
         <source>Profile {0} saved in: {1}</source>
         <translation>Profiili {0} tallennettu paikkaan: {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13471" />
+        <location filename="../artisanlib/main.py" line="13476" />
         <source>Autosave path does not exist. Autosave failed.</source>
         <translation>Automaattisen tallennuksen polkua ei ole olemassa. Automaattinen tallennus epäonnistui.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13608" />
+        <location filename="../artisanlib/main.py" line="13613" />
         <source>Event #{0}:  {1} has been updated</source>
         <translation>Tapahtuma #{0}: {1} on päivitetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13686" />
+        <location filename="../artisanlib/main.py" line="13691" />
         <source>Select</source>
         <translation>Valitse</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13713" />
-        <location filename="../artisanlib/main.py" line="13701" />
+        <location filename="../artisanlib/main.py" line="13718" />
+        <location filename="../artisanlib/main.py" line="13706" />
         <source>Open</source>
         <translation>Avata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13715" />
+        <location filename="../artisanlib/main.py" line="13720" />
         <source>URL</source>
         <translation>URL-osoite</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13734" />
+        <location filename="../artisanlib/main.py" line="13739" />
         <source>Save</source>
         <translation>Tallentaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13751" />
+        <location filename="../artisanlib/main.py" line="13756" />
         <source>Select Directory</source>
         <translation>Valitse Hakemisto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13789" />
+        <location filename="../artisanlib/main.py" line="13794" />
         <source>NEW ROAST canceled: incomplete profile lacking CHARGE and DROP found</source>
         <translation>NEW ROAST peruutettu: puutteellinen profiili, josta puuttuu CHARGE ja DROP, löydetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13794" />
+        <location filename="../artisanlib/main.py" line="13799" />
         <source>NEW ROAST canceled: incomplete profile lacking DROP found</source>
         <translation>NEW ROAST peruutettu: puutteellinen profiili, josta puuttuu DROP, löytyi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13810" />
+        <location filename="../artisanlib/main.py" line="13815" />
         <source>New roast has started</source>
         <translation>Uusi paisto on alkanut</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13956" />
+        <location filename="../artisanlib/main.py" line="13961" />
         <source>{0}  loaded </source>
         <translation>{0} ladattu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14222" />
+        <location filename="../artisanlib/main.py" line="14227" />
         <source>No profile data.  ET/BT not recalculated</source>
         <translation>Ei profiilitietoja. ET/BT ei laskettu uudelleen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14225" />
+        <location filename="../artisanlib/main.py" line="14230" />
         <source>Problem with the profile data.  ET/BT not recalculated</source>
         <translation>Ongelma profiilitiedoissa. ET/BT ei laskettu uudelleen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14351" />
-        <location filename="../artisanlib/main.py" line="14347" />
+        <location filename="../artisanlib/main.py" line="14356" />
+        <location filename="../artisanlib/main.py" line="14352" />
         <source>Loading background template failed</source>
         <translation>Taustamallin lataaminen epäonnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14374" />
+        <location filename="../artisanlib/main.py" line="14379" />
         <source>Reading background profile...</source>
         <translation>Luetaan taustaprofiilia...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14699" />
+        <location filename="../artisanlib/main.py" line="14704" />
         <source>Background {0} loaded successfully {1}</source>
         <translation>Tausta {0} ladattu onnistuneesti {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="14724" />
         <source>Not a genuine artisan profile</source>
         <translation>Ei aito käsityöläisprofiili</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14724" />
+        <location filename="../artisanlib/main.py" line="14729" />
         <source>Modified artisan profile</source>
         <translation>Muokattu käsityöläisprofiili</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14980" />
-        <location filename="../artisanlib/main.py" line="14870" />
-        <location filename="../artisanlib/main.py" line="14857" />
+        <location filename="../artisanlib/main.py" line="14985" />
+        <location filename="../artisanlib/main.py" line="14875" />
+        <location filename="../artisanlib/main.py" line="14862" />
         <source>{} file saved successfully</source>
         <translation>{} -tiedosto tallennettu onnistuneesti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14929" />
-        <location filename="../artisanlib/main.py" line="14907" />
+        <location filename="../artisanlib/main.py" line="14934" />
+        <location filename="../artisanlib/main.py" line="14912" />
         <source>artisan JSON file loaded successfully</source>
         <translation>Artisan JSON-tiedosto ladattiin onnistuneesti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14982" />
+        <location filename="../artisanlib/main.py" line="14987" />
         <source>Empty {} file not saved</source>
         <translation>Tyhjää {} tiedostoa ei tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15633" />
+        <location filename="../artisanlib/main.py" line="15638" />
         <source>Not a genuine Artisan profile. Load it anyway?</source>
         <translation>Ei aito käsityöläisprofiili. Ladataanko se silti?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15654" />
-        <location filename="../artisanlib/main.py" line="15634" />
+        <location filename="../artisanlib/main.py" line="15659" />
+        <location filename="../artisanlib/main.py" line="15639" />
         <source>Load Profile</source>
         <translation>Kuormitusprofiili</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15653" />
+        <location filename="../artisanlib/main.py" line="15658" />
         <source>Modified Artisan profile. Load it anyway?</source>
         <translation>Muokattu Artisan-profiili. Ladataanko se silti?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15713" />
+        <location filename="../artisanlib/main.py" line="15718" />
         <source>To fully load this profile the extra device configuration needs to be modified.
 
 Overwrite your extra device definitions using the values from the profile?
@@ -17479,375 +17536,375 @@ Korvaako ylimääräiset laitemäärittelysi käyttämällä profiilin arvoja?
 Nykyiset asetukset kannattaa tallentaa etukäteen valikon Ohje &gt;&gt; Tallenna asetukset kautta.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15719" />
+        <location filename="../artisanlib/main.py" line="15724" />
         <source>Found a different set of extra devices</source>
         <translation>Löysin toisenlaisen sarjan ylimääräisiä laitteita</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17337" />
+        <location filename="../artisanlib/main.py" line="17344" />
         <source>Save Profile</source>
         <translation>Tallenna profiili</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17347" />
+        <location filename="../artisanlib/main.py" line="17354" />
         <source>Profile saved</source>
         <translation>Profiili tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25498" />
-        <location filename="../artisanlib/main.py" line="25421" />
-        <location filename="../artisanlib/main.py" line="25353" />
-        <location filename="../artisanlib/main.py" line="25279" />
-        <location filename="../artisanlib/main.py" line="17868" />
-        <location filename="../artisanlib/main.py" line="17391" />
-        <location filename="../artisanlib/main.py" line="17375" />
-        <location filename="../artisanlib/main.py" line="17373" />
+        <location filename="../artisanlib/main.py" line="25513" />
+        <location filename="../artisanlib/main.py" line="25436" />
+        <location filename="../artisanlib/main.py" line="25368" />
+        <location filename="../artisanlib/main.py" line="25294" />
+        <location filename="../artisanlib/main.py" line="17875" />
+        <location filename="../artisanlib/main.py" line="17398" />
+        <location filename="../artisanlib/main.py" line="17382" />
+        <location filename="../artisanlib/main.py" line="17380" />
         <source>Cancelled</source>
         <translation>Peruutettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17389" />
+        <location filename="../artisanlib/main.py" line="17396" />
         <source>Readings exported</source>
         <translation>Lukemat viety</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23808" />
-        <location filename="../artisanlib/main.py" line="23559" />
-        <location filename="../artisanlib/main.py" line="23548" />
-        <location filename="../artisanlib/main.py" line="23517" />
-        <location filename="../artisanlib/main.py" line="22293" />
-        <location filename="../artisanlib/main.py" line="22232" />
-        <location filename="../artisanlib/main.py" line="22135" />
-        <location filename="../artisanlib/main.py" line="17414" />
-        <location filename="../artisanlib/main.py" line="17409" />
-        <location filename="../artisanlib/main.py" line="17404" />
-        <location filename="../artisanlib/main.py" line="17399" />
+        <location filename="../artisanlib/main.py" line="23823" />
+        <location filename="../artisanlib/main.py" line="23574" />
+        <location filename="../artisanlib/main.py" line="23563" />
+        <location filename="../artisanlib/main.py" line="23532" />
+        <location filename="../artisanlib/main.py" line="22308" />
+        <location filename="../artisanlib/main.py" line="22247" />
+        <location filename="../artisanlib/main.py" line="22150" />
+        <location filename="../artisanlib/main.py" line="17421" />
+        <location filename="../artisanlib/main.py" line="17416" />
+        <location filename="../artisanlib/main.py" line="17411" />
+        <location filename="../artisanlib/main.py" line="17406" />
         <source>Export {}</source>
         <translation>Vie {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17821" />
-        <location filename="../artisanlib/main.py" line="17768" />
-        <location filename="../artisanlib/main.py" line="17727" />
-        <location filename="../artisanlib/main.py" line="17664" />
-        <location filename="../artisanlib/main.py" line="17579" />
-        <location filename="../artisanlib/main.py" line="17522" />
+        <location filename="../artisanlib/main.py" line="17828" />
+        <location filename="../artisanlib/main.py" line="17775" />
+        <location filename="../artisanlib/main.py" line="17734" />
+        <location filename="../artisanlib/main.py" line="17671" />
+        <location filename="../artisanlib/main.py" line="17586" />
+        <location filename="../artisanlib/main.py" line="17529" />
         <source>Converting...</source>
         <translation>Muunnetaan...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17843" />
-        <location filename="../artisanlib/main.py" line="17790" />
-        <location filename="../artisanlib/main.py" line="17749" />
-        <location filename="../artisanlib/main.py" line="17696" />
-        <location filename="../artisanlib/main.py" line="17601" />
-        <location filename="../artisanlib/main.py" line="17558" />
-        <location filename="../artisanlib/main.py" line="17556" />
+        <location filename="../artisanlib/main.py" line="17850" />
+        <location filename="../artisanlib/main.py" line="17797" />
+        <location filename="../artisanlib/main.py" line="17756" />
+        <location filename="../artisanlib/main.py" line="17703" />
+        <location filename="../artisanlib/main.py" line="17608" />
+        <location filename="../artisanlib/main.py" line="17565" />
+        <location filename="../artisanlib/main.py" line="17563" />
         <source>Target file {0} exists. {1} not converted.</source>
         <translation>Kohdetiedosto {0} on olemassa. {1} ei muunnettu.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17864" />
+        <location filename="../artisanlib/main.py" line="17871" />
         <source>Readings imported</source>
         <translation>Lukemat tuotu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17866" />
+        <location filename="../artisanlib/main.py" line="17873" />
         <source>Import failed</source>
         <translation>Tuonti epäonnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18097" />
+        <location filename="../artisanlib/main.py" line="18104" />
         <source>Your batch counter is currently turned off. Turn it on and set it to {} from the settings file to be imported?</source>
         <translation>Erälaskurisi on tällä hetkellä pois päältä. Laitetaanko se päälle ja asetetaanko se arvoon {} asetustiedostosta tuotavaksi?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18099" />
+        <location filename="../artisanlib/main.py" line="18106" />
         <source>Your batch counter is set to {}. Turn it off as in the settings file to be imported?</source>
         <translation>Erälaskurin asetus on {}. Poistetaanko se käytöstä tuotavan asetustiedoston mukaisesti?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18101" />
+        <location filename="../artisanlib/main.py" line="18108" />
         <source>Overwrite your current batch counter {} by {} from the settings file to be imported?</source>
         <translation>Korvataanko nykyinen erälaskin {} luvulla {} tuotavasta asetustiedostosta?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18105" />
+        <location filename="../artisanlib/main.py" line="18112" />
         <source>Batch Counter</source>
         <translation>Erälaskuri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18107" />
+        <location filename="../artisanlib/main.py" line="18114" />
         <source>Load Settings canceled</source>
         <translation>Asetusten lataus peruutettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22217" />
-        <location filename="../artisanlib/main.py" line="22178" />
+        <location filename="../artisanlib/main.py" line="22232" />
+        <location filename="../artisanlib/main.py" line="22193" />
         <source>Statistics Saved</source>
         <translation>Tilastot tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22200" />
+        <location filename="../artisanlib/main.py" line="22215" />
         <source>No statistics found</source>
         <translation>Tilastoja ei löytynyt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22396" />
+        <location filename="../artisanlib/main.py" line="22411" />
         <source>Excel Production Report exported to {0}</source>
         <translation>Excel-tuotantoraportti viety osoitteeseen {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23202" />
+        <location filename="../artisanlib/main.py" line="23217" />
         <source>Ranking graphs are only generated up to {0} profiles</source>
         <translation>Sijoituskaavioita luodaan vain {0} profiiliin asti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23419" />
+        <location filename="../artisanlib/main.py" line="23434" />
         <source>Profile missing DRY event</source>
         <translation>Profiilista puuttuu DRY-tapahtuma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23434" />
+        <location filename="../artisanlib/main.py" line="23449" />
         <source>Profile missing phase events</source>
         <translation>Profiilista puuttuvat vaihetapahtumat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23726" />
+        <location filename="../artisanlib/main.py" line="23741" />
         <source>CSV Ranking Report exported to {0}</source>
         <translation>CSV-sijoitusraportti vietiin osoitteeseen {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23794" />
+        <location filename="../artisanlib/main.py" line="23809" />
         <source>Excel Ranking Report exported to {0}</source>
         <translation>Excel-sijoitusraportti viety osoitteeseen {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25079" />
+        <location filename="../artisanlib/main.py" line="25094" />
         <source>Hottop control turned off</source>
         <translation>Hottop-ohjaus pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25106" />
+        <location filename="../artisanlib/main.py" line="25121" />
         <source>Hottop control turned on</source>
         <translation>Hottop-ohjaus päällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25113" />
+        <location filename="../artisanlib/main.py" line="25128" />
         <source>To control a Hottop you need to activate the super user mode via a right click on the timer LCD first!</source>
         <translation>Hottopin ohjaamiseksi sinun on ensin aktivoitava superkäyttäjätila napsauttamalla hiiren oikeaa painiketta ajastimen LCD-näytössä!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25393" />
-        <location filename="../artisanlib/main.py" line="25323" />
+        <location filename="../artisanlib/main.py" line="25408" />
+        <location filename="../artisanlib/main.py" line="25338" />
         <source>Settings not found</source>
         <translation>Asetuksia ei löydy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25333" />
+        <location filename="../artisanlib/main.py" line="25348" />
         <source>artisan-settings</source>
         <translation>artesaani-asetuksiin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25334" />
+        <location filename="../artisanlib/main.py" line="25349" />
         <source>Save Settings</source>
         <translation>Tallenna asetukset</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25338" />
+        <location filename="../artisanlib/main.py" line="25353" />
         <source>Settings saved</source>
         <translation>Asetukset Tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25400" />
+        <location filename="../artisanlib/main.py" line="25415" />
         <source>artisan-theme</source>
         <translation>käsityöläinen teema</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25401" />
+        <location filename="../artisanlib/main.py" line="25416" />
         <source>Save Theme</source>
         <translation>Tallenna teema</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25404" />
+        <location filename="../artisanlib/main.py" line="25419" />
         <source>Theme saved</source>
         <translation>Teema tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25432" />
+        <location filename="../artisanlib/main.py" line="25447" />
         <source>Load Theme</source>
         <translation>Lataa teema</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25464" />
+        <location filename="../artisanlib/main.py" line="25479" />
         <source>Theme loaded</source>
         <translation>Teema ladattu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25834" />
+        <location filename="../artisanlib/main.py" line="25849" />
         <source>Background profile removed</source>
         <translation>Taustaprofiili poistettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25918" />
+        <location filename="../artisanlib/main.py" line="25933" />
         <source>Exit Wheel Graph?</source>
         <translation>Poistutaanko Wheel Graphista?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25947" />
+        <location filename="../artisanlib/main.py" line="25962" />
         <source>Save as background roast template?</source>
         <translation>Tallennetaanko taustapaahtomallina?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25956" />
+        <location filename="../artisanlib/main.py" line="25971" />
         <source>Save Background Roast Template</source>
         <translation>Tallenna taustapaahtomalli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarm Config</source>
         <translation>Hälytysasetus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarms are not available for device None</source>
         <translation>Hälytykset eivät ole käytettävissä laitteelle Ei mitään</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26029" />
+        <location filename="../artisanlib/main.py" line="26044" />
         <source>Switching the language needs a restart. Restart now?</source>
         <translation>Kielen vaihtaminen vaatii uudelleenkäynnistyksen. Käynnistä uudelleen nyt?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26030" />
+        <location filename="../artisanlib/main.py" line="26045" />
         <source>Restart</source>
         <translation>Uudelleenkäynnistää</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26124" />
+        <location filename="../artisanlib/main.py" line="26139" />
         <source>K202 file loaded successfully</source>
         <translation>K202-tiedoston lataus onnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26204" />
+        <location filename="../artisanlib/main.py" line="26219" />
         <source>K204 file loaded successfully</source>
         <translation>K204-tiedoston lataus onnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26331" />
-        <location filename="../artisanlib/main.py" line="26285" />
+        <location filename="../artisanlib/main.py" line="26346" />
+        <location filename="../artisanlib/main.py" line="26300" />
         <source>{0} imported</source>
         <translation>{0} tuotu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26288" />
+        <location filename="../artisanlib/main.py" line="26303" />
         <source>an error occurred on importing {0}</source>
         <translation>tapahtui virhe tuotaessa {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26488" />
+        <location filename="../artisanlib/main.py" line="26503" />
         <source>HH506RA file loaded successfully</source>
         <translation>HH506RA-tiedoston lataus onnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26568" />
+        <location filename="../artisanlib/main.py" line="26583" />
         <source>Save Graph as</source>
         <translation>Tallenna kaavio nimellä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26629" />
+        <location filename="../artisanlib/main.py" line="26644" />
         <source>{0}  size({1},{2}) saved</source>
         <translation>{0} koko({1},{2}) tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26640" />
+        <location filename="../artisanlib/main.py" line="26655" />
         <source>Save Graph as PDF</source>
         <translation>Tallenna kaavio PDF-muodossa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26642" />
+        <location filename="../artisanlib/main.py" line="26657" />
         <source>Save Graph as SVG</source>
         <translation>Tallenna kaavio SVG-muodossa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26681" />
+        <location filename="../artisanlib/main.py" line="26696" />
         <source>{0} saved</source>
         <translation>{0} tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26742" />
+        <location filename="../artisanlib/main.py" line="26757" />
         <source>Wheel {0} loaded</source>
         <translation>Pyörä {0} ladattu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26745" />
+        <location filename="../artisanlib/main.py" line="26760" />
         <source>Invalid Wheel graph format</source>
         <translation>Virheellinen pyörän kaaviomuoto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27004" />
+        <location filename="../artisanlib/main.py" line="27019" />
         <source>Buttons copied to Palette #</source>
         <translation>Painikkeet kopioitu palettiin #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27069" />
+        <location filename="../artisanlib/main.py" line="27084" />
         <source>Palette #%i restored</source>
         <translation>Paletti #%i palautettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27074" />
+        <location filename="../artisanlib/main.py" line="27089" />
         <source>Palette #%i empty</source>
         <translation>Paletti #%i tyhjä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27099" />
+        <location filename="../artisanlib/main.py" line="27114" />
         <source>Save Palettes</source>
         <translation>Tallenna paletit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27103" />
+        <location filename="../artisanlib/main.py" line="27118" />
         <source>Palettes saved</source>
         <translation>Paletit tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27240" />
+        <location filename="../artisanlib/main.py" line="27255" />
         <source>Palettes loaded</source>
         <translation>Paletit ladattu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27243" />
+        <location filename="../artisanlib/main.py" line="27258" />
         <source>Invalid palettes file format</source>
         <translation>Virheellinen palettitiedostomuoto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27281" />
+        <location filename="../artisanlib/main.py" line="27296" />
         <source>Alarms loaded</source>
         <translation>Hälytykset ladattu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27359" />
+        <location filename="../artisanlib/main.py" line="27374" />
         <source>Fitting curves...</source>
         <translation>Kaarien sovittaminen...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27622" />
+        <location filename="../artisanlib/main.py" line="27637" />
         <source>Warning: The start of the analysis interval of interest is earlier than the start of curve fitting.
 Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Varoitus: Kiinnostavan analyysivälin alku on aikaisempi kuin käyrän sovituksen alku.
 Korjaa tämä Config&gt; Curves&gt; Analyse -välilehdellä.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27623" />
+        <location filename="../artisanlib/main.py" line="27638" />
         <source>Analysis earlier than Curve fit</source>
         <translation>Analyysi aikaisemmin kuin käyrän sovitus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27904" />
+        <location filename="../artisanlib/main.py" line="27919" />
         <source>Simulator stopped</source>
         <translation>Simulaattori pysähtyi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="28237" />
+        <location filename="../artisanlib/main.py" line="28252" />
         <source>debug logging ON</source>
         <translation>virheenkorjauksen kirjaus PÄÄLLÄ</translation>
     </message>
@@ -18064,392 +18121,392 @@ Korjaa tämä Config&gt; Curves&gt; Analyse -välilehdellä.</translation>
         <translation>Hälytysilmoitus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5986" />
+        <location filename="../artisanlib/canvas.py" line="5989" />
         <source>Alarm is calling: {0}</source>
         <translation>Hälytys soittaa: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5988" />
+        <location filename="../artisanlib/canvas.py" line="5991" />
         <source>Calling alarm failed on {0}</source>
         <translation>Hälytyksen soittaminen epäonnistui {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6003" />
+        <location filename="../artisanlib/canvas.py" line="6006" />
         <source>Alarm trigger button error, description '{0}' not a number</source>
         <translation>Hälytyksen laukaisupainikkeen virhe, kuvaus '{0}' ei numero</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6031" />
+        <location filename="../artisanlib/canvas.py" line="6034" />
         <source>Alarm trigger slider error, description '{0}' not a valid number [0-100]</source>
         <translation>Hälytyksen liipaisimen liukusäätimen virhe, kuvaus '{0}' ei kelpaa numero [0-100]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6113" />
+        <location filename="../artisanlib/canvas.py" line="6116" />
         <source>Alarm trigger SV slider error, description '{0}' not a valid number</source>
         <translation>Hälytystriggerin SV-liukusäätimen virhe, kuvaus '{0}' ei kelpaa numero</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6133" />
+        <location filename="../artisanlib/canvas.py" line="6136" />
         <source>Alarm {0} triggered</source>
         <translation>Hälytys {0} lauennut</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7650" />
+        <location filename="../artisanlib/canvas.py" line="7653" />
         <source>Save profile?</source>
         <translation>Tallenna profiili?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7663" />
+        <location filename="../artisanlib/canvas.py" line="7666" />
         <source>Profile unsaved</source>
         <translation>Profiilia ei tallennettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="8145" />
+        <location filename="../artisanlib/canvas.py" line="8151" />
         <source>Scope has been reset</source>
         <translation>Laajuus on nollattu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11493" />
+        <location filename="../artisanlib/canvas.py" line="11499" />
         <source>Load Image File</source>
         <translation>Lataa kuvatiedosto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11500" />
+        <location filename="../artisanlib/canvas.py" line="11506" />
         <source>Loaded watermark image {0}</source>
         <translation>Ladattu vesileimakuva {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11511" />
+        <location filename="../artisanlib/canvas.py" line="11517" />
         <source>Unable to load watermark image {0}</source>
         <translation>Vesileiman kuvaa {0} ei voi ladata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12216" />
+        <location filename="../artisanlib/canvas.py" line="12222" />
         <source>Convert profile data to Fahrenheit?</source>
         <translation>Muunnetaanko profiilitiedot Fahrenheitiksi?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12321" />
-        <location filename="../artisanlib/canvas.py" line="12271" />
-        <location filename="../artisanlib/canvas.py" line="12264" />
-        <location filename="../artisanlib/canvas.py" line="12217" />
+        <location filename="../artisanlib/canvas.py" line="12327" />
+        <location filename="../artisanlib/canvas.py" line="12277" />
+        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12223" />
         <source>Convert Profile Temperature</source>
         <translation>Muunna profiilin lämpötila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12259" />
+        <location filename="../artisanlib/canvas.py" line="12265" />
         <source>Profile changed to Fahrenheit</source>
         <translation>Profiili muutettu Fahrenheitiksi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12263" />
+        <location filename="../artisanlib/canvas.py" line="12269" />
         <source>Unable to comply. You already are in Fahrenheit</source>
         <translation>Ei pysty noudattamaan. Olet jo Fahrenheitissa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12322" />
-        <location filename="../artisanlib/canvas.py" line="12265" />
+        <location filename="../artisanlib/canvas.py" line="12328" />
+        <location filename="../artisanlib/canvas.py" line="12271" />
         <source>Profile not changed</source>
         <translation>Profiilia ei muutettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12276" />
         <source>Convert profile data to Celsius?</source>
         <translation>Muunnetaanko profiilitiedot celsiuksiksi?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12316" />
+        <location filename="../artisanlib/canvas.py" line="12322" />
         <source>Profile changed to Celsius</source>
         <translation>Profiiliksi vaihdettu Celsius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12320" />
+        <location filename="../artisanlib/canvas.py" line="12326" />
         <source>Unable to comply. You already are in Celsius</source>
         <translation>Ei pysty noudattamaan. Olet jo celsiusasteessa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12332" />
+        <location filename="../artisanlib/canvas.py" line="12338" />
         <source>No profile data found</source>
         <translation>Profiilitietoja ei löytynyt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12333" />
+        <location filename="../artisanlib/canvas.py" line="12339" />
         <source>Convert Profile Scale</source>
         <translation>Muunna profiilin mittakaava</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12360" />
-        <location filename="../artisanlib/canvas.py" line="12344" />
+        <location filename="../artisanlib/canvas.py" line="12366" />
+        <location filename="../artisanlib/canvas.py" line="12350" />
         <source>Colors set to defaults</source>
         <translation>Värit asetettu oletusarvoihin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12348" />
+        <location filename="../artisanlib/canvas.py" line="12354" />
         <source>Colors set to Default Theme</source>
         <translation>Värit asetettu oletusteemaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12363" />
+        <location filename="../artisanlib/canvas.py" line="12369" />
         <source>Colors set to grey</source>
         <translation>Värit asetettu harmaaksi</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="316" />
-        <location filename="../artisanlib/canvas.py" line="12571" />
+        <location filename="../artisanlib/canvas.py" line="12580" />
         <source>Background does not match number of labels</source>
         <translation>Tausta ei vastaa tarrojen määrää</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12834" />
+        <location filename="../artisanlib/canvas.py" line="12846" />
         <source>Phidget service discovery started...</source>
         <translation>Phidget-palvelun etsintä aloitettu...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13105" />
-        <location filename="../artisanlib/canvas.py" line="13092" />
+        <location filename="../artisanlib/canvas.py" line="13117" />
+        <location filename="../artisanlib/canvas.py" line="13104" />
         <source>scanning for device</source>
         <translation>etsii laitetta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13160" />
+        <location filename="../artisanlib/canvas.py" line="13172" />
         <source>Scope monitoring...</source>
         <translation>Laajuuden valvonta...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13367" />
+        <location filename="../artisanlib/canvas.py" line="13379" />
         <source>Scope stopped</source>
         <translation>Scope pysähtyi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13675" />
+        <location filename="../artisanlib/canvas.py" line="13687" />
         <source>Humidity: {}%</source>
         <translation>Kosteus: {} %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13683" />
+        <location filename="../artisanlib/canvas.py" line="13695" />
         <source>Temperature: {}{}</source>
         <translation>Lämpötila: {}{}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13689" />
+        <location filename="../artisanlib/canvas.py" line="13701" />
         <source>Pressure: {}hPa</source>
         <translation>Paine: {}hPa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14008" />
+        <location filename="../artisanlib/canvas.py" line="14020" />
         <source>Scope recording...</source>
         <translation>Scope-tallennus...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14117" />
+        <location filename="../artisanlib/canvas.py" line="14129" />
         <source>Scope recording stopped</source>
         <translation>Scope-tallennus pysäytetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14161" />
+        <location filename="../artisanlib/canvas.py" line="14173" />
         <source>artisan platform needs to know the beans you are roasting</source>
         <translation>käsityöläisalustan on tiedettävä, mitä papuja paahdetaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14263" />
+        <location filename="../artisanlib/canvas.py" line="14277" />
         <source>Not enough data collected yet. Try again in a few seconds</source>
         <translation>Tietoja ei ole vielä kerätty tarpeeksi. Yritä uudelleen muutaman sekunnin kuluttua</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14323" />
+        <location filename="../artisanlib/canvas.py" line="14337" />
         <source>CHARGE: Scope is not recording</source>
         <translation>CHARGE: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14348" />
+        <location filename="../artisanlib/canvas.py" line="14362" />
         <source>Roast time starts now 00:00 BT = {0}</source>
         <translation>Paahtoaika alkaa nyt 00:00 BT = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14382" />
+        <location filename="../artisanlib/canvas.py" line="14396" />
         <source>[TP] recorded at {0} BT = {1}</source>
         <translation>[TP] tallennettu {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14468" />
+        <location filename="../artisanlib/canvas.py" line="14482" />
         <source>DRY END: Scope is not recording</source>
         <translation>DRY END: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14504" />
+        <location filename="../artisanlib/canvas.py" line="14518" />
         <source>[DRY END] recorded at {0} BT = {1}</source>
         <translation>[DRY END] tallennettu {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14597" />
         <source>FC START: Scope is not recording</source>
         <translation>FC START: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14621" />
+        <location filename="../artisanlib/canvas.py" line="14635" />
         <source>[FC START] recorded at {0} BT = {1}</source>
         <translation>[FC START] tallennettu {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14691" />
+        <location filename="../artisanlib/canvas.py" line="14705" />
         <source>FC END: Scope is not recording</source>
         <translation>FC END: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14733" />
+        <location filename="../artisanlib/canvas.py" line="14747" />
         <source>[FC END] recorded at {0} BT = {1}</source>
         <translation>[FC END] tallennettu {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14803" />
+        <location filename="../artisanlib/canvas.py" line="14817" />
         <source>SC START: Scope is not recording</source>
         <translation>SC START: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14851" />
+        <location filename="../artisanlib/canvas.py" line="14865" />
         <source>[SC START] recorded at {0} BT = {1}</source>
         <translation>[SC START] tallennettu {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14921" />
+        <location filename="../artisanlib/canvas.py" line="14935" />
         <source>SC END: Scope is not recording</source>
         <translation>SC END: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14968" />
+        <location filename="../artisanlib/canvas.py" line="14982" />
         <source>[SC END] recorded at {0} BT = {1}</source>
         <translation>[SC END] tallennettu {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14977" />
+        <location filename="../artisanlib/canvas.py" line="14991" />
         <source>Uploaded to {} platform</source>
         <translation>Ladattu {}-alustalle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14979" />
+        <location filename="../artisanlib/canvas.py" line="14993" />
         <source>Upload to {} platform failed</source>
         <translation>Lataus alustalle {} epäonnistui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15148" />
+        <location filename="../artisanlib/canvas.py" line="15162" />
         <source>DROP: Scope is not recording</source>
         <translation>DROP: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15201" />
+        <location filename="../artisanlib/canvas.py" line="15215" />
         <source>Roast ended at {0} BT = {1}</source>
         <translation>Paahto päättyi {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15283" />
+        <location filename="../artisanlib/canvas.py" line="15297" />
         <source>COOL: Scope is not recording</source>
         <translation>COOL: Scope ei tallenna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15332" />
+        <location filename="../artisanlib/canvas.py" line="15346" />
         <source>[COOL END] recorded at {0} BT = {1}</source>
         <translation>[COOL END] tallennettu {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15732" />
-        <location filename="../artisanlib/canvas.py" line="15682" />
+        <location filename="../artisanlib/canvas.py" line="15746" />
+        <location filename="../artisanlib/canvas.py" line="15696" />
         <source>Event # {0} recorded at BT = {1}{2} Time = {3}</source>
         <translation>Tapahtuma # {0} tallennettu BT = {1}{2} aika = {3}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15702" />
+        <location filename="../artisanlib/canvas.py" line="15716" />
         <source>Timer is OFF</source>
         <translation>Ajastin on OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17187" />
+        <location filename="../artisanlib/canvas.py" line="17204" />
         <source>Unable to move background</source>
         <translation>Taustaa ei voi siirtää</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17239" />
+        <location filename="../artisanlib/canvas.py" line="17256" />
         <source>No finished profile found</source>
         <translation>Valmis profiilia ei löytynyt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17256" />
+        <location filename="../artisanlib/canvas.py" line="17273" />
         <source>Polynomial coefficients (Horner form):</source>
         <translation>Polynomikertoimet (Horner-muoto):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17258" />
+        <location filename="../artisanlib/canvas.py" line="17275" />
         <source>Knots:</source>
         <translation>Solmut:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17260" />
+        <location filename="../artisanlib/canvas.py" line="17277" />
         <source>Residual:</source>
         <translation>Jäännös:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17262" />
+        <location filename="../artisanlib/canvas.py" line="17279" />
         <source>Roots:</source>
         <translation>Juuret:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17266" />
+        <location filename="../artisanlib/canvas.py" line="17283" />
         <source>Profile information</source>
         <translation>Profiilin tiedot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17763" />
+        <location filename="../artisanlib/canvas.py" line="17780" />
         <source>Save Points</source>
         <translation>Tallenna Pisteet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17772" />
+        <location filename="../artisanlib/canvas.py" line="17789" />
         <source>Points saved</source>
         <translation>Pisteitä säästyi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17782" />
+        <location filename="../artisanlib/canvas.py" line="17799" />
         <source>Load Points</source>
         <translation>Latauspisteet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17795" />
+        <location filename="../artisanlib/canvas.py" line="17812" />
         <source>Points loaded</source>
         <translation>Pisteet ladattu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17878" />
+        <location filename="../artisanlib/canvas.py" line="17895" />
         <source>Unable to start designer.
 Profile missing [CHARGE] or [DROP]</source>
         <translation>Suunnittelijan käynnistäminen ei onnistu.
 Profiilista puuttuu [CHARGE] tai [DROP]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17879" />
+        <location filename="../artisanlib/canvas.py" line="17896" />
         <source>Designer Init</source>
         <translation>Suunnittelija Init</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18857" />
+        <location filename="../artisanlib/canvas.py" line="18874" />
         <source>New profile created</source>
         <translation>Uusi profiili luotu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19081" />
+        <location filename="../artisanlib/canvas.py" line="19098" />
         <source> added to cupping notes</source>
         <translation> lisätty kuppimuistiinpanoihin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19092" />
+        <location filename="../artisanlib/canvas.py" line="19109" />
         <source> added to roasting notes</source>
         <translation> lisätty paahtomuistiinpanoihin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19364" />
+        <location filename="../artisanlib/canvas.py" line="19381" />
         <source>Mouse Cross ON: move mouse around</source>
         <translation>Mouse Cross PÄÄLLÄ: liikuta hiirtä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19409" />
+        <location filename="../artisanlib/canvas.py" line="19426" />
         <source>Mouse cross OFF</source>
         <translation>Hiiren rasti POIS PÄÄLTÄ</translation>
     </message>
@@ -18473,63 +18530,6 @@ Profiilista puuttuu [CHARGE] tai [DROP]</translation>
         <location filename="../artisanlib/cup_profile.py" line="312" />
         <source>Background profile not found</source>
         <translation>Taustaprofiilia ei löydy</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1563" />
-        <source>Register the currently loaded roast profile in the selected entry.
-This will overwrite some roast properties.</source>
-        <translation>Rekisteröi parhaillaan ladattu paahtoprofiili valittuun merkintään.
-Tämä korvaa osan paahto-ominaisuuksista.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1564" />
-        <source>Register Roast</source>
-        <translation>Rekisteröidy Roast</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2587" />
-        <source>Scheduler started</source>
-        <translation>Aikataulu käynnistyi</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2957" />
-        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
-        <translation>Paahtopaistien aikataulu ei muutu aikatauluikkunan ollessa suljettuna.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2958" />
-        <source>Close Scheduler</source>
-        <translation>Sulje ajastin</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3016" />
-        <source>Scheduler stopped</source>
-        <translation>Ajastin pysähtyi</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3748" />
-        <location filename="../plus/schedule.py" line="3327" />
-        <source>Updating completed roast properties failed</source>
-        <translation>Valmiiden paahtoominaisuuksien päivittäminen epäonnistui</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3920" />
-        <location filename="../plus/schedule.py" line="3446" />
-        <source>1 batch</source>
-        <translation>1 erä</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3935" />
-        <location filename="../plus/schedule.py" line="3926" />
-        <location filename="../plus/schedule.py" line="3454" />
-        <location filename="../plus/schedule.py" line="3448" />
-        <source>{} batches</source>
-        <translation>{} erää</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3814" />
-        <source>Fetching completed roast properties failed</source>
-        <translation>Valmiiden paahtoominaisuuksien nouto epäonnistui</translation>
     </message>
     <message>
         <source>Uploaded to {}</source>
@@ -18920,69 +18920,6 @@ Jatkaa?</translation>
 </context><context>
     <name>Plus</name>
     <message>
-        <location filename="../artisanlib/mqttport.py" line="221" />
-        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
-        <translation>Avainnipun virhe: Varmista, että gnome-keyring on asennettu.</translation>
-    </message>
-    <message>
-        <location filename="../plus/login.py" line="94" />
-        <location filename="../plus/schedule.py" line="2484" />
-        <location filename="../artisanlib/main.py" line="5117" />
-        <location filename="../artisanlib/dashboard.py" line="336" />
-        <source>Sign in to your artisan account</source>
-        <translation>Kirjaudu käsityöläistilillesi</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/dashboard.py" line="337" />
-        <source>Links to selected beans, blend and space on the platform</source>
-        <translation>Linkit valittuihin papuihin, sekoituksiin ja tilaa alustalla</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1156" />
-        <source>debug logging ON</source>
-        <translation>virheenkorjauksen kirjaus PÄÄLLÄ</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1157" />
-        <source>debug logging OFF</source>
-        <translation>virheenkorjauksen kirjaus POIS PÄÄLTÄ</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1171" />
-        <source>1 day left</source>
-        <translation>1 päivä jäljellä</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1173" />
-        <source>{} days left</source>
-        <translation>{} päiviä jäljellä</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1175" />
-        <source>Paid until</source>
-        <translation>Maksettu asti</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1203" />
-        <source>Please visit our {0}shop{1} to extend your subscription</source>
-        <translation>Käy {0} kaupassamme {1} jatkaaksesi tilaustasi</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1220" />
-        <source>Do you want to extend your subscription?</source>
-        <translation>Haluatko jatkaa tilaustasi?</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ends on</source>
-        <translation>Tilauksesi päättyy</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ended on</source>
-        <translation>Tilauksesi päättyi</translation>
-    </message>
-    <message>
         <location filename="../plus/queue.py" line="148" />
         <source>Roast successfully uploaded to the artisan platform</source>
         <translation>Paahto ladattiin onnistuneesti käsityöläisalustalle</translation>
@@ -19158,6 +19095,14 @@ Jatkaa?</translation>
         <translation>Paistoaikataulu päivitetty!</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="5119" />
+        <location filename="../artisanlib/dashboard.py" line="336" />
+        <location filename="../plus/login.py" line="94" />
+        <location filename="../plus/schedule.py" line="2484" />
+        <source>Sign in to your artisan account</source>
+        <translation>Kirjaudu käsityöläistilillesi</translation>
+    </message>
+    <message>
         <location filename="../plus/schedule.py" line="3506" />
         <source>List only items scheduled for the current user {}</source>
         <translation>Listaa vain kohteet, jotka on ajoitettu nykyiselle käyttäjälle {}</translation>
@@ -19201,6 +19146,61 @@ Jatkaa?</translation>
         <location filename="../plus/login.py" line="137" />
         <source>Email</source>
         <translation>Sähköposti</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/mqttport.py" line="221" />
+        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
+        <translation>Avainnipun virhe: Varmista, että gnome-keyring on asennettu.</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="337" />
+        <source>Links to selected beans, blend and space on the platform</source>
+        <translation>Linkit valittuihin papuihin, sekoituksiin ja tilaa alustalla</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1157" />
+        <source>debug logging ON</source>
+        <translation>virheenkorjauksen kirjaus PÄÄLLÄ</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1158" />
+        <source>debug logging OFF</source>
+        <translation>virheenkorjauksen kirjaus POIS PÄÄLTÄ</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1172" />
+        <source>1 day left</source>
+        <translation>1 päivä jäljellä</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1174" />
+        <source>{} days left</source>
+        <translation>{} päiviä jäljellä</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1176" />
+        <source>Paid until</source>
+        <translation>Maksettu asti</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1204" />
+        <source>Please visit our {0}shop{1} to extend your subscription</source>
+        <translation>Käy {0} kaupassamme {1} jatkaaksesi tilaustasi</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1221" />
+        <source>Do you want to extend your subscription?</source>
+        <translation>Haluatko jatkaa tilaustasi?</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ends on</source>
+        <translation>Tilauksesi päättyy</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ended on</source>
+        <translation>Tilauksesi päättyi</translation>
     </message>
     <message>
         <source>Register</source>
@@ -19295,58 +19295,58 @@ Jatkaa?</translation>
 </context><context>
     <name>Scope Annotation</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14373" />
-        <location filename="../artisanlib/canvas.py" line="8330" />
-        <location filename="../artisanlib/canvas.py" line="8318" />
+        <location filename="../artisanlib/canvas.py" line="14387" />
+        <location filename="../artisanlib/canvas.py" line="8336" />
+        <location filename="../artisanlib/canvas.py" line="8324" />
         <source>TP {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14452" />
-        <location filename="../artisanlib/canvas.py" line="14418" />
-        <location filename="../artisanlib/canvas.py" line="8344" />
+        <location filename="../artisanlib/canvas.py" line="14466" />
+        <location filename="../artisanlib/canvas.py" line="14432" />
+        <location filename="../artisanlib/canvas.py" line="8350" />
         <source>DE {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14569" />
-        <location filename="../artisanlib/canvas.py" line="14535" />
-        <location filename="../artisanlib/canvas.py" line="8359" />
+        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14549" />
+        <location filename="../artisanlib/canvas.py" line="8365" />
         <source>FCs {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14679" />
-        <location filename="../artisanlib/canvas.py" line="14648" />
-        <location filename="../artisanlib/canvas.py" line="8373" />
+        <location filename="../artisanlib/canvas.py" line="14693" />
+        <location filename="../artisanlib/canvas.py" line="14662" />
+        <location filename="../artisanlib/canvas.py" line="8379" />
         <source>FCe {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14791" />
-        <location filename="../artisanlib/canvas.py" line="14761" />
-        <location filename="../artisanlib/canvas.py" line="8395" />
+        <location filename="../artisanlib/canvas.py" line="14805" />
+        <location filename="../artisanlib/canvas.py" line="14775" />
+        <location filename="../artisanlib/canvas.py" line="8401" />
         <source>SCs {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14909" />
-        <location filename="../artisanlib/canvas.py" line="14879" />
-        <location filename="../artisanlib/canvas.py" line="8409" />
+        <location filename="../artisanlib/canvas.py" line="14923" />
+        <location filename="../artisanlib/canvas.py" line="14893" />
+        <location filename="../artisanlib/canvas.py" line="8415" />
         <source>SCe {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15088" />
-        <location filename="../artisanlib/canvas.py" line="15044" />
-        <location filename="../artisanlib/canvas.py" line="11888" />
-        <location filename="../artisanlib/canvas.py" line="8443" />
+        <location filename="../artisanlib/canvas.py" line="15102" />
+        <location filename="../artisanlib/canvas.py" line="15058" />
+        <location filename="../artisanlib/canvas.py" line="11894" />
+        <location filename="../artisanlib/canvas.py" line="8449" />
         <source>DROP {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15271" />
-        <location filename="../artisanlib/canvas.py" line="15239" />
+        <location filename="../artisanlib/canvas.py" line="15285" />
+        <location filename="../artisanlib/canvas.py" line="15253" />
         <source>CE {0}</source>
         <translation type="unfinished" />
     </message>
@@ -19357,13 +19357,12 @@ Jatkaa?</translation>
 </context><context>
     <name>Scope Title</name>
     <message>
-        <location filename="../plus/schedule.py" line="3125" />
-        <location filename="../artisanlib/canvas.py" line="8690" />
-        <location filename="../artisanlib/canvas.py" line="7878" />
+        <location filename="../artisanlib/canvas.py" line="8696" />
+        <location filename="../artisanlib/canvas.py" line="7884" />
         <location filename="../artisanlib/canvas.py" line="989" />
-        <location filename="../artisanlib/main.py" line="15924" />
-        <location filename="../artisanlib/main.py" line="14610" />
-        <location filename="../artisanlib/main.py" line="13178" />
+        <location filename="../artisanlib/main.py" line="15929" />
+        <location filename="../artisanlib/main.py" line="14615" />
+        <location filename="../artisanlib/main.py" line="13176" />
         <location filename="../artisanlib/dashboard.py" line="1391" />
         <location filename="../artisanlib/dashboard.py" line="1303" />
         <location filename="../artisanlib/dashboard.py" line="798" />
@@ -19372,343 +19371,344 @@ Jatkaa?</translation>
         <location filename="../artisanlib/roast_properties.py" line="2618" />
         <location filename="../artisanlib/roast_properties.py" line="2273" />
         <location filename="../artisanlib/roast_properties.py" line="2260" />
-        <location filename="../artisanlib/orbiter.py" line="599" />
+        <location filename="../artisanlib/orbiter.py" line="674" />
         <location filename="../artisanlib/hibean.py" line="75" />
         <location filename="../artisanlib/roastpath.py" line="58" />
+        <location filename="../plus/schedule.py" line="3125" />
         <source>Roaster Scope</source>
         <translation type="unfinished" />
     </message>
 </context><context>
     <name>StatusBar</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1850" />
         <source>Decimal position successfully set to 1</source>
         <translation>Desimaalipaikan asetus onnistui 1:ksi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1852" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1853" />
         <source>Problem setting decimal position</source>
         <translation>Ongelma desimaalipaikan asettamisessa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1906" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1907" />
         <source>Thermocouple type successfully set</source>
         <translation>Lämpöparin tyyppi asetettu onnistuneesti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1909" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1910" />
         <source>Problem setting thermocouple type</source>
         <translation>Ongelma termoelementin tyypin asettamisessa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2007" />
         <source>Ready</source>
         <translation>Valmis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4675" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2373" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4676" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2374" />
         <source>setting autotune...</source>
         <translation>automaattisen virityksen asettaminen...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4708" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2385" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4709" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2386" />
         <source>Autotune successfully turned OFF</source>
         <translation>Automaattinen viritys kytkettiin pois päältä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4711" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4712" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2389" />
         <source>Autotune successfully turned ON</source>
         <translation>Automaattinen viritys otettiin käyttöön onnistuneesti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2406" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2407" />
         <source>wait...</source>
         <translation>odota...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2410" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2411" />
         <source>PID OFF</source>
         <translation type="unfinished">PID POIS</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1528" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2412" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2413" />
         <source>PID ON</source>
         <translation>PID PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2431" />
         <source>SV successfully set to {0}</source>
         <translation>SV asetettu arvoon {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2451" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2452" />
         <source>Empty SV box</source>
         <translation>Tyhjä SV-laatikko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2461" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2462" />
         <source>Unable to read SV</source>
         <translation>SV:tä ei voi lukea</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4546" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2609" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4547" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2610" />
         <source>Ramp/Soak operation cancelled</source>
         <translation>Ramppi/liotustoiminto peruutettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2612" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
         <source>No RX data</source>
         <translation>Ei RX-tietoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2635" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4568" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2614" />
         <source>RS ON</source>
         <translation>RS PÄÄLLÄ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2623" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2624" />
         <source>Need to change pattern mode...</source>
         <translation>Pitää vaihtaa kuviotilaa...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4558" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2627" />
         <source>Pattern has been changed. Wait 5 secs.</source>
         <translation>Malli on muutettu. Odota 5 sekuntia.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2628" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4561" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2629" />
         <source>Pattern could not be changed</source>
         <translation>Mallia ei voitu muuttaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4589" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4590" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2653" />
         <source>RampSoak could not be changed</source>
         <translation>RampSoakia ei voitu muuttaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4592" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2659" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4593" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2660" />
         <source>RS OFF</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4651" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2666" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2667" />
         <source>Reading Ramp/Soak {0} ...</source>
         <translation>Lukuramppi/soak {0}...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4656" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2671" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4657" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2672" />
         <source>problem reading Ramp/Soak</source>
         <translation>ongelma lukemassa Ramppi/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4659" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2674" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4660" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2675" />
         <source>Finished reading Ramp/Soak val.</source>
         <translation>Valmis Ramp/Soak val.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2723" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2724" />
         <source>Finished reading pid values</source>
         <translation>pid-arvojen lukeminen on valmis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4863" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2830" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4864" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2831" />
         <source>Ramp/Soak successfully written</source>
         <translation>Ramp/Soak kirjoitettu onnistuneesti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3627" />
         <source>Time Units successfully set to MM:SS</source>
         <translation>Aikayksiköt on asetettu onnistuneesti arvoon MM:SS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3629" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3630" />
         <source>Problem setting time units</source>
         <translation>Ongelma aikayksiköiden asettamisessa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3797" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3798" />
         <source>SV{0} set to {1}</source>
         <translation>SV{0} asetettu arvoon {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3801" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3802" />
         <source>Problem setting SV</source>
         <translation>Ongelma SV:n asettamisessa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3805" />
         <source>Cancelled svN change</source>
         <translation>svN-muutos peruutettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3822" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3823" />
         <source>PID already using sv{0}</source>
         <translation>PID käyttää jo sv:tä{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3825" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3826" />
         <source>setNsv(): bad response</source>
         <translation>setNsv(): huono vastaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3882" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3883" />
         <source>pid changed to {0}</source>
         <translation>pid muutettu arvoon {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3885" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3886" />
         <source>setNpid(): bad confirmation</source>
         <translation>setNpid(): huono vahvistus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3890" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3891" />
         <source>Cancelled pid change</source>
         <translation>Pid-muutos peruutettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3915" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3916" />
         <source>PID was already using pid {0}</source>
         <translation>PID käytti jo pid:tä {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3919" />
         <source>setNpid(): Unable to set pid {0} </source>
         <translation>setNpid(): Ei voida asettaa pid:tä {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4039" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4032" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4025" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4018" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4011" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4004" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4040" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4033" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4026" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4005" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3998" />
         <source>SV{0} successfully set to {1}</source>
         <translation>SV{0} asetettu arvoon {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4048" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4049" />
         <source>setsv(): Unable to set SV</source>
         <translation>setsv(): Ei voida asettaa SV:tä</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="374" />
         <location filename="../artisanlib/pid_control.py" line="329" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4183" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4175" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4167" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4159" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4151" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4143" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4184" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4176" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4152" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4144" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4136" />
         <source>pid #{0} successfully set to ({1},{2},{3})</source>
         <translation>pid #{0} asetettu onnistuneesti arvoon ({1},{2},{3})</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="381" />
         <location filename="../artisanlib/pid_control.py" line="336" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4191" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4192" />
         <source>pid command failed. Bad data at pid{0} (8,8,8): ({1},{2},{3}) </source>
         <translation>pid-komento epäonnistui. Virheelliset tiedot kohdassa pid{0} (8,8,8): ({1},{2},{3})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4206" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4207" />
         <source>sending commands for p{0} i{1} d{2}</source>
         <translation>lähetetään komentoja p{0} i{1} d{2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4294" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4295" />
         <source>getallpid(): Unable to read pid values</source>
         <translation>getallpid(): Ei voida lukea pid-arvoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4322" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4323" />
         <source>PID is using pid = {0}</source>
         <translation>PID käyttää pid = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4325" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4326" />
         <source>getallpid(): Unable to read current sv</source>
         <translation>getallpid(): Nykyistä sv:tä ei voi lukea</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4403" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4404" />
         <source>PID is using SV = {0}</source>
         <translation>PID käyttää SV:tä = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4637" />
         <source>PID set to OFF</source>
         <translation>PID asetettu asentoon OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4638" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4639" />
         <source>PID set to ON</source>
         <translation>PID asetettu asentoon ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4641" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
         <source>Unable</source>
         <translation>Ei voi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4643" />
         <source>No data received</source>
         <translation>Tietoja ei vastaanotettu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4686" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4687" />
         <source>Current pid = {0}. Proceed with autotune command?</source>
         <translation>Nykyinen pid = {0}. Jatketaanko autotune-komennolla?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4713" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4714" />
         <source>UNABLE to set Autotune</source>
         <translation>Automaattista viritystä EI voida asettaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4776" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
         <source>SV</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
         <source>Ramp (MM:SS)</source>
         <translation>Ramppi (MM:SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4779" />
         <source>Soak (MM:SS)</source>
         <translation>Liotus (MM:SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4880" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
         <source>Work in Progress</source>
         <translation>Työn alla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4917" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4918" />
         <source>SV =</source>
         <translation type="unfinished" />
     </message>
@@ -19748,8 +19748,18 @@ Jatkaa?</translation>
 </context><context>
     <name>Tab</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2275" />
+        <location filename="../plus/schedule.py" line="2423" />
+        <source>To-Do</source>
+        <translation>Tehdä</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2424" />
+        <source>Completed</source>
+        <translation>Valmis</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="3429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2276" />
         <location filename="../artisanlib/pid_dialogs.py" line="1023" />
         <source>PID</source>
         <translation>PID-tunnus</translation>
@@ -19760,69 +19770,69 @@ Jatkaa?</translation>
         <translation>Ramppi / Liota</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2262" />
         <location filename="../artisanlib/pid_dialogs.py" line="1141" />
         <source>RS</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2264" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2265" />
         <source>SV</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2278" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2279" />
         <source>Set RS</source>
         <translation>Aseta RS</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1842" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2281" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2282" />
         <source>Extra</source>
         <translation>ylimääräistä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4898" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4899" />
         <source>General</source>
         <translation>Kenraali</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="593" />
-        <location filename="../artisanlib/events.py" line="1939" />
+        <location filename="../artisanlib/events.py" line="1944" />
         <source>Config</source>
         <translation>Konfig</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1946" />
+        <location filename="../artisanlib/events.py" line="1951" />
         <source>Buttons</source>
         <translation>Painikkeet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1952" />
+        <location filename="../artisanlib/events.py" line="1957" />
         <source>Sliders</source>
         <translation>Liukusäätimet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1958" />
+        <location filename="../artisanlib/events.py" line="1963" />
         <source>Quantifiers</source>
         <translation>Määrällisyys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1965" />
+        <location filename="../artisanlib/events.py" line="1970" />
         <source>Palettes</source>
         <translation>Paletit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1973" />
+        <location filename="../artisanlib/events.py" line="1978" />
         <source>Style</source>
         <translation>Tyyli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1977" />
+        <location filename="../artisanlib/events.py" line="1982" />
         <source>Annotations</source>
         <translation>Merkinnät</translation>
     </message>
@@ -19931,8 +19941,8 @@ Jatkaa?</translation>
         <translation>Hälytysjoukot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4307" />
-        <location filename="../artisanlib/main.py" line="4300" />
+        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/main.py" line="4301" />
         <source>Scale</source>
         <translation>Mittakaava</translation>
     </message>
@@ -19972,16 +19982,6 @@ Jatkaa?</translation>
         <translation>LCD-näytöt</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2423" />
-        <source>To-Do</source>
-        <translation>Tehdä</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2424" />
-        <source>Completed</source>
-        <translation>Valmis</translation>
-    </message>
-    <message>
         <source>Color</source>
         <translation type="vanished">Väri</translation>
     </message>
@@ -19989,7 +19989,7 @@ Jatkaa?</translation>
     <name>Table</name>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="276" />
-        <location filename="../artisanlib/events.py" line="2952" />
+        <location filename="../artisanlib/events.py" line="2957" />
         <location filename="../artisanlib/wheels.py" line="336" />
         <source>Label</source>
         <translation>Tarra</translation>
@@ -20005,7 +20005,7 @@ Jatkaa?</translation>
         <translation>Leveys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2959" />
+        <location filename="../artisanlib/events.py" line="2964" />
         <location filename="../artisanlib/wheels.py" line="575" />
         <location filename="../artisanlib/wheels.py" line="339" />
         <source>Color</source>
@@ -20053,7 +20053,7 @@ Jatkaa?</translation>
         <translation>Värikuvio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2746" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
         <location filename="../artisanlib/pid_dialogs.py" line="1047" />
         <location filename="../artisanlib/pid_dialogs.py" line="876" />
         <source>SV</source>
@@ -20072,71 +20072,71 @@ Jatkaa?</translation>
         <translation>Liota</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1085" />
-        <location filename="../artisanlib/events.py" line="2956" />
+        <location filename="../artisanlib/alarms.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="2961" />
         <location filename="../artisanlib/pid_dialogs.py" line="1050" />
         <location filename="../artisanlib/pid_dialogs.py" line="879" />
         <source>Action</source>
         <translation>Toiminta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1086" />
+        <location filename="../artisanlib/alarms.py" line="1116" />
         <location filename="../artisanlib/pid_dialogs.py" line="1051" />
         <location filename="../artisanlib/pid_dialogs.py" line="880" />
         <source>Beep</source>
         <translation>Piippaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1087" />
+        <location filename="../artisanlib/alarms.py" line="1117" />
         <location filename="../artisanlib/roast_properties.py" line="4732" />
         <location filename="../artisanlib/background.py" line="944" />
-        <location filename="../artisanlib/events.py" line="4180" />
-        <location filename="../artisanlib/events.py" line="2953" />
+        <location filename="../artisanlib/events.py" line="4191" />
+        <location filename="../artisanlib/events.py" line="2958" />
         <location filename="../artisanlib/pid_dialogs.py" line="1052" />
         <location filename="../artisanlib/pid_dialogs.py" line="881" />
         <source>Description</source>
         <translation>Kuvaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
         <source>Ramp HH:MM</source>
         <translation>Ramppi HH: MM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2749" />
         <source>Soak HH:MM</source>
         <translation>Liota HH: MM</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4733" />
         <location filename="../artisanlib/background.py" line="945" />
-        <location filename="../artisanlib/events.py" line="4183" />
-        <location filename="../artisanlib/events.py" line="2954" />
+        <location filename="../artisanlib/events.py" line="4194" />
+        <location filename="../artisanlib/events.py" line="2959" />
         <source>Type</source>
         <translation>Tyyppi</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="277" />
-        <location filename="../artisanlib/alarms.py" line="1084" />
+        <location filename="../artisanlib/alarms.py" line="1114" />
         <location filename="../artisanlib/roast_properties.py" line="4734" />
         <location filename="../artisanlib/background.py" line="946" />
-        <location filename="../artisanlib/events.py" line="4189" />
-        <location filename="../artisanlib/events.py" line="2955" />
+        <location filename="../artisanlib/events.py" line="4200" />
+        <location filename="../artisanlib/events.py" line="2960" />
         <source>Value</source>
         <translation>Arvo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2957" />
+        <location filename="../artisanlib/events.py" line="2962" />
         <source>Documentation</source>
         <translation>Dokumentointi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2958" />
+        <location filename="../artisanlib/events.py" line="2963" />
         <source>Visibility</source>
         <translation>Näkyvyys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2960" />
+        <location filename="../artisanlib/events.py" line="2965" />
         <source>Text Color</source>
         <translation>Tekstin väri</translation>
     </message>
@@ -20178,7 +20178,7 @@ Jatkaa?</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="223" />
-        <location filename="../artisanlib/alarms.py" line="1081" />
+        <location filename="../artisanlib/alarms.py" line="1111" />
         <location filename="../artisanlib/curves.py" line="150" />
         <location filename="../artisanlib/roast_properties.py" line="4729" />
         <location filename="../artisanlib/roast_properties.py" line="4570" />
@@ -20214,7 +20214,7 @@ Jatkaa?</translation>
         <translation>Ladata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1082" />
+        <location filename="../artisanlib/alarms.py" line="1112" />
         <location filename="../artisanlib/roast_properties.py" line="3042" />
         <source>Source</source>
         <translation>Lähde</translation>
@@ -20293,32 +20293,32 @@ Jatkaa?</translation>
         <translation>Paino</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1076" />
+        <location filename="../artisanlib/alarms.py" line="1106" />
         <source>Nr</source>
         <translation>Nro</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1077" />
+        <location filename="../artisanlib/alarms.py" line="1107" />
         <source>Status</source>
         <translation>Tila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1078" />
+        <location filename="../artisanlib/alarms.py" line="1108" />
         <source>If Alarm</source>
         <translation>Jos hälytys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1079" />
+        <location filename="../artisanlib/alarms.py" line="1109" />
         <source>But Not</source>
         <translation>Mutta ei</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1080" />
+        <location filename="../artisanlib/alarms.py" line="1110" />
         <source>From</source>
         <translation>Alkaen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1083" />
+        <location filename="../artisanlib/alarms.py" line="1113" />
         <source>Condition</source>
         <translation>Kunto</translation>
     </message>
@@ -20663,43 +20663,63 @@ Jatkaa?</translation>
 </context><context>
     <name>Toolbar</name>
     <message>
-        <location filename="../artisanlib/main.py" line="755" />
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="756" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Home</source>
         <translation>Koti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="756" />
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="757" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back</source>
         <translation>Takaisin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="757" />
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="758" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward</source>
         <translation>Eteenpäin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="758" />
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="759" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan</source>
         <translation>Panoroida</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="759" />
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="760" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom</source>
         <translation>Zoomaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="907" />
-        <location filename="../artisanlib/main.py" line="793" />
+        <location filename="../artisanlib/main.py" line="908" />
+        <location filename="../artisanlib/main.py" line="794" />
         <source>Lines</source>
         <translation>Linjat</translation>
     </message>
 </context><context>
     <name>Tooltip</name>
+    <message>
+        <location filename="../plus/blend.py" line="204" />
+        <source>add a component</source>
+        <translation>lisää komponentti</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2320" />
+        <source>Update schedule</source>
+        <translation>Päivitysaikataulu</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2323" />
+        <source>Open scale task display green</source>
+        <translation>Avoimen skaalan tehtävänäyttö vihreänä</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2326" />
+        <source>Open scale task display roasted</source>
+        <translation>Avoimen mittakaavan tehtävänäyttö paahdettu</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="95" />
         <source>100% event values in step mode are aligned with the given y-axis value or the lowest phases limit if left empty</source>
@@ -21120,122 +21140,122 @@ PID:n aloitteesta</translation>
         <translation>Asettaa hakemiston, johon tallennetaan myös tallennetut tiedostot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="230" />
-        <location filename="../artisanlib/events.py" line="222" />
-        <location filename="../artisanlib/events.py" line="214" />
-        <location filename="../artisanlib/events.py" line="206" />
+        <location filename="../artisanlib/events.py" line="235" />
+        <location filename="../artisanlib/events.py" line="227" />
+        <location filename="../artisanlib/events.py" line="219" />
+        <location filename="../artisanlib/events.py" line="211" />
         <source>Definition string for special event annotation</source>
         <translation>Määritelmämerkkijono erityistä tapahtuman merkintää varten</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="303" />
+        <location filename="../artisanlib/events.py" line="308" />
         <source>Display a button that registers events during the roast</source>
         <translation>Näytä painike, joka rekisteröi tapahtumia paahtamisen aikana</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="308" />
+        <location filename="../artisanlib/events.py" line="313" />
         <source>Display roast events time and temperature on {} curve</source>
         <comment>Display roast events time and temperature on BT curve</comment>
         <translation>Näytä paahtotapahtuman aika ja lämpötila {}-käyrällä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="313" />
+        <location filename="../artisanlib/events.py" line="318" />
         <source>Show event type 5 flags anchored on {}, when un-ticked they anchor to the greater of {} or {}</source>
         <comment>Show event type 5 flags anchored on BT, when un-ticked they anchor to the greater of ET or BT</comment>
         <translation>Näytä tapahtumatyypin 5 liput, jotka on ankkuroitu {}, kun niitä ei ole valittu, ne ankkuroivat suurempaan arvoon {} tai {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="325" />
         <source>Custom events are drawn using the temperature scale</source>
         <translation>Mukautetut tapahtumat piirretään lämpötila-asteikolla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="324" />
+        <location filename="../artisanlib/events.py" line="329" />
         <source>Custom event descriptions are shown instead of type/value tags</source>
         <translation>Muokatut tapahtumakuvaukset näytetään tyyppi-/arvotunnisteiden sijaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="334" />
+        <location filename="../artisanlib/events.py" line="339" />
         <source>Length of text in event marks</source>
         <translation>Tekstin pituus tapahtumamerkeissä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="349" />
+        <location filename="../artisanlib/events.py" line="354" />
         <source>Choose display style of custom events</source>
         <translation>Valitse mukautettujen tapahtumien näyttötyyli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="372" />
-        <location filename="../artisanlib/events.py" line="371" />
-        <location filename="../artisanlib/events.py" line="370" />
-        <location filename="../artisanlib/events.py" line="369" />
-        <location filename="../artisanlib/events.py" line="368" />
+        <location filename="../artisanlib/events.py" line="377" />
+        <location filename="../artisanlib/events.py" line="376" />
+        <location filename="../artisanlib/events.py" line="375" />
+        <location filename="../artisanlib/events.py" line="374" />
+        <location filename="../artisanlib/events.py" line="373" />
         <source>Tick to display events of type {}</source>
         <comment>Tick to display events of type 1</comment>
         <translation>Valitse rasti näyttääksesi tyypin {} tapahtumat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="400" />
-        <location filename="../artisanlib/events.py" line="399" />
-        <location filename="../artisanlib/events.py" line="398" />
-        <location filename="../artisanlib/events.py" line="397" />
-        <location filename="../artisanlib/events.py" line="396" />
+        <location filename="../artisanlib/events.py" line="405" />
+        <location filename="../artisanlib/events.py" line="404" />
+        <location filename="../artisanlib/events.py" line="403" />
+        <location filename="../artisanlib/events.py" line="402" />
+        <location filename="../artisanlib/events.py" line="401" />
         <source>Event type label</source>
         <translation>Tapahtumatyypin tunniste</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="592" />
+        <location filename="../artisanlib/events.py" line="597" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of CHARGE</comment>
         <translation>Automaattinen tunnistus: {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="598" />
+        <location filename="../artisanlib/events.py" line="603" />
         <source>Countdown timer that sets {} after {}</source>
         <comment>Countdown timer that sets CHARGE after START</comment>
         <translation>Ajastin, joka asettaa {} {} jälkeen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="610" />
+        <location filename="../artisanlib/events.py" line="615" />
         <source>Countdown seconds from {} to {}</source>
         <comment>Countdown seconds from START to CHARGE</comment>
         <translation>Lähtölaskenta sekunneista {} - {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="621" />
+        <location filename="../artisanlib/events.py" line="626" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of DROP</comment>
         <translation>Automaattinen tunnistus: {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="640" />
-        <location filename="../artisanlib/events.py" line="630" />
+        <location filename="../artisanlib/events.py" line="645" />
+        <location filename="../artisanlib/events.py" line="635" />
         <source>Detection sensitivity</source>
         <translation>Tunnistusherkkyys</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="643" />
+        <location filename="../artisanlib/events.py" line="648" />
         <source>Show marker at the turning point</source>
         <translation>Näytä merkki käännekohdassa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="648" />
+        <location filename="../artisanlib/events.py" line="653" />
         <source>Show marker at Maximum {} between {} and {}</source>
         <comment>Show marker at Maximum ET between TP and DROP</comment>
         <translation>Näytä merkki enimmäisarvossa {} välillä {} ja {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="661" />
         <source>During roast display a vertical line at the current time</source>
         <translation>Näytä paistamisen aikana pystysuora viiva nykyisenä kellonaikana</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="693" />
+        <location filename="../artisanlib/events.py" line="698" />
         <source>Invert color of last button pressed</source>
         <translation>Käänteinen viimeksi painetun painikkeen väri</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="697" />
+        <location filename="../artisanlib/events.py" line="702" />
         <source>Show custom event button specification as button tooltip</source>
         <translation>Näytä mukautetun tapahtumapainikkeen määritykset painikkeen työkaluvihjeenä</translation>
     </message>
@@ -21249,57 +21269,57 @@ PID:n aloitteesta</translation>
         <location filename="../artisanlib/roast_properties.py" line="810" />
         <location filename="../artisanlib/background.py" line="252" />
         <location filename="../artisanlib/background.py" line="233" />
-        <location filename="../artisanlib/events.py" line="720" />
+        <location filename="../artisanlib/events.py" line="725" />
         <source>Copy table to clipboard, OPTION or ALT click for tabular text</source>
         <translation>Kopioi taulukko leikepöydälle, OPTION- tai ALT-napsauta taulukkotekstiä varten</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="727" />
+        <location filename="../artisanlib/events.py" line="732" />
         <source>Add new extra Event button</source>
         <translation>Lisää uusi ylimääräinen tapahtuma -painike</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="735" />
+        <location filename="../artisanlib/events.py" line="740" />
         <source>Delete the last extra Event button</source>
         <translation>Poista viimeinen ylimääräinen tapahtumapainike</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="152" />
         <location filename="../artisanlib/ports.py" line="853" />
-        <location filename="../artisanlib/events.py" line="751" />
+        <location filename="../artisanlib/events.py" line="756" />
         <source>Show help</source>
         <translation>Näytä apua</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/events.py" line="814" />
         <source>Backup all palettes to a text file</source>
         <translation>Varmuuskopioi kaikki paletit tekstitiedostoon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="810" />
+        <location filename="../artisanlib/events.py" line="815" />
         <source>Restore all palettes from a text file</source>
         <translation>Palauta kaikki paletit tekstitiedostosta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="837" />
+        <location filename="../artisanlib/events.py" line="842" />
         <source>Triggered quantifier fires slider action</source>
         <translation>Liipaisu kvantisoija käynnistää liukusäädintoiminnon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="845" />
         <source>No processing delay if source delivers the set value (SV) instead of the process value (PV)</source>
         <translation>Ei käsittelyviivettä, jos lähde toimittaa asetusarvon (SV) prosessiarvon (PV) sijaan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="891" />
-        <location filename="../artisanlib/events.py" line="883" />
-        <location filename="../artisanlib/events.py" line="875" />
-        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="896" />
+        <location filename="../artisanlib/events.py" line="888" />
+        <location filename="../artisanlib/events.py" line="880" />
+        <location filename="../artisanlib/events.py" line="872" />
         <source>Action Type</source>
         <translation>Toimintotyyppi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1030" />
+        <location filename="../artisanlib/events.py" line="1035" />
         <source>Applies the Bernoulli's gas law to the values computed
 by applying the given factor and offset to the slider value
 assuming that the gas pressure and not the gas flow is controlled.
@@ -21312,70 +21332,87 @@ Lämmön (tai kaasunvirtauksen) vähentämiseksi 50 %:lla kaasunpainetta
 on vähennettävä neljä kertaa.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1188" />
-        <location filename="../artisanlib/events.py" line="1182" />
-        <location filename="../artisanlib/events.py" line="1176" />
-        <location filename="../artisanlib/events.py" line="1170" />
+        <location filename="../artisanlib/events.py" line="1193" />
+        <location filename="../artisanlib/events.py" line="1187" />
+        <location filename="../artisanlib/events.py" line="1181" />
+        <location filename="../artisanlib/events.py" line="1175" />
+        <location filename="../artisanlib/events.py" line="1070" />
         <location filename="../artisanlib/events.py" line="1065" />
         <location filename="../artisanlib/events.py" line="1060" />
         <location filename="../artisanlib/events.py" line="1055" />
-        <location filename="../artisanlib/events.py" line="1050" />
         <source>Step Size</source>
         <translation>Askelkoko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1070" />
+        <location filename="../artisanlib/events.py" line="1075" />
         <source>Slider values interpreted as temperatures</source>
         <translation>Liukusäätimen arvot tulkitaan lämpötiloiksi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1088" />
+        <location filename="../artisanlib/events.py" line="1093" />
         <source>Unit to be added to generated event descriptions</source>
         <translation>Luotuihin tapahtumakuvauksiin lisättävä yksikkö</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="1121" />
         <source>Move slider under focus using the up/down cursor keys</source>
         <translation>Siirrä liukusäädintä kohdistettuna ylös/alas kohdistinnäppäimillä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1119" />
+        <location filename="../artisanlib/events.py" line="1124" />
         <source>Group Slider 1 with Slider 4 and Slider 2 with Slider 3</source>
         <translation>Ryhmittele liukusäädin 1 liukusäätimellä 4 ja liukusäädin 2 liukusäätimellä 3</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1216" />
         <location filename="../artisanlib/events.py" line="1211" />
         <location filename="../artisanlib/events.py" line="1206" />
         <location filename="../artisanlib/events.py" line="1201" />
-        <location filename="../artisanlib/events.py" line="1196" />
         <source>fire slider action</source>
         <translation>palo-liukusäädintoiminto</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1236" />
         <location filename="../artisanlib/events.py" line="1231" />
         <location filename="../artisanlib/events.py" line="1226" />
         <location filename="../artisanlib/events.py" line="1221" />
-        <location filename="../artisanlib/events.py" line="1216" />
         <source>If source is a Set Value quantification gets never blocked</source>
         <translation>Jos lähde on asetettu arvo, kvantifiointia ei koskaan estä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1528" />
-        <location filename="../artisanlib/events.py" line="1514" />
-        <location filename="../artisanlib/events.py" line="1500" />
-        <location filename="../artisanlib/events.py" line="1486" />
-        <location filename="../artisanlib/events.py" line="1472" />
-        <location filename="../artisanlib/events.py" line="1458" />
-        <location filename="../artisanlib/events.py" line="1443" />
-        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="1533" />
+        <location filename="../artisanlib/events.py" line="1519" />
+        <location filename="../artisanlib/events.py" line="1505" />
+        <location filename="../artisanlib/events.py" line="1491" />
+        <location filename="../artisanlib/events.py" line="1477" />
+        <location filename="../artisanlib/events.py" line="1463" />
+        <location filename="../artisanlib/events.py" line="1448" />
+        <location filename="../artisanlib/events.py" line="1435" />
         <source>Display the button during roast</source>
         <translation>Näytä painike paistamisen aikana</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1604" />
-        <location filename="../artisanlib/events.py" line="1592" />
-        <location filename="../artisanlib/events.py" line="1553" />
-        <location filename="../artisanlib/events.py" line="1542" />
+        <location filename="../artisanlib/events.py" line="1609" />
+        <location filename="../artisanlib/events.py" line="1597" />
+        <location filename="../artisanlib/events.py" line="1558" />
+        <location filename="../artisanlib/events.py" line="1547" />
+        <location filename="../artisanlib/events.py" line="1535" />
+        <location filename="../artisanlib/events.py" line="1521" />
+        <location filename="../artisanlib/events.py" line="1507" />
+        <location filename="../artisanlib/events.py" line="1493" />
+        <location filename="../artisanlib/events.py" line="1479" />
+        <location filename="../artisanlib/events.py" line="1465" />
+        <location filename="../artisanlib/events.py" line="1451" />
+        <location filename="../artisanlib/events.py" line="1437" />
+        <source>Action type to fire when the button is clicked</source>
+        <translation>Toimintotyyppi käynnistyy, kun painiketta napsautetaan</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1618" />
+        <location filename="../artisanlib/events.py" line="1606" />
+        <location filename="../artisanlib/events.py" line="1567" />
+        <location filename="../artisanlib/events.py" line="1556" />
+        <location filename="../artisanlib/events.py" line="1544" />
         <location filename="../artisanlib/events.py" line="1530" />
         <location filename="../artisanlib/events.py" line="1516" />
         <location filename="../artisanlib/events.py" line="1502" />
@@ -21383,43 +21420,26 @@ on vähennettävä neljä kertaa.</translation>
         <location filename="../artisanlib/events.py" line="1474" />
         <location filename="../artisanlib/events.py" line="1460" />
         <location filename="../artisanlib/events.py" line="1446" />
-        <location filename="../artisanlib/events.py" line="1432" />
-        <source>Action type to fire when the button is clicked</source>
-        <translation>Toimintotyyppi käynnistyy, kun painiketta napsautetaan</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1613" />
-        <location filename="../artisanlib/events.py" line="1601" />
-        <location filename="../artisanlib/events.py" line="1562" />
-        <location filename="../artisanlib/events.py" line="1551" />
-        <location filename="../artisanlib/events.py" line="1539" />
-        <location filename="../artisanlib/events.py" line="1525" />
-        <location filename="../artisanlib/events.py" line="1511" />
-        <location filename="../artisanlib/events.py" line="1497" />
-        <location filename="../artisanlib/events.py" line="1483" />
-        <location filename="../artisanlib/events.py" line="1469" />
-        <location filename="../artisanlib/events.py" line="1455" />
-        <location filename="../artisanlib/events.py" line="1441" />
         <source>Event action command</source>
         <translation>Tapahtuman toimintokomento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1565" />
+        <location filename="../artisanlib/events.py" line="1570" />
         <source>Sampling action type</source>
         <translation>Otantatoiminnon tyyppi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1577" />
+        <location filename="../artisanlib/events.py" line="1582" />
         <source>Sampling action command</source>
         <translation>Näytteenottotoimintokomento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1579" />
+        <location filename="../artisanlib/events.py" line="1584" />
         <source>Run the sampling action synchronously ({}) every sampling interval or select a repating time interval to run it asynchronously while sampling</source>
         <translation>Suorita näytteenottotoiminto synkronisesti ({}) joka näytteenottoväli tai valitse toistuva aikaväli suorittaaksesi sen asynkronisesti näytteenoton aikana</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1657" />
+        <location filename="../artisanlib/events.py" line="1662" />
         <source>Undoing of event markers by pressing the corresponding main event button again</source>
         <translation>Tapahtumamerkkien poistaminen painamalla vastaavaa päätapahtumapainiketta uudelleen</translation>
     </message>
@@ -21534,7 +21554,7 @@ specified by the lookahead</source>
         <translation>Ramppia käytettäessä ramppiarvo otetaan positiivisella aikasiirtymällä, jonka ennakkolaskenta määrittää.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roest.py" line="488" />
+        <location filename="../artisanlib/roest.py" line="486" />
         <source>Update machines</source>
         <translation>Päivitä koneet</translation>
     </message>
@@ -22272,292 +22292,292 @@ Valitsematon: Sovittaa tasaisen splinen käyrän muodon säilyttämiseksi.</tran
         <translation>Uraliitoksen ohjauspisteiden lukumäärä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="709" />
+        <location filename="../artisanlib/main.py" line="710" />
         <source>Connect to plus service</source>
         <translation>Yhdistä plus-palveluun</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="710" />
+        <location filename="../artisanlib/main.py" line="711" />
         <source>Subscription</source>
         <translation>Tilaus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="712" />
+        <location filename="../artisanlib/main.py" line="713" />
         <source>View Dashboard</source>
         <translation>Näytä kojelauta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Reset original view / activate follow mode</source>
         <translation>Palauta alkuperäinen näkymä / aktivoi seurantatila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back to  previous view</source>
         <translation>Takaisin edelliseen näkymään</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward to next view</source>
         <translation>Eteenpäin seuraavaan näkymään</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan axes with left mouse, zoom with right</source>
         <translation>Panoroi akselit vasemmalla hiirellä, zoomaa oikealla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom to rectangle</source>
         <translation>Zoomaa suorakulmioon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="795" />
+        <location filename="../artisanlib/main.py" line="796" />
         <source>Line styles</source>
         <translation>Viivatyylit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="806" />
+        <location filename="../artisanlib/main.py" line="807" />
         <source>View graph</source>
         <translation>Näytä kaavio</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="809" />
+        <location filename="../artisanlib/main.py" line="810" />
         <source>View dashboard</source>
         <translation>Näytä kojelauta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13366" />
-        <location filename="../artisanlib/main.py" line="2869" />
+        <location filename="../artisanlib/canvas.py" line="13378" />
+        <location filename="../artisanlib/main.py" line="2870" />
         <source>Start monitoring</source>
         <translation>Aloita seuranta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2881" />
+        <location filename="../artisanlib/main.py" line="2882" />
         <source>Start recording</source>
         <translation>Aloita nauhottaminen</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2893" />
+        <location filename="../artisanlib/main.py" line="2894" />
         <source>Reset</source>
         <translation>Nollaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2930" />
+        <location filename="../artisanlib/main.py" line="2931" />
         <source>Charge</source>
         <translation>Lataa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2935" />
+        <location filename="../artisanlib/main.py" line="2936" />
         <source>First Crack Start</source>
         <translation>Ensimmäinen Crack Start</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2939" />
+        <location filename="../artisanlib/main.py" line="2940" />
         <source>First Crack End</source>
         <translation>Ensimmäinen Crack End</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2943" />
+        <location filename="../artisanlib/main.py" line="2944" />
         <source>Second Crack Start</source>
         <translation>Toinen Crack Start</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2947" />
+        <location filename="../artisanlib/main.py" line="2948" />
         <source>Second Crack End</source>
         <translation>Toinen Crack End</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2952" />
+        <location filename="../artisanlib/main.py" line="2953" />
         <source>Drop</source>
         <translation>Pudota</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2957" />
+        <location filename="../artisanlib/main.py" line="2958" />
         <source>Event</source>
         <translation>Tapahtuma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2964" />
+        <location filename="../artisanlib/main.py" line="2965" />
         <source>Increases the current SV value by 5</source>
         <translation>Suurentaa nykyistä SV-arvoa 5:llä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2968" />
+        <location filename="../artisanlib/main.py" line="2969" />
         <source>Increases the current SV value by 10</source>
         <translation>Suurentaa nykyistä SV-arvoa 10:llä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2972" />
+        <location filename="../artisanlib/main.py" line="2973" />
         <source>Increases the current SV value by 20</source>
         <translation>Suurentaa nykyistä SV-arvoa 20:llä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2976" />
+        <location filename="../artisanlib/main.py" line="2977" />
         <source>Decreases the current SV value by 20</source>
         <translation>Pienentää nykyistä SV-arvoa 20:lla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2980" />
+        <location filename="../artisanlib/main.py" line="2981" />
         <source>Decreases the current SV value by 10</source>
         <translation>Pienentää nykyistä SV-arvoa 10:llä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2984" />
+        <location filename="../artisanlib/main.py" line="2985" />
         <source>Decreases the current SV value by 5</source>
         <translation>Pienentää nykyistä SV-arvoa 5:llä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3014" />
+        <location filename="../artisanlib/main.py" line="3015" />
         <source>Dry End</source>
         <translation>Kuiva pää</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3019" />
+        <location filename="../artisanlib/main.py" line="3020" />
         <source>Cool End</source>
         <translation>VIILEÄ LOPPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3070" />
+        <location filename="../artisanlib/main.py" line="3071" />
         <source>Timer</source>
         <translation>Ajastin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3071" />
+        <location filename="../artisanlib/main.py" line="3072" />
         <source>ET Temperature</source>
         <translation>ET Lämpötila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3072" />
+        <location filename="../artisanlib/main.py" line="3073" />
         <source>BT Temperature</source>
         <translation>BT lämpötila</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3073" />
+        <location filename="../artisanlib/main.py" line="3074" />
         <source>ET/time (degrees/min)</source>
         <translation>ET/aika (astetta/min)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3074" />
+        <location filename="../artisanlib/main.py" line="3075" />
         <source>BT/time (degrees/min)</source>
         <translation>BT/aika (astetta/min)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3075" />
+        <location filename="../artisanlib/main.py" line="3076" />
         <source>Value of SV in PID</source>
         <translation>SV:n arvo PID:ssä</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3076" />
+        <location filename="../artisanlib/main.py" line="3077" />
         <source>PID power %</source>
         <translation>PID teho %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3184" />
+        <location filename="../artisanlib/main.py" line="3185" />
         <source>Number of events found</source>
         <translation>Tapahtumien määrä löydetty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3199" />
+        <location filename="../artisanlib/main.py" line="3200" />
         <source>Type of event</source>
         <translation>Tapahtuman tyyppi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3207" />
+        <location filename="../artisanlib/main.py" line="3208" />
         <source>Value of event</source>
         <translation>Tapahtuman arvo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3220" />
+        <location filename="../artisanlib/main.py" line="3221" />
         <source>Updates the event</source>
         <translation>Päivittää tapahtumaa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3555" />
+        <location filename="../artisanlib/main.py" line="3556" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE</source>
         <translation>Vaihe-LCD: Napsauta hiiren kakkospainikkeella siirtyäksesi TIME-, PERCENTAGE- ja TEMP MODE -tilassa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5105" />
+        <location filename="../artisanlib/main.py" line="5107" />
         <source>Syncing with the artisan platform</source>
         <translation>Synkronointi artisan-alustan kanssa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5114" />
-        <location filename="../artisanlib/main.py" line="5108" />
+        <location filename="../artisanlib/main.py" line="5116" />
+        <location filename="../artisanlib/main.py" line="5110" />
         <source>Disconnect from the artisan platform</source>
         <translation>Irrota yhteys käsityöläisalustasta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5111" />
+        <location filename="../artisanlib/main.py" line="5113" />
         <source>Upload to the artisan platform</source>
         <translation>Lataa käsityöläisalustalle</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7904" />
+        <location filename="../artisanlib/main.py" line="7903" />
         <source>Phase LCDs
 Currently in ALL FINISHING MODE</source>
         <translation>Vaihe LCD
 Tällä hetkellä KAIKKI VIIMEISTELY -TILASSA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="7940" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TIME MODE</source>
         <translation>Vaihe-LCD: Napsauta hiiren kakkospainikkeella siirtyäksesi TIME-, PERCENTAGE- ja TEMP MODE -tilassa
 Tällä hetkellä TIME MODE -tilassa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7959" />
+        <location filename="../artisanlib/main.py" line="7958" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in PERCENTAGE MODE</source>
         <translation>Vaihe-LCD: Napsauta hiiren kakkospainikkeella siirtyäksesi TIME-, PERCENTAGE- ja TEMP MODE -tilassa
 Tällä hetkellä PERCENTAGE MODE -tilassa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7972" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TEMP MODE</source>
         <translation>Vaihe-LCD: Napsauta hiiren kakkospainikkeella siirtyäksesi TIME-, PERCENTAGE- ja TEMP MODE -tilassa
 Tällä hetkellä TEMP MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25747" />
+        <location filename="../artisanlib/main.py" line="25762" />
         <source>Set background image</source>
         <translation>Aseta taustakuva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25748" />
+        <location filename="../artisanlib/main.py" line="25763" />
         <source>Remove background image</source>
         <translation>Poista taustakuva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26963" />
+        <location filename="../artisanlib/main.py" line="26978" />
         <source>&lt;b&gt;Label&lt;/b&gt;= </source>
         <translation>&lt;b&gt;Etiketti&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26964" />
+        <location filename="../artisanlib/main.py" line="26979" />
         <source>&lt;b&gt;Description &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Kuvaus &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26965" />
+        <location filename="../artisanlib/main.py" line="26980" />
         <source>&lt;b&gt;Type &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Tyyppi &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26967" />
+        <location filename="../artisanlib/main.py" line="26982" />
         <source>&lt;b&gt;Value &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Arvo &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26969" />
+        <location filename="../artisanlib/main.py" line="26984" />
         <source>&lt;b&gt;Documentation &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Dokumentaatio &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26970" />
+        <location filename="../artisanlib/main.py" line="26985" />
         <source>&lt;b&gt;Button# &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Painike &lt;/b&gt;=</translation>
     </message>
@@ -22741,12 +22761,12 @@ mahdollistaen useampien erien lisäämisen</translation>
         <translation>Esimerkki: 100 + x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13178" />
+        <location filename="../artisanlib/canvas.py" line="13190" />
         <source>Stop monitoring</source>
         <translation>Lopeta valvonta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14015" />
+        <location filename="../artisanlib/canvas.py" line="14027" />
         <source>Stop recording</source>
         <translation>Lopeta tallennus</translation>
     </message>
@@ -22819,26 +22839,6 @@ mahdollistaen useampien erien lisäämisen</translation>
         <location filename="../artisanlib/cup_profile.py" line="163" />
         <source>Graph aspect ratio</source>
         <translation>Kaavion kuvasuhde</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="204" />
-        <source>add a component</source>
-        <translation>lisää komponentti</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2320" />
-        <source>Update schedule</source>
-        <translation>Päivitysaikataulu</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2323" />
-        <source>Open scale task display green</source>
-        <translation>Avoimen skaalan tehtävänäyttö vihreänä</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2326" />
-        <source>Open scale task display roasted</source>
-        <translation>Avoimen mittakaavan tehtävänäyttö paahdettu</translation>
     </message>
     <message>
         <source>ON/OFF logs serial communication</source>

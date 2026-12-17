@@ -23711,7 +23711,7 @@ class ApplicationWindow(QMainWindow):
                                     ws[cr] = dt # type: ignore[assignment, unused-ignore] # Incompatible types in assignment (expression has type "time", target has type "str")
                                     ws[cr].number_format = 'H:MM'
                                 elif typ == 'date':
-                                    ws[cr] = QDateTime(conv_fld).toPyDateTime() # type: ignore[call-overload] # Incompatible types in assignment (expression has type "datetime", target has type "str")
+                                    ws[cr] = QDateTime(conv_fld).toPyDateTime() # type: ignore[arg-type] # Incompatible types in assignment (expression has type "datetime", target has type "str")
                                     fmt = 'YYYY-MM-DD HH:MM'
                                     ws[cr].number_format = fmt
                                     width = len(fmt) + 2.
@@ -25575,6 +25575,13 @@ class ApplicationWindow(QMainWindow):
             self.largePIDLCDs_dialog = None
 
 
+    def weight_unit_changed(self) -> None:
+        # called if weight unit changed to update rendered weights and weight units (eg. on LargeScaleLCD)
+        self.scale_manager.emit_last_weight_signal.emit() # inform connected clients to reformat their weight displays (eg. LargeScaleLCD)
+        if self.largeScaleLCDs_dialog is not None:
+            self.largeScaleLCDs_dialog.updateWeightUnit()
+
+
     ### LargeScaleLCDs
 
     @pyqtSlot()
@@ -25596,13 +25603,10 @@ class ApplicationWindow(QMainWindow):
             self.scale_manager.scale2_disconnected_signal.connect(self.scale2disconnectedSlot)
             self.scale_manager.scale2_weight_changed_signal.connect(self.scale2WeightChangedSlot)
             self.largeScaleLCDs_dialog.show()
-            scale1_weight = (self.scale_manager.get_scale1_last_weight() if self.scale_manager.is_scale1_connected() else None)
-            if scale1_weight is not None:
-                self.scale1WeightChangedSlot(scale1_weight)
-            scale2_weight = (self.scale_manager.get_scale2_last_weight()  if self.scale_manager.is_scale2_connected() else None)
-            if scale2_weight is not None:
-                self.scale2WeightChangedSlot(scale2_weight)
+            # configure logging
             self.scale_manager.connect_all_signal.emit(self.qmc.device_logging)
+            # re-emit last weights if available for both scales if available and connected:
+            self.scale_manager.emit_last_weight_signal.emit()
         else:
             # close dialog
             self.largeScaleLCDs_dialog.close()

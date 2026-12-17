@@ -14,42 +14,42 @@
         <translation>Αδεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24725" />
+        <location filename="../artisanlib/main.py" line="24740" />
         <source>There was a problem retrieving the latest version information.  Please check your Internet connection, try again later, or check manually.</source>
         <translation>Παρουσιάστηκε πρόβλημα κατά την ανάκτηση των τελευταίων πληροφοριών έκδοσης. Ελέγξτε τη σύνδεσή σας στο Διαδίκτυο, δοκιμάστε ξανά αργότερα ή ελέγξτε μη αυτόματα.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24737" />
+        <location filename="../artisanlib/main.py" line="24752" />
         <source>A new release is available.</source>
         <translation>Μια νέα κυκλοφορία είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24739" />
+        <location filename="../artisanlib/main.py" line="24754" />
         <source>Show Change list</source>
         <translation>Εμφάνιση λίστας αλλαγών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24741" />
+        <location filename="../artisanlib/main.py" line="24756" />
         <source>Download Release</source>
         <translation>Λήψη κυκλοφορίας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24743" />
+        <location filename="../artisanlib/main.py" line="24758" />
         <source>You are using the latest release.</source>
         <translation>Χρησιμοποιείτε την τελευταία έκδοση.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You are using a beta continuous build.</source>
         <translation>Χρησιμοποιείτε μια συνεχή έκδοση beta.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You will see a notice here once a new official release is available.</source>
         <translation>Θα δείτε μια ειδοποίηση εδώ μόλις είναι διαθέσιμη μια νέα επίσημη κυκλοφορία.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24758" />
+        <location filename="../artisanlib/main.py" line="24773" />
         <source>Update status</source>
         <translation>Ενημέρωση κατάστασης</translation>
     </message>
@@ -68,13 +68,13 @@
 </context><context>
     <name>AddlInfo</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11531" />
+        <location filename="../artisanlib/canvas.py" line="11537" />
         <location filename="../artisanlib/statistics.py" line="213" />
         <source>Roast of the Day</source>
         <translation>Ψητό της ημέρας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11608" />
+        <location filename="../artisanlib/canvas.py" line="11614" />
         <location filename="../artisanlib/statistics.py" line="218" />
         <source>Screen Size</source>
         <translation>Μέγεθος οθόνης</translation>
@@ -90,90 +90,141 @@
         <translation>Υγρασία πράσινο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11626" />
+        <location filename="../artisanlib/canvas.py" line="11632" />
         <location filename="../artisanlib/statistics.py" line="221" />
         <source>Batch Size</source>
         <translation>Μέγεθος παρτίδας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11634" />
+        <location filename="../artisanlib/canvas.py" line="11640" />
         <location filename="../artisanlib/statistics.py" line="222" />
         <source>Density Roasted</source>
         <translation>Πυκνότητα ψητή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11638" />
+        <location filename="../artisanlib/canvas.py" line="11644" />
         <location filename="../artisanlib/statistics.py" line="223" />
         <source>Moisture Roasted</source>
         <translation>Υγρασία ψημένου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11642" />
+        <location filename="../artisanlib/canvas.py" line="11648" />
         <location filename="../artisanlib/statistics.py" line="224" />
         <source>Ground Color</source>
         <translation>Χρωμα Αλεσμενου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11646" />
+        <location filename="../artisanlib/canvas.py" line="11652" />
         <location filename="../artisanlib/statistics.py" line="225" />
         <source>Energy</source>
         <translation>Ενέργεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11652" />
+        <location filename="../artisanlib/canvas.py" line="11658" />
         <location filename="../artisanlib/statistics.py" line="226" />
         <source>CO2</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11684" />
+        <location filename="../artisanlib/canvas.py" line="11690" />
         <location filename="../artisanlib/statistics.py" line="232" />
         <source>Weight Roasted</source>
         <translation>Βάρος ψητό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11688" />
+        <location filename="../artisanlib/canvas.py" line="11694" />
         <location filename="../artisanlib/statistics.py" line="233" />
         <source>Weight Loss</source>
         <translation>Απώλεια βάρους</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11571" />
+        <location filename="../artisanlib/canvas.py" line="11577" />
         <source>From</source>
         <translation>Απο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11572" />
+        <location filename="../artisanlib/canvas.py" line="11578" />
         <source>Bottom</source>
         <translation>Κάτω μέρος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11657" />
+        <location filename="../artisanlib/canvas.py" line="11663" />
         <source>AUC</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11745" />
+        <location filename="../artisanlib/canvas.py" line="11751" />
         <source>Defects Weight</source>
         <translation>Ελαττώματα Βάρος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11750" />
+        <location filename="../artisanlib/canvas.py" line="11756" />
         <source>Defects Loss</source>
         <translation>Απώλεια ελαττωμάτων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11755" />
+        <location filename="../artisanlib/canvas.py" line="11761" />
         <source>Yield</source>
         <translation>Απόδοση παραγωγής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11761" />
+        <location filename="../artisanlib/canvas.py" line="11767" />
         <source>Total Loss</source>
         <translation>Συνολική Απώλεια</translation>
     </message>
 </context><context>
     <name>Button</name>
+    <message>
+        <location filename="../artisanlib/transposer.py" line="147" />
+        <location filename="../artisanlib/designer.py" line="296" />
+        <location filename="../artisanlib/roast_properties.py" line="6110" />
+        <location filename="../artisanlib/events.py" line="4143" />
+        <location filename="../artisanlib/events.py" line="1316" />
+        <location filename="../plus/blend.py" line="147" />
+        <source>Apply</source>
+        <translation>Ισχύουν</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1248" />
+        <location filename="../artisanlib/dialogs.py" line="981" />
+        <location filename="../artisanlib/dialogs.py" line="916" />
+        <location filename="../artisanlib/dialogs.py" line="827" />
+        <location filename="../artisanlib/dialogs.py" line="761" />
+        <location filename="../artisanlib/dialogs.py" line="656" />
+        <location filename="../artisanlib/dialogs.py" line="617" />
+        <location filename="../artisanlib/dialogs.py" line="123" />
+        <location filename="../artisanlib/comm.py" line="228" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3181" />
+        <location filename="../plus/blend.py" line="165" />
+        <source>Cancel</source>
+        <translation>Ακύρωση</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2012" />
+        <source>CREATE SCHEDULE</source>
+        <translation>ΔΗΜΙΟΥΡΓΙΑ ΠΡΟΓΡΑΜΜΑΤΟΣ</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1570" />
+        <location filename="../artisanlib/dialogs.py" line="1247" />
+        <location filename="../artisanlib/dialogs.py" line="655" />
+        <location filename="../artisanlib/dialogs.py" line="606" />
+        <location filename="../artisanlib/dialogs.py" line="195" />
+        <location filename="../artisanlib/dialogs.py" line="122" />
+        <location filename="../artisanlib/comm.py" line="227" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2029" />
+        <location filename="../artisanlib/pid_dialogs.py" line="991" />
+        <location filename="../plus/schedule.py" line="2390" />
+        <source>OK</source>
+        <translation>Ενταξει</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="321" />
+        <location filename="../plus/schedule.py" line="2481" />
+        <source>LOGIN TO UNLOCK</source>
+        <translation>ΣΥΝΔΕΣΗ ΓΙΑ ΞΕΚΛΕΙΔΩΜΑ</translation>
+    </message>
     <message>
         <location filename="../artisanlib/colors.py" line="594" />
         <location filename="../artisanlib/designer.py" line="304" />
@@ -211,7 +262,7 @@
         <location filename="../artisanlib/dialogs.py" line="1232" />
         <location filename="../artisanlib/statistics.py" line="304" />
         <location filename="../artisanlib/roast_properties.py" line="794" />
-        <location filename="../artisanlib/events.py" line="723" />
+        <location filename="../artisanlib/events.py" line="728" />
         <location filename="../artisanlib/comparator.py" line="1006" />
         <location filename="../artisanlib/wheels.py" line="162" />
         <source>Add</source>
@@ -224,7 +275,7 @@
         <location filename="../artisanlib/dialogs.py" line="1237" />
         <location filename="../artisanlib/statistics.py" line="312" />
         <location filename="../artisanlib/roast_properties.py" line="800" />
-        <location filename="../artisanlib/events.py" line="731" />
+        <location filename="../artisanlib/events.py" line="736" />
         <location filename="../artisanlib/comparator.py" line="1012" />
         <location filename="../artisanlib/wheels.py" line="169" />
         <source>Delete</source>
@@ -259,12 +310,12 @@
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1309" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4807" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3235" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3230" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2778" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2121" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4808" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3236" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3231" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2779" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2122" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2120" />
         <location filename="../artisanlib/pid_dialogs.py" line="483" />
         <location filename="../artisanlib/pid_dialogs.py" line="323" />
         <source>Set</source>
@@ -275,8 +326,8 @@
         <location filename="../artisanlib/curves.py" line="1485" />
         <location filename="../artisanlib/dashboard.py" line="354" />
         <location filename="../artisanlib/background.py" line="95" />
-        <location filename="../artisanlib/events.py" line="804" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2903" />
+        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2904" />
         <location filename="../artisanlib/pid_dialogs.py" line="961" />
         <source>Load</source>
         <translation>Φορτωμα</translation>
@@ -285,26 +336,11 @@
         <location filename="../artisanlib/alarms.py" line="137" />
         <location filename="../artisanlib/dialogs.py" line="826" />
         <location filename="../artisanlib/dialogs.py" line="753" />
-        <location filename="../artisanlib/events.py" line="799" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2908" />
+        <location filename="../artisanlib/events.py" line="804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2909" />
         <location filename="../artisanlib/pid_dialogs.py" line="968" />
         <source>Save</source>
         <translation>Αποθηκευση</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2390" />
-        <location filename="../artisanlib/dialogs.py" line="1570" />
-        <location filename="../artisanlib/dialogs.py" line="1247" />
-        <location filename="../artisanlib/dialogs.py" line="655" />
-        <location filename="../artisanlib/dialogs.py" line="606" />
-        <location filename="../artisanlib/dialogs.py" line="195" />
-        <location filename="../artisanlib/dialogs.py" line="122" />
-        <location filename="../artisanlib/comm.py" line="227" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2928" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2028" />
-        <location filename="../artisanlib/pid_dialogs.py" line="991" />
-        <source>OK</source>
-        <translation>Ενταξει</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="993" />
@@ -322,224 +358,209 @@
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2017" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2018" />
         <source>Read Ra/So values</source>
         <translation>Αναγνωση Τιμων  Ra/So</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2924" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2925" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2020" />
         <source>RampSoak ON</source>
         <translation>Εναρξη Γραφηματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2926" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2021" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2927" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2022" />
         <source>RampSoak OFF</source>
         <translation>Παυση Γραφηματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2023" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2930" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2024" />
         <source>PID OFF</source>
         <translation>Εναρξη PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2931" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2025" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2932" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2026" />
         <source>PID ON</source>
         <translation>Παυση PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2039" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2040" />
         <source>Write SV</source>
         <translation>Εγγραφη SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2050" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2051" />
         <source>Read SV</source>
         <translation>Αναγνωση SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2068" />
         <source>Set p</source>
         <translation>Ορισμος p</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2069" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2070" />
         <source>Set i</source>
         <translation>Ορισμος i</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2071" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2072" />
         <source>Set d</source>
         <translation>Ορισμος d</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3176" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2087" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3177" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2088" />
         <source>Autotune ON</source>
         <translation>Eναρξη αυτοματου συντονισμου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3178" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2089" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3179" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2090" />
         <source>Autotune OFF</source>
         <translation>Παυση αυτοματου συντονισμου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2091" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2092" />
         <source>Read PID Values</source>
         <translation>Αναγνωση Τιμων PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4885" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3245" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3240" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2125" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2123" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3241" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2126" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2124" />
         <source>Read</source>
         <translation>Αναγνωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3258" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3259" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2136" />
         <source>Set ET PID to 1 decimal point</source>
         <translation>Ορισμος ΕΤ PID σε 1 δεκαδικο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3260" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2137" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2138" />
         <source>Set BT PID to 1 decimal point</source>
         <translation>Ορισμος BT PID σε 1 δεκαδικο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2914" />
         <source>Write All</source>
         <translation>Γράψτε όλα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2920" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2921" />
         <source>Read RS values</source>
         <translation>Αναγνωση Τιμων RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2922" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2923" />
         <source>Write RS values</source>
         <translation>Γράψτε τιμές RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3000" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3001" />
         <source>Write SV1</source>
         <translation>Εγγραφη SV1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3003" />
         <source>Write SV2</source>
         <translation>Εγγραφη SV2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3004" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3005" />
         <source>Write SV3</source>
         <translation>Εγγραφη SV3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3007" />
         <source>Write SV4</source>
         <translation>Εγγραφη SV4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3008" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3009" />
         <source>Write SV5</source>
         <translation>Εγγραφη SV5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3010" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3011" />
         <source>Write SV6</source>
         <translation>Εγγραφη SV6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3013" />
         <source>Write SV7</source>
         <translation>Εγγραφη SV7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3083" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3084" />
         <source>Read SV (7-0)</source>
         <translation>Αναγνωση SV(7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3085" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3086" />
         <source>Write SV (7-0)</source>
         <translation>Γράψτε SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3158" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3159" />
         <source>pid 1</source>
         <translation>pid1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3161" />
         <source>pid 2</source>
         <translation>pid2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3162" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3163" />
         <source>pid 3</source>
         <translation>pid3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3164" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3165" />
         <source>pid 4</source>
         <translation>pid4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3166" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3167" />
         <source>pid 5</source>
         <translation>pid5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3169" />
         <source>pid 6</source>
         <translation>pid6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3170" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3171" />
         <source>pid 7</source>
         <translation>pid7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3172" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3173" />
         <source>Read PIDs</source>
         <translation>Διαβάστε τα PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3174" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3175" />
         <source>Write PIDs</source>
         <translation>Γράψτε PID</translation>
     </message>
     <message>
-        <location filename="../plus/blend.py" line="165" />
-        <location filename="../artisanlib/dialogs.py" line="1248" />
-        <location filename="../artisanlib/dialogs.py" line="981" />
-        <location filename="../artisanlib/dialogs.py" line="916" />
-        <location filename="../artisanlib/dialogs.py" line="827" />
-        <location filename="../artisanlib/dialogs.py" line="761" />
-        <location filename="../artisanlib/dialogs.py" line="656" />
-        <location filename="../artisanlib/dialogs.py" line="617" />
-        <location filename="../artisanlib/dialogs.py" line="123" />
-        <location filename="../artisanlib/comm.py" line="228" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3180" />
-        <source>Cancel</source>
-        <translation>Ακύρωση</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3262" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3263" />
         <source>Set ET PID to MM:SS time units</source>
         <translation>Ορισμος ET PID σε χρονικη μορφη ΛΛ:ΔΔ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4887" />
         <source>Write</source>
         <translation>Εγγραφη</translation>
     </message>
@@ -551,9 +572,9 @@
         <location filename="../artisanlib/curves.py" line="933" />
         <location filename="../artisanlib/roast_properties.py" line="3008" />
         <location filename="../artisanlib/ports.py" line="854" />
-        <location filename="../artisanlib/events.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="754" />
-        <location filename="../artisanlib/events.py" line="279" />
+        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="759" />
+        <location filename="../artisanlib/events.py" line="284" />
         <location filename="../artisanlib/autosave.py" line="96" />
         <source>Help</source>
         <translation>Βοηθεια</translation>
@@ -574,36 +595,26 @@
         <location filename="../artisanlib/roast_properties.py" line="806" />
         <location filename="../artisanlib/background.py" line="248" />
         <location filename="../artisanlib/background.py" line="229" />
-        <location filename="../artisanlib/events.py" line="716" />
+        <location filename="../artisanlib/events.py" line="721" />
         <source>Copy table</source>
         <translation type="unfinished">Αντιγραφή πίνακα</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="108" />
         <location filename="../artisanlib/statistics.py" line="320" />
-        <location filename="../artisanlib/events.py" line="739" />
+        <location filename="../artisanlib/events.py" line="744" />
         <source>Insert</source>
         <translation>Εισάγετε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="771" />
+        <location filename="../artisanlib/events.py" line="776" />
         <source>Store Palette</source>
         <translation>Παλέτα καταστήματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="776" />
+        <location filename="../artisanlib/events.py" line="781" />
         <source>Activate Palette</source>
         <translation>Ενεργοποίηση παλέτας</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="147" />
-        <location filename="../artisanlib/transposer.py" line="147" />
-        <location filename="../artisanlib/designer.py" line="296" />
-        <location filename="../artisanlib/roast_properties.py" line="6110" />
-        <location filename="../artisanlib/events.py" line="4132" />
-        <location filename="../artisanlib/events.py" line="1311" />
-        <source>Apply</source>
-        <translation>Ισχύουν</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="384" />
@@ -694,7 +705,7 @@
         <translation>απόδοση παραγωγής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3217" />
+        <location filename="../artisanlib/main.py" line="3218" />
         <location filename="../artisanlib/roast_properties.py" line="1328" />
         <source>Update</source>
         <translation>Ενημέρωση</translation>
@@ -710,12 +721,6 @@
         <location filename="../artisanlib/dashboard.py" line="318" />
         <source>Compare</source>
         <translation>Συγκρίνω</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2481" />
-        <location filename="../artisanlib/dashboard.py" line="321" />
-        <source>LOGIN TO UNLOCK</source>
-        <translation>ΣΥΝΔΕΣΗ ΓΙΑ ΞΕΚΛΕΙΔΩΜΑ</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="356" />
@@ -857,112 +862,112 @@ Extra Device</source>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="192" />
-        <location filename="../artisanlib/main.py" line="2373" />
+        <location filename="../artisanlib/main.py" line="2374" />
         <source>Text</source>
         <translation>Κειμενο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13368" />
-        <location filename="../artisanlib/canvas.py" line="7845" />
-        <location filename="../artisanlib/main.py" line="2868" />
+        <location filename="../artisanlib/canvas.py" line="13380" />
+        <location filename="../artisanlib/canvas.py" line="7851" />
+        <location filename="../artisanlib/main.py" line="2869" />
         <source>ON</source>
         <translation>ΕΝΕΡΓΟΠΟΙΗΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14118" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
-        <location filename="../artisanlib/canvas.py" line="7851" />
-        <location filename="../artisanlib/main.py" line="2880" />
+        <location filename="../artisanlib/canvas.py" line="14130" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
+        <location filename="../artisanlib/canvas.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="2881" />
         <source>START</source>
         <translation>ΕΝΑΡΞΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2892" />
+        <location filename="../artisanlib/main.py" line="2893" />
         <source>RESET</source>
         <translation>ΑΡΧΙΚΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2902" />
+        <location filename="../artisanlib/main.py" line="2903" />
         <source>CONTROL</source>
         <translation>ΕΛΕΓΧΟΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2929" />
+        <location filename="../artisanlib/main.py" line="2930" />
         <source>CHARGE</source>
         <translation>ΦΟΡΤΩΜΑ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2934" />
+        <location filename="../artisanlib/main.py" line="2935" />
         <source>FC
 START</source>
         <translation>ΕΝΑΡΞΗ FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2938" />
+        <location filename="../artisanlib/main.py" line="2939" />
         <source>FC
 END</source>
         <translation>ΛΗΞΗ FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2942" />
+        <location filename="../artisanlib/main.py" line="2943" />
         <source>SC
 START</source>
         <translation>ΕΝΑΡΞΗ SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2946" />
+        <location filename="../artisanlib/main.py" line="2947" />
         <source>SC
 END</source>
         <translation>ΛΗΞΗ SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2951" />
+        <location filename="../artisanlib/main.py" line="2952" />
         <source>DROP</source>
         <translation>ΞΕΦΟΡΤΩΜΑ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2956" />
+        <location filename="../artisanlib/main.py" line="2957" />
         <source>EVENT</source>
         <translation>ΣΥΜΒΑΝ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2963" />
+        <location filename="../artisanlib/main.py" line="2964" />
         <source>SV +5</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2967" />
+        <location filename="../artisanlib/main.py" line="2968" />
         <source>SV +10</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2971" />
+        <location filename="../artisanlib/main.py" line="2972" />
         <source>SV +20</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2975" />
+        <location filename="../artisanlib/main.py" line="2976" />
         <source>SV -20</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2979" />
+        <location filename="../artisanlib/main.py" line="2980" />
         <source>SV -10</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2983" />
+        <location filename="../artisanlib/main.py" line="2984" />
         <source>SV -5</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3013" />
+        <location filename="../artisanlib/main.py" line="3014" />
         <source>DRY
 END</source>
         <translation>ΛΗΞΗ ΞHΡΑΝΣΗΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3018" />
+        <location filename="../artisanlib/main.py" line="3019" />
         <source>COOL
 END</source>
         <translation>ΛΗΞΗ ΨΥΞΗΣ</translation>
@@ -981,25 +986,25 @@ END</source>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="172" />
-        <location filename="../artisanlib/canvas.py" line="11714" />
+        <location filename="../artisanlib/canvas.py" line="11720" />
         <source>Finishing Phase</source>
         <translation>Φάση ολοκλήρωσης</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="167" />
-        <location filename="../artisanlib/canvas.py" line="11722" />
+        <location filename="../artisanlib/canvas.py" line="11728" />
         <source>Maillard Phase</source>
         <translation>Φαση Μaillard</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="162" />
-        <location filename="../artisanlib/canvas.py" line="11729" />
+        <location filename="../artisanlib/canvas.py" line="11735" />
         <source>Drying Phase</source>
         <translation>Φαση Ξηρανσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14014" />
-        <location filename="../artisanlib/canvas.py" line="13177" />
+        <location filename="../artisanlib/canvas.py" line="14026" />
+        <location filename="../artisanlib/canvas.py" line="13189" />
         <source>OFF</source>
         <translation>ΠΑΥΣΗ</translation>
     </message>
@@ -1169,11 +1174,6 @@ END</source>
         <translation>Αποθήκευση PDF</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2012" />
-        <source>CREATE SCHEDULE</source>
-        <translation>ΔΗΜΙΟΥΡΓΙΑ ΠΡΟΓΡΑΜΜΑΤΟΣ</translation>
-    </message>
-    <message>
         <source>Activate Palette &gt;&gt;</source>
         <translation type="vanished">Ενεργοποίηση παλέτας &gt;&gt;</translation>
     </message>
@@ -1243,6 +1243,17 @@ END</source>
     </message>
 </context><context>
     <name>CheckBox</name>
+    <message>
+        <location filename="../artisanlib/curves.py" line="1128" />
+        <location filename="../artisanlib/curves.py" line="1033" />
+        <location filename="../artisanlib/curves.py" line="1027" />
+        <location filename="../artisanlib/curves.py" line="1017" />
+        <location filename="../artisanlib/curves.py" line="999" />
+        <location filename="../artisanlib/background.py" line="74" />
+        <location filename="../plus/schedule.py" line="1605" />
+        <source>Show</source>
+        <translation>Εμφανιση</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="187" />
         <source>Expand</source>
@@ -1324,8 +1335,8 @@ END</source>
         <translation>Φόρτωση από πρότυπο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2971" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2147" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2972" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2148" />
         <source>Follow Template</source>
         <translation>Ακολουθήστε το πρότυπο</translation>
     </message>
@@ -1346,65 +1357,65 @@ END</source>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="75" />
-        <location filename="../artisanlib/events.py" line="306" />
+        <location filename="../artisanlib/events.py" line="311" />
         <source>Annotations</source>
         <translation>Σχολιασμοί</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="312" />
+        <location filename="../artisanlib/events.py" line="317" />
         <source>Show on {}</source>
         <comment>Show on BT</comment>
         <translation>Εμφάνιση στο {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="319" />
+        <location filename="../artisanlib/events.py" line="324" />
         <source>Snap</source>
         <translation>Θραύση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="323" />
+        <location filename="../artisanlib/events.py" line="328" />
         <source>Descr.</source>
         <translation>Περιγραφ.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="597" />
+        <location filename="../artisanlib/events.py" line="602" />
         <source>{} Timer</source>
         <comment>CHARGE Timer</comment>
         <translation>{} Χρονόμετρο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="655" />
+        <location filename="../artisanlib/events.py" line="660" />
         <source>Time Guide</source>
         <translation>Εμφάνιση οδηγού ώρας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="692" />
+        <location filename="../artisanlib/events.py" line="697" />
         <source>Mark Last Pressed</source>
         <translation>Σημείωση τελευταίας πίεσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="696" />
+        <location filename="../artisanlib/events.py" line="701" />
         <source>Tooltips</source>
         <translation>Συμβουλές εργαλείων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="794" />
+        <location filename="../artisanlib/events.py" line="799" />
         <source>Switch Using Number Keys + Cmd</source>
         <translation>Εναλλαγή χρησιμοποιώντας αριθμητικά πλήκτρα + Cmd</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="84" />
-        <location filename="../artisanlib/events.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="1120" />
         <source>Keyboard Control</source>
         <translation>Έλεγχος πληκτρολογίου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1118" />
+        <location filename="../artisanlib/events.py" line="1123" />
         <source>Alternative Layout</source>
         <translation>Εναλλακτική διάταξη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1656" />
+        <location filename="../artisanlib/events.py" line="1661" />
         <source>UNDO</source>
         <translation>ΞΕΚΑΝΩ</translation>
     </message>
@@ -1437,17 +1448,6 @@ END</source>
         <location filename="../artisanlib/ports.py" line="1472" />
         <source>OFF on DROP</source>
         <translation>ΑΠΕΝΕΡΓΟΠΟΙΗΜΕΝΟ</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1605" />
-        <location filename="../artisanlib/curves.py" line="1128" />
-        <location filename="../artisanlib/curves.py" line="1033" />
-        <location filename="../artisanlib/curves.py" line="1027" />
-        <location filename="../artisanlib/curves.py" line="1017" />
-        <location filename="../artisanlib/curves.py" line="999" />
-        <location filename="../artisanlib/background.py" line="74" />
-        <source>Show</source>
-        <translation>Εμφανιση</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="431" />
@@ -1512,61 +1512,61 @@ END</source>
         <translation>Εμφάνιση πάντα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24130" />
+        <location filename="../artisanlib/main.py" line="24145" />
         <location filename="../artisanlib/roast_properties.py" line="1235" />
         <source>Heavy FC</source>
         <translation>Eντονο FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24132" />
+        <location filename="../artisanlib/main.py" line="24147" />
         <location filename="../artisanlib/roast_properties.py" line="1238" />
         <source>Low FC</source>
         <translation>Αδυναμο FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24134" />
+        <location filename="../artisanlib/main.py" line="24149" />
         <location filename="../artisanlib/roast_properties.py" line="1241" />
         <source>Light Cut</source>
         <translation>Ανοικτοχρωμο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24136" />
+        <location filename="../artisanlib/main.py" line="24151" />
         <location filename="../artisanlib/roast_properties.py" line="1244" />
         <source>Dark Cut</source>
         <translation>Σκουροχρωμο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24138" />
+        <location filename="../artisanlib/main.py" line="24153" />
         <location filename="../artisanlib/roast_properties.py" line="1247" />
         <source>Drops</source>
         <translation>Στιγματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24140" />
+        <location filename="../artisanlib/main.py" line="24155" />
         <location filename="../artisanlib/roast_properties.py" line="1250" />
         <source>Oily</source>
         <translation>Ελαιωδης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24142" />
+        <location filename="../artisanlib/main.py" line="24157" />
         <location filename="../artisanlib/roast_properties.py" line="1253" />
         <source>Uneven</source>
         <translation>Ανομοιο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24144" />
+        <location filename="../artisanlib/main.py" line="24159" />
         <location filename="../artisanlib/roast_properties.py" line="1255" />
         <source>Tipping</source>
         <translation>Tipping</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24146" />
+        <location filename="../artisanlib/main.py" line="24161" />
         <location filename="../artisanlib/roast_properties.py" line="1257" />
         <source>Scorching</source>
         <translation>scorching</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24148" />
+        <location filename="../artisanlib/main.py" line="24163" />
         <location filename="../artisanlib/roast_properties.py" line="1259" />
         <source>Divots</source>
         <translation>Καψιματα</translation>
@@ -1974,32 +1974,32 @@ END</source>
         <translation>Ακτινωτα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="976" />
+        <location filename="../artisanlib/alarms.py" line="1006" />
         <location filename="../artisanlib/pid_dialogs.py" line="883" />
         <source>Pop Up</source>
         <translation>Εμφανιση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="977" />
-        <location filename="../artisanlib/events.py" line="1407" />
-        <location filename="../artisanlib/events.py" line="849" />
-        <location filename="../artisanlib/events.py" line="136" />
+        <location filename="../artisanlib/alarms.py" line="1007" />
+        <location filename="../artisanlib/events.py" line="1412" />
+        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="141" />
         <location filename="../artisanlib/pid_dialogs.py" line="884" />
         <source>Call Program</source>
         <translation>Ανακληση Προγραμματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="978" />
-        <location filename="../artisanlib/events.py" line="302" />
+        <location filename="../artisanlib/alarms.py" line="1008" />
+        <location filename="../artisanlib/events.py" line="307" />
         <location filename="../artisanlib/pid_dialogs.py" line="885" />
         <source>Event Button</source>
         <translation>Πληκτρο Συμβαντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="982" />
-        <location filename="../artisanlib/alarms.py" line="981" />
-        <location filename="../artisanlib/alarms.py" line="980" />
-        <location filename="../artisanlib/alarms.py" line="979" />
+        <location filename="../artisanlib/alarms.py" line="1012" />
+        <location filename="../artisanlib/alarms.py" line="1011" />
+        <location filename="../artisanlib/alarms.py" line="1010" />
+        <location filename="../artisanlib/alarms.py" line="1009" />
         <location filename="../artisanlib/pid_dialogs.py" line="889" />
         <location filename="../artisanlib/pid_dialogs.py" line="888" />
         <location filename="../artisanlib/pid_dialogs.py" line="887" />
@@ -2008,297 +2008,297 @@ END</source>
         <translation>Ολισθητης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="983" />
-        <location filename="../artisanlib/alarms.py" line="921" />
+        <location filename="../artisanlib/alarms.py" line="1013" />
+        <location filename="../artisanlib/alarms.py" line="951" />
         <location filename="../artisanlib/pid_dialogs.py" line="890" />
         <source>START</source>
         <translation>ΕΝΑΡΞΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18535" />
-        <location filename="../artisanlib/alarms.py" line="990" />
-        <location filename="../artisanlib/alarms.py" line="930" />
+        <location filename="../artisanlib/canvas.py" line="18552" />
+        <location filename="../artisanlib/alarms.py" line="1020" />
+        <location filename="../artisanlib/alarms.py" line="960" />
         <location filename="../artisanlib/curves.py" line="2262" />
         <location filename="../artisanlib/roast_properties.py" line="4679" />
         <location filename="../artisanlib/roast_properties.py" line="726" />
         <location filename="../artisanlib/background.py" line="1120" />
-        <location filename="../artisanlib/events.py" line="1526" />
+        <location filename="../artisanlib/events.py" line="1531" />
         <location filename="../artisanlib/pid_dialogs.py" line="897" />
         <source>COOL END</source>
         <translation>ΛΗΞΗ ΨΥΞΗΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="991" />
-        <location filename="../artisanlib/events.py" line="2980" />
+        <location filename="../artisanlib/alarms.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="2985" />
         <location filename="../artisanlib/pid_dialogs.py" line="898" />
         <source>OFF</source>
         <translation>ΤΕΛΟΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="993" />
+        <location filename="../artisanlib/alarms.py" line="1023" />
         <location filename="../artisanlib/pid_dialogs.py" line="900" />
         <source>RampSoak ON</source>
         <translation>Εναρξη Γραφηματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="994" />
+        <location filename="../artisanlib/alarms.py" line="1024" />
         <location filename="../artisanlib/pid_dialogs.py" line="901" />
         <source>RampSoak OFF</source>
         <translation>Παυση Γραφηματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="995" />
+        <location filename="../artisanlib/alarms.py" line="1025" />
         <location filename="../artisanlib/pid_dialogs.py" line="902" />
         <source>PID ON</source>
         <translation>ΕΝΕΡΓΟΠΟΙΗΜΕΝΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="996" />
+        <location filename="../artisanlib/alarms.py" line="1026" />
         <location filename="../artisanlib/pid_dialogs.py" line="903" />
         <source>PID OFF</source>
         <translation>ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="997" />
+        <location filename="../artisanlib/alarms.py" line="1027" />
         <location filename="../artisanlib/pid_dialogs.py" line="904" />
         <source>SV</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12482" />
-        <location filename="../artisanlib/alarms.py" line="998" />
+        <location filename="../artisanlib/main.py" line="12483" />
+        <location filename="../artisanlib/alarms.py" line="1028" />
         <location filename="../artisanlib/pid_dialogs.py" line="905" />
         <source>Playback ON</source>
         <translation>Η αναπαραγωγή ΕΝΕΡΓΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12484" />
-        <location filename="../artisanlib/alarms.py" line="999" />
+        <location filename="../artisanlib/main.py" line="12485" />
+        <location filename="../artisanlib/alarms.py" line="1029" />
         <location filename="../artisanlib/pid_dialogs.py" line="906" />
         <source>Playback OFF</source>
         <translation>Η αναπαραγωγή είναι απενεργοποιημένη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1000" />
+        <location filename="../artisanlib/alarms.py" line="1030" />
         <location filename="../artisanlib/pid_dialogs.py" line="907" />
         <source>Set Canvas Color</source>
         <translation>Ορισμός χρώματος καμβά</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1001" />
+        <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="908" />
         <source>Reset Canvas Color</source>
         <translation>Επαναφορά χρώματος καμβά</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1406" />
-        <location filename="../artisanlib/events.py" line="846" />
-        <location filename="../artisanlib/events.py" line="135" />
+        <location filename="../artisanlib/events.py" line="1411" />
+        <location filename="../artisanlib/events.py" line="851" />
+        <location filename="../artisanlib/events.py" line="140" />
         <source>Serial Command</source>
         <translation>Σειριακη Εντολη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="137" />
+        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="142" />
         <source>Multiple Event</source>
         <translation>Πολλαπλα Συμβαντα</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1408" />
-        <location filename="../artisanlib/events.py" line="847" />
-        <location filename="../artisanlib/events.py" line="138" />
-        <source>Modbus Command</source>
-        <translation>Εντολη Modbus</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1409" />
-        <location filename="../artisanlib/events.py" line="848" />
-        <location filename="../artisanlib/events.py" line="139" />
-        <source>DTA Command</source>
-        <translation>Εντολη DTA</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1410" />
-        <location filename="../artisanlib/events.py" line="856" />
-        <location filename="../artisanlib/events.py" line="140" />
-        <source>IO Command</source>
-        <translation>Εντολή IO</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1411" />
-        <location filename="../artisanlib/events.py" line="850" />
-        <location filename="../artisanlib/events.py" line="141" />
-        <source>Hottop Heater</source>
-        <translation>Θερμάστρα</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1412" />
-        <location filename="../artisanlib/events.py" line="851" />
-        <location filename="../artisanlib/events.py" line="142" />
-        <source>Hottop Fan</source>
-        <translation>Ανεμιστήρας Hottop</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1413" />
         <location filename="../artisanlib/events.py" line="852" />
         <location filename="../artisanlib/events.py" line="143" />
-        <source>Hottop Command</source>
-        <translation>Εντολή Hottop</translation>
+        <source>Modbus Command</source>
+        <translation>Εντολη Modbus</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1414" />
+        <location filename="../artisanlib/events.py" line="853" />
         <location filename="../artisanlib/events.py" line="144" />
-        <source>p-i-d</source>
-        <translation>π-ε-δ</translation>
+        <source>DTA Command</source>
+        <translation>Εντολη DTA</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1415" />
-        <location filename="../artisanlib/events.py" line="853" />
+        <location filename="../artisanlib/events.py" line="861" />
         <location filename="../artisanlib/events.py" line="145" />
-        <source>Fuji Command</source>
-        <translation>Εντολή Φούτζι</translation>
+        <source>IO Command</source>
+        <translation>Εντολή IO</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1416" />
-        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="855" />
         <location filename="../artisanlib/events.py" line="146" />
-        <source>PWM Command</source>
-        <translation>Εντολή PWM</translation>
+        <source>Hottop Heater</source>
+        <translation>Θερμάστρα</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1417" />
-        <location filename="../artisanlib/events.py" line="855" />
+        <location filename="../artisanlib/events.py" line="856" />
         <location filename="../artisanlib/events.py" line="147" />
-        <source>VOUT Command</source>
-        <translation>Εντολή VOUT</translation>
+        <source>Hottop Fan</source>
+        <translation>Ανεμιστήρας Hottop</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1418" />
         <location filename="../artisanlib/events.py" line="857" />
         <location filename="../artisanlib/events.py" line="148" />
+        <source>Hottop Command</source>
+        <translation>Εντολή Hottop</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1419" />
+        <location filename="../artisanlib/events.py" line="149" />
+        <source>p-i-d</source>
+        <translation>π-ε-δ</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1420" />
+        <location filename="../artisanlib/events.py" line="858" />
+        <location filename="../artisanlib/events.py" line="150" />
+        <source>Fuji Command</source>
+        <translation>Εντολή Φούτζι</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1421" />
+        <location filename="../artisanlib/events.py" line="859" />
+        <location filename="../artisanlib/events.py" line="151" />
+        <source>PWM Command</source>
+        <translation>Εντολή PWM</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1422" />
+        <location filename="../artisanlib/events.py" line="860" />
+        <location filename="../artisanlib/events.py" line="152" />
+        <source>VOUT Command</source>
+        <translation>Εντολή VOUT</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1423" />
+        <location filename="../artisanlib/events.py" line="862" />
+        <location filename="../artisanlib/events.py" line="153" />
         <source>S7 Command</source>
         <translation>Εντολή S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1419" />
-        <location filename="../artisanlib/events.py" line="858" />
-        <location filename="../artisanlib/events.py" line="149" />
+        <location filename="../artisanlib/events.py" line="1424" />
+        <location filename="../artisanlib/events.py" line="863" />
+        <location filename="../artisanlib/events.py" line="154" />
         <source>Aillio R1 Heater</source>
         <translation>Θέρμανση Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1420" />
-        <location filename="../artisanlib/events.py" line="859" />
-        <location filename="../artisanlib/events.py" line="150" />
+        <location filename="../artisanlib/events.py" line="1425" />
+        <location filename="../artisanlib/events.py" line="864" />
+        <location filename="../artisanlib/events.py" line="155" />
         <source>Aillio R1 Fan</source>
         <translation>Ανεμιστήρας Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1421" />
-        <location filename="../artisanlib/events.py" line="860" />
-        <location filename="../artisanlib/events.py" line="151" />
+        <location filename="../artisanlib/events.py" line="1426" />
+        <location filename="../artisanlib/events.py" line="865" />
+        <location filename="../artisanlib/events.py" line="156" />
         <source>Aillio R1 Drum</source>
         <translation>Aillio R1 τύμπανο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1422" />
-        <location filename="../artisanlib/events.py" line="152" />
+        <location filename="../artisanlib/events.py" line="1427" />
+        <location filename="../artisanlib/events.py" line="157" />
         <source>Aillio R1 Command</source>
         <translation>Εντολή Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1423" />
-        <location filename="../artisanlib/events.py" line="861" />
-        <location filename="../artisanlib/events.py" line="153" />
+        <location filename="../artisanlib/events.py" line="1428" />
+        <location filename="../artisanlib/events.py" line="866" />
+        <location filename="../artisanlib/events.py" line="158" />
         <source>Artisan Command</source>
         <translation>Χειροτεχνική Διοίκηση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1424" />
-        <location filename="../artisanlib/events.py" line="862" />
-        <location filename="../artisanlib/events.py" line="154" />
+        <location filename="../artisanlib/events.py" line="1429" />
+        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="159" />
         <source>RC Command</source>
         <translation>Εντολή RC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1426" />
-        <location filename="../artisanlib/events.py" line="863" />
-        <location filename="../artisanlib/events.py" line="155" />
+        <location filename="../artisanlib/events.py" line="1431" />
+        <location filename="../artisanlib/events.py" line="868" />
+        <location filename="../artisanlib/events.py" line="160" />
         <source>WebSocket Command</source>
         <translation>Εντολή WebSocket</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="864" />
-        <location filename="../artisanlib/events.py" line="156" />
+        <location filename="../artisanlib/events.py" line="869" />
+        <location filename="../artisanlib/events.py" line="161" />
         <source>Stepper Command</source>
         <translation>Εντολή Stepper</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="342" />
+        <location filename="../artisanlib/events.py" line="347" />
         <source>Flag</source>
         <translation>Σημαία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="343" />
+        <location filename="../artisanlib/events.py" line="348" />
         <source>Bar</source>
         <translation>Μπαρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="344" />
+        <location filename="../artisanlib/events.py" line="349" />
         <source>Step</source>
         <translation>Βημα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="345" />
+        <location filename="../artisanlib/events.py" line="350" />
         <source>Step+</source>
         <translation>Βήμα +</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="346" />
+        <location filename="../artisanlib/events.py" line="351" />
         <source>Combo</source>
         <translation>Συνδυασμός</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Standard</source>
         <translation>Πρότυπο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Sensitive</source>
         <translation>Ευαίσθητος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="686" />
+        <location filename="../artisanlib/events.py" line="691" />
         <source>tiny</source>
         <translation>μικροσκοπικός</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="687" />
+        <location filename="../artisanlib/events.py" line="692" />
         <source>small</source>
         <translation>μικρό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="688" />
+        <location filename="../artisanlib/events.py" line="693" />
         <source>large</source>
         <translation>μεγάλο</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2377" />
-        <location filename="../artisanlib/events.py" line="1235" />
+        <location filename="../artisanlib/events.py" line="1240" />
         <source>ET</source>
         <translation>ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2378" />
-        <location filename="../artisanlib/events.py" line="1236" />
+        <location filename="../artisanlib/events.py" line="1241" />
         <source>BT</source>
         <translation>BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="920" />
-        <location filename="../artisanlib/alarms.py" line="889" />
-        <location filename="../artisanlib/events.py" line="2981" />
+        <location filename="../artisanlib/alarms.py" line="950" />
+        <location filename="../artisanlib/alarms.py" line="919" />
+        <location filename="../artisanlib/events.py" line="2986" />
         <source>ON</source>
         <translation>ΕΝΑΡΞΗ</translation>
     </message>
@@ -2440,12 +2440,12 @@ END</source>
         <translation>Βάρος Πράσινο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="923" />
+        <location filename="../artisanlib/alarms.py" line="953" />
         <source>TP</source>
         <translation>ΤΡ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="931" />
+        <location filename="../artisanlib/alarms.py" line="961" />
         <source>If Alarm</source>
         <translation>Εαν συναγερμος</translation>
     </message>
@@ -2561,57 +2561,6 @@ END</source>
 </context><context>
     <name>Contextual Menu</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18304" />
-        <source>Add point</source>
-        <translation>Προσθηκη σημειου</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18308" />
-        <source>Remove point</source>
-        <translation>Καταργηση σημειου</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18314" />
-        <source>Load points</source>
-        <translation>Φόρτωση σημείων</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18318" />
-        <source>Save points</source>
-        <translation>Εξοικονομήστε πόντους</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18324" />
-        <source>Reset</source>
-        <translation type="unfinished">Επαναφορα</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18328" />
-        <source>Config...</source>
-        <translation>Διαμορφωση...</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19142" />
-        <location filename="../artisanlib/canvas.py" line="18334" />
-        <source>Exit</source>
-        <translation>Εξοδος</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19126" />
-        <source>Add to cupping notes</source>
-        <translation>Προσθήκη στις σημειώσεις για βεντούζες</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19130" />
-        <source>Add to roasting notes</source>
-        <translation>Προσθήκη στις νότες ψησίματος</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19136" />
-        <source>Edit</source>
-        <translation>Επεξεργασια</translation>
-    </message>
-    <message>
         <location filename="../plus/schedule.py" line="1579" />
         <source>All batches prepared</source>
         <translation>Όλες οι παρτίδες έτοιμες</translation>
@@ -2640,6 +2589,57 @@ END</source>
         <location filename="../plus/schedule.py" line="1609" />
         <source>Hide</source>
         <translation>Κρύβω</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18321" />
+        <source>Add point</source>
+        <translation>Προσθηκη σημειου</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18325" />
+        <source>Remove point</source>
+        <translation>Καταργηση σημειου</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18331" />
+        <source>Load points</source>
+        <translation>Φόρτωση σημείων</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18335" />
+        <source>Save points</source>
+        <translation>Εξοικονομήστε πόντους</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18341" />
+        <source>Reset</source>
+        <translation type="unfinished">Επαναφορα</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18345" />
+        <source>Config...</source>
+        <translation>Διαμορφωση...</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19159" />
+        <location filename="../artisanlib/canvas.py" line="18351" />
+        <source>Exit</source>
+        <translation>Εξοδος</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19143" />
+        <source>Add to cupping notes</source>
+        <translation>Προσθήκη στις σημειώσεις για βεντούζες</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19147" />
+        <source>Add to roasting notes</source>
+        <translation>Προσθήκη στις νότες ψησίματος</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19153" />
+        <source>Edit</source>
+        <translation>Επεξεργασια</translation>
     </message>
     <message>
         <source>Reset Designer</source>
@@ -3985,98 +3985,98 @@ END</source>
 </context><context>
     <name>Error Message</name>
     <message>
-        <location filename="../artisanlib/main.py" line="27285" />
-        <location filename="../artisanlib/main.py" line="27248" />
-        <location filename="../artisanlib/main.py" line="27105" />
-        <location filename="../artisanlib/main.py" line="26753" />
-        <location filename="../artisanlib/main.py" line="26683" />
-        <location filename="../artisanlib/main.py" line="26632" />
-        <location filename="../artisanlib/main.py" line="26491" />
-        <location filename="../artisanlib/main.py" line="26335" />
-        <location filename="../artisanlib/main.py" line="26207" />
-        <location filename="../artisanlib/main.py" line="26127" />
-        <location filename="../artisanlib/main.py" line="24113" />
-        <location filename="../artisanlib/main.py" line="23538" />
-        <location filename="../artisanlib/main.py" line="22157" />
-        <location filename="../artisanlib/main.py" line="17394" />
-        <location filename="../artisanlib/main.py" line="14709" />
-        <location filename="../artisanlib/main.py" line="13973" />
+        <location filename="../artisanlib/main.py" line="27300" />
+        <location filename="../artisanlib/main.py" line="27263" />
+        <location filename="../artisanlib/main.py" line="27120" />
+        <location filename="../artisanlib/main.py" line="26768" />
+        <location filename="../artisanlib/main.py" line="26698" />
+        <location filename="../artisanlib/main.py" line="26647" />
+        <location filename="../artisanlib/main.py" line="26506" />
+        <location filename="../artisanlib/main.py" line="26350" />
+        <location filename="../artisanlib/main.py" line="26222" />
+        <location filename="../artisanlib/main.py" line="26142" />
+        <location filename="../artisanlib/main.py" line="24128" />
+        <location filename="../artisanlib/main.py" line="23553" />
+        <location filename="../artisanlib/main.py" line="22172" />
+        <location filename="../artisanlib/main.py" line="17401" />
+        <location filename="../artisanlib/main.py" line="14714" />
+        <location filename="../artisanlib/main.py" line="13978" />
         <location filename="../artisanlib/wheels.py" line="826" />
         <source>IO Error:</source>
         <translation>Σφαλμα ΙΟ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19316" />
-        <location filename="../artisanlib/canvas.py" line="18866" />
-        <location filename="../artisanlib/canvas.py" line="18752" />
-        <location filename="../artisanlib/canvas.py" line="18710" />
-        <location filename="../artisanlib/canvas.py" line="18605" />
-        <location filename="../artisanlib/canvas.py" line="18587" />
-        <location filename="../artisanlib/canvas.py" line="17799" />
-        <location filename="../artisanlib/canvas.py" line="17776" />
-        <location filename="../artisanlib/canvas.py" line="17488" />
-        <location filename="../artisanlib/canvas.py" line="17462" />
-        <location filename="../artisanlib/canvas.py" line="17277" />
-        <location filename="../artisanlib/canvas.py" line="17114" />
-        <location filename="../artisanlib/canvas.py" line="17057" />
-        <location filename="../artisanlib/canvas.py" line="17027" />
-        <location filename="../artisanlib/canvas.py" line="16394" />
-        <location filename="../artisanlib/canvas.py" line="16354" />
-        <location filename="../artisanlib/canvas.py" line="16089" />
-        <location filename="../artisanlib/canvas.py" line="15800" />
-        <location filename="../artisanlib/canvas.py" line="15706" />
-        <location filename="../artisanlib/canvas.py" line="15477" />
-        <location filename="../artisanlib/canvas.py" line="15288" />
-        <location filename="../artisanlib/canvas.py" line="15153" />
-        <location filename="../artisanlib/canvas.py" line="14926" />
-        <location filename="../artisanlib/canvas.py" line="14808" />
-        <location filename="../artisanlib/canvas.py" line="14696" />
-        <location filename="../artisanlib/canvas.py" line="14588" />
-        <location filename="../artisanlib/canvas.py" line="14473" />
-        <location filename="../artisanlib/canvas.py" line="14388" />
-        <location filename="../artisanlib/canvas.py" line="14328" />
-        <location filename="../artisanlib/canvas.py" line="14133" />
-        <location filename="../artisanlib/canvas.py" line="14065" />
-        <location filename="../artisanlib/canvas.py" line="13495" />
-        <location filename="../artisanlib/canvas.py" line="13438" />
-        <location filename="../artisanlib/canvas.py" line="13208" />
-        <location filename="../artisanlib/canvas.py" line="13109" />
-        <location filename="../artisanlib/canvas.py" line="13096" />
-        <location filename="../artisanlib/canvas.py" line="11999" />
-        <location filename="../artisanlib/canvas.py" line="11763" />
-        <location filename="../artisanlib/canvas.py" line="11517" />
-        <location filename="../artisanlib/canvas.py" line="11476" />
-        <location filename="../artisanlib/canvas.py" line="11431" />
-        <location filename="../artisanlib/canvas.py" line="11176" />
-        <location filename="../artisanlib/canvas.py" line="11114" />
-        <location filename="../artisanlib/canvas.py" line="10870" />
-        <location filename="../artisanlib/canvas.py" line="10812" />
-        <location filename="../artisanlib/canvas.py" line="10431" />
-        <location filename="../artisanlib/canvas.py" line="10391" />
-        <location filename="../artisanlib/canvas.py" line="10351" />
-        <location filename="../artisanlib/canvas.py" line="10310" />
-        <location filename="../artisanlib/canvas.py" line="9859" />
-        <location filename="../artisanlib/canvas.py" line="9823" />
-        <location filename="../artisanlib/canvas.py" line="9787" />
-        <location filename="../artisanlib/canvas.py" line="9751" />
-        <location filename="../artisanlib/canvas.py" line="8971" />
-        <location filename="../artisanlib/canvas.py" line="8917" />
-        <location filename="../artisanlib/canvas.py" line="8573" />
-        <location filename="../artisanlib/canvas.py" line="8500" />
-        <location filename="../artisanlib/canvas.py" line="8085" />
-        <location filename="../artisanlib/canvas.py" line="7740" />
-        <location filename="../artisanlib/canvas.py" line="7488" />
-        <location filename="../artisanlib/canvas.py" line="6669" />
-        <location filename="../artisanlib/canvas.py" line="6483" />
-        <location filename="../artisanlib/canvas.py" line="6155" />
-        <location filename="../artisanlib/canvas.py" line="6137" />
-        <location filename="../artisanlib/canvas.py" line="6112" />
-        <location filename="../artisanlib/canvas.py" line="5755" />
-        <location filename="../artisanlib/canvas.py" line="5628" />
-        <location filename="../artisanlib/canvas.py" line="5614" />
-        <location filename="../artisanlib/canvas.py" line="5171" />
-        <location filename="../artisanlib/canvas.py" line="5158" />
-        <location filename="../artisanlib/canvas.py" line="4386" />
+        <location filename="../artisanlib/canvas.py" line="19333" />
+        <location filename="../artisanlib/canvas.py" line="18883" />
+        <location filename="../artisanlib/canvas.py" line="18769" />
+        <location filename="../artisanlib/canvas.py" line="18727" />
+        <location filename="../artisanlib/canvas.py" line="18622" />
+        <location filename="../artisanlib/canvas.py" line="18604" />
+        <location filename="../artisanlib/canvas.py" line="17816" />
+        <location filename="../artisanlib/canvas.py" line="17793" />
+        <location filename="../artisanlib/canvas.py" line="17505" />
+        <location filename="../artisanlib/canvas.py" line="17479" />
+        <location filename="../artisanlib/canvas.py" line="17294" />
+        <location filename="../artisanlib/canvas.py" line="17131" />
+        <location filename="../artisanlib/canvas.py" line="17074" />
+        <location filename="../artisanlib/canvas.py" line="17044" />
+        <location filename="../artisanlib/canvas.py" line="16411" />
+        <location filename="../artisanlib/canvas.py" line="16371" />
+        <location filename="../artisanlib/canvas.py" line="16112" />
+        <location filename="../artisanlib/canvas.py" line="15814" />
+        <location filename="../artisanlib/canvas.py" line="15720" />
+        <location filename="../artisanlib/canvas.py" line="15491" />
+        <location filename="../artisanlib/canvas.py" line="15302" />
+        <location filename="../artisanlib/canvas.py" line="15167" />
+        <location filename="../artisanlib/canvas.py" line="14940" />
+        <location filename="../artisanlib/canvas.py" line="14822" />
+        <location filename="../artisanlib/canvas.py" line="14710" />
+        <location filename="../artisanlib/canvas.py" line="14602" />
+        <location filename="../artisanlib/canvas.py" line="14487" />
+        <location filename="../artisanlib/canvas.py" line="14402" />
+        <location filename="../artisanlib/canvas.py" line="14342" />
+        <location filename="../artisanlib/canvas.py" line="14145" />
+        <location filename="../artisanlib/canvas.py" line="14077" />
+        <location filename="../artisanlib/canvas.py" line="13507" />
+        <location filename="../artisanlib/canvas.py" line="13450" />
+        <location filename="../artisanlib/canvas.py" line="13220" />
+        <location filename="../artisanlib/canvas.py" line="13121" />
+        <location filename="../artisanlib/canvas.py" line="13108" />
+        <location filename="../artisanlib/canvas.py" line="12005" />
+        <location filename="../artisanlib/canvas.py" line="11769" />
+        <location filename="../artisanlib/canvas.py" line="11523" />
+        <location filename="../artisanlib/canvas.py" line="11482" />
+        <location filename="../artisanlib/canvas.py" line="11437" />
+        <location filename="../artisanlib/canvas.py" line="11182" />
+        <location filename="../artisanlib/canvas.py" line="11120" />
+        <location filename="../artisanlib/canvas.py" line="10876" />
+        <location filename="../artisanlib/canvas.py" line="10818" />
+        <location filename="../artisanlib/canvas.py" line="10437" />
+        <location filename="../artisanlib/canvas.py" line="10397" />
+        <location filename="../artisanlib/canvas.py" line="10357" />
+        <location filename="../artisanlib/canvas.py" line="10316" />
+        <location filename="../artisanlib/canvas.py" line="9865" />
+        <location filename="../artisanlib/canvas.py" line="9829" />
+        <location filename="../artisanlib/canvas.py" line="9793" />
+        <location filename="../artisanlib/canvas.py" line="9757" />
+        <location filename="../artisanlib/canvas.py" line="8977" />
+        <location filename="../artisanlib/canvas.py" line="8923" />
+        <location filename="../artisanlib/canvas.py" line="8579" />
+        <location filename="../artisanlib/canvas.py" line="8506" />
+        <location filename="../artisanlib/canvas.py" line="8091" />
+        <location filename="../artisanlib/canvas.py" line="7743" />
+        <location filename="../artisanlib/canvas.py" line="7491" />
+        <location filename="../artisanlib/canvas.py" line="6672" />
+        <location filename="../artisanlib/canvas.py" line="6486" />
+        <location filename="../artisanlib/canvas.py" line="6158" />
+        <location filename="../artisanlib/canvas.py" line="6140" />
+        <location filename="../artisanlib/canvas.py" line="6115" />
+        <location filename="../artisanlib/canvas.py" line="5757" />
+        <location filename="../artisanlib/canvas.py" line="5630" />
+        <location filename="../artisanlib/canvas.py" line="5616" />
+        <location filename="../artisanlib/canvas.py" line="5173" />
+        <location filename="../artisanlib/canvas.py" line="5160" />
+        <location filename="../artisanlib/canvas.py" line="4388" />
         <location filename="../artisanlib/canvas.py" line="4014" />
         <location filename="../artisanlib/canvas.py" line="3583" />
         <location filename="../artisanlib/canvas.py" line="3136" />
@@ -4090,82 +4090,82 @@ END</source>
         <location filename="../artisanlib/devices.py" line="3370" />
         <location filename="../artisanlib/devices.py" line="3355" />
         <location filename="../artisanlib/devices.py" line="3157" />
-        <location filename="../artisanlib/main.py" line="27829" />
-        <location filename="../artisanlib/main.py" line="27720" />
-        <location filename="../artisanlib/main.py" line="27544" />
-        <location filename="../artisanlib/main.py" line="27530" />
-        <location filename="../artisanlib/main.py" line="27290" />
-        <location filename="../artisanlib/main.py" line="27253" />
-        <location filename="../artisanlib/main.py" line="26763" />
-        <location filename="../artisanlib/main.py" line="26497" />
-        <location filename="../artisanlib/main.py" line="26341" />
-        <location filename="../artisanlib/main.py" line="26294" />
-        <location filename="../artisanlib/main.py" line="26213" />
-        <location filename="../artisanlib/main.py" line="26133" />
-        <location filename="../artisanlib/main.py" line="25502" />
-        <location filename="../artisanlib/main.py" line="25283" />
-        <location filename="../artisanlib/main.py" line="24756" />
-        <location filename="../artisanlib/main.py" line="24602" />
-        <location filename="../artisanlib/main.py" line="24124" />
-        <location filename="../artisanlib/main.py" line="23802" />
-        <location filename="../artisanlib/main.py" line="23797" />
-        <location filename="../artisanlib/main.py" line="23728" />
-        <location filename="../artisanlib/main.py" line="23712" />
-        <location filename="../artisanlib/main.py" line="23467" />
-        <location filename="../artisanlib/main.py" line="23311" />
-        <location filename="../artisanlib/main.py" line="23176" />
-        <location filename="../artisanlib/main.py" line="22800" />
-        <location filename="../artisanlib/main.py" line="22400" />
-        <location filename="../artisanlib/main.py" line="22222" />
-        <location filename="../artisanlib/main.py" line="22183" />
-        <location filename="../artisanlib/main.py" line="22164" />
-        <location filename="../artisanlib/main.py" line="20230" />
-        <location filename="../artisanlib/main.py" line="17872" />
-        <location filename="../artisanlib/main.py" line="17380" />
-        <location filename="../artisanlib/main.py" line="17300" />
-        <location filename="../artisanlib/main.py" line="17281" />
-        <location filename="../artisanlib/main.py" line="17266" />
-        <location filename="../artisanlib/main.py" line="16990" />
-        <location filename="../artisanlib/main.py" line="16977" />
-        <location filename="../artisanlib/main.py" line="16923" />
-        <location filename="../artisanlib/main.py" line="16907" />
-        <location filename="../artisanlib/main.py" line="16796" />
-        <location filename="../artisanlib/main.py" line="16772" />
-        <location filename="../artisanlib/main.py" line="16754" />
-        <location filename="../artisanlib/main.py" line="15174" />
-        <location filename="../artisanlib/main.py" line="14986" />
-        <location filename="../artisanlib/main.py" line="14973" />
-        <location filename="../artisanlib/main.py" line="14934" />
-        <location filename="../artisanlib/main.py" line="14912" />
-        <location filename="../artisanlib/main.py" line="14875" />
-        <location filename="../artisanlib/main.py" line="14862" />
-        <location filename="../artisanlib/main.py" line="14735" />
-        <location filename="../artisanlib/main.py" line="14307" />
-        <location filename="../artisanlib/main.py" line="14256" />
-        <location filename="../artisanlib/main.py" line="14215" />
-        <location filename="../artisanlib/main.py" line="13991" />
-        <location filename="../artisanlib/main.py" line="13824" />
-        <location filename="../artisanlib/main.py" line="13563" />
-        <location filename="../artisanlib/main.py" line="9631" />
-        <location filename="../artisanlib/main.py" line="8895" />
-        <location filename="../artisanlib/main.py" line="8596" />
-        <location filename="../artisanlib/main.py" line="8218" />
-        <location filename="../artisanlib/main.py" line="8157" />
-        <location filename="../artisanlib/main.py" line="7858" />
-        <location filename="../artisanlib/main.py" line="7504" />
-        <location filename="../artisanlib/main.py" line="7373" />
-        <location filename="../artisanlib/main.py" line="6611" />
-        <location filename="../artisanlib/main.py" line="6222" />
-        <location filename="../artisanlib/main.py" line="6202" />
-        <location filename="../artisanlib/main.py" line="6168" />
-        <location filename="../artisanlib/main.py" line="6132" />
-        <location filename="../artisanlib/main.py" line="5415" />
-        <location filename="../artisanlib/main.py" line="5136" />
-        <location filename="../artisanlib/main.py" line="1279" />
-        <location filename="../artisanlib/alarms.py" line="1137" />
-        <location filename="../artisanlib/alarms.py" line="868" />
+        <location filename="../artisanlib/main.py" line="27844" />
+        <location filename="../artisanlib/main.py" line="27735" />
+        <location filename="../artisanlib/main.py" line="27559" />
+        <location filename="../artisanlib/main.py" line="27545" />
+        <location filename="../artisanlib/main.py" line="27305" />
+        <location filename="../artisanlib/main.py" line="27268" />
+        <location filename="../artisanlib/main.py" line="26778" />
+        <location filename="../artisanlib/main.py" line="26512" />
+        <location filename="../artisanlib/main.py" line="26356" />
+        <location filename="../artisanlib/main.py" line="26309" />
+        <location filename="../artisanlib/main.py" line="26228" />
+        <location filename="../artisanlib/main.py" line="26148" />
+        <location filename="../artisanlib/main.py" line="25517" />
+        <location filename="../artisanlib/main.py" line="25298" />
+        <location filename="../artisanlib/main.py" line="24771" />
+        <location filename="../artisanlib/main.py" line="24617" />
+        <location filename="../artisanlib/main.py" line="24139" />
+        <location filename="../artisanlib/main.py" line="23817" />
+        <location filename="../artisanlib/main.py" line="23812" />
+        <location filename="../artisanlib/main.py" line="23743" />
+        <location filename="../artisanlib/main.py" line="23727" />
+        <location filename="../artisanlib/main.py" line="23482" />
+        <location filename="../artisanlib/main.py" line="23326" />
+        <location filename="../artisanlib/main.py" line="23191" />
+        <location filename="../artisanlib/main.py" line="22815" />
+        <location filename="../artisanlib/main.py" line="22415" />
+        <location filename="../artisanlib/main.py" line="22237" />
+        <location filename="../artisanlib/main.py" line="22198" />
+        <location filename="../artisanlib/main.py" line="22179" />
+        <location filename="../artisanlib/main.py" line="20245" />
+        <location filename="../artisanlib/main.py" line="17879" />
+        <location filename="../artisanlib/main.py" line="17387" />
+        <location filename="../artisanlib/main.py" line="17307" />
+        <location filename="../artisanlib/main.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="17273" />
+        <location filename="../artisanlib/main.py" line="16997" />
+        <location filename="../artisanlib/main.py" line="16984" />
+        <location filename="../artisanlib/main.py" line="16930" />
+        <location filename="../artisanlib/main.py" line="16914" />
+        <location filename="../artisanlib/main.py" line="16801" />
+        <location filename="../artisanlib/main.py" line="16777" />
+        <location filename="../artisanlib/main.py" line="16759" />
+        <location filename="../artisanlib/main.py" line="15179" />
+        <location filename="../artisanlib/main.py" line="14991" />
+        <location filename="../artisanlib/main.py" line="14978" />
+        <location filename="../artisanlib/main.py" line="14939" />
+        <location filename="../artisanlib/main.py" line="14917" />
+        <location filename="../artisanlib/main.py" line="14880" />
+        <location filename="../artisanlib/main.py" line="14867" />
+        <location filename="../artisanlib/main.py" line="14740" />
+        <location filename="../artisanlib/main.py" line="14312" />
+        <location filename="../artisanlib/main.py" line="14261" />
+        <location filename="../artisanlib/main.py" line="14220" />
+        <location filename="../artisanlib/main.py" line="13996" />
+        <location filename="../artisanlib/main.py" line="13829" />
+        <location filename="../artisanlib/main.py" line="13568" />
+        <location filename="../artisanlib/main.py" line="9632" />
+        <location filename="../artisanlib/main.py" line="8896" />
+        <location filename="../artisanlib/main.py" line="8595" />
+        <location filename="../artisanlib/main.py" line="8217" />
+        <location filename="../artisanlib/main.py" line="8156" />
+        <location filename="../artisanlib/main.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="7509" />
+        <location filename="../artisanlib/main.py" line="7378" />
+        <location filename="../artisanlib/main.py" line="6615" />
+        <location filename="../artisanlib/main.py" line="6226" />
+        <location filename="../artisanlib/main.py" line="6206" />
+        <location filename="../artisanlib/main.py" line="6172" />
+        <location filename="../artisanlib/main.py" line="6136" />
+        <location filename="../artisanlib/main.py" line="5417" />
+        <location filename="../artisanlib/main.py" line="5138" />
+        <location filename="../artisanlib/main.py" line="1280" />
+        <location filename="../artisanlib/alarms.py" line="1167" />
+        <location filename="../artisanlib/alarms.py" line="898" />
+        <location filename="../artisanlib/alarms.py" line="798" />
         <location filename="../artisanlib/alarms.py" line="768" />
-        <location filename="../artisanlib/alarms.py" line="738" />
         <location filename="../artisanlib/statistics.py" line="808" />
         <location filename="../artisanlib/curves.py" line="2633" />
         <location filename="../artisanlib/curves.py" line="2573" />
@@ -4189,63 +4189,63 @@ END</source>
         <location filename="../artisanlib/roast_properties.py" line="2726" />
         <location filename="../artisanlib/ports.py" line="2051" />
         <location filename="../artisanlib/ports.py" line="2005" />
-        <location filename="../artisanlib/events.py" line="3971" />
-        <location filename="../artisanlib/comm.py" line="7588" />
-        <location filename="../artisanlib/comm.py" line="7559" />
-        <location filename="../artisanlib/comm.py" line="7448" />
-        <location filename="../artisanlib/comm.py" line="7263" />
-        <location filename="../artisanlib/comm.py" line="7049" />
-        <location filename="../artisanlib/comm.py" line="6574" />
-        <location filename="../artisanlib/comm.py" line="4762" />
-        <location filename="../artisanlib/comm.py" line="4545" />
-        <location filename="../artisanlib/comm.py" line="4475" />
-        <location filename="../artisanlib/comm.py" line="4225" />
-        <location filename="../artisanlib/comm.py" line="4103" />
-        <location filename="../artisanlib/comm.py" line="3873" />
-        <location filename="../artisanlib/comm.py" line="3789" />
-        <location filename="../artisanlib/comm.py" line="3726" />
-        <location filename="../artisanlib/comm.py" line="3677" />
-        <location filename="../artisanlib/comm.py" line="3632" />
-        <location filename="../artisanlib/comm.py" line="3572" />
-        <location filename="../artisanlib/comm.py" line="3519" />
-        <location filename="../artisanlib/comm.py" line="3458" />
-        <location filename="../artisanlib/comm.py" line="3413" />
-        <location filename="../artisanlib/comm.py" line="3205" />
-        <location filename="../artisanlib/comm.py" line="3168" />
-        <location filename="../artisanlib/comm.py" line="3141" />
-        <location filename="../artisanlib/comm.py" line="3100" />
-        <location filename="../artisanlib/comm.py" line="3077" />
-        <location filename="../artisanlib/comm.py" line="3023" />
-        <location filename="../artisanlib/comm.py" line="2975" />
-        <location filename="../artisanlib/comm.py" line="2543" />
-        <location filename="../artisanlib/comm.py" line="1031" />
+        <location filename="../artisanlib/events.py" line="3982" />
+        <location filename="../artisanlib/comm.py" line="7592" />
+        <location filename="../artisanlib/comm.py" line="7563" />
+        <location filename="../artisanlib/comm.py" line="7452" />
+        <location filename="../artisanlib/comm.py" line="7267" />
+        <location filename="../artisanlib/comm.py" line="7053" />
+        <location filename="../artisanlib/comm.py" line="6578" />
+        <location filename="../artisanlib/comm.py" line="4766" />
+        <location filename="../artisanlib/comm.py" line="4549" />
+        <location filename="../artisanlib/comm.py" line="4479" />
+        <location filename="../artisanlib/comm.py" line="4229" />
+        <location filename="../artisanlib/comm.py" line="4107" />
+        <location filename="../artisanlib/comm.py" line="3877" />
+        <location filename="../artisanlib/comm.py" line="3793" />
+        <location filename="../artisanlib/comm.py" line="3730" />
+        <location filename="../artisanlib/comm.py" line="3681" />
+        <location filename="../artisanlib/comm.py" line="3636" />
+        <location filename="../artisanlib/comm.py" line="3576" />
+        <location filename="../artisanlib/comm.py" line="3523" />
+        <location filename="../artisanlib/comm.py" line="3462" />
+        <location filename="../artisanlib/comm.py" line="3417" />
+        <location filename="../artisanlib/comm.py" line="3209" />
+        <location filename="../artisanlib/comm.py" line="3172" />
+        <location filename="../artisanlib/comm.py" line="3145" />
+        <location filename="../artisanlib/comm.py" line="3104" />
+        <location filename="../artisanlib/comm.py" line="3081" />
+        <location filename="../artisanlib/comm.py" line="3027" />
+        <location filename="../artisanlib/comm.py" line="2979" />
+        <location filename="../artisanlib/comm.py" line="2547" />
+        <location filename="../artisanlib/comm.py" line="1035" />
         <location filename="../artisanlib/comm.py" line="655" />
         <location filename="../artisanlib/comm.py" line="651" />
         <location filename="../artisanlib/comm.py" line="647" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4645" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3607" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3540" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2654" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2420" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2415" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2392" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2390" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1979" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1912" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1855" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1569" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4646" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3608" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3541" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2655" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2448" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2421" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2416" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2393" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2391" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1980" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1856" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1570" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1538" />
         <location filename="../artisanlib/comparator.py" line="1630" />
-        <location filename="../artisanlib/wsport.py" line="413" />
+        <location filename="../artisanlib/wsport.py" line="425" />
         <source>Exception:</source>
         <translation>Εξαιρεση:</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1059" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4865" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2832" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4866" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2833" />
         <source>Segment values could not be written into PID</source>
         <translation>Τιμη δεν εγγραφεται στο PID</translation>
     </message>
@@ -4267,140 +4267,140 @@ END</source>
         <translation>Δεν εγινε ληψη πληροφοριων RX</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7666" />
-        <location filename="../artisanlib/comm.py" line="7658" />
-        <location filename="../artisanlib/comm.py" line="7641" />
-        <location filename="../artisanlib/comm.py" line="2842" />
-        <location filename="../artisanlib/comm.py" line="970" />
+        <location filename="../artisanlib/comm.py" line="7670" />
+        <location filename="../artisanlib/comm.py" line="7662" />
+        <location filename="../artisanlib/comm.py" line="7645" />
+        <location filename="../artisanlib/comm.py" line="2846" />
+        <location filename="../artisanlib/comm.py" line="974" />
         <location filename="../artisanlib/comm.py" line="670" />
         <source>Serial Exception:</source>
         <translation>Σειριακη Εξαιρεση:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="964" />
+        <location filename="../artisanlib/comm.py" line="968" />
         <source>DTAcommand(): {0} bytes received but 15 needed</source>
         <translation>ΕντοληDTA():{0}bytes εληφθη αλλα χρειζει15</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="1033" />
+        <location filename="../artisanlib/comm.py" line="1037" />
         <source>callprogram() received:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2520" />
+        <location filename="../artisanlib/comm.py" line="2524" />
         <source>Extech755pressure(): conversion error, {0} bytes received</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2531" />
+        <location filename="../artisanlib/comm.py" line="2535" />
         <source>Extech755pressure(): {0} bytes received but 10 needed</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2842" />
+        <location filename="../artisanlib/comm.py" line="2846" />
         <source>Unable to open serial port</source>
         <translation>Αδυνατη επικοινωνια με σειριακη θυρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2969" />
+        <location filename="../artisanlib/comm.py" line="2973" />
         <source>MS6514temperature(): {0} bytes received but 18 needed</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3017" />
+        <location filename="../artisanlib/comm.py" line="3021" />
         <source>DT301temperature(): {0} bytes received but 11 needed</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3135" />
+        <location filename="../artisanlib/comm.py" line="3139" />
         <source>HH806AUtemperature(): {0} bytes received</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3181" />
+        <location filename="../artisanlib/comm.py" line="3185" />
         <source>HH806Wtemperature(): Unable to initiate device</source>
         <translation>HH806Wθερμο():Αδυνατη συνδεση συσκευης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3408" />
+        <location filename="../artisanlib/comm.py" line="3412" />
         <source>HH506RAGetID: {0} bytes received but 5 needed</source>
         <translation>HH506RAGetID:{0}bytes εληφθη αλλα χρειζει5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3427" />
+        <location filename="../artisanlib/comm.py" line="3431" />
         <source>HH506RAtemperature(): Unable to get id from HH506RA device </source>
         <translation>HH506RAθερμο():Αδυνατη ληψη id απο συσκευη </translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3452" />
+        <location filename="../artisanlib/comm.py" line="3456" />
         <source>HH506RAtemperature(): {0} bytes received but 14 needed</source>
         <translation>HH506RAθερμο():{0}bytes εληφθη αλλα χρειζει 14</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3511" />
+        <location filename="../artisanlib/comm.py" line="3515" />
         <source>TA612C(): {0} bytes received but 13 needed</source>
         <translation>TA612C(): {0} byte ελήφθησαν αλλά χρειάστηκαν 13</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3564" />
+        <location filename="../artisanlib/comm.py" line="3568" />
         <source>CENTER302temperature(): {0} bytes received but 7 needed</source>
         <translation>CENTER302θερμο():{0}bytes εληφθη αλλα χρειζει7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3624" />
+        <location filename="../artisanlib/comm.py" line="3628" />
         <source>CENTER303temperature(): {0} bytes received but 8 needed</source>
         <translation>CENTER303θερμο():{0}bytes εληφθη αλλα χρειζει8</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3668" />
+        <location filename="../artisanlib/comm.py" line="3672" />
         <source>VOLTCRAFTPL125T2temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T2θερμο():{0}bytes εληφθη αλλα χρειζει 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3717" />
+        <location filename="../artisanlib/comm.py" line="3721" />
         <source>VOLTCRAFTPL125T4temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T4θερμο():{0}bytes εληφθη αλλα χρειζει 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3780" />
+        <location filename="../artisanlib/comm.py" line="3784" />
         <source>CENTER306temperature(): {0} bytes received but 10 needed</source>
         <translation>CENTER306θερμο():{0}bytes εληφθη αλλα χρειζει10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3867" />
+        <location filename="../artisanlib/comm.py" line="3871" />
         <source>CENTER309temperature(): {0} bytes received but 45 needed</source>
         <translation>CENTER309θερμο():{0}bytes εληφθη αλλα χρειζει45</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7108" />
+        <location filename="../artisanlib/comm.py" line="7112" />
         <source>Arduino could not set channels</source>
         <translation>Το arduino αδυνατει να διαμορφωση καναλια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7124" />
+        <location filename="../artisanlib/comm.py" line="7128" />
         <source>Arduino could not set temperature unit</source>
         <translation>Το arduino αδυνατει να επικοινωνησει με θερμομετρο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7134" />
+        <location filename="../artisanlib/comm.py" line="7138" />
         <source>Arduino could not set filters</source>
         <translation>Το Arduino δεν μπόρεσε να ορίσει φίλτρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19310" />
-        <location filename="../artisanlib/canvas.py" line="18861" />
-        <location filename="../artisanlib/canvas.py" line="17483" />
-        <location filename="../artisanlib/canvas.py" line="17457" />
-        <location filename="../artisanlib/canvas.py" line="17271" />
-        <location filename="../artisanlib/main.py" line="26758" />
-        <location filename="../artisanlib/main.py" line="26493" />
-        <location filename="../artisanlib/main.py" line="26337" />
-        <location filename="../artisanlib/main.py" line="26209" />
-        <location filename="../artisanlib/main.py" line="26129" />
-        <location filename="../artisanlib/main.py" line="14729" />
-        <location filename="../artisanlib/main.py" line="13987" />
-        <location filename="../artisanlib/comm.py" line="7542" />
-        <location filename="../artisanlib/comm.py" line="7439" />
+        <location filename="../artisanlib/canvas.py" line="19327" />
+        <location filename="../artisanlib/canvas.py" line="18878" />
+        <location filename="../artisanlib/canvas.py" line="17500" />
+        <location filename="../artisanlib/canvas.py" line="17474" />
+        <location filename="../artisanlib/canvas.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="26773" />
+        <location filename="../artisanlib/main.py" line="26508" />
+        <location filename="../artisanlib/main.py" line="26352" />
+        <location filename="../artisanlib/main.py" line="26224" />
+        <location filename="../artisanlib/main.py" line="26144" />
+        <location filename="../artisanlib/main.py" line="14734" />
+        <location filename="../artisanlib/main.py" line="13992" />
+        <location filename="../artisanlib/comm.py" line="7546" />
+        <location filename="../artisanlib/comm.py" line="7443" />
         <source>Value Error:</source>
         <translation>Σφαλμα Τιμης:</translation>
     </message>
@@ -4445,25 +4445,25 @@ END</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="767" />
-        <location filename="../artisanlib/modbusport.py" line="741" />
-        <location filename="../artisanlib/modbusport.py" line="716" />
-        <location filename="../artisanlib/modbusport.py" line="689" />
-        <location filename="../artisanlib/modbusport.py" line="653" />
-        <location filename="../artisanlib/modbusport.py" line="622" />
-        <location filename="../artisanlib/modbusport.py" line="580" />
-        <location filename="../artisanlib/modbusport.py" line="556" />
+        <location filename="../artisanlib/modbusport.py" line="768" />
+        <location filename="../artisanlib/modbusport.py" line="742" />
+        <location filename="../artisanlib/modbusport.py" line="717" />
+        <location filename="../artisanlib/modbusport.py" line="690" />
+        <location filename="../artisanlib/modbusport.py" line="654" />
+        <location filename="../artisanlib/modbusport.py" line="623" />
+        <location filename="../artisanlib/modbusport.py" line="581" />
+        <location filename="../artisanlib/modbusport.py" line="557" />
         <location filename="../artisanlib/modbusport.py" line="385" />
         <source>Modbus Error:</source>
         <translation>Σφαλμα Modbus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="1085" />
-        <location filename="../artisanlib/modbusport.py" line="1041" />
-        <location filename="../artisanlib/modbusport.py" line="995" />
-        <location filename="../artisanlib/modbusport.py" line="909" />
-        <location filename="../artisanlib/modbusport.py" line="868" />
-        <location filename="../artisanlib/modbusport.py" line="531" />
+        <location filename="../artisanlib/modbusport.py" line="1086" />
+        <location filename="../artisanlib/modbusport.py" line="1042" />
+        <location filename="../artisanlib/modbusport.py" line="996" />
+        <location filename="../artisanlib/modbusport.py" line="910" />
+        <location filename="../artisanlib/modbusport.py" line="869" />
+        <location filename="../artisanlib/modbusport.py" line="532" />
         <source>Modbus Communication Error</source>
         <translation />
     </message>
@@ -4499,166 +4499,173 @@ END</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="743" />
-        <location filename="../artisanlib/s7port.py" line="649" />
-        <location filename="../artisanlib/s7port.py" line="555" />
-        <location filename="../artisanlib/s7port.py" line="353" />
+        <location filename="../artisanlib/s7port.py" line="749" />
+        <location filename="../artisanlib/s7port.py" line="655" />
+        <location filename="../artisanlib/s7port.py" line="561" />
+        <location filename="../artisanlib/s7port.py" line="366" />
         <source>S7 Communication Resumed</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="364" />
+        <location filename="../artisanlib/s7port.py" line="370" />
         <source>readActiveRegisters() S7 Communication Error</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="750" />
-        <location filename="../artisanlib/s7port.py" line="656" />
-        <location filename="../artisanlib/s7port.py" line="562" />
-        <location filename="../artisanlib/s7port.py" line="491" />
-        <location filename="../artisanlib/s7port.py" line="459" />
-        <location filename="../artisanlib/s7port.py" line="426" />
-        <location filename="../artisanlib/s7port.py" line="394" />
-        <source>S7 Error: connecting to PLC failed</source>
-        <translation />
-    </message>
-    <message>
-        <location filename="../artisanlib/s7port.py" line="757" />
-        <location filename="../artisanlib/s7port.py" line="664" />
-        <location filename="../artisanlib/s7port.py" line="569" />
+        <location filename="../artisanlib/s7port.py" line="756" />
+        <location filename="../artisanlib/s7port.py" line="662" />
+        <location filename="../artisanlib/s7port.py" line="568" />
         <location filename="../artisanlib/s7port.py" line="497" />
         <location filename="../artisanlib/s7port.py" line="465" />
         <location filename="../artisanlib/s7port.py" line="432" />
         <location filename="../artisanlib/s7port.py" line="400" />
+        <source>S7 Error: connecting to PLC failed</source>
+        <translation />
+    </message>
+    <message>
+        <location filename="../artisanlib/s7port.py" line="763" />
+        <location filename="../artisanlib/s7port.py" line="670" />
+        <location filename="../artisanlib/s7port.py" line="575" />
+        <location filename="../artisanlib/s7port.py" line="503" />
+        <location filename="../artisanlib/s7port.py" line="471" />
+        <location filename="../artisanlib/s7port.py" line="438" />
+        <location filename="../artisanlib/s7port.py" line="406" />
         <source>S7 Communication Error</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="16679" />
-        <location filename="../artisanlib/main.py" line="16594" />
-        <location filename="../artisanlib/main.py" line="13493" />
-        <location filename="../artisanlib/main.py" line="13418" />
+        <location filename="../artisanlib/main.py" line="16684" />
+        <location filename="../artisanlib/main.py" line="16599" />
+        <location filename="../artisanlib/main.py" line="13498" />
+        <location filename="../artisanlib/main.py" line="13423" />
         <source>Error:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18058" />
+        <location filename="../artisanlib/main.py" line="18065" />
         <source>Exception: {} not a valid settings file</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18081" />
+        <location filename="../artisanlib/main.py" line="18088" />
         <source>Exception: {} not a Genuine Artisan settings file</source>
         <translation>Εξαίρεση: {} δεν είναι αρχείο ρυθμίσεων Genuine Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19818" />
+        <location filename="../artisanlib/main.py" line="19833" />
         <source>Failed to load settings</source>
         <translation>Η φόρτωση των ρυθμίσεων απέτυχε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
-        <location filename="../artisanlib/main.py" line="19819" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
+        <location filename="../artisanlib/main.py" line="19834" />
         <source>Error</source>
         <translation>Σφαλμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19862" />
+        <location filename="../artisanlib/main.py" line="19877" />
         <source>Exception: WebLCDs not supported by this build</source>
         <translation>Εξαίρεση: WebLCD που δεν υποστηρίζονται από αυτήν την έκδοση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19868" />
+        <location filename="../artisanlib/main.py" line="19883" />
         <source>Could not start WebLCDs. Selected port might be busy.</source>
         <translation>Δεν ήταν δυνατή η εκκίνηση των WebLCD. Η επιλεγμένη θύρα μπορεί να είναι απασχολημένη.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19913" />
+        <location filename="../artisanlib/main.py" line="19928" />
         <source>Exception: Task Green remote display not supported by this build</source>
         <translation>Εξαίρεση: Η απομακρυσμένη οθόνη Task Green δεν υποστηρίζεται από αυτήν την έκδοση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19919" />
+        <location filename="../artisanlib/main.py" line="19934" />
         <source>Could not start Task Green remote display. Selected port might be busy.</source>
         <translation>Δεν ήταν δυνατή η εκκίνηση της απομακρυσμένης οθόνης Task Green. Η επιλεγμένη θύρα μπορεί να είναι απασχολημένη.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19964" />
+        <location filename="../artisanlib/main.py" line="19979" />
         <source>Exception: Task Roasted remote display not supported by this build</source>
         <translation>Εξαίρεση: Η απομακρυσμένη οθόνη Task Roasted δεν υποστηρίζεται από αυτήν την έκδοση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19970" />
+        <location filename="../artisanlib/main.py" line="19985" />
         <source>Could not start Task Roasted remote display. Selected port might be busy.</source>
         <translation>Δεν ήταν δυνατή η εκκίνηση της απομακρυσμένης προβολής Task Roasted. Η επιλεγμένη θύρα μπορεί να είναι απασχολημένη.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
         <source>Failed to save settings</source>
         <translation>Αποτυχία αποθήκευσης ρυθμίσεων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23392" />
-        <location filename="../artisanlib/main.py" line="23004" />
+        <location filename="../artisanlib/main.py" line="23407" />
+        <location filename="../artisanlib/main.py" line="23019" />
         <source>Exception (probably due to an empty profile):</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27340" />
+        <location filename="../artisanlib/main.py" line="27355" />
         <source>Analyze: CHARGE event required, none found</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27344" />
+        <location filename="../artisanlib/main.py" line="27359" />
         <source>Analyze: DROP event required, none found</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27435" />
+        <location filename="../artisanlib/main.py" line="27450" />
         <source>Analyze: no background profile data available</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27441" />
+        <location filename="../artisanlib/main.py" line="27456" />
         <source>Analyze: background profile requires CHARGE and DROP events</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11764" />
+        <location filename="../artisanlib/canvas.py" line="11770" />
         <source>Unexpected value for n, got</source>
         <translation>Απροσδόκητη τιμή για n, πήρε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12929" />
+        <location filename="../artisanlib/canvas.py" line="12941" />
         <source>Exception: phidgetServer couldn't be added. Verify that the Phidget driver is correctly installed!</source>
         <translation>Εξαίρεση: Δεν ήταν δυνατή η προσθήκη του phidgetServer. Βεβαιωθείτε ότι το πρόγραμμα οδήγησης Phidget έχει εγκατασταθεί σωστά!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12937" />
+        <location filename="../artisanlib/canvas.py" line="12949" />
         <source>Exception: PhidgetManager couldn't be started. Verify that the Phidget driver is correctly installed!</source>
         <translation>Εξαίρεση: Δεν ήταν δυνατή η εκκίνηση του PhidgetManager. Βεβαιωθείτε ότι το πρόγραμμα οδήγησης Phidget έχει εγκατασταθεί σωστά!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13549" />
-        <location filename="../artisanlib/canvas.py" line="13523" />
+        <location filename="../artisanlib/canvas.py" line="13561" />
+        <location filename="../artisanlib/canvas.py" line="13535" />
         <source>Unstable meter data</source>
         <translation>Ασταθή δεδομένα μετρητή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17423" />
+        <location filename="../artisanlib/canvas.py" line="17440" />
         <source>Error in lnRegression:</source>
         <translation>Σφάλμα στο lnRegression:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18233" />
-        <location filename="../artisanlib/canvas.py" line="18229" />
+        <location filename="../artisanlib/canvas.py" line="18250" />
+        <location filename="../artisanlib/canvas.py" line="18246" />
         <source>Exception: redrawdesigner() Roast events may be out of order. Resetting Designer.</source>
         <translation>Εξαίρεση: redrawdesigner() Τα γεγονότα Roast ενδέχεται να είναι εκτός λειτουργίας. Επαναφορά σχεδιαστή.</translation>
     </message>
 </context><context>
     <name>Form Caption</name>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="973" />
+        <location filename="../artisanlib/roast_properties.py" line="1861" />
+        <location filename="../plus/blend.py" line="140" />
+        <source>Custom Blend</source>
+        <translation>Προσαρμοσμένο μείγμα</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="81" />
         <source>Axes</source>
@@ -4695,22 +4702,22 @@ END</source>
         <translation>Έλεγχος PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1992" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1993" />
         <source>Fuji PXR PID Control</source>
         <translation>Ελεγχος Fuji PXR PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2845" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2846" />
         <source>Fuji PXG PID Control</source>
         <translation>Ελεγχος Fuji PXG PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2847" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
         <source>Fuji PXF PID Control</source>
         <translation>Έλεγχος Fuji PXF PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4877" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4878" />
         <source>Delta DTA PID Control</source>
         <translation>Ελεγχος Delta DTA PID</translation>
     </message>
@@ -4740,40 +4747,40 @@ END</source>
         <translation>Αυτόματη αποθήκευση Αποθήκευση και διαδρομή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="161" />
+        <location filename="../artisanlib/events.py" line="166" />
         <source>Events</source>
         <translation>Συμβαντα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4112" />
-        <location filename="../artisanlib/events.py" line="1024" />
-        <location filename="../artisanlib/events.py" line="1016" />
-        <location filename="../artisanlib/events.py" line="1009" />
-        <location filename="../artisanlib/events.py" line="1000" />
+        <location filename="../artisanlib/events.py" line="4123" />
+        <location filename="../artisanlib/events.py" line="1029" />
+        <location filename="../artisanlib/events.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="1014" />
+        <location filename="../artisanlib/events.py" line="1005" />
         <source>Slider Calculator</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3989" />
+        <location filename="../artisanlib/events.py" line="4000" />
         <source>Event Custom Buttons Help</source>
         <translation>Βοήθεια προσαρμοσμένων κουμπιών συμβάντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3998" />
+        <location filename="../artisanlib/events.py" line="4009" />
         <source>Event Custom Sliders Help</source>
         <translation>Βοήθεια προσαρμοσμένων ρυθμιστικών συμβάντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4007" />
+        <location filename="../artisanlib/events.py" line="4018" />
         <source>Event Annotations Help</source>
         <translation>Βοήθεια σχολιασμών εκδηλώσεων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13531" />
-        <location filename="../artisanlib/main.py" line="3177" />
+        <location filename="../artisanlib/main.py" line="13536" />
+        <location filename="../artisanlib/main.py" line="3178" />
         <location filename="../artisanlib/calculator.py" line="71" />
         <location filename="../artisanlib/calculator.py" line="69" />
-        <location filename="../artisanlib/events.py" line="4171" />
+        <location filename="../artisanlib/events.py" line="4182" />
         <source>Event</source>
         <translation>Συμβαν</translation>
     </message>
@@ -4821,13 +4828,6 @@ END</source>
         <location filename="../artisanlib/roast_properties.py" line="521" />
         <source>Roast Properties</source>
         <translation>Ιδιοτητες ψησιματος</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="140" />
-        <location filename="../artisanlib/dashboard.py" line="973" />
-        <location filename="../artisanlib/roast_properties.py" line="1861" />
-        <source>Custom Blend</source>
-        <translation>Προσαρμοσμένο μείγμα</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4401" />
@@ -4913,12 +4913,12 @@ END</source>
         <translation>Συναγερμοι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1245" />
+        <location filename="../artisanlib/alarms.py" line="1275" />
         <source>Alarms Help</source>
         <translation>Βοήθεια συναγερμών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13503" />
+        <location filename="../artisanlib/main.py" line="13508" />
         <source>Keyboard Shortcuts Help</source>
         <translation>Βοήθεια για συντομεύσεις πληκτρολογίου</translation>
     </message>
@@ -5022,28 +5022,28 @@ END</source>
         <translation>Καθήκον</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1345" />
+        <location filename="../artisanlib/events.py" line="1350" />
         <source>Automatic Marking</source>
         <translation>Αυτόματη σήμανση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1403" />
+        <location filename="../artisanlib/events.py" line="1408" />
         <source>Event Types</source>
         <translation>Ειδη Συμβαντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1669" />
+        <location filename="../artisanlib/events.py" line="1674" />
         <source>Default Buttons</source>
         <translation>Προεπιλεγμενα Πληκτρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1683" />
+        <location filename="../artisanlib/events.py" line="1688" />
         <source>Sampling</source>
         <translation>Δειγματοληψία</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="265" />
-        <location filename="../artisanlib/events.py" line="1757" />
+        <location filename="../artisanlib/events.py" line="1762" />
         <source>Management</source>
         <translation>Διαχειρηση</translation>
     </message>
@@ -5130,15 +5130,15 @@ END</source>
         <translation>Αναπαραγωγή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16021" />
-        <location filename="../artisanlib/canvas.py" line="15959" />
+        <location filename="../artisanlib/canvas.py" line="16043" />
+        <location filename="../artisanlib/canvas.py" line="15977" />
         <location filename="../artisanlib/roast_properties.py" line="3016" />
         <source>Energy</source>
         <translation>Ενέργεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16022" />
-        <location filename="../artisanlib/canvas.py" line="15960" />
+        <location filename="../artisanlib/canvas.py" line="16044" />
+        <location filename="../artisanlib/canvas.py" line="15978" />
         <location filename="../artisanlib/roast_properties.py" line="3017" />
         <source>CO2</source>
         <translation />
@@ -5305,12 +5305,12 @@ END</source>
         <translation>Κλίμακα {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19893" />
+        <location filename="../artisanlib/main.py" line="19908" />
         <source>Task Green</source>
         <translation>Πράσινη εργασία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19944" />
+        <location filename="../artisanlib/main.py" line="19959" />
         <source>Task Roasted</source>
         <translation>Εργασία Ψητό</translation>
     </message>
@@ -5432,15 +5432,15 @@ END</source>
 </context><context>
     <name>HTML Report Template</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11691" />
-        <location filename="../artisanlib/main.py" line="22684" />
+        <location filename="../artisanlib/canvas.py" line="11697" />
+        <location filename="../artisanlib/main.py" line="22699" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
         <translation>Συνολικός χρόνος BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11694" />
-        <location filename="../artisanlib/main.py" line="22685" />
+        <location filename="../artisanlib/canvas.py" line="11700" />
+        <location filename="../artisanlib/main.py" line="22700" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
         <translation>BBP κάτω θερμοκρασία</translation>
@@ -5456,1468 +5456,1468 @@ END</source>
         <translation>Περίληψη BBP συμπαγής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11736" />
-        <location filename="../artisanlib/main.py" line="22582" />
+        <location filename="../artisanlib/canvas.py" line="11742" />
+        <location filename="../artisanlib/main.py" line="22597" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
         <translation>Χρωμα Κοκκων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22563" />
-        <location filename="../artisanlib/main.py" line="22315" />
-        <location filename="../artisanlib/main.py" line="15051" />
+        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22330" />
+        <location filename="../artisanlib/main.py" line="15056" />
         <source>Profile</source>
         <translation>Προφίλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22109" />
+        <location filename="../artisanlib/main.py" line="22124" />
         <source>Roast Batches</source>
         <translation>Παρτίδες ψητού</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22561" />
-        <location filename="../artisanlib/main.py" line="22310" />
-        <location filename="../artisanlib/main.py" line="22117" />
+        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22325" />
+        <location filename="../artisanlib/main.py" line="22132" />
         <source>Batch</source>
         <translation>Σύνολο παραγωγής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23487" />
-        <location filename="../artisanlib/main.py" line="22118" />
+        <location filename="../artisanlib/main.py" line="23502" />
+        <location filename="../artisanlib/main.py" line="22133" />
         <source>Date</source>
         <translation>Ημερομηνια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22651" />
-        <location filename="../artisanlib/main.py" line="22318" />
-        <location filename="../artisanlib/main.py" line="22120" />
+        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22333" />
+        <location filename="../artisanlib/main.py" line="22135" />
         <source>Beans</source>
         <translation>Κοκκοι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23489" />
-        <location filename="../artisanlib/main.py" line="22321" />
-        <location filename="../artisanlib/main.py" line="22121" />
+        <location filename="../artisanlib/main.py" line="23504" />
+        <location filename="../artisanlib/main.py" line="22336" />
+        <location filename="../artisanlib/main.py" line="22136" />
         <source>In</source>
         <translation>Σε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22323" />
-        <location filename="../artisanlib/main.py" line="22122" />
+        <location filename="../artisanlib/main.py" line="22338" />
+        <location filename="../artisanlib/main.py" line="22137" />
         <source>Out</source>
         <translation>Εξω</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23490" />
-        <location filename="../artisanlib/main.py" line="22325" />
-        <location filename="../artisanlib/main.py" line="22123" />
+        <location filename="../artisanlib/main.py" line="23505" />
+        <location filename="../artisanlib/main.py" line="22340" />
+        <location filename="../artisanlib/main.py" line="22138" />
         <source>Loss</source>
         <translation>Απώλεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22376" />
-        <location filename="../artisanlib/main.py" line="22126" />
+        <location filename="../artisanlib/main.py" line="22391" />
+        <location filename="../artisanlib/main.py" line="22141" />
         <source>SUM</source>
         <translation>ΑΘΡΟΙΣΜΑ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22304" />
-        <location filename="../artisanlib/main.py" line="22138" />
+        <location filename="../artisanlib/main.py" line="22319" />
+        <location filename="../artisanlib/main.py" line="22153" />
         <source>Production Report</source>
         <translation>Έκθεση παραγωγής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22562" />
-        <location filename="../artisanlib/main.py" line="22312" />
+        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22327" />
         <source>Time</source>
         <translation>Χρονος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22327" />
+        <location filename="../artisanlib/main.py" line="22342" />
         <source>Defects</source>
         <translation type="unfinished">Ελαττωματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22329" />
+        <location filename="../artisanlib/main.py" line="22344" />
         <source>Defects Loss</source>
         <translation>Απώλεια ελαττωμάτων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22634" />
-        <location filename="../artisanlib/main.py" line="22564" />
+        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22579" />
         <source>Weight In</source>
         <translation>Βάρος σε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22589" />
-        <location filename="../artisanlib/main.py" line="22565" />
+        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22580" />
         <source>CHARGE BT</source>
         <translation>ΦΟΡΤΙΣΗ BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22596" />
-        <location filename="../artisanlib/main.py" line="22566" />
+        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22581" />
         <source>FCs Time</source>
         <translation>Ώρα FCs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22598" />
-        <location filename="../artisanlib/main.py" line="22567" />
+        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22582" />
         <source>FCs BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22608" />
-        <location filename="../artisanlib/main.py" line="22568" />
+        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22583" />
         <source>DROP Time</source>
         <translation>Ώρα πτώσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22610" />
-        <location filename="../artisanlib/main.py" line="22569" />
+        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22584" />
         <source>DROP BT</source>
         <translation>ΣΤΑΣΗ BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22570" />
+        <location filename="../artisanlib/main.py" line="22585" />
         <source>Dry Percent</source>
         <translation>Ξηρό ποσοστό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22571" />
+        <location filename="../artisanlib/main.py" line="22586" />
         <source>MAI Percent</source>
         <translation>Ποσοστό MAI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22572" />
+        <location filename="../artisanlib/main.py" line="22587" />
         <source>Dev Percent</source>
         <translation>Ποσοστό προγραμματιστών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22628" />
-        <location filename="../artisanlib/main.py" line="22573" />
+        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22588" />
         <source>AUC</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22636" />
-        <location filename="../artisanlib/main.py" line="22574" />
+        <location filename="../artisanlib/main.py" line="22651" />
+        <location filename="../artisanlib/main.py" line="22589" />
         <source>Weight Loss</source>
         <translation>Απώλεια βάρους</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23491" />
-        <location filename="../artisanlib/main.py" line="22575" />
+        <location filename="../artisanlib/main.py" line="23506" />
+        <location filename="../artisanlib/main.py" line="22590" />
         <source>Color</source>
         <translation>Χρωμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22591" />
         <source>Cupping</source>
         <translation>Βεντούζα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22592" />
         <source>Roaster</source>
         <translation>Ψηστηρι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22593" />
         <source>Capacity</source>
         <translation>Χωρητικότητα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22579" />
+        <location filename="../artisanlib/main.py" line="22594" />
         <source>Operator</source>
         <translation>Χειριστής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22580" />
+        <location filename="../artisanlib/main.py" line="22595" />
         <source>Organization</source>
         <translation>Οργάνωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22581" />
+        <location filename="../artisanlib/main.py" line="22596" />
         <source>Drum Speed</source>
         <translation>Ταχύτητα τυμπάνου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22583" />
+        <location filename="../artisanlib/main.py" line="22598" />
         <source>Ground Color</source>
         <translation>Χρωμα Αλεσμενου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22584" />
+        <location filename="../artisanlib/main.py" line="22599" />
         <source>Color System</source>
         <translation>Σύστημα χρωμάτων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22585" />
+        <location filename="../artisanlib/main.py" line="22600" />
         <source>Screen Min</source>
         <translation>Ελάχιστη οθόνη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22586" />
+        <location filename="../artisanlib/main.py" line="22601" />
         <source>Screen Max</source>
         <translation>Μέγιστη οθόνη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22587" />
+        <location filename="../artisanlib/main.py" line="22602" />
         <source>Bean Temp</source>
         <translation>Θερμοκρασία φασολιών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22588" />
+        <location filename="../artisanlib/main.py" line="22603" />
         <source>CHARGE ET</source>
         <translation>ΦΟΡΤΙΣΗ ΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22590" />
+        <location filename="../artisanlib/main.py" line="22605" />
         <source>TP Time</source>
         <translation>Ώρα TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22591" />
+        <location filename="../artisanlib/main.py" line="22606" />
         <source>TP ET</source>
         <translation>TP ΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22592" />
+        <location filename="../artisanlib/main.py" line="22607" />
         <source>TP BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22593" />
+        <location filename="../artisanlib/main.py" line="22608" />
         <source>DRY Time</source>
         <translation>Στεγνό Ώρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22594" />
+        <location filename="../artisanlib/main.py" line="22609" />
         <source>DRY ET</source>
         <translation>ΣΤΕΓΝΩ ΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22595" />
+        <location filename="../artisanlib/main.py" line="22610" />
         <source>DRY BT</source>
         <translation>ΞΗΡΑ BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22597" />
+        <location filename="../artisanlib/main.py" line="22612" />
         <source>FCs ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22599" />
+        <location filename="../artisanlib/main.py" line="22614" />
         <source>FCe Time</source>
         <translation>FCe Ώρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22600" />
+        <location filename="../artisanlib/main.py" line="22615" />
         <source>FCe ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22601" />
+        <location filename="../artisanlib/main.py" line="22616" />
         <source>FCe BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22602" />
+        <location filename="../artisanlib/main.py" line="22617" />
         <source>SCs Time</source>
         <translation>Ώρα SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22603" />
+        <location filename="../artisanlib/main.py" line="22618" />
         <source>SCs ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22619" />
         <source>SCs BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22605" />
+        <location filename="../artisanlib/main.py" line="22620" />
         <source>SCe Time</source>
         <translation>Ώρα SCe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22606" />
+        <location filename="../artisanlib/main.py" line="22621" />
         <source>SCe ET</source>
         <translation>SCe ΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22607" />
+        <location filename="../artisanlib/main.py" line="22622" />
         <source>SCe BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22609" />
+        <location filename="../artisanlib/main.py" line="22624" />
         <source>DROP ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22626" />
         <source>COOL Time</source>
         <translation>Καλή ώρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22612" />
+        <location filename="../artisanlib/main.py" line="22627" />
         <source>COOL ET</source>
         <translation>ΨΥΞΗ ΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22628" />
         <source>COOL BT</source>
         <translation>ΨΥΞΗ BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22614" />
+        <location filename="../artisanlib/main.py" line="22629" />
         <source>Total Time</source>
         <translation>Συνολικός χρόνος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22615" />
+        <location filename="../artisanlib/main.py" line="22630" />
         <source>Dry Phase Time</source>
         <translation>Χρόνος ξηρής φάσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22616" />
+        <location filename="../artisanlib/main.py" line="22631" />
         <source>Mid Phase Time</source>
         <translation>Ώρα μεσαίας φάσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22617" />
+        <location filename="../artisanlib/main.py" line="22632" />
         <source>Finish Phase Time</source>
         <translation>Χρόνος φάσης ολοκλήρωσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22618" />
+        <location filename="../artisanlib/main.py" line="22633" />
         <source>Dry Phase RoR</source>
         <translation>Ξηρά φάση RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22619" />
+        <location filename="../artisanlib/main.py" line="22634" />
         <source>Mid Phase RoR</source>
         <translation>RoR μεσαίας φάσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22620" />
+        <location filename="../artisanlib/main.py" line="22635" />
         <source>Finish Phase RoR</source>
         <translation>Ολοκληρώστε τη φάση RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22621" />
+        <location filename="../artisanlib/main.py" line="22636" />
         <source>Dry Phase Delta BT</source>
         <translation>Ξηρή φάση Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22622" />
+        <location filename="../artisanlib/main.py" line="22637" />
         <source>Mid Phase Delta BT</source>
         <translation>Δέλτα ΒΤ μέσης φάσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22638" />
         <source>Finish Phase Delta BT</source>
         <translation>Φάση τερματισμού Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22624" />
+        <location filename="../artisanlib/main.py" line="22639" />
         <source>Finish Phase Rise</source>
         <translation>Τελειώστε τη φάση άνοδο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22640" />
         <source>Total RoR</source>
         <translation>Σύνολο RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22626" />
+        <location filename="../artisanlib/main.py" line="22641" />
         <source>FCs RoR</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22627" />
+        <location filename="../artisanlib/main.py" line="22642" />
         <source>MET</source>
         <translation>ΣΥΝΑΝΤΗΣΕ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22629" />
+        <location filename="../artisanlib/main.py" line="22644" />
         <source>AUC Begin</source>
         <translation>Έναρξη AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22630" />
+        <location filename="../artisanlib/main.py" line="22645" />
         <source>AUC Base</source>
         <translation>Βάση AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22631" />
+        <location filename="../artisanlib/main.py" line="22646" />
         <source>Dry Phase AUC</source>
         <translation>AUC ξηράς φάσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22632" />
+        <location filename="../artisanlib/main.py" line="22647" />
         <source>Mid Phase AUC</source>
         <translation>AUC μεσαίας φάσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22633" />
+        <location filename="../artisanlib/main.py" line="22648" />
         <source>Finish Phase AUC</source>
         <translation>Ολοκληρώστε τη φάση AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22635" />
+        <location filename="../artisanlib/main.py" line="22650" />
         <source>Weight Out</source>
         <translation>Βάρος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22637" />
+        <location filename="../artisanlib/main.py" line="22652" />
         <source>Defects Weight</source>
         <translation>Ελαττώματα Βάρος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22638" />
+        <location filename="../artisanlib/main.py" line="22653" />
         <source>Defect Loss</source>
         <translation>Απώλεια ελαττώματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22639" />
+        <location filename="../artisanlib/main.py" line="22654" />
         <source>Volume In</source>
         <translation>Ένταση σε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22640" />
+        <location filename="../artisanlib/main.py" line="22655" />
         <source>Volume Out</source>
         <translation>Έξοδος έντασης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22641" />
+        <location filename="../artisanlib/main.py" line="22656" />
         <source>Volume Gain</source>
         <translation>Κέρδος όγκου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22642" />
+        <location filename="../artisanlib/main.py" line="22657" />
         <source>Green Density</source>
         <translation>Πράσινη πυκνότητα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22658" />
         <source>Roasted Density</source>
         <translation>Ψητή πυκνότητα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22644" />
+        <location filename="../artisanlib/main.py" line="22659" />
         <source>Moisture Greens</source>
         <translation>Συνθηκες Αποθυκευσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22645" />
+        <location filename="../artisanlib/main.py" line="22660" />
         <source>Moisture Roasted</source>
         <translation>Υγρασία ψητή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22646" />
+        <location filename="../artisanlib/main.py" line="22661" />
         <source>Moisture Loss</source>
         <translation>Απώλεια υγρασίας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22647" />
+        <location filename="../artisanlib/main.py" line="22662" />
         <source>Organic Loss</source>
         <translation>Οργανική απώλεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22648" />
+        <location filename="../artisanlib/main.py" line="22663" />
         <source>Ambient Humidity</source>
         <translation>Υγρασία περιβάλλοντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22664" />
         <source>Ambient Pressure</source>
         <translation>Περιβαλλοντική πίεση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22650" />
+        <location filename="../artisanlib/main.py" line="22665" />
         <source>Ambient Temperature</source>
         <translation>Θερμοκρασία περιβάλλοντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24079" />
-        <location filename="../artisanlib/main.py" line="22652" />
+        <location filename="../artisanlib/main.py" line="24094" />
+        <location filename="../artisanlib/main.py" line="22667" />
         <source>Roasting Notes</source>
         <translation>Σημειωσεις Ψησιματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24088" />
-        <location filename="../artisanlib/main.py" line="22653" />
+        <location filename="../artisanlib/main.py" line="24103" />
+        <location filename="../artisanlib/main.py" line="22668" />
         <source>Cupping Notes</source>
         <translation>Σημειωσεις cupping</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22654" />
+        <location filename="../artisanlib/main.py" line="22669" />
         <source>Heavy FC</source>
         <translation>Eντονο FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22655" />
+        <location filename="../artisanlib/main.py" line="22670" />
         <source>Low FC</source>
         <translation>Αδυναμο FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22656" />
+        <location filename="../artisanlib/main.py" line="22671" />
         <source>Light Cut</source>
         <translation>Ανοικτοχρωμο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22657" />
+        <location filename="../artisanlib/main.py" line="22672" />
         <source>Dark Cut</source>
         <translation>Σκουροχρωμο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22658" />
+        <location filename="../artisanlib/main.py" line="22673" />
         <source>Drops</source>
         <translation>Στιγματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22659" />
+        <location filename="../artisanlib/main.py" line="22674" />
         <source>Oily</source>
         <translation>Ελαιωδης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22660" />
+        <location filename="../artisanlib/main.py" line="22675" />
         <source>Uneven</source>
         <translation>Ανομοιο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22661" />
+        <location filename="../artisanlib/main.py" line="22676" />
         <source>Tipping</source>
         <translation>Tipping</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22662" />
+        <location filename="../artisanlib/main.py" line="22677" />
         <source>Scorching</source>
         <translation>scorching</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22663" />
+        <location filename="../artisanlib/main.py" line="22678" />
         <source>Divots</source>
         <translation>Καψιματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22664" />
+        <location filename="../artisanlib/main.py" line="22679" />
         <source>Mode</source>
         <translation>Τρόπος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22665" />
+        <location filename="../artisanlib/main.py" line="22680" />
         <source>BTU Batch</source>
         <translation>BTU παρτίδα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22681" />
         <source>BTU Batch per green kg</source>
         <translation>BTU παρτίδα ανά πράσινο κιλό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22667" />
+        <location filename="../artisanlib/main.py" line="22682" />
         <source>CO2 Batch</source>
         <translation>Παρτίδα CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22668" />
+        <location filename="../artisanlib/main.py" line="22683" />
         <source>BTU Preheat</source>
         <translation>Προθέρμανση BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22669" />
+        <location filename="../artisanlib/main.py" line="22684" />
         <source>CO2 Preheat</source>
         <translation>Προθέρμανση CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22670" />
+        <location filename="../artisanlib/main.py" line="22685" />
         <source>BTU BBP</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22671" />
+        <location filename="../artisanlib/main.py" line="22686" />
         <source>CO2 BBP</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22672" />
+        <location filename="../artisanlib/main.py" line="22687" />
         <source>BTU Cooling</source>
         <translation>Ψύξη BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22673" />
+        <location filename="../artisanlib/main.py" line="22688" />
         <source>CO2 Cooling</source>
         <translation>Ψύξη CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22674" />
+        <location filename="../artisanlib/main.py" line="22689" />
         <source>BTU Roast</source>
         <translation>Ψητό BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22675" />
+        <location filename="../artisanlib/main.py" line="22690" />
         <source>BTU Roast per green kg</source>
         <translation>BTU Ψητό ανά πράσινο κιλό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22676" />
+        <location filename="../artisanlib/main.py" line="22691" />
         <source>CO2 Roast</source>
         <translation>Ψητό CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22677" />
+        <location filename="../artisanlib/main.py" line="22692" />
         <source>CO2 Batch per green kg</source>
         <translation>Παρτίδα CO2 ανά πράσινο kg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22678" />
+        <location filename="../artisanlib/main.py" line="22693" />
         <source>BTU LPG</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22679" />
+        <location filename="../artisanlib/main.py" line="22694" />
         <source>BTU NG</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22680" />
+        <location filename="../artisanlib/main.py" line="22695" />
         <source>BTU ELEC</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22681" />
+        <location filename="../artisanlib/main.py" line="22696" />
         <source>Efficiency Batch</source>
         <translation>Παρτίδα αποδοτικότητας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22682" />
+        <location filename="../artisanlib/main.py" line="22697" />
         <source>Efficiency Roast</source>
         <translation>Ψητό απόδοσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22683" />
+        <location filename="../artisanlib/main.py" line="22698" />
         <source>BBP Begin</source>
         <translation>BBP Αρχίζω</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22686" />
+        <location filename="../artisanlib/main.py" line="22701" />
         <source>BBP Begin to Bottom Time</source>
         <translation>BBP Ξεκινήστε μέχρι το κάτω μέρος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22687" />
+        <location filename="../artisanlib/main.py" line="22702" />
         <source>BBP Bottom to CHARGE Time</source>
         <translation>Χρόνος BBP από κάτω έως φόρτιση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22688" />
+        <location filename="../artisanlib/main.py" line="22703" />
         <source>BBP Begin to Bottom RoR</source>
         <translation>BBP Αρχίστε προς τα κάτω RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22689" />
+        <location filename="../artisanlib/main.py" line="22704" />
         <source>BBP Bottom to CHARGE RoR</source>
         <translation>BBP Κάτω για ΦΟΡΤΙΣΗ RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22691" />
+        <location filename="../artisanlib/main.py" line="22706" />
         <source>File Name</source>
         <translation>Ονομα αρχείου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23572" />
-        <location filename="../artisanlib/main.py" line="23520" />
-        <location filename="../artisanlib/main.py" line="23203" />
+        <location filename="../artisanlib/main.py" line="23587" />
+        <location filename="../artisanlib/main.py" line="23535" />
+        <location filename="../artisanlib/main.py" line="23218" />
         <source>Ranking Report</source>
         <translation>Αναφορά κατάταξης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23486" />
+        <location filename="../artisanlib/main.py" line="23501" />
         <source>Roast Ranking</source>
         <translation>Συγκριση Ψησιματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23740" />
+        <location filename="../artisanlib/main.py" line="23755" />
         <source>AVG</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24094" />
-        <location filename="../artisanlib/main.py" line="24007" />
+        <location filename="../artisanlib/main.py" line="24109" />
+        <location filename="../artisanlib/main.py" line="24022" />
         <source>Roasting Report</source>
         <translation>Λεπτομερειες Ψησιματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24008" />
+        <location filename="../artisanlib/main.py" line="24023" />
         <source>Date:</source>
         <translation>Ημερομηνια:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24010" />
+        <location filename="../artisanlib/main.py" line="24025" />
         <source>Beans:</source>
         <translation>Κοκκοι:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24012" />
+        <location filename="../artisanlib/main.py" line="24027" />
         <source>Weight:</source>
         <translation>Βαρος:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24016" />
+        <location filename="../artisanlib/main.py" line="24031" />
         <source>Volume:</source>
         <translation>Ογκος:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24018" />
+        <location filename="../artisanlib/main.py" line="24033" />
         <source>Roaster:</source>
         <translation>Ψηστηρι:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24020" />
+        <location filename="../artisanlib/main.py" line="24035" />
         <source>Operator:</source>
         <translation>Χειρηστης:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24022" />
+        <location filename="../artisanlib/main.py" line="24037" />
         <source>Organization:</source>
         <translation>Οργάνωση:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11665" />
-        <location filename="../artisanlib/main.py" line="24024" />
+        <location filename="../artisanlib/canvas.py" line="11671" />
+        <location filename="../artisanlib/main.py" line="24039" />
         <source>Cupping:</source>
         <translation>Cupping:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24026" />
+        <location filename="../artisanlib/main.py" line="24041" />
         <source>Color:</source>
         <translation>Χρωμα:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24028" />
+        <location filename="../artisanlib/main.py" line="24043" />
         <source>Energy:</source>
         <translation>Ενέργεια:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24030" />
+        <location filename="../artisanlib/main.py" line="24045" />
         <source>CO2:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24032" />
+        <location filename="../artisanlib/main.py" line="24047" />
         <source>CHARGE:</source>
         <translation>ΦΟΡΤΩΜΑ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24034" />
+        <location filename="../artisanlib/main.py" line="24049" />
         <source>Size:</source>
         <translation>Mεγεθος:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24037" />
+        <location filename="../artisanlib/main.py" line="24052" />
         <source>Density:</source>
         <translation>Πυκνοτητα:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24039" />
+        <location filename="../artisanlib/main.py" line="24054" />
         <source>Moisture:</source>
         <translation>Υγρασία:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24041" />
+        <location filename="../artisanlib/main.py" line="24056" />
         <source>Ambient:</source>
         <translation>Περιβάλλων:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24043" />
+        <location filename="../artisanlib/main.py" line="24058" />
         <source>TP:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24045" />
+        <location filename="../artisanlib/main.py" line="24060" />
         <source>DRY:</source>
         <translation>ΞΗΡΑΝΣΗ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24047" />
+        <location filename="../artisanlib/main.py" line="24062" />
         <source>FCs:</source>
         <translation>FCε:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24049" />
+        <location filename="../artisanlib/main.py" line="24064" />
         <source>FCe:</source>
         <translation>FCλ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24051" />
+        <location filename="../artisanlib/main.py" line="24066" />
         <source>SCs:</source>
         <translation>SCε:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24053" />
+        <location filename="../artisanlib/main.py" line="24068" />
         <source>SCe:</source>
         <translation>SCλ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24055" />
+        <location filename="../artisanlib/main.py" line="24070" />
         <source>DROP:</source>
         <translation>ΞΕΦΟΡΤΩΜΑ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24057" />
+        <location filename="../artisanlib/main.py" line="24072" />
         <source>COOL:</source>
         <translation>ΨΗΞΗ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24059" />
+        <location filename="../artisanlib/main.py" line="24074" />
         <source>MET:</source>
         <translation>ΣΥΝΑΝΤΗΣΕ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24061" />
+        <location filename="../artisanlib/main.py" line="24076" />
         <source>CM:</source>
         <translation>ΕΚ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24063" />
+        <location filename="../artisanlib/main.py" line="24078" />
         <source>Drying:</source>
         <translation>Ξηρανση:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24065" />
+        <location filename="../artisanlib/main.py" line="24080" />
         <source>Maillard:</source>
         <translation>Maillard:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24067" />
+        <location filename="../artisanlib/main.py" line="24082" />
         <source>Finishing:</source>
         <translation>Φινίρισμα:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24069" />
+        <location filename="../artisanlib/main.py" line="24084" />
         <source>Cooling:</source>
         <translation>Ψυξη:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24071" />
+        <location filename="../artisanlib/main.py" line="24086" />
         <source>Background:</source>
         <translation>Ιστορικό:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24073" />
+        <location filename="../artisanlib/main.py" line="24088" />
         <source>Alarms:</source>
         <translation>Συναγερμός:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24075" />
+        <location filename="../artisanlib/main.py" line="24090" />
         <source>RoR:</source>
         <translation>RoR:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24077" />
+        <location filename="../artisanlib/main.py" line="24092" />
         <source>AUC:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24085" />
+        <location filename="../artisanlib/main.py" line="24100" />
         <source>Events</source>
         <translation>Συμβαντα</translation>
     </message>
 </context><context>
     <name>HelpDlg</name>
     <message>
-        <location filename="../help/alarms_help.py" line="14" />
+        <location filename="../help/alarms_help.py" line="32" />
         <source>ALARMS</source>
         <translation>ΣΥΝΑΓΕΡΜΟΣ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="18" />
+        <location filename="../help/alarms_help.py" line="36" />
         <source>Each alarm is only triggered once.
 Alarms are scanned in order from the top of the table to the bottom.</source>
         <translation>Κάθε συναγερμός ενεργοποιείται μόνο μία φορά.
 Οι συναγερμοί σαρώνονται με σειρά από το πάνω μέρος του τραπεζιού έως το κάτω μέρος.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Field</source>
         <translation>Πεδίο</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="162" />
-        <location filename="../help/symbolic_help.py" line="151" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/symbolic_help.py" line="21" />
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="17" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="38" />
-        <location filename="../help/alarms_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="180" />
+        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="56" />
+        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Description</source>
         <translation>Περιγραφη</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Nr</source>
         <translation>Αρ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Alarm number for reference.</source>
         <translation>Αριθμός συναγερμού για αναφορά.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Status</source>
         <translation>Θεση</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Activate or Deactivate the alarm.</source>
         <translation>Ενεργοποίηση ή απενεργοποίηση του συναγερμού.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>If Alarm</source>
         <translation>Εαν συναγερμος</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>Alarm triggered only if the alarm with the given number was triggered before. Use 0 for no guard.</source>
         <translation>Ο συναγερμός ενεργοποιήθηκε μόνο εάν ο συναγερμός με τον δεδομένο αριθμό ενεργοποιήθηκε πριν. Χρησιμοποιήστε το 0 χωρίς προστατευτικό.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>But Not</source>
         <translation>Αλλά όχι</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>Alarm triggered only if the alarm with the given number was not triggered before. Use 0 for no guard.</source>
         <translation>Ο συναγερμός ενεργοποιήθηκε μόνο εάν ο συναγερμός με τον δεδομένο αριθμό δεν ενεργοποιήθηκε προηγουμένως. Χρησιμοποιήστε το 0 χωρίς προστατευτικό.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>From</source>
         <translation>Απο</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>Alarm only triggered after the given event.</source>
         <translation>Ο συναγερμός ενεργοποιήθηκε μόνο μετά το συγκεκριμένο συμβάν.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>Time</source>
         <translation>Χρονος</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>If not 00:00, alarm is triggered mm:ss after the event "From" happens.</source>
         <translation>Αν όχι 00:00, ενεργοποιείται συναγερμός mm: ss μετά το συμβάν 'From'.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>Source</source>
         <translation>Πηγη</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>The observed temperature source.</source>
         <translation>Η παρατηρούμενη πηγή θερμοκρασίας.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Condition</source>
         <translation>Κατασταση</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Alarm is triggered if source rises above or below the specified temperature.</source>
         <translation>Ο συναγερμός ενεργοποιείται εάν η πηγή ανεβαίνει πάνω ή κάτω από την καθορισμένη θερμοκρασία.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>Temp</source>
         <translation>Θερμοκρασια</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>The specified temperature limit.</source>
         <translation>Το καθορισμένο όριο θερμοκρασίας.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
+        <location filename="../help/eventsliders_help.py" line="55" />
         <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="19" />
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
-        <location filename="../help/alarms_help.py" line="61" />
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>Action</source>
         <translation>Δράση</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>The action to be triggered if all conditions are fulfilled.</source>
         <translation>Η ενέργεια που πρέπει να ενεργοποιηθεί εάν πληρούνται όλες οι προϋποθέσεις.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="32" />
+        <location filename="../help/alarms_help.py" line="50" />
         <source>Commands for alarms with an action go here.  Anything after a &amp;#39;#&amp;#39; character is considered a comment and is ignored when processing the alarm.</source>
         <translation>Οι εντολές για συναγερμούς με ενέργεια βρίσκονται εδώ. Οτιδήποτε μετά από έναν χαρακτήρα &amp;#&amp;#39; θεωρείται σχόλιο και αγνοείται κατά την επεξεργασία του συναγερμού.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="53" />
         <source>ALARM CONFIGURATION OPTIONS</source>
         <translation>ΕΠΙΛΟΓΕΣ ΔΙΑΜΟΡΦΩΣΗΣ ΣΥΝΑΓΕΡΜΟΥ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/alarms_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/alarms_help.py" line="56" />
         <source>Option</source>
         <translation>Επιλογή</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Add</source>
         <translation>Προσθήκη</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Adds a new alarm to the bottom of the table.</source>
         <translation>Προσθέτει έναν νέο συναγερμό στο κάτω μέρος του πίνακα.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Insert</source>
         <translation>Εισάγετε</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Inserts a new alarm above the selected alarm.</source>
         <translation>Εισάγει ένα νέο συναγερμό πάνω από το επιλεγμένο ξυπνητήρι.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Delete</source>
         <translation>Διαγράφω</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Deletes the selected alarm.</source>
         <translation>Διαγράφει το επιλεγμένο ξυπνητήρι.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy Table</source>
         <translation>Αντιγραφή πίνακα</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy the alarm table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Αντιγράψτε τον πίνακα συναγερμών σε μορφή διαχωρισμένης με καρτέλα στο πρόχειρο. Επιλογή ή ALT κάντε κλικ για να αντιγράψετε μια μορφή πίνακα στο πρόχειρο.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>All On</source>
         <translation>Όλα ενεργοποιημένα</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>Enables all alarms.</source>
         <translation>Ενεργοποιεί όλους τους συναγερμούς.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>All Off</source>
         <translation>Όλα εκτός λειτουργίας</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>Disables all alarms.</source>
         <translation>Απενεργοποιεί όλους τους συναγερμούς.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load</source>
         <translation>Φορτωμα</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load alarm definition from a file.</source>
         <translation>Φόρτωση ορισμού συναγερμού από ένα αρχείο.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save</source>
         <translation>Σώσει</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save the alarm definitions to a file.</source>
         <translation>Αποθηκεύστε τους ορισμούς συναγερμών σε ένα αρχείο.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clear</source>
         <translation>Σαφή</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clears all alarms from the table.</source>
         <translation>Διαγράφει όλους τους συναγερμούς από τον πίνακα.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Help</source>
         <translation>Βοηθεια</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Opens this window.</source>
         <translation>Ανοίγει αυτό το παράθυρο.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>Load from Profile</source>
         <translation>Φόρτωση από το προφίλ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>when ticked will replace the alarm table when loading a profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>Όταν σημειωθεί θα αντικατασταθεί ο πίνακας συναγερμών κατά τη φόρτωση ενός προφίλ με τους συναγερμούς που είναι αποθηκευμένοι στο προφίλ. Εάν δεν υπάρχουν συναγερμοί στο προφίλ, ο πίνακας συναγερμών θα διαγραφεί.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>Load from Background</source>
         <translation>Φόρτωση από το φόντο</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>when ticked will replace the alarm table when loading a background profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>όταν σημειωθεί θα αντικαταστήσει τον πίνακα συναγερμών κατά τη φόρτωση ενός προφίλ φόντου με τους συναγερμούς που είναι αποθηκευμένοι στο προφίλ. Εάν δεν υπάρχουν συναγερμοί στο προφίλ, ο πίνακας συναγερμών θα διαγραφεί.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>PopUp TimeOut</source>
         <translation>Αναδυόμενο TimeOut</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>A PopUp will automatically close after this time if the OK button has not been clicked.</source>
         <translation>Ένα PopUp θα κλείσει αυτόματα μετά από αυτήν την ώρα, εάν δεν έχει γίνει κλικ στο κουμπί OK.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="54" />
+        <location filename="../help/alarms_help.py" line="72" />
         <source>Alarm Actions</source>
         <translation>Ενέργειες συναγερμού</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="76" />
         <source>Enter the Command into the Description field of the Alarm.</source>
         <translation>Εισαγάγετε την εντολή στο πεδίο Περιγραφή του ξυπνητηριού.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="20" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Command</source>
         <translation>Εντολη</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Meaning</source>
         <translation>Εννοια</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>Pop Up</source>
         <translation>Αναδυθείτε</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>&lt;text&gt;</source>
         <translation>&lt;κείμενο&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>the text to  be displayed in the pop up</source>
         <translation>το κείμενο που θα εμφανίζεται στο αναδυόμενο παράθυρο</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>Call Program</source>
         <translation>Ανακληση Προγραμματος</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>A program/script path (absolute or relative)</source>
         <translation>Διαδρομή προγράμματος / σεναρίου (απόλυτη ή σχετική)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>start an external program</source>
         <translation>ξεκινήστε ένα εξωτερικό πρόγραμμα</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>Event Button</source>
         <translation>Κουμπί συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>&lt;button number&gt;[&gt;&lt;value&gt;],..,&lt;button number&gt;[&gt;&lt;value&gt;]</source>
         <translation>&lt;αριθμός κουμπιού&gt;[&gt;&lt;τιμή&gt;],..,&lt;αριθμός κουμπιού&gt;[&gt;&lt;τιμή&gt;]</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>triggers the button optional overwriting the button value with &lt;value&gt; (eg. ‘1&gt;10,2,3&gt;100’); the button number comes from the Events Buttons configuration</source>
         <translation>Ενεργοποιεί το κουμπί προαιρετικά αντικαθιστώντας την τιμή του κουμπιού με &lt;value&gt; (π.χ. '1&gt;10,2,3&gt;100'). Ο αριθμός του κουμπιού προέρχεται από τη διαμόρφωση των Κουμπιών Συμβάντων</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>Slider &lt;1&gt;</source>
         <translation>Ρυθμιστικό &lt;1&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
-        <location filename="../help/alarms_help.py" line="67" />
-        <location filename="../help/alarms_help.py" line="66" />
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="86" />
+        <location filename="../help/alarms_help.py" line="85" />
+        <location filename="../help/alarms_help.py" line="84" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>&lt;value&gt;</source>
         <translation>&lt;αξία&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>set the slider for special event nr. 1 to the value</source>
         <translation>ορίστε το ρυθμιστικό για ειδικό συμβάν αριθ. 1 στην τιμή</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>Slider &lt;2&gt;</source>
         <translation>Ρυθμιστικό &lt;2&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>set the slider for special event nr. 2 to the value</source>
         <translation>ορίστε το ρυθμιστικό για ειδικό συμβάν αριθ. 2 στην τιμή</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>Slider &lt;3&gt;</source>
         <translation>Ρυθμιστικό &lt;3&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>set the slider for special event nr. 3 to the value</source>
         <translation>ορίστε το ρυθμιστικό για ειδικό συμβάν αριθ. 3 στην τιμή</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>Slider &lt;4&gt;</source>
         <translation>Ρυθμιστικό &lt;4&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>set the slider for special event nr. 4 to the value</source>
         <translation>ορίστε το ρυθμιστικό για ειδικό συμβάν αριθ. 4 στην τιμή</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>START</source>
         <translation>ΕΝΑΡΞΗ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>trigger START</source>
         <translation>ενεργοποίηση ΕΝΑΡΞΗ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>DRY</source>
         <translation>ΣΤΕΓΝΟΣ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>trigger the DRY event</source>
         <translation>ενεργοποιήστε το DRY συμβάν</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>FCs</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>trigger the FCs event</source>
         <translation>ενεργοποιήστε το FCs event</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>FCe</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>trigger the FCe event</source>
         <translation>ενεργοποιήστε το FCe event</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>SCs</source>
         <translation>SC</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>trigger the SCs event</source>
         <translation>ενεργοποιήστε το συμβάν SCs</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>SCe</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>trigger the SCe event</source>
         <translation>ενεργοποιήστε το συμβάν SCe</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>DROP</source>
         <translation>ΞΕΦΟΡΤΩΜΑ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>trigger the DROP event</source>
         <translation>ενεργοποιήστε το συμβάν DROP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>COOL END</source>
         <translation>ΨΥΞΗ ΤΕΛΟΣ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>trigger the COOL END event</source>
         <translation>ενεργοποιήστε το συμβάν COOL END</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>OFF</source>
         <translation>ΠΑΥΣΗ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>trigger OFF</source>
         <translation>σκανδάλη OFF</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>CHARGE</source>
         <translation>ΦΟΡΤΩΜΑ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>trigger the CHARGE event</source>
         <translation>ενεργοποιήστε το συμβάν CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>RampSoak ON</source>
         <translation>RampSoak ΕΝΕΡΓΟ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>turns PID on and switches to RampSoak mode</source>
         <translation>ενεργοποιεί το PID και μεταβαίνει στη λειτουργία RampSoak</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>RampSoak OFF</source>
         <translation>Ramp Soak OFF</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>turns PID off and switches to manual mode</source>
         <translation>απενεργοποιεί το PID και μεταβαίνει σε χειροκίνητη λειτουργία</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>Set Canvas Color</source>
         <translation>Ορισμός χρώματος καμβά</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>&lt;color&gt;</source>
         <translation>&lt;χρώμα&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>sets the canvas to &lt;color&gt;, can be in hex format, e.g. "#ffaa55" or a color name, e.g. "blue"</source>
         <translation>ορίζει τον καμβά σε &lt;χρώμα&gt;, μπορεί να είναι σε δεκαεξαδική μορφή, π.χ. '# ffaa55' ή ένα όνομα χρώματος, π.χ. 'μπλε'</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>Reset Canvas Color</source>
         <translation>Επαναφορά χρώματος καμβά</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>reset the canvas color to the color specified in Config&gt;&gt;Colors
 canvas color resets automatically at OFF</source>
         <translation>επαναφέρετε το χρώμα του καμβά στο χρώμα που καθορίζεται στο Config &gt;&gt; Colors
 Το χρώμα του καμβά επαναφέρεται αυτόματα στο OFF</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="14" />
+        <location filename="../help/programs_help.py" line="32" />
         <source>EXTERNAL PROGRAMS</source>
         <translation>ΕΞΩΤΕΡΙΚΑ ΠΡΟΓΡΑΜΜΑΤΑ</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Link external programs that print temperature when called.  This allows to connect meters that use any program language.
 
 Artisan will start the program each sample period.  The program output must be to stdout (like when using print statements).  The program must exit and must not be persistent.</source>
@@ -6926,137 +6926,137 @@ Artisan will start the program each sample period.  The program output must be t
 Ο Artisan θα ξεκινά το πρόγραμμα κάθε περίοδο δείγματος. Η έξοδος του προγράμματος πρέπει να είναι stdout (όπως όταν χρησιμοποιείτε εντολές εκτύπωσης). Το πρόγραμμα πρέπει να βγει και δεν πρέπει να είναι μόνιμο.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>If only one temperature is provided it will be interpreted as BT.  If more than one temperature is provided the values are order dependent with ET first and BT second.</source>
         <translation>Εάν παρέχεται μόνο μία θερμοκρασία, θα ερμηνευθεί ως BT. Εάν παρέχονται περισσότερες από μία θερμοκρασίες, οι τιμές εξαρτώνται από τη σειρά με το ET πρώτα και το BT δεύτερο.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Data may also be provided to the "Program" extra devices.  Extra device "Program" are the first two values, typically ET and BT.  "Program 34" are the third and fourth values.  Up to 10 values may be supplied.</source>
         <translation>Τα δεδομένα μπορούν επίσης να παρέχονται στις πρόσθετες συσκευές 'Πρόγραμμα'. Η πρόσθετη συσκευή 'Πρόγραμμα' είναι οι δύο πρώτες τιμές, συνήθως ET και BT. Το 'Πρόγραμμα 34' είναι η τρίτη και η τέταρτη τιμή. Μπορεί να παρέχονται έως και 10 τιμές.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for single temperature (BT):
 "100.4" (note: "" not needed)</source>
         <translation>Παράδειγμα εξόδου που απαιτείται από το πρόγραμμα για μία θερμοκρασία (BT):
 '100.4' (σημείωση: '' δεν απαιτείται)</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT)
 "200.4,100.4" (note: temperatures are separated by a comma "ET,BT")</source>
         <translation>Παράδειγμα εξόδου που απαιτείται από το πρόγραμμα για διπλή θερμοκρασία (ET, BT)
 '200.4.100.4' (σημείωση: οι θερμοκρασίες διαχωρίζονται με κόμμα 'ET, BT')</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT) and extra devices (Program and Program 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</source>
         <translation>Παράδειγμα εξόδου που απαιτείται από πρόγραμμα για διπλή θερμοκρασία (ET, BT) και επιπλέον συσκευές (Πρόγραμμα και πρόγραμμα 34)
 '200.4.100.4.312.4.345.6.299.0.275.5'</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Example of a file written in Python called test.py:</source>
         <translation>Παράδειγμα αρχείου γραμμένου σε Python που ονομάζεται test.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: print a string with two numbers separated by a comma</source>
         <translation>#comment: εκτυπώστε μια συμβολοσειρά με δύο αριθμούς διαχωρισμένους με κόμμα</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#!/usr/bin/env python</source>
         <translation>#! / usr / bin / env python</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>print("237.1,100.4")</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Note: In many cases the path to the Python or other language executatable should be provided along with the external program path.  On Windows it is  advised to enclose the paths with quotation marks if there are any spaces, and use forward slashes &amp;#39;/&amp;#39; in the path.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</source>
         <translation>Σημείωση: Σε πολλές περιπτώσεις η διαδρομή προς το Python ή άλλη εκτελέσιμη γλώσσα πρέπει να παρέχεται μαζί με τη διαδρομή εξωτερικού προγράμματος. Στα Windows συνιστάται να περικλείετε τις διαδρομές με εισαγωγικά, εάν υπάρχουν κενά και να χρησιμοποιήσετε κάθετες &amp; # 39; / &amp; # 39; στο μονοπάτι.
 'C: /Python38-64/python.exe' 'c: /scripts/test.py'</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Under Output a script can be specified which is called per sample interval with 4 arguments, ET, BT, Background ET and Background BT</source>
         <translation> Κάτω από την Έξοδο μπορεί να καθοριστεί ένα σενάριο που καλείται ανά διάστημα δείγματος με 4 ορίσματα, ET, BT, Background ET και Background BT</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> the output script also called if Prog is not selected as input source</source>
         <translation> το σενάριο εξόδου καλείται επίσης εάν το Prog δεν έχει επιλεγεί ως πηγή εισόδου</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Example of a file written in Python called out.py:</source>
         <translation> Παράδειγμα αρχείου γραμμένου σε Python που ονομάζεται out.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: adds the script arguments ET, BT, ETB, BTB to "/tmp/out.txt"</source>
         <translation>#comment: προσθέτει τα ορίσματα σεναρίου ET, BT, ETB, BTB στο "/tmp/out.txt"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>import sys</source>
         <translation>Εισαγωγή συστήματος</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>ET, BT, ETB, BTB = sys.argv[1:]</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>with open("/tmp/out.txt", "w+") as file:</source>
         <translation>με open("/tmp/out.txt", "w+") ως αρχείο:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="14" />
+        <location filename="../help/keyboardshortcuts_help.py" line="32" />
         <source>KEYBOARD SHORTCUTS</source>
         <translation>ΣΥΝΤΟΜΕΥΣΕΙΣ ΠΛΗΚΤΡΟΛΟΓΙΟΥ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
         <source>Keys</source>
         <translation>Κλειδιά</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="18" />
+        <location filename="../help/keyboardshortcuts_help.py" line="36" />
         <source>Turns ON/OFF Keyboard Shortcuts</source>
         <translation>Ενεργοποιεί / απενεργοποιεί τις συντομεύσεις πληκτρολογίου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="19" />
+        <location filename="../help/keyboardshortcuts_help.py" line="37" />
         <source>Starts recording</source>
         <translation>Ξεκινά η εγγραφή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="20" />
+        <location filename="../help/keyboardshortcuts_help.py" line="38" />
         <source>Turns artisan OFF</source>
         <translation>Απενεργοποιεί τον τεχνίτη</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="21" />
+        <location filename="../help/keyboardshortcuts_help.py" line="39" />
         <source>Turns artisan ON</source>
         <translation>Ενεργοποιεί τον τεχνίτη</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="22" />
+        <location filename="../help/keyboardshortcuts_help.py" line="40" />
         <source>When Keyboard Shortcuts are ON chooses the current button
 When Keyboard Shortcuts are OFF adds a custom event
 When Meter=NONE opens dialog to manually enter temperatures during roast
@@ -7067,1111 +7067,1111 @@ When ON starts recording</source>
 Όταν ο Μετρητής=ΚΑΝΕΝΑΣ ξεκινά την εγγραφή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="23" />
+        <location filename="../help/keyboardshortcuts_help.py" line="41" />
         <source>Change roast event key focus (when Keyboard Shortcuts are ON)</source>
         <translation>Αλλαγή της εστίασης του πλήκτρου συμβάντος roasting (όταν οι συντομεύσεις πληκτρολογίου είναι ΕΝΕΡΓΟΠΟΙΗΜΕΝΕΣ)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="24" />
+        <location filename="../help/keyboardshortcuts_help.py" line="42" />
         <source>Move background (when sliders not visible or when Config&gt;&gt; Events&gt;&gt; Sliders tab&gt;&gt; Keyboard Control is not selected)</source>
         <translation>Μετακίνηση φόντου (όταν τα ρυθμιστικά δεν είναι ορατά ή όταν δεν είναι επιλεγμένο Config&gt;&gt; Συμβάντα&gt;&gt; καρτέλα Sliders&gt;&gt; Keyboard Control)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="25" />
+        <location filename="../help/keyboardshortcuts_help.py" line="43" />
         <source>Autosave</source>
         <translation>Αυτόματη αποθήκευση</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="26" />
+        <location filename="../help/keyboardshortcuts_help.py" line="44" />
         <source>Autosave + RESET + START</source>
         <translation>Αυτόματη αποθήκευση + ΕΠΑΝΑΦΟΡΑ + ΕΝΑΡΞΗ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="27" />
+        <location filename="../help/keyboardshortcuts_help.py" line="45" />
         <source>Toggle mouse cross lines</source>
         <translation>Εναλλαγή διασταυρώσεων ποντικιού</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="28" />
+        <location filename="../help/keyboardshortcuts_help.py" line="46" />
         <source>Toggle auto axis mode between Roast, BBP+Roast and BBP</source>
         <translation>Εναλλαγή λειτουργίας αυτόματου άξονα μεταξύ Roast, BBP+Roast και BBP</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="29" />
+        <location filename="../help/keyboardshortcuts_help.py" line="47" />
         <source>Toggle xy cursor mode (off/temp/delta)</source>
         <translation>Εναλλαγή λειτουργίας δρομέα xy (απενεργοποίηση/θερμοκρασία/δέλτα)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="30" />
+        <location filename="../help/keyboardshortcuts_help.py" line="48" />
         <source>Toggle xy cursor clamp mode (off/BT/ET/BTB/ETB)</source>
         <translation>Εναλλαγή λειτουργίας σφιγκτήρα δρομέα xy (απενεργοποίηση/BT/ET/BTB/ETB)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="49" />
         <source>Toggle LCD cursor (off/profile/background)</source>
         <translation>Εναλλαγή δρομέα LCD (απενεργοποίηση/προφίλ/φόντο)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="32" />
+        <location filename="../help/keyboardshortcuts_help.py" line="50" />
         <source>Shows/Hides Controls</source>
         <translation>Εμφανίζει / αποκρύπτει στοιχεία ελέγχου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="33" />
+        <location filename="../help/keyboardshortcuts_help.py" line="51" />
         <source>Shows/Hides LCD Readings</source>
         <translation>Εμφανίζει / αποκρύπτει αναγνώσεις LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="34" />
+        <location filename="../help/keyboardshortcuts_help.py" line="52" />
         <source>Shows/Hides Mini Event editor</source>
         <translation>Επεξεργαστής μίνι συμβάντων εμφάνισης/απόκρυψης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="53" />
         <source>Shows/Hides Event Buttons</source>
         <translation>Εμφανίζει / αποκρύπτει κουμπιά συμβάντων</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="36" />
+        <location filename="../help/keyboardshortcuts_help.py" line="54" />
         <source>Shows/Hides Extra Event Buttons</source>
         <translation>Εμφανίζει / κρύβει επιπλέον κουμπιά συμβάντων</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="37" />
+        <location filename="../help/keyboardshortcuts_help.py" line="55" />
         <source>Shows/Hides Event Sliders</source>
         <translation>Εμφανίζει / αποκρύπτει τα ρυθμιστικά συμβάντων</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="38" />
+        <location filename="../help/keyboardshortcuts_help.py" line="56" />
         <source>Toggle PID mode</source>
         <translation>Εναλλαγή λειτουργίας PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="39" />
+        <location filename="../help/keyboardshortcuts_help.py" line="57" />
         <source>Load background profile</source>
         <translation>Φόρτωση προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="40" />
+        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Remove background profile</source>
         <translation>Κατάργηση προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="41" />
+        <location filename="../help/keyboardshortcuts_help.py" line="59" />
         <source>Toggle foreground curves “show full”</source>
         <translation>Εναλλαγή καμπυλών προσκηνίου "εμφάνιση πλήρους"</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="42" />
+        <location filename="../help/keyboardshortcuts_help.py" line="60" />
         <source>Toggle background curves “show full”</source>
         <translation>Εναλλαγή καμπυλών φόντου "εμφάνιση πλήρους"</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="43" />
+        <location filename="../help/keyboardshortcuts_help.py" line="61" />
         <source>Load alarms
 (Expert and Standard modes)</source>
         <translation>Φόρτωση συναγερμών
 (Λειτουργίες Expert και Standard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="44" />
+        <location filename="../help/keyboardshortcuts_help.py" line="62" />
         <source>Changes Event Button Palettes
 (Can be disabled or enabled in Expert mode Config&gt;&gt; Events&gt;&gt; Palettes&gt;&gt; Switch Using Number Keys and Cmd)</source>
         <translation>Αλλαγές στις Παλέτες Κουμπιών Συμβάντων
 (Μπορεί να απενεργοποιηθεί ή να ενεργοποιηθεί σε λειτουργία Ειδικού Διαμόρφωση&gt;&gt; Συμβάντα&gt;&gt; Παλέτες&gt;&gt; Εναλλαγή με χρήση Αριθμητικών Πλήκτρων και Cmd)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="45" />
+        <location filename="../help/keyboardshortcuts_help.py" line="63" />
         <source>Application ScreenShot
 (Expert and Standard modes)</source>
         <translation>Στιγμιότυπο οθόνης εφαρμογής
 (Λειτουργίες Expert και Standard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="64" />
         <source>Desktop ScreenShot
 (Expert and Standard modes)</source>
         <translation>Στιγμιότυπο οθόνης επιφάνειας εργασίας
 (Λειτουργίες Expert και Standard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="47" />
+        <location filename="../help/keyboardshortcuts_help.py" line="65" />
         <source>Quick Special Event Entry.  The keys q,w,e, and r correspond to special events 1,2,3 and 4. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Γρήγορη είσοδος σε ειδική εκδήλωση.  Τα πλήκτρα q,w,e και r αντιστοιχούν στα ειδικά συμβάντα 1,2,3 και 4. Η νέα &lt;τιμή&gt; καθορίζεται χρησιμοποιώντας το πλήκτρο ENTER/RETURN. Το τελευταίο ψηφίο μπορεί να αφαιρεθεί χρησιμοποιώντας το πλήκτρο backspace.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="48" />
+        <location filename="../help/keyboardshortcuts_help.py" line="66" />
         <source>Quick PID SV Entry. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Γρήγορη είσοδος PID SV. Η νέα &lt;τιμή&gt; δημιουργείται χρησιμοποιώντας το κλειδί ENTER/RETURN. Το τελευταίο ψηφίο μπορεί να αφαιρεθεί χρησιμοποιώντας το πλήκτρο backspace.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="49" />
+        <location filename="../help/keyboardshortcuts_help.py" line="67" />
         <source>Fire custom event button action. Value is a two digit number indicating the button number.</source>
         <translation>Ενεργοποίηση ενέργειας κουμπιού προσαρμοσμένου συμβάντος. Η τιμή είναι ένας διψήφιος αριθμός που υποδεικνύει τον αριθμό του κουμπιού.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="50" />
+        <location filename="../help/keyboardshortcuts_help.py" line="68" />
         <source>Full Screen Mode</source>
         <translation>ΛΕΙΤΟΥΡΓΙΑ ΠΛΗΡΟΥΣ ΟΘΟΝΗΣ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="53" />
+        <location filename="../help/keyboardshortcuts_help.py" line="71" />
         <source>ADDITIONAL SHORTCUTS</source>
         <translation>ΠΡΟΣΘΕΤΕΣ ΣΥΝΤΟΜΟΓΥΜΣΕΙΣ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Key/mouse stroke(s)</source>
         <translation>Πληκτρολόγιο/ποντίκι(ες)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Where</source>
         <translation>Οπου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Additional Information</source>
         <translation>Επιπλέον πληροφορίες</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>⌘+F [Mac]
 CTRL+F [Win]</source>
         <translation>⌘+F [Mac]
 CTRL+F [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Move cursor to the Search box</source>
         <translation>Μετακινήστε τον κέρσορα στο πλαίσιο αναζήτησης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Return/Enter key to execute the search</source>
         <translation>Κλειδί Return/Enter για την εκτέλεση της αναζήτησης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Click on Roast Title</source>
         <translation>Κάντε κλικ στον τίτλο Roast</translation>
     </message>
     <message>
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <location filename="../help/keyboardshortcuts_help.py" line="79" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Graph</source>
         <translation>Γραφημα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Open Roast Properties</source>
         <translation>Ιδιότητες ανοιχτού ψησίματος</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Double click on Roast Title</source>
         <translation>Κάντε διπλό κλικ στο Roast Title</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Open the roast on the artisan platform</source>
         <translation>Ανοίξτε το ψητό στην πλατφόρμα χειροτεχνίας</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Requires an account on the artisan platform</source>
         <translation>Απαιτείται λογαριασμός στην πλατφόρμα artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Double click on Background Profile Title</source>
         <translation>Κάντε διπλό κλικ στον Τίτλο προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Graph &amp; Designer</source>
         <translation>Γραφική παράσταση &amp; Σχεδιαστής</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Toggle Show/Hide Background Profile</source>
         <translation>Εναλλαγή Εμφάνιση/Απόκρυψη προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Only when a Background profile is loaded</source>
         <translation>Μόνο όταν έχει φορτωθεί ένα προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>OPTION click on Background Profile Title  [Mac]
 ALT click on Background Profile Title [Win]</source>
         <translation>ΕΠΙΛΟΓΗ κάντε κλικ στον Τίτλο προφίλ φόντου [Mac]
 ALT κάντε κλικ στον Τίτλο προφίλ φόντου [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>Toggle Playback Events</source>
         <translation>Εναλλαγή συμβάντων αναπαραγωγής</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Double click on Graph canvas</source>
         <translation>Κάντε διπλό κλικ στον καμβά γραφήματος</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Auto zoom out to show min and max of temperature curves
 Double click again to zoom in to original view</source>
         <translation>Αυτόματη σμίκρυνση για εμφάνιση ελάχιστων και μέγιστων καμπυλών θερμοκρασίας
 Κάντε διπλό κλικ ξανά για μεγέθυνση στην αρχική προβολή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Right click on BT curve</source>
         <translation>Κάντε δεξί κλικ στην καμπύλη BT</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Place or re-place events</source>
         <translation>Τοποθετήστε ή αντικαταστήστε συμβάντα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Right click on timer</source>
         <translation>Κάντε δεξί κλικ στο χρονόμετρο</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Toggle super mode</source>
         <translation>Εναλλαγή σούπερ λειτουργίας</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Right click on characteristics line below graph</source>
         <translation>Κάντε δεξί κλικ στη γραμμή χαρακτηριστικών κάτω από το γράφημα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Toggle set of characteristics displayed</source>
         <translation>Εναλλαγή συνόλου χαρακτηριστικών που εμφανίζεται</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Characteristics must be enabled in Config&gt;&gt; Statistics</source>
         <translation>Τα χαρακτηριστικά πρέπει να είναι ενεργοποιημένα στο Config&gt;&gt; Statistics</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Click on artisan account button (when not red)</source>
         <translation>Κάντε κλικ στο κουμπί λογαριασμού τεχνίτη (όταν δεν είναι κόκκινο)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Toggle connect/disconnect to the artisan platform</source>
         <translation>Εναλλαγή σύνδεσης/αποσύνδεσης στην πλατφόρμα τεχνιτών</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Click on artisan account button (when it is red)</source>
         <translation>Κάντε κλικ στο κουμπί λογαριασμού τεχνίτη (όταν είναι κόκκινο)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Sync the roast with the artisan platform</source>
         <translation>Συγχρονίστε το ψήσιμο με την πλατφόρμα artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>⌘ click on artisan account button [Mac]
 CTRL click on artisan account button [Win]</source>
         <translation>⌘ κάντε κλικ στο κουμπί λογαριασμού τεχνίτη [Mac]
 CTRL κάντε κλικ στο κουμπί λογαριασμού τεχνίτη [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>When connected to the platform, disconnect and clear credentials</source>
         <translation>Όταν συνδεθείτε στην πλατφόρμα, αποσυνδέστε και διαγράψτε τα διαπιστευτήριά σας</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>OPTION click on artisan account button [Mac]
 ALT click on artisan account button [Win]</source>
         <translation>ΕΠΙΛΟΓΗ κάντε κλικ στο κουμπί λογαριασμού τεχνίτη [Mac]
 ALT κάντε κλικ στο κουμπί λογαριασμού τεχνίτη [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>Generate email message with Artisan Logs</source>
         <translation>Δημιουργήστε μήνυμα ηλεκτρονικού ταχυδρομείου με το Artisan Logs</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>⌘+OPTION click on artisan account button [Mac]
 CTRL+ALT click on artisan account button [Win]</source>
         <translation>⌘+OPTION κάντε κλικ στο κουμπί λογαριασμού τεχνίτη [Mac]
 CTRL+ALT κάντε κλικ στο κουμπί λογαριασμού τεχνίτη [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>Toggle debug logging mode</source>
         <translation>Εναλλαγή λειτουργίας καταγραφής εντοπισμού σφαλμάτων</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>OPTION File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Win]</source>
         <translation>Αρχείο OPTION&gt;&gt; Νέο&gt;&gt; &lt;recent-roast&gt; [Mac]
 Αρχείο ALT&gt;&gt; Νέο&gt;&gt; &lt;πρόσφατο-ψητό&gt; [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>Sets roast properties to &lt;recent-roast&gt; without starting a new roast</source>
         <translation>Ορίζει τις ιδιότητες ψησίματος σε &lt;πρόσφατο-ψητό&gt; χωρίς να ξεκινήσει νέο ψήσιμο</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Click on LCD</source>
         <translation>Κάντε κλικ στην οθόνη LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Hide or Show corresponding Curve</source>
         <translation>Απόκρυψη ή Εμφάνιση αντίστοιχης καμπύλης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>In OFF state this changes the Artisan Settings, in ON/START states the change is temporary until OFF state</source>
         <translation>Στην κατάσταση OFF (ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ), αυτό αλλάζει τις Ρυθμίσεις Artisan, ενώ στις καταστάσεις ON/START (ΕΝΑΡΞΗ/ΕΝΑΡΞΗ) η αλλαγή είναι προσωρινή μέχρι την κατάσταση OFF (ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ).</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Click on label in the Legend</source>
         <translation>Κάντε κλικ στην ετικέτα στο Legend</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Only in OFF state when the Legend is displayed</source>
         <translation>Μόνο σε κατάσταση OFF όταν εμφανίζεται το Legend</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>OPTION click &amp;#39;RESET&amp;#39; Button [Mac]
 ALT click &amp;#39;RESET&amp;#39; Button [Win]</source>
         <translation>OPTION κάντε κλικ στο &amp;#39;ΕΠΑΝΑΦΟΡΑ&amp;#39; Κουμπί [Mac]
 ALT κάντε κλικ στο &amp;#39;RESET&amp;#39; Κουμπί [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>Detach IO Phidgets</source>
         <translation>Αποσυνδέστε τα IO Phidgets</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>⌘ click &amp;#39;CONTROL&amp;#39; Button [Mac]
 CTRL click &amp;#39;CONTROL&amp;#39; Button [Win]</source>
         <translation>⌘ κάντε κλικ στο &amp;#39;CONTROL&amp;#39; Κουμπί [Mac]
 CTRL κάντε κλικ στο &amp;#39;CONTROL&amp;#39; Κουμπί [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Toggle PID Standby on and off</source>
         <translation>Ενεργοποίηση και απενεργοποίηση της αναμονής PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Device = Fuji or Delta</source>
         <translation>Συσκευή = Fuji ή Delta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Opens PID dialog</source>
         <translation>Ανοίγει το παράθυρο διαλόγου PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Device = Hottop</source>
         <translation>Συσκευή = Hottop</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Toggle PID</source>
         <translation>Εναλλαγή PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Device = &lt;all others&gt;, Control enabled in Expert mode: Config&gt;&gt; Device</source>
         <translation>Συσκευή = &lt;όλες οι άλλες&gt;, Ενεργοποίηση ελέγχου σε λειτουργία ειδικού: Διαμόρφωση&gt;&gt; Συσκευή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>PLUS, MINUS</source>
         <translation>ΣΥΝ, ΜΕΙΟΝ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>Increase or Decrease PID lookahead</source>
         <translation>Αύξηση ή μείωση πρόβλεψης PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>⌘+PLUS, ⌘+MINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Win]</source>
         <translation>⌘+PLUS, ⌘+πλην [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Increase or Decrease Graph Resolution %</source>
         <translation>Αύξηση ή μείωση % ανάλυσης γραφήματος</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Same as Config&gt;&gt; Curves&gt;&gt; UI tab&gt;&gt; Graph % +/-</source>
         <translation>Ίδιο με Config&gt;&gt; Curves&gt;&gt; UI tab&gt;&gt; Graph % +/-</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Click on a custom Event</source>
         <translation>Κάντε κλικ σε ένα προσαρμοσμένο συμβάν</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Select a custom Event</source>
         <translation>Επιλέξτε ένα προσαρμοσμένο συμβάν</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Event time highlighted with vertical yellow line</source>
         <translation>Η ώρα συμβάντος επισημαίνεται με κάθετη κίτρινη γραμμή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Graph when Event selected</source>
         <translation>Γράφημα όταν επιλέγεται το Συμβάν</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Increase or Decrease Event value</source>
         <translation>Αύξηση ή μείωση τιμής συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>BACKSPACE</source>
         <translation>ΠΙΣΩ ΔΙΑΣΤΗΜΑ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>Delete the selected Event</source>
         <translation>Διαγραφή του επιλεγμένου συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>ESC</source>
         <translation>ΟΚΕ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>Deselect the custom Event</source>
         <translation>Αποεπιλέξτε το προσαρμοσμένο συμβάν</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Any dialog</source>
         <translation>Οποιοσδήποτε διάλογος</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Closes the dialog</source>
         <translation>Κλείνει το παράθυρο διαλόγου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Full-screen mode</source>
         <translation>Λειτουργία πλήρους οθόνης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Ends full-screen mode</source>
         <translation>Τερματίζει τη λειτουργία πλήρους οθόνης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>ESC or SHIFT+SPACE</source>
         <translation>ESC ή SHIFT+SPACE</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Graph / dashboard</source>
         <translation>Γράφημα / πίνακας ελέγχου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Toggles between graph and dashboard</source>
         <translation>Εναλλαγή μεταξύ γραφήματος και πίνακα ελέγχου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>TAB</source>
         <translation>ΑΥΤΙ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Graph when Sliders visible</source>
         <translation>Γράφημα όταν είναι ορατά τα ρυθμιστικά</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Sequence slider select</source>
         <translation>Επιλογή ρυθμιστικού ακολουθίας</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be turned off (ENTER)</source>
         <translation>Απαιτείται η ενεργοποίηση του ελέγχου πληκτρολογίου στη λειτουργία ειδικού: Διαμόρφωση&gt;&gt; Συμβάντα&gt;&gt; Ρυθμιστικά
 Οι συντομεύσεις πληκτρολογίου πρέπει να είναι απενεργοποιημένες (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>UP,DOWN,RIGHT,LEFT</source>
         <translation>ΠΑΝΩ, ΚΑΤΩ, ΔΕΞΙΑ, ΑΡΙΣΤΕΡΑ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>Increment selected slider up or down by step amount</source>
         <translation>Αυξήστε το επιλεγμένο ρυθμιστικό προς τα πάνω ή προς τα κάτω κατά βήμα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Win]</source>
         <translation>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>Increment selected slider up or down by 10</source>
         <translation>Αύξηση του επιλεγμένου ρυθμιστικού προς τα πάνω ή προς τα κάτω κατά 10</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>HOME,END</source>
         <translation>ΑΡΧΙΚΗ, ΤΕΛΟΣ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Set selected slider to minimum or maximum value</source>
         <translation>Ορίστε το επιλεγμένο ρυθμιστικό σε ελάχιστη ή μέγιστη τιμή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Απαιτείται η ενεργοποίηση του ελέγχου πληκτρολογίου στη λειτουργία ειδικού: Διαμόρφωση&gt;&gt; Συμβάντα&gt;&gt; Ρυθμιστικά
 Οι συντομεύσεις πληκτρολογίου πρέπει να είναι απενεργοποιημένες (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Click on timer</source>
         <translation>Κάντε κλικ στο χρονόμετρο</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator
 (Expert mode)</source>
         <translation>Προσομοιωτής
 (Λειτουργία ειδικού)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Toggle Pause/Continue Simulation</source>
         <translation>Εναλλαγή Παύσης/Συνέχεια προσομοίωσης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator speed may be changed while paused (hold shift  (1x), OPTION/ALT (2x) or COMMAND/CTRL (4x) on restart).</source>
         <translation>Η ταχύτητα του προσομοιωτή μπορεί να αλλάξει κατά την παύση (κρατήστε πατημένο το Shift (1x), το OPTION/ALT (2x) ή το COMMAND/CTRL (4x) κατά την επανεκκίνηση).</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>OPTION Tools&gt;&gt;Simulator [Mac]
 ALT Tools&gt;&gt;Simulator [Win]</source>
         <translation>OPTION Εργαλεία&gt;&gt;Προσομοιωτής [Mac]
 ALT Εργαλεία&gt;&gt;Προσομοιωτής [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Graph/Simulator
 (Expert mode)</source>
         <translation>Γράφημα/Προσομοιωτής
 (Λειτουργία ειδικού)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Start or change Simulator speed to 2x mode</source>
         <translation>Ξεκινήστε ή αλλάξτε την ταχύτητα του προσομοιωτή σε λειτουργία 2x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>⌘ Tools&gt;&gt;Simulator [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</source>
         <translation>⌘ Εργαλεία&gt;&gt;Προσομοιωτής [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>Start or change Simulator speed to 4x mode</source>
         <translation>Εκκινήστε ή αλλάξτε την ταχύτητα του προσομοιωτή σε λειτουργία 4x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>⌘+L [Mac]
 CTRL+L [Win]</source>
         <translation>⌘+L [Mac]
 CTRL+L [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Roast Properties Roast tab
 (Expert and Standard modes)</source>
         <translation>Ιδιότητες ψησίματος Καρτέλα ψησίματος
 (Λειτουργίες Expert και Standard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Open volume calculator</source>
         <translation>Ανοίξτε την αριθμομηχανή έντασης ήχου</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>OPTION click Stock [Mac]
 ALT click Stock [Win]</source>
         <translation>OPTION κάντε κλικ στο Stock [Mac]
 ALT κλικ Μετοχή [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Roast Properties Roast tab</source>
         <translation>Ιδιότητες ψησίματος Καρτέλα ψητού</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Show inventory stock in alternate weight unit from artisan setting (imperial &lt;-&gt; metric)</source>
         <translation>Εμφάνιση αποθέματος σε εναλλακτική μονάδα βάρους από τη ρύθμιση artisan (μετρικό imperial &lt;-&gt;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Requires a connection to the artisan platform</source>
         <translation>Απαιτείται σύνδεση με την πλατφόρμα artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>OPTION click  &amp;#39;+&amp;#39;  button [Mac]
 ALT click  &amp;#39;+&amp;#39;  button [Win]</source>
         <translation>OPTION κάντε κλικ στο &amp;#39;+&amp;#39; κουμπί [Mac]
 ALT κλικ &amp;#39;+&amp;#39; κουμπί [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>Adds Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole, and Color Ground to the recent roast</source>
         <translation>Προσθέτει Βάρος Ψητό, Όγκο Ψημένο, Υγρασία Ψημένο, ColorWhole και Color Ground στο πρόσφατο ψητό</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>⌘+I [Mac]
 CTRL+I [Win]</source>
         <translation>⌘+I [Mac]
 CTRL+I [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Adds scale weight to Green Weight field (same action as &amp;#39;in&amp;#39; button)</source>
         <translation>Προσθέτει βάρος ζυγαριάς στο πράσινο πεδίο Βάρος (ίδια ενέργεια με το κουμπί &amp;#39;σε&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Requires a connected scale</source>
         <translation>Απαιτεί μια συνδεδεμένη ζυγαριά</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>⌘+O [Mac]
 CTRL+O [Win]</source>
         <translation>⌘+O [Mac]
 CTRL+O [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>Adds scale weight to Roasted Weight field (same action as &amp;#39;out&amp;#39; button)</source>
         <translation>Προσθέτει βάρος ζυγαριάς στο πεδίο Roasted Weight (ίδια ενέργεια με το κουμπί &amp;#39;out&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>⌘+P [Mac]
 CTRL+P [Win]</source>
         <translation>⌘+P [Mac]
 CTRL+P [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>Clear accumulated scale weight preview display (same as clicking on the preview display)</source>
         <translation>Απαλοιφή της οθόνης προεπισκόπησης βάρους του συσσωρευμένου βάρους (όμοιο με το κλικ στην οθόνη προεπισκόπησης)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Enter</source>
         <translation>Εισαγω</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Roast Properties Roast Tab
 Volume Calculator Unit, Green Unit  Weight or Roasted Unit Weight field</source>
         <translation>Ιδιότητες ψητού Καρτέλα ψητού
 Μονάδα Υπολογιστή όγκου, Πράσινο Βάρος Μονάδας ή Βάρος Ψημένης Μονάδας</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Overwrite with current scale weight (same action as &amp;#39;unit&amp;#39;, &amp;#39;in&amp;#39;, &amp;#39;out&amp;#39; buttons)</source>
         <translation>Αντικατάσταση με το τρέχον βάρος ζυγαριάς (ίδια ενέργεια με τα κουμπιά &amp;#39;μονάδα&amp;#39;, &amp;#39;μέσα&amp;#39;, &amp;#39;έξω&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Roast Properties Roast tab
 Green Weight  or Roasted Weight field</source>
         <translation>Ιδιότητες ψητού Καρτέλα ψητού
 Πεδίο Green Weight ή Roasted Weight</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Overwrite with current scale weight</source>
         <translation>Αντικατάσταση με το τρέχον βάρος ζυγαριάς</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>⌘+C [Mac]
 CTRL+C [Win]</source>
         <translation>⌘+C [Mac]
 CTRL+C [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Roast Properties Data tab</source>
         <translation>Καρτέλα Roast Properties Data</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Copy table</source>
         <translation>Αντιγραφή πίνακα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Click on Energy / CO2 result area</source>
         <translation>Κάντε κλικ στην περιοχή αποτελεσμάτων Ενέργεια / CO2</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Roast Properties Energy tab</source>
         <translation>Καρτέλα Roast Properties Energy</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Toggle &amp;#39;per kg green coffee&amp;#39; result for Batch or Roast</source>
         <translation>Εναλλαγή &amp;#39;ανά κιλό πράσινο καφέ&amp;#39; αποτέλεσμα για Batch or Roast</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>OPTION click &amp;#39;Copy Table&amp;#39; Button [Mac]
 ALT click &amp;#39;Copy Table&amp;#39; Button [Win]</source>
         <translation>OPTION κάντε κλικ στο &amp;#39;Αντιγραφή πίνακα&amp;#39; Κουμπί [Mac]
 Κάντε κλικ στο ALT &amp;#39;Αντιγραφή πίνακα&amp;#39; Κουμπί [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>Various</source>
         <translation>Διάφορος</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>For various tables this copies the table in tabular form</source>
         <translation>Για διάφορους πίνακες, αυτό αντιγράφει τον πίνακα σε μορφή πίνακα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Click on Home Icon
 While recording only</source>
         <translation>Κάντε κλικ στο εικονίδιο Home
 Μόνο κατά την εγγραφή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Navigation Toolbar</source>
         <translation>Γραμμή εργαλείων πλοήγησης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Toggle Zoom Follow (automatic panning)</source>
         <translation>Εναλλαγή Zoom Follow (αυτόματη μετατόπιση)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Zoom action while recording sets Follow ON</source>
         <translation>Ενέργεια ζουμ κατά την εγγραφή σετ Ακολουθήστε ON</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Hold Shift+Option [Mac]
 Hold Shift+Alt [Win]</source>
         <translation>Κρατήστε πατημένο το Shift+Option [Mac]
 Κρατήστε πατημένο το Shift+Alt [Νίκη]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>When starting Artisan</source>
         <translation>Όταν ξεκινάτε το Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Skip Settings Load</source>
         <translation>Παράλειψη Φόρτωση ρυθμίσεων</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>When quitting Artisan</source>
         <translation>Όταν εγκαταλείπετε το Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>Skip Settings Save</source>
         <translation>Παράλειψη αποθήκευσης ρυθμίσεων</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>When opening a profile (.alog file)</source>
         <translation>Όταν ανοίγετε ένα προφίλ (αρχείο .alog)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>Skip creating settings cache and ask user to apply existing settings or settings from profile</source>
         <translation>Παραλείψτε τη δημιουργία κρυφής μνήμης ρυθμίσεων και ζητήστε από τον χρήστη να εφαρμόσει τις υπάρχουσες ρυθμίσεις ή ρυθμίσεις από το προφίλ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="129" />
         <source>MENU SHORTCUTS</source>
         <translation>ΣΥΝΤΟΜΟΓΡΑΦΕΣ ΜΕΝΟΥ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
         <source>Menu</source>
         <translation>Μενού</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>File</source>
         <translation>Αρχειο</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>Open</source>
         <translation>Ανοιγμα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
         <source>Save As...</source>
         <translation type="unfinished">Αποθηκευση ως...</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
         <source>Print</source>
         <translation>Τυπώνω</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Edit</source>
         <translation>Επεξεργασια</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Cut</source>
         <translation>Αποκοπη</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
         <source>Copy</source>
         <translation>Αντιγραφη</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
         <source>Paste</source>
         <translation>Επικολληση</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Roast</source>
         <translation>Καβουρντισμα</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Open Roast Properties dialog</source>
         <translation>Ανοίξτε το παράθυρο διαλόγου Roast Properties</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
         <source>Open Profile Background dialog</source>
         <translation>Άνοιγμα διαλόγου φόντου προφίλ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Roast
 (Expert and Standard modes)</source>
         <translation>Ψήσιμο
 (Λειτουργίες Expert και Standard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Switch Profiles (Foreground&lt;=&gt;Background)</source>
         <translation>Εναλλαγή προφίλ (Προσκηνίου&lt;=&gt;Φόντο)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Config
 (Expert mode)</source>
         <translation>Διαμόρφωση
 (Λειτουργία ειδικού)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Open Devices dialog</source>
         <translation>Άνοιγμα διαλόγου Συσκευές</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
         <source>Open Curves dialog</source>
         <translation>Άνοιγμα διαλόγου Καμπύλες</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Config
 (Expert and Standard modes)</source>
         <translation>Διαμόρφωση
 (Λειτουργίες Expert και Standard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Open Events dialog</source>
         <translation>Άνοιγμα διαλόγου συμβάντων</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
         <source>Open Alarms dialog</source>
         <translation>Άνοιγμα διαλόγου Συναγερμών</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
         <source>Open Axes dialog</source>
         <translation>Άνοιγμα διαλόγου Άξονες</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Tools
 (Expert mode)</source>
         <translation>Εργαλεία
 (Λειτουργία ειδικού)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Analyzer Auto All</source>
         <translation>Αναλυτής Auto All</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
         <source>Analyzer Clear Results</source>
         <translation>Καθαρά αποτελέσματα αναλυτή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>View</source>
         <translation>Προβολή</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>Show/Hide Large Main LCDs</source>
         <translation>Εμφάνιση/Απόκρυψη μεγάλων κύριων οθονών LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
         <source>Toggle Full Screen Mode</source>
         <translation>Εναλλαγή λειτουργίας πλήρους οθόνης</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
         <source>Open QuickStart Guide in the system browser</source>
         <translation>Ανοίξτε τον Οδηγό QuickStart στο πρόγραμμα περιήγησης συστήματος</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="14" />
+        <location filename="../help/transposer_help.py" line="32" />
         <source>TRANSPOSER</source>
         <translation>ΜΕΤΑΘΕΤΩΝ</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="18" />
+        <location filename="../help/transposer_help.py" line="36" />
         <source>The Transposer allows to map the current profile w.r.t. the time and temperature axis by setting targets time and temperature at major events like yellow point (DRY END) or first crack (FC START) or for time transformations also by target phases duration. Temperature transformation are only applied to the bean temperature (BT) curve while time transformations are applied to the whole profile.
 
 Three different mapping methods are available to compute from the current profile and the given targets a resulting profile. The linear and quadratic mappings are continuous functions while the discrete option is defined stepwise between the given source/target pairs and extended at the borders
@@ -8184,12 +8184,12 @@ Pressing the "Apply" button applies the current computed mapping to the loaded p
 Πατώντας το κουμπί 'Εφαρμογή' εφαρμόζεται η τρέχουσα υπολογισμένη χαρτογράφηση στο φορτωμένο προφίλ για έλεγχο. Το 'Reset' επιστρέφει στο αρχικό σχήμα προφίλ. Αφήνοντας το Transposer με 'OK' εφαρμόζεται η τρέχουσα αντιστοίχιση στο προφίλ. Αφήνοντας το Transposer με 'Ακύρωση' επιστρέφει στο αμετάβλητο αρχικά φορτωμένο προφίλ.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="21" />
+        <location filename="../help/transposer_help.py" line="39" />
         <source>EXAMPLE 1: ADJUST TOTAL ROAST TIME</source>
         <translation>ΠΑΡΑΔΕΙΓΜΑ 1: ΡΥΘΜΙΣΗ ΣΥΝΟΛΙΚΟΥ ΧΡΟΝΟΥ ΓΡΗΓΟΡΟΥ</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="25" />
+        <location filename="../help/transposer_help.py" line="43" />
         <source>You might want to re-roast a profile, but extended/restricted to a total length of 10:00. 
 
 Load the profile and start the Transposer under Tools. Enter our target roast time of "10:00" minutes into the target DROP field under Time and select "linear" as mapping. Check the resulting times of the main events in the time tables last row, press "Apply" to view the transposed profile in the graph. If you are happy with the result, press "OK" and save the newly generated transposed profile such that you can use it as a template for future roasts.</source>
@@ -8198,12 +8198,12 @@ Load the profile and start the Transposer under Tools. Enter our target roast ti
 Φορτώστε το προφίλ και ξεκινήστε το Transposer στην περιοχή Εργαλεία. Εισαγάγετε το χρόνο ψησίματος στόχου μας '10:00' λεπτά στο πεδίο DROP στόχου κάτω από το Time και επιλέξτε 'γραμμικό' ως αντιστοίχιση. Ελέγξτε τις προκύπτουσες ώρες των κύριων συμβάντων στην τελευταία σειρά των πινάκων χρόνου, πατήστε 'Εφαρμογή' για να προβάλετε το μεταφερόμενο προφίλ στο γράφημα. Εάν είστε ευχαριστημένοι με το αποτέλεσμα, πατήστε 'OK' και αποθηκεύστε το νέο μεταφερόμενο προφίλ έτσι ώστε να μπορείτε να το χρησιμοποιήσετε ως πρότυπο για μελλοντικά ψητά.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="28" />
+        <location filename="../help/transposer_help.py" line="46" />
         <source>EXAMPLE 2: MAP BETWEEN TWO ROASTING MACHINES</source>
         <translation>ΠΑΡΑΔΕΙΓΜΑ 2: ΧΑΡΤΗΣ ΜΕΤΑΞΥ ΔΥΟ ΜΗΧΑΝΩΝ ΑΠΟΣΤΟΛΗΣ</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="32" />
+        <location filename="../help/transposer_help.py" line="50" />
         <source>Transpose temperature readings from your smaller machine to your larger machine assuming on your larger machine the DRY and FC START events happen at different temperatures than on your smaller one.
 
 Load the profile recorded on the smaller machine and open the Transposer. Select the linear mapping and put the DRY and FC START target temperatures as observed on your larger machine into the into the corresponding fields under BT. Underneath the table you see the calculated symbolic formula that can be copy-pasted into the BT symbolic formula under Config &gt;&gt; Devices to adjust the computed mapping automatically while roasting on your smaller machine to see the temperature reading as you expect them on the larger machine.</source>
@@ -8212,1140 +8212,1140 @@ Load the profile recorded on the smaller machine and open the Transposer. Select
 Φορτώστε το καταγεγραμμένο προφίλ στο μικρότερο μηχάνημα και ανοίξτε το Transposer. Επιλέξτε τη γραμμική χαρτογράφηση και τοποθετήστε τις θερμοκρασίες στόχου DRY και FC START όπως παρατηρήθηκαν στο μεγαλύτερο μηχάνημά σας στα αντίστοιχα πεδία στο BT. Κάτω από τον πίνακα βλέπετε τον υπολογισμένο συμβολικό τύπο που μπορεί να αντιγραφεί στον συμβολικό τύπο BT στην ενότητα Config &gt;&gt; Συσκευές για αυτόματη προσαρμογή της υπολογιστικής χαρτογράφησης ενώ ψήνετε στο μικρότερο μηχάνημά σας για να δείτε την ένδειξη θερμοκρασίας όπως περιμένετε στο μεγαλύτερο μηχάνημα .</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="14" />
+        <location filename="../help/eventsliders_help.py" line="32" />
         <source>EVENT CUSTOM SLIDERS</source>
         <translation>ΠΕΛΑΤΕΣ ΔΙΑΦΟΡΑ ΕΚΔΗΛΩΣΗΣ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="17" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="35" />
         <source>Column</source>
         <translation>Στήλη</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Event</source>
         <translation>Συμβαν</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Hide or show the corresponding slider.</source>
         <translation>Απόκρυψη ή εμφάνιση του αντίστοιχου ρυθμιστικού.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="19" />
+        <location filename="../help/eventsliders_help.py" line="37" />
         <source>Perform an action on the slider release.</source>
         <translation>Εκτελέστε μια ενέργεια στην απελευθέρωση ρυθμιστικού.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="20" />
+        <location filename="../help/eventsliders_help.py" line="38" />
         <source>Command to perform, depends on the Action type. (&amp;#39;{}&amp;#39; is replaced by the slider value*Factor + Offset)</source>
         <translation>Η εντολή για εκτέλεση, εξαρτάται από τον τύπο ενέργειας. (&amp; # 39; {} &amp; # 39; αντικαθίσταται από την τιμή ολισθητήρα * Factor + Offset)</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset</source>
         <translation>Αντισταθμίζεται</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset to be added to the Slider value (after scaling by Factor).</source>
         <translation>Μετατόπιση για προσθήκη στην τιμή του ρυθμιστή (μετά από κλιμάκωση από Factor).</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Factor</source>
         <translation>Παράγοντας</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Scale factor, Slider value is multiplied by this value.</source>
         <translation>Συντελεστής κλίμακας, η τιμή του ρυθμιστικού πολλαπλασιάζεται με αυτήν την τιμή.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Min</source>
         <translation>Ελάχ</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Sets the minimum value for the range of the slider.</source>
         <translation>Ορίζει την ελάχιστη τιμή για το εύρος του ρυθμιστικού.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Max</source>
         <translation>Μέγιστη</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Sets the maximum value for the range of the slider.</source>
         <translation>Ορίζει τη μέγιστη τιμή για το εύρος του ρυθμιστικού.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>Course</source>
         <translation>Σειρά μαθημάτων</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>When ticked the slider moves in steps of 10.</source>
         <translation>Όταν σημειωθεί, το ρυθμιστικό κινείται σε βήματα του 10.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
+        <location filename="../help/eventsliders_help.py" line="44" />
         <source>Should be ticked when the slider&amp;#39;s value is a temperature to allow Artisan to properly scale the value between Centigrade and Fahrenheit.</source>
         <translation>Θα πρέπει να σημειωθεί όταν η τιμή του ρυθμιστικού είναι θερμοκρασία που επιτρέπει στον Artisan να κλιμακώσει σωστά την τιμή μεταξύ Centigrade και Fahrenheit.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/energy_help.py" line="64" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Unit</source>
         <translation>Μονάδα</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Optional text used in annotations to the the units used for the slider value.</source>
         <translation>Προαιρετικό κείμενο που χρησιμοποιείται σε σχολιασμούς στις ενότητες που χρησιμοποιούνται για την τιμή του ρυθμιστικού.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="90" />
-        <location filename="../help/eventsliders_help.py" line="30" />
+        <location filename="../help/eventbuttons_help.py" line="108" />
+        <location filename="../help/eventsliders_help.py" line="48" />
         <source>COMMANDS</source>
         <translation>ΕΝΤΟΛΕΣ</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by (value*factor + offset). In all slider command actions, but for IO, VOUT, S7 and RC Commands, the bound value is converted from a float to an int.
 </source>
         <translation>Σημείωση: Το "{}" μπορεί να χρησιμοποιηθεί ως σύμβολο κράτησης θέσης, θα αντικατασταθεί από (value*factor + offset). Σε όλες τις ενέργειες εντολών ρυθμιστικού, αλλά για τις εντολές IO, VOUT, S7 και RC, η δεσμευμένη τιμή μετατρέπεται από float σε int.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: The placeholders {ET}, {BT}, {time}, {ETB}, {BTB}, and {WEIGHTin} will be substituted by the current ET, BT, time, ET background, BT background value, and batch size (in g) in Serial/Artisan/CallProgram/MODBUS/S7/WebSocket commands
 </source>
         <translation>Σημείωση: Τα σύμβολα κράτησης θέσης {ET}, {BT}, {time}, {ETB}, {BTB} και {WEIGHTin} θα αντικατασταθούν από τα τρέχοντα ET, BT, χρόνο, φόντο ET, τιμή φόντου BT και μέγεθος παρτίδας (σε ζ) σε εντολές Serial/Artisan/CallProgram/MODBUS/S7/WebSocket
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Σημείωση: οι εντολές μπορούν να ταξινομηθούν, διαχωρισμένες με ερωτηματικά όπως στο "&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;"
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Σημείωση: στις εντολές PHIDGET, η προαιρετική παράμετρος &lt;sn&gt; έχει τη μορφή &lt;hub_serial&gt; [: &lt;hub_port&gt;] επιτρέπει να αναφέρεται σε ένα συγκεκριμένο Phidget HUB με δεδομένο τον σειριακό αριθμό του, και προαιρετικά τον καθορισμό του αριθμού θύρας στην οποία είναι συνδεδεμένη η λειτουργική μονάδα .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in YOCTOPUCE commands, the optional parameters &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Σημείωση: στις εντολές YOCTOPUCE, οι προαιρετικές παράμετροι &lt;sn&gt; διατηρούν είτε τον σειριακό αριθμό των ενοτήτων είτε το όνομά του</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>Serial Command</source>
         <translation>Σειριακή εντολή</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>ASCII serial command or binary a2b_uu(serial command)</source>
         <translation>Σειριακή εντολή ASCII ή δυαδικό a2b_uu (σειριακή εντολή)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>Modbus Command</source>
         <translation>Εντολή Modbus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>variable holding the last value read via MODBUS</source>
         <translation>μεταβλητή που κρατά την τελευταία τιμή που διαβάζεται μέσω MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="276" />
-        <location filename="../help/eventbuttons_help.py" line="195" />
-        <location filename="../help/eventbuttons_help.py" line="175" />
-        <location filename="../help/eventbuttons_help.py" line="172" />
-        <location filename="../help/eventbuttons_help.py" line="144" />
-        <location filename="../help/eventbuttons_help.py" line="103" />
-        <location filename="../help/eventsliders_help.py" line="184" />
-        <location filename="../help/eventsliders_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="107" />
-        <location filename="../help/eventsliders_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="79" />
-        <location filename="../help/eventsliders_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="294" />
+        <location filename="../help/eventbuttons_help.py" line="213" />
+        <location filename="../help/eventbuttons_help.py" line="193" />
+        <location filename="../help/eventbuttons_help.py" line="190" />
+        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="121" />
+        <location filename="../help/eventsliders_help.py" line="202" />
+        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventsliders_help.py" line="58" />
         <source>sleep: add a delay of &lt;float&gt; seconds</source>
         <translation>sleep: προσθέστε καθυστέρηση &lt;float&gt; δευτερολέπτων</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="177" />
-        <location filename="../help/eventbuttons_help.py" line="105" />
-        <location filename="../help/eventsliders_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="195" />
+        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventsliders_help.py" line="59" />
         <source>sets calling button to “pressed” if argument is 1 or True</source>
         <translation>ορίζει το κουμπί κλήσης σε "πατημένο" εάν το όρισμα είναι 1 ή True</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="42" />
+        <location filename="../help/eventsliders_help.py" line="60" />
         <source>reads register from device deviceID using function 3 (Read Multiple Holding Registers). The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>διαβάζει τον καταχωρητή από το deviceID της συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Ανάγνωση πολλαπλών καταχωρητών διατήρησης). Το αποτέλεσμα είναι συνδεδεμένο με το σύμβολο κράτησης θέσης `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="108" />
-        <location filename="../help/eventsliders_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="126" />
+        <location filename="../help/eventsliders_help.py" line="61" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>Διαβάζει 1 καταχωρητή 16bit από το αναγνωριστικό συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Ανάγνωση πολλαπλών καταχωρητών συγκράτησης) που ερμηνεύεται ως προσημασμένος ακέραιος. Το αποτέλεσμα είναι συνδεδεμένο με το σύμβολο κράτησης θέσης `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="109" />
-        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/eventbuttons_help.py" line="127" />
+        <location filename="../help/eventsliders_help.py" line="62" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>Διαβάζει 1 καταχωρητή 16bit από το deviceID της συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Ανάγνωση Πολλαπλών Καταχωρητών Διατήρησης) που ερμηνεύεται ως BCD. Το αποτέλεσμα είναι συνδεδεμένο με το σύμβολο κράτησης θέσης `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="110" />
-        <location filename="../help/eventsliders_help.py" line="45" />
+        <location filename="../help/eventbuttons_help.py" line="128" />
+        <location filename="../help/eventsliders_help.py" line="63" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>Διαβάζει 2 καταχωρητές 16bit από το deviceID της συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Read Multiple Holding Registers) που ερμηνεύεται ως μη υπογεγραμμένος ακέραιος. Το αποτέλεσμα είναι συνδεδεμένο με το σύμβολο κράτησης θέσης `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="111" />
-        <location filename="../help/eventsliders_help.py" line="46" />
+        <location filename="../help/eventbuttons_help.py" line="129" />
+        <location filename="../help/eventsliders_help.py" line="64" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>Διαβάζει 2 καταχωρητές 16bit από το deviceID της συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Read Multiple Holding Registers) που ερμηνεύεται ως προσημασμένος ακέραιος. Το αποτέλεσμα είναι συνδεδεμένο με το σύμβολο κράτησης θέσης `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="112" />
-        <location filename="../help/eventsliders_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="130" />
+        <location filename="../help/eventsliders_help.py" line="65" />
         <source>reads 2 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>Διαβάζει 2 καταχωρητές 16bit από το deviceID της συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Read Multiple Holding Registers) που ερμηνεύεται ως BCD. Το αποτέλεσμα είναι συνδεδεμένο με το σύμβολο κράτησης θέσης `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="113" />
-        <location filename="../help/eventsliders_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="131" />
+        <location filename="../help/eventsliders_help.py" line="66" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as float. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>Διαβάζει 2 καταχωρητές 16bit από το deviceID της συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Read Multiple Holding Registers) που ερμηνεύεται ως float. Το αποτέλεσμα είναι συνδεδεμένο με το placeholder `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="114" />
-        <location filename="../help/eventsliders_help.py" line="49" />
+        <location filename="../help/eventbuttons_help.py" line="132" />
+        <location filename="../help/eventsliders_help.py" line="67" />
         <source>DEPRECATED: use writeSingle for MODBUS function 6 (int) or writeWord for function 16 (float)</source>
         <translation>ΚΑΤΑΡΓΗΜΕΝΟ: χρησιμοποιήστε writeSingle για τη συνάρτηση MODBUS 6 (int) ή writeWord για τη συνάρτηση 16 (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="68" />
         <source>write coil: MODBUS function 5</source>
         <translation>πηνίο εγγραφής: Λειτουργία MODBUS 5</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="69" />
         <source>write coils: MODBUS function 15</source>
         <translation>γράψτε πηνία: Λειτουργία MODBUS 15</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source> </source>
         <translation />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="117" />
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="135" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source>mask write register: MODBUS function 22 or simulates function 22 with function 6 and the given value value</source>
         <translation>μάσκα εγγραφής μητρώου: συνάρτηση MODBUS 22 ή προσομοιώνει τη συνάρτηση 22 με τη συνάρτηση 6 και τη δεδομένη τιμή τιμής</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="118" />
-        <location filename="../help/eventsliders_help.py" line="53" />
+        <location filename="../help/eventbuttons_help.py" line="136" />
+        <location filename="../help/eventsliders_help.py" line="71" />
         <source>write registers: MODBUS function 16</source>
         <translation>εγγραφές εγγραφής: Λειτουργία MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="54" />
+        <location filename="../help/eventsliders_help.py" line="72" />
         <source>write 16bit BCD encoded value to register of device with deviceID </source>
         <translation>εγγραφή τιμής κωδικοποιημένης σε 16bit BCD στον καταχωρητή της συσκευής με deviceID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="120" />
-        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="138" />
+        <location filename="../help/eventsliders_help.py" line="73" />
         <source>write 32bit float to two 16bit int registers: MODBUS function 16</source>
         <translation>γράψτε 32bit float σε δύο 16bit int register: Λειτουργία MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="121" />
-        <location filename="../help/eventsliders_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="139" />
+        <location filename="../help/eventsliders_help.py" line="74" />
         <source>write 32bit integer to two 16bit int registers: MODBUS function 16</source>
         <translation>γράψτε ακέραιο αριθμό 32 bit σε δύο καταχωρητές int 16 bit: συνάρτηση MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="75" />
         <source>write 16bit integer to a single 16bit register: MODBUS function 6 (int)</source>
         <translation>εγγραφή ακέραιου αριθμού 16bit σε έναν μόνο καταχωρητή 16bit: Λειτουργία MODBUS 6 (int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>DTA Command</source>
         <translation>Εντολή DTA</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. </source>
         <translation>Εισαγωγή διεύθυνσης δεδομένων: τιμή, π.χ. 4701: 1000 και sv είναι 100.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Πάντα πολλαπλασιάζετε με 10 εάν η τιμή Μονάδα: 0.1 / ex 4719: 0 σταματά τη θέρμανση</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="59" />
+        <location filename="../help/eventsliders_help.py" line="77" />
         <source>start and external program</source>
         <translation>έναρξη και εξωτερικό πρόγραμμα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>Hottop Heater</source>
         <translation>Θερμάστρα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>sets heater to value</source>
         <translation>ορίζει τη θερμάστρα στην τιμή</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>Hottop Fan</source>
         <translation>Ανεμιστήρας Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>sets fan to value</source>
         <translation>ορίζει τον ανεμιστήρα σε αξία</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>Hottop Command</source>
         <translation>Εντολή Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>with n={0 ,1},h={0,..100},f={0,..10}</source>
         <translation>με n = {0, 1}, h = {0, .. 100}, f = {0, .. 10}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="156" />
-        <location filename="../help/eventsliders_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="174" />
+        <location filename="../help/eventsliders_help.py" line="81" />
         <source>Fuji Command</source>
         <translation>Εντολή Φούτζι</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PWM Command</source>
         <translation>Εντολή PWM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PHIDGET PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>Έξοδος PHIDGET PWM: &lt;τιμή&gt; σε [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="158" />
-        <location filename="../help/eventsliders_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="176" />
+        <location filename="../help/eventsliders_help.py" line="83" />
         <source>PHIDGET PWM Frequency: &lt;value&gt; in Hz</source>
         <translation>PHIDGET PWM Συχνότητα: &lt;τιμή&gt; σε Hz</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="159" />
-        <location filename="../help/eventsliders_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="84" />
         <source>PHIDGET PWM Output: toggles &lt;channel&gt;</source>
         <translation>Έξοδος PHIDGET PWM: εναλλαγή &lt;κανάλι&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="160" />
-        <location filename="../help/eventsliders_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="178" />
+        <location filename="../help/eventsliders_help.py" line="85" />
         <source>PHIDGET PWM Output: turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>Έξοδος PHIDGET PWM: ενεργοποιήστε το &lt;κανάλι&gt; για &lt;millis&gt; χιλιοστά του δευτερολέπτου</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="68" />
+        <location filename="../help/eventsliders_help.py" line="86" />
         <source>PHIDGET HUB PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>Έξοδος PHIDGET HUB PWM: &lt;τιμή&gt; σε [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="69" />
+        <location filename="../help/eventsliders_help.py" line="87" />
         <source>PHIDGET HUB PWM Output: toggles &lt;channel&gt;</source>
         <translation>Έξοδος PHIDGET HUB PWM: εναλλαγή &lt;κανάλι&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="70" />
+        <location filename="../help/eventsliders_help.py" line="88" />
         <source>PHIDGET HUB PWM Output:  turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>Έξοδος PHIDGET HUB PWM: ενεργοποιήστε το &lt;κανάλι&gt; για &lt;millis&gt; χιλιοστά του δευτερολέπτου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="164" />
-        <location filename="../help/eventsliders_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="182" />
+        <location filename="../help/eventsliders_help.py" line="89" />
         <source>YOCTOPUCE PWM Output: PWM running state</source>
         <translation>Έξοδος YOCTOPUCE PWM: Κατάσταση λειτουργίας PWM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="165" />
-        <location filename="../help/eventsliders_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="183" />
+        <location filename="../help/eventsliders_help.py" line="90" />
         <source>YOCTOPUCE PWM Output: set PWM frequency to f (Hz)</source>
         <translation>Έξοδος YOCTOPUCE PWM: ορίστε τη συχνότητα PWM σε f (Hz)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="166" />
-        <location filename="../help/eventsliders_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventsliders_help.py" line="91" />
         <source>YOCTOPUCE PWM Output: set PWM period with the duty cycle in % as a float [0.0-100.0]</source>
         <translation>Έξοδος YOCTOPUCE PWM: ορίστε την περίοδο PWM με τον κύκλο λειτουργίας σε% ως float [0,0-100,0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="167" />
-        <location filename="../help/eventsliders_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="185" />
+        <location filename="../help/eventsliders_help.py" line="92" />
         <source>YOCTOPUCE PWM Output: changes progressively the PWM to the specified value over the given time interval</source>
         <translation>Έξοδος YOCTOPUCE PWM: αλλάζει προοδευτικά το PWM στην καθορισμένη τιμή για το δεδομένο χρονικό διάστημα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>VOUT Command</source>
         <translation>Εντολή VOUT</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for r5V and r=10 for 10V)</source>
         <translation>για μονάδες PHIDGET OUTPUT: ορίζει το εύρος τάσης (r=5 για r5V και r=10 για 10V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="169" />
-        <location filename="../help/eventsliders_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="187" />
+        <location filename="../help/eventsliders_help.py" line="94" />
         <source>for PHIDGET OUTPUT modules: set analog output channel n to output voltage value v in V (eg. 5.5 for 5.5V)</source>
         <translation>για μονάδες PHIDGET OUTPUT: ορίστε το αναλογικό κανάλι εξόδου n στην τιμή τάσης εξόδου v σε V (π.χ. 5.5 για 5.5V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="170" />
-        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="188" />
+        <location filename="../help/eventsliders_help.py" line="95" />
         <source>for YOCTOPUCE VOLTAGE OUT modules with c the channel (1 or 2),v the voltage as float [0.0-10.0]</source>
         <translation>για μονάδες YOCTOPUCE VOLTAGE OUT με c το κανάλι (1 ή 2), v την τάση ως float [0,0-10,0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="171" />
-        <location filename="../help/eventsliders_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventsliders_help.py" line="96" />
         <source>for YOCTOPUCE CURRENT OUT modules with c the current as float [3.0-21.0]</source>
         <translation>για μονάδες YOCTOPUCE CURRENT OUT με c το ρεύμα ως float [3.0-21.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>IO Command</source>
         <translation>Εντολή IO</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="126" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="144" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>PHIDGET Binary Output: switches channel c off (b=0) and on (b=1)</source>
         <translation>Δυαδική έξοδος PHIDGET: απενεργοποιεί το κανάλι c (b = 0) και ενεργοποιεί (b = 1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="127" />
-        <location filename="../help/eventsliders_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="145" />
+        <location filename="../help/eventsliders_help.py" line="99" />
         <source>PHIDGET Binary Output: toggles channel c</source>
         <translation>Δυαδική έξοδος PHIDGET: εναλλάσσει το κανάλι γ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="128" />
-        <location filename="../help/eventsliders_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="146" />
+        <location filename="../help/eventsliders_help.py" line="100" />
         <source>PHIDGET Binary Output: sets the output of channel c to on for time t in milliseconds</source>
         <translation>PHIDGET Binary Output: ορίζει την έξοδο του καναλιού c για να ενεργοποιηθεί για χρόνο t σε χιλιοστά του δευτερολέπτου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="129" />
-        <location filename="../help/eventsliders_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="147" />
+        <location filename="../help/eventsliders_help.py" line="101" />
         <source>PHIDGET Voltage Output: sets voltage output of channel c to v (float)</source>
         <translation>Έξοδος τάσης PHIDGET: ρυθμίζει την έξοδο τάσης του καναλιού c έως v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="130" />
-        <location filename="../help/eventsliders_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="102" />
         <source>PHIDGET DCMotor: sets acceleration of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: ρυθμίζει την επιτάχυνση του καναλιού c σε v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="131" />
-        <location filename="../help/eventsliders_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="149" />
+        <location filename="../help/eventsliders_help.py" line="103" />
         <source>PHIDGET DCMotor: sets target velocity of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: ορίζει την ταχύτητα στόχου του καναλιού c έως v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="132" />
-        <location filename="../help/eventsliders_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="150" />
+        <location filename="../help/eventsliders_help.py" line="104" />
         <source>PHIDGET DCMotor: sets current limit of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: ορίζει το τρέχον όριο του καναλιού c σε v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="133" />
-        <location filename="../help/eventsliders_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="151" />
+        <location filename="../help/eventsliders_help.py" line="105" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module on</source>
         <translation>Έξοδος ρελέ YOCTOPUCE: ενεργοποιήστε το κανάλι c της μονάδας ρελέ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="134" />
-        <location filename="../help/eventsliders_help.py" line="88" />
+        <location filename="../help/eventbuttons_help.py" line="152" />
+        <location filename="../help/eventsliders_help.py" line="106" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module off</source>
         <translation>Έξοδος ρελέ YOCTOPUCE: απενεργοποιήστε το κανάλι c της μονάδας ρελέ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="135" />
-        <location filename="../help/eventsliders_help.py" line="89" />
+        <location filename="../help/eventbuttons_help.py" line="153" />
+        <location filename="../help/eventsliders_help.py" line="107" />
         <source>YOCTOPUCE Relay Output: switches channel c of the relay module off (b=0) and on (b=1)</source>
         <translation>Έξοδος ρελέ YOCTOPUCE: απενεργοποιεί το κανάλι c της μονάδας ρελέ (b=0) και ενεργοποιεί (b=1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="136" />
-        <location filename="../help/eventsliders_help.py" line="90" />
+        <location filename="../help/eventbuttons_help.py" line="154" />
+        <location filename="../help/eventsliders_help.py" line="108" />
         <source>YOCTOPUCE Relay Output: toggle the state of channel c</source>
         <translation>Έξοδος ρελέ YOCTOPUCE: εναλλαγή της κατάστασης του καναλιού c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="137" />
-        <location filename="../help/eventsliders_help.py" line="91" />
+        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventsliders_help.py" line="109" />
         <source>YOCTOPUCE Relay Output: pulse the channel c on after a delay of delay milliseconds for the duration of duration milliseconds</source>
         <translation>Έξοδος ρελέ YOCTOPUCE: ενεργοποιήστε το κανάλι c μετά από μια καθυστέρηση καθυστέρησης χιλιοστά του δευτερολέπτου για τη διάρκεια διάρκειας χιλιοστών του δευτερολέπτου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="138" />
-        <location filename="../help/eventsliders_help.py" line="92" />
+        <location filename="../help/eventbuttons_help.py" line="156" />
+        <location filename="../help/eventsliders_help.py" line="110" />
         <source>YOCTOPUCE resets the power counter of the Yocto-Watt module</source>
         <translation>Το YOCTOPUCE επαναφέρει τον μετρητή ισχύος της μονάδας Yocto-Watt</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="139" />
-        <location filename="../help/eventsliders_help.py" line="93" />
+        <location filename="../help/eventbuttons_help.py" line="157" />
+        <location filename="../help/eventsliders_help.py" line="111" />
         <source>move slider c to value v</source>
         <translation>μετακινήστε το ρυθμιστικό c στην τιμή v</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="140" />
-        <location filename="../help/eventsliders_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="158" />
+        <location filename="../help/eventsliders_help.py" line="112" />
         <source>switches PHIDGET Binary Output channel c off (b=0) and on (b=1) and sets button i to pressed or normal depending on the value b</source>
         <translation>απενεργοποιεί το κανάλι PHIDGET Binary Output c (b=0) και ενεργοποιεί (b=1) και ρυθμίζει το κουμπί i σε πατημένο ή κανονικό ανάλογα με την τιμή b</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="277" />
-        <location filename="../help/eventbuttons_help.py" line="176" />
-        <location filename="../help/eventbuttons_help.py" line="141" />
-        <location filename="../help/eventbuttons_help.py" line="104" />
-        <location filename="../help/eventsliders_help.py" line="95" />
+        <location filename="../help/eventbuttons_help.py" line="295" />
+        <location filename="../help/eventbuttons_help.py" line="194" />
+        <location filename="../help/eventbuttons_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="122" />
+        <location filename="../help/eventsliders_help.py" line="113" />
         <source>sets button i to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>ορίζει το κουμπί i να πατηθεί εάν η τιμή b είναι ναι, true, t ή 1, διαφορετικά στο κανονικό</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="142" />
-        <location filename="../help/eventsliders_help.py" line="96" />
+        <location filename="../help/eventbuttons_help.py" line="160" />
+        <location filename="../help/eventsliders_help.py" line="114" />
         <source>sets button to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>ρυθμίζει το κουμπί να πατηθεί εάν η τιμή b είναι ναι, true, t ή 1, διαφορετικά σε κανονική</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="279" />
-        <location filename="../help/eventbuttons_help.py" line="228" />
-        <location filename="../help/eventbuttons_help.py" line="178" />
-        <location filename="../help/eventbuttons_help.py" line="143" />
-        <location filename="../help/eventbuttons_help.py" line="106" />
-        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventbuttons_help.py" line="297" />
+        <location filename="../help/eventbuttons_help.py" line="246" />
+        <location filename="../help/eventbuttons_help.py" line="196" />
+        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventsliders_help.py" line="115" />
         <source>toggles the state of the button</source>
         <translation>αλλάζει την κατάσταση του κουμπιού</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="145" />
-        <location filename="../help/eventsliders_help.py" line="99" />
+        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventsliders_help.py" line="117" />
         <source>sends integer &lt;value&gt; to &lt;target&gt; register specified by as byte in hex notation like “fa” via the Santoker Network protocol</source>
         <translation>στέλνει ακέραιο αριθμό &lt;value&gt; στον καταχωρητή &lt;target&gt; που καθορίζεται από ως byte σε δεκαεξαδική σημείωση όπως "fa" μέσω του πρωτοκόλλου Santoker Network</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="146" />
-        <location filename="../help/eventsliders_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="164" />
+        <location filename="../help/eventsliders_help.py" line="118" />
         <source>sends &lt;value&gt; to &lt;target&gt; via the Kaleido Serial or Network protocol</source>
         <translation>στέλνει το &lt;value&gt; στο &lt;target&gt; μέσω του πρωτοκόλλου Kaleido Serial ή Network</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="147" />
-        <location filename="../help/eventsliders_help.py" line="101" />
+        <location filename="../help/eventbuttons_help.py" line="165" />
+        <location filename="../help/eventsliders_help.py" line="119" />
         <source>sends &lt;cmd&gt; (1byte in HEX) and optional &lt;value&gt; (0-65535) and &lt;param&gt; (0-255) to Orbiter</source>
         <translation>στέλνει το &lt;cmd&gt; (1byte σε δεκαεξαδική μορφή) και προαιρετικά &lt;value&gt; (0-65535) και &lt;param&gt; (0-255) στο Orbiter</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="148" />
-        <location filename="../help/eventsliders_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="166" />
+        <location filename="../help/eventsliders_help.py" line="120" />
         <source>sends &lt;msg&gt; to the BLE connected RoastSeeNEXT device</source>
         <translation>στέλνει &lt;msg&gt; στη συσκευή RoastSeeNEXT που είναι συνδεδεμένη στο BLE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="149" />
-        <location filename="../help/eventsliders_help.py" line="103" />
+        <location filename="../help/eventbuttons_help.py" line="167" />
+        <location filename="../help/eventsliders_help.py" line="121" />
         <source>sends &lt;target&gt; command like ‘heat’ and ‘fan’, with optional int &lt;value&gt;</source>
         <translation>στέλνει εντολές &lt;target&gt; όπως «heat» και «fan», με προαιρετικό integ &lt;value&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="150" />
-        <location filename="../help/eventsliders_help.py" line="104" />
+        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventsliders_help.py" line="122" />
         <source>switches Shelly plug number &lt;n&gt; ON if b is true or 1, and OFF otherwise</source>
         <translation>ενεργοποιεί τον αριθμό βύσματος Shelly &lt;n&gt; εάν το b είναι αληθές ή 1, και απενεργοποιεί διαφορετικά</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="151" />
-        <location filename="../help/eventsliders_help.py" line="105" />
+        <location filename="../help/eventbuttons_help.py" line="169" />
+        <location filename="../help/eventsliders_help.py" line="123" />
         <source>converts the given data to JSON and publishes it on the MQTT server to the given topic</source>
         <translation>μετατρέπει τα δεδομένα σε JSON και τα δημοσιεύει στον διακομιστή MQTT στο δεδομένο θέμα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>S7 Command</source>
         <translation>Εντολή S7</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>variable holding the last value read via S7</source>
         <translation>μεταβλητή που κρατά την τελευταία τιμή που διαβάζεται μέσω S7</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="278" />
-        <location filename="../help/eventsliders_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="108" />
+        <location filename="../help/eventbuttons_help.py" line="296" />
+        <location filename="../help/eventsliders_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="126" />
         <source>sets calling button to “pressed” if argument evaluates to 1 or True</source>
         <translation>ορίζει το κουμπί κλήσης σε "πιεσμένο" εάν το όρισμα αξιολογηθεί σε 1 ή True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="179" />
-        <location filename="../help/eventsliders_help.py" line="109" />
+        <location filename="../help/eventbuttons_help.py" line="197" />
+        <location filename="../help/eventsliders_help.py" line="127" />
         <source>read bool from S7 DB</source>
         <translation>διαβάστε bool από το S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="180" />
-        <location filename="../help/eventsliders_help.py" line="110" />
+        <location filename="../help/eventbuttons_help.py" line="198" />
+        <location filename="../help/eventsliders_help.py" line="128" />
         <source>read int from S7 DB</source>
         <translation>διαβάστε int από το S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="181" />
-        <location filename="../help/eventsliders_help.py" line="111" />
+        <location filename="../help/eventbuttons_help.py" line="199" />
+        <location filename="../help/eventsliders_help.py" line="129" />
         <source>read float from S7 DB</source>
         <translation>διαβάστε float από το S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="182" />
-        <location filename="../help/eventsliders_help.py" line="112" />
+        <location filename="../help/eventbuttons_help.py" line="200" />
+        <location filename="../help/eventsliders_help.py" line="130" />
         <source>write bool to S7 DB</source>
         <translation>εγγραφή bool στο S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="183" />
-        <location filename="../help/eventsliders_help.py" line="113" />
+        <location filename="../help/eventbuttons_help.py" line="201" />
+        <location filename="../help/eventsliders_help.py" line="131" />
         <source>write int to S7 DB</source>
         <translation>γράψτε int στο S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="114" />
+        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="132" />
         <source>write float to S7 DB</source>
         <translation>γράψτε float στο S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventsliders_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventsliders_help.py" line="133" />
         <source>Aillio R1 Heater</source>
         <translation>Θέρμανση Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventsliders_help.py" line="134" />
         <source>Aillio R1 Fan</source>
         <translation>Ανεμιστήρας Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>Aillio R1 Drum</source>
         <translation>Aillio R1 τύμπανο</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>sets drum speed to value</source>
         <translation>ορίζει την ταχύτητα του τυμπάνου στην τιμή</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>Artisan Command</source>
         <translation>Χειροτεχνική Διοίκηση</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="192" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="210" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>enables/disables alarms</source>
         <translation>ενεργοποιεί / απενεργοποιεί τους συναγερμούς</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="191" />
-        <location filename="../help/eventsliders_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="209" />
+        <location filename="../help/eventsliders_help.py" line="137" />
         <source>enables/disables alarm number n</source>
         <translation>ενεργοποιεί/απενεργοποιεί αριθμό συναγερμού n</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="193" />
-        <location filename="../help/eventsliders_help.py" line="120" />
+        <location filename="../help/eventbuttons_help.py" line="211" />
+        <location filename="../help/eventsliders_help.py" line="138" />
         <source>enables/disables autoCHARGE</source>
         <translation>ενεργοποιεί / απενεργοποιεί την αυτόματη χρέωση</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="194" />
-        <location filename="../help/eventsliders_help.py" line="121" />
+        <location filename="../help/eventbuttons_help.py" line="212" />
+        <location filename="../help/eventsliders_help.py" line="139" />
         <source>enables/disables autoDROP</source>
         <translation>ενεργοποιεί / απενεργοποιεί το autoDROP</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="196" />
-        <location filename="../help/eventsliders_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="214" />
+        <location filename="../help/eventsliders_help.py" line="141" />
         <source>tare channel &lt;int&gt; with 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</source>
         <translation>απόβαρο κανάλι &lt;int&gt; με 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2, ..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="197" />
-        <location filename="../help/eventsliders_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="215" />
+        <location filename="../help/eventsliders_help.py" line="142" />
         <source>turns PID on</source>
         <translation>ενεργοποιεί το PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="198" />
-        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventbuttons_help.py" line="216" />
+        <location filename="../help/eventsliders_help.py" line="143" />
         <source>turns PID off</source>
         <translation>απενεργοποιεί το PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="199" />
-        <location filename="../help/eventsliders_help.py" line="126" />
+        <location filename="../help/eventbuttons_help.py" line="217" />
+        <location filename="../help/eventsliders_help.py" line="144" />
         <source>toggles the PID state</source>
         <translation>αλλάζει την κατάσταση PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="200" />
-        <location filename="../help/eventsliders_help.py" line="127" />
+        <location filename="../help/eventbuttons_help.py" line="218" />
+        <location filename="../help/eventsliders_help.py" line="145" />
         <source>sets PID mode to 0: manual, 1: RS, 2: background follow</source>
         <translation>ορίζει τη λειτουργία PID σε 0: χειροκίνητο, 1: RS, 2: ακολουθήστε το παρασκήνιο</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="201" />
-        <location filename="../help/eventsliders_help.py" line="128" />
+        <location filename="../help/eventbuttons_help.py" line="219" />
+        <location filename="../help/eventsliders_help.py" line="146" />
         <source>sets the p-i-d parameters of the PID</source>
         <translation>ορίζει τις παραμέτρους p-i-d του PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="202" />
-        <location filename="../help/eventsliders_help.py" line="129" />
+        <location filename="../help/eventbuttons_help.py" line="220" />
+        <location filename="../help/eventsliders_help.py" line="147" />
         <source>sets the beta and gamma parameters of the PID</source>
         <translation>ορίζει τις παραμέτρους βήτα και γάμμα του PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="208" />
-        <location filename="../help/eventsliders_help.py" line="130" />
+        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventsliders_help.py" line="148" />
         <source>increases or decreases the current target SV value by &lt;float&gt;</source>
         <translation>αυξάνει ή μειώνει την τρέχουσα τιμή SV στόχο κατά &lt;float&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="209" />
-        <location filename="../help/eventsliders_help.py" line="131" />
+        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventsliders_help.py" line="149" />
         <source>sets the PID target set value SV</source>
         <translation>ορίζει την καθορισμένη τιμή SV του στόχου PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="210" />
-        <location filename="../help/eventsliders_help.py" line="132" />
+        <location filename="../help/eventbuttons_help.py" line="228" />
+        <location filename="../help/eventsliders_help.py" line="150" />
         <source>sets the PID target set value SV given in C</source>
         <translation>ορίζει την τιμή συνόλου στόχου PID SV που δίνεται στο C</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="211" />
-        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventsliders_help.py" line="151" />
         <source>toggles the visibility of the PID SV buttons</source>
         <translation>εναλλάσσει την ορατότητα των κουμπιών PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="212" />
-        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventbuttons_help.py" line="230" />
+        <location filename="../help/eventsliders_help.py" line="152" />
         <source>activates the PID Ramp-Soak pattern number &lt;rs&gt; (1-based!) or the one labeled &lt;rs&gt;</source>
         <translation>ενεργοποιεί τον αριθμό μοτίβου PID Ramp-Soak &lt;rs&gt; (1-based!) ή αυτόν που φέρει την ένδειξη &lt;rs&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="213" />
-        <location filename="../help/eventsliders_help.py" line="135" />
+        <location filename="../help/eventbuttons_help.py" line="231" />
+        <location filename="../help/eventsliders_help.py" line="153" />
         <source>selects the PID input source with &lt;n&gt; 0: BT, 1: ET (Software PID); &lt;n&gt; in {0,..,3} (Arduino PID)</source>
         <translation>επιλέγει την πηγή εισόδου PID με &lt;n&gt; 0: BT, 1: ET (Software PID). &lt;n&gt; σε {0, .., 3} (Arduino PID)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="214" />
-        <location filename="../help/eventsliders_help.py" line="136" />
+        <location filename="../help/eventbuttons_help.py" line="232" />
+        <location filename="../help/eventsliders_help.py" line="154" />
         <source>sets the PID lookahead in seconds</source>
         <translation>ορίζει την πρόβλεψη PID σε δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="215" />
-        <location filename="../help/eventsliders_help.py" line="137" />
+        <location filename="../help/eventbuttons_help.py" line="233" />
+        <location filename="../help/eventsliders_help.py" line="155" />
         <source>sets the PID positive target range minium</source>
         <translation>ορίζει το ελάχιστο εύρος στόχου θετικού PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="216" />
-        <location filename="../help/eventsliders_help.py" line="138" />
+        <location filename="../help/eventbuttons_help.py" line="234" />
+        <location filename="../help/eventsliders_help.py" line="156" />
         <source>sets the PID positive target range maximum</source>
         <translation>ορίζει το μέγιστο εύρος στόχου θετικού PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="217" />
-        <location filename="../help/eventsliders_help.py" line="139" />
+        <location filename="../help/eventbuttons_help.py" line="235" />
+        <location filename="../help/eventsliders_help.py" line="157" />
         <source>sets the PID negative target range minium</source>
         <translation>ορίζει το ελάχιστο εύρος αρνητικού στόχου PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="218" />
-        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventbuttons_help.py" line="236" />
+        <location filename="../help/eventsliders_help.py" line="158" />
         <source>sets the PID negative target range maximum</source>
         <translation>ορίζει το μέγιστο εύρος αρνητικού στόχου PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="219" />
-        <location filename="../help/eventsliders_help.py" line="141" />
+        <location filename="../help/eventbuttons_help.py" line="237" />
+        <location filename="../help/eventsliders_help.py" line="159" />
         <source>sets the Ramping Event Replay lookahead in seconds</source>
         <translation>ορίζει την πρόβλεψη επανάληψης συμβάντος κλιμάκωσης σε δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="220" />
-        <location filename="../help/eventsliders_help.py" line="142" />
+        <location filename="../help/eventbuttons_help.py" line="238" />
+        <location filename="../help/eventsliders_help.py" line="160" />
         <source>shows popup with message &lt;msg&gt; which optionally automatically closes after &lt;int&gt; seconds</source>
         <translation>εμφανίζει αναδυόμενο παράθυρο με μήνυμα &lt;msg&gt; το οποίο προαιρετικά κλείνει αυτόματα μετά από &lt;int&gt; δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="221" />
-        <location filename="../help/eventsliders_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="239" />
+        <location filename="../help/eventsliders_help.py" line="161" />
         <source>shows message &lt;msg&gt; in the message line</source>
         <translation>εμφανίζει το μήνυμα &lt;msg&gt; στη γραμμή μηνυμάτων</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="222" />
-        <location filename="../help/eventsliders_help.py" line="144" />
+        <location filename="../help/eventbuttons_help.py" line="240" />
+        <location filename="../help/eventsliders_help.py" line="162" />
         <source>enables/disables notifications; while disabled issued notifications are ignored</source>
         <translation>ενεργοποιεί/απενεργοποιεί τις ειδοποιήσεις. ενώ οι απενεργοποιημένες ειδοποιήσεις που εκδίδονται αγνοούνται</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="223" />
-        <location filename="../help/eventsliders_help.py" line="145" />
+        <location filename="../help/eventbuttons_help.py" line="241" />
+        <location filename="../help/eventsliders_help.py" line="163" />
         <source>sends notification with title &lt;title&gt; and optional message &lt;msg&gt;</source>
         <translation>στέλνει ειδοποίηση με τίτλο &lt;τίτλος&gt; και προαιρετικό μήνυμα &lt;msg&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="224" />
-        <location filename="../help/eventsliders_help.py" line="146" />
+        <location filename="../help/eventbuttons_help.py" line="242" />
+        <location filename="../help/eventsliders_help.py" line="164" />
         <source>sets canvas color to the RGB-hex &lt;color&gt; like #27f1d3</source>
         <translation>ορίζει το χρώμα του καμβά στο RGB-hex &lt;color&gt; όπως # 27f1d3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="225" />
-        <location filename="../help/eventsliders_help.py" line="147" />
+        <location filename="../help/eventbuttons_help.py" line="243" />
+        <location filename="../help/eventsliders_help.py" line="165" />
         <source>resets canvas color</source>
         <translation>επαναφέρει το χρώμα του καμβά</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="166" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } </source>
         <translation>ενεργοποιεί το κουμπί &lt;όνομα&gt; από {START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="230" />
-        <location filename="../help/eventsliders_help.py" line="149" />
+        <location filename="../help/eventbuttons_help.py" line="248" />
+        <location filename="../help/eventsliders_help.py" line="167" />
         <source>activates palette &lt;p&gt; with &lt;p&gt; either a number 0-9 or a palette label</source>
         <translation>ενεργοποιεί την παλέτα &lt;p&gt; με &lt;p&gt; είτε έναν αριθμό 0-9 είτε μια ετικέτα παλέτας</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="231" />
-        <location filename="../help/eventsliders_help.py" line="150" />
+        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventsliders_help.py" line="168" />
         <source>sets playback mode to 0: off, 1: time, 2: BT, 3: ET; 4: BT/time; 5: ET/time</source>
         <translation>ορίζει τη λειτουργία αναπαραγωγής σε 0: απενεργοποιημένη, 1: ώρα, 2: BT, 3: ET; 4: BT/ώρα; 5: ET/ώρα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="232" />
-        <location filename="../help/eventsliders_help.py" line="151" />
+        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventsliders_help.py" line="169" />
         <source>sets playback DROP mode to 0: off, 1: time, 2: BT, 3: ET</source>
         <translation>ρυθμίζει τη λειτουργία DROP αναπαραγωγής σε 0: off, 1: time, 2: BT, 3: ET</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="233" />
-        <location filename="../help/eventsliders_help.py" line="152" />
+        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventsliders_help.py" line="170" />
         <source>toggles playback per event type n from {1,2,3,4}</source>
         <translation>εναλλάσσει την αναπαραγωγή ανά συμβάν τύπου n από {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="234" />
-        <location filename="../help/eventsliders_help.py" line="153" />
+        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventsliders_help.py" line="171" />
         <source>toggles playback ramping per event type n from {1,2,3,4}</source>
         <translation>εναλλάσσει τη ράμπα αναπαραγωγής ανά συμβάν τύπου n από {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="235" />
-        <location filename="../help/eventsliders_help.py" line="154" />
+        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventsliders_help.py" line="172" />
         <source>show/hide slider per event type n from {1,2,3,4}; n=5 toggles the PID SV slider visibility</source>
         <translation>εμφάνιση/απόκρυψη ρυθμιστικού ανά τύπο συμβάντος n από {1,2,3,4}. Το n=5 εναλλάσσει την ορατότητα του ρυθμιστικού PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="236" />
-        <location filename="../help/eventsliders_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventsliders_help.py" line="173" />
         <source>activate/deactivate quantification per event type n from {1,2,3,4}</source>
         <translation>ενεργοποίηση/απενεργοποίηση ποσοτικοποίησης ανά τύπο συμβάντος n από {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="237" />
-        <location filename="../help/eventsliders_help.py" line="156" />
+        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventsliders_help.py" line="174" />
         <source>set the batch size to the given value. If the value is negative, the batch size is taken from the background profile, if any is loaded</source>
         <translation>ορίστε το μέγεθος παρτίδας στη δεδομένη τιμή. Εάν η τιμή είναι αρνητική, το μέγεθος παρτίδας λαμβάνεται από το προφίλ φόντου, εάν έχει φορτωθεί</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="238" />
-        <location filename="../help/eventsliders_help.py" line="157" />
+        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventsliders_help.py" line="175" />
         <source>opens the Roast Properties dialog</source>
         <translation>ανοίγει το διάλογο Roast Properties</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="239" />
-        <location filename="../help/eventsliders_help.py" line="158" />
+        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventsliders_help.py" line="176" />
         <source>loads the .alog profile at the given filepath as background profile</source>
         <translation>φορτώνει το προφίλ .alog στο δεδομένο μονοπάτι ως προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="240" />
-        <location filename="../help/eventsliders_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventsliders_help.py" line="177" />
         <source>clears the current background profile</source>
         <translation>διαγράφει το τρέχον προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="241" />
-        <location filename="../help/eventsliders_help.py" line="160" />
+        <location filename="../help/eventbuttons_help.py" line="259" />
+        <location filename="../help/eventsliders_help.py" line="178" />
         <source>activates the alarmset with the given number or label</source>
         <translation>ενεργοποιεί το συναγερμό με τον δεδομένο αριθμό ή την ετικέτα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="242" />
-        <location filename="../help/eventsliders_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="260" />
+        <location filename="../help/eventsliders_help.py" line="179" />
         <source>moves the background profile the indicated number of steps towards &lt;direction&gt;, with &lt;direction&gt; one of up, down, left, right</source>
         <translation>μετακινεί το προφίλ φόντου τον υποδεικνυόμενο αριθμό βημάτων προς &lt;direction&gt;, με &lt;direction&gt; ένα από τα πάνω, κάτω, αριστερά, δεξιά</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="243" />
-        <location filename="../help/eventsliders_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="261" />
+        <location filename="../help/eventsliders_help.py" line="180" />
         <source>enables/disables keyboard mode</source>
         <translation>ενεργοποιεί/απενεργοποιεί τη λειτουργία πληκτρολογίου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="244" />
-        <location filename="../help/eventsliders_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="262" />
+        <location filename="../help/eventsliders_help.py" line="181" />
         <source>enables/disables the Keep ON flag</source>
         <translation>ενεργοποιεί/απενεργοποιεί τη σημαία Keep ON</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="245" />
-        <location filename="../help/eventsliders_help.py" line="164" />
+        <location filename="../help/eventbuttons_help.py" line="263" />
+        <location filename="../help/eventsliders_help.py" line="182" />
         <source>shows/hides the curve indicated by &lt;name&gt; which is one of { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</source>
         <translation>εμφανίζει/αποκρύπτει την καμπύλη που υποδεικνύεται από το &lt;όνομα&gt; που είναι μία από τις { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="246" />
-        <location filename="../help/eventsliders_help.py" line="165" />
+        <location filename="../help/eventbuttons_help.py" line="264" />
+        <location filename="../help/eventsliders_help.py" line="183" />
         <source>shows/hides the &lt;curve&gt; (one of {T1,T2}) of the zero-based &lt;extra_device&gt; number</source>
         <translation>εμφανίζει/κρύβει την &lt;καμπύλη&gt; (ένα από τα {T1,T2}) του αριθμού &lt;extra_device&gt; που βασίζεται στο μηδέν</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="247" />
-        <location filename="../help/eventsliders_help.py" line="166" />
+        <location filename="../help/eventbuttons_help.py" line="265" />
+        <location filename="../help/eventsliders_help.py" line="184" />
         <source>shows/hides the events of &lt;event_type&gt; in [1,..,5]</source>
         <translation>εμφανίζει/αποκρύπτει τα συμβάντα του &lt;event_type&gt; στο [1,..,5]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="248" />
-        <location filename="../help/eventsliders_help.py" line="167" />
+        <location filename="../help/eventbuttons_help.py" line="266" />
+        <location filename="../help/eventsliders_help.py" line="185" />
         <source>shows/hides the events of the background profile</source>
         <translation>εμφανίζει/κρύβει τα συμβάντα του προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>RC Command</source>
         <translation>Εντολή RC</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>for PHIDGET RC modules: sets the min/max pulse width in microseconds</source>
         <translation>για μονάδες PHIDGET RC: ορίζει το ελάχιστο / μέγιστο πλάτος παλμού σε μικροδευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="260" />
-        <location filename="../help/eventsliders_help.py" line="169" />
+        <location filename="../help/eventbuttons_help.py" line="278" />
+        <location filename="../help/eventsliders_help.py" line="187" />
         <source>for PHIDGET RC modules: sets the min/max position</source>
         <translation>για μονάδες PHIDGET RC: ορίζει τη θέση min / max</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="261" />
-        <location filename="../help/eventsliders_help.py" line="170" />
+        <location filename="../help/eventbuttons_help.py" line="279" />
+        <location filename="../help/eventsliders_help.py" line="188" />
         <source>for PHIDGET RC modules: engage (b=1) or disengage (b = 0)</source>
         <translation>για μονάδες PHIDGET RC: δέσμευση (b = 1) ή απεμπλοκή (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="262" />
-        <location filename="../help/eventsliders_help.py" line="171" />
+        <location filename="../help/eventbuttons_help.py" line="280" />
+        <location filename="../help/eventsliders_help.py" line="189" />
         <source>for PHIDGET RC modules: activates or deactivates the speed ramping state</source>
         <translation>για μονάδες PHIDGET RC: ενεργοποιεί ή απενεργοποιεί την κατάσταση ταχύτητας απόδοσης</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="263" />
-        <location filename="../help/eventsliders_help.py" line="172" />
+        <location filename="../help/eventbuttons_help.py" line="281" />
+        <location filename="../help/eventsliders_help.py" line="190" />
         <source>for PHIDGET RC modules: set the voltage to one of 5, 6 or 7.4 in Volt</source>
         <translation>για μονάδες PHIDGET RC: ρυθμίστε την τάση σε ένα από τα 5, 6 ή 7,4 σε Volt</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="264" />
-        <location filename="../help/eventsliders_help.py" line="173" />
+        <location filename="../help/eventbuttons_help.py" line="282" />
+        <location filename="../help/eventsliders_help.py" line="191" />
         <source>for PHIDGET RC modules: set the acceleration</source>
         <translation>για μονάδες PHIDGET RC: ρυθμίστε την επιτάχυνση</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="265" />
-        <location filename="../help/eventsliders_help.py" line="174" />
+        <location filename="../help/eventbuttons_help.py" line="283" />
+        <location filename="../help/eventsliders_help.py" line="192" />
         <source>for PHIDGET RC modules: set the velocity</source>
         <translation>για μονάδες PHIDGET RC: ορίστε την ταχύτητα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="266" />
-        <location filename="../help/eventsliders_help.py" line="175" />
+        <location filename="../help/eventbuttons_help.py" line="284" />
+        <location filename="../help/eventsliders_help.py" line="193" />
         <source>for PHIDGET RC modules: set the target position</source>
         <translation>για μονάδες PHIDGET RC: ορίστε τη θέση στόχου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="267" />
-        <location filename="../help/eventsliders_help.py" line="176" />
+        <location filename="../help/eventbuttons_help.py" line="285" />
+        <location filename="../help/eventsliders_help.py" line="194" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, b a bool (eg. enabled(0,1) or enabled(0,True))</source>
         <translation>για μονάδες YOCTOPUCE RC: με c: int το κανάλι, b bool (π.χ. ενεργοποιημένο (0,1) ή ενεργοποιημένο (0, True))</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="195" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms</source>
         <translation>για μονάδες YOCTOPUCE RC: με c: int το κανάλι, p: int τη θέση στόχου, το προαιρετικό t τη διάρκεια σε ms</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="269" />
-        <location filename="../help/eventsliders_help.py" line="178" />
+        <location filename="../help/eventbuttons_help.py" line="287" />
+        <location filename="../help/eventsliders_help.py" line="196" />
         <source>for YOCTOPUCE RC modules: with n an int [0..65000] in us</source>
         <translation>για μονάδες YOCTOPUCE RC: με n int [0..65000] σε εμάς</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="270" />
-        <location filename="../help/eventsliders_help.py" line="179" />
+        <location filename="../help/eventbuttons_help.py" line="288" />
+        <location filename="../help/eventsliders_help.py" line="197" />
         <source>for YOCTOPUCE RC modules: with r an int in %</source>
         <translation>για μονάδες YOCTOPUCE RC: με r an int in%</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>Stepper Command</source>
         <translation type="unfinished">Εντολή Stepper</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>for PHIDGET Stepper Motors: set the target position</source>
         <translation>για PHIDGET Stepper Motors: ορίστε τη θέση στόχου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="272" />
-        <location filename="../help/eventsliders_help.py" line="181" />
+        <location filename="../help/eventbuttons_help.py" line="290" />
+        <location filename="../help/eventsliders_help.py" line="199" />
         <source>for PHIDGET Stepper Motors: set the rescale factor</source>
         <translation>για PHIDGET Stepper Motors: ορίστε τον παράγοντα αλλαγής κλίμακας</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="273" />
-        <location filename="../help/eventsliders_help.py" line="182" />
+        <location filename="../help/eventbuttons_help.py" line="291" />
+        <location filename="../help/eventsliders_help.py" line="200" />
         <source>for PHIDGET Stepper Motors: engage (b=1) or disengage (b = 0)</source>
         <translation>για βηματικούς κινητήρες PHIDGET: εμπλοκή (b=1) ή απεμπλοκή (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>WebSocket Command</source>
         <translation>Εντολή WebSocket</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="275" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="293" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>If {} substitutions are used, json brackets need to be duplicated to escape them like in send({{ “value”: {}}})</source>
         <translation>Εάν χρησιμοποιούνται αντικαταστάσεις {}, οι αγκύλες json πρέπει να αντιγραφούν για να διαφύγουν από αυτές όπως στο send({{ "value": {}}})</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="280" />
-        <location filename="../help/eventsliders_help.py" line="186" />
+        <location filename="../help/eventbuttons_help.py" line="298" />
+        <location filename="../help/eventsliders_help.py" line="204" />
         <source>if the `&lt;json&gt;` text respects the JSON format it is send to the connected WebSocket server and the response is bound to the variable `_`</source>
         <translation>εάν το κείμενο '&lt;json&gt;' σέβεται τη μορφή JSON αποστέλλεται στον συνδεδεμένο διακομιστή WebSocket και η απόκριση δεσμεύεται στη μεταβλητή '_'</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="14" />
-        <location filename="../help/mqtt_help.py" line="14" />
-        <location filename="../help/modbus_help.py" line="14" />
+        <location filename="../help/s7_help.py" line="32" />
+        <location filename="../help/mqtt_help.py" line="32" />
+        <location filename="../help/modbus_help.py" line="32" />
         <source>PORTS CONFIGURATION</source>
         <translation>ΔΙΑΜΟΡΦΩΣΗ ΛΙΜΕΝΩΝ</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="17" />
+        <location filename="../help/modbus_help.py" line="35" />
         <source>MODBUS SETTINGS</source>
         <translation>ΡΥΘΜΙΣΕΙΣ MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="18" />
+        <location filename="../help/modbus_help.py" line="36" />
         <source>The MODBUS serial protocols RTU, ASCII, and Binary is using the specified serial port parameters. The MODBUS IP protocol on TCP and UDP is respecting the host IP and port.</source>
         <translation>Τα σειριακά πρωτόκολλα MODBUS RTU, ASCII και Binary χρησιμοποιούν τις καθορισμένες παραμέτρους σειριακής θύρας. Το πρωτόκολλο MODBUS IP σε TCP και UDP σέβεται την κεντρική διεύθυνση IP και τη θύρα.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="19" />
+        <location filename="../help/modbus_help.py" line="37" />
         <source>The inputs 1+2 configure the MODBUS device, inputs 3+4 configure the MODBUS_34 device and so on.
 Inputs with the device id set to 0 are turned off.</source>
         <translation>Οι είσοδοι 1+2 διαμορφώνουν τη συσκευή MODBUS, οι είσοδοι 3+4 διαμορφώνουν τη συσκευή MODBUS_34 και ούτω καθεξής.
 Οι είσοδοι με το αναγνωριστικό συσκευής ορισμένο σε 0 είναι απενεργοποιημένες.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="20" />
+        <location filename="../help/modbus_help.py" line="38" />
         <source>Function 1 (Read Coils): registers 0 to 65535 corresponding to numbers 000001 to 065536
 Function 2 (Read Discrete Inputs): registers 0 to 65535 corresponding to numbers 100001 to 165536
 Function 3 (Read Multiple Holding Registers): registers 0 to 65535 corresponding to numbers 400001 to 465536
@@ -9356,709 +9356,709 @@ Function 4 (Read Input Registers): registers 0 to 65535 corresponding to numbers
 Λειτουργία 4 (Μητρώα εισόδου ανάγνωσης): καταχωρητές 0 έως 65535 που αντιστοιχούν στους αριθμούς 300001 έως 365536</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="21" />
+        <location filename="../help/modbus_help.py" line="39" />
         <source>Dividers 1/10 and 1/100 can be set to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Τα διαχωριστικά 1/10 και 1/100 μπορούν να ρυθμιστούν ώστε να αναδημιουργούν δεκαδικά ψηφία πλωτών που μεταφέρονται ως ακέραιοι πολλαπλασιαζόμενοι επί 10 ή 100. Π.χ. μια τιμή 145.2 μπορεί να μεταδοθεί ως 1452, η οποία μετατρέπεται σε 145,2 από το διαχωριστικό 1/10.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="21" />
-        <location filename="../help/modbus_help.py" line="22" />
+        <location filename="../help/s7_help.py" line="39" />
+        <location filename="../help/modbus_help.py" line="40" />
         <source>Temperature readings are automatically converted based on the specified unit per input channel.</source>
         <translation>Οι μετρήσεις θερμοκρασίας μετατρέπονται αυτόματα με βάση την καθορισμένη μονάδα ανά κανάλι εισόδου.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="23" />
+        <location filename="../help/modbus_help.py" line="41" />
         <source>If a 32bit decoder is set two succeeding 16bit registers are requested and the received 4 bytes are interpreted using the byte and word order as specified by the corresponding flag.</source>
         <translation>Εάν έχει ρυθμιστεί ένας αποκωδικοποιητής 32 bit, ζητούνται δύο διαδοχικοί καταχωρητές 16 bit και τα 4 byte που λαμβάνονται ερμηνεύονται χρησιμοποιώντας τη σειρά byte και λέξεων όπως καθορίζεται από την αντίστοιχη σημαία.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="24" />
+        <location filename="../help/modbus_help.py" line="42" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). MODBUS commands can be specified to turn the PID  on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available MODBUS write commands.</source>
         <translation>Το παράθυρο διαλόγου "Έλεγχος PID" μπορεί να χειριστεί ένα συνδεδεμένο PID χρησιμοποιώντας τους δεδομένους καταχωρητές PID για να ορίσει τις παραμέτρους p-i-d και την καθορισμένη τιμή (SV). Μπορούν να καθοριστούν εντολές MODBUS για την ενεργοποίηση και απενεργοποίηση του PID από αυτό το παράθυρο διαλόγου "Έλεγχος PID". Ανατρέξτε στη σελίδα βοήθειας στο παράθυρο διαλόγου "Συμβάντα" για τεκμηρίωση των διαθέσιμων εντολών εγγραφής MODBUS.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="25" />
+        <location filename="../help/modbus_help.py" line="43" />
         <source>The Scan button opens a simple MODBUS scanner to search for data holding registers in the connected device.</source>
         <translation>Το κουμπί Σάρωση ανοίγει έναν απλό σαρωτή MODBUS για αναζήτηση καταχωρητών αποθήκευσης δεδομένων στη συνδεδεμένη συσκευή.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="26" />
+        <location filename="../help/modbus_help.py" line="44" />
         <source>Refer to the User Manual of your MODBUS device for information specific to the setup required for your device.</source>
         <translation>Ανατρέξτε στο Εγχειρίδιο χρήστη της συσκευής MODBUS για πληροφορίες σχετικά με τη ρύθμιση που απαιτείται για τη συσκευή σας.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="17" />
+        <location filename="../help/mqtt_help.py" line="35" />
         <source>MQTT SETTINGS</source>
         <translation>ΡΥΘΜΙΣΕΙΣ MQTT</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="18" />
+        <location filename="../help/mqtt_help.py" line="36" />
         <source>The MQTT communication is respecting the broker&amp;#39;s host IP and port for communication over TCP or WebSockets using the MQTT protocol v3.1, v3.1.1, or v5. Encryption can be enabled by ticking the TLS option. Connect timeout and keepalive periods can be configured in seconds, and access credentials can be set.</source>
         <translation>Η επικοινωνία MQTT σέβεται την IP και τη θύρα του κεντρικού υπολογιστή του broker για επικοινωνία μέσω TCP ή WebSockets χρησιμοποιώντας το πρωτόκολλο MQTT v3.1, v3.1.1 ή v5. Η κρυπτογράφηση μπορεί να ενεργοποιηθεί επιλέγοντας την επιλογή TLS. Οι περίοδοι χρονικού ορίου σύνδεσης και διατήρησης ζωντανής λειτουργίας μπορούν να ρυθμιστούν σε δευτερόλεπτα και μπορούν να οριστούν διαπιστευτήρια πρόσβασης.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="19" />
+        <location filename="../help/mqtt_help.py" line="37" />
         <source>Artisan establishes a connection with the broker and subscribes to the specified topics if the ON button is pressed. Each input extracts its data from the payloads received for the main topic or, if provided, the input-specific topics. For each input, a JMESPath (jmespath.org) expression is used to determine how to extract the data for that input is extracted from the received payload.</source>
         <translation>Το Artisan δημιουργεί μια σύνδεση με τον μεσίτη και εγγράφεται στα καθορισμένα θέματα εάν πατηθεί το κουμπί ON. Κάθε είσοδος εξάγει τα δεδομένα της από τα ωφέλιμα φορτία που λαμβάνονται για το κύριο θέμα ή, εάν παρέχονται, τα θέματα που αφορούν συγκεκριμένα την είσοδο. Για κάθε είσοδο, χρησιμοποιείται μια έκφραση JMESPath (jmespath.org) για να προσδιοριστεί ο τρόπος εξαγωγής των δεδομένων για αυτήν την είσοδο που εξάγεται από το ληφθέν ωφέλιμο φορτίο.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="20" />
+        <location filename="../help/mqtt_help.py" line="38" />
         <source>For example, for the payload {"foo": {"bar": [1, 2]}}, the JMESPath expression foo.bar[0] will result in the value 1.</source>
         <translation>Για παράδειγμα, για το ωφέλιμο φορτίο {"foo": {"bar": [1, 2]}}, η έκφραση JMESPath foo.bar[0] θα έχει ως αποτέλεσμα την τιμή 1.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="22" />
-        <location filename="../help/mqtt_help.py" line="21" />
+        <location filename="../help/s7_help.py" line="40" />
+        <location filename="../help/mqtt_help.py" line="39" />
         <source>If mode is set to C or F, readings are automatically converted to the temperature unit set for display.</source>
         <translation>Εάν η λειτουργία έχει ρυθμιστεί σε C ή F, οι μετρήσεις μετατρέπονται αυτόματα στη μονάδα θερμοκρασίας που έχει ρυθμιστεί για εμφάνιση.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="14" />
+        <location filename="../help/eventbuttons_help.py" line="32" />
         <source>EVENT CUSTOM BUTTONS</source>
         <translation>ΤΕΛΩΝΕΙΑΚΑ ΚΟΥΜΠΙΑ ΕΚΔΗΛΩΣΗΣ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="18" />
+        <location filename="../help/eventbuttons_help.py" line="36" />
         <source>Button numbers can be drag and dropped to a new position. While holding the ALT key (Windows) / OPTION (macOS) buttons are swapped
 </source>
         <translation>Οι αριθμοί κουμπιών μπορούν να σύρονται και να αποτίθενται σε μια νέα θέση. Ενώ κρατάτε πατημένο το πλήκτρο ALT (Windows) / OPTION (macOS) τα κουμπιά εναλλάσσονται
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Button Label</source>
         <translation>Ετικέτα κουμπιού</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Enter \n to create labels with multiple lines. \t is substituted by the event type.</source>
         <translation>Εισαγάγετε \ n για να δημιουργήσετε ετικέτες με πολλές γραμμές. Το \ t αντικαθίσταται από τον τύπο συμβάντος.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Event Description</source>
         <translation>Περιγραφή συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Description of the Event to be recorded.</source>
         <translation>Περιγραφή του συμβάντος που θα εγγραφεί.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event Type</source>
         <translation>Τύπος συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event type to be recorded or leave blank for no event. '±' types add a chosen offset (positive or negative) to the present value of the chosen event.</source>
         <translation>Τύπος συμβάντος για εγγραφή ή αφήστε κενό για κανένα συμβάν. Οι τύποι '±' προσθέτουν μια επιλεγμένη μετατόπιση (θετική ή αρνητική) στην παρούσα τιμή του επιλεγμένου συμβάντος.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Event Value</source>
         <translation>Τιμή συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Value of event (1-100) to be recorded.</source>
         <translation>Αξία συμβάντος (1-100) που θα εγγραφεί.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
         <source>Perform an action at the time of the event.</source>
         <translation>Εκτελέστε μια ενέργεια τη στιγμή της εκδήλωσης.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>Documentation</source>
         <translation>Τεκμηριωση</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>The action Command.  Depends on the action type, &amp;#39;{}&amp;#39; is replaced by the event value and the offset in case of a ± event type.</source>
         <translation>Η εντολή δράσης. Εξαρτάται από τον τύπο ενέργειας, &amp;#39;{}&amp;#39; αντικαθίσταται από την τιμή συμβάντος και τη μετατόπιση στην περίπτωση ενός τύπου συμβάντος ±.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Button Visibility</source>
         <translation>Ορατότητα κουμπιού</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Hides/shows individual button.</source>
         <translation>Απόκρυψη / εμφάνιση μεμονωμένου κουμπιού.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="31" />
+        <location filename="../help/eventbuttons_help.py" line="49" />
         <source>EVENT BUTTONS CONFIGURATION OPTIONS</source>
         <translation>ΕΠΙΛΟΓΕΣ ΔΙΑΜΟΡΦΩΣΗΣ ΚΟΥΜΠΩΝ ΕΚΔΗΛΩΣΗΣ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Max buttons per row</source>
         <translation>Μέγιστα κουμπιά ανά σειρά</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Sets a maximum number of buttons to display on a single row.</source>
         <translation>Ορίζει έναν μέγιστο αριθμό κουμπιών για εμφάνιση σε μία μόνο σειρά.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Button size</source>
         <translation>Μέγεθος κουμπιού</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Sets a size for the buttons.  Choices are tiny, small and large.</source>
         <translation>Ορίζει ένα μέγεθος για τα κουμπιά. Οι επιλογές είναι μικροσκοπικές, μικρές και μεγάλες.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Color Pattern</source>
         <translation>Χρώμα μοτίβο</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Applies one of 99 autogenerated color patterns to the buttons.  Set to "0" to manually choose the button colors.</source>
         <translation>Εφαρμόζει ένα από τα 99 αυτοματοποιημένα χρωματικά μοτίβα στα κουμπιά. Ορίστε στο '0' για να επιλέξετε χειροκίνητα τα χρώματα των κουμπιών.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Mark Last Pressed</source>
         <translation>Σημείωση τελευταίας πίεσης</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Invert state and color of last button pressed</source>
         <translation>Αντιστροφή κατάστασης και χρώματος του τελευταίου κουμπιού που πατήθηκε</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Tooltips</source>
         <translation>Συμβουλές εργαλείων</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Show button specification as tooltips on hovering a button</source>
         <translation>Εμφάνιση προδιαγραφών κουμπιού ως συμβουλές εργαλείου όταν τοποθετείτε το δείκτη του ποντικιού σε ένα κουμπί</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
         <source>Adds a new button to the bottom of the table.</source>
         <translation>Προσθέτει ένα νέο κουμπί στο κάτω μέρος του πίνακα.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
         <source>Inserts a new button above the selected button.</source>
         <translation>Εισάγει ένα νέο κουμπί πάνω από το επιλεγμένο κουμπί.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
         <source>Deletes the selected button.</source>
         <translation>Διαγράφει το επιλεγμένο κουμπί.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
         <source>Copy the button table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Αντιγράψτε τον πίνακα κουμπιών σε μορφή διαχωρισμένης με καρτέλα στο πρόχειρο. Επιλογή ή ALT κάντε κλικ για να αντιγράψετε μια μορφή πίνακα στο πρόχειρο.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="65" />
         <source>LABELS</source>
         <translation>ΕΤΙΚΕΤΕΣ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="69" />
         <source>The following substitutions are applied to button labels
 </source>
         <translation>Οι ακόλουθες αντικαταστάσεις εφαρμόζονται στις ετικέτες κουμπιών
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>String</source>
         <translation>Σειρά</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>Substitution</source>
         <translation>Υποκατάσταση</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="73" />
         <source>New line character</source>
         <translation>Νέος χαρακτήρας γραμμής</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="74" />
         <source>Event name (translated if using default event names)</source>
         <translation>Όνομα συμβάντος (μεταφρασμένο εάν χρησιμοποιούνται προεπιλεγμένα ονόματα συμβάντων)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="75" />
         <source>Event type 1</source>
         <translation>Τύπος συμβάντος 1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="76" />
         <source>Event type 2</source>
         <translation>Τύπος συμβάντος 2</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/eventbuttons_help.py" line="77" />
         <source>Event type 3</source>
         <translation>Τύπος συμβάντος 3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="78" />
         <source>Event type 4</source>
         <translation>Τύπος συμβάντος 4</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="79" />
         <source>OFF (translated)</source>
         <translation>OFF (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="80" />
         <source>ON (translated)</source>
         <translation>ΕΝΕΡΓΟ (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="81" />
         <source>OFF (translated, respecting button state)</source>
         <translation>ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="82" />
         <source>ON (translated, respecting button state)</source>
         <translation>ON (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="83" />
         <source>STOP (translated)</source>
         <translation>STOP (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="84" />
         <source>START (translated)</source>
         <translation>ΕΝΑΡΞΗ (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="85" />
         <source>STOP (translated, respecting button state)</source>
         <translation>STOP (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="68" />
+        <location filename="../help/eventbuttons_help.py" line="86" />
         <source>START (translated, respecting button state)</source>
         <translation>ΕΝΑΡΞΗ (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="69" />
+        <location filename="../help/eventbuttons_help.py" line="87" />
         <source>CLOSE (translated)</source>
         <translation>ΚΛΕΙΣΙΜΟ (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="70" />
+        <location filename="../help/eventbuttons_help.py" line="88" />
         <source>OPEN (translated)</source>
         <translation>ΑΝΟΙΧΤΟ (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="89" />
         <source>CLOSE (translated, respecting button state)</source>
         <translation>ΚΛΕΙΣΙΜΟ (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="90" />
         <source>OPEN (translated, respecting button state)</source>
         <translation>OPEN (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="91" />
         <source>AUTO (translated)</source>
         <translation>AUTO (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="92" />
         <source>MANUAL (translated)</source>
         <translation>ΕΓΧΕΙΡΙΔΙΟ (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="93" />
         <source>AUTO (translated, respecting button state)</source>
         <translation>AUTO (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="94" />
         <source>MANUAL (translated, respecting button state)</source>
         <translation>ΕΓΧΕΙΡΙΔΙΟ (μεταφρασμένο, σεβόμενη την κατάσταση του κουμπιού)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="95" />
         <source>STIRRER</source>
         <translation>ΑΝΑΚΙΝΗΤΗΣ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="96" />
         <source>FILL</source>
         <translation>ΓΕΜΙΣΜΑ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="79" />
+        <location filename="../help/eventbuttons_help.py" line="97" />
         <source>DISCHARGE</source>
         <translation>ΕΚΠΛΗΡΩΣΗ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="98" />
         <source>RELEASE</source>
         <translation>ΕΛΕΥΘΕΡΩΣΗ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="99" />
         <source>HEATING</source>
         <translation>ΘΕΡΜΑΝΣΗ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="100" />
         <source>COOLING</source>
         <translation>ΨΥΞΗ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="101" />
         <source>FLAP</source>
         <translation>ΠΤΕΡΥΓΙΟ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="102" />
         <source>CONTROL</source>
         <translation type="unfinished">ΕΛΕΓΧΟΣ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="103" />
         <source>event value</source>
         <translation>τιμή συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="104" />
         <source>event value interpreted as temperature in Fahrenheit converted to the current temperature mode</source>
         <translation>Η τιμή συμβάντος ερμηνεύεται ως θερμοκρασία σε Fahrenheit που μετατρέπεται στην τρέχουσα λειτουργία θερμοκρασίας</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="105" />
         <source>event value interpreted as temperature in Celsius converted to the current temperature mode</source>
         <translation>Η τιμή συμβάντος ερμηνεύεται ως η θερμοκρασία σε Κελσίου που μετατρέπεται στην τρέχουσα λειτουργία θερμοκρασίας</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by the current button value plus the offset for ± event types.  If a placeholder occurs several times in a description/command, all those occurrences are replaced by the value.
 </source>
         <translation>Σημείωση: Το "{}" μπορεί να χρησιμοποιηθεί ως σύμβολο κράτησης θέσης, θα αντικατασταθεί από την τρέχουσα τιμή του κουμπιού συν τη μετατόπιση για ± τύπους συμβάντων. Εάν ένα σύμβολο κράτησης θέσης εμφανίζεται πολλές φορές σε μια περιγραφή/εντολή, όλες αυτές οι εμφανίσεις αντικαθίστανται από την τιμή.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: Commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Σημείωση: Οι εντολές μπορούν να ταξινομηθούν σε σειρά, διαχωρισμένες με ερωτηματικά όπως στο "&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;"
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: All characters given as documentation to a Serial Command action are sent as one string to the connected device. If the device can interpret this string as separate commands separated by semicolon this is fine. Otherwise you can use a Multiple Event referencing a number of event buttons (using a comma separated list of event button numbers as documentation string) where each of the referenced event buttons issues one of the commands via a corresponding Serial Command action. Those event buttons can be hidden thus having the same effect as if the Serial Command allowed a sequence of commands.
 </source>
         <translation>Σημείωση: Όλοι οι χαρακτήρες που δίνονται ως τεκμηρίωση για μια ενέργεια σειριακής εντολής αποστέλλονται ως μία συμβολοσειρά στη συνδεδεμένη συσκευή. Εάν η συσκευή μπορεί να ερμηνεύσει αυτήν τη συμβολοσειρά ως ξεχωριστές εντολές που χωρίζονται με ερωτηματικό, αυτό είναι εντάξει. Διαφορετικά, μπορείτε να χρησιμοποιήσετε ένα Πολλαπλό Συμβάν που αναφέρεται σε έναν αριθμό κουμπιών συμβάντων (χρησιμοποιώντας μια λίστα αριθμών κουμπιών συμβάντων διαχωρισμένων με κόμματα ως συμβολοσειρά τεκμηρίωσης), όπου καθένα από τα κουμπιά συμβάντος που αναφέρονται εκδίδει μία από τις εντολές μέσω μιας αντίστοιχης ενέργειας Σειριακής Εντολής. Αυτά τα κουμπιά συμβάντων μπορούν να κρυφτούν, έχοντας έτσι το ίδιο αποτέλεσμα όπως εάν η Σειριακή Εντολή επέτρεπε μια ακολουθία εντολών.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Σημείωση: Στις εντολές PHIDGET, η προαιρετική παράμετρος &lt;sn&gt; έχει τη μορφή &lt;hub_serial&gt;[:&lt;hub_port&gt;] επιτρέπει την αναφορά σε ένα συγκεκριμένο Phidget HUB με τον σειριακό αριθμό του και προαιρετικά προσδιορίζοντας τον αριθμό θύρας στην οποία είναι συνδεδεμένη η μονάδα διεύθυνσης .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In YOCTOPUCE commands, the optional parameter &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Σημείωση: Στις εντολές YOCTOPUCE, η προαιρετική παράμετρος &lt;sn&gt; περιέχει είτε τον σειριακό αριθμό των μονάδων είτε το όνομά της</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>Multiple Event</source>
         <translation>Πολλαπλα Συμβαντα</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>button numbers or sleep(&lt;float&gt;) separated by a comma: 1,2,sleep(2.5), 3..</source>
         <translation>αριθμοί κουμπιών ή sleep(&lt;float&gt;) που χωρίζονται με κόμμα: 1,2,sleep(2.5), 3..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>triggers other buttons</source>
         <translation>ενεργοποιεί άλλα κουμπιά</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventbuttons_help.py" line="174" />
-        <location filename="../help/eventbuttons_help.py" line="125" />
-        <location filename="../help/eventbuttons_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventbuttons_help.py" line="192" />
+        <location filename="../help/eventbuttons_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="120" />
         <source>variable holding the last state of the button pressed (1 or 0)</source>
         <translation>μεταβλητή που κρατά την τελευταία κατάσταση του κουμπιού πατημένο (1 ή 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="107" />
+        <location filename="../help/eventbuttons_help.py" line="125" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>Διαβάζει 1 καταχωρητή 16bit από το αναγνωριστικό συσκευής χρησιμοποιώντας τη συνάρτηση 3 (Ανάγνωση πολλαπλών καταχωρητών διατήρησης) που ερμηνεύεται ως μη προσημασμένος ακέραιος. Το αποτέλεσμα είναι συνδεδεμένο με το σύμβολο κράτησης θέσης `_` και επομένως μπορεί να προσπελαστεί σε μεταγενέστερες εντολές.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="137" />
         <source>write 16bit BCD encoded value to register of device with DeviceID</source>
         <translation>εγγραφή τιμής κωδικοποιημένης σε 16bit BCD στον καταχωρητή της συσκευής με DeviceID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. 
 Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Εισαγωγή διεύθυνσης δεδομένων: τιμή, π.χ. 4701: 1000 και sv είναι 100.
 Πάντα πολλαπλασιάζετε με 10 εάν η τιμή Μονάδα: 0.1 / ex 4719: 0 σταματά τη θέρμανση</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
         <source>variable holding the last result value</source>
         <translation>μεταβλητή που κρατά την τελευταία τιμή αποτελέσματος</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>p-i-d</source>
         <translation>π-ε-δ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>configures PID to the values &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</source>
         <translation>ρυθμίζει το PID στις τιμές &lt;p&gt;; &lt;i&gt;; &lt;d&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="179" />
         <source>PHIDGET HUB PWM Output ON port &lt;port&gt; to  &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM Έξοδος ON Θύρα &lt;θύρα&gt; σε &lt;τιμή&gt; σε [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="180" />
         <source>PHIDGET HUB PWM Output: toggles &lt;port&gt;</source>
         <translation>Έξοδος PWM PHIDGET HUB: εναλλάσσει τη &lt;θύρα&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="181" />
         <source>PHIDGET HUB PWM Output:  turn &lt;port&gt; ON for &lt;millis&gt; milliseconds</source>
         <translation>Έξοδος PWM PHIDGET HUB: ενεργοποιήστε τη &lt;θύρα&gt; για &lt;χιλιοστά του δευτερολέπτου</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for 5V and r=10 for 10V)</source>
         <translation>για ενότητες PHIDGET OUTPUT: ορίζει εύρος τάσης τάσης (r = 5 για 5V και r = 10 για 10V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventbuttons_help.py" line="202" />
         <source>write value where bits are replaced by those from orMask at positions where andMask bits are not set</source>
         <translation>τιμή εγγραφής όπου τα bits αντικαθίστανται από εκείνα του orMask σε θέσεις όπου τα bits καιMask δεν έχουν οριστεί</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Aillio R1 Command</source>
         <translation>Εντολή Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Sends PRS command</source>
         <translation>Στέλνει εντολή PRS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventbuttons_help.py" line="221" />
         <source>sets derivative filter size;  0 &lt;= n &lt; 6 (n:int)</source>
         <translation>ορίζει το μέγεθος του φίλτρου παραγώγου; 0 &lt;= n &lt; 6 (n:int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="222" />
         <source>sets derivative limit (Dlimit); n &gt;= 0</source>
         <translation>ορίζει το όριο παραγώγου (Dlimit); n &gt;= 0</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="223" />
         <source>sets integral limit factor; 0&lt;=n&lt;=1 (n:float)</source>
         <translation>ορίζει τον παράγοντα ορίου ολοκλήρωσης· 0&lt;=n&lt;=1 (n:float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventbuttons_help.py" line="224" />
         <source>toggles integral windup prevention</source>
         <translation>εναλλάσσει την ενσωματωμένη πρόληψη περιέλιξης</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="207" />
+        <location filename="../help/eventbuttons_help.py" line="225" />
         <source>toggles integral reset on target</source>
         <translation>εναλλάσσει την επαναφορά του ολοκληρωμένου στον στόχο</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventbuttons_help.py" line="244" />
         <source>sets button i to pressed if value of b is yes, true, t, or 1, otherwise to normal</source>
         <translation>ορίζει το κουμπί i να πατηθεί εάν η τιμή του b είναι ναι, true, t ή 1, διαφορετικά στο κανονικό</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventbuttons_help.py" line="245" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; sets calling button to “pressed” if argument is 1 or True</source>
         <translation>ενεργοποιεί το κουμπί &lt;όνομα&gt; από { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; ορίζει το κουμπί κλήσης σε "πατημένο" εάν το όρισμα είναι 1 ή True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventbuttons_help.py" line="247" />
         <source>sets button i to visible if value of b is yes, true, t, or 1, otherwise to hidden</source>
         <translation>ορίζει το κουμπί i ως ορατό εάν η τιμή του b είναι ναι, true, t ή 1, διαφορετικά σε κρυφή</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventbuttons_help.py" line="267" />
         <source>zooms the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Μεγεθύνει τον καμβά κατά συντελεστή &lt;x&gt; οριζόντια και κατά τον προαιρετικό &lt;y&gt; κάθετα. Η ρύθμιση &lt;y&gt; έχει από προεπιλογή την τιμή &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventbuttons_help.py" line="268" />
         <source>pans the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. A factor 0 does not apply any panning, a factor 1 moves by one full screen to the left/bottom, a factor -1 by one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Μετακινεί τον καμβά κατά συντελεστή &lt;x&gt; οριζόντια και κατά τον προαιρετικό &lt;y&gt; κατακόρυφα. Ένας συντελεστής 0 δεν εφαρμόζει καμία μετατόπιση, ένας συντελεστής 1 μετακινείται κατά μία πλήρη οθόνη προς τα αριστερά/κάτω, ένας συντελεστής -1 μετακινείται κατά μία πλήρη οθόνη προς τα δεξιά/πάνω. Το &lt;y&gt; έχει προεπιλεγμένη τιμή &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventbuttons_help.py" line="269" />
         <source>centers canvas and then applies panning according to the given x/y parameters in horizontal and vertical direction. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. If &lt;clamp&gt; is 0 the canvas is centered w.r.t. both axis limits. If not recording, and &lt;clamp&gt; i -1 the canvas is centered only horizontally wr.t. its x-axis limits and with clamp in {1,..,4} w.r.t. to both axis limits. While recording if &lt;clamp&gt; is -1 the canvas is centered horizontally to the current time, if 1 also centered to current BT, 2 current ET, 3 current BT RoR, 4 current ET RoR. &lt;clamp&gt; defaults to -1 if xy-cursor widget is clamped to any temp or RoR curve (z-key), 0 if zoom follow is OFF and xy-cursor not clamped, 1-4 if zoom follow is ON and xy-cursor not clamped, centering on the value zoom followed.</source>
         <translation>κεντράρει τον καμβά και στη συνέχεια εφαρμόζει μετατόπιση σύμφωνα με τις δεδομένες παραμέτρους x/y σε οριζόντια και κάθετη κατεύθυνση. 0: χωρίς μετατόπιση, 1: μετατόπιση του καμβά κατά μία πλήρη οθόνη προς τα αριστερά/κάτω, -1: μετατόπιση του καμβά κατά μία πλήρη οθόνη προς τα δεξιά/πάνω. Εάν το &lt;clamp&gt; είναι 0, ο καμβάς είναι κεντραρισμένος ως προς τα όρια και των δύο αξόνων. Εάν δεν γίνεται εγγραφή, και το &lt;clamp&gt; είναι -1, ο καμβάς είναι κεντραρισμένος μόνο οριζόντια ως προς τα όρια του άξονα x και με το clamp στο {1,..,4} ως προς τα όρια και των δύο αξόνων. Κατά την εγγραφή, εάν το &lt;clamp&gt; είναι -1, ο καμβάς είναι κεντραρισμένος οριζόντια ως προς την τρέχουσα ώρα, εάν το 1 είναι επίσης κεντραρισμένο ως προς την τρέχουσα BT, 2 τρέχον ET, 3 τρέχον BT RoR, 4 τρέχον ET RoR. Η &lt;clamp&gt; έχει προεπιλεγμένη τιμή -1 εάν το γραφικό στοιχείο xy-cursor είναι στερεωμένο σε οποιαδήποτε θερμοκρασία ή καμπύλη RoR (πλήκτρο z), 0 εάν η παρακολούθηση ζουμ είναι απενεργοποιημένη και ο xy-cursor δεν είναι στερεωμένος, 1-4 εάν η παρακολούθηση ζουμ είναι ενεργοποιημένη και ο xy-cursor δεν είναι στερεωμένος, κεντράροντας την τιμή ζουμ που ακολουθείται.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventbuttons_help.py" line="270" />
         <source>set xy cursor clamp mode (shortcut key z) to 0: off, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</source>
         <translation>ορίστε τη λειτουργία σύσφιξης κέρσορα xy (πλήκτρο συντόμευσης z) σε 0: απενεργοποιημένο, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventbuttons_help.py" line="271" />
         <source>enables/disables follow mode</source>
         <translation>ενεργοποιεί/απενεργοποιεί τη λειτουργία παρακολούθησης</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventbuttons_help.py" line="272" />
         <source>sets additional panning in horizontal and vertical direction, applied in follow mode after the centering. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Ορίζει επιπλέον μετατόπιση σε οριζόντια και κάθετη κατεύθυνση, η οποία εφαρμόζεται στη λειτουργία παρακολούθησης μετά το κεντράρισμα. 0: χωρίς μετατόπιση, 1: μετατόπιση καμβά κατά μία πλήρη οθόνη αριστερά/κάτω, -1: μετατόπιση καμβά κατά μία πλήρη οθόνη δεξιά/πάνω. Το &lt;y&gt; έχει προεπιλεγμένη τιμή &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventbuttons_help.py" line="273" />
         <source>toolbar home action</source>
         <translation>αρχική ενέργεια γραμμής εργαλείων</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventbuttons_help.py" line="274" />
         <source>toolbar back action</source>
         <translation>ενέργεια επιστροφής γραμμής εργαλείων</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventbuttons_help.py" line="275" />
         <source>toolbar forward action</source>
         <translation>ενέργεια προς τα εμπρός της γραμμής εργαλείων</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventbuttons_help.py" line="276" />
         <source>show/hides dashboard; without argument visibility is toggled</source>
         <translation>εμφάνιση/απόκρυψη πίνακα ελέγχου. χωρίς όρισμα η ορατότητα είναι ενεργοποιημένη</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="268" />
+        <location filename="../help/eventbuttons_help.py" line="286" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms, sn the optional modules serial number or logical name</source>
         <translation>για μονάδες YOCTOPUCE RC: με c: int το κανάλι, p: int τη θέση στόχου, το προαιρετικό t τη διάρκεια σε ms, sn τον προαιρετικό αριθμό σειρών ή λογικό όνομα</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="17" />
+        <location filename="../help/s7_help.py" line="35" />
         <source>S7 SETTINGS</source>
         <translation>ΡΥΘΜΙΣΕΙΣ S7</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="18" />
+        <location filename="../help/s7_help.py" line="36" />
         <source>The Siemens S7 is respecting the host IP and port.</source>
         <translation>Το Siemens S7 σέβεται την κεντρική διεύθυνση IP και τη θύρα.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="19" />
+        <location filename="../help/s7_help.py" line="37" />
         <source>The inputs 1+2 configure the S7 device, inputs 3+4 configure the S7_34 device and so on.
 Inputs with the area set to the empty input are turned off.</source>
         <translation>Οι είσοδοι 1 + 2 διαμορφώνουν τη συσκευή S7, οι είσοδοι 3 + 4 ρυθμίζουν τη συσκευή S7_34 και ούτω καθεξής.
 Οι είσοδοι με την περιοχή που έχει ρυθμιστεί στην κενή είσοδο είναι απενεργοποιημένες.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="20" />
+        <location filename="../help/s7_help.py" line="38" />
         <source>Factors 1/10 and 1/100 can be set as dividers to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Οι συντελεστές 1/10 και 1/100 μπορούν να οριστούν ως διαχωριστικά για την αναδημιουργία δεκαδικών πλωτών που μεταφέρονται ως ακέραιοι πολλαπλασιαζόμενοι επί 10 ή 100. Π.χ. μια τιμή 145.2 μπορεί να μεταδοθεί ως 1452, η οποία μετατρέπεται σε 145,2 από το διαχωριστικό 1/10.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="23" />
+        <location filename="../help/s7_help.py" line="41" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). S7 commands can be specified to turn the PID on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available S7 write commands.</source>
         <translation>Το παράθυρο διαλόγου Ελέγχου PID μπορεί να χειριστεί ένα συνδεδεμένο PID χρησιμοποιώντας τους δεδομένους καταχωρητές PID για να ορίσει τις παραμέτρους p-i-d και την καθορισμένη τιμή (SV). Οι εντολές S7 μπορούν να καθοριστούν για να ενεργοποιήσουν και να απενεργοποιήσουν το PID από αυτό το παράθυρο διαλόγου Ελέγχου PID. Ανατρέξτε στη σελίδα βοήθειας στο παράθυρο διαλόγου Συμβάντων για τεκμηρίωση των διαθέσιμων εντολών εγγραφής S7.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="24" />
+        <location filename="../help/s7_help.py" line="42" />
         <source>The Scan button opens a simple S7 scanner to search for data holding registers in the connected device.</source>
         <translation>Το κουμπί Σάρωση ανοίγει έναν απλό σαρωτή S7 για να αναζητήσει καταχωρητές που περιέχουν δεδομένα στη συνδεδεμένη συσκευή.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="25" />
+        <location filename="../help/s7_help.py" line="43" />
         <source>Refer to the User Manual of your S7 device for information specific to the setup required for your device.</source>
         <translation>Ανατρέξτε στο Εγχειρίδιο Χρήστη της συσκευής S7 σας για πληροφορίες σχετικά με την απαιτούμενη ρύθμιση της συσκευής σας.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="14" />
+        <location filename="../help/eventannotations_help.py" line="32" />
         <source>EVENT ANNOTATIONS</source>
         <translation>ΠΑΡΑΤΗΡΗΣΕΙΣ ΕΚΔΗΛΩΣΕΩΝ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Prefix Field</source>
         <translation>Πεδίο προθέματος</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Example</source>
         <translation>Παράδειγμα</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="18" />
+        <location filename="../help/eventannotations_help.py" line="36" />
         <source>The value of Event</source>
         <translation>Η αξία του συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/eventannotations_help.py" line="19" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/eventannotations_help.py" line="37" />
         <source>ET value</source>
         <translation>Τιμή ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/eventannotations_help.py" line="20" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/eventannotations_help.py" line="38" />
         <source>BT value</source>
         <translation>Τιμή BT</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="21" />
+        <location filename="../help/eventannotations_help.py" line="39" />
         <source>The Description field of the Event</source>
         <translation>Το πεδίο Περιγραφή του συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="22" />
+        <location filename="../help/eventannotations_help.py" line="40" />
         <source>The Type field of the Event</source>
         <translation>Το πεδίο Τύπος του συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="23" />
+        <location filename="../help/eventannotations_help.py" line="41" />
         <source>The value of the Slider Unit for this Event</source>
         <translation>Η τιμή της μονάδας ρυθμιστικού για αυτό το συμβάν</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="24" />
+        <location filename="../help/eventannotations_help.py" line="42" />
         <source>Number of seconds before or after CHARGE 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10067,7 +10067,7 @@ Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
 Εμφανίζει &amp;#39;*&amp;#39; όταν δεν υπάρχει συμβάν CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="25" />
+        <location filename="../help/eventannotations_help.py" line="43" />
         <source>Time before or after CHARGE in min:sec 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10076,7 +10076,7 @@ Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
 Εμφανίζει &amp;#39;*&amp;#39; όταν δεν υπάρχει συμβάν CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="26" />
+        <location filename="../help/eventannotations_help.py" line="44" />
         <source>Number of seconds before or after FCs 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10087,7 +10087,7 @@ Displays &amp;#39;*&amp;#39; when no FCs event exists</source>
 Εμφανίζει &amp;#39;*&amp;#39; όταν δεν υπάρχει συμβάν FC</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="27" />
+        <location filename="../help/eventannotations_help.py" line="45" />
         <source>Time after FCs in min:sec 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10098,7 +10098,7 @@ Displays &amp;#39;*&amp;#39; when no FCs event exists</source>
 Εμφανίζει &amp;#39;*&amp;#39; όταν δεν υπάρχει συμβάν FC</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="28" />
+        <location filename="../help/eventannotations_help.py" line="46" />
         <source>Number of seconds before FCs 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10109,7 +10109,7 @@ Displays &amp;#39;*&amp;#39; after FCs or when no FCs event exists</source>
 Εμφανίζει &amp;#39;*&amp;#39; μετά από FC ή όταν δεν υπάρχει συμβάν FC</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="29" />
+        <location filename="../help/eventannotations_help.py" line="47" />
         <source>Time before FCs  in min:sec 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10120,80 +10120,80 @@ Displays &amp;#39;*&amp;#39; after FCs or when no FCs event exists</source>
 Εμφανίζει &amp;#39;*&amp;#39; μετά από FC ή όταν δεν υπάρχει συμβάν FC</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="30" />
+        <location filename="../help/eventannotations_help.py" line="48" />
         <source>Development time ratio (percent). Note: DTR=0 before FCs 
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</source>
         <translation>Αναλογία χρόνου ανάπτυξης (ποσοστό). Σημείωση: DTR=0 πριν από FC
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="31" />
+        <location filename="../help/eventannotations_help.py" line="49" />
         <source>The degree symbol</source>
         <translation>Το σύμβολο βαθμού</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="32" />
+        <location filename="../help/eventannotations_help.py" line="50" />
         <source>Temperature mode (&amp;#39;C&amp;#39; or &amp;#39;F&amp;#39;)</source>
         <translation>Λειτουργία θερμοκρασίας (&amp; # 39; C &amp; # 39; ή &amp; # 39; F &amp; # 39;)</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="33" />
+        <location filename="../help/eventannotations_help.py" line="51" />
         <source>Degree symbol with Temperature mode</source>
         <translation>Σύμβολο βαθμού με λειτουργία θερμοκρασίας</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="34" />
+        <location filename="../help/eventannotations_help.py" line="52" />
         <source>ET RoR value
 Displays &amp;#39;--&amp;#39; when the RoR value is not available.</source>
         <translation>Τιμή ET RoR
 Εμφανίζει &amp; # 39; - &amp; # 39; όταν η τιμή RoR δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/eventannotations_help.py" line="53" />
         <source>BT RoR value
 Shows &amp;#39;--&amp;#39; when the RoR value Is not available.</source>
         <translation>Τιμή BT RoR
 Παραστάσεις &amp; # 39; - &amp; # 39; όταν η τιμή RoR δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="36" />
+        <location filename="../help/eventannotations_help.py" line="54" />
         <source>RoR units
 Shorthand for &amp;#39;~deg~mode/min&amp;#39;</source>
         <translation>Μονάδες RoR
 Συντομογραφία για &amp; # 39; ~ deg ~ mode / min &amp; # 39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="37" />
+        <location filename="../help/eventannotations_help.py" line="55" />
         <source>ET RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>ET RoR με μονάδες
 Το πεδίο αποκρύπτεται όταν η τιμή RoR δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="38" />
+        <location filename="../help/eventannotations_help.py" line="56" />
         <source>BT RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>BT RoR με μονάδες
 Το πεδίο αποκρύπτεται όταν η τιμή RoR δεν είναι διαθέσιμη.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="39" />
+        <location filename="../help/eventannotations_help.py" line="57" />
         <source>Quote symbol</source>
         <translation>Σύμβολο αποσπάσματος</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="40" />
+        <location filename="../help/eventannotations_help.py" line="58" />
         <source>Single quote symbol</source>
         <translation>Σύμβολο μεμονωμένης προσφοράς</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="123" />
-        <location filename="../help/eventannotations_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="141" />
+        <location filename="../help/eventannotations_help.py" line="61" />
         <source>EXAMPLES</source>
         <translation>ΠΑΡΑΔΕΙΓΜΑΤΑ</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="47" />
+        <location filename="../help/eventannotations_help.py" line="65" />
         <source>Assumptions:  The event value is 50.  In the case of Gas the value 50 corresponds to either 5.0kPh or 50%.  
 For a sensory milestone (see notes above) the value 50 corresponds to the "Hay" aroma.</source>
         <translation>Υποθέσεις: Η τιμή συμβάντος είναι 50. Στην περίπτωση του αερίου, η τιμή 50 αντιστοιχεί είτε σε 5,0kPh είτε σε 50%.
@@ -10201,62 +10201,62 @@ For a sensory milestone (see notes above) the value 50 corresponds to the "Hay" 
 Για ένα αισθητηριακό ορόσημο (βλ. σημειώσεις παραπάνω) η τιμή 50 αντιστοιχεί στο άρωμα "Σάι".</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Annotation Field</source>
         <translation>Πεδίο σχολιασμού</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Displays</source>
         <translation>Οθόνες</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas ~E @~Y2~degmode</source>
         <translation>Αέριο ~ E @ ~ Y2 ~ degmode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas 50 @340°F</source>
         <translation>Αέριο 50 @340°F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas ~E% @~Y2~mode</source>
         <translation>Λειτουργία αερίου ~ E% @ ~ Y2 ~</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas 50% @340F</source>
         <translation>Αέριο 50% @ 340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas ~E/10kPh @~Y2~mode</source>
         <translation>Λειτουργία αερίου ~ E / 10kPh @ ~ Y2 ~</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas 5.0kPh @340F</source>
         <translation>Αέριο 5.0kPh @ 340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas ~E/10kPh @~Y2~mode and ~R2~degmin</source>
         <translation>Λειτουργία αερίου ~ E / 10kPh @ ~ Y2 ~ και ~ R2 ~ degmin</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas 5.0kPh @340F and 32.8°F/min</source>
         <translation>Αέριο 5,0kPh @340F και 32,8°F/min</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</source>
         <translation>Αέριο ~ E% &amp; # 39; @ ~ Y2 ~ degmode &amp; # 39; '@ ~ DTR% DTR'</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Before FCs:
 Gas 50% @340 °F
 
@@ -10269,12 +10269,12 @@ Gas 50% @12% DTR</source>
 Αέριο 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs sec before FCs`&amp;#39;"@~DTR% DTR"</source>
         <translation>Αέριο ~ E% &amp; # 39; @ ~ Y2 ~ degmode`, ~ preFCs sec πριν FCs` &amp; # 39; '@ ~ DTR% DTR'</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>More than 90 seconds before FCs:
 Gas 50% @340 °F
 
@@ -10293,52 +10293,52 @@ Gas 50% @12% DTR</source>
 Αέριο 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>{20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} @~Y2~degmode</source>
         <translation>{20Fresh Cut Grass | 50Hay | 80 Ψωμί ψησίματος | 100A Point} @ ~ Y2 ~ degmode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>Hay @340 °F</source>
         <translation>Σανός @340 °F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="60" />
+        <location filename="../help/eventannotations_help.py" line="78" />
         <source>NOTES:</source>
         <translation>ΣΗΜΕΙΩΣΕΙΣ:</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="64" />
+        <location filename="../help/eventannotations_help.py" line="82" />
         <source>Event annotations apply only for &amp;#39;Step&amp;#39; and &amp;#39;Step+&amp;#39; Events settings</source>
         <translation>Οι σχολιασμοί συμβάντων ισχύουν μόνο για το &amp; # 39; Βήμα &amp; # 39; και &amp; # 39; Βήμα + &amp; # 39; Ρυθμίσεις εκδηλώσεων</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="65" />
+        <location filename="../help/eventannotations_help.py" line="83" />
         <source>Anything between double quotes " will show only after FCs. Example: "~E1 @~DTR%"</source>
         <translation>Οτιδήποτε ανάμεσα σε διπλά εισαγωγικά θα εμφανίζεται μόνο μετά από FC. Παράδειγμα: '~ E1 @ ~ DTR%'</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="66" />
+        <location filename="../help/eventannotations_help.py" line="84" />
         <source>Anything between single quotes &amp;#39; will show only before FCs. Example: &amp;#39;~E1 @~degmode&amp;#39;</source>
         <translation>Οτιδήποτε ανάμεσα σε μεμονωμένα εισαγωγικά &amp; # 39; θα εμφανίζεται μόνο πριν από τα FC. Παράδειγμα: &amp; # 39; ~ E1 @ ~ degmode &amp; # 39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="67" />
+        <location filename="../help/eventannotations_help.py" line="85" />
         <source>Anything between back ticks ` will show only within 90 seconds before FCs. Example: `~E1 `FCs~dFCs sec`</source>
         <translation>Οτιδήποτε ανάμεσα στα πίσω τσιμπούρια θα εμφανίζεται μόνο εντός 90 δευτερολέπτων πριν από τα FC. Παράδειγμα: '~ E1' FCs dFCs sec '</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="68" />
+        <location filename="../help/eventannotations_help.py" line="86" />
         <source>When combining back ticks with single or double quotes the back ticks should be inside the quotes.</source>
         <translation>Όταν συνδυάζετε τα τσιμπούρια με μεμονωμένα ή διπλά εισαγωγικά, τα πίσω τσιμπούρια πρέπει να βρίσκονται μέσα στα εισαγωγικά.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="69" />
+        <location filename="../help/eventannotations_help.py" line="87" />
         <source>Background event annotations can be seen during a roast when &amp;#39;Annotations&amp;#39; is checked in the Profile Background window.</source>
         <translation>Οι σχολιασμοί συμβάντος στο παρασκήνιο είναι ορατοί κατά τη διάρκεια ψησίματος όταν &amp; # 39; Σχολιασμοί &amp; # 39; είναι επιλεγμένο στο παράθυρο Προφίλ φόντου.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="70" />
+        <location filename="../help/eventannotations_help.py" line="88" />
         <source>Simple scaling of the event value is possible. Use a single math operator (&amp;#39;*&amp;#39;, &amp;#39;/&amp;#39;, &amp;#39;+&amp;#39; or &amp;#39;-&amp;#39;) immediately following the field name "E". For example: 
 &amp;#39;~E/10&amp;#39; will divide the E value by 10. 
 &amp;#39;~E+5&amp;#39; adds 5 to the the value of E.</source>
@@ -10347,7 +10347,7 @@ Gas 50% @12% DTR</source>
 &amp; # 39; ~ E + 5 &amp; # 39; προσθέτει 5 στην τιμή του E.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="71" />
+        <location filename="../help/eventannotations_help.py" line="89" />
         <source>Another style of annotations allows to replace an event&amp;#39;s numeric value with a text string, known as a nominal value. One example where this can be useful is when an event is used to record sensory milestones. The value 20 might be used for &amp;#39;Fresh Cut Grass&amp;#39; aroma, 50 for &amp;#39;Hay&amp;#39;, 80 for &amp;#39;Baking Bread&amp;#39;, and 100 to represent the &amp;#39;A Point&amp;#39;.  
 
 This form of annotation must be enclosed in curly brackets &amp;#39;{}&amp;#39;. Entries are numeric values immediately followed by their nominal representation text.  Entries are separated by the vertical bar &amp;#39;|&amp;#39;. The following Annotation string implements this example.   
@@ -10362,17 +10362,17 @@ Note that if the event value  does not match any value in the Annotation definit
 Σημειώστε ότι εάν η τιμή συμβάντος δεν ταιριάζει με καμία τιμή στον ορισμό σχολιασμού, θα επιστραφεί μια κενή συμβολοσειρά. Στο παραπάνω παράδειγμα, μια τιμή συμβάντος 30 θα επιστρέψει μια κενή συμβολοσειρά. Ο ευκολότερος τρόπος για να διασφαλίσετε ότι ταιριάζουν αυτές οι τιμές είναι να χρησιμοποιήσετε προσαρμοσμένα κουμπιά για το συμβάν.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="72" />
+        <location filename="../help/eventannotations_help.py" line="90" />
         <source>When annotations overlap to the point they can not be read, try reducing the value of the &amp;#39;Allowed Annotation Overlap&amp;#39; found on the Annotations configuration page.  The default value for this setting is 100%.</source>
         <translation>Όταν οι σχολιασμοί αλληλεπικαλύπτονται στο σημείο που δεν μπορούν να αναγνωστούν, δοκιμάστε να μειώσετε την τιμή της &amp; # 39; Επιτρεπόμενης επικάλυψης σχολιασμού βρέθηκαν στη σελίδα διαμόρφωσης σχολιασμών. Η προεπιλεγμένη τιμή για αυτήν τη ρύθμιση είναι 100%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="14" />
+        <location filename="../help/energy_help.py" line="32" />
         <source>Energy and CO2 Calculator</source>
         <translation>Υπολογιστής ενέργειας και CO2</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>The Energy tab displays a roast&amp;#39;s energy consumption.   CO2 emissions are also calculated to monitor the impact of the roasting operation.  Settings must be made for each energy load.  Loads are the main burners, motors and blowers, and an afterburner if one is used.  The energy used for pre-heating, between batch, and roaster cooling protocols are included in the calculations, and settings are available for them as well.
 
 Note that pre-heating and roaster cooling energy values are applied to the first roast of a roasting session.  Between batch energies are applied to every roast except the first.  Tick the "Between batches after Pre-Heating box to apply the between batch value to the first roast.
@@ -10385,112 +10385,112 @@ Follow the steps below to set the energy inputs for the roast machine and afterb
 Ακολουθήστε τα παρακάτω βήματα για να ρυθμίσετε τις εισροές ενέργειας για τη μηχανή ψησίματος και τον μετακαυστήρα.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>Blank entries  are the same as a zero entry.  Negative values are not allowed.</source>
         <translation>Οι κενές καταχωρήσεις είναι ίδιες με μια μηδενική καταχώρηση. Δεν επιτρέπονται αρνητικές τιμές.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="22" />
+        <location filename="../help/energy_help.py" line="40" />
         <source>Once you set up the Loads sub-tab and the Protocols sub-tab, it is a good idea to click "Save Defaults" on both  sub-tabs (they are saved separately).  When loading a profile with existing energy values, the profile settings will be read and will overwrite the values on the Loads and Profiles sub-tabs.  Having them saved as defaults allow for them to be quickly restored by clicking "Restore Defaults" on each sub-tab.</source>
         <translation>Αφού ρυθμίσετε τη δευτερεύουσα καρτέλα Φορτώσεις και τη δευτερεύουσα καρτέλα Πρωτόκολλα, είναι καλή ιδέα να κάνετε κλικ στην επιλογή "Αποθήκευση προεπιλογών" και στις δύο υποκαρτέλες (αποθηκεύονται χωριστά). Κατά τη φόρτωση ενός προφίλ με υπάρχουσες τιμές ενέργειας, οι ρυθμίσεις προφίλ θα διαβαστούν και θα αντικατασταθούν οι τιμές στις υποκαρτέλες Φορτία και Προφίλ. Η αποθήκευσή τους ως προεπιλογή επιτρέπει τη γρήγορη επαναφορά τους κάνοντας κλικ στην "Επαναφορά προεπιλογών" σε κάθε υποκαρτέλα.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="25" />
+        <location filename="../help/energy_help.py" line="43" />
         <source>1. Details Sub-Tab</source>
         <translation>1. Υποκαρτέλα Λεπτομέρειες</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="29" />
+        <location filename="../help/energy_help.py" line="47" />
         <source>This sub-tab shows a detailed table of the energy consumption and CO2 production data for the roast.  The values in this table are based on current Profile and the settings made on the Loads and Protocols sub-tabs.  Columns may be sorted by clicking on the column title.  To return to original sort click on the &amp;#39;Kind&amp;#39; column title.</source>
         <translation>Αυτή η υποκαρτέλα δείχνει έναν λεπτομερή πίνακα με τα δεδομένα κατανάλωσης ενέργειας και παραγωγής CO2 για το ψητό. Οι τιμές σε αυτόν τον πίνακα βασίζονται στο τρέχον προφίλ και στις ρυθμίσεις που έγιναν στις υποκαρτέλες Φορτώσεις και Πρωτόκολλα. Οι στήλες μπορούν να ταξινομηθούν κάνοντας κλικ στον τίτλο της στήλης. Για να επιστρέψετε στην αρχική ταξινόμηση, κάντε κλικ στο &amp;#39;Kind&amp;#39; τίτλος στήλης.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Results in</source>
         <translation>Αποτελέσματα σε</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Choose the energy units for the summary displays and the Details sub-tab.</source>
         <translation>Επιλέξτε τις ενεργειακές μονάδες για τις οθόνες σύνοψης και την υποκαρτέλα Λεπτομέρειες.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="36" />
+        <location filename="../help/energy_help.py" line="54" />
         <source>2. Loads Sub-Tab</source>
         <translation>2. Φορτώνει υπο-καρτέλα</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Begin by making entries on the Loads sub-tab  to define the sources of energy used by this roast. It might be a good idea to save those settings as defaults to be used to calculate the energy consumption of future roasts</source>
         <translation>Ξεκινήστε κάνοντας καταχωρίσεις στην υποκαρτέλα Φορτία για να ορίσετε τις πηγές ενέργειας που χρησιμοποιεί αυτό το ψητό. Ίσως θα ήταν καλή ιδέα να αποθηκεύσετε αυτές τις ρυθμίσεις ως προεπιλογές που θα χρησιμοποιηθούν για τον υπολογισμό της κατανάλωσης ενέργειας των μελλοντικών ψητών</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Power ratings for up to four energy loads may be entered.  Loads will be the main burners or heaters, motors and blowers, and the afterburner if one is used.  Enter one load per line.  Motors and blowers that run continuously may be aggregated and entered as one load.</source>
         <translation>Μπορούν να εισαχθούν βαθμολογίες ισχύος έως και τέσσερα ενεργειακά φορτία. Τα φορτία θα είναι οι κύριοι καυστήρες ή θερμαντήρες, κινητήρες και φυσητήρες, και ο καυστήρας αν χρησιμοποιείται. Εισαγάγετε ένα φορτίο ανά γραμμή. Οι κινητήρες και οι ανεμιστήρες που λειτουργούν συνεχώς μπορούν να συγκεντρωθούν και να εισαχθούν ως ένα φορτίο.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Loads are assumed to run continuously. Variable loads, such as the main burner setting, can be recorded in Artisan using one of the four special events.  The settings can be captured from a button, slider or in some cases read directly from the roaster.  The load setup allows linking a load to one of these events.  The energy calculator will then determine the setting percentage and the duration of the setting to calculate the energy consumed.</source>
         <translation>Τα φορτία υποτίθεται ότι λειτουργούν συνεχώς. Μεταβλητά φορτία, όπως η ρύθμιση του κύριου καυστήρα, μπορούν να καταγραφούν στο Artisan χρησιμοποιώντας ένα από τα τέσσερα ειδικά γεγονότα. Οι ρυθμίσεις μπορούν να ληφθούν από ένα κουμπί, ένα ρυθμιστικό ή σε ορισμένες περιπτώσεις να διαβαστούν απευθείας από το roaster. Η ρύθμιση φόρτωσης επιτρέπει τη σύνδεση ενός φορτίου σε ένα από αυτά τα συμβάντα. Στη συνέχεια, ο υπολογιστής ενέργειας θα καθορίσει το ποσοστό ρύθμισης και τη διάρκεια της ρύθμισης για τον υπολογισμό της κατανάλωσης ενέργειας.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Burner entries require knowing the power rating of the burner.  Roasting machine manufacturer&amp;#39;s typically provide this information.  If this information can not be found for your machine this table provides approximate values based on roaster capacities.  https://docs.artisan.tools/desktop/resources/ratings/</source>
         <translation>Οι καταχωρίσεις καυστήρων απαιτούν να γνωρίζετε την ονομαστική ισχύ του καυστήρα. Οι κατασκευαστές μηχανημάτων ψησίματος συνήθως παρέχουν αυτές τις πληροφορίες. Εάν δεν μπορείτε να βρείτε αυτές τις πληροφορίες για το μηχάνημά σας, αυτός ο πίνακας παρέχει κατά προσέγγιση τιμές με βάση τις χωρητικότητες του καυστήρα. https://docs.artisan.tools/desktop/resources/ratings/</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy Meters</source>
         <translation>Μετρητές Ενέργειας</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Artisan allows the direct reading of 2 energy meters to support the use of measured energy consumption values in place of estimated values defined by the Loads. These energy meters could measure gas or electricity. As an energy meter the instantaneous power reading must be accumulated over a period of time.  Energy readings are typically in kWh or BTU, though other units are supported.  Artisan will use the Meter reading at the start of recording and end of recording to calculate energy consumption for the roast batch.  Intermediate reads at major roast events are also used in presenting phase energy consumption.</source>
         <translation>Το Artisan επιτρέπει την άμεση ανάγνωση 2 μετρητών ενέργειας για να υποστηρίξει τη χρήση μετρούμενων τιμών κατανάλωσης ενέργειας αντί των εκτιμώμενων τιμών που ορίζονται από τα φορτία. Αυτοί οι μετρητές ενέργειας θα μπορούσαν να μετρήσουν αέριο ή ηλεκτρική ενέργεια. Ως μετρητής ενέργειας, η στιγμιαία ένδειξη ισχύος πρέπει να συσσωρεύεται σε μια χρονική περίοδο. Οι ενδείξεις ενέργειας είναι συνήθως σε kWh ή BTU, αν και υποστηρίζονται και άλλες μονάδες. Το Artisan θα χρησιμοποιήσει την ένδειξη του μετρητή στην αρχή και στο τέλος της καταγραφής για να υπολογίσει την κατανάλωση ενέργειας για την παρτίδα ψησίματος. Οι ενδιάμεσες ενδείξεις σε μεγάλα γεγονότα ψησίματος χρησιμοποιούνται επίσης για την παρουσίαση της κατανάλωσης ενέργειας φάσης.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy meter data must be recorded in an Extra Device (Config&gt;&gt; Devices&gt;&gt; Extra devices tab).  The Extra Device is then used as the Source for the meter in the Energy tab.  Connectivity to the meter is typically via MODBUS. Some devices, like the YoctoWatt, have direct connection support in Artisan.  The data recorded in the Extra Device must be scaled to one of the units supported in the Energy tab such as kWh, BTU, kJ, kCal or therms (thm).  For instance, an electricity meter that returns energy readings in Wh that must be scaled to kWh buy using the symbolic equation "x/1000".</source>
         <translation>Τα δεδομένα του μετρητή ενέργειας πρέπει να καταγράφονται σε μια Επιπλέον Συσκευή (Διαμόρφωση&gt;&gt; Συσκευές&gt;&gt; καρτέλα Επιπλέον συσκευές). Η Επιπλέον Συσκευή χρησιμοποιείται στη συνέχεια ως Πηγή για τον μετρητή στην καρτέλα Ενέργεια. Η σύνδεση με τον μετρητή γίνεται συνήθως μέσω MODBUS. Ορισμένες συσκευές, όπως το YoctoWatt, υποστηρίζουν άμεση σύνδεση στο Artisan. Τα δεδομένα που καταγράφονται στην Επιπλέον Συσκευή πρέπει να κλιμακωθούν σε μία από τις μονάδες που υποστηρίζονται στην καρτέλα Ενέργεια, όπως kWh, BTU, kJ, kCal ή θερμίδες (thm). Για παράδειγμα, ένας μετρητής ηλεκτρικού ρεύματος που επιστρέφει μετρήσεις ενέργειας σε Wh που πρέπει να κλιμακωθούν σε kWh χρησιμοποιώντας την συμβολική εξίσωση "x/1000".</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Label</source>
         <translation>Επιγραφή</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Enter your personal description for this burner.  Examples are &amp;#39;Main&amp;#39; and &amp;#39;Afterburner&amp;#39;.</source>
         <translation>Εισαγάγετε την προσωπική σας περιγραφή για αυτόν τον καυστήρα. Παραδείγματα είναι &amp; # 39; Κύρια &amp; # 39; και &amp; # 39; Afterburner &amp; # 39 ;.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>Rating</source>
         <translation>Εκτίμηση</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>This is the power rating of the load.  Choose the units in the next column.</source>
         <translation>Αυτή είναι η ονομαστική ισχύς του φορτίου. Επιλέξτε τις μονάδες στην επόμενη στήλη.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
+        <location filename="../help/energy_help.py" line="64" />
         <source>Select the appropriate power unit. Some manufacturers incorrectly use BTU.  In that case use BTU/h for the unit.</source>
         <translation>Επιλέξτε την κατάλληλη μονάδα ισχύος. Ορισμένοι κατασκευαστές χρησιμοποιούν λανθασμένα το BTU. Σε αυτήν την περίπτωση χρησιμοποιήστε BTU / h για τη μονάδα.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Fuel</source>
         <translation>Καύσιμα</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Select the type of fuel used by this load  &amp;#39;Elec&amp;#39; is assumed to be electricity generated from dirty coal.  There is a setting below to adjust for renewable clean energy sources.</source>
         <translation>Επιλέξτε τον τύπο καυσίμου που χρησιμοποιείται από αυτό το φορτίο &amp; # 39; Elec &amp; # 39; θεωρείται ότι παράγεται ηλεκτρισμός από βρώμικο άνθρακα. Υπάρχει μια ρύθμιση παρακάτω για προσαρμογή για ανανεώσιμες πηγές καθαρής ενέργειας.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
+        <location filename="../help/energy_help.py" line="66" />
         <source>Special Events are often used to record load settings, such as a burner setting, in the roast profile.  Select the Event that corresponds to the load setting here.  
 
 When blank the load is assumed to be at a constant setting, which is the percent &amp;#39;Value 100%&amp;#39; multiplied by the rating.  A 10 kW load at &amp;#39;100% Value&amp;#39;= 60 would thus be 10 kW * 60% = 6 kW. Continuous loads are typically motors and blowers and the afterburner.</source>
@@ -10499,150 +10499,150 @@ When blank the load is assumed to be at a constant setting, which is the percent
 Όταν είναι κενό, το φορτίο θεωρείται ότι βρίσκεται σε σταθερή ρύθμιση, που είναι το ποσοστό &amp; # 39; Τιμή 100% &amp; # 39; πολλαπλασιάζεται με την βαθμολογία. Ένα φορτίο 10 kW σε &amp; # 39; 100% Value &amp; # 39; = 60 θα ήταν συνεπώς 10 kW * 60% = 6 kW. Τα συνεχή φορτία είναι συνήθως κινητήρες και φυσητήρες και το καυστήρα.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>Pressure %</source>
         <translation>Πίεση%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>For gas loads tick this box when  the readings are made in units of pressure.  Some roasters and some controllers provide readings in heat energy.  When the readings are made in heat energy leave this box unticked.</source>
         <translation>Για φορτία αερίου σημειώστε αυτό το πλαίσιο όταν οι μετρήσεις γίνονται σε μονάδες πίεσης. Ορισμένοι roasters και μερικοί ελεγκτές παρέχουν μετρήσεις σε θερμική ενέργεια. Όταν οι μετρήσεις γίνονται σε θερμική ενέργεια, αφήστε αυτό το κουτί άκαρδο.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>Value 0%</source>
         <translation>Αξία 0%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>When an Event is selected in the previous column this value can be set to match the 0% burner setting to the event setting.  In most cases a 0 Event value will correspond to the 0% load setting.</source>
         <translation>Όταν έχει επιλεγεί ένα συμβάν στην προηγούμενη στήλη, αυτή η τιμή μπορεί να ρυθμιστεί ώστε να ταιριάζει με τη ρύθμιση εγγραφής 0% με τη ρύθμιση συμβάντος. Στις περισσότερες περιπτώσεις μια τιμή συμβάντος 0 αντιστοιχεί στη ρύθμιση φόρτωσης 0%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>Value 100%</source>
         <translation>Αξία 100%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>When an Event is selected this value can be set to match the 100% load setting to the event setting.  This is useful when the 100% load setting is recorded as a different number in the Event.  For instance, maybe the burner event is recorded as 10x the kPa reading on the gas manometer.  An event value of 35 is recoded to signify 3.5 kPa, which is 50% pressure.  If the 100% burner setting corresponds to 7 kPa then the &amp;#39;Value 100%&amp;#39; should be set to 70, which is 7 * 10  = 70.  Thus 3.5 kPa will be seen by he energy calculator as 50%.  For pressure readings be sure to tick the Pressure box.  Heat energy readings are normally 0%-100% and do not require any adjustment to this  setting.</source>
         <translation>Όταν επιλεγεί ένα συμβάν, αυτή η τιμή μπορεί να ρυθμιστεί ώστε να ταιριάζει με τη ρύθμιση φόρτωσης 100% με τη ρύθμιση συμβάντος. Αυτό είναι χρήσιμο όταν η ρύθμιση φόρτωσης 100% καταγράφεται ως διαφορετικός αριθμός στο συμβάν. Για παράδειγμα, ίσως το συμβάν του καυστήρα να καταγράφεται ως 10x η ανάγνωση kPa στο μανόμετρο αερίου. Μια τιμή συμβάντος 35 κωδικοποιείται για να δηλώσει 3,5 kPa, η οποία είναι 50% πίεση. Εάν η ρύθμιση του 100% του καυστήρα αντιστοιχεί σε 7 kPa, τότε η &amp; # 39; Τιμή 100% &amp; # 39; θα πρέπει να οριστεί σε 70, που είναι 7 * 10 = 70. Έτσι 3,5 kPa θα θεωρηθεί από τον υπολογιστή της ενέργειας ως 50%. Για μετρήσεις πίεσης, βεβαιωθείτε ότι έχετε επιλέξει το πλαίσιο πίεσης. Οι μετρήσεις θερμικής ενέργειας είναι συνήθως 0% -100% και δεν απαιτούν καμία προσαρμογή σε αυτήν τη ρύθμιση.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>Meter Label</source>
         <translation>Ετικέτα μετρητή</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>A user defined label for the meter.</source>
         <translation>Μια ετικέτα καθορισμένη από το χρήστη για το μετρητή.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>Meter Unit</source>
         <translation>Μονάδα μετρητή</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>The energy unit for the data read from the Extra Device.</source>
         <translation>Η μονάδα ενέργειας για τα δεδομένα που διαβάζονται από την Extra Device.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>Meter Type</source>
         <translation>Τύπος μετρητή</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>The type of fuel measured by this meter.</source>
         <translation>Ο τύπος καυσίμου που μετράται με αυτόν τον μετρητή.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>Meter Source</source>
         <translation>Πηγή μετρητή</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>The Extra Device holding the scaled energy data.</source>
         <translation>Η πρόσθετη συσκευή που περιέχει τα δεδομένα της κλίμακας ενέργειας.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>Electric Energy Mix</source>
         <translation>Μείγμα ηλεκτρικής ενέργειας</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>This setting allows to set a mix of renewable energy that sources the electric loads.  0% assumes all the energy comes from burning dirty coal and maximizes the CO2 in the calculations.  100% assumes the energy comes only from renewable sources with no CO2 produced.</source>
         <translation>Αυτή η ρύθμιση επιτρέπει τη ρύθμιση ενός συνδυασμού ανανεώσιμων πηγών ενέργειας που τροφοδοτεί τα ηλεκτρικά φορτία. Το 0% υποθέτει ότι όλη η ενέργεια προέρχεται από την καύση βρώμικου άνθρακα και μεγιστοποιεί το CO2 στους υπολογισμούς. Το 100% υποθέτει ότι η ενέργεια προέρχεται μόνο από ανανεώσιμες πηγές χωρίς να παράγεται CO2.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>Gas Energy Mix</source>
         <translation>Ενεργειακό Μίγμα Αερίου</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>This setting allows to set a mix of bio gas in the NG source.  0% thus means no bio gas.  100% bio gas is estimated to reduce GHG emissions by approximately 24%.</source>
         <translation>Αυτή η ρύθμιση επιτρέπει τη ρύθμιση ενός μείγματος βιοαερίου στην πηγή φυσικού αερίου.  Επομένως, το 0% σημαίνει ότι δεν υπάρχει βιοαέριο.  Το 100% βιοαέριο εκτιμάται ότι μειώνει τις εκπομπές GHG κατά περίπου 24%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="95" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Save Defaults</source>
         <translation>Αποθήκευση προεπιλογών</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later. The default values will be stored when saving settings (Help&gt;Save Settings) to a file.</source>
         <translation>Αποθηκεύει τις τρέχουσες ρυθμίσεις σε αυτήν την υποκαρτέλα ως προεπιλογές, για να ανακληθούν αργότερα. Οι προεπιλεγμένες τιμές θα αποθηκευτούν κατά την αποθήκευση των ρυθμίσεων (Βοήθεια&gt;Αποθήκευση ρυθμίσεων) σε ένα αρχείο.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Restore Defaults</source>
         <translation>Επαναφέρετε τις προεπιλογές</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Overwrites the values on this sub-tab with those stored as the defaults.  When a profile with energy settings is opened, the values on this tab will be read from the profile.   They will be overwritten when clicking Restore Defaults.</source>
         <translation>Αντικαθιστά τις τιμές σε αυτήν την υποκαρτέλα με αυτές που είναι αποθηκευμένες ως προεπιλογές. Όταν ανοίγει ένα προφίλ με ρυθμίσεις ενέργειας, οι τιμές σε αυτήν την καρτέλα θα διαβάζονται από το προφίλ. Θα αντικατασταθούν όταν κάνετε κλικ στο Restore Defaults.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="62" />
+        <location filename="../help/energy_help.py" line="80" />
         <source>3. Protocol Sub-Tab</source>
         <translation>3. Υποκαρτέλα Πρωτοκόλλου</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Protocol settings allow including Pre-Heating, Between Batch (BBP) and Cooling protocol energy consumption.  There are two ways to specify these values.  The first assumes a constant load setting for a defined period of time.  An example for pre-heating is to set a Duration of 45:00 (45 minutes) at 30% Burner setting.  Percentages must be entered with the percent sign (30%).  When a percentage is entered  a corresponding Duration must be entered.</source>
         <translation>Οι ρυθμίσεις πρωτοκόλλου επιτρέπουν τη συμπερίληψη της κατανάλωσης ενέργειας του πρωτοκόλλου προθέρμανσης, μεταξύ παρτίδας (BBP) και ψύξης. Υπάρχουν δύο τρόποι για να καθορίσετε αυτές τις τιμές. Το πρώτο προϋποθέτει μια σταθερή ρύθμιση φορτίου για μια καθορισμένη χρονική περίοδο. Ένα παράδειγμα προθέρμανσης είναι να ρυθμίσετε τη Διάρκεια 45:00 (45 λεπτά) στη ρύθμιση καυστήρα 30%. Τα ποσοστά πρέπει να εισαχθούν με το σύμβολο ποσοστού (30%). Όταν εισαχθεί ένα ποσοστό, πρέπει να εισαχθεί η αντίστοιχη Διάρκεια.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The second type of entry is a "measured" energy value.  This can be any value greater than 1.0.  Artisan can inspect the open profile to determine energy values for each Load that is associated with an Event on the Loads sub-tab.  Click the [...] button for each Protocol to auto fill the Measured Energy fields.   The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Ο δεύτερος τύπος καταχώρισης είναι μια «μετρημένη» ενεργειακή τιμή. Αυτή μπορεί να είναι οποιαδήποτε τιμή μεγαλύτερη από 1,0. Ο Artisan μπορεί να επιθεωρήσει το ανοιχτό προφίλ για να προσδιορίσει τις τιμές ενέργειας για κάθε Φορτίο που σχετίζεται με ένα Συμβάν στην υποκαρτέλα Φορτία. Κάντε κλικ στο κουμπί [...] για κάθε Πρωτόκολλο για να συμπληρώσετε αυτόματα τα πεδία Μετρημένης Ενέργειας. Οι μετρήσεις Artisan για προθέρμανση και μεταξύ παρτίδων γίνονται από την αρχή του προφίλ μέχρι τη ΦΟΡΤΙΣΗ. Εάν δεν υπάρχει συμβάν CHARGE, η μέτρηση είναι από την αρχή έως το τέλος του προφίλ. Οι τιμές που μετρήθηκαν για Προθέρμανση και Μεταξύ παρτίδων είναι οι ίδιες. Βεβαιωθείτε ότι δεν χρησιμοποιείτε το ίδιο προφίλ για να εισαγάγετε και τις δύο τιμές. Η ενέργεια ψύξης μετράται από το DROP έως το τέλος του προφίλ. Εάν δεν υπάρχει συμβάν DROP, η μέτρηση ξεκινά στο CHARGE. Εάν δεν υπάρχει συμβάν CHARGE, η μέτρηση είναι από την αρχή έως το τέλος του προφίλ.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>To use the Artisan energy measurement feature you will need to record one or more profiles that include the protocol of interest.  For example, to measure the Pre-Heating energy, START recording when the roaster is turned on.  Let Artisan record the entire pre-heating procedure.  At the end of the pre-heating you can either STOP recording the profile or go forward with the roast.  The CHARGE event will mark the end of pre-heating when Artisan measures the pre-heat energy.  Similarly a Between Batches protocol can be recorded with START followed by a normal roast.  A Cooling protocol would be captured by not turning the Artisan recording OFF until the roaster is fully cooled.</source>
         <translation>Για να χρησιμοποιήσετε τη δυνατότητα μέτρησης ενέργειας Artisan, θα πρέπει να καταγράψετε ένα ή περισσότερα προφίλ που περιλαμβάνουν το πρωτόκολλο ενδιαφέροντος. Για παράδειγμα, για τη μέτρηση της ενέργειας προθέρμανσης, ξεκινήστε την εγγραφή όταν είναι ενεργοποιημένο το roaster. Αφήστε τον Artisan να καταγράψει ολόκληρη τη διαδικασία προθέρμανσης. Στο τέλος της προθέρμανσης μπορείτε είτε να σταματήσετε την καταγραφή του προφίλ είτε να προχωρήσετε με το ψητό. Η εκδήλωση CHARGE θα σηματοδοτήσει το τέλος της προθέρμανσης όταν ο Artisan μετρά την ενέργεια προθέρμανσης. Παρομοίως, ένα πρωτόκολλο μεταξύ παρτίδων μπορεί να καταγραφεί με START ακολουθούμενο από ένα κανονικό ψητό. Ένα πρωτόκολλο ψύξης θα καταγραφόταν χωρίς να απενεργοποιήσετε την εγγραφή Artisan έως ότου κρυώσει πλήρως το roaster.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Οι τεχνικές μετρήσεις για προθέρμανση και μεταξύ παρτίδων πραγματοποιούνται από την αρχή του προφίλ έως το CHARGE. Εάν δεν υπάρχει συμβάν CHARGE, η μέτρηση γίνεται από την αρχή έως το τέλος του προφίλ. Οι τιμές που μετρήθηκαν για προθέρμανση και μεταξύ παρτίδων είναι οι ίδιες. Βεβαιωθείτε ότι δεν χρησιμοποιείτε το ίδιο προφίλ για να εισαγάγετε και τις δύο τιμές. Η ενέργεια ψύξης μετράται από DROP έως το τέλος του προφίλ. Εάν δεν υπάρχει συμβάν DROP, η μέτρηση ξεκινά στο CHARGE. Εάν δεν υπάρχει συμβάν CHARGE, η μέτρηση γίνεται από την αρχή έως το τέλος του προφίλ.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>Pre-Heating</source>
         <translation>Προθέρμανση</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>This row sets the values for pre-heating energy.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10651,12 +10651,12 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Η ενέργεια προθέρμανσης εφαρμόζεται μόνο στην πρώτη παρτίδα μιας συνεδρία ψησίματος.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>Between Batches</source>
         <translation>Μεταξύ παρτίδων</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>This row sets the values for between batches protocol for the roasting session.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Between Batches energy is applied to each batch of the roasting session, except the first batch.  Tick the &amp;#39;Between Batches after Pre-Heating&amp;#39; box to apply Between Batches energies to the first batch of the session too.</source>
@@ -10665,12 +10665,12 @@ Between Batches energy is applied to each batch of the roasting session, except 
 Μεταξύ παρτίδων εφαρμόζεται ενέργεια σε κάθε παρτίδα της περιόδου ψησίματος, εκτός από την πρώτη παρτίδα. Επιλέξτε το &amp; # 39; Μεταξύ παρτίδων μετά την προθέρμανση &amp; # 39; πλαίσιο για να εφαρμόσετε ενέργεια μεταξύ παρτίδων και στην πρώτη παρτίδα της συνεδρίας.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>Cooling</source>
         <translation>Ψύξη</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>This row sets the values for the energy used for cooling.  Most common loads are motors and blowers that consume energy during the roaster cool down period.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10679,1143 +10679,1143 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Η ενέργεια προθέρμανσης εφαρμόζεται μόνο στην πρώτη παρτίδα μιας συνεδρία ψησίματος.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>Duration</source>
         <translation>Διάρκεια</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>The length (mm:ss) of protocol.  It is used with a burner&amp;#39;s percentage setting to calculate the energy consumed  by that burner.  When a percentage entry is made for the burner, the Duration field must be set.</source>
         <translation>Το μήκος (mm: ss) του πρωτοκόλλου. Χρησιμοποιείται με τη ρύθμιση ποσοστού καυστήρα για τον υπολογισμό της ενέργειας που καταναλώνεται από αυτόν τον καυστήρα. Όταν γίνεται μια καταχώριση ποσοστού για τον καυστήρα, πρέπει να οριστεί το πεδίο Διάρκεια.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>Measured Energy or Output %</source>
         <translation>Μέτρηση ενέργειας ή% εξόδου</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>The value is either the measured energy for the protocol or the burner constant percentage setting for the length of the Duration field.</source>
         <translation>Η τιμή είναι είτε η μετρούμενη ενέργεια για το πρωτόκολλο είτε η σταθερή ποσοστιαία ρύθμιση καυστήρα για το μήκος του πεδίου Διάρκεια.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Measure Profile [...]</source>
         <translation>Μέτρο προφίλ [...]</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Energy is measured from the open profile for each load where an event is specified on the Loads tab.  Click OK to auto fill in the associated Measured Energy field.</source>
         <translation>Η ενέργεια μετριέται από το ανοιχτό προφίλ για κάθε φορτίο όπου ένα συμβάν καθορίζεται στην καρτέλα Φόρτωση. Κάντε κλικ στο OK για αυτόματη συμπλήρωση του σχετικού πεδίου Μέτρησης Ενέργειας.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>Between Batches after Pre-Heating</source>
         <translation>Μεταξύ παρτίδων μετά την προθέρμανση</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>This box should be ticked when a Between Batches protocol run is done after the Pre-heating and before the roast.</source>
         <translation>Αυτό το πλαίσιο πρέπει να σημειωθεί όταν εκτελείται η εκτέλεση πρωτοκόλλου μεταξύ παρτίδων μετά την προθέρμανση και πριν από το ψήσιμο.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
+        <location filename="../help/energy_help.py" line="95" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later.  The default values will be stored when saving settings (Help&gt;Save Settings) to a file.  </source>
         <translation>Αποθηκεύει τις τρέχουσες ρυθμίσεις σε αυτήν την υποκαρτέλα ως προεπιλογές για ανάκληση αργότερα. Οι προεπιλεγμένες τιμές θα αποθηκευτούν κατά την αποθήκευση ρυθμίσεων (Βοήθεια&gt;Αποθήκευση ρυθμίσεων) σε ένα αρχείο.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="14" />
+        <location filename="../help/autosave_help.py" line="32" />
         <source>AUTOSAVE DIALOG</source>
         <translation>ΔΙΑΛΟΓΟΣ AUTOSAVE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="35" />
         <source>Dialog Field</source>
         <translation>Πεδίο διαλόγου</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Autosave [a]</source>
         <translation>Αυτόματη αποθήκευση [a]</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Turn Autosave ON or OFF.  When sampling, the keyboard &amp;#39;a&amp;#39; will save the profile at that moment.
 NOTE: Files with the same file name will be silently overwritten.  Use ~currdatetime in the file name prefix to get unique file names.</source>
         <translation>Ενεργοποιήστε ή απενεργοποιήστε την αυτόματη αποθήκευση. Κατά τη δειγματοληψία, το πληκτρολόγιο &amp; # 39; a &amp; # 39; θα αποθηκεύσει το προφίλ εκείνη τη στιγμή.
 ΣΗΜΕΙΩΣΗ: Τα αρχεία με το ίδιο όνομα αρχείου θα αντικατασταθούν σιωπηλά. Χρησιμοποιήστε το ~ currdatetime στο πρόθεμα ονόματος αρχείου για να λάβετε μοναδικά ονόματα αρχείων.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>Add to recent file list</source>
         <translation>Προσθήκη στην πρόσφατη λίστα αρχείων</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>When checked, Autosaved files will be added to the Files&gt;&gt; Open Recent files list.</source>
         <translation>Όταν επιλεγεί, τα Αυτόματα αποθηκευμένα αρχεία θα προστεθούν στη λίστα Αρχεία &gt;&gt; Άνοιγμα πρόσφατων αρχείων.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>File Name Prefix</source>
         <translation>Πρόθεμα ονόματος αρχείου</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>Defines the file name to use for Autosave.  See the Autosave Fields section below.</source>
         <translation>Ορίζει το όνομα αρχείου που θα χρησιμοποιηθεί για την Αυτόματη αποθήκευση. Δείτε την ενότητα Autosave Fields παρακάτω.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Preview:</source>
         <translation>Προεπισκόπηση:</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Shows an example of the file name based on the File Name Prefix field.
 A &amp;#39;While Recording:&amp;#39; example will also be shown if the file name will be different when the scope is sampling.</source>
         <translation>Εμφανίζει ένα παράδειγμα του ονόματος αρχείου με βάση το πεδίο Πρόθεμα ονόματος αρχείου.
 A &amp; # 39; Κατά την εγγραφή: &amp; # 39; Το παράδειγμα θα εμφανιστεί επίσης εάν το όνομα του αρχείου θα είναι διαφορετικό κατά τη δειγματοληψία.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Path</source>
         <translation>Μονοπάτι</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Where to store the Autosaved files.</source>
         <translation>Πού να αποθηκεύσετε τα αυτόματα αποθηκευμένα αρχεία.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Save Also</source>
         <translation>Αποθήκευση επίσης</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Allows to save an additional file.  Choose the file type from the pull-down menu.</source>
         <translation>Επιτρέπει την αποθήκευση ενός πρόσθετου αρχείου. Επιλέξτε τον τύπο αρχείου από το αναπτυσσόμενο μενού.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
+        <location filename="../help/autosave_help.py" line="42" />
         <source>Where to store the additional files.</source>
         <translation>Πού να αποθηκεύσετε τα πρόσθετα αρχεία.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="27" />
+        <location filename="../help/autosave_help.py" line="45" />
         <source>AUTOSAVE FIELDS</source>
         <translation>ΠΕΔΙΑ ΑΥΤΟΚΙΝΗΤΟΥ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="31" />
+        <location filename="../help/autosave_help.py" line="49" />
         <source>The batch prefix set in Config&gt;Batch&gt;Prefix</source>
         <translation>Το πρόθεμα παρτίδας ορίστηκε στο Config&gt; Batch&gt; Πρόθεμα</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="32" />
+        <location filename="../help/autosave_help.py" line="50" />
         <source>The current batch number</source>
         <translation>Ο τρέχων αριθμός παρτίδας</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="33" />
+        <location filename="../help/autosave_help.py" line="51" />
         <source>Same as "~batchprefix~batchnum"</source>
         <translation>Ίδιο με το '~ batchprefix ~ batchnum'</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="34" />
+        <location filename="../help/autosave_help.py" line="52" />
         <source>The current batch position, or "Roast of the Day"</source>
         <translation>Η τρέχουσα θέση παρτίδας ή 'Ψητό της ημέρας'</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/autosave_help.py" line="53" />
         <source>Same as Batch field in Roast Properties
 "~batchprefix~batchnum (~batchposition)"</source>
         <translation>Το ίδιο με το πεδίο Batch στο Roast Properties
 '~ batchprefix ~ batchnum (~ batchposition)'</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="36" />
+        <location filename="../help/autosave_help.py" line="54" />
         <source>From Roast&gt;Properties&gt;Title</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Τίτλος</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="37" />
+        <location filename="../help/autosave_help.py" line="55" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Beans field.
 From Roast&gt;Properties&gt;Beans</source>
         <translation>Αντικαταστήστε το "nn" με 10, 15, 20, 25 ή 30 για να εμφανίσετε τους πρώτους χαρακτήρες "nn" του πεδίου Beans.
 Από Ψητό&gt;Ιδιότητες&gt;Φασόλια</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="38" />
+        <location filename="../help/autosave_help.py" line="56" />
         <source>The entire first line From Roast&gt;Properties&gt;Beans</source>
         <translation>Ολόκληρη η πρώτη γραμμή Από το ψητό&gt; Ιδιότητες&gt; φασόλια</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="39" />
+        <location filename="../help/autosave_help.py" line="57" />
         <source>Roast date in format yy-MM-dd</source>
         <translation>Ημερομηνία ψητού σε μορφή yy-MM-dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="40" />
+        <location filename="../help/autosave_help.py" line="58" />
         <source>Roast date in format yyyy-MM-dd</source>
         <translation>Ημερομηνία ψητού σε μορφή yyyy-MM-dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="41" />
+        <location filename="../help/autosave_help.py" line="59" />
         <source>Roast time in format hhmm</source>
         <translation>Χρόνος ψητού σε μορφή hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="60" />
         <source>Roast date and time in format yy-MM-dd_hhmm</source>
         <translation>Ημερομηνία και ώρα ψητού σε μορφή yy-MM-dd_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="61" />
         <source>Roast date and time in format yyyy-MM-dd_hhmm</source>
         <translation>Ημερομηνία και ώρα ψητού σε μορφή yyyy-MM-dd_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="44" />
+        <location filename="../help/autosave_help.py" line="62" />
         <source>Roast year in format yyyy</source>
         <translation>Έτος ψητού σε μορφή yyyy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="45" />
+        <location filename="../help/autosave_help.py" line="63" />
         <source>Roast year in format yy</source>
         <translation>Έτος ψητού σε μορφή yy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="46" />
+        <location filename="../help/autosave_help.py" line="64" />
         <source>Roast month in format MMM (localized)</source>
         <translation>Ψητό μήνα σε μορφή MMM (μεταφρασμένο)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="47" />
+        <location filename="../help/autosave_help.py" line="65" />
         <source>Roast month in format MM</source>
         <translation>Ψητός μήνας σε μορφή MM</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/autosave_help.py" line="66" />
         <source>Roast day in format ddd (localized)</source>
         <translation>Ημέρα ψητού σε μορφή ddd (μεταφρασμένη)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="49" />
+        <location filename="../help/autosave_help.py" line="67" />
         <source>Roast day in format dd</source>
         <translation>Ημέρα ψητού σε μορφή dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="50" />
+        <location filename="../help/autosave_help.py" line="68" />
         <source>Roast hour in format hh</source>
         <translation>Ώρα ψητού σε μορφή hh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="51" />
+        <location filename="../help/autosave_help.py" line="69" />
         <source>Roast minute in format mm</source>
         <translation>Λεπτό ψητού σε μορφή mm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="52" />
+        <location filename="../help/autosave_help.py" line="70" />
         <source>Current date and time with seconds in format yy-MM-dd_hhmmss. Not the same as roast time.</source>
         <translation>Τρέχουσα ημερομηνία και ώρα με δευτερόλεπτα σε μορφή εε-μμ-ηη_ωωμμδδ. Δεν είναι το ίδιο με την ώρα ψησίματος.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="53" />
+        <location filename="../help/autosave_help.py" line="71" />
         <source>From Roast&gt;Properties&gt;Operator</source>
         <translation>Από Roast&gt; Properties&gt; Operator</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="54" />
+        <location filename="../help/autosave_help.py" line="72" />
         <source>From Roast&gt;Properties&gt;Organization</source>
         <translation>Από Roast&gt; Properties&gt; Organization</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="55" />
+        <location filename="../help/autosave_help.py" line="73" />
         <source>From Roast&gt;Properties&gt;Machine</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Μηχάνημα</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="56" />
+        <location filename="../help/autosave_help.py" line="74" />
         <source>From Roast&gt;Properties&gt;Weight Green</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Βάρος πράσινο</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="57" />
+        <location filename="../help/autosave_help.py" line="75" />
         <source>From Roast&gt;Properties&gt;Weight Roasted</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Βάρος ψητό</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="58" />
+        <location filename="../help/autosave_help.py" line="76" />
         <source>From Roast&gt;Properties&gt;Weight</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Βάρος</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="59" />
+        <location filename="../help/autosave_help.py" line="77" />
         <source>Calculated weight loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Υπολογισμένη απώλεια βάρους σε ποσοστό (το σύμβολο "-" δεν εμφανίζεται, μπορεί να προστεθεί χειροκίνητα μπροστά από το χωράφι, εάν θέλετε)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="60" />
+        <location filename="../help/autosave_help.py" line="78" />
         <source>From Roast&gt;Properties&gt;Volume Green</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Πράσινος τόμος</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="79" />
         <source>From Roast&gt;Properties&gt;Volume Roasted</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Ψητό όγκο</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="62" />
+        <location filename="../help/autosave_help.py" line="80" />
         <source>From Roast&gt;Properties&gt;Volume</source>
         <translation>Από Roast&gt; Properties&gt; Volume</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="63" />
+        <location filename="../help/autosave_help.py" line="81" />
         <source>Calculated volume gain in percent</source>
         <translation>Υπολογιζόμενη αύξηση όγκου σε ποσοστό</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="64" />
+        <location filename="../help/autosave_help.py" line="82" />
         <source>From Roast&gt;Properties&gt;Density Green</source>
         <translation>Από Roast&gt; Properties&gt; Density Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="65" />
+        <location filename="../help/autosave_help.py" line="83" />
         <source>From Roast&gt;Properties&gt;Density Roasted</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Ψητό πυκνότητας</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="66" />
+        <location filename="../help/autosave_help.py" line="84" />
         <source>From Roast&gt;Properties&gt;Density</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Πυκνότητα</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="67" />
+        <location filename="../help/autosave_help.py" line="85" />
         <source>Calculated density loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Υπολογιζόμενη απώλεια πυκνότητας σε ποσοστό (το σύμβολο "-" δεν εμφανίζεται, μπορεί να προστεθεί χειροκίνητα μπροστά από το πεδίο, εάν θέλετε)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="68" />
+        <location filename="../help/autosave_help.py" line="86" />
         <source>From Roast&gt;Properties&gt;Moisture Green</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Υγρασία πράσινο</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="69" />
+        <location filename="../help/autosave_help.py" line="87" />
         <source>From Roast&gt;Properties&gt;Defects</source>
         <translation>Από Roast&gt;Properties&gt;Errors</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="70" />
+        <location filename="../help/autosave_help.py" line="88" />
         <source>From Roast&gt;Properties&gt;Yield</source>
         <translation>Από Roast&gt;Properties&gt;Yield</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="71" />
+        <location filename="../help/autosave_help.py" line="89" />
         <source>Calculated defects loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Υπολογιζόμενη απώλεια ελαττωμάτων σε ποσοστό (το σύμβολο "-" δεν εμφανίζεται, μπορεί να προστεθεί χειροκίνητα μπροστά από το πεδίο, εάν θέλετε)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="72" />
+        <location filename="../help/autosave_help.py" line="90" />
         <source>Calculated total loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Υπολογισμένη συνολική απώλεια σε ποσοστό (το σύμβολο "-" δεν εμφανίζεται, μπορεί να προστεθεί χειροκίνητα μπροστά από το πεδίο, εάν το επιθυμείτε)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="73" />
+        <location filename="../help/autosave_help.py" line="91" />
         <source>From Roast&gt;Properties&gt;Moisture Roasted</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Ψητό με υγρασία</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="74" />
+        <location filename="../help/autosave_help.py" line="92" />
         <source>Calculated moisture loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Υπολογιζόμενη απώλεια υγρασίας σε ποσοστό (το σύμβολο "-" δεν εμφανίζεται, μπορεί να προστεθεί χειροκίνητα μπροστά από το χωράφι, εάν το επιθυμείτε)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="75" />
+        <location filename="../help/autosave_help.py" line="93" />
         <source>From Roast&gt;Properties&gt;Drum Speed</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Ταχύτητα τυμπάνου</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="76" />
+        <location filename="../help/autosave_help.py" line="94" />
         <source>From Roast&gt;Properties&gt;Color Whole</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Χρώμα ολόκληρο</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="77" />
+        <location filename="../help/autosave_help.py" line="95" />
         <source>From Roast&gt;Properties&gt;Color Ground</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Έγχρωμο έδαφος</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="78" />
+        <location filename="../help/autosave_help.py" line="96" />
         <source>From Roast&gt;Properties&gt;Color System</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Σύστημα χρωμάτων</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="79" />
+        <location filename="../help/autosave_help.py" line="97" />
         <source>From Roast&gt;Properties&gt;Screen Min</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Ελάχιστη οθόνη</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="80" />
+        <location filename="../help/autosave_help.py" line="98" />
         <source>From Roast&gt;Properties&gt;Screen Max</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Μέγιστη οθόνη</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="81" />
+        <location filename="../help/autosave_help.py" line="99" />
         <source>From Roast&gt;Properties&gt;(Green) Beans Temperature</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; (Πράσινη) Θερμοκρασία φασολιών</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="82" />
+        <location filename="../help/autosave_help.py" line="100" />
         <source>From Roast&gt;Properties&gt;Ambient Temperature</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Θερμοκρασία περιβάλλοντος</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="83" />
+        <location filename="../help/autosave_help.py" line="101" />
         <source>From Roast&gt;Properties&gt;Ambient Humidity</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Υγρασία περιβάλλοντος</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="102" />
         <source>From Roast&gt;Properties&gt;Ambient Pressure</source>
         <translation>Από ψητό&gt; Ιδιότητες&gt; Πίεση περιβάλλοντος</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="85" />
+        <location filename="../help/autosave_help.py" line="103" />
         <source>Calculated time from FCs to DROP in seconds</source>
         <translation>Υπολογισμένος χρόνος από FC έως DROP σε δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="86" />
+        <location filename="../help/autosave_help.py" line="104" />
         <source>Calculated time from FCs to DROP in min_secs</source>
         <translation>Υπολογισμένος χρόνος από FC έως DROP σε min_secs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="87" />
+        <location filename="../help/autosave_help.py" line="105" />
         <source>From Profile Statistics - DTR (in percent)</source>
         <translation>Από στατιστικά στοιχεία προφίλ - DTR (σε ποσοστό)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="88" />
+        <location filename="../help/autosave_help.py" line="106" />
         <source>From the Profile Statistics - AUC</source>
         <translation>Από τα στατιστικά στοιχεία προφίλ - AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="89" />
+        <location filename="../help/autosave_help.py" line="107" />
         <source>From the Profile Statistics - AUC Base</source>
         <translation>Από τα στατιστικά στοιχεία προφίλ - βάση AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="90" />
+        <location filename="../help/autosave_help.py" line="108" />
         <source>From Config&gt;Temperature - the current temperature mode C or F</source>
         <translation>Από το Config&gt;Temperature - η τρέχουσα λειτουργία θερμοκρασίας C ή F</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="91" />
+        <location filename="../help/autosave_help.py" line="109" />
         <source>From the Profile - ET at CHARGE</source>
         <translation>Από το Προφίλ - ET στο CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="92" />
+        <location filename="../help/autosave_help.py" line="110" />
         <source>From the Profile - BT at CHARGE</source>
         <translation>Από το προφίλ - BT στο CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="93" />
+        <location filename="../help/autosave_help.py" line="111" />
         <source>From the Profile - ET at FCs</source>
         <translation>Από το Προφίλ - ET στα FCs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="94" />
+        <location filename="../help/autosave_help.py" line="112" />
         <source>From the Profile -BT at FCs</source>
         <translation>Από το προφίλ -BT στα FCs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="95" />
+        <location filename="../help/autosave_help.py" line="113" />
         <source>From the Profile - FCs time in seconds</source>
         <translation>Από το Προφίλ - χρόνος FC σε δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="96" />
+        <location filename="../help/autosave_help.py" line="114" />
         <source>From the Profile - FCs time in min_secs</source>
         <translation>Από το Προφίλ - χρόνος FC σε λεπτά_δευτ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="97" />
+        <location filename="../help/autosave_help.py" line="115" />
         <source>From the Profile - ET at DROP</source>
         <translation>Από το Προφίλ - ET στο DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="98" />
+        <location filename="../help/autosave_help.py" line="116" />
         <source>From the Profile - BT at DROP</source>
         <translation>Από το Προφίλ - BT στο DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="99" />
+        <location filename="../help/autosave_help.py" line="117" />
         <source>From the Profile - DROP time in seconds</source>
         <translation>Από το προφίλ - DROP χρόνος σε δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="100" />
+        <location filename="../help/autosave_help.py" line="118" />
         <source>From the Profile - DROP time in min_secs</source>
         <translation>Από το προφίλ - DROP χρόνος σε min_secs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="101" />
+        <location filename="../help/autosave_help.py" line="119" />
         <source>From the Profile - BT temperature change from TP to DRY</source>
         <translation>Από το προφίλ - αλλαγή θερμοκρασίας BT από TP σε DRY</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="102" />
+        <location filename="../help/autosave_help.py" line="120" />
         <source>From the Profile - BT temperature change from DRY to FCs</source>
         <translation>Από το προφίλ - αλλαγή θερμοκρασίας BT από DRY σε FC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="103" />
+        <location filename="../help/autosave_help.py" line="121" />
         <source>From the Profile - BT temperature change from FCs to DROP</source>
         <translation>Από το προφίλ - αλλαγή θερμοκρασίας BT από FC σε DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="104" />
+        <location filename="../help/autosave_help.py" line="122" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Roasting Notes field.
 From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Αντικαταστήστε το "nn" με 10, 15, 20, 25 ή 30 για να εμφανίσετε τους πρώτους χαρακτήρες "nn" του πεδίου Roasting Notes.
 Από Roast&gt;Properties&gt;Roasting Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="105" />
+        <location filename="../help/autosave_help.py" line="123" />
         <source>The entire first line From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Ολόκληρη η πρώτη γραμμή Από Roast&gt; Properties&gt; Roasting Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="106" />
+        <location filename="../help/autosave_help.py" line="124" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Cupping Notes field.
 From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Αντικαταστήστε το "nn" με 10, 15, 20, 25 ή 30 για να εμφανιστούν οι πρώτοι χαρακτήρες "nn" του πεδίου Cupping Notes.
 Από Roast&gt;Properties&gt;Cupping Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="107" />
+        <location filename="../help/autosave_help.py" line="125" />
         <source>The entire first line From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Ολόκληρη η πρώτη γραμμή Από Roast&gt; Properties&gt; Cupping Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="108" />
+        <location filename="../help/autosave_help.py" line="126" />
         <source>From the Profile Energy Use - Total energy used by the batch in BTU</source>
         <translation>Από το προφίλ ενεργειακής χρήσης - Συνολική ενέργεια που χρησιμοποιείται από την παρτίδα στο BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="109" />
+        <location filename="../help/autosave_help.py" line="127" />
         <source>From the Profile Energy Use - CO2 produced by the batch in g</source>
         <translation>Από το Profile Energy Use - CO2 που παράγεται από την παρτίδα σε g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="110" />
+        <location filename="../help/autosave_help.py" line="128" />
         <source>From the Profile Energy Use - Energy used during preheat in BTU</source>
         <translation>Από το προφίλ Χρήση ενέργειας - Ενέργεια που χρησιμοποιείται κατά την προθέρμανση στο BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="111" />
+        <location filename="../help/autosave_help.py" line="129" />
         <source>From the Profile Energy Use - CO2 produced during preheat in g</source>
         <translation>Από το προφίλ Χρήση ενέργειας - CO2 που παράγεται κατά την προθέρμανση σε g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="112" />
+        <location filename="../help/autosave_help.py" line="130" />
         <source>From the Profile Energy Use - Energy used during Between Batch Protocol in BTU</source>
         <translation>Από το προφίλ Χρήση ενέργειας - Ενέργεια που χρησιμοποιείται κατά τη διάρκεια του πρωτοκόλλου μεταξύ παρτίδων στο BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="113" />
+        <location filename="../help/autosave_help.py" line="131" />
         <source>From the Profile Energy Use - CO2 produced during Between Batch Protocol in g</source>
         <translation>Από το προφίλ ενεργειακής χρήσης - CO2 που παράγεται κατά τη διάρκεια του πρωτοκόλλου μεταξύ παρτίδων σε g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="114" />
+        <location filename="../help/autosave_help.py" line="132" />
         <source>From the Profile Energy Use - Energy used from CHARGE to DROP in BTU</source>
         <translation>Από το προφίλ Χρήση ενέργειας - Ενέργεια που χρησιμοποιείται από το CHARGE έως το DROP στο BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="115" />
+        <location filename="../help/autosave_help.py" line="133" />
         <source>From the Profile Energy Use - CO2 produced from CHARGE to DROP in g</source>
         <translation>Από το προφίλ Χρήση ενέργειας - CO2 που παράγεται από CHARGE έως DROP σε g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="116" />
+        <location filename="../help/autosave_help.py" line="134" />
         <source>From the Profile Energy Use - CO2 produced per kg of green beans in g</source>
         <translation>Από το προφίλ Χρήση Ενέργειας - CO2 που παράγεται ανά kg πράσινων φασολιών σε g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="127" />
+        <location filename="../help/autosave_help.py" line="145" />
         <source>Data used to replace the fields in the Autosave File Name Prefix are pulled from the current Roast Properties.</source>
         <translation>Τα δεδομένα που χρησιμοποιούνται για την αντικατάσταση των πεδίων στο πρόθεμα ονόματος αρχείου αυτόματης αποθήκευσης εξάγονται από τις τρέχουσες ιδιότητες Roast.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Autosave Field</source>
         <translation>Πεδίο αυτόματης αποθήκευσης</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Example File Name</source>
         <translation>Παράδειγμα ονόματος αρχείου</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="14" />
+        <location filename="../help/symbolic_help.py" line="32" />
         <source>SYMBOLIC VARIABLES</source>
         <translation>ΣΥΜΒΟΛΙΚΑ ΚΥΜΑΙΝΟΜΕΝΑ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="18" />
+        <location filename="../help/symbolic_help.py" line="36" />
         <source>Note: All symbolic variables are case sensitive!</source>
         <translation>Σημείωση: Όλες οι συμβολικές μεταβλητές κάνουν διάκριση πεζών-κεφαλαίων!</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="185" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="203" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Symbol</source>
         <translation>Σύμβολο</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Can  shift?
 (see below)</source>
         <translation>Μπορεί να αλλάξει;
 (Δες παρακάτω)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Absolute time (seconds) from begin of recording (not only the time after CHARGE!)</source>
         <translation>Απόλυτος χρόνος (δευτερόλεπτα) από την έναρξη της εγγραφής (όχι μόνο ο χρόνος μετά το CHARGE!)</translation>
     </message>
     <message>
+        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="54" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <location filename="../help/symbolic_help.py" line="52" />
         <location filename="../help/symbolic_help.py" line="51" />
         <location filename="../help/symbolic_help.py" line="50" />
         <location filename="../help/symbolic_help.py" line="49" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="36" />
-        <location filename="../help/symbolic_help.py" line="35" />
-        <location filename="../help/symbolic_help.py" line="34" />
-        <location filename="../help/symbolic_help.py" line="33" />
-        <location filename="../help/symbolic_help.py" line="32" />
-        <location filename="../help/symbolic_help.py" line="31" />
-        <location filename="../help/symbolic_help.py" line="30" />
-        <location filename="../help/symbolic_help.py" line="29" />
-        <location filename="../help/symbolic_help.py" line="28" />
-        <location filename="../help/symbolic_help.py" line="27" />
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/symbolic_help.py" line="23" />
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="48" />
+        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Yes</source>
         <translation>Ναί</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="23" />
+        <location filename="../help/symbolic_help.py" line="41" />
         <source>Absolute time (seconds) from begin of recording of the background profile</source>
         <translation>Απόλυτος χρόνος (δευτερόλεπτα) από την έναρξη της εγγραφής του προφίλ φόντου</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="24" />
+        <location filename="../help/symbolic_help.py" line="42" />
         <source>Current channel reading (not available in the Plotter)</source>
         <translation>Τρέχουσα ανάγνωση καναλιού (δεν διατίθεται στο Plotter)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="27" />
+        <location filename="../help/symbolic_help.py" line="45" />
         <source>Extra #1 T1 value</source>
         <translation>Επιπλέον τιμή # 1 T1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="28" />
+        <location filename="../help/symbolic_help.py" line="46" />
         <source>Extra #1 T2 value</source>
         <translation>Επιπλέον τιμή # 1 T2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="29" />
+        <location filename="../help/symbolic_help.py" line="47" />
         <source>Extra #2 T1 value</source>
         <translation>Επιπλέον τιμή # 2 T1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="30" />
+        <location filename="../help/symbolic_help.py" line="48" />
         <source>Extra #2 T2 value</source>
         <translation>Επιπλέον τιμή # 2 T2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="43" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="31" />
+        <location filename="../help/symbolic_help.py" line="61" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="49" />
         <source>...and so forth</source>
         <translation>...και ούτω καθεξής</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="32" />
+        <location filename="../help/symbolic_help.py" line="50" />
         <source>ET background</source>
         <translation>Φόντο ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="33" />
+        <location filename="../help/symbolic_help.py" line="51" />
         <source>BT background</source>
         <translation>Φόντο BT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="34" />
+        <location filename="../help/symbolic_help.py" line="52" />
         <source>ExtraBackground #1-A</source>
         <translation>ExtraBackground # 1-Α</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="35" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <source>ExtraBackground #1-B</source>
         <translation>ExtraBackground # 1-Β</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="36" />
+        <location filename="../help/symbolic_help.py" line="54" />
         <source>ExtraBackground #2-A</source>
         <translation>ExtraBackground # 2-Α</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="38" />
+        <location filename="../help/symbolic_help.py" line="56" />
         <source>ET tare value</source>
         <translation>Τιμή απόβαρου ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/symbolic_help.py" line="57" />
         <source>BT tare value</source>
         <translation>Τιμή απόβαρου BT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="40" />
+        <location filename="../help/symbolic_help.py" line="58" />
         <source>Extra Device #1 channel 1 tare value</source>
         <translation>Πρόσθετη συσκευή # 1 κανάλι 1 τιμή απόβαρου</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="59" />
         <source>Extra Device #1 channel 2 tare value</source>
         <translation>Πρόσθετη τιμή # απόβαρο συσκευής # 1 κανάλι 2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="42" />
+        <location filename="../help/symbolic_help.py" line="60" />
         <source>Extra Device #2 channel 1 tare value</source>
         <translation>Πρόσθετη συσκευή # 2 κανάλι 1 τιμή απόβαρου</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="62" />
         <source>Last event value of the first event type</source>
         <translation>Τιμή τελευταίου συμβάντος του πρώτου τύπου συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="63" />
         <source>Last event value of the second event type</source>
         <translation>Τιμή τελευταίου συμβάντος του δεύτερου τύπου συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="64" />
         <source>Last event value of the third event type</source>
         <translation>Τιμή τελευταίου συμβάντος του τρίτου τύπου συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="65" />
         <source>Last event value of the fourth event type</source>
         <translation>Τελευταία τιμή συμβάντος του τέταρτου τύπου συμβάντος</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="49" />
+        <location filename="../help/symbolic_help.py" line="67" />
         <source>ET rate of rise (smoothed)</source>
         <translation>Ρυθμός ανόδου ET (εξομαλυμένος)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="50" />
+        <location filename="../help/symbolic_help.py" line="68" />
         <source>BT rate of rise  (smoothed)</source>
         <translation>Ρυθμός ανόδου BT (εξομαλυμένος)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="51" />
+        <location filename="../help/symbolic_help.py" line="69" />
         <source>Background ET rate of rise  (smoothed)</source>
         <translation>Ρυθμός ανόδου ET υποβάθρου (εξομαλυμένος)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="52" />
+        <location filename="../help/symbolic_help.py" line="70" />
         <source>Background BT rate of rise  (smoothed)</source>
         <translation>Ρυθμός ανόδου BT υποβάθρου (εξομαλυμένος)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="56" />
+        <location filename="../help/symbolic_help.py" line="74" />
         <source>Note: Smoothing is normally applied to all Extra Devices.  Smoothing is not applied when an Extra Device symbolic equation includes a rate of rise variable (R1, R2, RB1 or RB2).  Rate of rise variables already have smoothing applied.</source>
         <translation>Σημείωση: Η εξομάλυνση εφαρμόζεται κανονικά σε όλες τις Επιπλέον Συσκευές. Η εξομάλυνση δεν εφαρμόζεται όταν μια συμβολική εξίσωση Επιπλέον Συσκευής περιλαμβάνει μια μεταβλητή ρυθμού ανόδου (R1, R2, RB1 ή RB2). Στις μεταβλητές ρυθμού ανόδου έχει ήδη εφαρμοστεί εξομάλυνση.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="59" />
+        <location filename="../help/symbolic_help.py" line="77" />
         <source>SHIFTED SYMBOLIC VARIABLES</source>
         <translation>ΜΕΤΑΒΑΣΗ ΣΥΜΒΟΛΩΝ ΜΕΤΑΒΛΗΤΩΝ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>The symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; evaluate to the current value of a sequence of values that define a roast profile. To access earlier or later values one can apply a shift value.</source>
         <translation>Οι συμβολικές μεταβλητές t, b, Y &lt;n&gt;, B &lt;n&gt; και R &lt;n&gt; αξιολογούν την τρέχουσα τιμή μιας ακολουθίας τιμών που καθορίζουν ένα προφίλ ψητού. Για πρόσβαση σε παλαιότερες ή μεταγενέστερες τιμές μπορεί να εφαρμοστεί μια τιμή μετατόπισης</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>
 For example, while "Y2" returns the current bean temperature (BT), "Y2[-1]" returns the previous BT temperature and "Y2[-2]" the one before that. Formulas used in the Plotter are applied in sequence to all values, thus there "Y2" points to the current BT temperature processed, "Y2[-1]" the previous BT temperature processed and "Y2[+1]" the next BT temperature to be processed. A positive shift is only available in the Plotter, obviously not during recording.</source>
         <translation>
 Για παράδειγμα, ενώ το 'Y2' επιστρέφει την τρέχουσα θερμοκρασία φασολιών (BT), το 'Y2 [-1]' επιστρέφει την προηγούμενη θερμοκρασία BT και το 'Y2 [-2]' αυτή πριν από αυτήν. Οι τύποι που χρησιμοποιούνται στο Plotter εφαρμόζονται διαδοχικά σε όλες τις τιμές, επομένως εκεί το 'Y2' δείχνει την τρέχουσα θερμοκρασία BT που υποβλήθηκε σε επεξεργασία, 'Y2 [-1]' την προηγούμενη θερμοκρασία BT που υποβλήθηκε σε επεξεργασία και 'Y2 [+1]' την επόμενη θερμοκρασία BT για επεξεργασία. Μια θετική αλλαγή είναι διαθέσιμη μόνο στο Plotter, προφανώς όχι κατά την εγγραφή.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="85" />
         <source>Time one index ahead (plotter only)</source>
         <translation>Χρόνος ένας δείκτης μπροστά (μόνο σχεδιαστή)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="86" />
         <source>Time three indexes delayed</source>
         <translation>Χρόνος καθυστέρησης τρία ευρετήρια</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="87" />
         <source>ET value delayed by 2 indexes</source>
         <translation>Η τιμή ET καθυστέρησε κατά 2 ευρετήρια</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="88" />
         <source>BT value index advanced by one index (plotter only)</source>
         <translation>Δείκτης τιμής BT προηγμένος κατά ένα ευρετήριο (μόνο σχεδιαστή)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="71" />
+        <location filename="../help/symbolic_help.py" line="89" />
         <source>ExtraBackground #1-B delayed 6 indexes</source>
         <translation>Το ExtraBackground # 1-B καθυστέρησε 6 ευρετήρια</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="72" />
+        <location filename="../help/symbolic_help.py" line="90" />
         <source>ExtraBackground #2-A advanced 2 indexes (plotter only)</source>
         <translation>ExtraBackground # 2-A για προχωρημένους 2 ευρετήρια (μόνο σχεδιαστή)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="73" />
+        <location filename="../help/symbolic_help.py" line="91" />
         <source>ET rate of rise delayed two indexes</source>
         <translation>Ο ρυθμός αύξησης του ET καθυστέρησε δύο δείκτες</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="76" />
+        <location filename="../help/symbolic_help.py" line="94" />
         <source>INDEXED SYMBOLIC VARIABLES</source>
         <translation>ΔΕΙΚΤΕΣ ΣΥΜΒΟΛΙΚΕΣ ΜΕΤΑΒΛΗΤΕΣ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt;</source>
         <translation>t, b, Y &lt;n&gt;, B &lt;n&gt; και R &lt;n&gt;</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>Previously recorded data assigned to the symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; can also directly accessed by index. "Y2{0}" evaluates to the first recorded bean temperature (BT) and "Y2{CHARGE}" to the bean temperature at CHARGE. Additionally, the symbolic variable b can be used to access the recording time at a certain index of the background profile. Thus "b{CHARGE}" returns the recording time at CHARGE of the background profile.</source>
         <translation>Προηγουμένως καταγεγραμμένα δεδομένα που έχουν εκχωρηθεί στις συμβολικές μεταβλητές t, b, Y &lt;n&gt;, B &lt;n&gt; και R &lt;n&gt; μπορούν επίσης να έχουν άμεση πρόσβαση από το ευρετήριο. Το 'Y2 {0}' αξιολογεί την πρώτη καταγεγραμμένη θερμοκρασία φασολιών (BT) και το 'Y2 {CHARGE}' στη θερμοκρασία φασολιών στο CHARGE. Επιπλέον, η συμβολική μεταβλητή b μπορεί να χρησιμοποιηθεί για πρόσβαση στο χρόνο εγγραφής σε ένα συγκεκριμένο ευρετήριο του προφίλ φόντου. Έτσι, το 'b {CHARGE}' επιστρέφει το χρόνο εγγραφής στο CHARGE του προφίλ φόντου.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="83" />
+        <location filename="../help/symbolic_help.py" line="101" />
         <source>AXIS MAPPING</source>
         <translation>ΧΑΡΤΗΣ ΑΞΟΝΑΣ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="87" />
+        <location filename="../help/symbolic_help.py" line="105" />
         <source>Scaling factor from RoR to Temp axis. The range of the temperature scale divided by the range of the delta scale.</source>
         <translation>Συντελεστής κλιμάκωσης από τον άξονα RoR στον άξονα Temp. Το εύρος της κλίμακας θερμοκρασίας διαιρούμενο με το εύρος της κλίμακας δέλτα.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="88" />
+        <location filename="../help/symbolic_help.py" line="106" />
         <source>Offset from RoR to Temp axis.</source>
         <translation>Μετατόπιση από τον άξονα RoR στον άξονα Temp.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="92" />
+        <location filename="../help/symbolic_help.py" line="110" />
         <source>Note: RoR values r can be scaled to the temperature axis using a linear approximation of the form "r*k + o". As the variables k and o depend on the actual axis settings which can be changed by the user without triggering a recomputation, those variable are less useful for use in a recording, but useful in the Plotter to plot w.r.t. the RoR y-axis instead of the temperature y-axis.</source>
         <translation>Σημείωση: Οι τιμές RoR r μπορούν να κλιμακωθούν στον άξονα θερμοκρασίας χρησιμοποιώντας μια γραμμική προσέγγιση της μορφής 'r * k + o'. Καθώς οι μεταβλητές k και o εξαρτώνται από τις πραγματικές ρυθμίσεις του άξονα που μπορούν να αλλάξουν από τον χρήστη χωρίς να προκαλέσουν υπολογισμό, αυτές οι μεταβλητές είναι λιγότερο χρήσιμες για χρήση σε μια εγγραφή, αλλά χρήσιμες στο Plotter για να σχεδιάσουν το w.r.t. τον άξονα y RoR αντί του άξονα y θερμοκρασίας.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="95" />
+        <location filename="../help/symbolic_help.py" line="113" />
         <source>EVENT INDEX and TIME DELTA</source>
         <translation>ΔΕΙΚΤΗΣ ΕΚΔΗΛΩΣΕΩΝ και ΧΡΟΝΟΣ ΔΕΛΤΑ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="99" />
+        <location filename="../help/symbolic_help.py" line="117" />
         <source>Index of the corresponding event of the profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Ευρετήριο του αντίστοιχου συμβάντος του προφίλ για ανάκτηση χρόνου και τιμών από τις αντίστοιχες δομές δεδομένων. Αξιολογείται σε -1 εάν δεν έχει οριστεί.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="100" />
+        <location filename="../help/symbolic_help.py" line="118" />
         <source>Index of the corresponding event of the background profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Ευρετήριο του αντίστοιχου συμβάντος του προφίλ φόντου για ανάκτηση χρόνου και τιμών από τις αντίστοιχες δομές δεδομένων. Αξιολογείται σε -1 εάν δεν έχει οριστεί.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="102" />
+        <location filename="../help/symbolic_help.py" line="120" />
         <source>Time distance in seconds after the corresponding event. Thus dCHARGE is bound to the current roast time (after CHARGE) in seconds while t is bound to the time in seconds from the start of the recording.</source>
         <translation>Χρονική απόσταση σε δευτερόλεπτα μετά το αντίστοιχο συμβάν. Έτσι, το dCHARGE δεσμεύεται στον τρέχοντα χρόνο ψησίματος (μετά το CHARGE) σε δευτερόλεπτα ενώ το t δεσμεύεται στον χρόνο σε δευτερόλεπτα από την έναρξη της εγγραφής.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="105" />
+        <location filename="../help/symbolic_help.py" line="123" />
         <source>AREA UNDER THE CURVE (AUC)</source>
         <translation>ΠΕΡΙΟΧΗ ΣΤΟ ΚΑΜΠΥΡΟ (AUC)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="109" />
+        <location filename="../help/symbolic_help.py" line="127" />
         <source>AUC base temperature (could be from the selected event, if set)</source>
         <translation>Θερμοκρασία βάσης AUC (θα μπορούσε να είναι από το επιλεγμένο συμβάν, εάν έχει οριστεί)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="110" />
+        <location filename="../help/symbolic_help.py" line="128" />
         <source>AUC target value (could be from the background profile, if set)</source>
         <translation>Τιμή στόχου AUC (θα μπορούσε να προέρχεται από το προφίλ φόντου, εάν έχει οριστεί)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="111" />
+        <location filename="../help/symbolic_help.py" line="129" />
         <source>the current AUC value. -1 if none available.</source>
         <translation>την τρέχουσα τιμή AUC. -1 αν δεν υπάρχει διαθέσιμο.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="114" />
+        <location filename="../help/symbolic_help.py" line="132" />
         <source>PREDICTIONS</source>
         <translation>ΠΡΟΒΛΕΨΕΙΣ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="118" />
+        <location filename="../help/symbolic_help.py" line="136" />
         <source>Prediction of the time distance to the DRY event based on the current RoR. Evaluates to -1 on negative RoR and to 0 if the DRY event is already set.</source>
         <translation>Πρόβλεψη της χρονικής απόστασης στο DRY συμβάν με βάση το τρέχον RoR. Αξιολογείται στο -1 σε αρνητικό RoR και στο 0 εάν το συμβάν DRY έχει ήδη ρυθμιστεί.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="119" />
+        <location filename="../help/symbolic_help.py" line="137" />
         <source>Same as pDRY, just for the FCs event.</source>
         <translation>Το ίδιο με το pDRY, μόνο για το FCs event.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>Note: The same rules as for the corresponding PhasesLCDs apply to pDRY and pFCs:</source>
         <translation>Σημείωση: Οι ίδιοι κανόνες με τους αντίστοιχους PhasesLCD ισχύουν για pDRY και pFC:</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is no background profile the DRY or FCs bean temperature used for the prediction is taken from the Config&gt;Phases setup.</source>
         <translation>
 Εάν δεν υπάρχει προφίλ φόντου, η θερμοκρασία των φασολιών DRY ή FCs που χρησιμοποιείται για την πρόβλεψη λαμβάνεται από τη ρύθμιση Config&gt; Phases.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is a background profile and there is DRY or FCs event in the background profile, the DRY or FCs bean temperature used for the prediction is taken from the background profile.</source>
         <translation>
 Εάν υπάρχει προφίλ φόντου και υπάρχει συμβάν DRY ή FC στο προφίλ φόντου, η θερμοκρασία φασολιού DRY ή FC που χρησιμοποιείται για την πρόβλεψη λαμβάνεται από το προφίλ φόντου.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 Exception to the above for DRY only: if AutoDRY is checked the DRY temperature used for the prediction is taken from the Config&gt;Phases setup.  This does not apply to FCs and AutoFCs.</source>
         <translation>
 Εξαίρεση από τα παραπάνω μόνο για το DRY: εάν έχει επιλεγεί AutoDRY, η θερμοκρασία DRY που χρησιμοποιείται για την πρόβλεψη λαμβάνεται από τη ρύθμιση Config&gt;Phases. Αυτό δεν ισχύει για FC και AutoFC.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 The prediction value is the calculated time in seconds to reach the DRY or FCs temperature.</source>
         <translation>
 Η τιμή πρόβλεψης είναι ο υπολογιζόμενος χρόνος σε δευτερόλεπτα για να φτάσετε στη θερμοκρασία DRY ή FCs.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="144" />
         <source>AMBIENT</source>
         <translation>ΠΕΡΙΒΑΛΛΩΝ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="130" />
+        <location filename="../help/symbolic_help.py" line="148" />
         <source>ambient temperature (default 0)</source>
         <translation>θερμοκρασία περιβάλλοντος (προεπιλογή 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="131" />
+        <location filename="../help/symbolic_help.py" line="149" />
         <source>ambient humidity (default 0)</source>
         <translation>υγρασία περιβάλλοντος (προεπιλογή 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="132" />
+        <location filename="../help/symbolic_help.py" line="150" />
         <source>ambient pressure (default 0)</source>
         <translation>πίεση περιβάλλοντος (προεπιλογή 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="136" />
+        <location filename="../help/symbolic_help.py" line="154" />
         <source>Note: The data is (re-)sampled some seconds after the start of recording</source>
         <translation>Σημείωση: Τα δεδομένα ελέγχονται (επανα) μερικά δευτερόλεπτα μετά την έναρξη της εγγραφής</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="139" />
+        <location filename="../help/symbolic_help.py" line="157" />
         <source>ROAST PROPERTIES</source>
         <translation>ΙΔΙΟΤΗΤΕΣ ΨΗΤΟ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="143" />
+        <location filename="../help/symbolic_help.py" line="161" />
         <source>batch size (g)</source>
         <translation>μέγεθος παρτίδας (g)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="144" />
+        <location filename="../help/symbolic_help.py" line="162" />
         <source>green moisture (%)</source>
         <translation>πράσινη υγρασία (%)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="145" />
+        <location filename="../help/symbolic_help.py" line="163" />
         <source>temperature unit (Celsius: 0, Fahrenheit: 1)</source>
         <translation>μονάδα θερμοκρασίας (Κελσίου: 0, Φαρενάιτ: 1)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="148" />
+        <location filename="../help/symbolic_help.py" line="166" />
         <source>EXPRESSIONS</source>
         <translation>ΕΚΦΡΑΣΕΙΣ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="151" />
+        <location filename="../help/symbolic_help.py" line="169" />
         <source>Expression</source>
         <translation>Εκφραση</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="152" />
+        <location filename="../help/symbolic_help.py" line="170" />
         <source>Conditional. Evaluates to the value of the expression &lt;true-expr&gt; if the condition &lt;cond&gt; holds, otherwise to the value of the expression &lt;false-expr&gt;. The rules of Python are applied to decide if a value holds or not. Thus the boolean values "True" and "False" have the obvious semantic. Any number unequal to 0 evaluates to True and 0 evaluates to False. The value "None" is also evaluated to False.</source>
         <translation>Υποθετικός. Αξιολογείται στην τιμή της έκφρασης &lt;true-expr&gt; εάν διατηρείται η συνθήκη &lt;cond&gt;, διαφορετικά στην τιμή της έκφρασης &lt;false-expr&gt;. Οι κανόνες της Python εφαρμόζονται για να αποφασίσουν εάν μια τιμή διατηρείται ή όχι. Έτσι, οι δυαδικές τιμές 'True' και 'False' έχουν το προφανές σημασιολογικό. Οποιοσδήποτε αριθμός δεν ισούται με 0 αξιολογείται σε True και 0 αξιολογείται ως False Η τιμή 'Κανένα' εκτιμάται επίσης ως False.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="156" />
+        <location filename="../help/symbolic_help.py" line="174" />
         <source>Note: If any of the referenced symbolic variables contained in a symbolic expression evaluates to the error value -1, the whole expression evaluates to -1. This can be prevented by surrounding the whole expression by regular brackets. Thus, with Y1 evaluating to -1, the expression "Y1 + 1" evaluates to -1, but "(Y1 + 1)" evaluates to 0.</source>
         <translation>Σημείωση: Εάν οποιαδήποτε από τις αναφερόμενες συμβολικές μεταβλητές που περιέχονται σε μια συμβολική έκφραση αποτιμηθεί στην τιμή σφάλματος -1, ολόκληρη η έκφραση αποτιμάται σε -1. Αυτό μπορεί να αποτραπεί περικλείοντας ολόκληρη την έκφραση με κανονικές αγκύλες. Έτσι, με το Y1 να αποτιμάται σε -1, η έκφραση "Y1 + 1" αποτιμάται σε -1, αλλά το "(Y1 + 1)" αποτιμάται σε 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="159" />
+        <location filename="../help/symbolic_help.py" line="177" />
         <source>MATHEMATICAL FORMULAS</source>
         <translation>ΜΑΘΗΜΑΤΙΚΑ ΜΟΡΦΗ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="162" />
+        <location filename="../help/symbolic_help.py" line="180" />
         <source>Formula</source>
         <translation>Τύπος</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="163" />
+        <location filename="../help/symbolic_help.py" line="181" />
         <source>Return the absolute value of x.</source>
         <translation>Επιστροφη απολυτης τιμης χ.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="164" />
+        <location filename="../help/symbolic_help.py" line="182" />
         <source>Return the arc cosine (measured in radians) of x.</source>
         <translation>Επιστροφη arc cosine του χ.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="165" />
+        <location filename="../help/symbolic_help.py" line="183" />
         <source>Return the arc sine (measured in radians) of x.</source>
         <translation>Επιστροφη arc cine του χ.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="166" />
+        <location filename="../help/symbolic_help.py" line="184" />
         <source>Return the arc tangent (measured in radians) of x.</source>
         <translation>Επιστροφη arc tangent του χ.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="167" />
+        <location filename="../help/symbolic_help.py" line="185" />
         <source>Return the cosine of x (measured in radians).</source>
         <translation>Επιστροφη  cosine του χ.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="168" />
+        <location filename="../help/symbolic_help.py" line="186" />
         <source>Convert angle x from radians to degrees.</source>
         <translation>Μετατροπη γωνιας χ απο radian σε degrees.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="187" />
         <source>Return e raised to the power of x.</source>
         <translation>Eπιστροφη e raised στην δυναμη του χ.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="170" />
+        <location filename="../help/symbolic_help.py" line="188" />
         <source>Return the logarithm of x to the given base.</source>
         <translation>Επιστρέψτε το λογάριθμο του x στη δεδομένη βάση.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="171" />
+        <location filename="../help/symbolic_help.py" line="189" />
         <source>Return the minimum of the given values.</source>
         <translation>Επιστρέψτε τις ελάχιστες τιμές.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="172" />
+        <location filename="../help/symbolic_help.py" line="190" />
         <source>Return the maximum of the given values.</source>
         <translation>Επιστρέψτε το μέγιστο των δεδομένων τιμών.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="173" />
+        <location filename="../help/symbolic_help.py" line="191" />
         <source>Return x**y (x to the power of y).</source>
         <translation>Επιστροφη x**y.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="174" />
+        <location filename="../help/symbolic_help.py" line="192" />
         <source>Convert angle x from degrees to radians.</source>
         <translation>Μετατροπη γωνιας χ απο degrees σε radians.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="175" />
+        <location filename="../help/symbolic_help.py" line="193" />
         <source>Return the sine of x (measured in radians).</source>
         <translation>Επιστροφη sine του χ.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="176" />
+        <location filename="../help/symbolic_help.py" line="194" />
         <source>Return the square root of x.</source>
         <translation>Επιστροφη τετραγωνικης ριζας του x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="177" />
+        <location filename="../help/symbolic_help.py" line="195" />
         <source>Return the tangent of x (measured in radians).</source>
         <translation>Eπιστροφη tangent του x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="178" />
+        <location filename="../help/symbolic_help.py" line="196" />
         <source>Return 1 if the bit n of value x (interpreted as integer) is set, otherwise 0.</source>
         <translation>Επιστρέφετε 1 εάν το bit n της τιμής x (ερμηνεύεται ως ακέραιος) έχει οριστεί, διαφορετικά 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="179" />
+        <location filename="../help/symbolic_help.py" line="197" />
         <source>Return the rounded value of x.</source>
         <translation>Επιστρέψτε την στρογγυλοποιημένη τιμή του x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="182" />
+        <location filename="../help/symbolic_help.py" line="200" />
         <source>MATHEMATICAL CONSTANTS</source>
         <translation>ΜΑΘΗΜΑΤΙΚΑ ΠΕΡΙΕΧΟΜΕΝΑ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="185" />
+        <location filename="../help/symbolic_help.py" line="203" />
         <source>Value</source>
         <translation>Αξια</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="190" />
+        <location filename="../help/symbolic_help.py" line="208" />
         <source>PLOTTER EXTENSIONS</source>
         <translation>ΕΠΕΚΤΑΣΕΙΣ ΣΧΕΔΙΩΝ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="194" />
+        <location filename="../help/symbolic_help.py" line="212" />
         <source>Note:  This section applies only to the Plotter
 Using math formulas in the plotter also allows to use the symbolic variables P and F (see Signals, Symbolic Assignments and the Plotter).</source>
         <translation>Σημείωση: Αυτή η ενότητα ισχύει μόνο για τον σχεδιαστή
 Η χρήση μαθηματικών τύπων στο σχεδιαστή επιτρέπει επίσης τη χρήση των συμβολικών μεταβλητών P και F (βλ. Σήματα, Συμβολικές Αναθέσεις και ο Σχεδιαστή).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="198" />
+        <location filename="../help/symbolic_help.py" line="216" />
         <source>The variables P1,..,P9 represent the results from plot #1,..,#9. You can perform calculations in a later plot on variables of an earlier plot. That way, the plot variables P1,..,P9 allow the cascading or intermediate results. For example, plot #3 can refer to the results of plot 1 using the variable P1.</source>
         <translation>Οι μεταβλητές P1, .., P9 αντιπροσωπεύουν τα αποτελέσματα από το διάγραμμα # 1, .., # 9. Μπορείτε να εκτελέσετε υπολογισμούς σε μεταγενέστερο γράφημα σε μεταβλητές προηγούμενης πλοκής. Με αυτόν τον τρόπο, οι μεταβλητές γραφικών P1, .., P9 επιτρέπουν τα διαδοχικά ή ενδιάμεσα αποτελέσματα. Για παράδειγμα, το διάγραμμα # 3 μπορεί να αναφέρεται στα αποτελέσματα της γραφικής παράστασης 1 χρησιμοποιώντας τη μεταβλητή P1.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="199" />
+        <location filename="../help/symbolic_help.py" line="217" />
         <source>F1 refers to the previous result of the actual formula to realize a feedback loop. This is useful in filter designs. Similarly, F2 refers to the second previous result etc.</source>
         <translation>Το F1 αναφέρεται στο προηγούμενο αποτέλεσμα του πραγματικού τύπου για την πραγματοποίηση ενός βρόχου ανατροφοδότησης. Αυτό είναι χρήσιμο σε σχέδια φίλτρων. Ομοίως, το F2 αναφέρεται στο δεύτερο προηγούμενο αποτέλεσμα κ.λπ.</translation>
     </message>
@@ -12072,9 +12072,110 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
 </context><context>
     <name>Label</name>
     <message>
-        <location filename="../artisanlib/events.py" line="4076" />
-        <location filename="../artisanlib/events.py" line="1148" />
-        <location filename="../artisanlib/events.py" line="829" />
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/roast_properties.py" line="894" />
+        <location filename="../artisanlib/roast_properties.py" line="244" />
+        <location filename="../artisanlib/roast_properties.py" line="164" />
+        <location filename="../plus/schedule.py" line="2096" />
+        <location filename="../plus/blend.py" line="210" />
+        <source>Weight</source>
+        <translation>Βαρος</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="217" />
+        <location filename="../artisanlib/dashboard.py" line="322" />
+        <location filename="../artisanlib/roast_properties.py" line="1129" />
+        <location filename="../artisanlib/roast_properties.py" line="883" />
+        <location filename="../plus/blend.py" line="401" />
+        <source>Beans</source>
+        <translation>Κοκκοι</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="246" />
+        <location filename="../artisanlib/roast_properties.py" line="1817" />
+        <location filename="../plus/schedule.py" line="2120" />
+        <source>Yield</source>
+        <translation>Απόδοση παραγωγής</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="24029" />
+        <location filename="../artisanlib/roast_properties.py" line="1816" />
+        <location filename="../plus/schedule.py" line="2131" />
+        <source>Defects</source>
+        <translation type="unfinished">Ελαττωματα</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/roast_properties.py" line="1008" />
+        <location filename="../plus/schedule.py" line="2142" />
+        <source>Density</source>
+        <translation>Πυκνοτητα</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/roast_properties.py" line="1102" />
+        <location filename="../artisanlib/events.py" line="481" />
+        <location filename="../plus/schedule.py" line="2153" />
+        <source>Color</source>
+        <translation>Χρωμα</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/roast_properties.py" line="1142" />
+        <location filename="../plus/schedule.py" line="2164" />
+        <source>Moisture</source>
+        <translation>Υγρασία</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="228" />
+        <location filename="../artisanlib/roast_properties.py" line="1221" />
+        <location filename="../plus/schedule.py" line="2175" />
+        <location filename="../plus/schedule.py" line="2174" />
+        <source>Roasting Notes</source>
+        <translation>Σημειωσεις Ψησιματος</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2180" />
+        <source>Score</source>
+        <translation>Σκορ</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="229" />
+        <location filename="../plus/schedule.py" line="2181" />
+        <source>Cupping Score</source>
+        <translation>Βαθμολογία cupping</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="230" />
+        <location filename="../artisanlib/roast_properties.py" line="1228" />
+        <location filename="../plus/schedule.py" line="2188" />
+        <location filename="../plus/schedule.py" line="2187" />
+        <source>Cupping Notes</source>
+        <translation>Σημειωσεις Cupping</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/devices.py" line="2122" />
+        <location filename="../artisanlib/roast_properties.py" line="893" />
+        <location filename="../artisanlib/roast_properties.py" line="308" />
+        <location filename="../plus/schedule.py" line="4279" />
+        <location filename="../plus/schedule.py" line="2277" />
+        <source>Roasted</source>
+        <translation>Ψημένος</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/devices.py" line="2111" />
+        <location filename="../artisanlib/roast_properties.py" line="892" />
+        <location filename="../artisanlib/roast_properties.py" line="228" />
+        <location filename="../plus/schedule.py" line="4277" />
+        <source>Green</source>
+        <translation>Πράσινος</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="4087" />
+        <location filename="../artisanlib/events.py" line="1153" />
+        <location filename="../artisanlib/events.py" line="834" />
         <location filename="../artisanlib/pid_dialogs.py" line="590" />
         <location filename="../artisanlib/pid_dialogs.py" line="527" />
         <location filename="../artisanlib/pid_dialogs.py" line="367" />
@@ -12086,9 +12187,9 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Μεγιστο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4075" />
-        <location filename="../artisanlib/events.py" line="1146" />
-        <location filename="../artisanlib/events.py" line="827" />
+        <location filename="../artisanlib/events.py" line="4086" />
+        <location filename="../artisanlib/events.py" line="1151" />
+        <location filename="../artisanlib/events.py" line="832" />
         <location filename="../artisanlib/pid_dialogs.py" line="581" />
         <location filename="../artisanlib/pid_dialogs.py" line="517" />
         <location filename="../artisanlib/pid_dialogs.py" line="366" />
@@ -12110,8 +12211,8 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>ΡΕΚΟΡ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1150" />
-        <location filename="../artisanlib/events.py" line="833" />
+        <location filename="../artisanlib/events.py" line="1155" />
+        <location filename="../artisanlib/events.py" line="838" />
         <location filename="../artisanlib/axis.py" line="275" />
         <location filename="../artisanlib/axis.py" line="264" />
         <location filename="../artisanlib/axis.py" line="224" />
@@ -12125,7 +12226,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Στυλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="846" />
+        <location filename="../artisanlib/main.py" line="847" />
         <location filename="../artisanlib/axis.py" line="315" />
         <source>Width</source>
         <translation>Πλατος</translation>
@@ -12148,7 +12249,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Ακρο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="843" />
+        <location filename="../artisanlib/main.py" line="844" />
         <location filename="../artisanlib/wheels.py" line="133" />
         <source>Line</source>
         <translation>Γραμμη</translation>
@@ -12164,19 +12265,19 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation> dg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18155" />
-        <location filename="../artisanlib/canvas.py" line="18145" />
-        <location filename="../artisanlib/canvas.py" line="8857" />
-        <location filename="../artisanlib/canvas.py" line="8801" />
-        <location filename="../artisanlib/main.py" line="19016" />
-        <location filename="../artisanlib/main.py" line="6062" />
-        <location filename="../artisanlib/main.py" line="6056" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6008" />
-        <location filename="../artisanlib/main.py" line="6002" />
-        <location filename="../artisanlib/main.py" line="3346" />
-        <location filename="../artisanlib/main.py" line="3100" />
-        <location filename="../artisanlib/main.py" line="3090" />
+        <location filename="../artisanlib/canvas.py" line="18172" />
+        <location filename="../artisanlib/canvas.py" line="18162" />
+        <location filename="../artisanlib/canvas.py" line="8863" />
+        <location filename="../artisanlib/canvas.py" line="8807" />
+        <location filename="../artisanlib/main.py" line="19031" />
+        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6060" />
+        <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6012" />
+        <location filename="../artisanlib/main.py" line="6006" />
+        <location filename="../artisanlib/main.py" line="3347" />
+        <location filename="../artisanlib/main.py" line="3101" />
+        <location filename="../artisanlib/main.py" line="3091" />
         <location filename="../artisanlib/curves.py" line="2373" />
         <location filename="../artisanlib/curves.py" line="1700" />
         <location filename="../artisanlib/curves.py" line="1454" />
@@ -12187,29 +12288,29 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/curves.py" line="365" />
         <location filename="../artisanlib/designer.py" line="273" />
         <location filename="../artisanlib/designer.py" line="89" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="317" />
         <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="312" />
-        <location filename="../artisanlib/events.py" line="310" />
         <location filename="../artisanlib/comm.py" line="211" />
         <location filename="../artisanlib/comparator.py" line="862" />
         <source>BT</source>
         <translation>ΒΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18152" />
-        <location filename="../artisanlib/canvas.py" line="18141" />
-        <location filename="../artisanlib/canvas.py" line="8830" />
-        <location filename="../artisanlib/canvas.py" line="8779" />
-        <location filename="../artisanlib/main.py" line="19009" />
-        <location filename="../artisanlib/main.py" line="6059" />
-        <location filename="../artisanlib/main.py" line="6053" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6011" />
-        <location filename="../artisanlib/main.py" line="6005" />
-        <location filename="../artisanlib/main.py" line="3345" />
-        <location filename="../artisanlib/main.py" line="3095" />
-        <location filename="../artisanlib/main.py" line="3085" />
+        <location filename="../artisanlib/canvas.py" line="18169" />
+        <location filename="../artisanlib/canvas.py" line="18158" />
+        <location filename="../artisanlib/canvas.py" line="8836" />
+        <location filename="../artisanlib/canvas.py" line="8785" />
+        <location filename="../artisanlib/main.py" line="19024" />
+        <location filename="../artisanlib/main.py" line="6063" />
+        <location filename="../artisanlib/main.py" line="6057" />
+        <location filename="../artisanlib/main.py" line="6033" />
+        <location filename="../artisanlib/main.py" line="6015" />
+        <location filename="../artisanlib/main.py" line="6009" />
+        <location filename="../artisanlib/main.py" line="3346" />
+        <location filename="../artisanlib/main.py" line="3096" />
+        <location filename="../artisanlib/main.py" line="3086" />
         <location filename="../artisanlib/curves.py" line="2368" />
         <location filename="../artisanlib/curves.py" line="1709" />
         <location filename="../artisanlib/curves.py" line="1450" />
@@ -12220,8 +12321,8 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/curves.py" line="360" />
         <location filename="../artisanlib/designer.py" line="272" />
         <location filename="../artisanlib/designer.py" line="91" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="315" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="320" />
         <location filename="../artisanlib/comparator.py" line="878" />
         <source>ET</source>
         <translation>ΕΤ</translation>
@@ -12238,19 +12339,19 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Ευθυγραμμιση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18514" />
-        <location filename="../artisanlib/canvas.py" line="14291" />
-        <location filename="../artisanlib/canvas.py" line="14224" />
-        <location filename="../artisanlib/canvas.py" line="11890" />
-        <location filename="../artisanlib/canvas.py" line="11569" />
-        <location filename="../artisanlib/canvas.py" line="8306" />
-        <location filename="../artisanlib/canvas.py" line="8301" />
+        <location filename="../artisanlib/canvas.py" line="18531" />
+        <location filename="../artisanlib/canvas.py" line="14305" />
+        <location filename="../artisanlib/canvas.py" line="14236" />
+        <location filename="../artisanlib/canvas.py" line="11896" />
+        <location filename="../artisanlib/canvas.py" line="11575" />
+        <location filename="../artisanlib/canvas.py" line="8312" />
+        <location filename="../artisanlib/canvas.py" line="8307" />
         <location filename="../artisanlib/canvas.py" line="3967" />
         <location filename="../artisanlib/canvas.py" line="952" />
         <location filename="../artisanlib/transposer.py" line="1254" />
         <location filename="../artisanlib/devices.py" line="1226" />
-        <location filename="../artisanlib/alarms.py" line="992" />
-        <location filename="../artisanlib/alarms.py" line="922" />
+        <location filename="../artisanlib/alarms.py" line="1022" />
+        <location filename="../artisanlib/alarms.py" line="952" />
         <location filename="../artisanlib/statistics.py" line="110" />
         <location filename="../artisanlib/curves.py" line="2254" />
         <location filename="../artisanlib/designer.py" line="713" />
@@ -12261,26 +12362,26 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/background.py" line="1099" />
         <location filename="../artisanlib/background.py" line="117" />
         <location filename="../artisanlib/ports.py" line="1460" />
-        <location filename="../artisanlib/events.py" line="1428" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
-        <location filename="../artisanlib/events.py" line="597" />
-        <location filename="../artisanlib/events.py" line="594" />
-        <location filename="../artisanlib/events.py" line="591" />
+        <location filename="../artisanlib/events.py" line="1433" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
+        <location filename="../artisanlib/events.py" line="602" />
+        <location filename="../artisanlib/events.py" line="599" />
+        <location filename="../artisanlib/events.py" line="596" />
         <location filename="../artisanlib/pid_dialogs.py" line="899" />
         <location filename="../artisanlib/comparator.py" line="1037" />
         <source>CHARGE</source>
         <translation>ΦΟΡΤΩΜΑ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8147" />
-        <location filename="../artisanlib/main.py" line="8141" />
-        <location filename="../artisanlib/main.py" line="7974" />
-        <location filename="../artisanlib/main.py" line="7942" />
-        <location filename="../artisanlib/main.py" line="3473" />
+        <location filename="../artisanlib/main.py" line="8146" />
+        <location filename="../artisanlib/main.py" line="8140" />
+        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="3474" />
         <location filename="../artisanlib/statistics.py" line="111" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="642" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="647" />
         <location filename="../artisanlib/comparator.py" line="1038" />
         <source>TP</source>
         <translation>ΤΡ</translation>
@@ -12288,12 +12389,12 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
     <message>
         <location filename="../artisanlib/canvas.py" line="953" />
         <location filename="../artisanlib/devices.py" line="1227" />
-        <location filename="../artisanlib/main.py" line="8148" />
-        <location filename="../artisanlib/main.py" line="8034" />
-        <location filename="../artisanlib/main.py" line="8032" />
-        <location filename="../artisanlib/main.py" line="8020" />
-        <location filename="../artisanlib/main.py" line="7999" />
-        <location filename="../artisanlib/main.py" line="3491" />
+        <location filename="../artisanlib/main.py" line="8147" />
+        <location filename="../artisanlib/main.py" line="8033" />
+        <location filename="../artisanlib/main.py" line="8031" />
+        <location filename="../artisanlib/main.py" line="8019" />
+        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="3492" />
         <location filename="../artisanlib/background.py" line="118" />
         <location filename="../artisanlib/ports.py" line="1532" />
         <location filename="../artisanlib/comparator.py" line="1039" />
@@ -12303,15 +12404,15 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
     <message>
         <location filename="../artisanlib/canvas.py" line="954" />
         <location filename="../artisanlib/devices.py" line="1228" />
-        <location filename="../artisanlib/main.py" line="8149" />
-        <location filename="../artisanlib/main.py" line="8112" />
-        <location filename="../artisanlib/main.py" line="8108" />
-        <location filename="../artisanlib/main.py" line="8104" />
-        <location filename="../artisanlib/main.py" line="8085" />
-        <location filename="../artisanlib/main.py" line="8069" />
-        <location filename="../artisanlib/main.py" line="7919" />
-        <location filename="../artisanlib/main.py" line="7910" />
-        <location filename="../artisanlib/main.py" line="3509" />
+        <location filename="../artisanlib/main.py" line="8148" />
+        <location filename="../artisanlib/main.py" line="8111" />
+        <location filename="../artisanlib/main.py" line="8107" />
+        <location filename="../artisanlib/main.py" line="8103" />
+        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="7918" />
+        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="3510" />
         <location filename="../artisanlib/background.py" line="119" />
         <location filename="../artisanlib/ports.py" line="1534" />
         <location filename="../artisanlib/comparator.py" line="1040" />
@@ -12346,15 +12447,15 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18532" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
+        <location filename="../artisanlib/canvas.py" line="18549" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
         <location filename="../artisanlib/canvas.py" line="3973" />
         <location filename="../artisanlib/canvas.py" line="958" />
         <location filename="../artisanlib/transposer.py" line="1258" />
         <location filename="../artisanlib/transposer.py" line="1183" />
         <location filename="../artisanlib/devices.py" line="1232" />
-        <location filename="../artisanlib/alarms.py" line="989" />
-        <location filename="../artisanlib/alarms.py" line="929" />
+        <location filename="../artisanlib/alarms.py" line="1019" />
+        <location filename="../artisanlib/alarms.py" line="959" />
         <location filename="../artisanlib/curves.py" line="2261" />
         <location filename="../artisanlib/designer.py" line="719" />
         <location filename="../artisanlib/designer.py" line="426" />
@@ -12364,10 +12465,10 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/background.py" line="1117" />
         <location filename="../artisanlib/background.py" line="123" />
         <location filename="../artisanlib/ports.py" line="1462" />
-        <location filename="../artisanlib/events.py" line="1512" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="623" />
-        <location filename="../artisanlib/events.py" line="620" />
+        <location filename="../artisanlib/events.py" line="1517" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="625" />
         <location filename="../artisanlib/pid_dialogs.py" line="896" />
         <location filename="../artisanlib/comparator.py" line="1044" />
         <source>DROP</source>
@@ -12380,20 +12481,20 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>/ λεπτό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26817" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26832" />
         <location filename="../artisanlib/ports.py" line="1228" />
         <location filename="../artisanlib/ports.py" line="735" />
-        <location filename="../artisanlib/events.py" line="1540" />
+        <location filename="../artisanlib/events.py" line="1545" />
         <location filename="../artisanlib/comparator.py" line="1600" />
         <source>ON</source>
         <translation>ΕΝΕΡΓΟΠΟΙΗΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23488" />
-        <location filename="../artisanlib/main.py" line="22119" />
-        <location filename="../artisanlib/main.py" line="6044" />
+        <location filename="../artisanlib/main.py" line="23503" />
+        <location filename="../artisanlib/main.py" line="22134" />
+        <location filename="../artisanlib/main.py" line="6048" />
         <location filename="../artisanlib/statistics.py" line="211" />
         <location filename="../artisanlib/dashboard.py" line="315" />
         <location filename="../artisanlib/roast_properties.py" line="836" />
@@ -12412,12 +12513,12 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>ΦΒ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8373" />
-        <location filename="../artisanlib/main.py" line="3789" />
+        <location filename="../artisanlib/main.py" line="8372" />
+        <location filename="../artisanlib/main.py" line="3790" />
         <location filename="../artisanlib/ports.py" line="1137" />
         <location filename="../artisanlib/ports.py" line="645" />
-        <location filename="../artisanlib/events.py" line="838" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
+        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4882" />
         <location filename="../artisanlib/pid_dialogs.py" line="471" />
         <location filename="../artisanlib/pid_dialogs.py" line="191" />
         <source>SV</source>
@@ -12451,7 +12552,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Αρνητικός</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6117" />
+        <location filename="../artisanlib/main.py" line="6121" />
         <location filename="../artisanlib/pid_dialogs.py" line="505" />
         <location filename="../artisanlib/pid_dialogs.py" line="364" />
         <source>Slider</source>
@@ -12469,8 +12570,8 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="486" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2985" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2161" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2986" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2162" />
         <location filename="../artisanlib/pid_dialogs.py" line="481" />
         <source>Lookahead</source>
         <translation>Κοιτάξουμε μπροστά</translation>
@@ -12577,7 +12678,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="842" />
+        <location filename="../artisanlib/main.py" line="843" />
         <location filename="../artisanlib/alarms.py" line="183" />
         <location filename="../artisanlib/roast_properties.py" line="3085" />
         <location filename="../artisanlib/roast_properties.py" line="3084" />
@@ -12588,12 +12689,12 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Επιγραφή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18517" />
+        <location filename="../artisanlib/canvas.py" line="18534" />
         <location filename="../artisanlib/canvas.py" line="3968" />
         <location filename="../artisanlib/transposer.py" line="1255" />
         <location filename="../artisanlib/transposer.py" line="1180" />
-        <location filename="../artisanlib/alarms.py" line="984" />
-        <location filename="../artisanlib/alarms.py" line="924" />
+        <location filename="../artisanlib/alarms.py" line="1014" />
+        <location filename="../artisanlib/alarms.py" line="954" />
         <location filename="../artisanlib/statistics.py" line="112" />
         <location filename="../artisanlib/curves.py" line="2256" />
         <location filename="../artisanlib/curves.py" line="1087" />
@@ -12604,18 +12705,18 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4661" />
         <location filename="../artisanlib/roast_properties.py" line="629" />
         <location filename="../artisanlib/background.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="1442" />
+        <location filename="../artisanlib/events.py" line="1447" />
         <location filename="../artisanlib/pid_dialogs.py" line="891" />
         <source>DRY END</source>
         <translation>ΛΗΞΗ ΞHΡΑΝΣΗΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18520" />
+        <location filename="../artisanlib/canvas.py" line="18537" />
         <location filename="../artisanlib/canvas.py" line="3969" />
         <location filename="../artisanlib/transposer.py" line="1256" />
         <location filename="../artisanlib/transposer.py" line="1181" />
-        <location filename="../artisanlib/alarms.py" line="985" />
-        <location filename="../artisanlib/alarms.py" line="925" />
+        <location filename="../artisanlib/alarms.py" line="1015" />
+        <location filename="../artisanlib/alarms.py" line="955" />
         <location filename="../artisanlib/statistics.py" line="113" />
         <location filename="../artisanlib/curves.py" line="2257" />
         <location filename="../artisanlib/designer.py" line="715" />
@@ -12624,16 +12725,16 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4664" />
         <location filename="../artisanlib/roast_properties.py" line="645" />
         <location filename="../artisanlib/background.py" line="1105" />
-        <location filename="../artisanlib/events.py" line="1456" />
+        <location filename="../artisanlib/events.py" line="1461" />
         <location filename="../artisanlib/pid_dialogs.py" line="892" />
         <source>FC START</source>
         <translation>ΕΝΑΡΞΗ FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18523" />
+        <location filename="../artisanlib/canvas.py" line="18540" />
         <location filename="../artisanlib/canvas.py" line="3970" />
-        <location filename="../artisanlib/alarms.py" line="986" />
-        <location filename="../artisanlib/alarms.py" line="926" />
+        <location filename="../artisanlib/alarms.py" line="1016" />
+        <location filename="../artisanlib/alarms.py" line="956" />
         <location filename="../artisanlib/curves.py" line="2258" />
         <location filename="../artisanlib/designer.py" line="716" />
         <location filename="../artisanlib/designer.py" line="423" />
@@ -12641,18 +12742,18 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4667" />
         <location filename="../artisanlib/roast_properties.py" line="662" />
         <location filename="../artisanlib/background.py" line="1108" />
-        <location filename="../artisanlib/events.py" line="1470" />
+        <location filename="../artisanlib/events.py" line="1475" />
         <location filename="../artisanlib/pid_dialogs.py" line="893" />
         <source>FC END</source>
         <translation>ΛΗΞΗ FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18526" />
+        <location filename="../artisanlib/canvas.py" line="18543" />
         <location filename="../artisanlib/canvas.py" line="3971" />
         <location filename="../artisanlib/transposer.py" line="1257" />
         <location filename="../artisanlib/transposer.py" line="1182" />
-        <location filename="../artisanlib/alarms.py" line="987" />
-        <location filename="../artisanlib/alarms.py" line="927" />
+        <location filename="../artisanlib/alarms.py" line="1017" />
+        <location filename="../artisanlib/alarms.py" line="957" />
         <location filename="../artisanlib/curves.py" line="2259" />
         <location filename="../artisanlib/designer.py" line="717" />
         <location filename="../artisanlib/designer.py" line="424" />
@@ -12660,16 +12761,16 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4670" />
         <location filename="../artisanlib/roast_properties.py" line="678" />
         <location filename="../artisanlib/background.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="1484" />
+        <location filename="../artisanlib/events.py" line="1489" />
         <location filename="../artisanlib/pid_dialogs.py" line="894" />
         <source>SC START</source>
         <translation>ΕΝΑΡΞΗ SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18529" />
+        <location filename="../artisanlib/canvas.py" line="18546" />
         <location filename="../artisanlib/canvas.py" line="3972" />
-        <location filename="../artisanlib/alarms.py" line="988" />
-        <location filename="../artisanlib/alarms.py" line="928" />
+        <location filename="../artisanlib/alarms.py" line="1018" />
+        <location filename="../artisanlib/alarms.py" line="958" />
         <location filename="../artisanlib/curves.py" line="2260" />
         <location filename="../artisanlib/designer.py" line="718" />
         <location filename="../artisanlib/designer.py" line="425" />
@@ -12677,157 +12778,157 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4673" />
         <location filename="../artisanlib/roast_properties.py" line="694" />
         <location filename="../artisanlib/background.py" line="1114" />
-        <location filename="../artisanlib/events.py" line="1498" />
+        <location filename="../artisanlib/events.py" line="1503" />
         <location filename="../artisanlib/pid_dialogs.py" line="895" />
         <source>SC END</source>
         <translation>ΛΗΞΗ SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1998" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(1-4)</source>
         <translation>Ramp Soak HH: MM &lt;BR&gt; (1-4)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2001" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(5-8)</source>
         <translation>Ramp Soak HH: MM &lt;BR&gt; (5-8)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2003" />
         <source>Ramp/Soak Pattern</source>
         <translation>Προτυπο Γραφηματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3054" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2042" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3055" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2043" />
         <source>SV Buttons</source>
         <translation>Κουμπιά SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3057" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2045" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2046" />
         <source>SV Slider</source>
         <translation>Ρυθμιστικό SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2056" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
         <source>WARNING</source>
         <translation>ΠΡΟΕΙΔΟΠΟΙΗΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
         <source>Writing eeprom memory</source>
         <translation>Εγγραφη Μνημης eeprom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
         <source>&lt;u&gt;Max life&lt;/u&gt; 10,000 writes</source>
         <translation>&lt;u&gt;ΜεγΖωη&lt;/u&gt;10,000 εγγραφες</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
         <source>Infinite read life.</source>
         <translation>Αρχικη αναγνωση ζωης.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
         <source>After &lt;u&gt;writing&lt;/u&gt; an adjustment,&lt;br&gt;never power down the pid&lt;br&gt;for the next 5 seconds &lt;br&gt;or the pid may never recover.</source>
         <translation>Αφού &lt;u&gt; γράψετε &lt;/u&gt; μια προσαρμογή, &lt;br&gt; ποτέ μην απενεργοποιήσετε το pid &lt;br&gt; για τα επόμενα 5 δευτερόλεπτα &lt;br&gt; ή το pid ενδέχεται να μην ανακάμψει ποτέ.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2063" />
         <source>Read operations manual</source>
         <translation>Διαβαστε οδηγιες λειτουργιας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3215" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3216" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2107" />
         <source>NOTE: BT Thermocouple type is not stored in the Artisan settings</source>
         <translation>ΣΗΜΕΙΩΣΗ:Ο Τυπος Θερμοστοιχειου δεν περιεχεται στις ρυθμισεις του artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3264" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2141" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3265" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2142" />
         <source>Artisan uses 1 decimal point</source>
         <translation>Το artisan χρησιμοποιει 1 δεκαδικο στοιχειο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3380" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2239" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3381" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2240" />
         <source>ET Thermocouple type</source>
         <translation>Τυπος θερμοστοιχειου ΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3387" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2247" />
         <source>BT Thermocouple type</source>
         <translation>Τυπος θερμοστοιχειου ΒΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2853" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2854" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(1-7)</source>
         <translation>Γραφημα (ΩΩ:ΔΔ)&lt;br&gt;(1-7)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2859" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2860" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(8-16)</source>
         <translation>Γραφημα (ΩΩ:ΔΔ)&lt;br&gt;(8-16)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2919" />
         <source>Pattern</source>
         <translation>Προτυπο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2991" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2992" />
         <source>SV (7-0)</source>
         <translation>SV(7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3118" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2998" />
         <source>Write</source>
         <translation>Εγγραφη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3068" />
         <source>SV min</source>
         <translation>Ελάχ. SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3075" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3076" />
         <source>SV max</source>
         <translation>Μέγ. SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1169" />
         <location filename="../artisanlib/ports.py" line="677" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3100" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3101" />
         <source>P</source>
         <translation>Ρ</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1176" />
         <location filename="../artisanlib/ports.py" line="684" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3107" />
         <source>I</source>
         <translation>Ι</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1183" />
         <location filename="../artisanlib/ports.py" line="691" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3112" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3113" />
         <source>D</source>
         <translation>D</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3266" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3267" />
         <source>Artisan Fuji PXG uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Το artisan Fuji PXG χρησιμοποιει ΛΕΠΤΑ:ΔΕΥΤΕΡΑ στο γραφημα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3268" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3269" />
         <source>Artisan Fuji PXF uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Το Artisan Fuji PXF χρησιμοποιεί MINUTES: SECONDS μονάδες στο Ramp / Soaks</translation>
     </message>
@@ -12847,152 +12948,145 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Κατά την εγγραφή:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="173" />
+        <location filename="../artisanlib/events.py" line="178" />
         <source>Show</source>
         <translation>Εμφανιση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="177" />
+        <location filename="../artisanlib/events.py" line="182" />
         <source>Annotation</source>
         <translation>Σχόλιο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="182" />
+        <location filename="../artisanlib/events.py" line="187" />
         <source>Example before FCs</source>
         <translation>Παράδειγμα πριν από FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="186" />
+        <location filename="../artisanlib/events.py" line="191" />
         <source>Example after FCs</source>
         <translation>Παράδειγμα μετά FCs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="264" />
+        <location filename="../artisanlib/events.py" line="269" />
         <source>Allowed Annotation Overlap</source>
         <translation>Επιτρεπόμενη αλληλεπικάλυψη σχολιασμών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6014" />
-        <location filename="../artisanlib/events.py" line="340" />
+        <location filename="../artisanlib/main.py" line="6018" />
+        <location filename="../artisanlib/events.py" line="345" />
         <source>Markers</source>
         <translation>Δεικτες</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2153" />
-        <location filename="../artisanlib/roast_properties.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="476" />
-        <source>Color</source>
-        <translation>Χρωμα</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="478" />
+        <location filename="../artisanlib/events.py" line="483" />
         <source>Text Color</source>
         <translation>Χρωμα Κειμενου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="848" />
+        <location filename="../artisanlib/main.py" line="849" />
         <location filename="../artisanlib/designer.py" line="85" />
-        <location filename="../artisanlib/events.py" line="480" />
+        <location filename="../artisanlib/events.py" line="485" />
         <source>Marker</source>
         <translation>Σημανση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="482" />
+        <location filename="../artisanlib/events.py" line="487" />
         <source>Thickness</source>
         <translation>Παχος</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1471" />
-        <location filename="../artisanlib/events.py" line="484" />
+        <location filename="../artisanlib/events.py" line="489" />
         <source>Opacity</source>
         <translation>Διαφανεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="850" />
-        <location filename="../artisanlib/events.py" line="486" />
+        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/events.py" line="491" />
         <source>Size</source>
         <translation>Μεγεθος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26842" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/events.py" line="1602" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26857" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/events.py" line="1607" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
         <source>START</source>
         <translation>ΕΝΑΡΞΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15903" />
-        <location filename="../artisanlib/canvas.py" line="15894" />
-        <location filename="../artisanlib/events.py" line="647" />
+        <location filename="../artisanlib/canvas.py" line="15921" />
+        <location filename="../artisanlib/canvas.py" line="15912" />
+        <location filename="../artisanlib/events.py" line="652" />
         <source>MET</source>
         <translation>ΣΥΝΑΝΤΗΣΕ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="675" />
+        <location filename="../artisanlib/events.py" line="680" />
         <source>Max Buttons Per Row</source>
         <translation>Μέγιστη κουμπιά ανά σειρά</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="683" />
+        <location filename="../artisanlib/events.py" line="688" />
         <source>Button Size</source>
         <translation>Μέγεθος κουμπιού</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="762" />
+        <location filename="../artisanlib/events.py" line="767" />
         <source>Color Pattern</source>
         <translation>Προτυπο χρωματων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="781" />
+        <location filename="../artisanlib/events.py" line="786" />
         <source>current:</source>
         <translation>ρεύμα:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6111" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6115" />
         <location filename="../artisanlib/roast_properties.py" line="3071" />
         <location filename="../artisanlib/ports.py" line="1527" />
-        <location filename="../artisanlib/events.py" line="1142" />
-        <location filename="../artisanlib/events.py" line="816" />
+        <location filename="../artisanlib/events.py" line="1147" />
+        <location filename="../artisanlib/events.py" line="821" />
         <source>Event</source>
         <translation>Συμβαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="835" />
-        <location filename="../artisanlib/events.py" line="818" />
+        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="823" />
         <source>Action</source>
         <translation>Δραση</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="820" />
+        <location filename="../artisanlib/events.py" line="825" />
         <source>Command</source>
         <translation>Εντολη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4080" />
-        <location filename="../artisanlib/events.py" line="823" />
+        <location filename="../artisanlib/events.py" line="4091" />
+        <location filename="../artisanlib/events.py" line="828" />
         <source>Offset</source>
         <translation>Οφσετ</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1049" />
-        <location filename="../artisanlib/events.py" line="4079" />
-        <location filename="../artisanlib/events.py" line="825" />
+        <location filename="../artisanlib/events.py" line="4090" />
+        <location filename="../artisanlib/events.py" line="830" />
         <source>Factor</source>
         <translation>Παραγων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="831" />
+        <location filename="../artisanlib/events.py" line="836" />
         <source>Bernoulli</source>
         <translation>Μπερνούλι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="841" />
+        <location filename="../artisanlib/events.py" line="846" />
         <source>Temp</source>
         <translation>Θερμοκρασια</translation>
     </message>
@@ -13001,60 +13095,60 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="3086" />
         <location filename="../artisanlib/roast_properties.py" line="3067" />
         <location filename="../artisanlib/roast_properties.py" line="128" />
-        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/events.py" line="848" />
         <source>Unit</source>
         <translation>Μονάδα</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3091" />
         <location filename="../artisanlib/roast_properties.py" line="3090" />
-        <location filename="../artisanlib/events.py" line="1144" />
+        <location filename="../artisanlib/events.py" line="1149" />
         <source>Source</source>
         <translation>Πηγη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1318" />
+        <location filename="../artisanlib/events.py" line="1323" />
         <source>Cluster</source>
         <translation>Σύμπλεγμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26816" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26831" />
         <location filename="../artisanlib/ports.py" line="1224" />
         <location filename="../artisanlib/ports.py" line="731" />
-        <location filename="../artisanlib/events.py" line="1563" />
+        <location filename="../artisanlib/events.py" line="1568" />
         <source>OFF</source>
         <translation>ΠΑΥΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1590" />
+        <location filename="../artisanlib/events.py" line="1595" />
         <source>RESET</source>
         <translation>ΑΡΧΙΚΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12954" />
-        <location filename="../artisanlib/main.py" line="12511" />
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="12949" />
+        <location filename="../artisanlib/main.py" line="12512" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>Event button</source>
         <translation>Κουμπί συμβάντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>its text</source>
         <translation>το κείμενό του</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4077" />
+        <location filename="../artisanlib/events.py" line="4088" />
         <source>Slider Value</source>
         <translation>Τιμή ολίσθησης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4078" />
+        <location filename="../artisanlib/events.py" line="4089" />
         <source>Target Value</source>
         <translation>Τιμή-στόχος</translation>
     </message>
@@ -13086,7 +13180,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>DB #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7332" />
         <location filename="../artisanlib/curves.py" line="1134" />
         <location filename="../artisanlib/ports.py" line="1046" />
         <location filename="../artisanlib/ports.py" line="271" />
@@ -13401,41 +13495,11 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>γραμ</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2096" />
-        <location filename="../plus/blend.py" line="210" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/roast_properties.py" line="894" />
-        <location filename="../artisanlib/roast_properties.py" line="244" />
-        <location filename="../artisanlib/roast_properties.py" line="164" />
-        <source>Weight</source>
-        <translation>Βαρος</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="969" />
         <location filename="../artisanlib/roast_properties.py" line="261" />
         <location filename="../artisanlib/roast_properties.py" line="181" />
         <source>Volume</source>
         <translation>Ογκος</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4277" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/devices.py" line="2111" />
-        <location filename="../artisanlib/roast_properties.py" line="892" />
-        <location filename="../artisanlib/roast_properties.py" line="228" />
-        <source>Green</source>
-        <translation>Πράσινος</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4279" />
-        <location filename="../plus/schedule.py" line="2277" />
-        <location filename="../artisanlib/devices.py" line="2122" />
-        <location filename="../artisanlib/roast_properties.py" line="893" />
-        <location filename="../artisanlib/roast_properties.py" line="308" />
-        <source>Roasted</source>
-        <translation>Ψημένος</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="852" />
@@ -13447,22 +13511,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="857" />
         <source>Batch</source>
         <translation>Σύνολο παραγωγής</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="401" />
-        <location filename="../artisanlib/statistics.py" line="217" />
-        <location filename="../artisanlib/dashboard.py" line="322" />
-        <location filename="../artisanlib/roast_properties.py" line="1129" />
-        <location filename="../artisanlib/roast_properties.py" line="883" />
-        <source>Beans</source>
-        <translation>Κοκκοι</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2142" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/roast_properties.py" line="1008" />
-        <source>Density</source>
-        <translation>Πυκνοτητα</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1082" />
@@ -13480,13 +13528,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Αλεσμένος</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2164" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/roast_properties.py" line="1142" />
-        <source>Moisture</source>
-        <translation>Υγρασία</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="1172" />
         <location filename="../artisanlib/roast_properties.py" line="1143" />
         <source>%</source>
@@ -13496,22 +13537,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="1170" />
         <source>Ambient Conditions</source>
         <translation>Συνθηκες Περιβαλλοντος</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2175" />
-        <location filename="../plus/schedule.py" line="2174" />
-        <location filename="../artisanlib/statistics.py" line="228" />
-        <location filename="../artisanlib/roast_properties.py" line="1221" />
-        <source>Roasting Notes</source>
-        <translation>Σημειωσεις Ψησιματος</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2188" />
-        <location filename="../plus/schedule.py" line="2187" />
-        <location filename="../artisanlib/statistics.py" line="230" />
-        <location filename="../artisanlib/roast_properties.py" line="1228" />
-        <source>Cupping Notes</source>
-        <translation>Σημειωσεις Cupping</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1429" />
@@ -13529,20 +13554,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="1433" />
         <source>Blend</source>
         <translation>Μείγμα</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2131" />
-        <location filename="../artisanlib/main.py" line="24014" />
-        <location filename="../artisanlib/roast_properties.py" line="1816" />
-        <source>Defects</source>
-        <translation type="unfinished">Ελαττωματα</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2120" />
-        <location filename="../artisanlib/statistics.py" line="246" />
-        <location filename="../artisanlib/roast_properties.py" line="1817" />
-        <source>Yield</source>
-        <translation>Απόδοση παραγωγής</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="2053" />
@@ -13627,7 +13638,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>(χιλ. δδ)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7328" />
+        <location filename="../artisanlib/main.py" line="7333" />
         <location filename="../artisanlib/roast_properties.py" line="3114" />
         <source>Duration</source>
         <translation>Διάρκεια</translation>
@@ -13650,7 +13661,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16027" />
+        <location filename="../artisanlib/canvas.py" line="16049" />
         <location filename="../artisanlib/roast_properties.py" line="3766" />
         <location filename="../artisanlib/roast_properties.py" line="3761" />
         <location filename="../artisanlib/roast_properties.py" line="3737" />
@@ -13692,7 +13703,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Μοντέλο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5852" />
+        <location filename="../artisanlib/main.py" line="5856" />
         <location filename="../artisanlib/roast_properties.py" line="4339" />
         <source>Heating</source>
         <translation>Θέρμανση</translation>
@@ -13810,7 +13821,7 @@ LCDs All</source>
         <translation>Αριθμος σφαλματων{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="1253" />
+        <location filename="../artisanlib/main.py" line="1254" />
         <location filename="../artisanlib/designer.py" line="87" />
         <source>Time</source>
         <translation>Χρονος</translation>
@@ -14086,12 +14097,6 @@ LCDs All</source>
         <translation>Ψηστηρι</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2181" />
-        <location filename="../artisanlib/statistics.py" line="229" />
-        <source>Cupping Score</source>
-        <translation>Βαθμολογία cupping</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/statistics.py" line="243" />
         <source>Cupping Correction</source>
         <translation>Διόρθωση βεντούζας</translation>
@@ -14164,60 +14169,60 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>Τρέχον σύνολο συναγερμών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1022" />
-        <location filename="../artisanlib/alarms.py" line="542" />
+        <location filename="../artisanlib/alarms.py" line="1052" />
+        <location filename="../artisanlib/alarms.py" line="544" />
         <source>Enter description</source>
         <translation>Εισαγωγη περιγραφης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3105" />
+        <location filename="../artisanlib/main.py" line="3106" />
         <location filename="../artisanlib/large_lcds.py" line="621" />
         <source>PID SV</source>
         <translation>PID SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3109" />
+        <location filename="../artisanlib/main.py" line="3110" />
         <location filename="../artisanlib/large_lcds.py" line="629" />
         <source>PID %</source>
         <translation>PID %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="844" />
+        <location filename="../artisanlib/main.py" line="845" />
         <source>Line style</source>
         <translation>Στυλ γραμμής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="845" />
+        <location filename="../artisanlib/main.py" line="846" />
         <source>Draw style</source>
         <translation>Στυλ σχεδίασης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="847" />
+        <location filename="../artisanlib/main.py" line="848" />
         <source>Color (RGBA)</source>
         <translation>Χρώμα (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="849" />
+        <location filename="../artisanlib/main.py" line="850" />
         <source>Symbol</source>
         <translation>Σύμβολο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/main.py" line="852" />
         <source>Face color (RGBA)</source>
         <translation>Χρώμα προσώπου (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="852" />
+        <location filename="../artisanlib/main.py" line="853" />
         <source>Edge color (RGBA)</source>
         <translation>Χρώμα άκρου (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15891" />
-        <location filename="../artisanlib/main.py" line="7824" />
-        <location filename="../artisanlib/main.py" line="6936" />
-        <location filename="../artisanlib/main.py" line="6934" />
-        <location filename="../artisanlib/main.py" line="3518" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15909" />
+        <location filename="../artisanlib/main.py" line="7823" />
+        <location filename="../artisanlib/main.py" line="6942" />
+        <location filename="../artisanlib/main.py" line="6940" />
+        <location filename="../artisanlib/main.py" line="3519" />
         <source>AUC</source>
         <translation />
     </message>
@@ -14226,444 +14231,444 @@ Fewer nodes: simpler curve but may lose detail</source>
         <location filename="../artisanlib/canvas.py" line="2421" />
         <location filename="../artisanlib/devices.py" line="3659" />
         <location filename="../artisanlib/devices.py" line="3645" />
-        <location filename="../artisanlib/main.py" line="6117" />
-        <location filename="../artisanlib/main.py" line="6111" />
-        <location filename="../artisanlib/main.py" line="6102" />
-        <location filename="../artisanlib/main.py" line="6095" />
-        <location filename="../artisanlib/main.py" line="6069" />
+        <location filename="../artisanlib/main.py" line="6121" />
+        <location filename="../artisanlib/main.py" line="6115" />
+        <location filename="../artisanlib/main.py" line="6106" />
+        <location filename="../artisanlib/main.py" line="6099" />
+        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6040" />
+        <location filename="../artisanlib/main.py" line="6037" />
         <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6034" />
         <location filename="../artisanlib/main.py" line="6033" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6030" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6027" />
-        <location filename="../artisanlib/main.py" line="6024" />
-        <location filename="../artisanlib/main.py" line="6021" />
-        <location filename="../artisanlib/main.py" line="6018" />
-        <location filename="../artisanlib/main.py" line="6015" />
-        <location filename="../artisanlib/main.py" line="6012" />
-        <location filename="../artisanlib/main.py" line="6009" />
-        <location filename="../artisanlib/main.py" line="6006" />
-        <location filename="../artisanlib/main.py" line="6003" />
+        <location filename="../artisanlib/main.py" line="6031" />
+        <location filename="../artisanlib/main.py" line="6028" />
+        <location filename="../artisanlib/main.py" line="6025" />
+        <location filename="../artisanlib/main.py" line="6022" />
+        <location filename="../artisanlib/main.py" line="6019" />
+        <location filename="../artisanlib/main.py" line="6016" />
+        <location filename="../artisanlib/main.py" line="6013" />
+        <location filename="../artisanlib/main.py" line="6010" />
+        <location filename="../artisanlib/main.py" line="6007" />
         <source>Background</source>
         <translation>Φοντο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6017" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6021" />
         <source>Text</source>
         <translation>Κειμενο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6020" />
+        <location filename="../artisanlib/main.py" line="6024" />
         <source>Time Guide</source>
         <translation>Οδηγός ώρας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6023" />
+        <location filename="../artisanlib/main.py" line="6027" />
         <source>Background ET</source>
         <translation>Ιστορικό ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6026" />
+        <location filename="../artisanlib/main.py" line="6030" />
         <source>Background BT</source>
         <translation>Ιστορικό BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6035" />
+        <location filename="../artisanlib/main.py" line="6039" />
         <source>Background Extra</source>
         <translation>Ιστορικό επιπλέον</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6038" />
+        <location filename="../artisanlib/main.py" line="6042" />
         <source>X Label</source>
         <translation>Επιγραφη Αξονα Χ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6045" />
-        <location filename="../artisanlib/main.py" line="6042" />
-        <location filename="../artisanlib/main.py" line="6039" />
+        <location filename="../artisanlib/main.py" line="6049" />
+        <location filename="../artisanlib/main.py" line="6046" />
+        <location filename="../artisanlib/main.py" line="6043" />
         <source>Canvas</source>
         <translation>Καμβάς</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6041" />
+        <location filename="../artisanlib/main.py" line="6045" />
         <source>Y Label</source>
         <translation>Επιγραφη Αξονα Y</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6047" />
+        <location filename="../artisanlib/main.py" line="6051" />
         <source>SpecialEventText</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6048" />
+        <location filename="../artisanlib/main.py" line="6052" />
         <source>SpecialEventBox</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6050" />
+        <location filename="../artisanlib/main.py" line="6054" />
         <source>Bg SpecialEventText</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6051" />
+        <location filename="../artisanlib/main.py" line="6055" />
         <source>Bg SpecialEventBox</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3660" />
         <location filename="../artisanlib/devices.py" line="3646" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6105" />
-        <location filename="../artisanlib/main.py" line="6098" />
-        <location filename="../artisanlib/main.py" line="6063" />
-        <location filename="../artisanlib/main.py" line="6060" />
-        <location filename="../artisanlib/main.py" line="6057" />
-        <location filename="../artisanlib/main.py" line="6054" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6109" />
+        <location filename="../artisanlib/main.py" line="6102" />
+        <location filename="../artisanlib/main.py" line="6067" />
+        <location filename="../artisanlib/main.py" line="6064" />
+        <location filename="../artisanlib/main.py" line="6061" />
+        <location filename="../artisanlib/main.py" line="6058" />
         <source>Legend bkgnd</source>
         <translation>Θρύλος bkgnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6065" />
+        <location filename="../artisanlib/main.py" line="6069" />
         <source>MET Text</source>
         <translation>Κείμενο ΜΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6068" />
-        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6070" />
         <source>MET Box</source>
         <translation>MET κουτί</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6076" />
         <source>Timer LCD Digits</source>
         <translation>Ψηφία LCD χρονοδιακόπτη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6077" />
         <source>Timer LCD Background</source>
         <translation>Φόντο LCD χρονοδιακόπτη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6081" />
-        <location filename="../artisanlib/main.py" line="6075" />
+        <location filename="../artisanlib/main.py" line="6085" />
+        <location filename="../artisanlib/main.py" line="6079" />
         <source>ET LCD Digits</source>
         <translation>Ψηφία ET LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6082" />
-        <location filename="../artisanlib/main.py" line="6076" />
+        <location filename="../artisanlib/main.py" line="6086" />
+        <location filename="../artisanlib/main.py" line="6080" />
         <source>ET LCD Background</source>
         <translation>Φόντο LCD ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6084" />
-        <location filename="../artisanlib/main.py" line="6078" />
+        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6082" />
         <source>BT LCD Digits</source>
         <translation>Ψηφία BT LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6085" />
-        <location filename="../artisanlib/main.py" line="6079" />
+        <location filename="../artisanlib/main.py" line="6089" />
+        <location filename="../artisanlib/main.py" line="6083" />
         <source>BT LCD Background</source>
         <translation>Φόντο LCD BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6087" />
+        <location filename="../artisanlib/main.py" line="6091" />
         <source>Extra/PID LCD Digits</source>
         <translation>Ψηφία Extra / PID LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6092" />
         <source>Extra/PID LCD Background</source>
         <translation>Φόντο LCD Extra / PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6938" />
+        <location filename="../artisanlib/main.py" line="6944" />
         <source>AUC FCs</source>
         <translation>AUC FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17429" />
-        <location filename="../artisanlib/main.py" line="27521" />
-        <location filename="../artisanlib/main.py" line="7305" />
+        <location filename="../artisanlib/canvas.py" line="17446" />
+        <location filename="../artisanlib/main.py" line="27536" />
+        <location filename="../artisanlib/main.py" line="7310" />
         <source>ln()</source>
         <translation>ln ()</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27519" />
-        <location filename="../artisanlib/main.py" line="27517" />
-        <location filename="../artisanlib/main.py" line="7308" />
-        <location filename="../artisanlib/main.py" line="7307" />
+        <location filename="../artisanlib/main.py" line="27534" />
+        <location filename="../artisanlib/main.py" line="27532" />
+        <location filename="../artisanlib/main.py" line="7313" />
+        <location filename="../artisanlib/main.py" line="7312" />
         <source>x</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27515" />
-        <location filename="../artisanlib/main.py" line="27466" />
-        <location filename="../artisanlib/main.py" line="7309" />
+        <location filename="../artisanlib/main.py" line="27530" />
+        <location filename="../artisanlib/main.py" line="27481" />
+        <location filename="../artisanlib/main.py" line="7314" />
         <source>Bkgnd</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7320" />
-        <location filename="../artisanlib/main.py" line="7316" />
-        <location filename="../artisanlib/main.py" line="7312" />
+        <location filename="../artisanlib/main.py" line="7325" />
+        <location filename="../artisanlib/main.py" line="7321" />
+        <location filename="../artisanlib/main.py" line="7317" />
         <source>On</source>
         <translation>Επί</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7322" />
-        <location filename="../artisanlib/main.py" line="7318" />
-        <location filename="../artisanlib/main.py" line="7314" />
+        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7323" />
+        <location filename="../artisanlib/main.py" line="7319" />
         <source>Off</source>
         <translation>Μακριά από</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7329" />
+        <location filename="../artisanlib/main.py" line="7334" />
         <source>Max Delta</source>
         <translation>Μέγιστο Δέλτα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7330" />
+        <location filename="../artisanlib/main.py" line="7335" />
         <source>Swing</source>
         <translation>Κούνια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7331" />
+        <location filename="../artisanlib/main.py" line="7336" />
         <source>ABC/secs</source>
         <translation>ABC / δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7342" />
+        <location filename="../artisanlib/main.py" line="7347" />
         <source>Segment Analysis (rise, crash and flick)</source>
         <translation>Ανάλυση τμήματος (άνοδος, σφάλμα και κίνηση)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7347" />
+        <location filename="../artisanlib/main.py" line="7352" />
         <source>Background Align</source>
         <translation>Ευθυγράμμιση φόντου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7361" />
+        <location filename="../artisanlib/main.py" line="7366" />
         <source>Curve Fit</source>
         <translation>Fit καμπύλη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Samples Threshold</source>
         <translation>Όριο δειγμάτων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Delta Threshold</source>
         <translation>Όριο Δέλτα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Sample rate (secs)</source>
         <translation>Ποσοστό δείγματος (δευτερόλεπτα)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Smooth Curves/Spikes</source>
         <translation>Ομαλές καμπύλες / αιχμές</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Delta Span/Smoothing</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Polyfit/Optimal Smoothing</source>
         <translation>Polyfit/Βέλτιστη λείανση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Fit RoRoR (C/min/min)</source>
         <translation>Fit RoRoR (C / λεπτό / λεπτό)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Actual RoR at FCs</source>
         <translation>Πραγματική RoR στα FCs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="7908" />
         <source>ALL FINISHING MODE</source>
         <translation>ΟΛΟΣ ΤΟΝ ΛΕΙΤΟΥΡΓΙΑ ΤΕΛΙΚΟΥ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8074" />
-        <location filename="../artisanlib/main.py" line="7928" />
+        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="7927" />
         <source>DEV%</source>
         <translation>%Ανάπτυξη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8144" />
-        <location filename="../artisanlib/main.py" line="7960" />
+        <location filename="../artisanlib/main.py" line="8143" />
+        <location filename="../artisanlib/main.py" line="7959" />
         <source>DRY%</source>
         <translation>ξήρανση%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8103" />
         <location filename="../artisanlib/main.py" line="8102" />
-        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="8101" />
         <location filename="../artisanlib/main.py" line="8067" />
-        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="8066" />
+        <location filename="../artisanlib/main.py" line="7997" />
         <source>TIME MODE</source>
         <translation>ΛΕΙΤΟΥΡΓΙΑ ΧΡΟΝΟΥ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8107" />
         <location filename="../artisanlib/main.py" line="8106" />
-        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="8105" />
         <location filename="../artisanlib/main.py" line="8072" />
-        <location filename="../artisanlib/main.py" line="8002" />
+        <location filename="../artisanlib/main.py" line="8071" />
+        <location filename="../artisanlib/main.py" line="8001" />
         <source>PERCENTAGE MODE</source>
         <translation>ΛΕΙΤΟΥΡΓΙΑ ΠΟΣΟΣΤΟΥ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8011" />
+        <location filename="../artisanlib/main.py" line="8010" />
         <source>RAMP%</source>
         <translation>Αύξηση%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8111" />
         <location filename="../artisanlib/main.py" line="8110" />
-        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8109" />
         <location filename="../artisanlib/main.py" line="8083" />
-        <location filename="../artisanlib/main.py" line="8014" />
+        <location filename="../artisanlib/main.py" line="8082" />
+        <location filename="../artisanlib/main.py" line="8013" />
         <source>TEMP MODE</source>
         <translation>ΛΕΙΤΟΥΡΓΙΑ TEMP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23906" />
+        <location filename="../artisanlib/main.py" line="23921" />
         <source>/m</source>
         <translation>/Μ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23922" />
+        <location filename="../artisanlib/main.py" line="23937" />
         <source>greens</source>
         <translation>χόρτα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23926" />
+        <location filename="../artisanlib/main.py" line="23941" />
         <source>roasted</source>
         <translation>ψητό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26821" />
-        <location filename="../artisanlib/main.py" line="26820" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26836" />
+        <location filename="../artisanlib/main.py" line="26835" />
         <source>AUTO</source>
         <translation>ΑΥΤΟΜΑΤΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26833" />
-        <location filename="../artisanlib/main.py" line="26821" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26848" />
+        <location filename="../artisanlib/main.py" line="26836" />
         <source>MANUAL</source>
         <translation>χειρωνακτικός</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26822" />
+        <location filename="../artisanlib/main.py" line="26837" />
         <source>FLAP</source>
         <translation>ΠΤΕΡΥΓΙΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26824" />
-        <location filename="../artisanlib/main.py" line="26823" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26839" />
+        <location filename="../artisanlib/main.py" line="26838" />
         <source>CLOSE</source>
         <translation>ΚΛΕΙΣΕ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26835" />
-        <location filename="../artisanlib/main.py" line="26824" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26850" />
+        <location filename="../artisanlib/main.py" line="26839" />
         <source>OPEN</source>
         <translation>ΑΝΟΙΞΕ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26825" />
+        <location filename="../artisanlib/main.py" line="26840" />
         <source>CONTROL</source>
         <translation type="unfinished">ΕΛΕΓΧΟΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26826" />
+        <location filename="../artisanlib/main.py" line="26841" />
         <source>DISCHARGE</source>
         <translation>ΕΚΠΛΗΡΩΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26828" />
+        <location filename="../artisanlib/main.py" line="26843" />
         <source>HEATING</source>
         <translation>ΘΕΡΜΑΝΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26829" />
+        <location filename="../artisanlib/main.py" line="26844" />
         <source>STIRRER</source>
         <translation>ΑΝΑΚΙΝΗΤΗΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26830" />
+        <location filename="../artisanlib/main.py" line="26845" />
         <source>FILL</source>
         <translation>ΓΕΜΙΣΜΑ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26832" />
+        <location filename="../artisanlib/main.py" line="26847" />
         <source>COOLING</source>
         <translation>ΨΥΞΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/main.py" line="26852" />
         <source>STOP</source>
         <translation>ΝΑ ΣΤΑΜΑΤΗΣΕΙ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26841" />
+        <location filename="../artisanlib/main.py" line="26856" />
         <source>RELEASE</source>
         <translation>ΕΛΕΥΘΕΡΩΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27508" />
+        <location filename="../artisanlib/main.py" line="27523" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
         <translation>Κατάλληλος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27509" />
+        <location filename="../artisanlib/main.py" line="27524" />
         <source>RMSE BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27510" />
+        <location filename="../artisanlib/main.py" line="27525" />
         <source>MSE BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15893" />
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15911" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>RoR</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>@FCs</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27512" />
+        <location filename="../artisanlib/main.py" line="27527" />
         <source>Max+/Max- RoR</source>
         <translation>Μέγιστο + / Max- RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27522" />
+        <location filename="../artisanlib/main.py" line="27537" />
         <source>Curve Fit Analysis</source>
         <translation>Ανάλυση προσαρμογής καμπύλης</translation>
     </message>
@@ -15027,104 +15032,104 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>ΨΥΞΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9490" />
+        <location filename="../artisanlib/canvas.py" line="9496" />
         <source>BackgroundXT</source>
         <translation>Ιστορικό XT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9549" />
+        <location filename="../artisanlib/canvas.py" line="9555" />
         <source>BackgroundYT</source>
         <translation>ΙστορικόYT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18120" />
-        <location filename="../artisanlib/canvas.py" line="9583" />
+        <location filename="../artisanlib/canvas.py" line="18137" />
+        <location filename="../artisanlib/canvas.py" line="9589" />
         <source>BackgroundET</source>
         <translation>ΦοντοET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18124" />
-        <location filename="../artisanlib/canvas.py" line="9614" />
+        <location filename="../artisanlib/canvas.py" line="18141" />
+        <location filename="../artisanlib/canvas.py" line="9620" />
         <source>BackgroundBT</source>
         <translation>ΦοντοBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9640" />
+        <location filename="../artisanlib/canvas.py" line="9646" />
         <source>BackgroundDeltaET</source>
         <translation>ΦοντοDeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9659" />
+        <location filename="../artisanlib/canvas.py" line="9665" />
         <source>BackgroundDeltaBT</source>
         <translation>ΦοντοDeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11075" />
+        <location filename="../artisanlib/canvas.py" line="11081" />
         <source>ETprojection</source>
         <translation>ETπροβολή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11082" />
+        <location filename="../artisanlib/canvas.py" line="11088" />
         <source>DeltaETprojection</source>
         <translation>Προβολή DeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11088" />
+        <location filename="../artisanlib/canvas.py" line="11094" />
         <source>BTprojection</source>
         <translation>BTπροβολή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11095" />
+        <location filename="../artisanlib/canvas.py" line="11101" />
         <source>DeltaBTprojection</source>
         <translation>Προβολή DeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11099" />
+        <location filename="../artisanlib/canvas.py" line="11105" />
         <source>TIMEguide</source>
         <translation>Οδηγός TIME</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11104" />
+        <location filename="../artisanlib/canvas.py" line="11110" />
         <source>AUCguide</source>
         <translation>Οδηγός AUC</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="103" />
-        <location filename="../artisanlib/canvas.py" line="12680" />
-        <location filename="../artisanlib/canvas.py" line="12515" />
-        <location filename="../artisanlib/canvas.py" line="11740" />
+        <location filename="../artisanlib/canvas.py" line="12689" />
+        <location filename="../artisanlib/canvas.py" line="12521" />
+        <location filename="../artisanlib/canvas.py" line="11746" />
         <source>Correction</source>
         <translation>Διόρθωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15685" />
+        <location filename="../artisanlib/canvas.py" line="15699" />
         <source>Event #&lt;b&gt;{0} &lt;/b&gt;</source>
         <translation>Event#&lt;b&gt;{0}&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15906" />
-        <location filename="../artisanlib/canvas.py" line="15897" />
+        <location filename="../artisanlib/canvas.py" line="15924" />
+        <location filename="../artisanlib/canvas.py" line="15915" />
         <source>CM</source>
         <translation>ΕΚ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15908" />
-        <location filename="../artisanlib/canvas.py" line="15899" />
+        <location filename="../artisanlib/canvas.py" line="15926" />
+        <location filename="../artisanlib/canvas.py" line="15917" />
         <source>FC</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18091" />
+        <location filename="../artisanlib/canvas.py" line="18108" />
         <source>Designer</source>
         <translation>Σχεδιαστηριο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18925" />
+        <location filename="../artisanlib/canvas.py" line="18942" />
         <source>BT {0} {1}/min for {2}</source>
         <translation>BT {0} {1} / λεπτό για {2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18938" />
+        <location filename="../artisanlib/canvas.py" line="18955" />
         <source>ET {0} {1}/min for {2}</source>
         <translation>ET {0} {1} / λεπτό για {2}</translation>
     </message>
@@ -15147,11 +15152,6 @@ Fewer nodes: simpler curve but may lose detail</source>
         <location filename="../artisanlib/cup_profile.py" line="160" />
         <source>Aspect Ratio</source>
         <translation>Αναλογια</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2180" />
-        <source>Score</source>
-        <translation>Σκορ</translation>
     </message>
     <message>
         <source>Open Completed Roast in Viewer</source>
@@ -15204,662 +15204,662 @@ Fewer nodes: simpler curve but may lose detail</source>
 </context><context>
     <name>MAC_APPLICATION_MENU</name>
     <message>
-        <location filename="../artisanlib/main.py" line="2017" />
+        <location filename="../artisanlib/main.py" line="2018" />
         <source>Services</source>
         <translation>Υπηρεσιες</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2018" />
+        <location filename="../artisanlib/main.py" line="2019" />
         <source>Hide {0}</source>
         <translation>Αποκρυψη{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2019" />
+        <location filename="../artisanlib/main.py" line="2020" />
         <source>Hide Others</source>
         <translation>Αποκρυψη Αλλων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2020" />
+        <location filename="../artisanlib/main.py" line="2021" />
         <source>Show All</source>
         <translation>Εμφανιση Ολων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2021" />
+        <location filename="../artisanlib/main.py" line="2022" />
         <source>Preferences...</source>
         <translation>Προτιμησεις...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2387" />
-        <location filename="../artisanlib/main.py" line="2022" />
+        <location filename="../artisanlib/main.py" line="2388" />
+        <location filename="../artisanlib/main.py" line="2023" />
         <source>Quit {0}</source>
         <translation>Κλεισιμο{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2710" />
-        <location filename="../artisanlib/main.py" line="2708" />
-        <location filename="../artisanlib/main.py" line="2023" />
+        <location filename="../artisanlib/main.py" line="2711" />
+        <location filename="../artisanlib/main.py" line="2709" />
+        <location filename="../artisanlib/main.py" line="2024" />
         <source>About {0}</source>
         <translation>Περι{0}</translation>
     </message>
 </context><context>
     <name>Marker</name>
     <message>
-        <location filename="../artisanlib/events.py" line="431" />
+        <location filename="../artisanlib/events.py" line="436" />
         <source>Circle</source>
         <translation>Κυκλος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="432" />
+        <location filename="../artisanlib/events.py" line="437" />
         <source>Square</source>
         <translation>Τετραγωνο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="433" />
+        <location filename="../artisanlib/events.py" line="438" />
         <source>Pentagon</source>
         <translation>Πενταγωνο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="434" />
+        <location filename="../artisanlib/events.py" line="439" />
         <source>Diamond</source>
         <translation>Διαμαντι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="435" />
+        <location filename="../artisanlib/events.py" line="440" />
         <source>Star</source>
         <translation>Αστερι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="436" />
+        <location filename="../artisanlib/events.py" line="441" />
         <source>Hexagon 1</source>
         <translation>Εξαγωνο1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="437" />
+        <location filename="../artisanlib/events.py" line="442" />
         <source>Hexagon 2</source>
         <translation>Εξαγωνο2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="438" />
+        <location filename="../artisanlib/events.py" line="443" />
         <source>+</source>
         <translation>+</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="439" />
+        <location filename="../artisanlib/events.py" line="444" />
         <source>x</source>
         <translation>χ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="440" />
+        <location filename="../artisanlib/events.py" line="445" />
         <source>None</source>
         <translation>Κανενα</translation>
     </message>
 </context><context>
     <name>Menu</name>
     <message>
-        <location filename="../artisanlib/main.py" line="4081" />
+        <location filename="../artisanlib/main.py" line="2660" />
+        <location filename="../plus/schedule.py" line="2530" />
+        <source>Schedule</source>
+        <translation>Σχέδιο</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="4082" />
         <location filename="../artisanlib/pid_dialogs.py" line="807" />
         <source>Config</source>
         <translation>Διαμορφωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4069" />
-        <location filename="../artisanlib/main.py" line="2328" />
+        <location filename="../artisanlib/main.py" line="4070" />
+        <location filename="../artisanlib/main.py" line="2329" />
         <location filename="../artisanlib/dashboard.py" line="314" />
         <source>Roast</source>
         <translation>Καβουρντισμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2586" />
+        <location filename="../artisanlib/main.py" line="2587" />
         <location filename="../artisanlib/dashboard.py" line="350" />
         <source>Comparator</source>
         <translation>Συγκριơƞ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2591" />
+        <location filename="../artisanlib/main.py" line="2592" />
         <location filename="../artisanlib/dashboard.py" line="364" />
         <source>Designer</source>
         <translation>Σχεδιαστηριο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2666" />
+        <location filename="../artisanlib/main.py" line="2667" />
         <location filename="../artisanlib/large_lcds.py" line="393" />
         <source>Main LCDs</source>
         <translation>Κύρια LCDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2672" />
+        <location filename="../artisanlib/main.py" line="2673" />
         <location filename="../artisanlib/large_lcds.py" line="560" />
         <source>Delta LCDs</source>
         <translation>Δέλτα LCDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2677" />
+        <location filename="../artisanlib/main.py" line="2678" />
         <location filename="../artisanlib/large_lcds.py" line="614" />
         <source>PID LCDs</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2682" />
+        <location filename="../artisanlib/main.py" line="2683" />
         <location filename="../artisanlib/large_lcds.py" line="662" />
         <source>Extra LCDs</source>
         <translation>Επιπλέον LCDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2687" />
+        <location filename="../artisanlib/main.py" line="2688" />
         <location filename="../artisanlib/large_lcds.py" line="784" />
         <source>Phases LCDs</source>
         <translation>Φάσεις LCDs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2692" />
+        <location filename="../artisanlib/main.py" line="2693" />
         <location filename="../artisanlib/large_lcds.py" line="890" />
         <source>Scale LCDs</source>
         <translation>Κλίμακα LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5449" />
-        <location filename="../artisanlib/main.py" line="2039" />
+        <location filename="../artisanlib/main.py" line="5451" />
+        <location filename="../artisanlib/main.py" line="2040" />
         <source>New</source>
         <translation>Νεο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2043" />
+        <location filename="../artisanlib/main.py" line="2044" />
         <source>Open...</source>
         <translation>Ανοιγμα...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2050" />
+        <location filename="../artisanlib/main.py" line="2051" />
         <source>Open Recent</source>
         <translation>Ανοιγμα Προσφατου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2060" />
+        <location filename="../artisanlib/main.py" line="2061" />
         <source>Import</source>
         <translation>Εισαγωγη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2147" />
+        <location filename="../artisanlib/main.py" line="2148" />
         <source>Convert From</source>
         <translation>Μετατροπή από</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2201" />
+        <location filename="../artisanlib/main.py" line="2202" />
         <source>Save</source>
         <translation>Αποθηκευση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2207" />
+        <location filename="../artisanlib/main.py" line="2208" />
         <source>Save As...</source>
         <translation>Αποθηκευση ως...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2214" />
+        <location filename="../artisanlib/main.py" line="2215" />
         <source>Save a Copy As...</source>
         <translation>Αποθήκευση αντιγράφου ως...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2217" />
+        <location filename="../artisanlib/main.py" line="2218" />
         <source>Export</source>
         <translation>Εξαγωγη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2260" />
-        <location filename="../artisanlib/main.py" line="2220" />
+        <location filename="../artisanlib/main.py" line="2261" />
+        <location filename="../artisanlib/main.py" line="2221" />
         <source>artisan CSV...</source>
         <translation>CSV σε μορφή τεχνίτη...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2264" />
-        <location filename="../artisanlib/main.py" line="2224" />
+        <location filename="../artisanlib/main.py" line="2265" />
+        <location filename="../artisanlib/main.py" line="2225" />
         <source>artisan JSON...</source>
         <translation>JSON τεχνίτη...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2365" />
-        <location filename="../artisanlib/main.py" line="2350" />
-        <location filename="../artisanlib/main.py" line="2284" />
-        <location filename="../artisanlib/main.py" line="2230" />
+        <location filename="../artisanlib/main.py" line="2366" />
+        <location filename="../artisanlib/main.py" line="2351" />
+        <location filename="../artisanlib/main.py" line="2285" />
+        <location filename="../artisanlib/main.py" line="2231" />
         <source>Excel...</source>
         <translation>Προέχω...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2248" />
+        <location filename="../artisanlib/main.py" line="2249" />
         <source>Convert To</source>
         <translation>Μετατροπή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2250" />
+        <location filename="../artisanlib/main.py" line="2251" />
         <source>Fahrenheit...</source>
         <translation>Θερμόμετρο Φαρενάιτ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2254" />
+        <location filename="../artisanlib/main.py" line="2255" />
         <source>Celsius...</source>
         <translation>Κελσίου ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2319" />
-        <location filename="../artisanlib/main.py" line="2290" />
+        <location filename="../artisanlib/main.py" line="2320" />
+        <location filename="../artisanlib/main.py" line="2291" />
         <source>PNG...</source>
         <translation>PNG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2294" />
+        <location filename="../artisanlib/main.py" line="2295" />
         <source>JPEG...</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2298" />
+        <location filename="../artisanlib/main.py" line="2299" />
         <source>SVG...</source>
         <translation>SVG ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2370" />
-        <location filename="../artisanlib/main.py" line="2356" />
-        <location filename="../artisanlib/main.py" line="2341" />
-        <location filename="../artisanlib/main.py" line="2330" />
-        <location filename="../artisanlib/main.py" line="2302" />
+        <location filename="../artisanlib/main.py" line="2371" />
+        <location filename="../artisanlib/main.py" line="2357" />
+        <location filename="../artisanlib/main.py" line="2342" />
+        <location filename="../artisanlib/main.py" line="2331" />
+        <location filename="../artisanlib/main.py" line="2303" />
         <source>PDF...</source>
         <translation>PDF ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2306" />
+        <location filename="../artisanlib/main.py" line="2307" />
         <source>Roast Report PDF...</source>
         <translation>Αναφορά ψητού PDF...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2310" />
+        <location filename="../artisanlib/main.py" line="2311" />
         <source>Save Graph</source>
         <translation>Αποθυκευση Γραφηματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2327" />
+        <location filename="../artisanlib/main.py" line="2328" />
         <source>Report</source>
         <translation>Αναφoρές</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2359" />
-        <location filename="../artisanlib/main.py" line="2344" />
-        <location filename="../artisanlib/main.py" line="2334" />
+        <location filename="../artisanlib/main.py" line="2360" />
+        <location filename="../artisanlib/main.py" line="2345" />
+        <location filename="../artisanlib/main.py" line="2335" />
         <source>Web...</source>
         <translation>Ιστός...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2339" />
+        <location filename="../artisanlib/main.py" line="2340" />
         <source>Batches</source>
         <translation>Παρτιδες</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2362" />
-        <location filename="../artisanlib/main.py" line="2347" />
+        <location filename="../artisanlib/main.py" line="2363" />
+        <location filename="../artisanlib/main.py" line="2348" />
         <source>CSV...</source>
         <translation>CSV...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2354" />
+        <location filename="../artisanlib/main.py" line="2355" />
         <source>Ranking</source>
         <translation>Συγκριση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2377" />
+        <location filename="../artisanlib/main.py" line="2378" />
         <source>Print...</source>
         <translation>Εκτυπωση...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2393" />
+        <location filename="../artisanlib/main.py" line="2394" />
         <source>Cut</source>
         <translation>Αποκοπη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2396" />
+        <location filename="../artisanlib/main.py" line="2397" />
         <source>Copy</source>
         <translation>Αντιγραφη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2399" />
+        <location filename="../artisanlib/main.py" line="2400" />
         <source>Paste</source>
         <translation>Επικολληση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2404" />
+        <location filename="../artisanlib/main.py" line="2405" />
         <source>Properties...</source>
         <translation>Ιδιοτητες...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2409" />
+        <location filename="../artisanlib/main.py" line="2410" />
         <source>Template...</source>
         <translation>Περίγραμμα...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2413" />
+        <location filename="../artisanlib/main.py" line="2414" />
         <source>Cup Profile...</source>
         <translation>Προφιλ cup...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2416" />
+        <location filename="../artisanlib/main.py" line="2417" />
         <source>Switch Profiles</source>
         <translation>Aντιστροφη Προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2420" />
+        <location filename="../artisanlib/main.py" line="2421" />
         <source>Switch ET&lt;-&gt;BT</source>
         <translation>Αντιστροφή ΕΤ &lt;-&gt; ΒΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2426" />
+        <location filename="../artisanlib/main.py" line="2427" />
         <source>Machine</source>
         <translation>Επιλογή μηχανής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2431" />
+        <location filename="../artisanlib/main.py" line="2432" />
         <source>Machine Display Name</source>
         <translation>Όνομα εμφάνισης μηχανήματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2434" />
+        <location filename="../artisanlib/main.py" line="2435" />
         <source>Device...</source>
         <translation>Συσκευή...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2438" />
+        <location filename="../artisanlib/main.py" line="2439" />
         <source>Port...</source>
         <translation>Σειριακή Θύρα...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2441" />
+        <location filename="../artisanlib/main.py" line="2442" />
         <source>Sampling...</source>
         <translation>Δειγματοληψία...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2444" />
+        <location filename="../artisanlib/main.py" line="2445" />
         <source>Curves...</source>
         <translation>Καμπύλες...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2448" />
+        <location filename="../artisanlib/main.py" line="2449" />
         <source>Events...</source>
         <translation>Συμβαντα...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2452" />
+        <location filename="../artisanlib/main.py" line="2453" />
         <source>Alarms...</source>
         <translation>Συναγερμοι...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2460" />
+        <location filename="../artisanlib/main.py" line="2461" />
         <source>Phases...</source>
         <translation>Φασεις...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2463" />
+        <location filename="../artisanlib/main.py" line="2464" />
         <source>Statistics...</source>
         <translation>Στατιστικα...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2466" />
+        <location filename="../artisanlib/main.py" line="2467" />
         <source>Axes...</source>
         <translation>Αξονες...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2470" />
+        <location filename="../artisanlib/main.py" line="2471" />
         <source>Colors...</source>
         <translation>Χρωματα...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2473" />
+        <location filename="../artisanlib/main.py" line="2474" />
         <source>Themes</source>
         <translation>Θέματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2479" />
+        <location filename="../artisanlib/main.py" line="2480" />
         <source>Autosave...</source>
         <translation>Αυτοματη αποθυκευση...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2482" />
+        <location filename="../artisanlib/main.py" line="2483" />
         <source>Batch...</source>
         <translation>Μετρητής Κύκλων...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2485" />
+        <location filename="../artisanlib/main.py" line="2486" />
         <source>Temperature</source>
         <translation>Θερμοκρασια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2489" />
+        <location filename="../artisanlib/main.py" line="2490" />
         <source>Fahrenheit Mode</source>
         <translation>Κατασταση Φαρεναιτ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2492" />
+        <location filename="../artisanlib/main.py" line="2493" />
         <source>Celsius Mode</source>
         <translation>Κατασταση Κελσιου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2496" />
+        <location filename="../artisanlib/main.py" line="2497" />
         <source>Language</source>
         <translation>Γλωσσα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4271" />
-        <location filename="../artisanlib/main.py" line="2539" />
+        <location filename="../artisanlib/main.py" line="4272" />
+        <location filename="../artisanlib/main.py" line="2540" />
         <source>Mode</source>
         <translation type="unfinished">Τροπος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4265" />
-        <location filename="../artisanlib/main.py" line="2540" />
+        <location filename="../artisanlib/main.py" line="4266" />
+        <location filename="../artisanlib/main.py" line="2541" />
         <source>Production</source>
         <translation>Παραγωγή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4269" />
-        <location filename="../artisanlib/main.py" line="2546" />
+        <location filename="../artisanlib/main.py" line="4270" />
+        <location filename="../artisanlib/main.py" line="2547" />
         <source>Standard</source>
         <translation type="unfinished">Πρότυπο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4267" />
-        <location filename="../artisanlib/main.py" line="2552" />
+        <location filename="../artisanlib/main.py" line="4268" />
+        <location filename="../artisanlib/main.py" line="2553" />
         <source>Expert</source>
         <translation>Εμπειρογνώμονας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2561" />
+        <location filename="../artisanlib/main.py" line="2562" />
         <source>Analyzer</source>
         <translation>Αναλυτής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2562" />
+        <location filename="../artisanlib/main.py" line="2563" />
         <source>Auto All</source>
         <translation>Αυτόματα όλα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2573" />
-        <location filename="../artisanlib/main.py" line="2570" />
-        <location filename="../artisanlib/main.py" line="2567" />
+        <location filename="../artisanlib/main.py" line="2574" />
+        <location filename="../artisanlib/main.py" line="2571" />
+        <location filename="../artisanlib/main.py" line="2568" />
         <source>Fit BT to</source>
         <translation>Τοποθετήστε το BT σε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2577" />
+        <location filename="../artisanlib/main.py" line="2578" />
         <source>Fit BT to Bkgnd</source>
         <translation>Προσαρμογή BT στο Bkgnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2581" />
+        <location filename="../artisanlib/main.py" line="2582" />
         <source>Clear results</source>
         <translation>Καθαρά αποτελέσματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2596" />
+        <location filename="../artisanlib/main.py" line="2597" />
         <source>Simulator</source>
         <translation>Προσομοιωτής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2601" />
+        <location filename="../artisanlib/main.py" line="2602" />
         <source>Wheel Graph</source>
         <translation>Τροχός διάγραμμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2606" />
+        <location filename="../artisanlib/main.py" line="2607" />
         <source>Transposer</source>
         <translation>Μεταθέτƞς</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2609" />
+        <location filename="../artisanlib/main.py" line="2610" />
         <source>Convert Profile Temperature</source>
         <translation>Μετατροπη Θερμοκρασιων Προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2610" />
+        <location filename="../artisanlib/main.py" line="2611" />
         <source>Convert to Fahrenheit</source>
         <translation>Μετατροπη σε Φαρεναιτ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2613" />
+        <location filename="../artisanlib/main.py" line="2614" />
         <source>Convert to Celsius</source>
         <translation>Μετατροπη σε Κελσιου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2624" />
+        <location filename="../artisanlib/main.py" line="2625" />
         <source>Calculator</source>
         <translation>Υπολογιστης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2629" />
+        <location filename="../artisanlib/main.py" line="2630" />
         <source>Controls</source>
         <translation>Έλεγχοι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2635" />
+        <location filename="../artisanlib/main.py" line="2636" />
         <source>Readings</source>
         <translation>Αριθμοί</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2641" />
+        <location filename="../artisanlib/main.py" line="2642" />
         <source>Events Editor</source>
         <translation>Επεξεργαστής συμβάντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2647" />
+        <location filename="../artisanlib/main.py" line="2648" />
         <source>Buttons</source>
         <translation>Πληκτρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2653" />
+        <location filename="../artisanlib/main.py" line="2654" />
         <source>Sliders</source>
         <translation>Ρυθμιστικά</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2530" />
-        <location filename="../artisanlib/main.py" line="2659" />
-        <source>Schedule</source>
-        <translation>Σχέδιο</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="2697" />
+        <location filename="../artisanlib/main.py" line="2698" />
         <source>Full Screen</source>
         <translation>Πλήρης οθόνη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2716" />
+        <location filename="../artisanlib/main.py" line="2717" />
         <source>About Qt</source>
         <translation>Σχετικά με το Qt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2720" />
+        <location filename="../artisanlib/main.py" line="2721" />
         <source>Documentation</source>
         <translation>Τεκμηριωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2726" />
+        <location filename="../artisanlib/main.py" line="2727" />
         <source>Keyboard Shortcuts</source>
         <translation>Συντομευσεις Πληκτρολογιου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2729" />
+        <location filename="../artisanlib/main.py" line="2730" />
         <source>Check for Updates</source>
         <translation>Ελεγχος για ενημερώσεις</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2733" />
+        <location filename="../artisanlib/main.py" line="2734" />
         <source>Errors</source>
         <translation>Σφαλματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2736" />
+        <location filename="../artisanlib/main.py" line="2737" />
         <source>Messages</source>
         <translation>Μυνηματα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2739" />
+        <location filename="../artisanlib/main.py" line="2740" />
         <source>Serial</source>
         <translation>Σειριακο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2743" />
+        <location filename="../artisanlib/main.py" line="2744" />
         <source>Platform</source>
         <translation>Πλατφορμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2749" />
+        <location filename="../artisanlib/main.py" line="2750" />
         <source>Load Settings...</source>
         <translation>Φόρτωση ρυθμίσεων...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2753" />
+        <location filename="../artisanlib/main.py" line="2754" />
         <source>Load Recent Settings</source>
         <translation>Φόρτωση πρόσφατων ρυθμίσεων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2758" />
+        <location filename="../artisanlib/main.py" line="2759" />
         <source>Save Settings...</source>
         <translation>Απομνημόνευση ρυθμίσεων...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2762" />
+        <location filename="../artisanlib/main.py" line="2763" />
         <source>Factory Reset</source>
         <translation>Εργοστασιακη επαναφορα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4033" />
+        <location filename="../artisanlib/main.py" line="4034" />
         <source>File</source>
         <translation>Αρχειο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4062" />
+        <location filename="../artisanlib/main.py" line="4063" />
         <source>Edit</source>
         <translation>Επεξεργασια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4119" />
+        <location filename="../artisanlib/main.py" line="4120" />
         <source>Tools</source>
         <translation>Εργαλεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4138" />
+        <location filename="../artisanlib/main.py" line="4139" />
         <source>View</source>
         <translation>Προβολή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4173" />
+        <location filename="../artisanlib/main.py" line="4174" />
         <source>Help</source>
         <translation>Βοηθεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5952" />
+        <location filename="../artisanlib/main.py" line="5956" />
         <source>Load Theme...</source>
         <translation>Φόρτωση θέματος ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5956" />
+        <location filename="../artisanlib/main.py" line="5960" />
         <source>Save Theme...</source>
         <translation>Αποθήκευση θέματος ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24792" />
-        <location filename="../artisanlib/main.py" line="24791" />
+        <location filename="../artisanlib/main.py" line="24807" />
+        <location filename="../artisanlib/main.py" line="24806" />
         <source>Machine Name</source>
         <translation>Όνομα Μηχανήματος</translation>
     </message>
@@ -15906,6 +15906,63 @@ Fewer nodes: simpler curve but may lose detail</source>
 </context><context>
     <name>Message</name>
     <message>
+        <location filename="../plus/schedule.py" line="1563" />
+        <source>Register the currently loaded roast profile in the selected entry.
+This will overwrite some roast properties.</source>
+        <translation>Καταχωρίστε το τρέχον φορτωμένο προφίλ ψησίματος στην επιλεγμένη καταχώρηση.
+Αυτό θα αντικαταστήσει ορισμένες ιδιότητες ψησίματος.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="1564" />
+        <source>Register Roast</source>
+        <translation>Εγγραφή Ψητό</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2587" />
+        <source>Scheduler started</source>
+        <translation>Ο προγραμματιστής ξεκίνησε</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2957" />
+        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
+        <translation>Τα Roasts δεν θα προσαρμόσουν το πρόγραμμα όσο το παράθυρο προγράμματος είναι κλειστό</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2958" />
+        <source>Close Scheduler</source>
+        <translation>Κλείσιμο Προγραμματιστή</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3016" />
+        <source>Scheduler stopped</source>
+        <translation>Ο προγραμματιστής σταμάτησε</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3748" />
+        <location filename="../plus/schedule.py" line="3327" />
+        <source>Updating completed roast properties failed</source>
+        <translation>Η ενημέρωση ολοκληρωμένων ιδιοτήτων ψητού απέτυχε</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3920" />
+        <location filename="../plus/schedule.py" line="3446" />
+        <source>1 batch</source>
+        <translation>1 παρτίδα</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3935" />
+        <location filename="../plus/schedule.py" line="3926" />
+        <location filename="../plus/schedule.py" line="3454" />
+        <location filename="../plus/schedule.py" line="3448" />
+        <source>{} batches</source>
+        <translation>{} παρτίδες</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3814" />
+        <source>Fetching completed roast properties failed</source>
+        <translation>Η ανάκτηση ολοκληρωμένων ιδιοτήτων ψητού απέτυχε</translation>
+    </message>
+    <message>
         <location filename="../artisanlib/axis.py" line="924" />
         <source>xlimit = ({2},{3}) ylimit = ({0},{1}) zlimit = ({4},{5})</source>
         <translation>οριοχ=({2},{3}) οριοy = ({0},{1}) οριοz = ({4},{5})</translation>
@@ -15921,56 +15978,56 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>Γραφημα Ροδας Αποθυκευτηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19067" />
+        <location filename="../artisanlib/canvas.py" line="19084" />
         <location filename="../artisanlib/wheels.py" line="830" />
         <source>Open Wheel Graph</source>
         <translation>Ανοιγμα γραφικου ροδας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13131" />
-        <location filename="../artisanlib/canvas.py" line="13114" />
-        <location filename="../artisanlib/canvas.py" line="13101" />
-        <location filename="../artisanlib/canvas.py" line="13088" />
-        <location filename="../artisanlib/canvas.py" line="13082" />
-        <location filename="../artisanlib/canvas.py" line="13061" />
-        <location filename="../artisanlib/canvas.py" line="13053" />
-        <location filename="../artisanlib/canvas.py" line="13038" />
-        <location filename="../artisanlib/canvas.py" line="13019" />
-        <location filename="../artisanlib/main.py" line="4301" />
+        <location filename="../artisanlib/canvas.py" line="13143" />
+        <location filename="../artisanlib/canvas.py" line="13126" />
+        <location filename="../artisanlib/canvas.py" line="13113" />
+        <location filename="../artisanlib/canvas.py" line="13100" />
+        <location filename="../artisanlib/canvas.py" line="13094" />
+        <location filename="../artisanlib/canvas.py" line="13073" />
+        <location filename="../artisanlib/canvas.py" line="13065" />
+        <location filename="../artisanlib/canvas.py" line="13050" />
+        <location filename="../artisanlib/canvas.py" line="13031" />
+        <location filename="../artisanlib/main.py" line="4302" />
         <location filename="../artisanlib/mqttport.py" line="101" />
-        <location filename="../artisanlib/comm.py" line="1867" />
-        <location filename="../artisanlib/comm.py" line="1122" />
-        <location filename="../artisanlib/wsport.py" line="293" />
+        <location filename="../artisanlib/comm.py" line="1871" />
+        <location filename="../artisanlib/comm.py" line="1126" />
+        <location filename="../artisanlib/wsport.py" line="296" />
         <source>{} connected</source>
         <translation>{} συνδεδεμένο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13132" />
-        <location filename="../artisanlib/canvas.py" line="13115" />
-        <location filename="../artisanlib/canvas.py" line="13102" />
-        <location filename="../artisanlib/canvas.py" line="13089" />
-        <location filename="../artisanlib/canvas.py" line="13083" />
-        <location filename="../artisanlib/canvas.py" line="13062" />
-        <location filename="../artisanlib/canvas.py" line="13054" />
-        <location filename="../artisanlib/canvas.py" line="13039" />
-        <location filename="../artisanlib/canvas.py" line="13020" />
-        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/canvas.py" line="13144" />
+        <location filename="../artisanlib/canvas.py" line="13127" />
+        <location filename="../artisanlib/canvas.py" line="13114" />
+        <location filename="../artisanlib/canvas.py" line="13101" />
+        <location filename="../artisanlib/canvas.py" line="13095" />
+        <location filename="../artisanlib/canvas.py" line="13074" />
+        <location filename="../artisanlib/canvas.py" line="13066" />
+        <location filename="../artisanlib/canvas.py" line="13051" />
+        <location filename="../artisanlib/canvas.py" line="13032" />
+        <location filename="../artisanlib/main.py" line="4309" />
         <location filename="../artisanlib/mqttport.py" line="129" />
-        <location filename="../artisanlib/comm.py" line="1868" />
-        <location filename="../artisanlib/comm.py" line="1123" />
-        <location filename="../artisanlib/wsport.py" line="344" />
-        <location filename="../artisanlib/wsport.py" line="329" />
-        <location filename="../artisanlib/wsport.py" line="322" />
+        <location filename="../artisanlib/comm.py" line="1872" />
+        <location filename="../artisanlib/comm.py" line="1127" />
+        <location filename="../artisanlib/wsport.py" line="347" />
+        <location filename="../artisanlib/wsport.py" line="332" />
+        <location filename="../artisanlib/wsport.py" line="325" />
         <source>{} disconnected</source>
         <translation>Το {} αποσυνδέθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27949" />
-        <location filename="../artisanlib/main.py" line="15667" />
-        <location filename="../artisanlib/main.py" line="14738" />
-        <location filename="../artisanlib/main.py" line="14714" />
-        <location filename="../artisanlib/main.py" line="13845" />
-        <location filename="../artisanlib/comparator.py" line="2073" />
+        <location filename="../artisanlib/main.py" line="27964" />
+        <location filename="../artisanlib/main.py" line="15672" />
+        <location filename="../artisanlib/main.py" line="14743" />
+        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="13850" />
+        <location filename="../artisanlib/comparator.py" line="2074" />
         <source>Invalid artisan format</source>
         <translation>Μη αποδεκτη φορμα artisan</translation>
     </message>
@@ -15980,203 +16037,203 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>Φόρτωση πίνακα ράμπας / μούσκεμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1546" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1547" />
         <source>Save Ramp/Soak Table</source>
         <translation>Αποθήκευση τραπέζης ράμπας / ενυδάτωσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4452" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4446" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4416" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4410" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2517" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2511" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2505" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2499" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2493" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2487" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2481" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2475" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4498" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4486" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4474" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4462" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4450" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4438" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4414" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2563" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2539" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2515" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2503" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>OFF</source>
         <translation>ΑΝΕΝΕΡΓΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
         <location filename="../artisanlib/pid_dialogs.py" line="4466" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
         <location filename="../artisanlib/pid_dialogs.py" line="4460" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
         <location filename="../artisanlib/pid_dialogs.py" line="4418" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
         <location filename="../artisanlib/pid_dialogs.py" line="4412" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
         <location filename="../artisanlib/pid_dialogs.py" line="2531" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
         <location filename="../artisanlib/pid_dialogs.py" line="2525" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
         <location filename="../artisanlib/pid_dialogs.py" line="2483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
         <location filename="../artisanlib/pid_dialogs.py" line="2477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>CONTINUOUS CONTROL</source>
         <translation>ΣΥΝΕΧΗΣ ΕΛΕΓΧΟΣ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4488" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4482" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4476" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4470" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4464" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4458" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2565" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2559" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2553" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2547" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2541" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2535" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2529" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2523" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4504" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4492" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4480" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4468" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4456" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4444" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4420" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2557" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2545" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2533" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2521" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2509" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2497" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2485" />
         <source>ON</source>
         <translation>ΕΝΕΡΓΟ</translation>
     </message>
     <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
         <location filename="../artisanlib/pid_dialogs.py" line="4502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
         <location filename="../artisanlib/pid_dialogs.py" line="4496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
         <location filename="../artisanlib/pid_dialogs.py" line="4454" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
         <location filename="../artisanlib/pid_dialogs.py" line="4448" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
         <location filename="../artisanlib/pid_dialogs.py" line="2567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
         <location filename="../artisanlib/pid_dialogs.py" line="2561" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
         <location filename="../artisanlib/pid_dialogs.py" line="2519" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
         <location filename="../artisanlib/pid_dialogs.py" line="2513" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
         <source>STANDBY MODE</source>
         <translation>ΚΑΤΑΣΤΑΣΗ STANDBY</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2571" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
         <source>The rampsoak-mode tells how to start and end the ramp/soak</source>
         <translation>Θεση γραφηματος καθοριζει πως αρχιζει και τελειωνει το γραφημα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
         <source>Your rampsoak mode in this pid is:</source>
         <translation>Η κατασταση γραφηματος σε αυτο το pid ειναι:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2574" />
         <source>Mode = {0}</source>
         <translation>Κατασταση = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2575" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
         <source>Start to run from PV value: {0}</source>
         <translation>Εναρξη απο τιμη PV: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
         <source>End output status at the end of ramp/soak: {0}</source>
         <translation>Τελος θεσης εξοδου στη ληξη ραμπας: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
         <source>Output status while ramp/soak operation set to OFF: {0}</source>
         <translation>Θεση εξοδου οταν λειτουργια ραμπασ εχει καθοριστει ΑΝΕΝΕΡΓΗ: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2579" />
         <source>
 Repeat Operation at the end: {0}</source>
         <translation>
 Επαναληψη Λειτουργιας στη ληξη:{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2580" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
         <source>Recommended Mode = 0</source>
         <translation>Συνιστώμενη λειτουργία = 0</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
         <source>If you need to change it, change it now and come back later</source>
         <translation>Εαν χριζει αλλαγης,αλλαξτε το τωρα και επανελθετε αργοτερα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
         <source>Use the Parameter Loader Software by Fuji if you need to
 
 </source>
@@ -16185,281 +16242,281 @@ Repeat Operation at the end: {0}</source>
 </translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2584" />
         <source>Continue?</source>
         <translation>Συνεχεια?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4696" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2591" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4697" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2592" />
         <source>Ramp Soak start-end mode</source>
         <translation>Θεση εναρξης-Ληξης ραμπας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3479" />
         <source>Load PID Settings</source>
         <translation>Φόρτωση ρυθμίσεων PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3560" />
         <source>Error writing PID RS value {0}</source>
         <translation>Σφάλμα εγγραφής τιμής PID RS {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3570" />
         <source>Save PID Settings</source>
         <translation>Αποθήκευση ρυθμίσεων PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3782" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
         <source>Current sv = {0}. Change now to sv = {1}?</source>
         <translation>Τρεχων sv = {0}.Αλλαξτε τωρα σε sv = {1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3870" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3784" />
         <source>Change svN</source>
         <translation>Αλλαξτε svN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3868" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
         <source>Current pid = {0}. Change now to pid ={1}?</source>
         <translation>Τρεχων pid = {0}.Αλλαξτε τωρα σε pid = {1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4019" />
+        <location filename="../artisanlib/comm.py" line="4023" />
         <source>Phidget Temperature Sensor IR attached</source>
         <translation>Συνδεδεμένος αισθητήρας θερμοκρασίας Phidget IR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4022" />
+        <location filename="../artisanlib/comm.py" line="4026" />
         <source>Phidget Temperature Sensor 1-input attached</source>
         <translation>Συνδέθηκε 1 είσοδος Phidget Temperature Sensor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4025" />
+        <location filename="../artisanlib/comm.py" line="4029" />
         <source>Phidget Isolated Thermocouple 1-input attached</source>
         <translation>Συνδέθηκε 1 είσοδος Phidget Isolated Thermocouple</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4031" />
+        <location filename="../artisanlib/comm.py" line="4035" />
         <source>Phidget VINT RTD 1-input attached</source>
         <translation>Συνδέθηκε η είσοδος Phidget VINT RTD 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4043" />
+        <location filename="../artisanlib/comm.py" line="4047" />
         <source>Phidget Temperature Sensor IR detached</source>
         <translation>Αποσυνδέθηκε ο αισθητήρας θερμοκρασίας Phidget IR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4045" />
+        <location filename="../artisanlib/comm.py" line="4049" />
         <source>Phidget Temperature Sensor 1-input detached</source>
         <translation>Αποσυνδέθηκε 1-είσοδος αισθητήρα θερμοκρασίας Phidget</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4047" />
+        <location filename="../artisanlib/comm.py" line="4051" />
         <source>Phidget Isolated Thermocouple 1-input detached</source>
         <translation>Απομονωμένο θερμοστοιχείο Phidget 1-είσοδος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4049" />
+        <location filename="../artisanlib/comm.py" line="4053" />
         <source>Phidget VINT RTD 1-input detached</source>
         <translation>Η είσοδος Phidget VINT RTD 1 αποσυνδέθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4337" />
+        <location filename="../artisanlib/comm.py" line="4341" />
         <source>Phidget Temperature Sensor 4-input attached</source>
         <translation>Το Phidget Temperature Sensor 4-input προσαρτήθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4348" />
+        <location filename="../artisanlib/comm.py" line="4352" />
         <source>Phidget Temperature Sensor 4-input detached</source>
         <translation>Αποσυνδέθηκε ο αισθητήρας θερμοκρασίας Phidget 4-είσοδος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4648" />
+        <location filename="../artisanlib/comm.py" line="4652" />
         <source>Phidget 1046 attached</source>
         <translation>Επισυνάπτεται το Phidget 1046</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4650" />
+        <location filename="../artisanlib/comm.py" line="4654" />
         <source>Phidget DAQ1500 attached</source>
         <translation>Το Phidget DAQ1500 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4662" />
+        <location filename="../artisanlib/comm.py" line="4666" />
         <source>Phidget 1046 detached</source>
         <translation>Phidget 1046 αποσπάστηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4664" />
+        <location filename="../artisanlib/comm.py" line="4668" />
         <source>Phidget DAQ1500 detached</source>
         <translation>Το Phidget DAQ1500 αποσπάται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6347" />
+        <location filename="../artisanlib/comm.py" line="6351" />
         <source>Phidget IO 2/2/2 attached</source>
         <translation>Το Phidget IO 2/2/2 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6349" />
+        <location filename="../artisanlib/comm.py" line="6353" />
         <source>Phidget IO 6/6/6 attached</source>
         <translation>Το Phidget IO 6/6/6 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6351" />
+        <location filename="../artisanlib/comm.py" line="6355" />
         <source>Phidget IO 8/8/8 attached</source>
         <translation>Το Phidget IO 8/8/8 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6353" />
+        <location filename="../artisanlib/comm.py" line="6357" />
         <source>Phidget DAQ1000 attached</source>
         <translation>Το Phidget DAQ1000 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6355" />
+        <location filename="../artisanlib/comm.py" line="6359" />
         <source>Phidget DAQ1200 attached</source>
         <translation>Το Phidget DAQ1200 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6357" />
+        <location filename="../artisanlib/comm.py" line="6361" />
         <source>Phidget DAQ1300 attached</source>
         <translation>Το Phidget DAQ1300 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6359" />
+        <location filename="../artisanlib/comm.py" line="6363" />
         <source>Phidget DAQ1301 attached</source>
         <translation>Το Phidget DAQ1301 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6361" />
+        <location filename="../artisanlib/comm.py" line="6365" />
         <source>Phidget DAQ1400 attached</source>
         <translation>Το Phidget DAQ1400 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6363" />
+        <location filename="../artisanlib/comm.py" line="6367" />
         <source>Phidget VCP1000 attached</source>
         <translation>Επισυνάπτεται το Phidget VCP1000</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6365" />
+        <location filename="../artisanlib/comm.py" line="6369" />
         <source>Phidget VCP1001 attached</source>
         <translation>Επισυνάπτεται το Phidget VCP1001</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6367" />
+        <location filename="../artisanlib/comm.py" line="6371" />
         <source>Phidget VCP1002 attached</source>
         <translation>Το Phidget VCP1002 επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6369" />
+        <location filename="../artisanlib/comm.py" line="6373" />
         <source>Phidget IO attached</source>
         <translation>Το Phidget IO επισυνάπτεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6381" />
+        <location filename="../artisanlib/comm.py" line="6385" />
         <source>Phidget IO 2/2/2 detached</source>
         <translation>Το Phidget IO 2/2/2 αποσυνδέθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6383" />
+        <location filename="../artisanlib/comm.py" line="6387" />
         <source>Phidget IO 6/6/6 detached</source>
         <translation>Το Phidget IO 6/6/6 αποσυνδέθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6385" />
+        <location filename="../artisanlib/comm.py" line="6389" />
         <source>Phidget IO 8/8/8 detached</source>
         <translation>Το Phidget IO 8/8/8 αποσυνδέθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6387" />
+        <location filename="../artisanlib/comm.py" line="6391" />
         <source>Phidget DAQ1000 detached</source>
         <translation>Το Phidget DAQ1000 αποσπάται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6389" />
+        <location filename="../artisanlib/comm.py" line="6393" />
         <source>Phidget DAQ1200 detached</source>
         <translation>Το Phidget DAQ1200 αποσπάται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6391" />
+        <location filename="../artisanlib/comm.py" line="6395" />
         <source>Phidget DAQ1300 detached</source>
         <translation>Το Phidget DAQ1300 αποσπάται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6393" />
+        <location filename="../artisanlib/comm.py" line="6397" />
         <source>Phidget DAQ1301 detached</source>
         <translation>Το Phidget DAQ1301 αποσπάστηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6395" />
+        <location filename="../artisanlib/comm.py" line="6399" />
         <source>Phidget DAQ1400 detached</source>
         <translation>Το Phidget DAQ1400 αποσυνδέθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6397" />
+        <location filename="../artisanlib/comm.py" line="6401" />
         <source>Phidget VCP1000 detached</source>
         <translation>Το Phidget VCP1000 αποσπάστηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6399" />
+        <location filename="../artisanlib/comm.py" line="6403" />
         <source>Phidget VCP1001 detached</source>
         <translation>Το Phidget VCP1001 αποσπάστηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6401" />
+        <location filename="../artisanlib/comm.py" line="6405" />
         <source>Phidget VCP1002 detached</source>
         <translation>Το Phidget VCP1002 αποσπάστηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6403" />
+        <location filename="../artisanlib/comm.py" line="6407" />
         <source>Phidget IO detached</source>
         <translation>Το Phidget IO αποσυνδέθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6708" />
+        <location filename="../artisanlib/comm.py" line="6712" />
         <source>Yocto Thermocouple attached</source>
         <translation>Το θερμοστοιχείο Yocto είναι συνδεδεμένο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6710" />
+        <location filename="../artisanlib/comm.py" line="6714" />
         <source>Yocto IR attached</source>
         <translation>Συνδέεται το Yocto IR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6767" />
+        <location filename="../artisanlib/comm.py" line="6771" />
         <source>Yocto PT100 attached</source>
         <translation>Το Yocto PT100 είναι συνημμένο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6868" />
-        <location filename="../artisanlib/comm.py" line="6806" />
+        <location filename="../artisanlib/comm.py" line="6872" />
+        <location filename="../artisanlib/comm.py" line="6810" />
         <source>Yocto Sensor attached</source>
         <translation>Επισυνάπτεται ο αισθητήρας Yocto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6812" />
+        <location filename="../artisanlib/comm.py" line="6816" />
         <source>Yocto Watt Power attached</source>
         <translation>Η ισχύς Yocto Watt είναι προσαρτημένη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6818" />
+        <location filename="../artisanlib/comm.py" line="6822" />
         <source>Yocto Watt Energy attached</source>
         <translation>Επισυνάπτεται Yocto Watt Energy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6835" />
+        <location filename="../artisanlib/comm.py" line="6839" />
         <source>Yocto Watt Voltage attached</source>
         <translation>Η τάση Yocto Watt είναι προσαρτημένη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6852" />
+        <location filename="../artisanlib/comm.py" line="6856" />
         <source>Yocto Watt Current attached</source>
         <translation>Συνημμένο ρεύμα Yocto Watt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7137" />
+        <location filename="../artisanlib/comm.py" line="7141" />
         <source>TC4 initialized</source>
         <translation>Το TC4 αρχικοποιήθηκε</translation>
     </message>
@@ -16483,23 +16540,23 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
 ΠΡΟΣΟΧΗ: Τα εγγεγραμμένα δεδομένα θα διαγραφούν χωρίς επιβεβαίωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2164" />
+        <location filename="../artisanlib/events.py" line="2169" />
         <source>Load Palettes</source>
         <translation>Φορτωση Προτυπων</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="699" />
-        <location filename="../artisanlib/events.py" line="3184" />
+        <location filename="../artisanlib/events.py" line="3189" />
         <source>Event Button table copied to clipboard</source>
         <translation>Ο πίνακας του κουμπιού συμβάντος αντιγράφηκε στο πρόχειρο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3954" />
+        <location filename="../artisanlib/events.py" line="3965" />
         <source>Event configuration saved</source>
         <translation>Διαμορφωση Συμβαντων Αποθυκευτηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3968" />
+        <location filename="../artisanlib/events.py" line="3979" />
         <source>Found empty event type box</source>
         <translation>Ευρεθει κενο κουτι τυπου συμβαντων</translation>
     </message>
@@ -16534,7 +16591,7 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Βοηθημα αναπαραγωγης ΕΝΕΡΓΟ στα {0} δευτερολεπτα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12615" />
+        <location filename="../artisanlib/main.py" line="12616" />
         <location filename="../artisanlib/background.py" line="899" />
         <source>Load Background Roast Template</source>
         <translation>Φόρτωση προτύπου ψησίματος φόντου</translation>
@@ -16761,13 +16818,13 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Ένα στενό διάστημα δειγματοληψίας μπορεί να οδηγήσει σε αστάθεια σε ορισμένα μηχανήματα. Προτείνουμε τουλάχιστον 1 δευτερόλεπτο.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27755" />
+        <location filename="../artisanlib/main.py" line="27770" />
         <location filename="../artisanlib/curves.py" line="1888" />
         <source>Incompatible variables found in {}</source>
         <translation>Βρέθηκαν μη συμβατές μεταβλητές στο {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27756" />
+        <location filename="../artisanlib/main.py" line="27771" />
         <location filename="../artisanlib/curves.py" line="1889" />
         <source>Assignment problem</source>
         <translation>Πρόβλημα ανάθεσης</translation>
@@ -16813,8 +16870,8 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Η σύνδεση S7 απέτυχε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5823" />
-        <location filename="../artisanlib/main.py" line="5630" />
+        <location filename="../artisanlib/main.py" line="5827" />
+        <location filename="../artisanlib/main.py" line="5632" />
         <location filename="../artisanlib/dialogs.py" line="671" />
         <source>Warning</source>
         <translation>Προειδοποίηση</translation>
@@ -16825,7 +16882,7 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Πληροφορίες</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5800" />
+        <location filename="../artisanlib/main.py" line="5804" />
         <location filename="../artisanlib/dialogs.py" line="1136" />
         <source>Port Configuration</source>
         <translation>Διαμόρφωση θύρας</translation>
@@ -16836,648 +16893,648 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Θυρα Επικοινωνιας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12620" />
-        <location filename="../artisanlib/alarms.py" line="693" />
+        <location filename="../artisanlib/main.py" line="12621" />
+        <location filename="../artisanlib/alarms.py" line="699" />
         <source>Load Alarms</source>
         <translation>Φορτωση Συναγερμων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="737" />
+        <location filename="../artisanlib/alarms.py" line="767" />
         <source>Error loading alarm file</source>
         <translation>Σφάλμα κατά τη φόρτωση του αρχείου συναγερμού</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="743" />
+        <location filename="../artisanlib/alarms.py" line="773" />
         <source>Save Alarms</source>
         <translation>Αποθυκευση Συναγερμων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1237" />
+        <location filename="../artisanlib/alarms.py" line="1267" />
         <source>Alarm table copied to clipboard</source>
         <translation>Ο πίνακας συναγερμών αντιγράφηκε στο πρόχειρο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="378" />
-        <location filename="../artisanlib/main.py" line="360" />
+        <location filename="../artisanlib/main.py" line="376" />
+        <location filename="../artisanlib/main.py" line="358" />
         <source>URL open profile: {0}</source>
         <translation>Ανοιχτό προφίλ διεύθυνσης URL: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26439" />
-        <location filename="../artisanlib/main.py" line="26432" />
-        <location filename="../artisanlib/main.py" line="26426" />
-        <location filename="../artisanlib/main.py" line="26420" />
-        <location filename="../artisanlib/main.py" line="26414" />
-        <location filename="../artisanlib/main.py" line="26408" />
-        <location filename="../artisanlib/main.py" line="26402" />
-        <location filename="../artisanlib/main.py" line="26396" />
-        <location filename="../artisanlib/main.py" line="26390" />
-        <location filename="../artisanlib/main.py" line="26384" />
-        <location filename="../artisanlib/main.py" line="26378" />
-        <location filename="../artisanlib/main.py" line="26372" />
-        <location filename="../artisanlib/main.py" line="26366" />
-        <location filename="../artisanlib/main.py" line="26360" />
-        <location filename="../artisanlib/main.py" line="26354" />
-        <location filename="../artisanlib/main.py" line="26348" />
-        <location filename="../artisanlib/main.py" line="26140" />
-        <location filename="../artisanlib/main.py" line="26074" />
-        <location filename="../artisanlib/main.py" line="17908" />
+        <location filename="../artisanlib/main.py" line="26454" />
+        <location filename="../artisanlib/main.py" line="26447" />
+        <location filename="../artisanlib/main.py" line="26441" />
+        <location filename="../artisanlib/main.py" line="26435" />
+        <location filename="../artisanlib/main.py" line="26429" />
+        <location filename="../artisanlib/main.py" line="26423" />
+        <location filename="../artisanlib/main.py" line="26417" />
+        <location filename="../artisanlib/main.py" line="26411" />
+        <location filename="../artisanlib/main.py" line="26405" />
+        <location filename="../artisanlib/main.py" line="26399" />
+        <location filename="../artisanlib/main.py" line="26393" />
+        <location filename="../artisanlib/main.py" line="26387" />
+        <location filename="../artisanlib/main.py" line="26381" />
+        <location filename="../artisanlib/main.py" line="26375" />
+        <location filename="../artisanlib/main.py" line="26369" />
+        <location filename="../artisanlib/main.py" line="26363" />
+        <location filename="../artisanlib/main.py" line="26155" />
+        <location filename="../artisanlib/main.py" line="26089" />
+        <location filename="../artisanlib/main.py" line="17915" />
+        <location filename="../artisanlib/main.py" line="17910" />
         <location filename="../artisanlib/main.py" line="17903" />
-        <location filename="../artisanlib/main.py" line="17896" />
-        <location filename="../artisanlib/main.py" line="431" />
-        <location filename="../artisanlib/main.py" line="426" />
-        <location filename="../artisanlib/main.py" line="421" />
-        <location filename="../artisanlib/main.py" line="416" />
+        <location filename="../artisanlib/main.py" line="432" />
+        <location filename="../artisanlib/main.py" line="427" />
+        <location filename="../artisanlib/main.py" line="422" />
+        <location filename="../artisanlib/main.py" line="417" />
         <source>Import {}</source>
         <translation>Εισαγωγη {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11037" />
-        <location filename="../artisanlib/main.py" line="1005" />
+        <location filename="../artisanlib/main.py" line="11038" />
+        <location filename="../artisanlib/main.py" line="1006" />
         <source>follow on</source>
         <translation>ακολούθησε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11040" />
-        <location filename="../artisanlib/main.py" line="1007" />
+        <location filename="../artisanlib/main.py" line="11041" />
+        <location filename="../artisanlib/main.py" line="1008" />
         <source>follow off</source>
         <translation>ακολουθεί</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22212" />
-        <location filename="../artisanlib/main.py" line="22173" />
-        <location filename="../artisanlib/main.py" line="2369" />
+        <location filename="../artisanlib/main.py" line="22227" />
+        <location filename="../artisanlib/main.py" line="22188" />
+        <location filename="../artisanlib/main.py" line="2370" />
         <source>Save Statistics</source>
         <translation>Αποθήκευση στατιστικών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3904" />
+        <location filename="../artisanlib/main.py" line="3905" />
         <source>Welcome to the artisanViewer!</source>
         <translation>Καλώς ορίσατε στο artisanViewer!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3905" />
+        <location filename="../artisanlib/main.py" line="3906" />
         <source>This is a one time message to introduce you to the artisanViewer.</source>
         <translation>Αυτό είναι ένα μήνυμα που θα σας παρουσιάσει μία φορά το artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3906" />
+        <location filename="../artisanlib/main.py" line="3907" />
         <source>The artisanViewer opens whenever a copy of artisan is already running.</source>
         <translation>Το artisanViewer ανοίγει κάθε φορά που εκτελείται ήδη ένα αντίγραφο του artisan.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3907" />
+        <location filename="../artisanlib/main.py" line="3908" />
         <source>artisanViewer will preserve all your configuration settings when you exit so they will automatically be available the next time you start artisanViewer.</source>
         <translation>Το artisanViewer θα διατηρήσει όλες τις ρυθμίσεις διαμόρφωσής σας κατά την έξοδο, ώστε να είναι αυτόματα διαθέσιμες την επόμενη φορά που θα ξεκινήσετε το artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3908" />
+        <location filename="../artisanlib/main.py" line="3909" />
         <source>Caution, the only way to share settings between artisan and artisanViewer is to explicitly save and load them using 'Help&gt;Save Settings' and 'Help&gt;Load Settings'.</source>
         <translation>Προσοχή, ο μόνος τρόπος για να μοιραστείτε ρυθμίσεις μεταξύ του artisan και του artisanViewer είναι να τις αποθηκεύσετε και να τις φορτώσετε ρητά χρησιμοποιώντας τις επιλογές 'Βοήθεια&gt;Αποθήκευση Ρυθμίσεων' και 'Βοήθεια&gt;Φόρτωση Ρυθμίσεων'.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3909" />
+        <location filename="../artisanlib/main.py" line="3910" />
         <source>Enjoy using artisanViewer,</source>
         <translation>Απολαύστε τη χρήση του artisanViewer,</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3910" />
+        <location filename="../artisanlib/main.py" line="3911" />
         <source>The artisan team</source>
         <translation>Η ομάδα των τεχνιτών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3912" />
+        <location filename="../artisanlib/main.py" line="3913" />
         <source>One time message about artisanViewer</source>
         <translation>Μήνυμα μίας φοράς σχετικά με το artisanViewer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4009" />
+        <location filename="../artisanlib/main.py" line="4010" />
         <source>Load background image</source>
         <translation>Φόρτωση εικόνας φόντου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5562" />
+        <location filename="../artisanlib/main.py" line="5564" />
         <source>Configure for {0}?</source>
         <translation>Ρύθμιση παραμέτρων για {0};</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5563" />
+        <location filename="../artisanlib/main.py" line="5565" />
         <source>Adjust Settings</source>
         <translation>Ρυθμίστε τις Ρυθμίσεις</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5602" />
+        <location filename="../artisanlib/main.py" line="5604" />
         <source>Ambient</source>
         <translation>Περιβάλλων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5603" />
+        <location filename="../artisanlib/main.py" line="5605" />
         <source>Elevation (MASL)</source>
         <translation>Υψόμετρο (MASL)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7671" />
-        <location filename="../artisanlib/main.py" line="5933" />
-        <location filename="../artisanlib/main.py" line="5665" />
-        <location filename="../artisanlib/main.py" line="5617" />
+        <location filename="../artisanlib/canvas.py" line="7674" />
+        <location filename="../artisanlib/main.py" line="5937" />
+        <location filename="../artisanlib/main.py" line="5669" />
+        <location filename="../artisanlib/main.py" line="5619" />
         <source>Action canceled</source>
         <translation>Ενεργεια καταργηθηκε</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="4812" />
         <location filename="../artisanlib/devices.py" line="4549" />
-        <location filename="../artisanlib/main.py" line="5820" />
-        <location filename="../artisanlib/main.py" line="5627" />
+        <location filename="../artisanlib/main.py" line="5824" />
+        <location filename="../artisanlib/main.py" line="5629" />
         <source>Bluetootooth access denied</source>
         <translation>Δεν επιτρέπεται η πρόσβαση στο bluetootooth</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5851" />
-        <location filename="../artisanlib/main.py" line="5828" />
-        <location filename="../artisanlib/main.py" line="5782" />
-        <location filename="../artisanlib/main.py" line="5758" />
-        <location filename="../artisanlib/main.py" line="5734" />
-        <location filename="../artisanlib/main.py" line="5709" />
-        <location filename="../artisanlib/main.py" line="5684" />
+        <location filename="../artisanlib/main.py" line="5855" />
+        <location filename="../artisanlib/main.py" line="5832" />
+        <location filename="../artisanlib/main.py" line="5786" />
+        <location filename="../artisanlib/main.py" line="5762" />
+        <location filename="../artisanlib/main.py" line="5738" />
+        <location filename="../artisanlib/main.py" line="5713" />
+        <location filename="../artisanlib/main.py" line="5688" />
         <source>Machine</source>
         <translation>Μηχανή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5783" />
-        <location filename="../artisanlib/main.py" line="5759" />
-        <location filename="../artisanlib/main.py" line="5735" />
-        <location filename="../artisanlib/main.py" line="5710" />
-        <location filename="../artisanlib/main.py" line="5685" />
+        <location filename="../artisanlib/main.py" line="5787" />
+        <location filename="../artisanlib/main.py" line="5763" />
+        <location filename="../artisanlib/main.py" line="5739" />
+        <location filename="../artisanlib/main.py" line="5714" />
+        <location filename="../artisanlib/main.py" line="5689" />
         <source>Network name or IP address</source>
         <translation>Όνομα δικτύου ή διεύθυνση IP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5829" />
+        <location filename="../artisanlib/main.py" line="5833" />
         <source>Machine Capacity (kg)</source>
         <translation>Χωρητικότητα μηχανήματος (kg)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5907" />
+        <location filename="../artisanlib/main.py" line="5911" />
         <source>Energy loads configured for {0} {1}kg</source>
         <translation>Ενεργειακά φορτία διαμορφωμένα για {0} {1} kg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5908" />
+        <location filename="../artisanlib/main.py" line="5912" />
         <source>artisan configured for {0}</source>
         <translation>τεχνίτης που έχει ρυθμιστεί για {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5913" />
+        <location filename="../artisanlib/main.py" line="5917" />
         <source>Configured</source>
         <translation>Διαμορφωμένο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25440" />
-        <location filename="../artisanlib/main.py" line="5984" />
+        <location filename="../artisanlib/main.py" line="25455" />
+        <location filename="../artisanlib/main.py" line="5988" />
         <source>Load theme {0}?</source>
         <translation>Φόρτωση θέματος {0};</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25447" />
-        <location filename="../artisanlib/main.py" line="5995" />
+        <location filename="../artisanlib/main.py" line="25462" />
+        <location filename="../artisanlib/main.py" line="5999" />
         <source>Loaded theme {0}</source>
         <translation>Φορτωμένο θέμα {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6195" />
+        <location filename="../artisanlib/main.py" line="6199" />
         <source>Detected a color pair that may be hard to see: </source>
         <translation>Εντοπίστηκε ένα ζεύγος χρωμάτων που μπορεί να είναι δύσκολο να το δείτε:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27946" />
-        <location filename="../artisanlib/main.py" line="27886" />
-        <location filename="../artisanlib/main.py" line="6908" />
+        <location filename="../artisanlib/main.py" line="27961" />
+        <location filename="../artisanlib/main.py" line="27901" />
+        <location filename="../artisanlib/main.py" line="6914" />
         <source>Simulator started @{}x</source>
         <translation>Ο προσομοιωτής ξεκίνησε @ {} x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6919" />
+        <location filename="../artisanlib/main.py" line="6925" />
         <source>super on</source>
         <translation>σούπερ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6922" />
+        <location filename="../artisanlib/main.py" line="6928" />
         <source>super off</source>
         <translation>σούπερ μακριά</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9305" />
+        <location filename="../artisanlib/main.py" line="9306" />
         <source>Failed to toggle ({})</source>
         <translation>Αποτυχία εναλλαγής ({})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9326" />
+        <location filename="../artisanlib/main.py" line="9327" />
         <source>Pulse out of range (%d)</source>
         <translation>Παλμός εκτός εύρους (%d)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9619" />
+        <location filename="../artisanlib/main.py" line="9620" />
         <source>IO Command {}] unknown</source>
         <translation>Εντολή IO {}] άγνωστο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10140" />
+        <location filename="../artisanlib/main.py" line="10141" />
         <source>Alarms on</source>
         <translation>Ενεργοποίηση συναγερμών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10143" />
+        <location filename="../artisanlib/main.py" line="10144" />
         <source>Alarms off</source>
         <translation>Συναγερμοί</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10152" />
+        <location filename="../artisanlib/main.py" line="10153" />
         <source>autoCHARGE on</source>
         <translation>αυτόματη χρέωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10155" />
+        <location filename="../artisanlib/main.py" line="10156" />
         <source>autoCHARGE off</source>
         <translation>απενεργοποίηση αυτόματης χρέωσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10164" />
+        <location filename="../artisanlib/main.py" line="10165" />
         <source>autoDROP on</source>
         <translation>το autoDROP είναι ενεργοποιημένο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10167" />
+        <location filename="../artisanlib/main.py" line="10168" />
         <source>autoDROP off</source>
         <translation>απενεργοποιημένο το autoDROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25128" />
-        <location filename="../artisanlib/main.py" line="10215" />
-        <location filename="../artisanlib/main.py" line="10193" />
+        <location filename="../artisanlib/main.py" line="25143" />
+        <location filename="../artisanlib/main.py" line="10216" />
+        <location filename="../artisanlib/main.py" line="10194" />
         <source>PID set to OFF</source>
         <translation>Το PID ορίστηκε σε OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25132" />
-        <location filename="../artisanlib/main.py" line="10212" />
-        <location filename="../artisanlib/main.py" line="10202" />
+        <location filename="../artisanlib/main.py" line="25147" />
+        <location filename="../artisanlib/main.py" line="10213" />
+        <location filename="../artisanlib/main.py" line="10203" />
         <source>PID set to ON</source>
         <translation>Το PID ορίστηκε σε ΕΝΕΡΓΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10240" />
-        <location filename="../artisanlib/main.py" line="10228" />
+        <location filename="../artisanlib/main.py" line="10241" />
+        <location filename="../artisanlib/main.py" line="10229" />
         <source>PID mode manual</source>
         <translation>Εγχειρίδιο λειτουργίας PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10243" />
-        <location filename="../artisanlib/main.py" line="10232" />
+        <location filename="../artisanlib/main.py" line="10244" />
+        <location filename="../artisanlib/main.py" line="10233" />
         <source>PID mode Ramp/Soak</source>
         <translation>Λειτουργία PID Ramp / Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10246" />
-        <location filename="../artisanlib/main.py" line="10236" />
+        <location filename="../artisanlib/main.py" line="10247" />
+        <location filename="../artisanlib/main.py" line="10237" />
         <source>PID mode background</source>
         <translation>Φόντο λειτουργίας PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10256" />
+        <location filename="../artisanlib/main.py" line="10257" />
         <source>playback off</source>
         <translation>η αναπαραγωγή είναι απενεργοποιημένη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10260" />
+        <location filename="../artisanlib/main.py" line="10261" />
         <source>playback by time</source>
         <translation>αναπαραγωγή με το χρόνο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10264" />
+        <location filename="../artisanlib/main.py" line="10265" />
         <source>playback by BT</source>
         <translation>αναπαραγωγή από BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10268" />
+        <location filename="../artisanlib/main.py" line="10269" />
         <source>playback by ET</source>
         <translation>αναπαραγωγή από ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10272" />
+        <location filename="../artisanlib/main.py" line="10273" />
         <source>playback by time/BT</source>
         <translation>αναπαραγωγή ανά ώρα/BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10276" />
+        <location filename="../artisanlib/main.py" line="10277" />
         <source>playback by time/ET</source>
         <translation>αναπαραγωγή ανά ώρα/ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10287" />
+        <location filename="../artisanlib/main.py" line="10288" />
         <source>playback DROP off</source>
         <translation>αναπαραγωγή DROP off</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10291" />
+        <location filename="../artisanlib/main.py" line="10292" />
         <source>playback DROP by time</source>
         <translation>αναπαραγωγή DROP ανά ώρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10295" />
+        <location filename="../artisanlib/main.py" line="10296" />
         <source>playback DROP by BT</source>
         <translation>αναπαραγωγή DROP από BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10299" />
+        <location filename="../artisanlib/main.py" line="10300" />
         <source>playback DROP by ET</source>
         <translation>αναπαραγωγή DROP από ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10408" />
+        <location filename="../artisanlib/main.py" line="10409" />
         <source>Notifications on</source>
         <translation>Ειδοποιήσεις ενεργοποιημένες</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10411" />
+        <location filename="../artisanlib/main.py" line="10412" />
         <source>Notifications off</source>
         <translation>Οι ειδοποιήσεις απενεργοποιημένες</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10511" />
+        <location filename="../artisanlib/main.py" line="10512" />
         <source>PID SV buttons on</source>
         <translation>Κουμπιά PID SV ενεργοποιημένα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10515" />
+        <location filename="../artisanlib/main.py" line="10516" />
         <source>PID SV buttons off</source>
         <translation>Κουμπιά PID SV απενεργοποιημένα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12687" />
-        <location filename="../artisanlib/main.py" line="12684" />
-        <location filename="../artisanlib/main.py" line="12670" />
-        <location filename="../artisanlib/main.py" line="12667" />
-        <location filename="../artisanlib/main.py" line="10849" />
-        <location filename="../artisanlib/main.py" line="10846" />
+        <location filename="../artisanlib/main.py" line="12688" />
+        <location filename="../artisanlib/main.py" line="12685" />
+        <location filename="../artisanlib/main.py" line="12671" />
+        <location filename="../artisanlib/main.py" line="12668" />
+        <location filename="../artisanlib/main.py" line="10850" />
+        <location filename="../artisanlib/main.py" line="10847" />
         <source>PID Lookahead: {0}</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10857" />
+        <location filename="../artisanlib/main.py" line="10858" />
         <source>Replay Lookahead: {0}</source>
         <translation>Προοπτική επανάληψης: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10905" />
+        <location filename="../artisanlib/main.py" line="10906" />
         <source>Keep ON enabled</source>
         <translation>Κρατήστε το ON ενεργοποιημένο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10908" />
+        <location filename="../artisanlib/main.py" line="10909" />
         <source>Keep ON disable</source>
         <translation>Απενεργοποίηση Keep ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11736" />
+        <location filename="../artisanlib/main.py" line="11737" />
         <source>Do you want to reset all settings?
 ArtisanViewer has to be restarted!</source>
         <translation>Θέλετε να επαναφέρετε όλες τις ρυθμίσεις;
 Πρέπει να γίνει επανεκκίνηση του ArtisanViewer!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11738" />
+        <location filename="../artisanlib/main.py" line="11739" />
         <source>Do you want to reset all settings?
 Artisan has to be restarted!</source>
         <translation>Θέλετε να επαναφέρετε όλες τις ρυθμίσεις;
 Πρέπει να γίνει επανεκκίνηση του Artisan!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11757" />
+        <location filename="../artisanlib/main.py" line="11758" />
         <source>Factory Reset</source>
         <translation>Εργοστασιακη επαναφορα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12444" />
+        <location filename="../artisanlib/main.py" line="12445" />
         <source>Show full foreground curve ON</source>
         <translation>Εμφάνιση πλήρους καμπύλης προσκηνίου ΕΝΕΡΓΟΠΟΙΗΜΕΝΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12446" />
+        <location filename="../artisanlib/main.py" line="12447" />
         <source>Show full foreground curve OFF</source>
         <translation>Εμφάνιση πλήρους καμπύλης προσκηνίου ΑΠΕΝΕΡΓΟΠΟΙΗΜΕΝΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12458" />
+        <location filename="../artisanlib/main.py" line="12459" />
         <source>Show full background curve ON</source>
         <translation>Εμφάνιση πλήρους καμπύλης φόντου ΕΝΕΡΓΟΠΟΙΗΜΕΝΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12460" />
+        <location filename="../artisanlib/main.py" line="12461" />
         <source>Show full background curve OFF</source>
         <translation>Εμφάνιση πλήρους καμπύλης φόντου ΑΠΕΝΕΡΓΟΠΟΙΗΜΕΝΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12581" />
+        <location filename="../artisanlib/main.py" line="12582" />
         <source>Auto Axis Graph Mode: Roast</source>
         <translation>Αυτόματη λειτουργία γραφήματος άξονα: Ψητό</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12583" />
+        <location filename="../artisanlib/main.py" line="12584" />
         <source>Auto Axis Graph Mode: BBP+Roast</source>
         <translation>Αυτόματη λειτουργία γραφήματος άξονα: BBP+Roast</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12585" />
+        <location filename="../artisanlib/main.py" line="12586" />
         <source>Auto Axis Graph Mode: BBP</source>
         <translation>Αυτόματη λειτουργία γραφήματος άξονα: BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12591" />
+        <location filename="../artisanlib/main.py" line="12592" />
         <source>Auto Axis Graph Mode is off</source>
         <translation>Η λειτουργία αυτόματου γραφήματος άξονα είναι απενεργοποιημένη.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12651" />
-        <location filename="../artisanlib/main.py" line="12635" />
+        <location filename="../artisanlib/main.py" line="12652" />
+        <location filename="../artisanlib/main.py" line="12636" />
         <source>PID Mode: Ramp/Soak</source>
         <translation>Λειτουργία PID: Ράμπα / Μουλιάστε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12653" />
-        <location filename="../artisanlib/main.py" line="12640" />
+        <location filename="../artisanlib/main.py" line="12654" />
+        <location filename="../artisanlib/main.py" line="12641" />
         <source>PID Mode: Background</source>
         <translation>Λειτουργία PID: Φόντο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12649" />
-        <location filename="../artisanlib/main.py" line="12644" />
+        <location filename="../artisanlib/main.py" line="12650" />
+        <location filename="../artisanlib/main.py" line="12645" />
         <source>PID Mode: Manual</source>
         <translation>Λειτουργία PID: Μη αυτόματη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25916" />
-        <location filename="../artisanlib/main.py" line="12807" />
+        <location filename="../artisanlib/main.py" line="25931" />
+        <location filename="../artisanlib/main.py" line="12808" />
         <source>Exit Designer?</source>
         <translation>Εξοδος Σχεδιαστηριου?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12897" />
+        <location filename="../artisanlib/main.py" line="12892" />
         <source>LCD cursor on profile data</source>
         <translation>Δρομέας LCD στα δεδομένα προφίλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12900" />
+        <location filename="../artisanlib/main.py" line="12895" />
         <source>LCD cursor on template data</source>
         <translation>Δρομέας LCD σε δεδομένα προτύπου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12903" />
+        <location filename="../artisanlib/main.py" line="12898" />
         <source>LCD cursor OFF</source>
         <translation>Ο κέρσορας LCD ΑΠΕΝΕΡΓΟΠΟΙΗΜΕΝΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13125" />
+        <location filename="../artisanlib/main.py" line="13120" />
         <source>Keyboard moves turned ON</source>
         <translation>Κινηση Πληκτρολογιου ΕΝΕΡΓΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13133" />
+        <location filename="../artisanlib/main.py" line="13128" />
         <source>Keyboard moves turned OFF</source>
         <translation>Κινηση Πληκτρολογιου ΑΝΕΝΕΡΓΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13467" />
+        <location filename="../artisanlib/main.py" line="13472" />
         <source>Profile {0} saved in: {1}</source>
         <translation>Προφιλ {0} αποθυκευτηκε σε {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13471" />
+        <location filename="../artisanlib/main.py" line="13476" />
         <source>Autosave path does not exist. Autosave failed.</source>
         <translation>Η διαδρομή αυτόματης αποθήκευσης δεν υπάρχει. Η αυτόματη αποθήκευση απέτυχε.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13608" />
+        <location filename="../artisanlib/main.py" line="13613" />
         <source>Event #{0}:  {1} has been updated</source>
         <translation>Συμβαν #{0}: {1} εχει ενημερωθει</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13686" />
+        <location filename="../artisanlib/main.py" line="13691" />
         <source>Select</source>
         <translation>Επιλογη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13713" />
-        <location filename="../artisanlib/main.py" line="13701" />
+        <location filename="../artisanlib/main.py" line="13718" />
+        <location filename="../artisanlib/main.py" line="13706" />
         <source>Open</source>
         <translation>Ανοιγμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13715" />
+        <location filename="../artisanlib/main.py" line="13720" />
         <source>URL</source>
         <translation>Διεύθυνση URL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13734" />
+        <location filename="../artisanlib/main.py" line="13739" />
         <source>Save</source>
         <translation>Αποθυκευση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13751" />
+        <location filename="../artisanlib/main.py" line="13756" />
         <source>Select Directory</source>
         <translation>Επιλεξτε Ευρετηριο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13789" />
+        <location filename="../artisanlib/main.py" line="13794" />
         <source>NEW ROAST canceled: incomplete profile lacking CHARGE and DROP found</source>
         <translation>Η ΝΕΑ ΑΠΟΣΤΟΛΗ ακυρώθηκε: Βρέθηκε ελλιπές προφίλ χωρίς CHARGE και DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13794" />
+        <location filename="../artisanlib/main.py" line="13799" />
         <source>NEW ROAST canceled: incomplete profile lacking DROP found</source>
         <translation>Ακυρώθηκε η ΝΕΑ ROAST: βρέθηκε ελλιπές προφίλ χωρίς DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13810" />
+        <location filename="../artisanlib/main.py" line="13815" />
         <source>New roast has started</source>
         <translation>Νέο ψήσιμο ξεκίνησε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13956" />
+        <location filename="../artisanlib/main.py" line="13961" />
         <source>{0}  loaded </source>
         <translation>{0}  φορτωθηκε </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14222" />
+        <location filename="../artisanlib/main.py" line="14227" />
         <source>No profile data.  ET/BT not recalculated</source>
         <translation>Δεν υπάρχουν δεδομένα προφίλ. Το ET / BT δεν υπολογίστηκε εκ νέου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14225" />
+        <location filename="../artisanlib/main.py" line="14230" />
         <source>Problem with the profile data.  ET/BT not recalculated</source>
         <translation>Πρόβλημα με τα δεδομένα προφίλ. Το ET / BT δεν υπολογίστηκε εκ νέου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14351" />
-        <location filename="../artisanlib/main.py" line="14347" />
+        <location filename="../artisanlib/main.py" line="14356" />
+        <location filename="../artisanlib/main.py" line="14352" />
         <source>Loading background template failed</source>
         <translation>Η φόρτωση του προτύπου φόντου απέτυχε.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14374" />
+        <location filename="../artisanlib/main.py" line="14379" />
         <source>Reading background profile...</source>
         <translation>Αναγνωση προφιλ φοντου...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14699" />
+        <location filename="../artisanlib/main.py" line="14704" />
         <source>Background {0} loaded successfully {1}</source>
         <translation>Το Φοντο {0}  φορτωθηκε  με επιτυχια {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="14724" />
         <source>Not a genuine artisan profile</source>
         <translation>Δεν είναι ένα γνήσιο προφίλ τεχνίτη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14724" />
+        <location filename="../artisanlib/main.py" line="14729" />
         <source>Modified artisan profile</source>
         <translation>Τροποποιημένο προφίλ τεχνίτη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14980" />
-        <location filename="../artisanlib/main.py" line="14870" />
-        <location filename="../artisanlib/main.py" line="14857" />
+        <location filename="../artisanlib/main.py" line="14985" />
+        <location filename="../artisanlib/main.py" line="14875" />
+        <location filename="../artisanlib/main.py" line="14862" />
         <source>{} file saved successfully</source>
         <translation>Το αρχείο {} αποθηκεύτηκε με επιτυχία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14929" />
-        <location filename="../artisanlib/main.py" line="14907" />
+        <location filename="../artisanlib/main.py" line="14934" />
+        <location filename="../artisanlib/main.py" line="14912" />
         <source>artisan JSON file loaded successfully</source>
         <translation>Το αρχείο JSON artisan φορτώθηκε με επιτυχία.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14982" />
+        <location filename="../artisanlib/main.py" line="14987" />
         <source>Empty {} file not saved</source>
         <translation>Το κενό αρχείο {} δεν αποθηκεύτηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15633" />
+        <location filename="../artisanlib/main.py" line="15638" />
         <source>Not a genuine Artisan profile. Load it anyway?</source>
         <translation>Δεν είναι γνήσιο προφίλ Artisan. Να φορτωθεί ούτως ή άλλως;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15654" />
-        <location filename="../artisanlib/main.py" line="15634" />
+        <location filename="../artisanlib/main.py" line="15659" />
+        <location filename="../artisanlib/main.py" line="15639" />
         <source>Load Profile</source>
         <translation>Φόρτωση προφίλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15653" />
+        <location filename="../artisanlib/main.py" line="15658" />
         <source>Modified Artisan profile. Load it anyway?</source>
         <translation>Τροποποιημένο προφίλ Artisan. Να φορτωθεί ούτως ή άλλως;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15713" />
+        <location filename="../artisanlib/main.py" line="15718" />
         <source>To fully load this profile the extra device configuration needs to be modified.
 
 Overwrite your extra device definitions using the values from the profile?
@@ -17490,375 +17547,375 @@ It is advisable to save your current settings beforehand via menu Help &gt;&gt; 
 Συνιστάται να αποθηκεύετε τις τρέχουσες ρυθμίσεις σας εκ των προτέρων μέσω του μενού Βοήθεια &gt;&gt; Αποθήκευση ρυθμίσεων.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15719" />
+        <location filename="../artisanlib/main.py" line="15724" />
         <source>Found a different set of extra devices</source>
         <translation>Βρέθηκε ένα διαφορετικό σύνολο επιπλέον συσκευών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17337" />
+        <location filename="../artisanlib/main.py" line="17344" />
         <source>Save Profile</source>
         <translation>Αποθυκευση Προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17347" />
+        <location filename="../artisanlib/main.py" line="17354" />
         <source>Profile saved</source>
         <translation>Προφιλ Αποθυκευτηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25498" />
-        <location filename="../artisanlib/main.py" line="25421" />
-        <location filename="../artisanlib/main.py" line="25353" />
-        <location filename="../artisanlib/main.py" line="25279" />
-        <location filename="../artisanlib/main.py" line="17868" />
-        <location filename="../artisanlib/main.py" line="17391" />
-        <location filename="../artisanlib/main.py" line="17375" />
-        <location filename="../artisanlib/main.py" line="17373" />
+        <location filename="../artisanlib/main.py" line="25513" />
+        <location filename="../artisanlib/main.py" line="25436" />
+        <location filename="../artisanlib/main.py" line="25368" />
+        <location filename="../artisanlib/main.py" line="25294" />
+        <location filename="../artisanlib/main.py" line="17875" />
+        <location filename="../artisanlib/main.py" line="17398" />
+        <location filename="../artisanlib/main.py" line="17382" />
+        <location filename="../artisanlib/main.py" line="17380" />
         <source>Cancelled</source>
         <translation>Ακυρωθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17389" />
+        <location filename="../artisanlib/main.py" line="17396" />
         <source>Readings exported</source>
         <translation>Εγινε εξαγωγη δεδομενων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23808" />
-        <location filename="../artisanlib/main.py" line="23559" />
-        <location filename="../artisanlib/main.py" line="23548" />
-        <location filename="../artisanlib/main.py" line="23517" />
-        <location filename="../artisanlib/main.py" line="22293" />
-        <location filename="../artisanlib/main.py" line="22232" />
-        <location filename="../artisanlib/main.py" line="22135" />
-        <location filename="../artisanlib/main.py" line="17414" />
-        <location filename="../artisanlib/main.py" line="17409" />
-        <location filename="../artisanlib/main.py" line="17404" />
-        <location filename="../artisanlib/main.py" line="17399" />
+        <location filename="../artisanlib/main.py" line="23823" />
+        <location filename="../artisanlib/main.py" line="23574" />
+        <location filename="../artisanlib/main.py" line="23563" />
+        <location filename="../artisanlib/main.py" line="23532" />
+        <location filename="../artisanlib/main.py" line="22308" />
+        <location filename="../artisanlib/main.py" line="22247" />
+        <location filename="../artisanlib/main.py" line="22150" />
+        <location filename="../artisanlib/main.py" line="17421" />
+        <location filename="../artisanlib/main.py" line="17416" />
+        <location filename="../artisanlib/main.py" line="17411" />
+        <location filename="../artisanlib/main.py" line="17406" />
         <source>Export {}</source>
         <translation>Εξαγωγη {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17821" />
-        <location filename="../artisanlib/main.py" line="17768" />
-        <location filename="../artisanlib/main.py" line="17727" />
-        <location filename="../artisanlib/main.py" line="17664" />
-        <location filename="../artisanlib/main.py" line="17579" />
-        <location filename="../artisanlib/main.py" line="17522" />
+        <location filename="../artisanlib/main.py" line="17828" />
+        <location filename="../artisanlib/main.py" line="17775" />
+        <location filename="../artisanlib/main.py" line="17734" />
+        <location filename="../artisanlib/main.py" line="17671" />
+        <location filename="../artisanlib/main.py" line="17586" />
+        <location filename="../artisanlib/main.py" line="17529" />
         <source>Converting...</source>
         <translation>Μετατροπή ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17843" />
-        <location filename="../artisanlib/main.py" line="17790" />
-        <location filename="../artisanlib/main.py" line="17749" />
-        <location filename="../artisanlib/main.py" line="17696" />
-        <location filename="../artisanlib/main.py" line="17601" />
-        <location filename="../artisanlib/main.py" line="17558" />
-        <location filename="../artisanlib/main.py" line="17556" />
+        <location filename="../artisanlib/main.py" line="17850" />
+        <location filename="../artisanlib/main.py" line="17797" />
+        <location filename="../artisanlib/main.py" line="17756" />
+        <location filename="../artisanlib/main.py" line="17703" />
+        <location filename="../artisanlib/main.py" line="17608" />
+        <location filename="../artisanlib/main.py" line="17565" />
+        <location filename="../artisanlib/main.py" line="17563" />
         <source>Target file {0} exists. {1} not converted.</source>
         <translation>Το αρχείο προορισμού {0} υπάρχει. {1} δεν μετατράπηκε.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17864" />
+        <location filename="../artisanlib/main.py" line="17871" />
         <source>Readings imported</source>
         <translation>Δεδομενα εισηχθησαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17866" />
+        <location filename="../artisanlib/main.py" line="17873" />
         <source>Import failed</source>
         <translation>Η εισαγωγή απέτυχε.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18097" />
+        <location filename="../artisanlib/main.py" line="18104" />
         <source>Your batch counter is currently turned off. Turn it on and set it to {} from the settings file to be imported?</source>
         <translation>Ο μετρητής παρτίδας σας είναι αυτήν τη στιγμή απενεργοποιημένος. Ενεργοποιήστε τον και ορίστε τον σε {} από το αρχείο ρυθμίσεων που θα εισαχθεί;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18099" />
+        <location filename="../artisanlib/main.py" line="18106" />
         <source>Your batch counter is set to {}. Turn it off as in the settings file to be imported?</source>
         <translation>Ο μετρητής παρτίδας σας έχει οριστεί σε {}. Να τον απενεργοποιήσετε όπως στο αρχείο ρυθμίσεων που θα εισαχθεί;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18101" />
+        <location filename="../artisanlib/main.py" line="18108" />
         <source>Overwrite your current batch counter {} by {} from the settings file to be imported?</source>
         <translation>Να αντικατασταθεί ο τρέχων μετρητής παρτίδας {} με {} από το αρχείο ρυθμίσεων που θα εισαχθεί;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18105" />
+        <location filename="../artisanlib/main.py" line="18112" />
         <source>Batch Counter</source>
         <translation>Μετρητής παρτίδας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18107" />
+        <location filename="../artisanlib/main.py" line="18114" />
         <source>Load Settings canceled</source>
         <translation>Οι ρυθμίσεις φόρτωσης ακυρώθηκαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22217" />
-        <location filename="../artisanlib/main.py" line="22178" />
+        <location filename="../artisanlib/main.py" line="22232" />
+        <location filename="../artisanlib/main.py" line="22193" />
         <source>Statistics Saved</source>
         <translation>Τα στατιστικά στοιχεία αποθηκεύτηκαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22200" />
+        <location filename="../artisanlib/main.py" line="22215" />
         <source>No statistics found</source>
         <translation>Δεν βρέθηκαν στατιστικά στοιχεία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22396" />
+        <location filename="../artisanlib/main.py" line="22411" />
         <source>Excel Production Report exported to {0}</source>
         <translation>Η αναφορά παραγωγής του Excel εξήχθη στο {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23202" />
+        <location filename="../artisanlib/main.py" line="23217" />
         <source>Ranking graphs are only generated up to {0} profiles</source>
         <translation>Τα γραφήματα κατάταξης δημιουργούνται μόνο έως {0} προφίλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23419" />
+        <location filename="../artisanlib/main.py" line="23434" />
         <source>Profile missing DRY event</source>
         <translation>Το συμβάν DRY λείπει από το προφίλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23434" />
+        <location filename="../artisanlib/main.py" line="23449" />
         <source>Profile missing phase events</source>
         <translation>Στο προφίλ λείπουν συμβάντα φάσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23726" />
+        <location filename="../artisanlib/main.py" line="23741" />
         <source>CSV Ranking Report exported to {0}</source>
         <translation>Η αναφορά κατάταξης CSV εξήχθη στο {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23794" />
+        <location filename="../artisanlib/main.py" line="23809" />
         <source>Excel Ranking Report exported to {0}</source>
         <translation>Η αναφορά κατάταξης του Excel εξήχθη στο {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25079" />
+        <location filename="../artisanlib/main.py" line="25094" />
         <source>Hottop control turned off</source>
         <translation>Ο έλεγχος Hottop απενεργοποιήθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25106" />
+        <location filename="../artisanlib/main.py" line="25121" />
         <source>Hottop control turned on</source>
         <translation>Ο έλεγχος Hottop είναι ενεργοποιημένος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25113" />
+        <location filename="../artisanlib/main.py" line="25128" />
         <source>To control a Hottop you need to activate the super user mode via a right click on the timer LCD first!</source>
         <translation>Για να ελέγξετε ένα Hottop πρέπει να ενεργοποιήσετε τη λειτουργία σούπερ χρήστη μέσω ενός δεξιού κλικ πρώτα στο χρονοδιακόπτη LCD!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25393" />
-        <location filename="../artisanlib/main.py" line="25323" />
+        <location filename="../artisanlib/main.py" line="25408" />
+        <location filename="../artisanlib/main.py" line="25338" />
         <source>Settings not found</source>
         <translation>Δεν βρέθηκαν ρυθμίσεις</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25333" />
+        <location filename="../artisanlib/main.py" line="25348" />
         <source>artisan-settings</source>
         <translation>τεχνίτης-ρυθμίσεις</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25334" />
+        <location filename="../artisanlib/main.py" line="25349" />
         <source>Save Settings</source>
         <translation>Αποθηκεύσετε τις ρυθμίσεις</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25338" />
+        <location filename="../artisanlib/main.py" line="25353" />
         <source>Settings saved</source>
         <translation>Οι ρυθμίσεις αποθηκεύτηκαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25400" />
+        <location filename="../artisanlib/main.py" line="25415" />
         <source>artisan-theme</source>
         <translation>τεχνίτης-θέμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25401" />
+        <location filename="../artisanlib/main.py" line="25416" />
         <source>Save Theme</source>
         <translation>Αποθήκευση θέματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25404" />
+        <location filename="../artisanlib/main.py" line="25419" />
         <source>Theme saved</source>
         <translation>Το θέμα αποθηκεύτηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25432" />
+        <location filename="../artisanlib/main.py" line="25447" />
         <source>Load Theme</source>
         <translation>Φόρτωση θέματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25464" />
+        <location filename="../artisanlib/main.py" line="25479" />
         <source>Theme loaded</source>
         <translation>Το θέμα φορτώθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25834" />
+        <location filename="../artisanlib/main.py" line="25849" />
         <source>Background profile removed</source>
         <translation>Το προφίλ φόντου καταργήθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25918" />
+        <location filename="../artisanlib/main.py" line="25933" />
         <source>Exit Wheel Graph?</source>
         <translation>Έξοδος από το Γράφημα Τροχού;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25947" />
+        <location filename="../artisanlib/main.py" line="25962" />
         <source>Save as background roast template?</source>
         <translation>Αποθήκευση ως πρότυπο ψησίματος φόντου;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25956" />
+        <location filename="../artisanlib/main.py" line="25971" />
         <source>Save Background Roast Template</source>
         <translation>Αποθήκευση προτύπου ψητού φόντου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarm Config</source>
         <translation>Διαμορφωση Συναγερμου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarms are not available for device None</source>
         <translation>Συναγερμοι δεν ειναι διαθεσιμοι για συσκευη Καμια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26029" />
+        <location filename="../artisanlib/main.py" line="26044" />
         <source>Switching the language needs a restart. Restart now?</source>
         <translation>Η αλλαγή της γλώσσας χρειάζεται επανεκκίνηση. Επανεκκίνηση τώρα?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26030" />
+        <location filename="../artisanlib/main.py" line="26045" />
         <source>Restart</source>
         <translation>Επανεκκίνηση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26124" />
+        <location filename="../artisanlib/main.py" line="26139" />
         <source>K202 file loaded successfully</source>
         <translation>Αρχειο Κ202 φορτωθηκε με επιτυχια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26204" />
+        <location filename="../artisanlib/main.py" line="26219" />
         <source>K204 file loaded successfully</source>
         <translation>Αρχειο Κ204 φορτωθηκε με επιτυχια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26331" />
-        <location filename="../artisanlib/main.py" line="26285" />
+        <location filename="../artisanlib/main.py" line="26346" />
+        <location filename="../artisanlib/main.py" line="26300" />
         <source>{0} imported</source>
         <translation>{0} εισήχθη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26288" />
+        <location filename="../artisanlib/main.py" line="26303" />
         <source>an error occurred on importing {0}</source>
         <translation>παρουσιάστηκε σφάλμα κατά την εισαγωγή του {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26488" />
+        <location filename="../artisanlib/main.py" line="26503" />
         <source>HH506RA file loaded successfully</source>
         <translation>Αρχειο HH506RA φορτωθηκε με επιτυχια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26568" />
+        <location filename="../artisanlib/main.py" line="26583" />
         <source>Save Graph as</source>
         <translation>Αποθήκευση γραφήματος ως</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26629" />
+        <location filename="../artisanlib/main.py" line="26644" />
         <source>{0}  size({1},{2}) saved</source>
         <translation>{0} μεγεθος({1},{2})αποθυκευτηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26640" />
+        <location filename="../artisanlib/main.py" line="26655" />
         <source>Save Graph as PDF</source>
         <translation>Αποθυκευση Γραφικου ως PDF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26642" />
+        <location filename="../artisanlib/main.py" line="26657" />
         <source>Save Graph as SVG</source>
         <translation>Αποθυκευση Γραφικου ως SVG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26681" />
+        <location filename="../artisanlib/main.py" line="26696" />
         <source>{0} saved</source>
         <translation>{0} Αποθυκευτηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26742" />
+        <location filename="../artisanlib/main.py" line="26757" />
         <source>Wheel {0} loaded</source>
         <translation>Ο τροχός {0} φορτώθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26745" />
+        <location filename="../artisanlib/main.py" line="26760" />
         <source>Invalid Wheel graph format</source>
         <translation>Μη αποδεκτο φορμα Γραφικου Ροδας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27004" />
+        <location filename="../artisanlib/main.py" line="27019" />
         <source>Buttons copied to Palette #</source>
         <translation>Τα κουμπιά αντιγράφηκαν στην Παλέτα #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27069" />
+        <location filename="../artisanlib/main.py" line="27084" />
         <source>Palette #%i restored</source>
         <translation>Η παλέτα #%i αποκαταστάθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27074" />
+        <location filename="../artisanlib/main.py" line="27089" />
         <source>Palette #%i empty</source>
         <translation>Η παλέτα #%i άδεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27099" />
+        <location filename="../artisanlib/main.py" line="27114" />
         <source>Save Palettes</source>
         <translation>Αποθυκευση Προτυπων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27103" />
+        <location filename="../artisanlib/main.py" line="27118" />
         <source>Palettes saved</source>
         <translation>Προτυπα Αποθυκευτηκαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27240" />
+        <location filename="../artisanlib/main.py" line="27255" />
         <source>Palettes loaded</source>
         <translation>Προτυπα Φορτωθηκαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27243" />
+        <location filename="../artisanlib/main.py" line="27258" />
         <source>Invalid palettes file format</source>
         <translation>Μη Αποδεκτη φορμα Προτυπων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27281" />
+        <location filename="../artisanlib/main.py" line="27296" />
         <source>Alarms loaded</source>
         <translation>Συναγερμοι Φορτωθηκαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27359" />
+        <location filename="../artisanlib/main.py" line="27374" />
         <source>Fitting curves...</source>
         <translation>Συναρμολόγηση καμπυλών ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27622" />
+        <location filename="../artisanlib/main.py" line="27637" />
         <source>Warning: The start of the analysis interval of interest is earlier than the start of curve fitting.
 Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Προειδοποίηση: Η έναρξη του διαστήματος ανάλυσης ενδιαφέροντος είναι νωρίτερα από την έναρξη της προσαρμογής καμπύλης.
 Διορθώστε το στην καρτέλα Config&gt; Curves&gt; Analysis.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27623" />
+        <location filename="../artisanlib/main.py" line="27638" />
         <source>Analysis earlier than Curve fit</source>
         <translation>Ανάλυση νωρίτερα από το Curve fit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27904" />
+        <location filename="../artisanlib/main.py" line="27919" />
         <source>Simulator stopped</source>
         <translation>Ο προσομοιωτής σταμάτησε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="28237" />
+        <location filename="../artisanlib/main.py" line="28252" />
         <source>debug logging ON</source>
         <translation>εντοπισμός σφαλμάτων ON</translation>
     </message>
@@ -18075,391 +18132,391 @@ Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Σημειωμα συναγερμου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5986" />
+        <location filename="../artisanlib/canvas.py" line="5989" />
         <source>Alarm is calling: {0}</source>
         <translation>Καλει συναγερμος {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5988" />
+        <location filename="../artisanlib/canvas.py" line="5991" />
         <source>Calling alarm failed on {0}</source>
         <translation>Η κλήση συναγερμού απέτυχε στις {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6003" />
+        <location filename="../artisanlib/canvas.py" line="6006" />
         <source>Alarm trigger button error, description '{0}' not a number</source>
         <translation>Σφαλμα πληκτρου συναγερμου,περιγραφη '{0}'δεν ειναι αριθμος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6031" />
+        <location filename="../artisanlib/canvas.py" line="6034" />
         <source>Alarm trigger slider error, description '{0}' not a valid number [0-100]</source>
         <translation>Σφαλμα ολισθητηρα συναγερμου,περιγραφη '{0}'δεν ειναι πρεπων αριθμος[0-100]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6113" />
+        <location filename="../artisanlib/canvas.py" line="6116" />
         <source>Alarm trigger SV slider error, description '{0}' not a valid number</source>
         <translation>Σφάλμα ρυθμιστή συναγερμού SV, περιγραφή '{0}' όχι έγκυρος αριθμός</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6133" />
+        <location filename="../artisanlib/canvas.py" line="6136" />
         <source>Alarm {0} triggered</source>
         <translation>Ενεργοποιήθηκε το ξυπνητήρι {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7650" />
+        <location filename="../artisanlib/canvas.py" line="7653" />
         <source>Save profile?</source>
         <translation>Αποθήκευση προφίλ?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7663" />
+        <location filename="../artisanlib/canvas.py" line="7666" />
         <source>Profile unsaved</source>
         <translation>Προφιλ μη αποθηκευμενο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="8145" />
+        <location filename="../artisanlib/canvas.py" line="8151" />
         <source>Scope has been reset</source>
         <translation>Επαναφορα καταγραφεα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11493" />
+        <location filename="../artisanlib/canvas.py" line="11499" />
         <source>Load Image File</source>
         <translation>Φόρτωση αρχείου εικόνας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11500" />
+        <location filename="../artisanlib/canvas.py" line="11506" />
         <source>Loaded watermark image {0}</source>
         <translation>Φορτωμένη εικόνα υδατογραφήματος {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11511" />
+        <location filename="../artisanlib/canvas.py" line="11517" />
         <source>Unable to load watermark image {0}</source>
         <translation>Δεν είναι δυνατή η φόρτωση της εικόνας υδατογραφήματος {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12216" />
+        <location filename="../artisanlib/canvas.py" line="12222" />
         <source>Convert profile data to Fahrenheit?</source>
         <translation>Μετατροπη προφιλ σε Φαρεναιτ?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12321" />
-        <location filename="../artisanlib/canvas.py" line="12271" />
-        <location filename="../artisanlib/canvas.py" line="12264" />
-        <location filename="../artisanlib/canvas.py" line="12217" />
+        <location filename="../artisanlib/canvas.py" line="12327" />
+        <location filename="../artisanlib/canvas.py" line="12277" />
+        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12223" />
         <source>Convert Profile Temperature</source>
         <translation>Μετατροπη Θερμοκρασιων Προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12259" />
+        <location filename="../artisanlib/canvas.py" line="12265" />
         <source>Profile changed to Fahrenheit</source>
         <translation>Το Προφιλ μετατραπηκε σε Φαρεναιτ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12263" />
+        <location filename="../artisanlib/canvas.py" line="12269" />
         <source>Unable to comply. You already are in Fahrenheit</source>
         <translation>Αδυνατη ενεργεια.Ειναι ηδη Φαρεναιτ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12322" />
-        <location filename="../artisanlib/canvas.py" line="12265" />
+        <location filename="../artisanlib/canvas.py" line="12328" />
+        <location filename="../artisanlib/canvas.py" line="12271" />
         <source>Profile not changed</source>
         <translation>Καμια αλλαγη στο Προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12276" />
         <source>Convert profile data to Celsius?</source>
         <translation>Μετατροπη πληροφοριων προφιλ σε Κελσιου?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12316" />
+        <location filename="../artisanlib/canvas.py" line="12322" />
         <source>Profile changed to Celsius</source>
         <translation>Το Προφιλ μετατραπηκε σε Κελσιου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12320" />
+        <location filename="../artisanlib/canvas.py" line="12326" />
         <source>Unable to comply. You already are in Celsius</source>
         <translation>Αδυνατη ενεργεια.Ειναι ηδη Κελσιου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12332" />
+        <location filename="../artisanlib/canvas.py" line="12338" />
         <source>No profile data found</source>
         <translation>Δεν ευρεθησαν πληροφοριες του προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12333" />
+        <location filename="../artisanlib/canvas.py" line="12339" />
         <source>Convert Profile Scale</source>
         <translation>Μετατροπη κλιμακας Προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12360" />
-        <location filename="../artisanlib/canvas.py" line="12344" />
+        <location filename="../artisanlib/canvas.py" line="12366" />
+        <location filename="../artisanlib/canvas.py" line="12350" />
         <source>Colors set to defaults</source>
         <translation>Καθορισμος αρχικων χρωματων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12348" />
+        <location filename="../artisanlib/canvas.py" line="12354" />
         <source>Colors set to Default Theme</source>
         <translation>Τα χρώματα έχουν οριστεί σε προεπιλεγμένο θέμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12363" />
+        <location filename="../artisanlib/canvas.py" line="12369" />
         <source>Colors set to grey</source>
         <translation>Καθορισμος χρωματων σε κλιμακα του Γκρι</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="316" />
-        <location filename="../artisanlib/canvas.py" line="12571" />
+        <location filename="../artisanlib/canvas.py" line="12580" />
         <source>Background does not match number of labels</source>
         <translation>Το Φοντο Δεν ταιριαζει ως προς αριθμο επιγραφων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12834" />
+        <location filename="../artisanlib/canvas.py" line="12846" />
         <source>Phidget service discovery started...</source>
         <translation>Ξεκίνησε η ανακάλυψη υπηρεσίας Phidget ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13105" />
-        <location filename="../artisanlib/canvas.py" line="13092" />
+        <location filename="../artisanlib/canvas.py" line="13117" />
+        <location filename="../artisanlib/canvas.py" line="13104" />
         <source>scanning for device</source>
         <translation>σάρωση για συσκευή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13160" />
+        <location filename="../artisanlib/canvas.py" line="13172" />
         <source>Scope monitoring...</source>
         <translation>Καταγραφεας ενεργοςι...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13367" />
+        <location filename="../artisanlib/canvas.py" line="13379" />
         <source>Scope stopped</source>
         <translation>Καταγραφεας σταματησε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13675" />
+        <location filename="../artisanlib/canvas.py" line="13687" />
         <source>Humidity: {}%</source>
         <translation>Υγρασία: {}%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13683" />
+        <location filename="../artisanlib/canvas.py" line="13695" />
         <source>Temperature: {}{}</source>
         <translation>Θερμοκρασία: {} {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13689" />
+        <location filename="../artisanlib/canvas.py" line="13701" />
         <source>Pressure: {}hPa</source>
         <translation>Πίεση: {} hPa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14008" />
+        <location filename="../artisanlib/canvas.py" line="14020" />
         <source>Scope recording...</source>
         <translation>Καταγραφεας λειτουργει...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14117" />
+        <location filename="../artisanlib/canvas.py" line="14129" />
         <source>Scope recording stopped</source>
         <translation>Λειτουργια καταγραφεα σταματησε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14161" />
+        <location filename="../artisanlib/canvas.py" line="14173" />
         <source>artisan platform needs to know the beans you are roasting</source>
         <translation>Η πλατφόρμα artisan πρέπει να γνωρίζει τους κόκκους που ψήνετε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14263" />
+        <location filename="../artisanlib/canvas.py" line="14277" />
         <source>Not enough data collected yet. Try again in a few seconds</source>
         <translation>Δεν έχουν συλλεχθεί ακόμη αρκετά δεδομένα. Δοκιμάστε ξανά σε λίγα δευτερόλεπτα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14323" />
+        <location filename="../artisanlib/canvas.py" line="14337" />
         <source>CHARGE: Scope is not recording</source>
         <translation>ΦΟΡΤΙΣΗ: Το εύρος δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14348" />
+        <location filename="../artisanlib/canvas.py" line="14362" />
         <source>Roast time starts now 00:00 BT = {0}</source>
         <translation>Εναρξη χρονου ψησιματος τωρα 00:00 ΒΤ{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14382" />
+        <location filename="../artisanlib/canvas.py" line="14396" />
         <source>[TP] recorded at {0} BT = {1}</source>
         <translation>[TP] ηχογραφήθηκε σε {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14468" />
+        <location filename="../artisanlib/canvas.py" line="14482" />
         <source>DRY END: Scope is not recording</source>
         <translation>DRY END: Το πεδίο δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14504" />
+        <location filename="../artisanlib/canvas.py" line="14518" />
         <source>[DRY END] recorded at {0} BT = {1}</source>
         <translation>[ΛΗΞΗ ΞHΡΑΝΣΗΣ]Καταγραφηκε στις {0} ΒΤ = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14597" />
         <source>FC START: Scope is not recording</source>
         <translation>FC START: Το πεδίο δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14621" />
+        <location filename="../artisanlib/canvas.py" line="14635" />
         <source>[FC START] recorded at {0} BT = {1}</source>
         <translation>[ΕΝΡΞΗ FC]Καταγραφηκε στις {0} ΒΤ = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14691" />
+        <location filename="../artisanlib/canvas.py" line="14705" />
         <source>FC END: Scope is not recording</source>
         <translation>FC END: Το πεδίο δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14733" />
+        <location filename="../artisanlib/canvas.py" line="14747" />
         <source>[FC END] recorded at {0} BT = {1}</source>
         <translation>[ΛΗΞΗ FC]Καταγραφηκε στις {0} ΒΤ = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14803" />
+        <location filename="../artisanlib/canvas.py" line="14817" />
         <source>SC START: Scope is not recording</source>
         <translation>SC START: Το πεδίο δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14851" />
+        <location filename="../artisanlib/canvas.py" line="14865" />
         <source>[SC START] recorded at {0} BT = {1}</source>
         <translation>[ΕΝΑΡΞΗ SC]Καταγραφηκε στις {0} ΒΤ = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14921" />
+        <location filename="../artisanlib/canvas.py" line="14935" />
         <source>SC END: Scope is not recording</source>
         <translation>SC END: Το εύρος δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14968" />
+        <location filename="../artisanlib/canvas.py" line="14982" />
         <source>[SC END] recorded at {0} BT = {1}</source>
         <translation>[ΛΗΞΗ SC]Καταγραφηκε στις {0} ΒΤ = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14977" />
+        <location filename="../artisanlib/canvas.py" line="14991" />
         <source>Uploaded to {} platform</source>
         <translation>Μεταφορτώθηκε στην πλατφόρμα {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14979" />
+        <location filename="../artisanlib/canvas.py" line="14993" />
         <source>Upload to {} platform failed</source>
         <translation>Η μεταφόρτωση στην πλατφόρμα {} απέτυχε.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15148" />
+        <location filename="../artisanlib/canvas.py" line="15162" />
         <source>DROP: Scope is not recording</source>
         <translation>DROP: Το πεδίο δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15201" />
+        <location filename="../artisanlib/canvas.py" line="15215" />
         <source>Roast ended at {0} BT = {1}</source>
         <translation>Τελος Ψησιματος στις {0}ΒΤ={1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15283" />
+        <location filename="../artisanlib/canvas.py" line="15297" />
         <source>COOL: Scope is not recording</source>
         <translation>ΨΥΞΗ: Το πεδίο δεν εγγράφεται</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15332" />
+        <location filename="../artisanlib/canvas.py" line="15346" />
         <source>[COOL END] recorded at {0} BT = {1}</source>
         <translation>[ΛΗΞΗ ΨΥΞΗΣ]Καταγραφηκε στις {0} ΒΤ = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15732" />
-        <location filename="../artisanlib/canvas.py" line="15682" />
+        <location filename="../artisanlib/canvas.py" line="15746" />
+        <location filename="../artisanlib/canvas.py" line="15696" />
         <source>Event # {0} recorded at BT = {1}{2} Time = {3}</source>
         <translation>Συμβαν # {0} καταγραφηκε στις ΒΤ={1}{2} Χρονος = {3}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15702" />
+        <location filename="../artisanlib/canvas.py" line="15716" />
         <source>Timer is OFF</source>
         <translation>Χρονομετρο Ανενεργο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17187" />
+        <location filename="../artisanlib/canvas.py" line="17204" />
         <source>Unable to move background</source>
         <translation>Αδυνατη μετακινηση φοντου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17239" />
+        <location filename="../artisanlib/canvas.py" line="17256" />
         <source>No finished profile found</source>
         <translation>Δεν ευρεθησαν ολοκληρωμενα προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17256" />
+        <location filename="../artisanlib/canvas.py" line="17273" />
         <source>Polynomial coefficients (Horner form):</source>
         <translation>Πολυωνυμικοί συντελεστές (μορφή Horner):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17258" />
+        <location filename="../artisanlib/canvas.py" line="17275" />
         <source>Knots:</source>
         <translation>Κόμβοι:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17260" />
+        <location filename="../artisanlib/canvas.py" line="17277" />
         <source>Residual:</source>
         <translation>Υπολειπόμενο:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17262" />
+        <location filename="../artisanlib/canvas.py" line="17279" />
         <source>Roots:</source>
         <translation>Ρίζες:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17266" />
+        <location filename="../artisanlib/canvas.py" line="17283" />
         <source>Profile information</source>
         <translation>Πληροφοριες Προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17763" />
+        <location filename="../artisanlib/canvas.py" line="17780" />
         <source>Save Points</source>
         <translation>Αποθήκευση πόντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17772" />
+        <location filename="../artisanlib/canvas.py" line="17789" />
         <source>Points saved</source>
         <translation>Οι πόντοι αποθηκεύτηκαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17782" />
+        <location filename="../artisanlib/canvas.py" line="17799" />
         <source>Load Points</source>
         <translation>Φόρτωση πόντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17795" />
+        <location filename="../artisanlib/canvas.py" line="17812" />
         <source>Points loaded</source>
         <translation>Φορτώθηκαν πόντοι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17878" />
+        <location filename="../artisanlib/canvas.py" line="17895" />
         <source>Unable to start designer.
 Profile missing [CHARGE] or [DROP]</source>
         <translation>Αδυνατη εναρξη σχεδιαστηριου.Ελλειψη στο προφιλ[ΦΟΡΤΩΜΑ] η [ΞΕΦΟΡΤΩΜΑ]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17879" />
+        <location filename="../artisanlib/canvas.py" line="17896" />
         <source>Designer Init</source>
         <translation>Προκαθορισμενο Σχεδιαστηριο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18857" />
+        <location filename="../artisanlib/canvas.py" line="18874" />
         <source>New profile created</source>
         <translation>Δημιουργηθηκε νεο προφιλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19081" />
+        <location filename="../artisanlib/canvas.py" line="19098" />
         <source> added to cupping notes</source>
         <translation>Προστεθηκε σε σημειωσεις cupping</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19092" />
+        <location filename="../artisanlib/canvas.py" line="19109" />
         <source> added to roasting notes</source>
         <translation>Προστεθηκε σε σημειωσεις ψησιματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19364" />
+        <location filename="../artisanlib/canvas.py" line="19381" />
         <source>Mouse Cross ON: move mouse around</source>
         <translation>Κερσορας ποντικου ΕΝΕΡΓΟΣ:μετακινηστε ποντικι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19409" />
+        <location filename="../artisanlib/canvas.py" line="19426" />
         <source>Mouse cross OFF</source>
         <translation>Κερσορας ποντικου ΑΝΕΝΕΡΓΟΣ</translation>
     </message>
@@ -18483,63 +18540,6 @@ Profile missing [CHARGE] or [DROP]</source>
         <location filename="../artisanlib/cup_profile.py" line="312" />
         <source>Background profile not found</source>
         <translation>Προφιλ Φοντου δεν ευρεθει</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1563" />
-        <source>Register the currently loaded roast profile in the selected entry.
-This will overwrite some roast properties.</source>
-        <translation>Καταχωρίστε το τρέχον φορτωμένο προφίλ ψησίματος στην επιλεγμένη καταχώρηση.
-Αυτό θα αντικαταστήσει ορισμένες ιδιότητες ψησίματος.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1564" />
-        <source>Register Roast</source>
-        <translation>Εγγραφή Ψητό</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2587" />
-        <source>Scheduler started</source>
-        <translation>Ο προγραμματιστής ξεκίνησε</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2957" />
-        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
-        <translation>Τα Roasts δεν θα προσαρμόσουν το πρόγραμμα όσο το παράθυρο προγράμματος είναι κλειστό</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2958" />
-        <source>Close Scheduler</source>
-        <translation>Κλείσιμο Προγραμματιστή</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3016" />
-        <source>Scheduler stopped</source>
-        <translation>Ο προγραμματιστής σταμάτησε</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3748" />
-        <location filename="../plus/schedule.py" line="3327" />
-        <source>Updating completed roast properties failed</source>
-        <translation>Η ενημέρωση ολοκληρωμένων ιδιοτήτων ψητού απέτυχε</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3920" />
-        <location filename="../plus/schedule.py" line="3446" />
-        <source>1 batch</source>
-        <translation>1 παρτίδα</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3935" />
-        <location filename="../plus/schedule.py" line="3926" />
-        <location filename="../plus/schedule.py" line="3454" />
-        <location filename="../plus/schedule.py" line="3448" />
-        <source>{} batches</source>
-        <translation>{} παρτίδες</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3814" />
-        <source>Fetching completed roast properties failed</source>
-        <translation>Η ανάκτηση ολοκληρωμένων ιδιοτήτων ψητού απέτυχε</translation>
     </message>
     <message>
         <source>Uploaded to {}</source>
@@ -18940,69 +18940,6 @@ Continue?</source>
 </context><context>
     <name>Plus</name>
     <message>
-        <location filename="../artisanlib/mqttport.py" line="221" />
-        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
-        <translation>Σφάλμα Keyring: Βεβαιωθείτε ότι το gnome-keyring είναι εγκατεστημένο.</translation>
-    </message>
-    <message>
-        <location filename="../plus/login.py" line="94" />
-        <location filename="../plus/schedule.py" line="2484" />
-        <location filename="../artisanlib/main.py" line="5117" />
-        <location filename="../artisanlib/dashboard.py" line="336" />
-        <source>Sign in to your artisan account</source>
-        <translation>Συνδεθείτε στον λογαριασμό σας για τεχνίτες</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/dashboard.py" line="337" />
-        <source>Links to selected beans, blend and space on the platform</source>
-        <translation>Σύνδεσμοι προς επιλεγμένα φασόλια, μείγμα και χώρο στην πλατφόρμα</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1156" />
-        <source>debug logging ON</source>
-        <translation>εντοπισμός σφαλμάτων ON</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1157" />
-        <source>debug logging OFF</source>
-        <translation>εντοπισμός σφαλμάτων OFF</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1171" />
-        <source>1 day left</source>
-        <translation>Απομένει 1 ημέρα</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1173" />
-        <source>{} days left</source>
-        <translation>{} μέρες που απομένουν</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1175" />
-        <source>Paid until</source>
-        <translation>Πληρώθηκε έως</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1203" />
-        <source>Please visit our {0}shop{1} to extend your subscription</source>
-        <translation>Επισκεφτείτε το {0} κατάστημα {1} μας για να επεκτείνετε τη συνδρομή σας</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1220" />
-        <source>Do you want to extend your subscription?</source>
-        <translation>Θέλετε να επεκτείνετε τη συνδρομή σας;</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ends on</source>
-        <translation>Η συνδρομή σας λήγει στις</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ended on</source>
-        <translation>Η συνδρομή σας έληξε στις</translation>
-    </message>
-    <message>
         <location filename="../plus/queue.py" line="148" />
         <source>Roast successfully uploaded to the artisan platform</source>
         <translation>Το Roast μεταφορτώθηκε με επιτυχία στην πλατφόρμα artisan.</translation>
@@ -19178,6 +19115,14 @@ Continue?</source>
         <translation>Το πρόγραμμα ψησίματος ενημερώθηκε!</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="5119" />
+        <location filename="../artisanlib/dashboard.py" line="336" />
+        <location filename="../plus/login.py" line="94" />
+        <location filename="../plus/schedule.py" line="2484" />
+        <source>Sign in to your artisan account</source>
+        <translation>Συνδεθείτε στον λογαριασμό σας για τεχνίτες</translation>
+    </message>
+    <message>
         <location filename="../plus/schedule.py" line="3506" />
         <source>List only items scheduled for the current user {}</source>
         <translation>Λίστα μόνο τα στοιχεία που έχουν προγραμματιστεί για τον τρέχοντα χρήστη {}</translation>
@@ -19221,6 +19166,61 @@ Continue?</source>
         <location filename="../plus/login.py" line="137" />
         <source>Email</source>
         <translation>ΗΛΕΚΤΡΟΝΙΚΗ ΔΙΕΥΘΥΝΣΗ</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/mqttport.py" line="221" />
+        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
+        <translation>Σφάλμα Keyring: Βεβαιωθείτε ότι το gnome-keyring είναι εγκατεστημένο.</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="337" />
+        <source>Links to selected beans, blend and space on the platform</source>
+        <translation>Σύνδεσμοι προς επιλεγμένα φασόλια, μείγμα και χώρο στην πλατφόρμα</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1157" />
+        <source>debug logging ON</source>
+        <translation>εντοπισμός σφαλμάτων ON</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1158" />
+        <source>debug logging OFF</source>
+        <translation>εντοπισμός σφαλμάτων OFF</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1172" />
+        <source>1 day left</source>
+        <translation>Απομένει 1 ημέρα</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1174" />
+        <source>{} days left</source>
+        <translation>{} μέρες που απομένουν</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1176" />
+        <source>Paid until</source>
+        <translation>Πληρώθηκε έως</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1204" />
+        <source>Please visit our {0}shop{1} to extend your subscription</source>
+        <translation>Επισκεφτείτε το {0} κατάστημα {1} μας για να επεκτείνετε τη συνδρομή σας</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1221" />
+        <source>Do you want to extend your subscription?</source>
+        <translation>Θέλετε να επεκτείνετε τη συνδρομή σας;</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ends on</source>
+        <translation>Η συνδρομή σας λήγει στις</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ended on</source>
+        <translation>Η συνδρομή σας έληξε στις</translation>
     </message>
     <message>
         <source>Register</source>
@@ -19315,58 +19315,58 @@ Continue?</source>
 </context><context>
     <name>Scope Annotation</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14373" />
-        <location filename="../artisanlib/canvas.py" line="8330" />
-        <location filename="../artisanlib/canvas.py" line="8318" />
+        <location filename="../artisanlib/canvas.py" line="14387" />
+        <location filename="../artisanlib/canvas.py" line="8336" />
+        <location filename="../artisanlib/canvas.py" line="8324" />
         <source>TP {0}</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14452" />
-        <location filename="../artisanlib/canvas.py" line="14418" />
-        <location filename="../artisanlib/canvas.py" line="8344" />
+        <location filename="../artisanlib/canvas.py" line="14466" />
+        <location filename="../artisanlib/canvas.py" line="14432" />
+        <location filename="../artisanlib/canvas.py" line="8350" />
         <source>DE {0}</source>
         <translation>DE{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14569" />
-        <location filename="../artisanlib/canvas.py" line="14535" />
-        <location filename="../artisanlib/canvas.py" line="8359" />
+        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14549" />
+        <location filename="../artisanlib/canvas.py" line="8365" />
         <source>FCs {0}</source>
         <translation>FCε{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14679" />
-        <location filename="../artisanlib/canvas.py" line="14648" />
-        <location filename="../artisanlib/canvas.py" line="8373" />
+        <location filename="../artisanlib/canvas.py" line="14693" />
+        <location filename="../artisanlib/canvas.py" line="14662" />
+        <location filename="../artisanlib/canvas.py" line="8379" />
         <source>FCe {0}</source>
         <translation>FCλ{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14791" />
-        <location filename="../artisanlib/canvas.py" line="14761" />
-        <location filename="../artisanlib/canvas.py" line="8395" />
+        <location filename="../artisanlib/canvas.py" line="14805" />
+        <location filename="../artisanlib/canvas.py" line="14775" />
+        <location filename="../artisanlib/canvas.py" line="8401" />
         <source>SCs {0}</source>
         <translation>SCε{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14909" />
-        <location filename="../artisanlib/canvas.py" line="14879" />
-        <location filename="../artisanlib/canvas.py" line="8409" />
+        <location filename="../artisanlib/canvas.py" line="14923" />
+        <location filename="../artisanlib/canvas.py" line="14893" />
+        <location filename="../artisanlib/canvas.py" line="8415" />
         <source>SCe {0}</source>
         <translation>SCλ{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15088" />
-        <location filename="../artisanlib/canvas.py" line="15044" />
-        <location filename="../artisanlib/canvas.py" line="11888" />
-        <location filename="../artisanlib/canvas.py" line="8443" />
+        <location filename="../artisanlib/canvas.py" line="15102" />
+        <location filename="../artisanlib/canvas.py" line="15058" />
+        <location filename="../artisanlib/canvas.py" line="11894" />
+        <location filename="../artisanlib/canvas.py" line="8449" />
         <source>DROP {0}</source>
         <translation>ΣΤΑΣΗ {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15271" />
-        <location filename="../artisanlib/canvas.py" line="15239" />
+        <location filename="../artisanlib/canvas.py" line="15285" />
+        <location filename="../artisanlib/canvas.py" line="15253" />
         <source>CE {0}</source>
         <translation>ΛΨ{0}</translation>
     </message>
@@ -19377,13 +19377,12 @@ Continue?</source>
 </context><context>
     <name>Scope Title</name>
     <message>
-        <location filename="../plus/schedule.py" line="3125" />
-        <location filename="../artisanlib/canvas.py" line="8690" />
-        <location filename="../artisanlib/canvas.py" line="7878" />
+        <location filename="../artisanlib/canvas.py" line="8696" />
+        <location filename="../artisanlib/canvas.py" line="7884" />
         <location filename="../artisanlib/canvas.py" line="989" />
-        <location filename="../artisanlib/main.py" line="15924" />
-        <location filename="../artisanlib/main.py" line="14610" />
-        <location filename="../artisanlib/main.py" line="13178" />
+        <location filename="../artisanlib/main.py" line="15929" />
+        <location filename="../artisanlib/main.py" line="14615" />
+        <location filename="../artisanlib/main.py" line="13176" />
         <location filename="../artisanlib/dashboard.py" line="1391" />
         <location filename="../artisanlib/dashboard.py" line="1303" />
         <location filename="../artisanlib/dashboard.py" line="798" />
@@ -19392,343 +19391,344 @@ Continue?</source>
         <location filename="../artisanlib/roast_properties.py" line="2618" />
         <location filename="../artisanlib/roast_properties.py" line="2273" />
         <location filename="../artisanlib/roast_properties.py" line="2260" />
-        <location filename="../artisanlib/orbiter.py" line="599" />
+        <location filename="../artisanlib/orbiter.py" line="674" />
         <location filename="../artisanlib/hibean.py" line="75" />
         <location filename="../artisanlib/roastpath.py" line="58" />
+        <location filename="../plus/schedule.py" line="3125" />
         <source>Roaster Scope</source>
         <translation>Καταγραφεας</translation>
     </message>
 </context><context>
     <name>StatusBar</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1850" />
         <source>Decimal position successfully set to 1</source>
         <translation>Η δεκαδική θέση ορίστηκε με επιτυχία σε 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1852" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1853" />
         <source>Problem setting decimal position</source>
         <translation>Πρόβλημα με τη ρύθμιση της δεκαδικής θέσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1906" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1907" />
         <source>Thermocouple type successfully set</source>
         <translation>Ο τύπος θερμοστοιχείου ορίστηκε επιτυχώς</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1909" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1910" />
         <source>Problem setting thermocouple type</source>
         <translation>Πρόβλημα με τον καθορισμό του τύπου θερμοστοιχείου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2007" />
         <source>Ready</source>
         <translation>Ετοιμος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4675" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2373" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4676" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2374" />
         <source>setting autotune...</source>
         <translation>ρύθμιση αυτόματου συντονισμού ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4708" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2385" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4709" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2386" />
         <source>Autotune successfully turned OFF</source>
         <translation>Η αυτόματη ρύθμιση απενεργοποιήθηκε με επιτυχία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4711" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4712" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2389" />
         <source>Autotune successfully turned ON</source>
         <translation>Η αυτόματη ρύθμιση ενεργοποιήθηκε με επιτυχία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2406" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2407" />
         <source>wait...</source>
         <translation>Περίμενε...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2410" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2411" />
         <source>PID OFF</source>
         <translation>ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1528" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2412" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2413" />
         <source>PID ON</source>
         <translation>ΕΝΕΡΓΟΠΟΙΗΜΕΝΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2431" />
         <source>SV successfully set to {0}</source>
         <translation>Το SV ορίστηκε με επιτυχία σε {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2451" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2452" />
         <source>Empty SV box</source>
         <translation>Κενό κουτί SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2461" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2462" />
         <source>Unable to read SV</source>
         <translation>Δεν είναι δυνατή η ανάγνωση SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4546" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2609" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4547" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2610" />
         <source>Ramp/Soak operation cancelled</source>
         <translation>Η λειτουργία ράμπας / εμποτισμού ακυρώθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2612" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
         <source>No RX data</source>
         <translation>Δεν υπάρχουν δεδομένα RX</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2635" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4568" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2614" />
         <source>RS ON</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2623" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2624" />
         <source>Need to change pattern mode...</source>
         <translation>Πρέπει να αλλάξετε τη λειτουργία μοτίβου ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4558" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2627" />
         <source>Pattern has been changed. Wait 5 secs.</source>
         <translation>Το μοτίβο έχει αλλάξει. Περιμένετε 5 δευτερόλεπτα.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2628" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4561" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2629" />
         <source>Pattern could not be changed</source>
         <translation>Δεν ήταν δυνατή η αλλαγή του προτύπου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4589" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4590" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2653" />
         <source>RampSoak could not be changed</source>
         <translation>Δεν ήταν δυνατή η αλλαγή του RampSoak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4592" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2659" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4593" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2660" />
         <source>RS OFF</source>
         <translation>ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4651" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2666" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2667" />
         <source>Reading Ramp/Soak {0} ...</source>
         <translation>Ανάγνωση ράμπας / Μουλιάστε {0} ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4656" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2671" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4657" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2672" />
         <source>problem reading Ramp/Soak</source>
         <translation>πρόβλημα ανάγνωσης Ramp / Μουλιάστε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4659" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2674" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4660" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2675" />
         <source>Finished reading Ramp/Soak val.</source>
         <translation>Ολοκληρώθηκε η ανάγνωση Ramp / Soak val.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2723" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2724" />
         <source>Finished reading pid values</source>
         <translation>Ολοκληρώθηκε η ανάγνωση τιμών pid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4863" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2830" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4864" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2831" />
         <source>Ramp/Soak successfully written</source>
         <translation>Η γραμματοσειρά / Μουλιάστηκε με επιτυχία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3627" />
         <source>Time Units successfully set to MM:SS</source>
         <translation>Οι μονάδες ώρας ορίστηκαν επιτυχώς σε MM: SS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3629" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3630" />
         <source>Problem setting time units</source>
         <translation>Πρόβλημα με τη ρύθμιση μονάδων χρόνου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3797" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3798" />
         <source>SV{0} set to {1}</source>
         <translation>Το SV {0} ορίστηκε σε {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3801" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3802" />
         <source>Problem setting SV</source>
         <translation>Πρόβλημα με τη ρύθμιση SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3805" />
         <source>Cancelled svN change</source>
         <translation>Ακυρώθηκε η αλλαγή svN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3822" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3823" />
         <source>PID already using sv{0}</source>
         <translation>Το PID χρησιμοποιεί ήδη sv {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3825" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3826" />
         <source>setNsv(): bad response</source>
         <translation>setNsv (): κακή απόκριση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3882" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3883" />
         <source>pid changed to {0}</source>
         <translation>το pid άλλαξε σε {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3885" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3886" />
         <source>setNpid(): bad confirmation</source>
         <translation>setNpid (): κακή επιβεβαίωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3890" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3891" />
         <source>Cancelled pid change</source>
         <translation>Ακύρωση αλλαγής pid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3915" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3916" />
         <source>PID was already using pid {0}</source>
         <translation>Το PID χρησιμοποιεί ήδη το pid {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3919" />
         <source>setNpid(): Unable to set pid {0} </source>
         <translation>setNpid (): Δεν είναι δυνατή η ρύθμιση pid {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4039" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4032" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4025" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4018" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4011" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4004" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4040" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4033" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4026" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4005" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3998" />
         <source>SV{0} successfully set to {1}</source>
         <translation>Το SV {0} ορίστηκε με επιτυχία σε {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4048" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4049" />
         <source>setsv(): Unable to set SV</source>
         <translation>setv (): Δεν είναι δυνατή η ρύθμιση του SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="374" />
         <location filename="../artisanlib/pid_control.py" line="329" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4183" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4175" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4167" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4159" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4151" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4143" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4184" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4176" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4152" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4144" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4136" />
         <source>pid #{0} successfully set to ({1},{2},{3})</source>
         <translation>pid # {0} ορίστηκε με επιτυχία σε ({1}, {2}, {3})</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="381" />
         <location filename="../artisanlib/pid_control.py" line="336" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4191" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4192" />
         <source>pid command failed. Bad data at pid{0} (8,8,8): ({1},{2},{3}) </source>
         <translation>Η εντολή pid απέτυχε. Κακά δεδομένα στο pid {0} (8,8,8): ({1}, {2}, {3})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4206" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4207" />
         <source>sending commands for p{0} i{1} d{2}</source>
         <translation>αποστολή εντολών για p {0} i {1} d {2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4294" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4295" />
         <source>getallpid(): Unable to read pid values</source>
         <translation>getallpid (): Δεν είναι δυνατή η ανάγνωση τιμών pid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4322" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4323" />
         <source>PID is using pid = {0}</source>
         <translation>Το PID χρησιμοποιεί pid = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4325" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4326" />
         <source>getallpid(): Unable to read current sv</source>
         <translation>getallpid (): Δεν είναι δυνατή η ανάγνωση του τρέχοντος sv</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4403" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4404" />
         <source>PID is using SV = {0}</source>
         <translation>Το PID χρησιμοποιεί SV = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4637" />
         <source>PID set to OFF</source>
         <translation>Το PID ορίστηκε σε OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4638" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4639" />
         <source>PID set to ON</source>
         <translation>Το PID ορίστηκε σε ΕΝΕΡΓΟ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4641" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
         <source>Unable</source>
         <translation>Ανίκανος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4643" />
         <source>No data received</source>
         <translation>Δεν ελήφθησαν δεδομένα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4686" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4687" />
         <source>Current pid = {0}. Proceed with autotune command?</source>
         <translation>Τρέχον pid = {0}. Συνεχίστε με την εντολή αυτόματου συντονισμού;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4713" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4714" />
         <source>UNABLE to set Autotune</source>
         <translation>ΑΝΕΝΕΡΓΟ για να ρυθμίσετε το Autotune</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4776" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
         <source>SV</source>
         <translation type="unfinished">SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
         <source>Ramp (MM:SS)</source>
         <translation>Ράμπα (MM: SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4779" />
         <source>Soak (MM:SS)</source>
         <translation>Μουλιάστε (MM: SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4880" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
         <source>Work in Progress</source>
         <translation>Εργασία σε εξέλιξη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4917" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4918" />
         <source>SV =</source>
         <translation type="unfinished" />
     </message>
@@ -19768,8 +19768,18 @@ Continue?</source>
 </context><context>
     <name>Tab</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2275" />
+        <location filename="../plus/schedule.py" line="2423" />
+        <source>To-Do</source>
+        <translation>Να κάνω</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2424" />
+        <source>Completed</source>
+        <translation>Ολοκληρώθηκε το</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="3429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2276" />
         <location filename="../artisanlib/pid_dialogs.py" line="1023" />
         <source>PID</source>
         <translation>PID</translation>
@@ -19780,69 +19790,69 @@ Continue?</source>
         <translation>Ράμπα / Μουλιάστε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2262" />
         <location filename="../artisanlib/pid_dialogs.py" line="1141" />
         <source>RS</source>
         <translation>RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2264" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2265" />
         <source>SV</source>
         <translation>SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2278" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2279" />
         <source>Set RS</source>
         <translation>Δημ RS</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1842" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2281" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2282" />
         <source>Extra</source>
         <translation>Εξτρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4898" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4899" />
         <source>General</source>
         <translation>Γενικα</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="593" />
-        <location filename="../artisanlib/events.py" line="1939" />
+        <location filename="../artisanlib/events.py" line="1944" />
         <source>Config</source>
         <translation>Διαμορφωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1946" />
+        <location filename="../artisanlib/events.py" line="1951" />
         <source>Buttons</source>
         <translation>Πληκτρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1952" />
+        <location filename="../artisanlib/events.py" line="1957" />
         <source>Sliders</source>
         <translation>Σλαιντερς</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1958" />
+        <location filename="../artisanlib/events.py" line="1963" />
         <source>Quantifiers</source>
         <translation>Ποσοτικά</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1965" />
+        <location filename="../artisanlib/events.py" line="1970" />
         <source>Palettes</source>
         <translation>Προτυπα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1973" />
+        <location filename="../artisanlib/events.py" line="1978" />
         <source>Style</source>
         <translation>Στυλ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1977" />
+        <location filename="../artisanlib/events.py" line="1982" />
         <source>Annotations</source>
         <translation>Σχολιασμοί</translation>
     </message>
@@ -19951,8 +19961,8 @@ Continue?</source>
         <translation>Σετ συναγερμών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4307" />
-        <location filename="../artisanlib/main.py" line="4300" />
+        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/main.py" line="4301" />
         <source>Scale</source>
         <translation>Κλιμακα</translation>
     </message>
@@ -19992,16 +20002,6 @@ Continue?</source>
         <translation>LCDς</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2423" />
-        <source>To-Do</source>
-        <translation>Να κάνω</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2424" />
-        <source>Completed</source>
-        <translation>Ολοκληρώθηκε το</translation>
-    </message>
-    <message>
         <source>Modbus</source>
         <translation type="vanished">Modbus</translation>
     </message>
@@ -20013,7 +20013,7 @@ Continue?</source>
     <name>Table</name>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="276" />
-        <location filename="../artisanlib/events.py" line="2952" />
+        <location filename="../artisanlib/events.py" line="2957" />
         <location filename="../artisanlib/wheels.py" line="336" />
         <source>Label</source>
         <translation>Επιγραφη</translation>
@@ -20029,7 +20029,7 @@ Continue?</source>
         <translation>Πλατος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2959" />
+        <location filename="../artisanlib/events.py" line="2964" />
         <location filename="../artisanlib/wheels.py" line="575" />
         <location filename="../artisanlib/wheels.py" line="339" />
         <source>Color</source>
@@ -20077,7 +20077,7 @@ Continue?</source>
         <translation>Προτυπο Χρωματων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2746" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
         <location filename="../artisanlib/pid_dialogs.py" line="1047" />
         <location filename="../artisanlib/pid_dialogs.py" line="876" />
         <source>SV</source>
@@ -20096,71 +20096,71 @@ Continue?</source>
         <translation>Μουλιάζω</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1085" />
-        <location filename="../artisanlib/events.py" line="2956" />
+        <location filename="../artisanlib/alarms.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="2961" />
         <location filename="../artisanlib/pid_dialogs.py" line="1050" />
         <location filename="../artisanlib/pid_dialogs.py" line="879" />
         <source>Action</source>
         <translation>Ενεργεια</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1086" />
+        <location filename="../artisanlib/alarms.py" line="1116" />
         <location filename="../artisanlib/pid_dialogs.py" line="1051" />
         <location filename="../artisanlib/pid_dialogs.py" line="880" />
         <source>Beep</source>
         <translation>Beep</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1087" />
+        <location filename="../artisanlib/alarms.py" line="1117" />
         <location filename="../artisanlib/roast_properties.py" line="4732" />
         <location filename="../artisanlib/background.py" line="944" />
-        <location filename="../artisanlib/events.py" line="4180" />
-        <location filename="../artisanlib/events.py" line="2953" />
+        <location filename="../artisanlib/events.py" line="4191" />
+        <location filename="../artisanlib/events.py" line="2958" />
         <location filename="../artisanlib/pid_dialogs.py" line="1052" />
         <location filename="../artisanlib/pid_dialogs.py" line="881" />
         <source>Description</source>
         <translation>Περιγραφη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
         <source>Ramp HH:MM</source>
         <translation>Γραφημα Ramp ΩΩ:ΛΛ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2749" />
         <source>Soak HH:MM</source>
         <translation>Γραφημα Soak ΩΩ:ΛΛ</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4733" />
         <location filename="../artisanlib/background.py" line="945" />
-        <location filename="../artisanlib/events.py" line="4183" />
-        <location filename="../artisanlib/events.py" line="2954" />
+        <location filename="../artisanlib/events.py" line="4194" />
+        <location filename="../artisanlib/events.py" line="2959" />
         <source>Type</source>
         <translation>Τυπος</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="277" />
-        <location filename="../artisanlib/alarms.py" line="1084" />
+        <location filename="../artisanlib/alarms.py" line="1114" />
         <location filename="../artisanlib/roast_properties.py" line="4734" />
         <location filename="../artisanlib/background.py" line="946" />
-        <location filename="../artisanlib/events.py" line="4189" />
-        <location filename="../artisanlib/events.py" line="2955" />
+        <location filename="../artisanlib/events.py" line="4200" />
+        <location filename="../artisanlib/events.py" line="2960" />
         <source>Value</source>
         <translation>Τιμη</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2957" />
+        <location filename="../artisanlib/events.py" line="2962" />
         <source>Documentation</source>
         <translation>Τεκμηριωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2958" />
+        <location filename="../artisanlib/events.py" line="2963" />
         <source>Visibility</source>
         <translation>Ορατοτητα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2960" />
+        <location filename="../artisanlib/events.py" line="2965" />
         <source>Text Color</source>
         <translation>Χρωμα Κειμενου</translation>
     </message>
@@ -20202,7 +20202,7 @@ Continue?</source>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="223" />
-        <location filename="../artisanlib/alarms.py" line="1081" />
+        <location filename="../artisanlib/alarms.py" line="1111" />
         <location filename="../artisanlib/curves.py" line="150" />
         <location filename="../artisanlib/roast_properties.py" line="4729" />
         <location filename="../artisanlib/roast_properties.py" line="4570" />
@@ -20238,7 +20238,7 @@ Continue?</source>
         <translation>Φορτωμα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1082" />
+        <location filename="../artisanlib/alarms.py" line="1112" />
         <location filename="../artisanlib/roast_properties.py" line="3042" />
         <source>Source</source>
         <translation>Πηγη</translation>
@@ -20317,32 +20317,32 @@ Continue?</source>
         <translation>Βαρος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1076" />
+        <location filename="../artisanlib/alarms.py" line="1106" />
         <source>Nr</source>
         <translation>Αρ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1077" />
+        <location filename="../artisanlib/alarms.py" line="1107" />
         <source>Status</source>
         <translation>Θεση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1078" />
+        <location filename="../artisanlib/alarms.py" line="1108" />
         <source>If Alarm</source>
         <translation>Εαν συναγερμος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1079" />
+        <location filename="../artisanlib/alarms.py" line="1109" />
         <source>But Not</source>
         <translation>Αλλά όχι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1080" />
+        <location filename="../artisanlib/alarms.py" line="1110" />
         <source>From</source>
         <translation>Απο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1083" />
+        <location filename="../artisanlib/alarms.py" line="1113" />
         <source>Condition</source>
         <translation>Κατασταση</translation>
     </message>
@@ -20691,43 +20691,63 @@ Continue?</source>
 </context><context>
     <name>Toolbar</name>
     <message>
-        <location filename="../artisanlib/main.py" line="755" />
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="756" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Home</source>
         <translation>Σπίτι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="756" />
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="757" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back</source>
         <translation>Πίσω</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="757" />
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="758" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward</source>
         <translation>Προς τα εμπρός</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="758" />
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="759" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan</source>
         <translation>Τηγάνι</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="759" />
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="760" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom</source>
         <translation>Ανίπταμαι διαγωνίως</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="907" />
-        <location filename="../artisanlib/main.py" line="793" />
+        <location filename="../artisanlib/main.py" line="908" />
+        <location filename="../artisanlib/main.py" line="794" />
         <source>Lines</source>
         <translation>Γραμμές</translation>
     </message>
 </context><context>
     <name>Tooltip</name>
+    <message>
+        <location filename="../plus/blend.py" line="204" />
+        <source>add a component</source>
+        <translation>προσθήκη ενός στοιχείου</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2320" />
+        <source>Update schedule</source>
+        <translation>Πρόγραμμα ενημέρωσης</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2323" />
+        <source>Open scale task display green</source>
+        <translation>Πράσινη οθόνη εργασίας ανοιχτής κλίμακας</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2326" />
+        <source>Open scale task display roasted</source>
+        <translation>Ανοιχτή οθόνη εργασιών σε κλίμακα "ψητό"</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="95" />
         <source>100% event values in step mode are aligned with the given y-axis value or the lowest phases limit if left empty</source>
@@ -21148,122 +21168,122 @@ initiated by the PID</source>
         <translation>Ορίζει τον κατάλογο για την αποθήκευση και των αρχείων αποθήκευσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="230" />
-        <location filename="../artisanlib/events.py" line="222" />
-        <location filename="../artisanlib/events.py" line="214" />
-        <location filename="../artisanlib/events.py" line="206" />
+        <location filename="../artisanlib/events.py" line="235" />
+        <location filename="../artisanlib/events.py" line="227" />
+        <location filename="../artisanlib/events.py" line="219" />
+        <location filename="../artisanlib/events.py" line="211" />
         <source>Definition string for special event annotation</source>
         <translation>Συμβολοσειρά ορισμού για ειδικό σχολιασμό συμβάντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="303" />
+        <location filename="../artisanlib/events.py" line="308" />
         <source>Display a button that registers events during the roast</source>
         <translation>Εμφανίστε ένα κουμπί που καταγράφει συμβάντα κατά τη διάρκεια του ψησίματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="308" />
+        <location filename="../artisanlib/events.py" line="313" />
         <source>Display roast events time and temperature on {} curve</source>
         <comment>Display roast events time and temperature on BT curve</comment>
         <translation>Εμφάνιση χρόνου και θερμοκρασίας συμβάντων ψησίματος στην καμπύλη {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="313" />
+        <location filename="../artisanlib/events.py" line="318" />
         <source>Show event type 5 flags anchored on {}, when un-ticked they anchor to the greater of {} or {}</source>
         <comment>Show event type 5 flags anchored on BT, when un-ticked they anchor to the greater of ET or BT</comment>
         <translation>Εμφάνιση σημαιών τύπου 5 συμβάντος αγκυρωμένες στο {}, όταν δεν είναι επιλεγμένο, αγκυρώνονται στο μεγαλύτερο από {} ή {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="325" />
         <source>Custom events are drawn using the temperature scale</source>
         <translation>Τα προσαρμοσμένα συμβάντα σχεδιάζονται χρησιμοποιώντας την κλίμακα θερμοκρασίας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="324" />
+        <location filename="../artisanlib/events.py" line="329" />
         <source>Custom event descriptions are shown instead of type/value tags</source>
         <translation>Εμφανίζονται προσαρμοσμένες περιγραφές συμβάντων αντί για ετικέτες τύπου/τιμής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="334" />
+        <location filename="../artisanlib/events.py" line="339" />
         <source>Length of text in event marks</source>
         <translation>Μήκος κειμένου στα σημάδια συμβάντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="349" />
+        <location filename="../artisanlib/events.py" line="354" />
         <source>Choose display style of custom events</source>
         <translation>Επιλέξτε στυλ εμφάνισης προσαρμοσμένων συμβάντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="372" />
-        <location filename="../artisanlib/events.py" line="371" />
-        <location filename="../artisanlib/events.py" line="370" />
-        <location filename="../artisanlib/events.py" line="369" />
-        <location filename="../artisanlib/events.py" line="368" />
+        <location filename="../artisanlib/events.py" line="377" />
+        <location filename="../artisanlib/events.py" line="376" />
+        <location filename="../artisanlib/events.py" line="375" />
+        <location filename="../artisanlib/events.py" line="374" />
+        <location filename="../artisanlib/events.py" line="373" />
         <source>Tick to display events of type {}</source>
         <comment>Tick to display events of type 1</comment>
         <translation>Επιλέξτε για εμφάνιση συμβάντων τύπου {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="400" />
-        <location filename="../artisanlib/events.py" line="399" />
-        <location filename="../artisanlib/events.py" line="398" />
-        <location filename="../artisanlib/events.py" line="397" />
-        <location filename="../artisanlib/events.py" line="396" />
+        <location filename="../artisanlib/events.py" line="405" />
+        <location filename="../artisanlib/events.py" line="404" />
+        <location filename="../artisanlib/events.py" line="403" />
+        <location filename="../artisanlib/events.py" line="402" />
+        <location filename="../artisanlib/events.py" line="401" />
         <source>Event type label</source>
         <translation>Ετικέτα τύπου συμβάντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="592" />
+        <location filename="../artisanlib/events.py" line="597" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of CHARGE</comment>
         <translation>Αυτόματος εντοπισμός του {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="598" />
+        <location filename="../artisanlib/events.py" line="603" />
         <source>Countdown timer that sets {} after {}</source>
         <comment>Countdown timer that sets CHARGE after START</comment>
         <translation>Χρονοδιακόπτης αντίστροφης μέτρησης που ρυθμίζει το {} μετά το {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="610" />
+        <location filename="../artisanlib/events.py" line="615" />
         <source>Countdown seconds from {} to {}</source>
         <comment>Countdown seconds from START to CHARGE</comment>
         <translation>Αντίστροφη μέτρηση δευτερολέπτων από {} έως {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="621" />
+        <location filename="../artisanlib/events.py" line="626" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of DROP</comment>
         <translation>Αυτόματος εντοπισμός του {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="640" />
-        <location filename="../artisanlib/events.py" line="630" />
+        <location filename="../artisanlib/events.py" line="645" />
+        <location filename="../artisanlib/events.py" line="635" />
         <source>Detection sensitivity</source>
         <translation>Ευαισθησία ανίχνευσης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="643" />
+        <location filename="../artisanlib/events.py" line="648" />
         <source>Show marker at the turning point</source>
         <translation>Εμφάνιση δείκτη στο σημείο καμπής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="648" />
+        <location filename="../artisanlib/events.py" line="653" />
         <source>Show marker at Maximum {} between {} and {}</source>
         <comment>Show marker at Maximum ET between TP and DROP</comment>
         <translation>Εμφάνιση δείκτη στο μέγιστο {} μεταξύ {} και {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="661" />
         <source>During roast display a vertical line at the current time</source>
         <translation>Κατά τη διάρκεια του ψησίματος εμφανίστε μια κάθετη γραμμή την τρέχουσα ώρα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="693" />
+        <location filename="../artisanlib/events.py" line="698" />
         <source>Invert color of last button pressed</source>
         <translation>Αντιστρέψτε το χρώμα του τελευταίου κουμπιού που πατήθηκε</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="697" />
+        <location filename="../artisanlib/events.py" line="702" />
         <source>Show custom event button specification as button tooltip</source>
         <translation>Εμφάνιση προδιαγραφών κουμπιού προσαρμοσμένου συμβάντος ως επεξήγηση εργαλείου κουμπιού</translation>
     </message>
@@ -21277,57 +21297,57 @@ initiated by the PID</source>
         <location filename="../artisanlib/roast_properties.py" line="810" />
         <location filename="../artisanlib/background.py" line="252" />
         <location filename="../artisanlib/background.py" line="233" />
-        <location filename="../artisanlib/events.py" line="720" />
+        <location filename="../artisanlib/events.py" line="725" />
         <source>Copy table to clipboard, OPTION or ALT click for tabular text</source>
         <translation>Αντιγράψτε τον πίνακα στο πρόχειρο, ΕΠΙΛΟΓΗ ή ALT κλικ για κείμενο πίνακα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="727" />
+        <location filename="../artisanlib/events.py" line="732" />
         <source>Add new extra Event button</source>
         <translation>Προσθηκη νεου πληκτρου συμβαντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="735" />
+        <location filename="../artisanlib/events.py" line="740" />
         <source>Delete the last extra Event button</source>
         <translation>Διαγραφη τελευταιου πληκτρου συμβαντος</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="152" />
         <location filename="../artisanlib/ports.py" line="853" />
-        <location filename="../artisanlib/events.py" line="751" />
+        <location filename="../artisanlib/events.py" line="756" />
         <source>Show help</source>
         <translation>Εμφανιση βοηθειας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/events.py" line="814" />
         <source>Backup all palettes to a text file</source>
         <translation>Backup ολων προτυπων σε μορφη κειμενου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="810" />
+        <location filename="../artisanlib/events.py" line="815" />
         <source>Restore all palettes from a text file</source>
         <translation>Επαναφορα προτυπων απο κειμενο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="837" />
+        <location filename="../artisanlib/events.py" line="842" />
         <source>Triggered quantifier fires slider action</source>
         <translation>Η ενεργοποιημένη ποσοτικοποίηση ενεργοποιεί τη δράση ρυθμιστικού</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="845" />
         <source>No processing delay if source delivers the set value (SV) instead of the process value (PV)</source>
         <translation>Καμία καθυστέρηση επεξεργασίας εάν η πηγή παρέχει την καθορισμένη τιμή (SV) αντί της τιμής διεργασίας (PV)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="891" />
-        <location filename="../artisanlib/events.py" line="883" />
-        <location filename="../artisanlib/events.py" line="875" />
-        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="896" />
+        <location filename="../artisanlib/events.py" line="888" />
+        <location filename="../artisanlib/events.py" line="880" />
+        <location filename="../artisanlib/events.py" line="872" />
         <source>Action Type</source>
         <translation>Τυπος ενεργειας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1030" />
+        <location filename="../artisanlib/events.py" line="1035" />
         <source>Applies the Bernoulli's gas law to the values computed
 by applying the given factor and offset to the slider value
 assuming that the gas pressure and not the gas flow is controlled.
@@ -21340,70 +21360,87 @@ has to be reduced by 4 times.</source>
 πρέπει να μειωθεί κατά 4 φορές.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1188" />
-        <location filename="../artisanlib/events.py" line="1182" />
-        <location filename="../artisanlib/events.py" line="1176" />
-        <location filename="../artisanlib/events.py" line="1170" />
+        <location filename="../artisanlib/events.py" line="1193" />
+        <location filename="../artisanlib/events.py" line="1187" />
+        <location filename="../artisanlib/events.py" line="1181" />
+        <location filename="../artisanlib/events.py" line="1175" />
+        <location filename="../artisanlib/events.py" line="1070" />
         <location filename="../artisanlib/events.py" line="1065" />
         <location filename="../artisanlib/events.py" line="1060" />
         <location filename="../artisanlib/events.py" line="1055" />
-        <location filename="../artisanlib/events.py" line="1050" />
         <source>Step Size</source>
         <translation>Μέγεθος βήματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1070" />
+        <location filename="../artisanlib/events.py" line="1075" />
         <source>Slider values interpreted as temperatures</source>
         <translation>Οι τιμές του ρυθμιστικού ερμηνεύονται ως θερμοκρασίες</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1088" />
+        <location filename="../artisanlib/events.py" line="1093" />
         <source>Unit to be added to generated event descriptions</source>
         <translation>Ενότητα που θα προστεθεί στις παραγόμενες περιγραφές συμβάντων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="1121" />
         <source>Move slider under focus using the up/down cursor keys</source>
         <translation>Μετακινήστε το ρυθμιστικό κάτω από την εστίαση χρησιμοποιώντας τα πλήκτρα του κέρσορα πάνω/κάτω</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1119" />
+        <location filename="../artisanlib/events.py" line="1124" />
         <source>Group Slider 1 with Slider 4 and Slider 2 with Slider 3</source>
         <translation>Ομαδοποιήστε το Slider 1 με το Slider 4 και το Slider 2 με το Slider 3</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1216" />
         <location filename="../artisanlib/events.py" line="1211" />
         <location filename="../artisanlib/events.py" line="1206" />
         <location filename="../artisanlib/events.py" line="1201" />
-        <location filename="../artisanlib/events.py" line="1196" />
         <source>fire slider action</source>
         <translation>δράση ολισθητήρα πυρκαγιάς</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1236" />
         <location filename="../artisanlib/events.py" line="1231" />
         <location filename="../artisanlib/events.py" line="1226" />
         <location filename="../artisanlib/events.py" line="1221" />
-        <location filename="../artisanlib/events.py" line="1216" />
         <source>If source is a Set Value quantification gets never blocked</source>
         <translation>Εάν η πηγή είναι μια καθορισμένη τιμή, η ποσοτικοποίηση δεν μπλοκάρεται ποτέ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1528" />
-        <location filename="../artisanlib/events.py" line="1514" />
-        <location filename="../artisanlib/events.py" line="1500" />
-        <location filename="../artisanlib/events.py" line="1486" />
-        <location filename="../artisanlib/events.py" line="1472" />
-        <location filename="../artisanlib/events.py" line="1458" />
-        <location filename="../artisanlib/events.py" line="1443" />
-        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="1533" />
+        <location filename="../artisanlib/events.py" line="1519" />
+        <location filename="../artisanlib/events.py" line="1505" />
+        <location filename="../artisanlib/events.py" line="1491" />
+        <location filename="../artisanlib/events.py" line="1477" />
+        <location filename="../artisanlib/events.py" line="1463" />
+        <location filename="../artisanlib/events.py" line="1448" />
+        <location filename="../artisanlib/events.py" line="1435" />
         <source>Display the button during roast</source>
         <translation>Εμφανίστε το κουμπί κατά το ψήσιμο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1604" />
-        <location filename="../artisanlib/events.py" line="1592" />
-        <location filename="../artisanlib/events.py" line="1553" />
-        <location filename="../artisanlib/events.py" line="1542" />
+        <location filename="../artisanlib/events.py" line="1609" />
+        <location filename="../artisanlib/events.py" line="1597" />
+        <location filename="../artisanlib/events.py" line="1558" />
+        <location filename="../artisanlib/events.py" line="1547" />
+        <location filename="../artisanlib/events.py" line="1535" />
+        <location filename="../artisanlib/events.py" line="1521" />
+        <location filename="../artisanlib/events.py" line="1507" />
+        <location filename="../artisanlib/events.py" line="1493" />
+        <location filename="../artisanlib/events.py" line="1479" />
+        <location filename="../artisanlib/events.py" line="1465" />
+        <location filename="../artisanlib/events.py" line="1451" />
+        <location filename="../artisanlib/events.py" line="1437" />
+        <source>Action type to fire when the button is clicked</source>
+        <translation>Τύπος ενέργειας για ενεργοποίηση όταν κάνετε κλικ στο κουμπί</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1618" />
+        <location filename="../artisanlib/events.py" line="1606" />
+        <location filename="../artisanlib/events.py" line="1567" />
+        <location filename="../artisanlib/events.py" line="1556" />
+        <location filename="../artisanlib/events.py" line="1544" />
         <location filename="../artisanlib/events.py" line="1530" />
         <location filename="../artisanlib/events.py" line="1516" />
         <location filename="../artisanlib/events.py" line="1502" />
@@ -21411,43 +21448,26 @@ has to be reduced by 4 times.</source>
         <location filename="../artisanlib/events.py" line="1474" />
         <location filename="../artisanlib/events.py" line="1460" />
         <location filename="../artisanlib/events.py" line="1446" />
-        <location filename="../artisanlib/events.py" line="1432" />
-        <source>Action type to fire when the button is clicked</source>
-        <translation>Τύπος ενέργειας για ενεργοποίηση όταν κάνετε κλικ στο κουμπί</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1613" />
-        <location filename="../artisanlib/events.py" line="1601" />
-        <location filename="../artisanlib/events.py" line="1562" />
-        <location filename="../artisanlib/events.py" line="1551" />
-        <location filename="../artisanlib/events.py" line="1539" />
-        <location filename="../artisanlib/events.py" line="1525" />
-        <location filename="../artisanlib/events.py" line="1511" />
-        <location filename="../artisanlib/events.py" line="1497" />
-        <location filename="../artisanlib/events.py" line="1483" />
-        <location filename="../artisanlib/events.py" line="1469" />
-        <location filename="../artisanlib/events.py" line="1455" />
-        <location filename="../artisanlib/events.py" line="1441" />
         <source>Event action command</source>
         <translation>Εντολή δράσης συμβάντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1565" />
+        <location filename="../artisanlib/events.py" line="1570" />
         <source>Sampling action type</source>
         <translation>Τύπος ενέργειας δειγματοληψίας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1577" />
+        <location filename="../artisanlib/events.py" line="1582" />
         <source>Sampling action command</source>
         <translation>Εντολή ενεργειών δειγματοληψίας</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1579" />
+        <location filename="../artisanlib/events.py" line="1584" />
         <source>Run the sampling action synchronously ({}) every sampling interval or select a repating time interval to run it asynchronously while sampling</source>
         <translation>Εκτελέστε την ενέργεια δειγματοληψίας συγχρονισμένα ({}) κάθε διάστημα δειγματοληψίας ή επιλέξτε ένα χρονικό διάστημα επανάληψης για να το εκτελέσετε ασύγχρονα κατά τη δειγματοληψία</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1657" />
+        <location filename="../artisanlib/events.py" line="1662" />
         <source>Undoing of event markers by pressing the corresponding main event button again</source>
         <translation>Αναίρεση των δεικτών συμβάντων πατώντας ξανά το αντίστοιχο κουμπί κύριου συμβάντος</translation>
     </message>
@@ -21562,7 +21582,7 @@ specified by the lookahead</source>
         <translation>Κατά την αύξηση της τιμής της ράμπας, λαμβάνεται μια θετική χρονική μετατόπιση που καθορίζεται από την πρόβλεψη.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roest.py" line="488" />
+        <location filename="../artisanlib/roest.py" line="486" />
         <source>Update machines</source>
         <translation>Ενημέρωση μηχανημάτων</translation>
     </message>
@@ -22300,292 +22320,292 @@ Unchecked: Fits a smooth spline to preserve curve shape.</source>
         <translation>Αριθμός σημείων ελέγχου για τοποθέτηση αυλακώσεων</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="709" />
+        <location filename="../artisanlib/main.py" line="710" />
         <source>Connect to plus service</source>
         <translation>Συνδεθείτε στην υπηρεσία συν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="710" />
+        <location filename="../artisanlib/main.py" line="711" />
         <source>Subscription</source>
         <translation>Συνδρομή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="712" />
+        <location filename="../artisanlib/main.py" line="713" />
         <source>View Dashboard</source>
         <translation>Προβολή πίνακα ελέγχου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Reset original view / activate follow mode</source>
         <translation>Επαναφορά αρχικής προβολής / ενεργοποίηση λειτουργίας παρακολούθησης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back to  previous view</source>
         <translation>Επιστροφή στην προηγούμενη προβολή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward to next view</source>
         <translation>Προώθηση στην επόμενη προβολή</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan axes with left mouse, zoom with right</source>
         <translation>Μετατόπιση αξόνων με αριστερό ποντίκι, ζουμ με δεξιά</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom to rectangle</source>
         <translation>Μεγέθυνση σε ορθογώνιο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="795" />
+        <location filename="../artisanlib/main.py" line="796" />
         <source>Line styles</source>
         <translation>Στυλ γραμμής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="806" />
+        <location filename="../artisanlib/main.py" line="807" />
         <source>View graph</source>
         <translation>Προβολή γραφήματος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="809" />
+        <location filename="../artisanlib/main.py" line="810" />
         <source>View dashboard</source>
         <translation>Προβολή πίνακα ελέγχου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13366" />
-        <location filename="../artisanlib/main.py" line="2869" />
+        <location filename="../artisanlib/canvas.py" line="13378" />
+        <location filename="../artisanlib/main.py" line="2870" />
         <source>Start monitoring</source>
         <translation>Εναρξηπαρακολουθησης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2881" />
+        <location filename="../artisanlib/main.py" line="2882" />
         <source>Start recording</source>
         <translation>Εναρξη καταγραφης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2893" />
+        <location filename="../artisanlib/main.py" line="2894" />
         <source>Reset</source>
         <translation>Επαναφορα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2930" />
+        <location filename="../artisanlib/main.py" line="2931" />
         <source>Charge</source>
         <translation>Χρέωση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2935" />
+        <location filename="../artisanlib/main.py" line="2936" />
         <source>First Crack Start</source>
         <translation>Πρώτη εκκίνηση Crack</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2939" />
+        <location filename="../artisanlib/main.py" line="2940" />
         <source>First Crack End</source>
         <translation>Πρώτο τέλος ρωγμών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2943" />
+        <location filename="../artisanlib/main.py" line="2944" />
         <source>Second Crack Start</source>
         <translation>Έναρξη δεύτερης ρωγμής</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2947" />
+        <location filename="../artisanlib/main.py" line="2948" />
         <source>Second Crack End</source>
         <translation>Δεύτερο τέλος ρωγμών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2952" />
+        <location filename="../artisanlib/main.py" line="2953" />
         <source>Drop</source>
         <translation>Πτώση</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2957" />
+        <location filename="../artisanlib/main.py" line="2958" />
         <source>Event</source>
         <translation>Συμβαν</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2964" />
+        <location filename="../artisanlib/main.py" line="2965" />
         <source>Increases the current SV value by 5</source>
         <translation>Αυξανει τιμη SV κατα 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2968" />
+        <location filename="../artisanlib/main.py" line="2969" />
         <source>Increases the current SV value by 10</source>
         <translation>Αυξανει τιμη SV κατα 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2972" />
+        <location filename="../artisanlib/main.py" line="2973" />
         <source>Increases the current SV value by 20</source>
         <translation>Αυξανει τιμη SV κατα 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2976" />
+        <location filename="../artisanlib/main.py" line="2977" />
         <source>Decreases the current SV value by 20</source>
         <translation>Μειωνει τιμη SV κατα 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2980" />
+        <location filename="../artisanlib/main.py" line="2981" />
         <source>Decreases the current SV value by 10</source>
         <translation>Μειωνει τιμη SV κατα 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2984" />
+        <location filename="../artisanlib/main.py" line="2985" />
         <source>Decreases the current SV value by 5</source>
         <translation>Μειωνει τιμη SV κατα 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3014" />
+        <location filename="../artisanlib/main.py" line="3015" />
         <source>Dry End</source>
         <translation>Στεγνό άκρο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3019" />
+        <location filename="../artisanlib/main.py" line="3020" />
         <source>Cool End</source>
         <translation>Τέλειο τέλος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3070" />
+        <location filename="../artisanlib/main.py" line="3071" />
         <source>Timer</source>
         <translation>Χρονομετρο</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3071" />
+        <location filename="../artisanlib/main.py" line="3072" />
         <source>ET Temperature</source>
         <translation>Θερμοκρασια ΕΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3072" />
+        <location filename="../artisanlib/main.py" line="3073" />
         <source>BT Temperature</source>
         <translation>Θερμοκρασια ΒΤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3073" />
+        <location filename="../artisanlib/main.py" line="3074" />
         <source>ET/time (degrees/min)</source>
         <translation>ΕΤ/Χρονος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3074" />
+        <location filename="../artisanlib/main.py" line="3075" />
         <source>BT/time (degrees/min)</source>
         <translation>ΒΤ/Χρονος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3075" />
+        <location filename="../artisanlib/main.py" line="3076" />
         <source>Value of SV in PID</source>
         <translation>Τιμη SV στο PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3076" />
+        <location filename="../artisanlib/main.py" line="3077" />
         <source>PID power %</source>
         <translation>Δυναμη PID%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3184" />
+        <location filename="../artisanlib/main.py" line="3185" />
         <source>Number of events found</source>
         <translation>αΡΙΘΜΟς ΣΥΜΒΑΝΤΩΝ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3199" />
+        <location filename="../artisanlib/main.py" line="3200" />
         <source>Type of event</source>
         <translation>Τυπος συμβαντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3207" />
+        <location filename="../artisanlib/main.py" line="3208" />
         <source>Value of event</source>
         <translation>Τιμη συμβαντος</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3220" />
+        <location filename="../artisanlib/main.py" line="3221" />
         <source>Updates the event</source>
         <translation>Ενημερωνει συμβαντα</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3555" />
+        <location filename="../artisanlib/main.py" line="3556" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE</source>
         <translation>LCD φάσης: κάντε δεξί κλικ για κύλιση στο TIME, PERCENTAGE και TEMP MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5105" />
+        <location filename="../artisanlib/main.py" line="5107" />
         <source>Syncing with the artisan platform</source>
         <translation>Συγχρονισμός με την πλατφόρμα artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5114" />
-        <location filename="../artisanlib/main.py" line="5108" />
+        <location filename="../artisanlib/main.py" line="5116" />
+        <location filename="../artisanlib/main.py" line="5110" />
         <source>Disconnect from the artisan platform</source>
         <translation>Αποσύνδεση από την πλατφόρμα τεχνιτών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5111" />
+        <location filename="../artisanlib/main.py" line="5113" />
         <source>Upload to the artisan platform</source>
         <translation>Μεταφόρτωση στην πλατφόρμα τεχνιτών</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7904" />
+        <location filename="../artisanlib/main.py" line="7903" />
         <source>Phase LCDs
 Currently in ALL FINISHING MODE</source>
         <translation>LCD φάσης
 Προς το παρόν σε ΟΛΟ ΤΟΝ ΤΕΛΙΚΟ ΤΕΛΕΙΟΥ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="7940" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TIME MODE</source>
         <translation>LCD φάσης: κάντε δεξί κλικ για κύλιση στο TIME, PERCENTAGE και TEMP MODE
 Προς το παρόν σε TIME MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7959" />
+        <location filename="../artisanlib/main.py" line="7958" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in PERCENTAGE MODE</source>
         <translation>LCD φάσης: κάντε δεξί κλικ για κύλιση στο TIME, PERCENTAGE και TEMP MODE
 Αυτήν τη στιγμή σε PERCENTAGE MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7972" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TEMP MODE</source>
         <translation>LCD φάσης: κάντε δεξί κλικ για κύλιση στο TIME, PERCENTAGE και TEMP MODE
 Προς το παρόν σε TEMP MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25747" />
+        <location filename="../artisanlib/main.py" line="25762" />
         <source>Set background image</source>
         <translation>Ορισμός εικόνας φόντου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25748" />
+        <location filename="../artisanlib/main.py" line="25763" />
         <source>Remove background image</source>
         <translation>Αφαίρεση εικόνας φόντου</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26963" />
+        <location filename="../artisanlib/main.py" line="26978" />
         <source>&lt;b&gt;Label&lt;/b&gt;= </source>
         <translation>&lt;b&gt; Ετικέτα &lt;/b&gt; =</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26964" />
+        <location filename="../artisanlib/main.py" line="26979" />
         <source>&lt;b&gt;Description &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Περιγραφη &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26965" />
+        <location filename="../artisanlib/main.py" line="26980" />
         <source>&lt;b&gt;Type &lt;/b&gt;= </source>
         <translation>&lt;b&gt; Τύπος &lt;/b&gt; =</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26967" />
+        <location filename="../artisanlib/main.py" line="26982" />
         <source>&lt;b&gt;Value &lt;/b&gt;= </source>
         <translation>&lt;b&gt; Τιμή &lt;/b&gt; =</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26969" />
+        <location filename="../artisanlib/main.py" line="26984" />
         <source>&lt;b&gt;Documentation &lt;/b&gt;= </source>
         <translation>&lt;b&gt; Τεκμηρίωση &lt;/b&gt; =</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26970" />
+        <location filename="../artisanlib/main.py" line="26985" />
         <source>&lt;b&gt;Button# &lt;/b&gt;= </source>
         <translation>&lt;b&gt; Κουμπί # &lt;/b&gt; =</translation>
     </message>
@@ -22768,12 +22788,12 @@ enabling the addition of more batches</source>
         <translation>Παράδειγμα: 100 + x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13178" />
+        <location filename="../artisanlib/canvas.py" line="13190" />
         <source>Stop monitoring</source>
         <translation>Παυση παρακολουθησης</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14015" />
+        <location filename="../artisanlib/canvas.py" line="14027" />
         <source>Stop recording</source>
         <translation>Παυση καταγραφης</translation>
     </message>
@@ -22846,26 +22866,6 @@ enabling the addition of more batches</source>
         <location filename="../artisanlib/cup_profile.py" line="163" />
         <source>Graph aspect ratio</source>
         <translation>Αναλογία διαστάσεων γραφήματος</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="204" />
-        <source>add a component</source>
-        <translation>προσθήκη ενός στοιχείου</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2320" />
-        <source>Update schedule</source>
-        <translation>Πρόγραμμα ενημέρωσης</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2323" />
-        <source>Open scale task display green</source>
-        <translation>Πράσινη οθόνη εργασίας ανοιχτής κλίμακας</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2326" />
-        <source>Open scale task display roasted</source>
-        <translation>Ανοιχτή οθόνη εργασιών σε κλίμακα "ψητό"</translation>
     </message>
     <message>
         <source>ON/OFF logs serial communication</source>

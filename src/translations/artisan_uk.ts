@@ -14,42 +14,42 @@
         <translation>Ліцензія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24725" />
+        <location filename="../artisanlib/main.py" line="24740" />
         <source>There was a problem retrieving the latest version information.  Please check your Internet connection, try again later, or check manually.</source>
         <translation>Виникла проблема з отриманням інформації про останню версію. Перевірте підключення до Інтернету, спробуйте пізніше або перевірте вручну.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24737" />
+        <location filename="../artisanlib/main.py" line="24752" />
         <source>A new release is available.</source>
         <translation>Доступний новий випуск.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24739" />
+        <location filename="../artisanlib/main.py" line="24754" />
         <source>Show Change list</source>
         <translation>Показати список змін</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24741" />
+        <location filename="../artisanlib/main.py" line="24756" />
         <source>Download Release</source>
         <translation>Завантажити випуск</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24743" />
+        <location filename="../artisanlib/main.py" line="24758" />
         <source>You are using the latest release.</source>
         <translation>Ви використовуєте останню версію.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You are using a beta continuous build.</source>
         <translation>Ви використовуєте бета-версію безперервної збірки.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You will see a notice here once a new official release is available.</source>
         <translation>Ви побачите сповіщення тут, коли буде доступний новий офіційний випуск.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24758" />
+        <location filename="../artisanlib/main.py" line="24773" />
         <source>Update status</source>
         <translation>Оновити статус</translation>
     </message>
@@ -68,13 +68,13 @@
 </context><context>
     <name>AddlInfo</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11531" />
+        <location filename="../artisanlib/canvas.py" line="11537" />
         <location filename="../artisanlib/statistics.py" line="213" />
         <source>Roast of the Day</source>
         <translation>Печеня дня</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11608" />
+        <location filename="../artisanlib/canvas.py" line="11614" />
         <location filename="../artisanlib/statistics.py" line="218" />
         <source>Screen Size</source>
         <translation>Розмір екрану</translation>
@@ -90,90 +90,141 @@
         <translation>Вологий зелений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11626" />
+        <location filename="../artisanlib/canvas.py" line="11632" />
         <location filename="../artisanlib/statistics.py" line="221" />
         <source>Batch Size</source>
         <translation>Розмір партії</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11634" />
+        <location filename="../artisanlib/canvas.py" line="11640" />
         <location filename="../artisanlib/statistics.py" line="222" />
         <source>Density Roasted</source>
         <translation>Густота Смажена</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11638" />
+        <location filename="../artisanlib/canvas.py" line="11644" />
         <location filename="../artisanlib/statistics.py" line="223" />
         <source>Moisture Roasted</source>
         <translation>Смажена волога</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11642" />
+        <location filename="../artisanlib/canvas.py" line="11648" />
         <location filename="../artisanlib/statistics.py" line="224" />
         <source>Ground Color</source>
         <translation>Основний колір</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11646" />
+        <location filename="../artisanlib/canvas.py" line="11652" />
         <location filename="../artisanlib/statistics.py" line="225" />
         <source>Energy</source>
         <translation>Енергія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11652" />
+        <location filename="../artisanlib/canvas.py" line="11658" />
         <location filename="../artisanlib/statistics.py" line="226" />
         <source>CO2</source>
         <translation>Вуглекислий газ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11684" />
+        <location filename="../artisanlib/canvas.py" line="11690" />
         <location filename="../artisanlib/statistics.py" line="232" />
         <source>Weight Roasted</source>
         <translation>Вага смаженого</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11688" />
+        <location filename="../artisanlib/canvas.py" line="11694" />
         <location filename="../artisanlib/statistics.py" line="233" />
         <source>Weight Loss</source>
         <translation type="unfinished">Втрата ваги</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11571" />
+        <location filename="../artisanlib/canvas.py" line="11577" />
         <source>From</source>
         <translation>Від</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11572" />
+        <location filename="../artisanlib/canvas.py" line="11578" />
         <source>Bottom</source>
         <translation>Дно</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11657" />
+        <location filename="../artisanlib/canvas.py" line="11663" />
         <source>AUC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11745" />
+        <location filename="../artisanlib/canvas.py" line="11751" />
         <source>Defects Weight</source>
         <translation>Ваги дефектів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11750" />
+        <location filename="../artisanlib/canvas.py" line="11756" />
         <source>Defects Loss</source>
         <translation>Втрата дефектів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11755" />
+        <location filename="../artisanlib/canvas.py" line="11761" />
         <source>Yield</source>
         <translation>Врожайність</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11761" />
+        <location filename="../artisanlib/canvas.py" line="11767" />
         <source>Total Loss</source>
         <translation>Повний збиток</translation>
     </message>
 </context><context>
     <name>Button</name>
+    <message>
+        <location filename="../artisanlib/transposer.py" line="147" />
+        <location filename="../artisanlib/designer.py" line="296" />
+        <location filename="../artisanlib/roast_properties.py" line="6110" />
+        <location filename="../artisanlib/events.py" line="4143" />
+        <location filename="../artisanlib/events.py" line="1316" />
+        <location filename="../plus/blend.py" line="147" />
+        <source>Apply</source>
+        <translation>Застосувати</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1248" />
+        <location filename="../artisanlib/dialogs.py" line="981" />
+        <location filename="../artisanlib/dialogs.py" line="916" />
+        <location filename="../artisanlib/dialogs.py" line="827" />
+        <location filename="../artisanlib/dialogs.py" line="761" />
+        <location filename="../artisanlib/dialogs.py" line="656" />
+        <location filename="../artisanlib/dialogs.py" line="617" />
+        <location filename="../artisanlib/dialogs.py" line="123" />
+        <location filename="../artisanlib/comm.py" line="228" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3181" />
+        <location filename="../plus/blend.py" line="165" />
+        <source>Cancel</source>
+        <translation>Скасувати</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2012" />
+        <source>CREATE SCHEDULE</source>
+        <translation>СТВОРИТИ РОЗКЛАД</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1570" />
+        <location filename="../artisanlib/dialogs.py" line="1247" />
+        <location filename="../artisanlib/dialogs.py" line="655" />
+        <location filename="../artisanlib/dialogs.py" line="606" />
+        <location filename="../artisanlib/dialogs.py" line="195" />
+        <location filename="../artisanlib/dialogs.py" line="122" />
+        <location filename="../artisanlib/comm.py" line="227" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2029" />
+        <location filename="../artisanlib/pid_dialogs.py" line="991" />
+        <location filename="../plus/schedule.py" line="2390" />
+        <source>OK</source>
+        <translation>гаразд</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="321" />
+        <location filename="../plus/schedule.py" line="2481" />
+        <source>LOGIN TO UNLOCK</source>
+        <translation>УВІЙДИ, ЩОБ РОЗБЛОКУВАТИ</translation>
+    </message>
     <message>
         <location filename="../artisanlib/colors.py" line="594" />
         <location filename="../artisanlib/designer.py" line="304" />
@@ -211,7 +262,7 @@
         <location filename="../artisanlib/dialogs.py" line="1232" />
         <location filename="../artisanlib/statistics.py" line="304" />
         <location filename="../artisanlib/roast_properties.py" line="794" />
-        <location filename="../artisanlib/events.py" line="723" />
+        <location filename="../artisanlib/events.py" line="728" />
         <location filename="../artisanlib/comparator.py" line="1006" />
         <location filename="../artisanlib/wheels.py" line="162" />
         <source>Add</source>
@@ -224,7 +275,7 @@
         <location filename="../artisanlib/dialogs.py" line="1237" />
         <location filename="../artisanlib/statistics.py" line="312" />
         <location filename="../artisanlib/roast_properties.py" line="800" />
-        <location filename="../artisanlib/events.py" line="731" />
+        <location filename="../artisanlib/events.py" line="736" />
         <location filename="../artisanlib/comparator.py" line="1012" />
         <location filename="../artisanlib/wheels.py" line="169" />
         <source>Delete</source>
@@ -259,12 +310,12 @@
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1309" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4807" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3235" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3230" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2778" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2121" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4808" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3236" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3231" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2779" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2122" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2120" />
         <location filename="../artisanlib/pid_dialogs.py" line="483" />
         <location filename="../artisanlib/pid_dialogs.py" line="323" />
         <source>Set</source>
@@ -275,8 +326,8 @@
         <location filename="../artisanlib/curves.py" line="1485" />
         <location filename="../artisanlib/dashboard.py" line="354" />
         <location filename="../artisanlib/background.py" line="95" />
-        <location filename="../artisanlib/events.py" line="804" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2903" />
+        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2904" />
         <location filename="../artisanlib/pid_dialogs.py" line="961" />
         <source>Load</source>
         <translation>Завантажити</translation>
@@ -285,26 +336,11 @@
         <location filename="../artisanlib/alarms.py" line="137" />
         <location filename="../artisanlib/dialogs.py" line="826" />
         <location filename="../artisanlib/dialogs.py" line="753" />
-        <location filename="../artisanlib/events.py" line="799" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2908" />
+        <location filename="../artisanlib/events.py" line="804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2909" />
         <location filename="../artisanlib/pid_dialogs.py" line="968" />
         <source>Save</source>
         <translation>Зберегти</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2390" />
-        <location filename="../artisanlib/dialogs.py" line="1570" />
-        <location filename="../artisanlib/dialogs.py" line="1247" />
-        <location filename="../artisanlib/dialogs.py" line="655" />
-        <location filename="../artisanlib/dialogs.py" line="606" />
-        <location filename="../artisanlib/dialogs.py" line="195" />
-        <location filename="../artisanlib/dialogs.py" line="122" />
-        <location filename="../artisanlib/comm.py" line="227" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2928" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2028" />
-        <location filename="../artisanlib/pid_dialogs.py" line="991" />
-        <source>OK</source>
-        <translation>гаразд</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="993" />
@@ -322,224 +358,209 @@
         <translation>РС</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2017" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2018" />
         <source>Read Ra/So values</source>
         <translation>Прочитайте значення Ra/So</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2924" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2925" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2020" />
         <source>RampSoak ON</source>
         <translation>RampSoak ВКЛ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2926" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2021" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2927" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2022" />
         <source>RampSoak OFF</source>
         <translation>RampSoak ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2023" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2930" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2024" />
         <source>PID OFF</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2931" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2025" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2932" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2026" />
         <source>PID ON</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2039" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2040" />
         <source>Write SV</source>
         <translation>Пишуть СВ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2050" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2051" />
         <source>Read SV</source>
         <translation>Прочитайте СВ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2068" />
         <source>Set p</source>
         <translation>Встановити с</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2069" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2070" />
         <source>Set i</source>
         <translation>Встановіть i</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2071" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2072" />
         <source>Set d</source>
         <translation>Встановити d</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3176" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2087" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3177" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2088" />
         <source>Autotune ON</source>
         <translation>Автоналаштування ВКЛ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3178" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2089" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3179" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2090" />
         <source>Autotune OFF</source>
         <translation>Автоналаштування ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2091" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2092" />
         <source>Read PID Values</source>
         <translation>Прочитайте значення PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4885" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3245" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3240" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2125" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2123" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3241" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2126" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2124" />
         <source>Read</source>
         <translation>Прочитайте</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3258" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3259" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2136" />
         <source>Set ET PID to 1 decimal point</source>
         <translation>Встановіть ET PID на 1 десяткову кому</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3260" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2137" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2138" />
         <source>Set BT PID to 1 decimal point</source>
         <translation>Встановіть BT PID на 1 десяткову кому</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2914" />
         <source>Write All</source>
         <translation>Напишіть все</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2920" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2921" />
         <source>Read RS values</source>
         <translation>Прочитайте значення RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2922" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2923" />
         <source>Write RS values</source>
         <translation>Запишіть значення RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3000" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3001" />
         <source>Write SV1</source>
         <translation>Напишіть SV1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3003" />
         <source>Write SV2</source>
         <translation>Напишіть SV2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3004" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3005" />
         <source>Write SV3</source>
         <translation>Напишіть SV3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3007" />
         <source>Write SV4</source>
         <translation>Напишіть SV4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3008" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3009" />
         <source>Write SV5</source>
         <translation>Напишіть SV5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3010" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3011" />
         <source>Write SV6</source>
         <translation>Напишіть SV6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3013" />
         <source>Write SV7</source>
         <translation>Напишіть SV7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3083" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3084" />
         <source>Read SV (7-0)</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3085" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3086" />
         <source>Write SV (7-0)</source>
         <translation>Написати SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3158" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3159" />
         <source>pid 1</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3161" />
         <source>pid 2</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3162" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3163" />
         <source>pid 3</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3164" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3165" />
         <source>pid 4</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3166" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3167" />
         <source>pid 5</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3169" />
         <source>pid 6</source>
         <translation>під 6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3170" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3171" />
         <source>pid 7</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3172" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3173" />
         <source>Read PIDs</source>
         <translation>Прочитайте PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3174" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3175" />
         <source>Write PIDs</source>
         <translation>Напишіть PID</translation>
     </message>
     <message>
-        <location filename="../plus/blend.py" line="165" />
-        <location filename="../artisanlib/dialogs.py" line="1248" />
-        <location filename="../artisanlib/dialogs.py" line="981" />
-        <location filename="../artisanlib/dialogs.py" line="916" />
-        <location filename="../artisanlib/dialogs.py" line="827" />
-        <location filename="../artisanlib/dialogs.py" line="761" />
-        <location filename="../artisanlib/dialogs.py" line="656" />
-        <location filename="../artisanlib/dialogs.py" line="617" />
-        <location filename="../artisanlib/dialogs.py" line="123" />
-        <location filename="../artisanlib/comm.py" line="228" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3180" />
-        <source>Cancel</source>
-        <translation>Скасувати</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3262" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3263" />
         <source>Set ET PID to MM:SS time units</source>
         <translation>Встановіть ET PID на MM:SS одиниці часу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4887" />
         <source>Write</source>
         <translation>Пишіть</translation>
     </message>
@@ -551,9 +572,9 @@
         <location filename="../artisanlib/curves.py" line="933" />
         <location filename="../artisanlib/roast_properties.py" line="3008" />
         <location filename="../artisanlib/ports.py" line="854" />
-        <location filename="../artisanlib/events.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="754" />
-        <location filename="../artisanlib/events.py" line="279" />
+        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="759" />
+        <location filename="../artisanlib/events.py" line="284" />
         <location filename="../artisanlib/autosave.py" line="96" />
         <source>Help</source>
         <translation>Допоможіть</translation>
@@ -574,36 +595,26 @@
         <location filename="../artisanlib/roast_properties.py" line="806" />
         <location filename="../artisanlib/background.py" line="248" />
         <location filename="../artisanlib/background.py" line="229" />
-        <location filename="../artisanlib/events.py" line="716" />
+        <location filename="../artisanlib/events.py" line="721" />
         <source>Copy table</source>
         <translation type="unfinished">Скопіюйте таблицю</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="108" />
         <location filename="../artisanlib/statistics.py" line="320" />
-        <location filename="../artisanlib/events.py" line="739" />
+        <location filename="../artisanlib/events.py" line="744" />
         <source>Insert</source>
         <translation>Вставити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="771" />
+        <location filename="../artisanlib/events.py" line="776" />
         <source>Store Palette</source>
         <translation>Палітра магазину</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="776" />
+        <location filename="../artisanlib/events.py" line="781" />
         <source>Activate Palette</source>
         <translation>Активувати палітру</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="147" />
-        <location filename="../artisanlib/transposer.py" line="147" />
-        <location filename="../artisanlib/designer.py" line="296" />
-        <location filename="../artisanlib/roast_properties.py" line="6110" />
-        <location filename="../artisanlib/events.py" line="4132" />
-        <location filename="../artisanlib/events.py" line="1311" />
-        <source>Apply</source>
-        <translation>Застосувати</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="384" />
@@ -694,7 +705,7 @@
         <translation>врожайність</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3217" />
+        <location filename="../artisanlib/main.py" line="3218" />
         <location filename="../artisanlib/roast_properties.py" line="1328" />
         <source>Update</source>
         <translation>Оновлення</translation>
@@ -710,12 +721,6 @@
         <location filename="../artisanlib/dashboard.py" line="318" />
         <source>Compare</source>
         <translation>Порівняти</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2481" />
-        <location filename="../artisanlib/dashboard.py" line="321" />
-        <source>LOGIN TO UNLOCK</source>
-        <translation>УВІЙДИ, ЩОБ РОЗБЛОКУВАТИ</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="356" />
@@ -857,117 +862,117 @@ Extra Device</source>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="192" />
-        <location filename="../artisanlib/main.py" line="2373" />
+        <location filename="../artisanlib/main.py" line="2374" />
         <source>Text</source>
         <translation>Текст</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13368" />
-        <location filename="../artisanlib/canvas.py" line="7845" />
-        <location filename="../artisanlib/main.py" line="2868" />
+        <location filename="../artisanlib/canvas.py" line="13380" />
+        <location filename="../artisanlib/canvas.py" line="7851" />
+        <location filename="../artisanlib/main.py" line="2869" />
         <source>ON</source>
         <translation>УВІМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14118" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
-        <location filename="../artisanlib/canvas.py" line="7851" />
-        <location filename="../artisanlib/main.py" line="2880" />
+        <location filename="../artisanlib/canvas.py" line="14130" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
+        <location filename="../artisanlib/canvas.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="2881" />
         <source>START</source>
         <translation>СТАРТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2892" />
+        <location filename="../artisanlib/main.py" line="2893" />
         <source>RESET</source>
         <translation>СКИНУТИ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2902" />
+        <location filename="../artisanlib/main.py" line="2903" />
         <source>CONTROL</source>
         <translation>КОНТРОЛЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2929" />
+        <location filename="../artisanlib/main.py" line="2930" />
         <source>CHARGE</source>
         <translation>ЗАРЯДКУ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2934" />
+        <location filename="../artisanlib/main.py" line="2935" />
         <source>FC
 START</source>
         <translation>ФК
 СТАРТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2938" />
+        <location filename="../artisanlib/main.py" line="2939" />
         <source>FC
 END</source>
         <translation>ФК
 КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2942" />
+        <location filename="../artisanlib/main.py" line="2943" />
         <source>SC
 START</source>
         <translation>SC
 СТАРТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2946" />
+        <location filename="../artisanlib/main.py" line="2947" />
         <source>SC
 END</source>
         <translation>SC
 КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2951" />
+        <location filename="../artisanlib/main.py" line="2952" />
         <source>DROP</source>
         <translation>КРАПІТЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2956" />
+        <location filename="../artisanlib/main.py" line="2957" />
         <source>EVENT</source>
         <translation>ПОДІЯ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2963" />
+        <location filename="../artisanlib/main.py" line="2964" />
         <source>SV +5</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2967" />
+        <location filename="../artisanlib/main.py" line="2968" />
         <source>SV +10</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2971" />
+        <location filename="../artisanlib/main.py" line="2972" />
         <source>SV +20</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2975" />
+        <location filename="../artisanlib/main.py" line="2976" />
         <source>SV -20</source>
         <translation>СВ -20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2979" />
+        <location filename="../artisanlib/main.py" line="2980" />
         <source>SV -10</source>
         <translation>СВ -10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2983" />
+        <location filename="../artisanlib/main.py" line="2984" />
         <source>SV -5</source>
         <translation>СВ -5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3013" />
+        <location filename="../artisanlib/main.py" line="3014" />
         <source>DRY
 END</source>
         <translation>СУХИ
 КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3018" />
+        <location filename="../artisanlib/main.py" line="3019" />
         <source>COOL
 END</source>
         <translation>КРУТО
@@ -987,25 +992,25 @@ END</source>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="172" />
-        <location filename="../artisanlib/canvas.py" line="11714" />
+        <location filename="../artisanlib/canvas.py" line="11720" />
         <source>Finishing Phase</source>
         <translation>Завершальна фаза</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="167" />
-        <location filename="../artisanlib/canvas.py" line="11722" />
+        <location filename="../artisanlib/canvas.py" line="11728" />
         <source>Maillard Phase</source>
         <translation>Фаза Майяра</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="162" />
-        <location filename="../artisanlib/canvas.py" line="11729" />
+        <location filename="../artisanlib/canvas.py" line="11735" />
         <source>Drying Phase</source>
         <translation>Фаза сушіння</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14014" />
-        <location filename="../artisanlib/canvas.py" line="13177" />
+        <location filename="../artisanlib/canvas.py" line="14026" />
+        <location filename="../artisanlib/canvas.py" line="13189" />
         <source>OFF</source>
         <translation>ВИМКНЕНО</translation>
     </message>
@@ -1175,11 +1180,6 @@ END</source>
         <translation>Зберегти PDF</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2012" />
-        <source>CREATE SCHEDULE</source>
-        <translation>СТВОРИТИ РОЗКЛАД</translation>
-    </message>
-    <message>
         <source>Activate Palette &gt;&gt;</source>
         <translation type="vanished">Активувати палітру &gt;&gt;</translation>
     </message>
@@ -1245,6 +1245,17 @@ END</source>
     </message>
 </context><context>
     <name>CheckBox</name>
+    <message>
+        <location filename="../artisanlib/curves.py" line="1128" />
+        <location filename="../artisanlib/curves.py" line="1033" />
+        <location filename="../artisanlib/curves.py" line="1027" />
+        <location filename="../artisanlib/curves.py" line="1017" />
+        <location filename="../artisanlib/curves.py" line="999" />
+        <location filename="../artisanlib/background.py" line="74" />
+        <location filename="../plus/schedule.py" line="1605" />
+        <source>Show</source>
+        <translation>Показати</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="187" />
         <source>Expand</source>
@@ -1326,8 +1337,8 @@ END</source>
         <translation>Завантажити з шаблону</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2971" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2147" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2972" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2148" />
         <source>Follow Template</source>
         <translation>Слідкуйте за шаблоном</translation>
     </message>
@@ -1348,65 +1359,65 @@ END</source>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="75" />
-        <location filename="../artisanlib/events.py" line="306" />
+        <location filename="../artisanlib/events.py" line="311" />
         <source>Annotations</source>
         <translation>Анотації</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="312" />
+        <location filename="../artisanlib/events.py" line="317" />
         <source>Show on {}</source>
         <comment>Show on BT</comment>
         <translation>Показати на {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="319" />
+        <location filename="../artisanlib/events.py" line="324" />
         <source>Snap</source>
         <translation>Зніміть</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="323" />
+        <location filename="../artisanlib/events.py" line="328" />
         <source>Descr.</source>
         <translation>опис</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="597" />
+        <location filename="../artisanlib/events.py" line="602" />
         <source>{} Timer</source>
         <comment>CHARGE Timer</comment>
         <translation>{} Таймер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="655" />
+        <location filename="../artisanlib/events.py" line="660" />
         <source>Time Guide</source>
         <translation>Показати довідник часу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="692" />
+        <location filename="../artisanlib/events.py" line="697" />
         <source>Mark Last Pressed</source>
         <translation>Позначити останнє натискання</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="696" />
+        <location filename="../artisanlib/events.py" line="701" />
         <source>Tooltips</source>
         <translation>Підказки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="794" />
+        <location filename="../artisanlib/events.py" line="799" />
         <source>Switch Using Number Keys + Cmd</source>
         <translation>Перемикач за допомогою цифрових клавіш + Cmd</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="84" />
-        <location filename="../artisanlib/events.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="1120" />
         <source>Keyboard Control</source>
         <translation>Управління з клавіатури</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1118" />
+        <location filename="../artisanlib/events.py" line="1123" />
         <source>Alternative Layout</source>
         <translation>Альтернативний макет</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1656" />
+        <location filename="../artisanlib/events.py" line="1661" />
         <source>UNDO</source>
         <translation>СКАСУВАТИ</translation>
     </message>
@@ -1439,17 +1450,6 @@ END</source>
         <location filename="../artisanlib/ports.py" line="1472" />
         <source>OFF on DROP</source>
         <translation>ВИМКНЕНО на DROP</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1605" />
-        <location filename="../artisanlib/curves.py" line="1128" />
-        <location filename="../artisanlib/curves.py" line="1033" />
-        <location filename="../artisanlib/curves.py" line="1027" />
-        <location filename="../artisanlib/curves.py" line="1017" />
-        <location filename="../artisanlib/curves.py" line="999" />
-        <location filename="../artisanlib/background.py" line="74" />
-        <source>Show</source>
-        <translation>Показати</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="431" />
@@ -1514,61 +1514,61 @@ END</source>
         <translation>Показувати завжди</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24130" />
+        <location filename="../artisanlib/main.py" line="24145" />
         <location filename="../artisanlib/roast_properties.py" line="1235" />
         <source>Heavy FC</source>
         <translation>Важкий ФК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24132" />
+        <location filename="../artisanlib/main.py" line="24147" />
         <location filename="../artisanlib/roast_properties.py" line="1238" />
         <source>Low FC</source>
         <translation>Низький ФК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24134" />
+        <location filename="../artisanlib/main.py" line="24149" />
         <location filename="../artisanlib/roast_properties.py" line="1241" />
         <source>Light Cut</source>
         <translation>Легкий виріз</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24136" />
+        <location filename="../artisanlib/main.py" line="24151" />
         <location filename="../artisanlib/roast_properties.py" line="1244" />
         <source>Dark Cut</source>
         <translation>Темний крій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24138" />
+        <location filename="../artisanlib/main.py" line="24153" />
         <location filename="../artisanlib/roast_properties.py" line="1247" />
         <source>Drops</source>
         <translation>Краплі</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24140" />
+        <location filename="../artisanlib/main.py" line="24155" />
         <location filename="../artisanlib/roast_properties.py" line="1250" />
         <source>Oily</source>
         <translation>Жирний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24142" />
+        <location filename="../artisanlib/main.py" line="24157" />
         <location filename="../artisanlib/roast_properties.py" line="1253" />
         <source>Uneven</source>
         <translation>Нерівномірний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24144" />
+        <location filename="../artisanlib/main.py" line="24159" />
         <location filename="../artisanlib/roast_properties.py" line="1255" />
         <source>Tipping</source>
         <translation>Чайові</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24146" />
+        <location filename="../artisanlib/main.py" line="24161" />
         <location filename="../artisanlib/roast_properties.py" line="1257" />
         <source>Scorching</source>
         <translation>Пекучий</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24148" />
+        <location filename="../artisanlib/main.py" line="24163" />
         <location filename="../artisanlib/roast_properties.py" line="1259" />
         <source>Divots</source>
         <translation>Воронки</translation>
@@ -1976,32 +1976,32 @@ END</source>
         <translation>Радіальний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="976" />
+        <location filename="../artisanlib/alarms.py" line="1006" />
         <location filename="../artisanlib/pid_dialogs.py" line="883" />
         <source>Pop Up</source>
         <translation>Вискочити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="977" />
-        <location filename="../artisanlib/events.py" line="1407" />
-        <location filename="../artisanlib/events.py" line="849" />
-        <location filename="../artisanlib/events.py" line="136" />
+        <location filename="../artisanlib/alarms.py" line="1007" />
+        <location filename="../artisanlib/events.py" line="1412" />
+        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="141" />
         <location filename="../artisanlib/pid_dialogs.py" line="884" />
         <source>Call Program</source>
         <translation>Програма виклику</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="978" />
-        <location filename="../artisanlib/events.py" line="302" />
+        <location filename="../artisanlib/alarms.py" line="1008" />
+        <location filename="../artisanlib/events.py" line="307" />
         <location filename="../artisanlib/pid_dialogs.py" line="885" />
         <source>Event Button</source>
         <translation>Кнопка події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="982" />
-        <location filename="../artisanlib/alarms.py" line="981" />
-        <location filename="../artisanlib/alarms.py" line="980" />
-        <location filename="../artisanlib/alarms.py" line="979" />
+        <location filename="../artisanlib/alarms.py" line="1012" />
+        <location filename="../artisanlib/alarms.py" line="1011" />
+        <location filename="../artisanlib/alarms.py" line="1010" />
+        <location filename="../artisanlib/alarms.py" line="1009" />
         <location filename="../artisanlib/pid_dialogs.py" line="889" />
         <location filename="../artisanlib/pid_dialogs.py" line="888" />
         <location filename="../artisanlib/pid_dialogs.py" line="887" />
@@ -2010,297 +2010,297 @@ END</source>
         <translation>повзунок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="983" />
-        <location filename="../artisanlib/alarms.py" line="921" />
+        <location filename="../artisanlib/alarms.py" line="1013" />
+        <location filename="../artisanlib/alarms.py" line="951" />
         <location filename="../artisanlib/pid_dialogs.py" line="890" />
         <source>START</source>
         <translation>ПОЧАТОК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18535" />
-        <location filename="../artisanlib/alarms.py" line="990" />
-        <location filename="../artisanlib/alarms.py" line="930" />
+        <location filename="../artisanlib/canvas.py" line="18552" />
+        <location filename="../artisanlib/alarms.py" line="1020" />
+        <location filename="../artisanlib/alarms.py" line="960" />
         <location filename="../artisanlib/curves.py" line="2262" />
         <location filename="../artisanlib/roast_properties.py" line="4679" />
         <location filename="../artisanlib/roast_properties.py" line="726" />
         <location filename="../artisanlib/background.py" line="1120" />
-        <location filename="../artisanlib/events.py" line="1526" />
+        <location filename="../artisanlib/events.py" line="1531" />
         <location filename="../artisanlib/pid_dialogs.py" line="897" />
         <source>COOL END</source>
         <translation>КРУТИЙ КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="991" />
-        <location filename="../artisanlib/events.py" line="2980" />
+        <location filename="../artisanlib/alarms.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="2985" />
         <location filename="../artisanlib/pid_dialogs.py" line="898" />
         <source>OFF</source>
         <translation>ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="993" />
+        <location filename="../artisanlib/alarms.py" line="1023" />
         <location filename="../artisanlib/pid_dialogs.py" line="900" />
         <source>RampSoak ON</source>
         <translation>RampSoak УВІМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="994" />
+        <location filename="../artisanlib/alarms.py" line="1024" />
         <location filename="../artisanlib/pid_dialogs.py" line="901" />
         <source>RampSoak OFF</source>
         <translation>RampSoak ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="995" />
+        <location filename="../artisanlib/alarms.py" line="1025" />
         <location filename="../artisanlib/pid_dialogs.py" line="902" />
         <source>PID ON</source>
         <translation>PID УВІМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="996" />
+        <location filename="../artisanlib/alarms.py" line="1026" />
         <location filename="../artisanlib/pid_dialogs.py" line="903" />
         <source>PID OFF</source>
         <translation>PID ВИМК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="997" />
+        <location filename="../artisanlib/alarms.py" line="1027" />
         <location filename="../artisanlib/pid_dialogs.py" line="904" />
         <source>SV</source>
         <translation>СВ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12482" />
-        <location filename="../artisanlib/alarms.py" line="998" />
+        <location filename="../artisanlib/main.py" line="12483" />
+        <location filename="../artisanlib/alarms.py" line="1028" />
         <location filename="../artisanlib/pid_dialogs.py" line="905" />
         <source>Playback ON</source>
         <translation>Відтворення УВІМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12484" />
-        <location filename="../artisanlib/alarms.py" line="999" />
+        <location filename="../artisanlib/main.py" line="12485" />
+        <location filename="../artisanlib/alarms.py" line="1029" />
         <location filename="../artisanlib/pid_dialogs.py" line="906" />
         <source>Playback OFF</source>
         <translation>Відтворення ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1000" />
+        <location filename="../artisanlib/alarms.py" line="1030" />
         <location filename="../artisanlib/pid_dialogs.py" line="907" />
         <source>Set Canvas Color</source>
         <translation>Установити колір полотна</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1001" />
+        <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="908" />
         <source>Reset Canvas Color</source>
         <translation>Скинути колір полотна</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1406" />
-        <location filename="../artisanlib/events.py" line="846" />
-        <location filename="../artisanlib/events.py" line="135" />
+        <location filename="../artisanlib/events.py" line="1411" />
+        <location filename="../artisanlib/events.py" line="851" />
+        <location filename="../artisanlib/events.py" line="140" />
         <source>Serial Command</source>
         <translation>Послідовна команда</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="137" />
+        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="142" />
         <source>Multiple Event</source>
         <translation>Множинна подія</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1408" />
-        <location filename="../artisanlib/events.py" line="847" />
-        <location filename="../artisanlib/events.py" line="138" />
-        <source>Modbus Command</source>
-        <translation>Команда Modbus</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1409" />
-        <location filename="../artisanlib/events.py" line="848" />
-        <location filename="../artisanlib/events.py" line="139" />
-        <source>DTA Command</source>
-        <translation>Команда DTA</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1410" />
-        <location filename="../artisanlib/events.py" line="856" />
-        <location filename="../artisanlib/events.py" line="140" />
-        <source>IO Command</source>
-        <translation>Команда IO</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1411" />
-        <location filename="../artisanlib/events.py" line="850" />
-        <location filename="../artisanlib/events.py" line="141" />
-        <source>Hottop Heater</source>
-        <translation>Hottop обігрівач</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1412" />
-        <location filename="../artisanlib/events.py" line="851" />
-        <location filename="../artisanlib/events.py" line="142" />
-        <source>Hottop Fan</source>
-        <translation>Hottop вентилятор</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1413" />
         <location filename="../artisanlib/events.py" line="852" />
         <location filename="../artisanlib/events.py" line="143" />
-        <source>Hottop Command</source>
-        <translation>Команда Hottop</translation>
+        <source>Modbus Command</source>
+        <translation>Команда Modbus</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1414" />
+        <location filename="../artisanlib/events.py" line="853" />
         <location filename="../artisanlib/events.py" line="144" />
-        <source>p-i-d</source>
-        <translation>п-і-д</translation>
+        <source>DTA Command</source>
+        <translation>Команда DTA</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1415" />
-        <location filename="../artisanlib/events.py" line="853" />
+        <location filename="../artisanlib/events.py" line="861" />
         <location filename="../artisanlib/events.py" line="145" />
-        <source>Fuji Command</source>
-        <translation>Команда Фудзі</translation>
+        <source>IO Command</source>
+        <translation>Команда IO</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1416" />
-        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="855" />
         <location filename="../artisanlib/events.py" line="146" />
-        <source>PWM Command</source>
-        <translation>Команда PWM</translation>
+        <source>Hottop Heater</source>
+        <translation>Hottop обігрівач</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1417" />
-        <location filename="../artisanlib/events.py" line="855" />
+        <location filename="../artisanlib/events.py" line="856" />
         <location filename="../artisanlib/events.py" line="147" />
-        <source>VOUT Command</source>
-        <translation>Команда VOUT</translation>
+        <source>Hottop Fan</source>
+        <translation>Hottop вентилятор</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1418" />
         <location filename="../artisanlib/events.py" line="857" />
         <location filename="../artisanlib/events.py" line="148" />
+        <source>Hottop Command</source>
+        <translation>Команда Hottop</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1419" />
+        <location filename="../artisanlib/events.py" line="149" />
+        <source>p-i-d</source>
+        <translation>п-і-д</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1420" />
+        <location filename="../artisanlib/events.py" line="858" />
+        <location filename="../artisanlib/events.py" line="150" />
+        <source>Fuji Command</source>
+        <translation>Команда Фудзі</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1421" />
+        <location filename="../artisanlib/events.py" line="859" />
+        <location filename="../artisanlib/events.py" line="151" />
+        <source>PWM Command</source>
+        <translation>Команда PWM</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1422" />
+        <location filename="../artisanlib/events.py" line="860" />
+        <location filename="../artisanlib/events.py" line="152" />
+        <source>VOUT Command</source>
+        <translation>Команда VOUT</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1423" />
+        <location filename="../artisanlib/events.py" line="862" />
+        <location filename="../artisanlib/events.py" line="153" />
         <source>S7 Command</source>
         <translation>Команда S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1419" />
-        <location filename="../artisanlib/events.py" line="858" />
-        <location filename="../artisanlib/events.py" line="149" />
+        <location filename="../artisanlib/events.py" line="1424" />
+        <location filename="../artisanlib/events.py" line="863" />
+        <location filename="../artisanlib/events.py" line="154" />
         <source>Aillio R1 Heater</source>
         <translation>Обігрівач Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1420" />
-        <location filename="../artisanlib/events.py" line="859" />
-        <location filename="../artisanlib/events.py" line="150" />
+        <location filename="../artisanlib/events.py" line="1425" />
+        <location filename="../artisanlib/events.py" line="864" />
+        <location filename="../artisanlib/events.py" line="155" />
         <source>Aillio R1 Fan</source>
         <translation>Вентилятор Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1421" />
-        <location filename="../artisanlib/events.py" line="860" />
-        <location filename="../artisanlib/events.py" line="151" />
+        <location filename="../artisanlib/events.py" line="1426" />
+        <location filename="../artisanlib/events.py" line="865" />
+        <location filename="../artisanlib/events.py" line="156" />
         <source>Aillio R1 Drum</source>
         <translation>Барабан Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1422" />
-        <location filename="../artisanlib/events.py" line="152" />
+        <location filename="../artisanlib/events.py" line="1427" />
+        <location filename="../artisanlib/events.py" line="157" />
         <source>Aillio R1 Command</source>
         <translation>Команда Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1423" />
-        <location filename="../artisanlib/events.py" line="861" />
-        <location filename="../artisanlib/events.py" line="153" />
+        <location filename="../artisanlib/events.py" line="1428" />
+        <location filename="../artisanlib/events.py" line="866" />
+        <location filename="../artisanlib/events.py" line="158" />
         <source>Artisan Command</source>
         <translation>Реміснича команда</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1424" />
-        <location filename="../artisanlib/events.py" line="862" />
-        <location filename="../artisanlib/events.py" line="154" />
+        <location filename="../artisanlib/events.py" line="1429" />
+        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="159" />
         <source>RC Command</source>
         <translation>Команда RC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1426" />
-        <location filename="../artisanlib/events.py" line="863" />
-        <location filename="../artisanlib/events.py" line="155" />
+        <location filename="../artisanlib/events.py" line="1431" />
+        <location filename="../artisanlib/events.py" line="868" />
+        <location filename="../artisanlib/events.py" line="160" />
         <source>WebSocket Command</source>
         <translation>Команда WebSocket</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="864" />
-        <location filename="../artisanlib/events.py" line="156" />
+        <location filename="../artisanlib/events.py" line="869" />
+        <location filename="../artisanlib/events.py" line="161" />
         <source>Stepper Command</source>
         <translation>Крокова команда</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="342" />
+        <location filename="../artisanlib/events.py" line="347" />
         <source>Flag</source>
         <translation>Прапор</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="343" />
+        <location filename="../artisanlib/events.py" line="348" />
         <source>Bar</source>
         <translation>Бар</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="344" />
+        <location filename="../artisanlib/events.py" line="349" />
         <source>Step</source>
         <translation>Крок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="345" />
+        <location filename="../artisanlib/events.py" line="350" />
         <source>Step+</source>
         <translation>Крок+</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="346" />
+        <location filename="../artisanlib/events.py" line="351" />
         <source>Combo</source>
         <translation>комбо</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Standard</source>
         <translation>Стандартний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Sensitive</source>
         <translation>Чутливий</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="686" />
+        <location filename="../artisanlib/events.py" line="691" />
         <source>tiny</source>
         <translation>крихітний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="687" />
+        <location filename="../artisanlib/events.py" line="692" />
         <source>small</source>
         <translation>маленький</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="688" />
+        <location filename="../artisanlib/events.py" line="693" />
         <source>large</source>
         <translation>великий</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2377" />
-        <location filename="../artisanlib/events.py" line="1235" />
+        <location filename="../artisanlib/events.py" line="1240" />
         <source>ET</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2378" />
-        <location filename="../artisanlib/events.py" line="1236" />
+        <location filename="../artisanlib/events.py" line="1241" />
         <source>BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="920" />
-        <location filename="../artisanlib/alarms.py" line="889" />
-        <location filename="../artisanlib/events.py" line="2981" />
+        <location filename="../artisanlib/alarms.py" line="950" />
+        <location filename="../artisanlib/alarms.py" line="919" />
+        <location filename="../artisanlib/events.py" line="2986" />
         <source>ON</source>
         <translation>УВІМКНЕНО</translation>
     </message>
@@ -2442,12 +2442,12 @@ END</source>
         <translation>Вага Зелений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="923" />
+        <location filename="../artisanlib/alarms.py" line="953" />
         <source>TP</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="931" />
+        <location filename="../artisanlib/alarms.py" line="961" />
         <source>If Alarm</source>
         <translation>Якщо будильник</translation>
     </message>
@@ -2555,57 +2555,6 @@ END</source>
 </context><context>
     <name>Contextual Menu</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18304" />
-        <source>Add point</source>
-        <translation>Додайте точку</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18308" />
-        <source>Remove point</source>
-        <translation>Видалити точку</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18314" />
-        <source>Load points</source>
-        <translation>Точки навантаження</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18318" />
-        <source>Save points</source>
-        <translation>Збережіть бали</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18324" />
-        <source>Reset</source>
-        <translation type="unfinished">Скинути</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18328" />
-        <source>Config...</source>
-        <translation>Конфігурація...</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19142" />
-        <location filename="../artisanlib/canvas.py" line="18334" />
-        <source>Exit</source>
-        <translation>Вихід</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19126" />
-        <source>Add to cupping notes</source>
-        <translation>Додати до нотаток щодо капінгу</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19130" />
-        <source>Add to roasting notes</source>
-        <translation>Додати до нотаток щодо смаження</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19136" />
-        <source>Edit</source>
-        <translation>Редагувати</translation>
-    </message>
-    <message>
         <location filename="../plus/schedule.py" line="1579" />
         <source>All batches prepared</source>
         <translation>Всі партії готові</translation>
@@ -2634,6 +2583,57 @@ END</source>
         <location filename="../plus/schedule.py" line="1609" />
         <source>Hide</source>
         <translation>Сховати</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18321" />
+        <source>Add point</source>
+        <translation>Додайте точку</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18325" />
+        <source>Remove point</source>
+        <translation>Видалити точку</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18331" />
+        <source>Load points</source>
+        <translation>Точки навантаження</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18335" />
+        <source>Save points</source>
+        <translation>Збережіть бали</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18341" />
+        <source>Reset</source>
+        <translation type="unfinished">Скинути</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18345" />
+        <source>Config...</source>
+        <translation>Конфігурація...</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19159" />
+        <location filename="../artisanlib/canvas.py" line="18351" />
+        <source>Exit</source>
+        <translation>Вихід</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19143" />
+        <source>Add to cupping notes</source>
+        <translation>Додати до нотаток щодо капінгу</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19147" />
+        <source>Add to roasting notes</source>
+        <translation>Додати до нотаток щодо смаження</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19153" />
+        <source>Edit</source>
+        <translation>Редагувати</translation>
     </message>
     <message>
         <source>Reset Designer</source>
@@ -3979,98 +3979,98 @@ END</source>
 </context><context>
     <name>Error Message</name>
     <message>
-        <location filename="../artisanlib/main.py" line="27285" />
-        <location filename="../artisanlib/main.py" line="27248" />
-        <location filename="../artisanlib/main.py" line="27105" />
-        <location filename="../artisanlib/main.py" line="26753" />
-        <location filename="../artisanlib/main.py" line="26683" />
-        <location filename="../artisanlib/main.py" line="26632" />
-        <location filename="../artisanlib/main.py" line="26491" />
-        <location filename="../artisanlib/main.py" line="26335" />
-        <location filename="../artisanlib/main.py" line="26207" />
-        <location filename="../artisanlib/main.py" line="26127" />
-        <location filename="../artisanlib/main.py" line="24113" />
-        <location filename="../artisanlib/main.py" line="23538" />
-        <location filename="../artisanlib/main.py" line="22157" />
-        <location filename="../artisanlib/main.py" line="17394" />
-        <location filename="../artisanlib/main.py" line="14709" />
-        <location filename="../artisanlib/main.py" line="13973" />
+        <location filename="../artisanlib/main.py" line="27300" />
+        <location filename="../artisanlib/main.py" line="27263" />
+        <location filename="../artisanlib/main.py" line="27120" />
+        <location filename="../artisanlib/main.py" line="26768" />
+        <location filename="../artisanlib/main.py" line="26698" />
+        <location filename="../artisanlib/main.py" line="26647" />
+        <location filename="../artisanlib/main.py" line="26506" />
+        <location filename="../artisanlib/main.py" line="26350" />
+        <location filename="../artisanlib/main.py" line="26222" />
+        <location filename="../artisanlib/main.py" line="26142" />
+        <location filename="../artisanlib/main.py" line="24128" />
+        <location filename="../artisanlib/main.py" line="23553" />
+        <location filename="../artisanlib/main.py" line="22172" />
+        <location filename="../artisanlib/main.py" line="17401" />
+        <location filename="../artisanlib/main.py" line="14714" />
+        <location filename="../artisanlib/main.py" line="13978" />
         <location filename="../artisanlib/wheels.py" line="826" />
         <source>IO Error:</source>
         <translation>Помилка IO:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19316" />
-        <location filename="../artisanlib/canvas.py" line="18866" />
-        <location filename="../artisanlib/canvas.py" line="18752" />
-        <location filename="../artisanlib/canvas.py" line="18710" />
-        <location filename="../artisanlib/canvas.py" line="18605" />
-        <location filename="../artisanlib/canvas.py" line="18587" />
-        <location filename="../artisanlib/canvas.py" line="17799" />
-        <location filename="../artisanlib/canvas.py" line="17776" />
-        <location filename="../artisanlib/canvas.py" line="17488" />
-        <location filename="../artisanlib/canvas.py" line="17462" />
-        <location filename="../artisanlib/canvas.py" line="17277" />
-        <location filename="../artisanlib/canvas.py" line="17114" />
-        <location filename="../artisanlib/canvas.py" line="17057" />
-        <location filename="../artisanlib/canvas.py" line="17027" />
-        <location filename="../artisanlib/canvas.py" line="16394" />
-        <location filename="../artisanlib/canvas.py" line="16354" />
-        <location filename="../artisanlib/canvas.py" line="16089" />
-        <location filename="../artisanlib/canvas.py" line="15800" />
-        <location filename="../artisanlib/canvas.py" line="15706" />
-        <location filename="../artisanlib/canvas.py" line="15477" />
-        <location filename="../artisanlib/canvas.py" line="15288" />
-        <location filename="../artisanlib/canvas.py" line="15153" />
-        <location filename="../artisanlib/canvas.py" line="14926" />
-        <location filename="../artisanlib/canvas.py" line="14808" />
-        <location filename="../artisanlib/canvas.py" line="14696" />
-        <location filename="../artisanlib/canvas.py" line="14588" />
-        <location filename="../artisanlib/canvas.py" line="14473" />
-        <location filename="../artisanlib/canvas.py" line="14388" />
-        <location filename="../artisanlib/canvas.py" line="14328" />
-        <location filename="../artisanlib/canvas.py" line="14133" />
-        <location filename="../artisanlib/canvas.py" line="14065" />
-        <location filename="../artisanlib/canvas.py" line="13495" />
-        <location filename="../artisanlib/canvas.py" line="13438" />
-        <location filename="../artisanlib/canvas.py" line="13208" />
-        <location filename="../artisanlib/canvas.py" line="13109" />
-        <location filename="../artisanlib/canvas.py" line="13096" />
-        <location filename="../artisanlib/canvas.py" line="11999" />
-        <location filename="../artisanlib/canvas.py" line="11763" />
-        <location filename="../artisanlib/canvas.py" line="11517" />
-        <location filename="../artisanlib/canvas.py" line="11476" />
-        <location filename="../artisanlib/canvas.py" line="11431" />
-        <location filename="../artisanlib/canvas.py" line="11176" />
-        <location filename="../artisanlib/canvas.py" line="11114" />
-        <location filename="../artisanlib/canvas.py" line="10870" />
-        <location filename="../artisanlib/canvas.py" line="10812" />
-        <location filename="../artisanlib/canvas.py" line="10431" />
-        <location filename="../artisanlib/canvas.py" line="10391" />
-        <location filename="../artisanlib/canvas.py" line="10351" />
-        <location filename="../artisanlib/canvas.py" line="10310" />
-        <location filename="../artisanlib/canvas.py" line="9859" />
-        <location filename="../artisanlib/canvas.py" line="9823" />
-        <location filename="../artisanlib/canvas.py" line="9787" />
-        <location filename="../artisanlib/canvas.py" line="9751" />
-        <location filename="../artisanlib/canvas.py" line="8971" />
-        <location filename="../artisanlib/canvas.py" line="8917" />
-        <location filename="../artisanlib/canvas.py" line="8573" />
-        <location filename="../artisanlib/canvas.py" line="8500" />
-        <location filename="../artisanlib/canvas.py" line="8085" />
-        <location filename="../artisanlib/canvas.py" line="7740" />
-        <location filename="../artisanlib/canvas.py" line="7488" />
-        <location filename="../artisanlib/canvas.py" line="6669" />
-        <location filename="../artisanlib/canvas.py" line="6483" />
-        <location filename="../artisanlib/canvas.py" line="6155" />
-        <location filename="../artisanlib/canvas.py" line="6137" />
-        <location filename="../artisanlib/canvas.py" line="6112" />
-        <location filename="../artisanlib/canvas.py" line="5755" />
-        <location filename="../artisanlib/canvas.py" line="5628" />
-        <location filename="../artisanlib/canvas.py" line="5614" />
-        <location filename="../artisanlib/canvas.py" line="5171" />
-        <location filename="../artisanlib/canvas.py" line="5158" />
-        <location filename="../artisanlib/canvas.py" line="4386" />
+        <location filename="../artisanlib/canvas.py" line="19333" />
+        <location filename="../artisanlib/canvas.py" line="18883" />
+        <location filename="../artisanlib/canvas.py" line="18769" />
+        <location filename="../artisanlib/canvas.py" line="18727" />
+        <location filename="../artisanlib/canvas.py" line="18622" />
+        <location filename="../artisanlib/canvas.py" line="18604" />
+        <location filename="../artisanlib/canvas.py" line="17816" />
+        <location filename="../artisanlib/canvas.py" line="17793" />
+        <location filename="../artisanlib/canvas.py" line="17505" />
+        <location filename="../artisanlib/canvas.py" line="17479" />
+        <location filename="../artisanlib/canvas.py" line="17294" />
+        <location filename="../artisanlib/canvas.py" line="17131" />
+        <location filename="../artisanlib/canvas.py" line="17074" />
+        <location filename="../artisanlib/canvas.py" line="17044" />
+        <location filename="../artisanlib/canvas.py" line="16411" />
+        <location filename="../artisanlib/canvas.py" line="16371" />
+        <location filename="../artisanlib/canvas.py" line="16112" />
+        <location filename="../artisanlib/canvas.py" line="15814" />
+        <location filename="../artisanlib/canvas.py" line="15720" />
+        <location filename="../artisanlib/canvas.py" line="15491" />
+        <location filename="../artisanlib/canvas.py" line="15302" />
+        <location filename="../artisanlib/canvas.py" line="15167" />
+        <location filename="../artisanlib/canvas.py" line="14940" />
+        <location filename="../artisanlib/canvas.py" line="14822" />
+        <location filename="../artisanlib/canvas.py" line="14710" />
+        <location filename="../artisanlib/canvas.py" line="14602" />
+        <location filename="../artisanlib/canvas.py" line="14487" />
+        <location filename="../artisanlib/canvas.py" line="14402" />
+        <location filename="../artisanlib/canvas.py" line="14342" />
+        <location filename="../artisanlib/canvas.py" line="14145" />
+        <location filename="../artisanlib/canvas.py" line="14077" />
+        <location filename="../artisanlib/canvas.py" line="13507" />
+        <location filename="../artisanlib/canvas.py" line="13450" />
+        <location filename="../artisanlib/canvas.py" line="13220" />
+        <location filename="../artisanlib/canvas.py" line="13121" />
+        <location filename="../artisanlib/canvas.py" line="13108" />
+        <location filename="../artisanlib/canvas.py" line="12005" />
+        <location filename="../artisanlib/canvas.py" line="11769" />
+        <location filename="../artisanlib/canvas.py" line="11523" />
+        <location filename="../artisanlib/canvas.py" line="11482" />
+        <location filename="../artisanlib/canvas.py" line="11437" />
+        <location filename="../artisanlib/canvas.py" line="11182" />
+        <location filename="../artisanlib/canvas.py" line="11120" />
+        <location filename="../artisanlib/canvas.py" line="10876" />
+        <location filename="../artisanlib/canvas.py" line="10818" />
+        <location filename="../artisanlib/canvas.py" line="10437" />
+        <location filename="../artisanlib/canvas.py" line="10397" />
+        <location filename="../artisanlib/canvas.py" line="10357" />
+        <location filename="../artisanlib/canvas.py" line="10316" />
+        <location filename="../artisanlib/canvas.py" line="9865" />
+        <location filename="../artisanlib/canvas.py" line="9829" />
+        <location filename="../artisanlib/canvas.py" line="9793" />
+        <location filename="../artisanlib/canvas.py" line="9757" />
+        <location filename="../artisanlib/canvas.py" line="8977" />
+        <location filename="../artisanlib/canvas.py" line="8923" />
+        <location filename="../artisanlib/canvas.py" line="8579" />
+        <location filename="../artisanlib/canvas.py" line="8506" />
+        <location filename="../artisanlib/canvas.py" line="8091" />
+        <location filename="../artisanlib/canvas.py" line="7743" />
+        <location filename="../artisanlib/canvas.py" line="7491" />
+        <location filename="../artisanlib/canvas.py" line="6672" />
+        <location filename="../artisanlib/canvas.py" line="6486" />
+        <location filename="../artisanlib/canvas.py" line="6158" />
+        <location filename="../artisanlib/canvas.py" line="6140" />
+        <location filename="../artisanlib/canvas.py" line="6115" />
+        <location filename="../artisanlib/canvas.py" line="5757" />
+        <location filename="../artisanlib/canvas.py" line="5630" />
+        <location filename="../artisanlib/canvas.py" line="5616" />
+        <location filename="../artisanlib/canvas.py" line="5173" />
+        <location filename="../artisanlib/canvas.py" line="5160" />
+        <location filename="../artisanlib/canvas.py" line="4388" />
         <location filename="../artisanlib/canvas.py" line="4014" />
         <location filename="../artisanlib/canvas.py" line="3583" />
         <location filename="../artisanlib/canvas.py" line="3136" />
@@ -4084,82 +4084,82 @@ END</source>
         <location filename="../artisanlib/devices.py" line="3370" />
         <location filename="../artisanlib/devices.py" line="3355" />
         <location filename="../artisanlib/devices.py" line="3157" />
-        <location filename="../artisanlib/main.py" line="27829" />
-        <location filename="../artisanlib/main.py" line="27720" />
-        <location filename="../artisanlib/main.py" line="27544" />
-        <location filename="../artisanlib/main.py" line="27530" />
-        <location filename="../artisanlib/main.py" line="27290" />
-        <location filename="../artisanlib/main.py" line="27253" />
-        <location filename="../artisanlib/main.py" line="26763" />
-        <location filename="../artisanlib/main.py" line="26497" />
-        <location filename="../artisanlib/main.py" line="26341" />
-        <location filename="../artisanlib/main.py" line="26294" />
-        <location filename="../artisanlib/main.py" line="26213" />
-        <location filename="../artisanlib/main.py" line="26133" />
-        <location filename="../artisanlib/main.py" line="25502" />
-        <location filename="../artisanlib/main.py" line="25283" />
-        <location filename="../artisanlib/main.py" line="24756" />
-        <location filename="../artisanlib/main.py" line="24602" />
-        <location filename="../artisanlib/main.py" line="24124" />
-        <location filename="../artisanlib/main.py" line="23802" />
-        <location filename="../artisanlib/main.py" line="23797" />
-        <location filename="../artisanlib/main.py" line="23728" />
-        <location filename="../artisanlib/main.py" line="23712" />
-        <location filename="../artisanlib/main.py" line="23467" />
-        <location filename="../artisanlib/main.py" line="23311" />
-        <location filename="../artisanlib/main.py" line="23176" />
-        <location filename="../artisanlib/main.py" line="22800" />
-        <location filename="../artisanlib/main.py" line="22400" />
-        <location filename="../artisanlib/main.py" line="22222" />
-        <location filename="../artisanlib/main.py" line="22183" />
-        <location filename="../artisanlib/main.py" line="22164" />
-        <location filename="../artisanlib/main.py" line="20230" />
-        <location filename="../artisanlib/main.py" line="17872" />
-        <location filename="../artisanlib/main.py" line="17380" />
-        <location filename="../artisanlib/main.py" line="17300" />
-        <location filename="../artisanlib/main.py" line="17281" />
-        <location filename="../artisanlib/main.py" line="17266" />
-        <location filename="../artisanlib/main.py" line="16990" />
-        <location filename="../artisanlib/main.py" line="16977" />
-        <location filename="../artisanlib/main.py" line="16923" />
-        <location filename="../artisanlib/main.py" line="16907" />
-        <location filename="../artisanlib/main.py" line="16796" />
-        <location filename="../artisanlib/main.py" line="16772" />
-        <location filename="../artisanlib/main.py" line="16754" />
-        <location filename="../artisanlib/main.py" line="15174" />
-        <location filename="../artisanlib/main.py" line="14986" />
-        <location filename="../artisanlib/main.py" line="14973" />
-        <location filename="../artisanlib/main.py" line="14934" />
-        <location filename="../artisanlib/main.py" line="14912" />
-        <location filename="../artisanlib/main.py" line="14875" />
-        <location filename="../artisanlib/main.py" line="14862" />
-        <location filename="../artisanlib/main.py" line="14735" />
-        <location filename="../artisanlib/main.py" line="14307" />
-        <location filename="../artisanlib/main.py" line="14256" />
-        <location filename="../artisanlib/main.py" line="14215" />
-        <location filename="../artisanlib/main.py" line="13991" />
-        <location filename="../artisanlib/main.py" line="13824" />
-        <location filename="../artisanlib/main.py" line="13563" />
-        <location filename="../artisanlib/main.py" line="9631" />
-        <location filename="../artisanlib/main.py" line="8895" />
-        <location filename="../artisanlib/main.py" line="8596" />
-        <location filename="../artisanlib/main.py" line="8218" />
-        <location filename="../artisanlib/main.py" line="8157" />
-        <location filename="../artisanlib/main.py" line="7858" />
-        <location filename="../artisanlib/main.py" line="7504" />
-        <location filename="../artisanlib/main.py" line="7373" />
-        <location filename="../artisanlib/main.py" line="6611" />
-        <location filename="../artisanlib/main.py" line="6222" />
-        <location filename="../artisanlib/main.py" line="6202" />
-        <location filename="../artisanlib/main.py" line="6168" />
-        <location filename="../artisanlib/main.py" line="6132" />
-        <location filename="../artisanlib/main.py" line="5415" />
-        <location filename="../artisanlib/main.py" line="5136" />
-        <location filename="../artisanlib/main.py" line="1279" />
-        <location filename="../artisanlib/alarms.py" line="1137" />
-        <location filename="../artisanlib/alarms.py" line="868" />
+        <location filename="../artisanlib/main.py" line="27844" />
+        <location filename="../artisanlib/main.py" line="27735" />
+        <location filename="../artisanlib/main.py" line="27559" />
+        <location filename="../artisanlib/main.py" line="27545" />
+        <location filename="../artisanlib/main.py" line="27305" />
+        <location filename="../artisanlib/main.py" line="27268" />
+        <location filename="../artisanlib/main.py" line="26778" />
+        <location filename="../artisanlib/main.py" line="26512" />
+        <location filename="../artisanlib/main.py" line="26356" />
+        <location filename="../artisanlib/main.py" line="26309" />
+        <location filename="../artisanlib/main.py" line="26228" />
+        <location filename="../artisanlib/main.py" line="26148" />
+        <location filename="../artisanlib/main.py" line="25517" />
+        <location filename="../artisanlib/main.py" line="25298" />
+        <location filename="../artisanlib/main.py" line="24771" />
+        <location filename="../artisanlib/main.py" line="24617" />
+        <location filename="../artisanlib/main.py" line="24139" />
+        <location filename="../artisanlib/main.py" line="23817" />
+        <location filename="../artisanlib/main.py" line="23812" />
+        <location filename="../artisanlib/main.py" line="23743" />
+        <location filename="../artisanlib/main.py" line="23727" />
+        <location filename="../artisanlib/main.py" line="23482" />
+        <location filename="../artisanlib/main.py" line="23326" />
+        <location filename="../artisanlib/main.py" line="23191" />
+        <location filename="../artisanlib/main.py" line="22815" />
+        <location filename="../artisanlib/main.py" line="22415" />
+        <location filename="../artisanlib/main.py" line="22237" />
+        <location filename="../artisanlib/main.py" line="22198" />
+        <location filename="../artisanlib/main.py" line="22179" />
+        <location filename="../artisanlib/main.py" line="20245" />
+        <location filename="../artisanlib/main.py" line="17879" />
+        <location filename="../artisanlib/main.py" line="17387" />
+        <location filename="../artisanlib/main.py" line="17307" />
+        <location filename="../artisanlib/main.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="17273" />
+        <location filename="../artisanlib/main.py" line="16997" />
+        <location filename="../artisanlib/main.py" line="16984" />
+        <location filename="../artisanlib/main.py" line="16930" />
+        <location filename="../artisanlib/main.py" line="16914" />
+        <location filename="../artisanlib/main.py" line="16801" />
+        <location filename="../artisanlib/main.py" line="16777" />
+        <location filename="../artisanlib/main.py" line="16759" />
+        <location filename="../artisanlib/main.py" line="15179" />
+        <location filename="../artisanlib/main.py" line="14991" />
+        <location filename="../artisanlib/main.py" line="14978" />
+        <location filename="../artisanlib/main.py" line="14939" />
+        <location filename="../artisanlib/main.py" line="14917" />
+        <location filename="../artisanlib/main.py" line="14880" />
+        <location filename="../artisanlib/main.py" line="14867" />
+        <location filename="../artisanlib/main.py" line="14740" />
+        <location filename="../artisanlib/main.py" line="14312" />
+        <location filename="../artisanlib/main.py" line="14261" />
+        <location filename="../artisanlib/main.py" line="14220" />
+        <location filename="../artisanlib/main.py" line="13996" />
+        <location filename="../artisanlib/main.py" line="13829" />
+        <location filename="../artisanlib/main.py" line="13568" />
+        <location filename="../artisanlib/main.py" line="9632" />
+        <location filename="../artisanlib/main.py" line="8896" />
+        <location filename="../artisanlib/main.py" line="8595" />
+        <location filename="../artisanlib/main.py" line="8217" />
+        <location filename="../artisanlib/main.py" line="8156" />
+        <location filename="../artisanlib/main.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="7509" />
+        <location filename="../artisanlib/main.py" line="7378" />
+        <location filename="../artisanlib/main.py" line="6615" />
+        <location filename="../artisanlib/main.py" line="6226" />
+        <location filename="../artisanlib/main.py" line="6206" />
+        <location filename="../artisanlib/main.py" line="6172" />
+        <location filename="../artisanlib/main.py" line="6136" />
+        <location filename="../artisanlib/main.py" line="5417" />
+        <location filename="../artisanlib/main.py" line="5138" />
+        <location filename="../artisanlib/main.py" line="1280" />
+        <location filename="../artisanlib/alarms.py" line="1167" />
+        <location filename="../artisanlib/alarms.py" line="898" />
+        <location filename="../artisanlib/alarms.py" line="798" />
         <location filename="../artisanlib/alarms.py" line="768" />
-        <location filename="../artisanlib/alarms.py" line="738" />
         <location filename="../artisanlib/statistics.py" line="808" />
         <location filename="../artisanlib/curves.py" line="2633" />
         <location filename="../artisanlib/curves.py" line="2573" />
@@ -4183,63 +4183,63 @@ END</source>
         <location filename="../artisanlib/roast_properties.py" line="2726" />
         <location filename="../artisanlib/ports.py" line="2051" />
         <location filename="../artisanlib/ports.py" line="2005" />
-        <location filename="../artisanlib/events.py" line="3971" />
-        <location filename="../artisanlib/comm.py" line="7588" />
-        <location filename="../artisanlib/comm.py" line="7559" />
-        <location filename="../artisanlib/comm.py" line="7448" />
-        <location filename="../artisanlib/comm.py" line="7263" />
-        <location filename="../artisanlib/comm.py" line="7049" />
-        <location filename="../artisanlib/comm.py" line="6574" />
-        <location filename="../artisanlib/comm.py" line="4762" />
-        <location filename="../artisanlib/comm.py" line="4545" />
-        <location filename="../artisanlib/comm.py" line="4475" />
-        <location filename="../artisanlib/comm.py" line="4225" />
-        <location filename="../artisanlib/comm.py" line="4103" />
-        <location filename="../artisanlib/comm.py" line="3873" />
-        <location filename="../artisanlib/comm.py" line="3789" />
-        <location filename="../artisanlib/comm.py" line="3726" />
-        <location filename="../artisanlib/comm.py" line="3677" />
-        <location filename="../artisanlib/comm.py" line="3632" />
-        <location filename="../artisanlib/comm.py" line="3572" />
-        <location filename="../artisanlib/comm.py" line="3519" />
-        <location filename="../artisanlib/comm.py" line="3458" />
-        <location filename="../artisanlib/comm.py" line="3413" />
-        <location filename="../artisanlib/comm.py" line="3205" />
-        <location filename="../artisanlib/comm.py" line="3168" />
-        <location filename="../artisanlib/comm.py" line="3141" />
-        <location filename="../artisanlib/comm.py" line="3100" />
-        <location filename="../artisanlib/comm.py" line="3077" />
-        <location filename="../artisanlib/comm.py" line="3023" />
-        <location filename="../artisanlib/comm.py" line="2975" />
-        <location filename="../artisanlib/comm.py" line="2543" />
-        <location filename="../artisanlib/comm.py" line="1031" />
+        <location filename="../artisanlib/events.py" line="3982" />
+        <location filename="../artisanlib/comm.py" line="7592" />
+        <location filename="../artisanlib/comm.py" line="7563" />
+        <location filename="../artisanlib/comm.py" line="7452" />
+        <location filename="../artisanlib/comm.py" line="7267" />
+        <location filename="../artisanlib/comm.py" line="7053" />
+        <location filename="../artisanlib/comm.py" line="6578" />
+        <location filename="../artisanlib/comm.py" line="4766" />
+        <location filename="../artisanlib/comm.py" line="4549" />
+        <location filename="../artisanlib/comm.py" line="4479" />
+        <location filename="../artisanlib/comm.py" line="4229" />
+        <location filename="../artisanlib/comm.py" line="4107" />
+        <location filename="../artisanlib/comm.py" line="3877" />
+        <location filename="../artisanlib/comm.py" line="3793" />
+        <location filename="../artisanlib/comm.py" line="3730" />
+        <location filename="../artisanlib/comm.py" line="3681" />
+        <location filename="../artisanlib/comm.py" line="3636" />
+        <location filename="../artisanlib/comm.py" line="3576" />
+        <location filename="../artisanlib/comm.py" line="3523" />
+        <location filename="../artisanlib/comm.py" line="3462" />
+        <location filename="../artisanlib/comm.py" line="3417" />
+        <location filename="../artisanlib/comm.py" line="3209" />
+        <location filename="../artisanlib/comm.py" line="3172" />
+        <location filename="../artisanlib/comm.py" line="3145" />
+        <location filename="../artisanlib/comm.py" line="3104" />
+        <location filename="../artisanlib/comm.py" line="3081" />
+        <location filename="../artisanlib/comm.py" line="3027" />
+        <location filename="../artisanlib/comm.py" line="2979" />
+        <location filename="../artisanlib/comm.py" line="2547" />
+        <location filename="../artisanlib/comm.py" line="1035" />
         <location filename="../artisanlib/comm.py" line="655" />
         <location filename="../artisanlib/comm.py" line="651" />
         <location filename="../artisanlib/comm.py" line="647" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4645" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3607" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3540" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2654" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2420" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2415" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2392" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2390" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1979" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1912" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1855" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1569" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4646" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3608" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3541" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2655" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2448" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2421" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2416" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2393" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2391" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1980" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1856" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1570" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1538" />
         <location filename="../artisanlib/comparator.py" line="1630" />
-        <location filename="../artisanlib/wsport.py" line="413" />
+        <location filename="../artisanlib/wsport.py" line="425" />
         <source>Exception:</source>
         <translation>Виняток:</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1059" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4865" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2832" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4866" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2833" />
         <source>Segment values could not be written into PID</source>
         <translation>Значення сегментів не вдалося записати в PID</translation>
     </message>
@@ -4261,140 +4261,140 @@ END</source>
         <translation>Дані прийому не отримано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7666" />
-        <location filename="../artisanlib/comm.py" line="7658" />
-        <location filename="../artisanlib/comm.py" line="7641" />
-        <location filename="../artisanlib/comm.py" line="2842" />
-        <location filename="../artisanlib/comm.py" line="970" />
+        <location filename="../artisanlib/comm.py" line="7670" />
+        <location filename="../artisanlib/comm.py" line="7662" />
+        <location filename="../artisanlib/comm.py" line="7645" />
+        <location filename="../artisanlib/comm.py" line="2846" />
+        <location filename="../artisanlib/comm.py" line="974" />
         <location filename="../artisanlib/comm.py" line="670" />
         <source>Serial Exception:</source>
         <translation>Серійний виняток:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="964" />
+        <location filename="../artisanlib/comm.py" line="968" />
         <source>DTAcommand(): {0} bytes received but 15 needed</source>
         <translation>DTAcommand(): отримано {0} байт, але потрібно 15</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="1033" />
+        <location filename="../artisanlib/comm.py" line="1037" />
         <source>callprogram() received:</source>
         <translation>callprogram() отримав:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2520" />
+        <location filename="../artisanlib/comm.py" line="2524" />
         <source>Extech755pressure(): conversion error, {0} bytes received</source>
         <translation>Extech755pressure(): помилка перетворення, отримано {0} байтів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2531" />
+        <location filename="../artisanlib/comm.py" line="2535" />
         <source>Extech755pressure(): {0} bytes received but 10 needed</source>
         <translation>Extech755pressure(): отримано {0} байт, але потрібно 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2842" />
+        <location filename="../artisanlib/comm.py" line="2846" />
         <source>Unable to open serial port</source>
         <translation>Неможливо відкрити послідовний порт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2969" />
+        <location filename="../artisanlib/comm.py" line="2973" />
         <source>MS6514temperature(): {0} bytes received but 18 needed</source>
         <translation>MS6514temperature(): отримано {0} байт, але потрібно 18</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3017" />
+        <location filename="../artisanlib/comm.py" line="3021" />
         <source>DT301temperature(): {0} bytes received but 11 needed</source>
         <translation>DT301temperature(): отримано {0} байт, але потрібно 11</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3135" />
+        <location filename="../artisanlib/comm.py" line="3139" />
         <source>HH806AUtemperature(): {0} bytes received</source>
         <translation>HH806AUtemperature(): отримано {0} байтів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3181" />
+        <location filename="../artisanlib/comm.py" line="3185" />
         <source>HH806Wtemperature(): Unable to initiate device</source>
         <translation>HH806Wtemperature(): Не вдається запустити пристрій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3408" />
+        <location filename="../artisanlib/comm.py" line="3412" />
         <source>HH506RAGetID: {0} bytes received but 5 needed</source>
         <translation>HH506RAGetID: отримано {0} байт, але потрібно 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3427" />
+        <location filename="../artisanlib/comm.py" line="3431" />
         <source>HH506RAtemperature(): Unable to get id from HH506RA device </source>
         <translation>HH506RAtemperature(): Не вдалося отримати ідентифікатор від пристрою HH506RA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3452" />
+        <location filename="../artisanlib/comm.py" line="3456" />
         <source>HH506RAtemperature(): {0} bytes received but 14 needed</source>
         <translation>HH506RAtemperature(): отримано {0} байтів, але потрібно 14</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3511" />
+        <location filename="../artisanlib/comm.py" line="3515" />
         <source>TA612C(): {0} bytes received but 13 needed</source>
         <translation>TA612C(): Отримано {0} байтів, але потрібно 13</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3564" />
+        <location filename="../artisanlib/comm.py" line="3568" />
         <source>CENTER302temperature(): {0} bytes received but 7 needed</source>
         <translation>CENTER302temperature(): отримано {0} байтів, але потрібно 7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3624" />
+        <location filename="../artisanlib/comm.py" line="3628" />
         <source>CENTER303temperature(): {0} bytes received but 8 needed</source>
         <translation>CENTER303temperature(): отримано {0} байтів, але потрібно 8</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3668" />
+        <location filename="../artisanlib/comm.py" line="3672" />
         <source>VOLTCRAFTPL125T2temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T2temperature(): отримано {0} байтів, але потрібно 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3717" />
+        <location filename="../artisanlib/comm.py" line="3721" />
         <source>VOLTCRAFTPL125T4temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T4temperature(): отримано {0} байтів, але потрібно 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3780" />
+        <location filename="../artisanlib/comm.py" line="3784" />
         <source>CENTER306temperature(): {0} bytes received but 10 needed</source>
         <translation>CENTER306temperature(): отримано {0} байтів, але потрібно 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3867" />
+        <location filename="../artisanlib/comm.py" line="3871" />
         <source>CENTER309temperature(): {0} bytes received but 45 needed</source>
         <translation>CENTER309temperature(): отримано {0} байт, але потрібно 45</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7108" />
+        <location filename="../artisanlib/comm.py" line="7112" />
         <source>Arduino could not set channels</source>
         <translation>Arduino не вдалося встановити канали</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7124" />
+        <location filename="../artisanlib/comm.py" line="7128" />
         <source>Arduino could not set temperature unit</source>
         <translation>Arduino не вдалося встановити одиницю температури</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7134" />
+        <location filename="../artisanlib/comm.py" line="7138" />
         <source>Arduino could not set filters</source>
         <translation>Arduino не вдалося встановити фільтри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19310" />
-        <location filename="../artisanlib/canvas.py" line="18861" />
-        <location filename="../artisanlib/canvas.py" line="17483" />
-        <location filename="../artisanlib/canvas.py" line="17457" />
-        <location filename="../artisanlib/canvas.py" line="17271" />
-        <location filename="../artisanlib/main.py" line="26758" />
-        <location filename="../artisanlib/main.py" line="26493" />
-        <location filename="../artisanlib/main.py" line="26337" />
-        <location filename="../artisanlib/main.py" line="26209" />
-        <location filename="../artisanlib/main.py" line="26129" />
-        <location filename="../artisanlib/main.py" line="14729" />
-        <location filename="../artisanlib/main.py" line="13987" />
-        <location filename="../artisanlib/comm.py" line="7542" />
-        <location filename="../artisanlib/comm.py" line="7439" />
+        <location filename="../artisanlib/canvas.py" line="19327" />
+        <location filename="../artisanlib/canvas.py" line="18878" />
+        <location filename="../artisanlib/canvas.py" line="17500" />
+        <location filename="../artisanlib/canvas.py" line="17474" />
+        <location filename="../artisanlib/canvas.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="26773" />
+        <location filename="../artisanlib/main.py" line="26508" />
+        <location filename="../artisanlib/main.py" line="26352" />
+        <location filename="../artisanlib/main.py" line="26224" />
+        <location filename="../artisanlib/main.py" line="26144" />
+        <location filename="../artisanlib/main.py" line="14734" />
+        <location filename="../artisanlib/main.py" line="13992" />
+        <location filename="../artisanlib/comm.py" line="7546" />
+        <location filename="../artisanlib/comm.py" line="7443" />
         <source>Value Error:</source>
         <translation>Помилка значення:</translation>
     </message>
@@ -4439,25 +4439,25 @@ END</source>
         <translation>Помилка Modbus: не вдалося підключитися</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="767" />
-        <location filename="../artisanlib/modbusport.py" line="741" />
-        <location filename="../artisanlib/modbusport.py" line="716" />
-        <location filename="../artisanlib/modbusport.py" line="689" />
-        <location filename="../artisanlib/modbusport.py" line="653" />
-        <location filename="../artisanlib/modbusport.py" line="622" />
-        <location filename="../artisanlib/modbusport.py" line="580" />
-        <location filename="../artisanlib/modbusport.py" line="556" />
+        <location filename="../artisanlib/modbusport.py" line="768" />
+        <location filename="../artisanlib/modbusport.py" line="742" />
+        <location filename="../artisanlib/modbusport.py" line="717" />
+        <location filename="../artisanlib/modbusport.py" line="690" />
+        <location filename="../artisanlib/modbusport.py" line="654" />
+        <location filename="../artisanlib/modbusport.py" line="623" />
+        <location filename="../artisanlib/modbusport.py" line="581" />
+        <location filename="../artisanlib/modbusport.py" line="557" />
         <location filename="../artisanlib/modbusport.py" line="385" />
         <source>Modbus Error:</source>
         <translation>Помилка Modbus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="1085" />
-        <location filename="../artisanlib/modbusport.py" line="1041" />
-        <location filename="../artisanlib/modbusport.py" line="995" />
-        <location filename="../artisanlib/modbusport.py" line="909" />
-        <location filename="../artisanlib/modbusport.py" line="868" />
-        <location filename="../artisanlib/modbusport.py" line="531" />
+        <location filename="../artisanlib/modbusport.py" line="1086" />
+        <location filename="../artisanlib/modbusport.py" line="1042" />
+        <location filename="../artisanlib/modbusport.py" line="996" />
+        <location filename="../artisanlib/modbusport.py" line="910" />
+        <location filename="../artisanlib/modbusport.py" line="869" />
+        <location filename="../artisanlib/modbusport.py" line="532" />
         <source>Modbus Communication Error</source>
         <translation>Помилка зв’язку Modbus</translation>
     </message>
@@ -4493,166 +4493,173 @@ END</source>
         <translation>Polyfit: дані профілю відсутні</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="743" />
-        <location filename="../artisanlib/s7port.py" line="649" />
-        <location filename="../artisanlib/s7port.py" line="555" />
-        <location filename="../artisanlib/s7port.py" line="353" />
+        <location filename="../artisanlib/s7port.py" line="749" />
+        <location filename="../artisanlib/s7port.py" line="655" />
+        <location filename="../artisanlib/s7port.py" line="561" />
+        <location filename="../artisanlib/s7port.py" line="366" />
         <source>S7 Communication Resumed</source>
         <translation>Зв'язок S7 відновлено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="364" />
+        <location filename="../artisanlib/s7port.py" line="370" />
         <source>readActiveRegisters() S7 Communication Error</source>
         <translation>readActiveRegisters() Помилка зв’язку S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="750" />
-        <location filename="../artisanlib/s7port.py" line="656" />
-        <location filename="../artisanlib/s7port.py" line="562" />
-        <location filename="../artisanlib/s7port.py" line="491" />
-        <location filename="../artisanlib/s7port.py" line="459" />
-        <location filename="../artisanlib/s7port.py" line="426" />
-        <location filename="../artisanlib/s7port.py" line="394" />
-        <source>S7 Error: connecting to PLC failed</source>
-        <translation>Помилка S7: не вдалося підключитися до ПЛК</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/s7port.py" line="757" />
-        <location filename="../artisanlib/s7port.py" line="664" />
-        <location filename="../artisanlib/s7port.py" line="569" />
+        <location filename="../artisanlib/s7port.py" line="756" />
+        <location filename="../artisanlib/s7port.py" line="662" />
+        <location filename="../artisanlib/s7port.py" line="568" />
         <location filename="../artisanlib/s7port.py" line="497" />
         <location filename="../artisanlib/s7port.py" line="465" />
         <location filename="../artisanlib/s7port.py" line="432" />
         <location filename="../artisanlib/s7port.py" line="400" />
+        <source>S7 Error: connecting to PLC failed</source>
+        <translation>Помилка S7: не вдалося підключитися до ПЛК</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/s7port.py" line="763" />
+        <location filename="../artisanlib/s7port.py" line="670" />
+        <location filename="../artisanlib/s7port.py" line="575" />
+        <location filename="../artisanlib/s7port.py" line="503" />
+        <location filename="../artisanlib/s7port.py" line="471" />
+        <location filename="../artisanlib/s7port.py" line="438" />
+        <location filename="../artisanlib/s7port.py" line="406" />
         <source>S7 Communication Error</source>
         <translation>S7 Помилка зв'язку</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="16679" />
-        <location filename="../artisanlib/main.py" line="16594" />
-        <location filename="../artisanlib/main.py" line="13493" />
-        <location filename="../artisanlib/main.py" line="13418" />
+        <location filename="../artisanlib/main.py" line="16684" />
+        <location filename="../artisanlib/main.py" line="16599" />
+        <location filename="../artisanlib/main.py" line="13498" />
+        <location filename="../artisanlib/main.py" line="13423" />
         <source>Error:</source>
         <translation>Помилка:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18058" />
+        <location filename="../artisanlib/main.py" line="18065" />
         <source>Exception: {} not a valid settings file</source>
         <translation>Виняток: {} недійсний файл налаштувань</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18081" />
+        <location filename="../artisanlib/main.py" line="18088" />
         <source>Exception: {} not a Genuine Artisan settings file</source>
         <translation>Виняток: {} не є файлом налаштувань Genuine Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19818" />
+        <location filename="../artisanlib/main.py" line="19833" />
         <source>Failed to load settings</source>
         <translation>Не вдалося завантажити налаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
-        <location filename="../artisanlib/main.py" line="19819" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
+        <location filename="../artisanlib/main.py" line="19834" />
         <source>Error</source>
         <translation>Помилка</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19862" />
+        <location filename="../artisanlib/main.py" line="19877" />
         <source>Exception: WebLCDs not supported by this build</source>
         <translation>Виняток: WebLCD не підтримується цією збіркою</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19868" />
+        <location filename="../artisanlib/main.py" line="19883" />
         <source>Could not start WebLCDs. Selected port might be busy.</source>
         <translation>Не вдалося запустити WebLCD. Вибраний порт може бути зайнятий.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19913" />
+        <location filename="../artisanlib/main.py" line="19928" />
         <source>Exception: Task Green remote display not supported by this build</source>
         <translation>Виняток: віддалений дисплей Task Green не підтримується цією збіркою</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19919" />
+        <location filename="../artisanlib/main.py" line="19934" />
         <source>Could not start Task Green remote display. Selected port might be busy.</source>
         <translation>Не вдалося запустити віддалений дисплей Task Green. Вибраний порт може бути зайнятий.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19964" />
+        <location filename="../artisanlib/main.py" line="19979" />
         <source>Exception: Task Roasted remote display not supported by this build</source>
         <translation>Виняток: віддалений дисплей Task Roasted не підтримується цією збіркою</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19970" />
+        <location filename="../artisanlib/main.py" line="19985" />
         <source>Could not start Task Roasted remote display. Selected port might be busy.</source>
         <translation>Не вдалося запустити віддалений дисплей Task Roasted. Вибраний порт може бути зайнятий.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
         <source>Failed to save settings</source>
         <translation>Не вдалося зберегти налаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23392" />
-        <location filename="../artisanlib/main.py" line="23004" />
+        <location filename="../artisanlib/main.py" line="23407" />
+        <location filename="../artisanlib/main.py" line="23019" />
         <source>Exception (probably due to an empty profile):</source>
         <translation>Виняток (ймовірно, через порожній профіль):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27340" />
+        <location filename="../artisanlib/main.py" line="27355" />
         <source>Analyze: CHARGE event required, none found</source>
         <translation>Аналіз: потрібна подія CHARGE, не знайдено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27344" />
+        <location filename="../artisanlib/main.py" line="27359" />
         <source>Analyze: DROP event required, none found</source>
         <translation>Аналіз: потрібна подія DROP, нічого не знайдено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27435" />
+        <location filename="../artisanlib/main.py" line="27450" />
         <source>Analyze: no background profile data available</source>
         <translation>Проаналізувати: фонові дані профілю відсутні</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27441" />
+        <location filename="../artisanlib/main.py" line="27456" />
         <source>Analyze: background profile requires CHARGE and DROP events</source>
         <translation>Аналіз: для фонового профілю потрібні події CHARGE і DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11764" />
+        <location filename="../artisanlib/canvas.py" line="11770" />
         <source>Unexpected value for n, got</source>
         <translation>Отримано несподіване значення для n</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12929" />
+        <location filename="../artisanlib/canvas.py" line="12941" />
         <source>Exception: phidgetServer couldn't be added. Verify that the Phidget driver is correctly installed!</source>
         <translation>Виняток: не вдалося додати phidgetServer. Переконайтеся, що драйвер Phidget встановлено правильно!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12937" />
+        <location filename="../artisanlib/canvas.py" line="12949" />
         <source>Exception: PhidgetManager couldn't be started. Verify that the Phidget driver is correctly installed!</source>
         <translation>Виняток: не вдалося запустити PhidgetManager. Переконайтеся, що драйвер Phidget встановлено правильно!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13549" />
-        <location filename="../artisanlib/canvas.py" line="13523" />
+        <location filename="../artisanlib/canvas.py" line="13561" />
+        <location filename="../artisanlib/canvas.py" line="13535" />
         <source>Unstable meter data</source>
         <translation>Нестабільні дані лічильника</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17423" />
+        <location filename="../artisanlib/canvas.py" line="17440" />
         <source>Error in lnRegression:</source>
         <translation>Помилка в lnRegression:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18233" />
-        <location filename="../artisanlib/canvas.py" line="18229" />
+        <location filename="../artisanlib/canvas.py" line="18250" />
+        <location filename="../artisanlib/canvas.py" line="18246" />
         <source>Exception: redrawdesigner() Roast events may be out of order. Resetting Designer.</source>
         <translation>Виняток: події redrawdesigner() Roast можуть бути не в порядку. Скидання конструктора.</translation>
     </message>
 </context><context>
     <name>Form Caption</name>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="973" />
+        <location filename="../artisanlib/roast_properties.py" line="1861" />
+        <location filename="../plus/blend.py" line="140" />
+        <source>Custom Blend</source>
+        <translation>Спеціальна суміш</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="81" />
         <source>Axes</source>
@@ -4689,22 +4696,22 @@ END</source>
         <translation>PID контроль</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1992" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1993" />
         <source>Fuji PXR PID Control</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2845" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2846" />
         <source>Fuji PXG PID Control</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2847" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
         <source>Fuji PXF PID Control</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4877" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4878" />
         <source>Delta DTA PID Control</source>
         <translation>ПІД-регулювання Delta DTA</translation>
     </message>
@@ -4734,40 +4741,40 @@ END</source>
         <translation>Автозбереження Зберегти також шлях</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="161" />
+        <location filename="../artisanlib/events.py" line="166" />
         <source>Events</source>
         <translation>Події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4112" />
-        <location filename="../artisanlib/events.py" line="1024" />
-        <location filename="../artisanlib/events.py" line="1016" />
-        <location filename="../artisanlib/events.py" line="1009" />
-        <location filename="../artisanlib/events.py" line="1000" />
+        <location filename="../artisanlib/events.py" line="4123" />
+        <location filename="../artisanlib/events.py" line="1029" />
+        <location filename="../artisanlib/events.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="1014" />
+        <location filename="../artisanlib/events.py" line="1005" />
         <source>Slider Calculator</source>
         <translation>Калькулятор слайдера</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3989" />
+        <location filename="../artisanlib/events.py" line="4000" />
         <source>Event Custom Buttons Help</source>
         <translation>Довідка про користувацькі кнопки події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3998" />
+        <location filename="../artisanlib/events.py" line="4009" />
         <source>Event Custom Sliders Help</source>
         <translation>Довідка про користувацькі повзунки подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4007" />
+        <location filename="../artisanlib/events.py" line="4018" />
         <source>Event Annotations Help</source>
         <translation>Довідка про анотації подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13531" />
-        <location filename="../artisanlib/main.py" line="3177" />
+        <location filename="../artisanlib/main.py" line="13536" />
+        <location filename="../artisanlib/main.py" line="3178" />
         <location filename="../artisanlib/calculator.py" line="71" />
         <location filename="../artisanlib/calculator.py" line="69" />
-        <location filename="../artisanlib/events.py" line="4171" />
+        <location filename="../artisanlib/events.py" line="4182" />
         <source>Event</source>
         <translation>Подія</translation>
     </message>
@@ -4815,13 +4822,6 @@ END</source>
         <location filename="../artisanlib/roast_properties.py" line="521" />
         <source>Roast Properties</source>
         <translation>Властивості смаження</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="140" />
-        <location filename="../artisanlib/dashboard.py" line="973" />
-        <location filename="../artisanlib/roast_properties.py" line="1861" />
-        <source>Custom Blend</source>
-        <translation>Спеціальна суміш</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4401" />
@@ -4907,12 +4907,12 @@ END</source>
         <translation>Сигналізація</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1245" />
+        <location filename="../artisanlib/alarms.py" line="1275" />
         <source>Alarms Help</source>
         <translation>Довідка по сигналізації</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13503" />
+        <location filename="../artisanlib/main.py" line="13508" />
         <source>Keyboard Shortcuts Help</source>
         <translation>Довідка про комбінації клавіш</translation>
     </message>
@@ -5016,28 +5016,28 @@ END</source>
         <translation>Обов'язок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1345" />
+        <location filename="../artisanlib/events.py" line="1350" />
         <source>Automatic Marking</source>
         <translation>Автоматичне маркування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1403" />
+        <location filename="../artisanlib/events.py" line="1408" />
         <source>Event Types</source>
         <translation>Типи подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1669" />
+        <location filename="../artisanlib/events.py" line="1674" />
         <source>Default Buttons</source>
         <translation>Кнопки за замовчуванням</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1683" />
+        <location filename="../artisanlib/events.py" line="1688" />
         <source>Sampling</source>
         <translation>Відбір проб</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="265" />
-        <location filename="../artisanlib/events.py" line="1757" />
+        <location filename="../artisanlib/events.py" line="1762" />
         <source>Management</source>
         <translation>Менеджмент</translation>
     </message>
@@ -5124,15 +5124,15 @@ END</source>
         <translation>Відтворення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16021" />
-        <location filename="../artisanlib/canvas.py" line="15959" />
+        <location filename="../artisanlib/canvas.py" line="16043" />
+        <location filename="../artisanlib/canvas.py" line="15977" />
         <location filename="../artisanlib/roast_properties.py" line="3016" />
         <source>Energy</source>
         <translation>Енергія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16022" />
-        <location filename="../artisanlib/canvas.py" line="15960" />
+        <location filename="../artisanlib/canvas.py" line="16044" />
+        <location filename="../artisanlib/canvas.py" line="15978" />
         <location filename="../artisanlib/roast_properties.py" line="3017" />
         <source>CO2</source>
         <translation />
@@ -5299,12 +5299,12 @@ END</source>
         <translation>Масштаб {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19893" />
+        <location filename="../artisanlib/main.py" line="19908" />
         <source>Task Green</source>
         <translation>Завдання Зелений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19944" />
+        <location filename="../artisanlib/main.py" line="19959" />
         <source>Task Roasted</source>
         <translation>Завдання Смажене</translation>
     </message>
@@ -5426,15 +5426,15 @@ END</source>
 </context><context>
     <name>HTML Report Template</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11691" />
-        <location filename="../artisanlib/main.py" line="22684" />
+        <location filename="../artisanlib/canvas.py" line="11697" />
+        <location filename="../artisanlib/main.py" line="22699" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
         <translation>Загальний час BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11694" />
-        <location filename="../artisanlib/main.py" line="22685" />
+        <location filename="../artisanlib/canvas.py" line="11700" />
+        <location filename="../artisanlib/main.py" line="22700" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
         <translation>BBP Нижня температура</translation>
@@ -5450,874 +5450,874 @@ END</source>
         <translation>BBP Резюме компакт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11736" />
-        <location filename="../artisanlib/main.py" line="22582" />
+        <location filename="../artisanlib/canvas.py" line="11742" />
+        <location filename="../artisanlib/main.py" line="22597" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
         <translation>Цілий колір</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22563" />
-        <location filename="../artisanlib/main.py" line="22315" />
-        <location filename="../artisanlib/main.py" line="15051" />
+        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22330" />
+        <location filename="../artisanlib/main.py" line="15056" />
         <source>Profile</source>
         <translation>Профіль</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22109" />
+        <location filename="../artisanlib/main.py" line="22124" />
         <source>Roast Batches</source>
         <translation>Смажені партії</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22561" />
-        <location filename="../artisanlib/main.py" line="22310" />
-        <location filename="../artisanlib/main.py" line="22117" />
+        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22325" />
+        <location filename="../artisanlib/main.py" line="22132" />
         <source>Batch</source>
         <translation>партія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23487" />
-        <location filename="../artisanlib/main.py" line="22118" />
+        <location filename="../artisanlib/main.py" line="23502" />
+        <location filename="../artisanlib/main.py" line="22133" />
         <source>Date</source>
         <translation>Дата</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22651" />
-        <location filename="../artisanlib/main.py" line="22318" />
-        <location filename="../artisanlib/main.py" line="22120" />
+        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22333" />
+        <location filename="../artisanlib/main.py" line="22135" />
         <source>Beans</source>
         <translation>квасоля</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23489" />
-        <location filename="../artisanlib/main.py" line="22321" />
-        <location filename="../artisanlib/main.py" line="22121" />
+        <location filename="../artisanlib/main.py" line="23504" />
+        <location filename="../artisanlib/main.py" line="22336" />
+        <location filename="../artisanlib/main.py" line="22136" />
         <source>In</source>
         <translation>в</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22323" />
-        <location filename="../artisanlib/main.py" line="22122" />
+        <location filename="../artisanlib/main.py" line="22338" />
+        <location filename="../artisanlib/main.py" line="22137" />
         <source>Out</source>
         <translation>Вийти</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23490" />
-        <location filename="../artisanlib/main.py" line="22325" />
-        <location filename="../artisanlib/main.py" line="22123" />
+        <location filename="../artisanlib/main.py" line="23505" />
+        <location filename="../artisanlib/main.py" line="22340" />
+        <location filename="../artisanlib/main.py" line="22138" />
         <source>Loss</source>
         <translation>Втрата</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22376" />
-        <location filename="../artisanlib/main.py" line="22126" />
+        <location filename="../artisanlib/main.py" line="22391" />
+        <location filename="../artisanlib/main.py" line="22141" />
         <source>SUM</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22304" />
-        <location filename="../artisanlib/main.py" line="22138" />
+        <location filename="../artisanlib/main.py" line="22319" />
+        <location filename="../artisanlib/main.py" line="22153" />
         <source>Production Report</source>
         <translation>Звіт про виробництво</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22562" />
-        <location filename="../artisanlib/main.py" line="22312" />
+        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22327" />
         <source>Time</source>
         <translation>час</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22327" />
+        <location filename="../artisanlib/main.py" line="22342" />
         <source>Defects</source>
         <translation type="unfinished">дефекти</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22329" />
+        <location filename="../artisanlib/main.py" line="22344" />
         <source>Defects Loss</source>
         <translation>Втрата дефектів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22634" />
-        <location filename="../artisanlib/main.py" line="22564" />
+        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22579" />
         <source>Weight In</source>
         <translation>Вага в</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22589" />
-        <location filename="../artisanlib/main.py" line="22565" />
+        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22580" />
         <source>CHARGE BT</source>
         <translation>ЗАРЯДИ BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22596" />
-        <location filename="../artisanlib/main.py" line="22566" />
+        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22581" />
         <source>FCs Time</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22598" />
-        <location filename="../artisanlib/main.py" line="22567" />
+        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22582" />
         <source>FCs BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22608" />
-        <location filename="../artisanlib/main.py" line="22568" />
+        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22583" />
         <source>DROP Time</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22610" />
-        <location filename="../artisanlib/main.py" line="22569" />
+        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22584" />
         <source>DROP BT</source>
         <translation>ВІДПУСТИТИ BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22570" />
+        <location filename="../artisanlib/main.py" line="22585" />
         <source>Dry Percent</source>
         <translation>Сухий відсоток</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22571" />
+        <location filename="../artisanlib/main.py" line="22586" />
         <source>MAI Percent</source>
         <translation>MAI Відсоток</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22572" />
+        <location filename="../artisanlib/main.py" line="22587" />
         <source>Dev Percent</source>
         <translation>Відсоток розробки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22628" />
-        <location filename="../artisanlib/main.py" line="22573" />
+        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22588" />
         <source>AUC</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22636" />
-        <location filename="../artisanlib/main.py" line="22574" />
+        <location filename="../artisanlib/main.py" line="22651" />
+        <location filename="../artisanlib/main.py" line="22589" />
         <source>Weight Loss</source>
         <translation>Втрата ваги</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23491" />
-        <location filename="../artisanlib/main.py" line="22575" />
+        <location filename="../artisanlib/main.py" line="23506" />
+        <location filename="../artisanlib/main.py" line="22590" />
         <source>Color</source>
         <translation>колір</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22591" />
         <source>Cupping</source>
         <translation>Купування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22592" />
         <source>Roaster</source>
         <translation>жаровня</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22593" />
         <source>Capacity</source>
         <translation>Ємність</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22579" />
+        <location filename="../artisanlib/main.py" line="22594" />
         <source>Operator</source>
         <translation>Оператор</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22580" />
+        <location filename="../artisanlib/main.py" line="22595" />
         <source>Organization</source>
         <translation>організація</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22581" />
+        <location filename="../artisanlib/main.py" line="22596" />
         <source>Drum Speed</source>
         <translation>Швидкість барабана</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22583" />
+        <location filename="../artisanlib/main.py" line="22598" />
         <source>Ground Color</source>
         <translation>Основний колір</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22584" />
+        <location filename="../artisanlib/main.py" line="22599" />
         <source>Color System</source>
         <translation>Система кольорів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22585" />
+        <location filename="../artisanlib/main.py" line="22600" />
         <source>Screen Min</source>
         <translation>Екран Мін</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22586" />
+        <location filename="../artisanlib/main.py" line="22601" />
         <source>Screen Max</source>
         <translation>Екран Макс</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22587" />
+        <location filename="../artisanlib/main.py" line="22602" />
         <source>Bean Temp</source>
         <translation>Темп. бобів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22588" />
+        <location filename="../artisanlib/main.py" line="22603" />
         <source>CHARGE ET</source>
         <translation>ЗАРЯД ЕТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22590" />
+        <location filename="../artisanlib/main.py" line="22605" />
         <source>TP Time</source>
         <translation>Час TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22591" />
+        <location filename="../artisanlib/main.py" line="22606" />
         <source>TP ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22592" />
+        <location filename="../artisanlib/main.py" line="22607" />
         <source>TP BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22593" />
+        <location filename="../artisanlib/main.py" line="22608" />
         <source>DRY Time</source>
         <translation>Час СУХІ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22594" />
+        <location filename="../artisanlib/main.py" line="22609" />
         <source>DRY ET</source>
         <translation>СУХИЙ ЕТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22595" />
+        <location filename="../artisanlib/main.py" line="22610" />
         <source>DRY BT</source>
         <translation>СУХИЙ БТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22597" />
+        <location filename="../artisanlib/main.py" line="22612" />
         <source>FCs ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22599" />
+        <location filename="../artisanlib/main.py" line="22614" />
         <source>FCe Time</source>
         <translation>Час FCe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22600" />
+        <location filename="../artisanlib/main.py" line="22615" />
         <source>FCe ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22601" />
+        <location filename="../artisanlib/main.py" line="22616" />
         <source>FCe BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22602" />
+        <location filename="../artisanlib/main.py" line="22617" />
         <source>SCs Time</source>
         <translation>Час SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22603" />
+        <location filename="../artisanlib/main.py" line="22618" />
         <source>SCs ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22619" />
         <source>SCs BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22605" />
+        <location filename="../artisanlib/main.py" line="22620" />
         <source>SCe Time</source>
         <translation>Час SCe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22606" />
+        <location filename="../artisanlib/main.py" line="22621" />
         <source>SCe ET</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22607" />
+        <location filename="../artisanlib/main.py" line="22622" />
         <source>SCe BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22609" />
+        <location filename="../artisanlib/main.py" line="22624" />
         <source>DROP ET</source>
         <translation>КРАПЛЕННЯ ЕТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22626" />
         <source>COOL Time</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22612" />
+        <location filename="../artisanlib/main.py" line="22627" />
         <source>COOL ET</source>
         <translation>КРУТИ ЕТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22628" />
         <source>COOL BT</source>
         <translation>КРУТИ BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22614" />
+        <location filename="../artisanlib/main.py" line="22629" />
         <source>Total Time</source>
         <translation>Загальний час</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22615" />
+        <location filename="../artisanlib/main.py" line="22630" />
         <source>Dry Phase Time</source>
         <translation>Час сухої фази</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22616" />
+        <location filename="../artisanlib/main.py" line="22631" />
         <source>Mid Phase Time</source>
         <translation>Час середньої фази</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22617" />
+        <location filename="../artisanlib/main.py" line="22632" />
         <source>Finish Phase Time</source>
         <translation>Час фази завершення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22618" />
+        <location filename="../artisanlib/main.py" line="22633" />
         <source>Dry Phase RoR</source>
         <translation>Суха фаза RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22619" />
+        <location filename="../artisanlib/main.py" line="22634" />
         <source>Mid Phase RoR</source>
         <translation>Середня фаза RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22620" />
+        <location filename="../artisanlib/main.py" line="22635" />
         <source>Finish Phase RoR</source>
         <translation>Фінішна фаза RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22621" />
+        <location filename="../artisanlib/main.py" line="22636" />
         <source>Dry Phase Delta BT</source>
         <translation>Суха фаза Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22622" />
+        <location filename="../artisanlib/main.py" line="22637" />
         <source>Mid Phase Delta BT</source>
         <translation>Середня фаза Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22638" />
         <source>Finish Phase Delta BT</source>
         <translation>Фінішна фаза Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22624" />
+        <location filename="../artisanlib/main.py" line="22639" />
         <source>Finish Phase Rise</source>
         <translation>Підйом фази завершення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22640" />
         <source>Total RoR</source>
         <translation>Загальна норма прибутку</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22626" />
+        <location filename="../artisanlib/main.py" line="22641" />
         <source>FCs RoR</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22627" />
+        <location filename="../artisanlib/main.py" line="22642" />
         <source>MET</source>
         <translation>МЕТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22629" />
+        <location filename="../artisanlib/main.py" line="22644" />
         <source>AUC Begin</source>
         <translation>Початок AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22630" />
+        <location filename="../artisanlib/main.py" line="22645" />
         <source>AUC Base</source>
         <translation>База AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22631" />
+        <location filename="../artisanlib/main.py" line="22646" />
         <source>Dry Phase AUC</source>
         <translation>Суха фаза AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22632" />
+        <location filename="../artisanlib/main.py" line="22647" />
         <source>Mid Phase AUC</source>
         <translation>Середня фаза AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22633" />
+        <location filename="../artisanlib/main.py" line="22648" />
         <source>Finish Phase AUC</source>
         <translation>Фінішна фаза AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22635" />
+        <location filename="../artisanlib/main.py" line="22650" />
         <source>Weight Out</source>
         <translation>Зниження ваги</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22637" />
+        <location filename="../artisanlib/main.py" line="22652" />
         <source>Defects Weight</source>
         <translation>Ваги дефектів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22638" />
+        <location filename="../artisanlib/main.py" line="22653" />
         <source>Defect Loss</source>
         <translation>Втрата дефекту</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22639" />
+        <location filename="../artisanlib/main.py" line="22654" />
         <source>Volume In</source>
         <translation>Обсяг в</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22640" />
+        <location filename="../artisanlib/main.py" line="22655" />
         <source>Volume Out</source>
         <translation>Вихід гучності</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22641" />
+        <location filename="../artisanlib/main.py" line="22656" />
         <source>Volume Gain</source>
         <translation>Приріст гучності</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22642" />
+        <location filename="../artisanlib/main.py" line="22657" />
         <source>Green Density</source>
         <translation>Зелена щільність</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22658" />
         <source>Roasted Density</source>
         <translation>Смажена Густота</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22644" />
+        <location filename="../artisanlib/main.py" line="22659" />
         <source>Moisture Greens</source>
         <translation>Волога зелень</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22645" />
+        <location filename="../artisanlib/main.py" line="22660" />
         <source>Moisture Roasted</source>
         <translation>Смажена волога</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22646" />
+        <location filename="../artisanlib/main.py" line="22661" />
         <source>Moisture Loss</source>
         <translation>Втрата вологи</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22647" />
+        <location filename="../artisanlib/main.py" line="22662" />
         <source>Organic Loss</source>
         <translation>Органічні втрати</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22648" />
+        <location filename="../artisanlib/main.py" line="22663" />
         <source>Ambient Humidity</source>
         <translation>Вологість навколишнього середовища</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22664" />
         <source>Ambient Pressure</source>
         <translation>Тиск навколишнього середовища</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22650" />
+        <location filename="../artisanlib/main.py" line="22665" />
         <source>Ambient Temperature</source>
         <translation>Температура навколишнього середовища</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24079" />
-        <location filename="../artisanlib/main.py" line="22652" />
+        <location filename="../artisanlib/main.py" line="24094" />
+        <location filename="../artisanlib/main.py" line="22667" />
         <source>Roasting Notes</source>
         <translation>Примітки до смаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24088" />
-        <location filename="../artisanlib/main.py" line="22653" />
+        <location filename="../artisanlib/main.py" line="24103" />
+        <location filename="../artisanlib/main.py" line="22668" />
         <source>Cupping Notes</source>
         <translation>Примітки до чашок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22654" />
+        <location filename="../artisanlib/main.py" line="22669" />
         <source>Heavy FC</source>
         <translation>Важкий ФК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22655" />
+        <location filename="../artisanlib/main.py" line="22670" />
         <source>Low FC</source>
         <translation>Низький FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22656" />
+        <location filename="../artisanlib/main.py" line="22671" />
         <source>Light Cut</source>
         <translation>Легкий виріз</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22657" />
+        <location filename="../artisanlib/main.py" line="22672" />
         <source>Dark Cut</source>
         <translation>Темний виріз</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22658" />
+        <location filename="../artisanlib/main.py" line="22673" />
         <source>Drops</source>
         <translation>краплі</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22659" />
+        <location filename="../artisanlib/main.py" line="22674" />
         <source>Oily</source>
         <translation>жирний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22660" />
+        <location filename="../artisanlib/main.py" line="22675" />
         <source>Uneven</source>
         <translation>Нерівний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22661" />
+        <location filename="../artisanlib/main.py" line="22676" />
         <source>Tipping</source>
         <translation>Чайові</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22662" />
+        <location filename="../artisanlib/main.py" line="22677" />
         <source>Scorching</source>
         <translation>Пекучий</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22663" />
+        <location filename="../artisanlib/main.py" line="22678" />
         <source>Divots</source>
         <translation>Дівоти</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22664" />
+        <location filename="../artisanlib/main.py" line="22679" />
         <source>Mode</source>
         <translation>Режим</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22665" />
+        <location filename="../artisanlib/main.py" line="22680" />
         <source>BTU Batch</source>
         <translation>BTU Пакет</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22681" />
         <source>BTU Batch per green kg</source>
         <translation>BTU Партія на зелений кг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22667" />
+        <location filename="../artisanlib/main.py" line="22682" />
         <source>CO2 Batch</source>
         <translation>Партія CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22668" />
+        <location filename="../artisanlib/main.py" line="22683" />
         <source>BTU Preheat</source>
         <translation>BTU Попередній нагрів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22669" />
+        <location filename="../artisanlib/main.py" line="22684" />
         <source>CO2 Preheat</source>
         <translation>CO2 Попередній нагрів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22670" />
+        <location filename="../artisanlib/main.py" line="22685" />
         <source>BTU BBP</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22671" />
+        <location filename="../artisanlib/main.py" line="22686" />
         <source>CO2 BBP</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22672" />
+        <location filename="../artisanlib/main.py" line="22687" />
         <source>BTU Cooling</source>
         <translation>BTU Охолодження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22673" />
+        <location filename="../artisanlib/main.py" line="22688" />
         <source>CO2 Cooling</source>
         <translation>Охолодження CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22674" />
+        <location filename="../artisanlib/main.py" line="22689" />
         <source>BTU Roast</source>
         <translation>Смаження BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22675" />
+        <location filename="../artisanlib/main.py" line="22690" />
         <source>BTU Roast per green kg</source>
         <translation>BTU Смаження на зелений кг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22676" />
+        <location filename="../artisanlib/main.py" line="22691" />
         <source>CO2 Roast</source>
         <translation>Смаження CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22677" />
+        <location filename="../artisanlib/main.py" line="22692" />
         <source>CO2 Batch per green kg</source>
         <translation>Партія CO2 на зелений кг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22678" />
+        <location filename="../artisanlib/main.py" line="22693" />
         <source>BTU LPG</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22679" />
+        <location filename="../artisanlib/main.py" line="22694" />
         <source>BTU NG</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22680" />
+        <location filename="../artisanlib/main.py" line="22695" />
         <source>BTU ELEC</source>
         <translation>BTU ЕЛЕКТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22681" />
+        <location filename="../artisanlib/main.py" line="22696" />
         <source>Efficiency Batch</source>
         <translation>Ефективність партії</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22682" />
+        <location filename="../artisanlib/main.py" line="22697" />
         <source>Efficiency Roast</source>
         <translation>Ефективність Смаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22683" />
+        <location filename="../artisanlib/main.py" line="22698" />
         <source>BBP Begin</source>
         <translation>Початок BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22686" />
+        <location filename="../artisanlib/main.py" line="22701" />
         <source>BBP Begin to Bottom Time</source>
         <translation>BBP від ​​початку до нижнього часу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22687" />
+        <location filename="../artisanlib/main.py" line="22702" />
         <source>BBP Bottom to CHARGE Time</source>
         <translation>BBP Нижній час до CHARGE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22688" />
+        <location filename="../artisanlib/main.py" line="22703" />
         <source>BBP Begin to Bottom RoR</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22689" />
+        <location filename="../artisanlib/main.py" line="22704" />
         <source>BBP Bottom to CHARGE RoR</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22691" />
+        <location filename="../artisanlib/main.py" line="22706" />
         <source>File Name</source>
         <translation>Ім'я файлу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23572" />
-        <location filename="../artisanlib/main.py" line="23520" />
-        <location filename="../artisanlib/main.py" line="23203" />
+        <location filename="../artisanlib/main.py" line="23587" />
+        <location filename="../artisanlib/main.py" line="23535" />
+        <location filename="../artisanlib/main.py" line="23218" />
         <source>Ranking Report</source>
         <translation>Рейтинговий звіт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23486" />
+        <location filename="../artisanlib/main.py" line="23501" />
         <source>Roast Ranking</source>
         <translation>Рейтинг смажених</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23740" />
+        <location filename="../artisanlib/main.py" line="23755" />
         <source>AVG</source>
         <translation>СЕР</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24094" />
-        <location filename="../artisanlib/main.py" line="24007" />
+        <location filename="../artisanlib/main.py" line="24109" />
+        <location filename="../artisanlib/main.py" line="24022" />
         <source>Roasting Report</source>
         <translation>Звіт про обсмажування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24008" />
+        <location filename="../artisanlib/main.py" line="24023" />
         <source>Date:</source>
         <translation>Дата:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24010" />
+        <location filename="../artisanlib/main.py" line="24025" />
         <source>Beans:</source>
         <translation>квасоля:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24012" />
+        <location filename="../artisanlib/main.py" line="24027" />
         <source>Weight:</source>
         <translation>вага:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24016" />
+        <location filename="../artisanlib/main.py" line="24031" />
         <source>Volume:</source>
         <translation>обсяг:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24018" />
+        <location filename="../artisanlib/main.py" line="24033" />
         <source>Roaster:</source>
         <translation>жаровня:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24020" />
+        <location filename="../artisanlib/main.py" line="24035" />
         <source>Operator:</source>
         <translation>Оператор:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24022" />
+        <location filename="../artisanlib/main.py" line="24037" />
         <source>Organization:</source>
         <translation>організація:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11665" />
-        <location filename="../artisanlib/main.py" line="24024" />
+        <location filename="../artisanlib/canvas.py" line="11671" />
+        <location filename="../artisanlib/main.py" line="24039" />
         <source>Cupping:</source>
         <translation>Купування:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24026" />
+        <location filename="../artisanlib/main.py" line="24041" />
         <source>Color:</source>
         <translation>колір:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24028" />
+        <location filename="../artisanlib/main.py" line="24043" />
         <source>Energy:</source>
         <translation>Енергія:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24030" />
+        <location filename="../artisanlib/main.py" line="24045" />
         <source>CO2:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24032" />
+        <location filename="../artisanlib/main.py" line="24047" />
         <source>CHARGE:</source>
         <translation>ЗАРЯД:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24034" />
+        <location filename="../artisanlib/main.py" line="24049" />
         <source>Size:</source>
         <translation>розмір:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24037" />
+        <location filename="../artisanlib/main.py" line="24052" />
         <source>Density:</source>
         <translation>Щільність:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24039" />
+        <location filename="../artisanlib/main.py" line="24054" />
         <source>Moisture:</source>
         <translation>вологість:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24041" />
+        <location filename="../artisanlib/main.py" line="24056" />
         <source>Ambient:</source>
         <translation>Ембіент:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24043" />
+        <location filename="../artisanlib/main.py" line="24058" />
         <source>TP:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24045" />
+        <location filename="../artisanlib/main.py" line="24060" />
         <source>DRY:</source>
         <translation>СУХИЙ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24047" />
+        <location filename="../artisanlib/main.py" line="24062" />
         <source>FCs:</source>
         <translation>ФК:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24049" />
+        <location filename="../artisanlib/main.py" line="24064" />
         <source>FCe:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24051" />
+        <location filename="../artisanlib/main.py" line="24066" />
         <source>SCs:</source>
         <translation>СК:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24053" />
+        <location filename="../artisanlib/main.py" line="24068" />
         <source>SCe:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24055" />
+        <location filename="../artisanlib/main.py" line="24070" />
         <source>DROP:</source>
         <translation>КРАПЛЯ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24057" />
+        <location filename="../artisanlib/main.py" line="24072" />
         <source>COOL:</source>
         <translation>КОЛО:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24059" />
+        <location filename="../artisanlib/main.py" line="24074" />
         <source>MET:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24061" />
+        <location filename="../artisanlib/main.py" line="24076" />
         <source>CM:</source>
         <translation>СМ:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24063" />
+        <location filename="../artisanlib/main.py" line="24078" />
         <source>Drying:</source>
         <translation>Сушка:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24065" />
+        <location filename="../artisanlib/main.py" line="24080" />
         <source>Maillard:</source>
         <translation>Майлард:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24067" />
+        <location filename="../artisanlib/main.py" line="24082" />
         <source>Finishing:</source>
         <translation>Оздоблення:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24069" />
+        <location filename="../artisanlib/main.py" line="24084" />
         <source>Cooling:</source>
         <translation>Охолодження:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24071" />
+        <location filename="../artisanlib/main.py" line="24086" />
         <source>Background:</source>
         <translation>фон:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24073" />
+        <location filename="../artisanlib/main.py" line="24088" />
         <source>Alarms:</source>
         <translation>Сигналізація:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24075" />
+        <location filename="../artisanlib/main.py" line="24090" />
         <source>RoR:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24077" />
+        <location filename="../artisanlib/main.py" line="24092" />
         <source>AUC:</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24085" />
+        <location filename="../artisanlib/main.py" line="24100" />
         <source>Events</source>
         <translation>Події</translation>
     </message>
@@ -6328,594 +6328,594 @@ END</source>
 </context><context>
     <name>HelpDlg</name>
     <message>
-        <location filename="../help/alarms_help.py" line="14" />
+        <location filename="../help/alarms_help.py" line="32" />
         <source>ALARMS</source>
         <translation>СИГНАЛІЗАЦІЯ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="18" />
+        <location filename="../help/alarms_help.py" line="36" />
         <source>Each alarm is only triggered once.
 Alarms are scanned in order from the top of the table to the bottom.</source>
         <translation>Кожна сигналізація спрацьовує лише один раз.
 Сигнали тривоги скануються в порядку від верхньої частини таблиці до нижньої.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Field</source>
         <translation>Поле</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="162" />
-        <location filename="../help/symbolic_help.py" line="151" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/symbolic_help.py" line="21" />
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="17" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="38" />
-        <location filename="../help/alarms_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="180" />
+        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="56" />
+        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Description</source>
         <translation>опис</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Nr</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Alarm number for reference.</source>
         <translation>Номер сигналізації для довідки.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Status</source>
         <translation>Статус</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Activate or Deactivate the alarm.</source>
         <translation>Увімкніть або вимкніть будильник.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>If Alarm</source>
         <translation>Якщо будильник</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>Alarm triggered only if the alarm with the given number was triggered before. Use 0 for no guard.</source>
         <translation>Сигнал спрацьовує, лише якщо сигнал із вказаним номером спрацьовував раніше. Використовуйте 0 для відсутності охорони.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>But Not</source>
         <translation>Але не</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>Alarm triggered only if the alarm with the given number was not triggered before. Use 0 for no guard.</source>
         <translation>Будильник спрацьовує, лише якщо сигнал із вказаним номером не спрацьовував раніше. Використовуйте 0 для відсутності охорони.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>From</source>
         <translation>Від</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>Alarm only triggered after the given event.</source>
         <translation>Будильник спрацьовує лише після даної події.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>Time</source>
         <translation>час</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>If not 00:00, alarm is triggered mm:ss after the event "From" happens.</source>
         <translation>Якщо не 00:00, тривога спрацьовує мм:сс після події «Від».</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>Source</source>
         <translation>Джерело</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>The observed temperature source.</source>
         <translation>Джерело спостережуваної температури.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Condition</source>
         <translation>Хвороба</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Alarm is triggered if source rises above or below the specified temperature.</source>
         <translation>Сигналізація спрацьовує, якщо температура джерела піднімається вище або нижче заданої температури.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>Temp</source>
         <translation>темп</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>The specified temperature limit.</source>
         <translation>Зазначена межа температури.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
+        <location filename="../help/eventsliders_help.py" line="55" />
         <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="19" />
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
-        <location filename="../help/alarms_help.py" line="61" />
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>Action</source>
         <translation>Дія</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>The action to be triggered if all conditions are fulfilled.</source>
         <translation>Дія, яка буде ініційована, якщо виконано всі умови.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="32" />
+        <location filename="../help/alarms_help.py" line="50" />
         <source>Commands for alarms with an action go here.  Anything after a &amp;#39;#&amp;#39; character is considered a comment and is ignored when processing the alarm.</source>
         <translation>Команди для тривог з дією йдуть тут. Будь-що після символу &amp;#&amp;#;39;#&amp;#; вважається коментарем і ігнорується під час обробки тривоги.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="53" />
         <source>ALARM CONFIGURATION OPTIONS</source>
         <translation>ПАРАМЕТРИ КОНФІГУРАЦІЇ СИГНАЛІЗАЦІЇ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/alarms_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/alarms_help.py" line="56" />
         <source>Option</source>
         <translation>Варіант</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Add</source>
         <translation>додати</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Adds a new alarm to the bottom of the table.</source>
         <translation>Додає нове нагадування внизу таблиці.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Insert</source>
         <translation>Вставка</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Inserts a new alarm above the selected alarm.</source>
         <translation>Вставляє новий будильник над вибраним будильником.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Deletes the selected alarm.</source>
         <translation>Видалення вибраного будильника.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy Table</source>
         <translation>Копіювати таблицю</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy the alarm table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Скопіюйте таблицю нагадувань у форматі, розділеному вкладками, у буфер обміну. Клацніть Option або ALT, щоб скопіювати табличний формат у буфер обміну.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>All On</source>
         <translation>Все включено</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>Enables all alarms.</source>
         <translation>Вмикає всі будильники.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>All Off</source>
         <translation>Все вимкнено</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>Disables all alarms.</source>
         <translation>Вимикає всі будильники.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load</source>
         <translation>навантаження</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load alarm definition from a file.</source>
         <translation>Завантажити визначення тривоги з файлу.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save</source>
         <translation>зберегти</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save the alarm definitions to a file.</source>
         <translation>Збережіть визначення нагадувань у файл.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clear</source>
         <translation>ясно</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clears all alarms from the table.</source>
         <translation>Очищає всі тривоги з таблиці.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Help</source>
         <translation>Довідка</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Opens this window.</source>
         <translation>Відкриває це вікно.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>Load from Profile</source>
         <translation>Завантажити з профілю</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>when ticked will replace the alarm table when loading a profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>якщо позначено, замінить таблицю нагадувань під час завантаження профілю на нагадування, збережені в профілі. Якщо в профілі немає нагадувань, таблицю нагадувань буде очищено.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>Load from Background</source>
         <translation>Завантажити з фону</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>when ticked will replace the alarm table when loading a background profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>якщо позначено, замінить таблицю нагадувань під час завантаження фонового профілю на нагадування, збережені в профілі. Якщо в профілі немає нагадувань, таблицю нагадувань буде очищено.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>PopUp TimeOut</source>
         <translation>Час очікування спливаючого вікна</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>A PopUp will automatically close after this time if the OK button has not been clicked.</source>
         <translation>Спливаюче вікно автоматично закриється після закінчення цього часу, якщо не було натиснуто кнопку OK.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="54" />
+        <location filename="../help/alarms_help.py" line="72" />
         <source>Alarm Actions</source>
         <translation>Дії тривоги</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="76" />
         <source>Enter the Command into the Description field of the Alarm.</source>
         <translation>Введіть команду в поле Опис будильника.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="20" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Command</source>
         <translation>Команда</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Meaning</source>
         <translation>Значення</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>Pop Up</source>
         <translation>Вискочити</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>&lt;text&gt;</source>
         <translation>&lt;текст&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>the text to  be displayed in the pop up</source>
         <translation>текст, який буде відображатися у спливаючому вікні</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>Call Program</source>
         <translation>Програма виклику</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>A program/script path (absolute or relative)</source>
         <translation>Шлях програми/сценарію (абсолютний або відносний)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>start an external program</source>
         <translation>запустити зовнішню програму</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>Event Button</source>
         <translation>Кнопка події</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>&lt;button number&gt;[&gt;&lt;value&gt;],..,&lt;button number&gt;[&gt;&lt;value&gt;]</source>
         <translation>&lt;номер кнопки&gt;[&gt;&lt;значення&gt;],..,&lt;номер кнопки&gt;[&gt;&lt;значення&gt;]</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>triggers the button optional overwriting the button value with &lt;value&gt; (eg. ‘1&gt;10,2,3&gt;100’); the button number comes from the Events Buttons configuration</source>
         <translation>активує кнопку, необов'язково перезаписуючи значення кнопки на &lt;значення&gt; (наприклад, «1&gt;10,2,3&gt;100»); номер кнопки береться з конфігурації кнопок подій</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>Slider &lt;1&gt;</source>
         <translation>Повзунок &lt;1&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
-        <location filename="../help/alarms_help.py" line="67" />
-        <location filename="../help/alarms_help.py" line="66" />
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="86" />
+        <location filename="../help/alarms_help.py" line="85" />
+        <location filename="../help/alarms_help.py" line="84" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>&lt;value&gt;</source>
         <translation>&lt;значення&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>set the slider for special event nr. 1 to the value</source>
         <translation>встановити повзунок для спеціальної події №. 1 до значення</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>Slider &lt;2&gt;</source>
         <translation>Повзунок &lt;2&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>set the slider for special event nr. 2 to the value</source>
         <translation>встановити повзунок для спеціальної події №. 2 до значення</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>Slider &lt;3&gt;</source>
         <translation>Повзунок &lt;3&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>set the slider for special event nr. 3 to the value</source>
         <translation>встановити повзунок для спеціальної події №. 3 до значення</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>Slider &lt;4&gt;</source>
         <translation>Повзунок &lt;4&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>set the slider for special event nr. 4 to the value</source>
         <translation>встановити повзунок для спеціальної події №. 4 до значення</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>START</source>
         <translation>ПОЧАТОК</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>trigger START</source>
         <translation>тригер START</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>DRY</source>
         <translation>СУХИЙ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>trigger the DRY event</source>
         <translation>ініціювати подію DRY</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>FCs</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>trigger the FCs event</source>
         <translation>ініціювати подію FCs</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>FCe</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>trigger the FCe event</source>
         <translation>ініціювати подію FCe</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>SCs</source>
         <translation>СЦ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>trigger the SCs event</source>
         <translation>ініціювати подію SCs</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>SCe</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>trigger the SCe event</source>
         <translation>ініціювати подію SCe</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>DROP</source>
         <translation>КРАПЛЯ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>trigger the DROP event</source>
         <translation>ініціювати подію DROP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>COOL END</source>
         <translation>КРУТИЙ КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>trigger the COOL END event</source>
         <translation>ініціювати подію COOL END</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>OFF</source>
         <translation>ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>trigger OFF</source>
         <translation>тригер ВИМК</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>CHARGE</source>
         <translation>ЗАРЯД</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>trigger the CHARGE event</source>
         <translation>ініціювати подію CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>RampSoak ON</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>turns PID on and switches to RampSoak mode</source>
         <translation>вмикає PID і перемикає режим RampSoak</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>RampSoak OFF</source>
         <translation>RampSoak ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>turns PID off and switches to manual mode</source>
         <translation>вимикає PID і перемикає в ручний режим</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>Set Canvas Color</source>
         <translation>Установити колір полотна</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>&lt;color&gt;</source>
         <translation>&lt;колір&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>sets the canvas to &lt;color&gt;, can be in hex format, e.g. "#ffaa55" or a color name, e.g. "blue"</source>
         <translation>встановлює для полотна &lt;колір&gt;, може бути у шістнадцятковому форматі, наприклад. "#ffaa55" або назва кольору, напр. "синій"</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>Reset Canvas Color</source>
         <translation>Скинути колір полотна</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>reset the canvas color to the color specified in Config&gt;&gt;Colors
 canvas color resets automatically at OFF</source>
         <translation>скинути колір полотна до кольору, указаного в Config&gt;&gt;Colors
 колір полотна автоматично скидається при ВИМК</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="14" />
+        <location filename="../help/programs_help.py" line="32" />
         <source>EXTERNAL PROGRAMS</source>
         <translation>ЗОВНІШНІ ПРОГРАМИ</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Link external programs that print temperature when called.  This allows to connect meters that use any program language.
 
 Artisan will start the program each sample period.  The program output must be to stdout (like when using print statements).  The program must exit and must not be persistent.</source>
@@ -6924,137 +6924,137 @@ Artisan will start the program each sample period.  The program output must be t
 Artisan запускатиме програму кожного зразкового періоду. Вихід програми має бути стандартним виведенням (як під час використання операторів друку). Програма має завершити роботу і не повинна бути постійною.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>If only one temperature is provided it will be interpreted as BT.  If more than one temperature is provided the values are order dependent with ET first and BT second.</source>
         <translation>Якщо вказано лише одну температуру, вона буде інтерпретована як BT. Якщо надано більше ніж одну температуру, значення залежать від порядку з ET першим і BT другим.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Data may also be provided to the "Program" extra devices.  Extra device "Program" are the first two values, typically ET and BT.  "Program 34" are the third and fourth values.  Up to 10 values may be supplied.</source>
         <translation>Дані також можуть надаватися на додаткові пристрої «Програми». "Програма" додаткового пристрою - це перші два значення, зазвичай ET і BT. «Програма 34» - це третє і четверте значення. Можна надати до 10 значень.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for single temperature (BT):
 "100.4" (note: "" not needed)</source>
         <translation>Приклад необхідного виведення з програми для однієї температури (BT):
 "100.4" (примітка: "" не потрібен)</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT)
 "200.4,100.4" (note: temperatures are separated by a comma "ET,BT")</source>
         <translation>Приклад необхідного виведення з програми для подвійної температури (ET,BT)
 "200.4,100.4" (примітка: температури розділені комою "ET,BT")</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT) and extra devices (Program and Program 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</source>
         <translation>Приклад необхідного виведення з програми для подвійної температури (ET, BT) і додаткових пристроїв (Програма та Програма 34)
 "200,4,100,4,312,4,345,6,299,0,275,5"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Example of a file written in Python called test.py:</source>
         <translation>Приклад файлу, написаного на Python під назвою test.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: print a string with two numbers separated by a comma</source>
         <translation>#comment: надрукувати рядок із двома числами, розділеними комою</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#!/usr/bin/env python</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>print("237.1,100.4")</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Note: In many cases the path to the Python or other language executatable should be provided along with the external program path.  On Windows it is  advised to enclose the paths with quotation marks if there are any spaces, and use forward slashes &amp;#39;/&amp;#39; in the path.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</source>
         <translation>Примітка. У багатьох випадках шлях до виконуваного файлу Python або іншої мови слід надавати разом із зовнішнім шляхом програми. У Windows рекомендується брати шляхи в лапки, якщо є пробіли, і використовувати косу риску &amp;#39;/&amp;#39; на шляху.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Under Output a script can be specified which is called per sample interval with 4 arguments, ET, BT, Background ET and Background BT</source>
         <translation> У розділі «Вихід» можна вказати сценарій, який викликається для інтервалу вибірки з 4 аргументами: ET, BT, Background ET і Background BT</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> the output script also called if Prog is not selected as input source</source>
         <translation> вихідний сценарій також викликається, якщо Prog не вибрано як джерело вхідних даних</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Example of a file written in Python called out.py:</source>
         <translation> Приклад файлу, написаного на Python під назвою out.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: adds the script arguments ET, BT, ETB, BTB to "/tmp/out.txt"</source>
         <translation>#comment: додає аргументи сценарію ET, BT, ETB, BTB до "/tmp/out.txt"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>import sys</source>
         <translation>імпорт сист</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>ET, BT, ETB, BTB = sys.argv[1:]</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>with open("/tmp/out.txt", "w+") as file:</source>
         <translation>з open("/tmp/out.txt", "w+") як файл:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="14" />
+        <location filename="../help/keyboardshortcuts_help.py" line="32" />
         <source>KEYBOARD SHORTCUTS</source>
         <translation>ГАРЯЧІ КЛАВІШИ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
         <source>Keys</source>
         <translation>Ключі</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="18" />
+        <location filename="../help/keyboardshortcuts_help.py" line="36" />
         <source>Turns ON/OFF Keyboard Shortcuts</source>
         <translation>Увімкнення/вимкнення комбінацій клавіш</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="19" />
+        <location filename="../help/keyboardshortcuts_help.py" line="37" />
         <source>Starts recording</source>
         <translation>Починає запис</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="20" />
+        <location filename="../help/keyboardshortcuts_help.py" line="38" />
         <source>Turns artisan OFF</source>
         <translation>Вимикає ремісничий режим</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="21" />
+        <location filename="../help/keyboardshortcuts_help.py" line="39" />
         <source>Turns artisan ON</source>
         <translation>Вмикає ремісника</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="22" />
+        <location filename="../help/keyboardshortcuts_help.py" line="40" />
         <source>When Keyboard Shortcuts are ON chooses the current button
 When Keyboard Shortcuts are OFF adds a custom event
 When Meter=NONE opens dialog to manually enter temperatures during roast
@@ -7065,1103 +7065,1103 @@ When ON starts recording</source>
 Коли увімкнено, починається запис.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="23" />
+        <location filename="../help/keyboardshortcuts_help.py" line="41" />
         <source>Change roast event key focus (when Keyboard Shortcuts are ON)</source>
         <translation>Змінити фокус клавіші події смаження (коли комбінації клавіш увімкнено)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="24" />
+        <location filename="../help/keyboardshortcuts_help.py" line="42" />
         <source>Move background (when sliders not visible or when Config&gt;&gt; Events&gt;&gt; Sliders tab&gt;&gt; Keyboard Control is not selected)</source>
         <translation>Перемістити фон (коли повзунки не видно або якщо не вибрано Config&gt;&gt; Events&gt;&gt; Sliders&gt;&gt; Control Keyboard Control)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="25" />
+        <location filename="../help/keyboardshortcuts_help.py" line="43" />
         <source>Autosave</source>
         <translation>Автозбереження</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="26" />
+        <location filename="../help/keyboardshortcuts_help.py" line="44" />
         <source>Autosave + RESET + START</source>
         <translation>Автозбереження + СКИДАННЯ + СТАРТ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="27" />
+        <location filename="../help/keyboardshortcuts_help.py" line="45" />
         <source>Toggle mouse cross lines</source>
         <translation>Перемикати перехресні лінії миші</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="28" />
+        <location filename="../help/keyboardshortcuts_help.py" line="46" />
         <source>Toggle auto axis mode between Roast, BBP+Roast and BBP</source>
         <translation>Перемикайте режим автоматичної осі між Roast, BBP+Roast і BBP</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="29" />
+        <location filename="../help/keyboardshortcuts_help.py" line="47" />
         <source>Toggle xy cursor mode (off/temp/delta)</source>
         <translation>Перемкнути режим курсора xy (вимк./темп./дельта)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="30" />
+        <location filename="../help/keyboardshortcuts_help.py" line="48" />
         <source>Toggle xy cursor clamp mode (off/BT/ET/BTB/ETB)</source>
         <translation>Перемкнути режим фіксації курсора xy (вимк./BT/ET/BTB/ETB)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="49" />
         <source>Toggle LCD cursor (off/profile/background)</source>
         <translation>Перемкнути РК-курсор (вимк./профіль/тло)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="32" />
+        <location filename="../help/keyboardshortcuts_help.py" line="50" />
         <source>Shows/Hides Controls</source>
         <translation>Показує/приховує елементи керування</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="33" />
+        <location filename="../help/keyboardshortcuts_help.py" line="51" />
         <source>Shows/Hides LCD Readings</source>
         <translation>Показує/приховує показання РК-дисплея</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="34" />
+        <location filename="../help/keyboardshortcuts_help.py" line="52" />
         <source>Shows/Hides Mini Event editor</source>
         <translation>Показує/приховує міні-редактор подій</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="53" />
         <source>Shows/Hides Event Buttons</source>
         <translation>Показує/приховує кнопки подій</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="36" />
+        <location filename="../help/keyboardshortcuts_help.py" line="54" />
         <source>Shows/Hides Extra Event Buttons</source>
         <translation>Показує/приховує кнопки додаткових подій</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="37" />
+        <location filename="../help/keyboardshortcuts_help.py" line="55" />
         <source>Shows/Hides Event Sliders</source>
         <translation>Показує/приховує повзунки подій</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="38" />
+        <location filename="../help/keyboardshortcuts_help.py" line="56" />
         <source>Toggle PID mode</source>
         <translation>Перемкнути режим PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="39" />
+        <location filename="../help/keyboardshortcuts_help.py" line="57" />
         <source>Load background profile</source>
         <translation>Завантажити фоновий профіль</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="40" />
+        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Remove background profile</source>
         <translation>Видалити фоновий профіль</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="41" />
+        <location filename="../help/keyboardshortcuts_help.py" line="59" />
         <source>Toggle foreground curves “show full”</source>
         <translation>Перемкнути криві переднього плану на «Показати повністю»</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="42" />
+        <location filename="../help/keyboardshortcuts_help.py" line="60" />
         <source>Toggle background curves “show full”</source>
         <translation>Перемкнути фонові криві на «показати повністю»</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="43" />
+        <location filename="../help/keyboardshortcuts_help.py" line="61" />
         <source>Load alarms
 (Expert and Standard modes)</source>
         <translation>Завантаження тривог
 (Режими «Експерт» та «Стандартний»)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="44" />
+        <location filename="../help/keyboardshortcuts_help.py" line="62" />
         <source>Changes Event Button Palettes
 (Can be disabled or enabled in Expert mode Config&gt;&gt; Events&gt;&gt; Palettes&gt;&gt; Switch Using Number Keys and Cmd)</source>
         <translation>Змінює палітри кнопок подій
 (Можна вимкнути або ввімкнути в режимі експерта: Налаштування &gt;&gt; Події &gt;&gt; Палітри &gt;&gt; Перемикання за допомогою цифрових клавіш та Cmd)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="45" />
+        <location filename="../help/keyboardshortcuts_help.py" line="63" />
         <source>Application ScreenShot
 (Expert and Standard modes)</source>
         <translation>Знімок екрана програми (режими «Експерт» та «Стандартний»)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="64" />
         <source>Desktop ScreenShot
 (Expert and Standard modes)</source>
         <translation>Знімок екрана робочого столу (режими «Експерт» та «Стандартний»)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="47" />
+        <location filename="../help/keyboardshortcuts_help.py" line="65" />
         <source>Quick Special Event Entry.  The keys q,w,e, and r correspond to special events 1,2,3 and 4. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Швидкий запис на особливу подію.  Клавіші q,w,e та r відповідають спеціальним подіям 1,2,3 та 4. Нове &lt;значення&gt; встановлюється за допомогою клавіші ENTER/RETURN. Останню цифру можна видалити за допомогою клавіші повернення.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="48" />
+        <location filename="../help/keyboardshortcuts_help.py" line="66" />
         <source>Quick PID SV Entry. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Швидкий вхід PID SV. Нове &lt;значення&gt; встановлюється за допомогою клавіші ENTER/RETURN. Останню цифру можна видалити за допомогою клавіші повернення.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="49" />
+        <location filename="../help/keyboardshortcuts_help.py" line="67" />
         <source>Fire custom event button action. Value is a two digit number indicating the button number.</source>
         <translation>Запустити дію кнопки спеціальної події. Значення — це двозначне число, що позначає номер кнопки.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="50" />
+        <location filename="../help/keyboardshortcuts_help.py" line="68" />
         <source>Full Screen Mode</source>
         <translation>Повноекранний режим</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="53" />
+        <location filename="../help/keyboardshortcuts_help.py" line="71" />
         <source>ADDITIONAL SHORTCUTS</source>
         <translation>ДОДАТКОВІ ЯРЛИКИ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Key/mouse stroke(s)</source>
         <translation>Натискання клавіш/миші</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Where</source>
         <translation>Де</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Additional Information</source>
         <translation>Додаткова інформація</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>⌘+F [Mac]
 CTRL+F [Win]</source>
         <translation>⌘+F [Mac]
 CTRL+F [Перемога]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Move cursor to the Search box</source>
         <translation>Перемістіть курсор до вікна пошуку</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Return/Enter key to execute the search</source>
         <translation>Клавіша Return/Enter для виконання пошуку</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Click on Roast Title</source>
         <translation>Натисніть на назву обсмаженого</translation>
     </message>
     <message>
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <location filename="../help/keyboardshortcuts_help.py" line="79" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Graph</source>
         <translation>Графік</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Open Roast Properties</source>
         <translation>Властивості відкритого обсмажування</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Double click on Roast Title</source>
         <translation>Двічі клацніть Roast Title</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Open the roast on the artisan platform</source>
         <translation>Відкрийте обсмажену страву на платформі для ремісничого приготування</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Requires an account on the artisan platform</source>
         <translation>Потрібен обліковий запис на платформі ремісника</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Double click on Background Profile Title</source>
         <translation>Двічі клацніть на фоновому заголовку профілю</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Graph &amp; Designer</source>
         <translation>Графік і дизайнер</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Toggle Show/Hide Background Profile</source>
         <translation>Перемикач Показати/Приховати фоновий профіль</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Only when a Background profile is loaded</source>
         <translation>Лише коли завантажено фоновий профіль</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>OPTION click on Background Profile Title  [Mac]
 ALT click on Background Profile Title [Win]</source>
         <translation>OPTION клацніть на Заголовок фонового профілю [Mac]
 ALT клацніть на Заголовок фонового профілю [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>Toggle Playback Events</source>
         <translation>Перемикати події відтворення</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Double click on Graph canvas</source>
         <translation>Двічі клацніть на полотні графіка</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Auto zoom out to show min and max of temperature curves
 Double click again to zoom in to original view</source>
         <translation>Автоматичне зменшення масштабу для відображення мінімальної та максимальної температурних кривих
 Двічі клацніть ще раз, щоб збільшити масштаб до початкового вигляду</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Right click on BT curve</source>
         <translation>Клацніть правою кнопкою миші на кривій BT</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Place or re-place events</source>
         <translation>Розмістіть або перемістіть події</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Right click on timer</source>
         <translation>Клацніть правою кнопкою миші на таймері</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Toggle super mode</source>
         <translation>Увімкнути суперрежим</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Right click on characteristics line below graph</source>
         <translation>Клацніть правою кнопкою миші на рядку характеристик під графіком</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Toggle set of characteristics displayed</source>
         <translation>Перемкнути набір характеристик, що відображаються</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Characteristics must be enabled in Config&gt;&gt; Statistics</source>
         <translation>Характеристики повинні бути включені в Config&gt;&gt; Statistics</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Click on artisan account button (when not red)</source>
         <translation>Натисніть кнопку облікового запису майстра (якщо вона не червона)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Toggle connect/disconnect to the artisan platform</source>
         <translation>Перемикання підключення/відключення до платформи ремісників</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Click on artisan account button (when it is red)</source>
         <translation>Натисніть кнопку облікового запису майстра (коли вона червона)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Sync the roast with the artisan platform</source>
         <translation>Синхронізуйте обсмажування з платформою ремісничого приготування</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>⌘ click on artisan account button [Mac]
 CTRL click on artisan account button [Win]</source>
         <translation>⌘ натисніть кнопку облікового запису artisan [Mac]
 CTRL натисніть кнопку облікового запису artisan [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>When connected to the platform, disconnect and clear credentials</source>
         <translation>Після підключення до платформи відключитися та очистити облікові дані</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>OPTION click on artisan account button [Mac]
 ALT click on artisan account button [Win]</source>
         <translation>OPTION клацніть на кнопці облікового запису artisan [Mac]
 ALT клацніть на кнопці облікового запису artisan [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>Generate email message with Artisan Logs</source>
         <translation>Створіть повідомлення електронної пошти за допомогою Artisan Logs</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>⌘+OPTION click on artisan account button [Mac]
 CTRL+ALT click on artisan account button [Win]</source>
         <translation>⌘+OPTION клацнути на кнопці облікового запису ремісника [Mac]
 CTRL+ALT клацнути на кнопці облікового запису ремісника [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>Toggle debug logging mode</source>
         <translation>Перемкнути режим журналювання налагодження</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>OPTION File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Win]</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>Sets roast properties to &lt;recent-roast&gt; without starting a new roast</source>
         <translation>Встановлює параметри смаження на &lt;recent-roast&gt; без запуску нового смаження</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Click on LCD</source>
         <translation>Натисніть на LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Hide or Show corresponding Curve</source>
         <translation>Приховати або показати відповідну криву</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>In OFF state this changes the Artisan Settings, in ON/START states the change is temporary until OFF state</source>
         <translation>У стані ВИМК. це змінює налаштування Artisan, у станах УВІМК./ПУСК зміна тимчасова до стану ВИМК.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Click on label in the Legend</source>
         <translation>Клацніть мітку в легенді</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Only in OFF state when the Legend is displayed</source>
         <translation>Лише у стані ВИМКНЕНО, коли відображається легенда</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>OPTION click &amp;#39;RESET&amp;#39; Button [Mac]
 ALT click &amp;#39;RESET&amp;#39; Button [Win]</source>
         <translation>OPTION натисніть &amp;#39;RESET&amp;#39; Кнопка [Mac]
 ALT натисніть &amp;#39;СКИНУТИ&amp;#39; Кнопка [Виграти]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>Detach IO Phidgets</source>
         <translation>Від'єднайте IO Phidgets</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>⌘ click &amp;#39;CONTROL&amp;#39; Button [Mac]
 CTRL click &amp;#39;CONTROL&amp;#39; Button [Win]</source>
         <translation>⌘ натисніть &amp;#39;CONTROL&amp;#39; Кнопка [Mac]
 CTRL натисніть &amp;#39;CONTROL&amp;#39; Кнопка [Виграти]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Toggle PID Standby on and off</source>
         <translation>Увімкніть і вимкніть режим очікування PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Device = Fuji or Delta</source>
         <translation>Пристрій = Fuji або Delta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Opens PID dialog</source>
         <translation>Відкриває діалогове вікно PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Device = Hottop</source>
         <translation>Пристрій = Hottop</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Toggle PID</source>
         <translation>Перемкнути PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Device = &lt;all others&gt;, Control enabled in Expert mode: Config&gt;&gt; Device</source>
         <translation>Пристрій = &lt;всі інші&gt;, Керування ввімкнено в режимі експерта: Конфігурація&gt;&gt; Пристрій</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>PLUS, MINUS</source>
         <translation>ПЛЮС, МІНУС</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>Increase or Decrease PID lookahead</source>
         <translation>Збільшення або зменшення попереднього перегляду ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>⌘+PLUS, ⌘+MINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Win]</source>
         <translation>⌘+ПЛЮС, ⌘+МІНУС [Mac]
 CTRL+SHIFT+ПЛЮС, CTRL+МІНУС [Перемога]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Increase or Decrease Graph Resolution %</source>
         <translation>Збільшити або зменшити роздільну здатність графіка %</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Same as Config&gt;&gt; Curves&gt;&gt; UI tab&gt;&gt; Graph % +/-</source>
         <translation>Те саме, що Config&gt;&gt; Curves&gt;&gt; Tab UI&gt;&gt; Graph % +/-</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Click on a custom Event</source>
         <translation>Натисніть на власну подію</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Select a custom Event</source>
         <translation>Виберіть власну подію</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Event time highlighted with vertical yellow line</source>
         <translation>Час події виділено вертикальною жовтою лінією</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Graph when Event selected</source>
         <translation>Графік, коли вибрано подію</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Increase or Decrease Event value</source>
         <translation>Збільшити або зменшити значення події</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>BACKSPACE</source>
         <translation>НАЗАД</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>Delete the selected Event</source>
         <translation>Видалити вибрану подію</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>ESC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>Deselect the custom Event</source>
         <translation>Скасуйте вибір власної події</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Any dialog</source>
         <translation>Будь-який діалог</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Closes the dialog</source>
         <translation>Закриває діалогове вікно</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Full-screen mode</source>
         <translation>Повноекранний режим</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Ends full-screen mode</source>
         <translation>Завершує повноекранний режим</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>ESC or SHIFT+SPACE</source>
         <translation>ESC або SHIFT+ПРОБІЛ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Graph / dashboard</source>
         <translation>Графік / інформаційна панель</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Toggles between graph and dashboard</source>
         <translation>Перемикається між графіком та інформаційною панеллю</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>TAB</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Graph when Sliders visible</source>
         <translation>Графік, коли видно повзунки</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Sequence slider select</source>
         <translation>Вибір повзунка послідовності</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be turned off (ENTER)</source>
         <translation>Потрібно ввімкнути керування клавіатурою в режимі експерта: Налаштування &gt;&gt; Події &gt;&gt; Повзунки
 Комбінації клавіш мають бути вимкнені (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>UP,DOWN,RIGHT,LEFT</source>
         <translation>ВГОРУ, ВНИЗ, ВПРАВО, ВЛІВО</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>Increment selected slider up or down by step amount</source>
         <translation>Збільшення вибраного повзунка вгору або вниз на величину кроку</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Win]</source>
         <translation>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Виграти]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>Increment selected slider up or down by 10</source>
         <translation>Збільште вибраний повзунок угору або вниз на 10</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>HOME,END</source>
         <translation>ДІМ, КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Set selected slider to minimum or maximum value</source>
         <translation>Установіть вибраний повзунок на мінімальне або максимальне значення</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Потрібно ввімкнути керування клавіатурою в режимі експерта: Налаштування &gt;&gt; Події &gt;&gt; Повзунки
 Комбінації клавіш мають бути вимкнені (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Click on timer</source>
         <translation>Натисніть таймер</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator
 (Expert mode)</source>
         <translation>Симулятор (режим експерта)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Toggle Pause/Continue Simulation</source>
         <translation>Перемикач «Призупинити/Продовжити моделювання».</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator speed may be changed while paused (hold shift  (1x), OPTION/ALT (2x) or COMMAND/CTRL (4x) on restart).</source>
         <translation>Швидкість симулятора можна змінювати під час паузи (утримуйте Shift (1x), OPTION/ALT (2x) або COMMAND/CTRL (4x) під час перезапуску).</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>OPTION Tools&gt;&gt;Simulator [Mac]
 ALT Tools&gt;&gt;Simulator [Win]</source>
         <translation>Інструменти OPTION&gt;&gt;Симулятор [Mac]
 Інструменти ALT&gt;&gt;Симулятор [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Graph/Simulator
 (Expert mode)</source>
         <translation>Графіка/Симулятор
 (Режим експерта)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Start or change Simulator speed to 2x mode</source>
         <translation>Запустіть або змініть швидкість симулятора на режим 2x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>⌘ Tools&gt;&gt;Simulator [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</source>
         <translation>⌘ Інструменти&gt;&gt;Симулятор [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>Start or change Simulator speed to 4x mode</source>
         <translation>Запустіть або змініть швидкість симулятора на режим 4x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>⌘+L [Mac]
 CTRL+L [Win]</source>
         <translation>⌘+L [Mac]
 CTRL+L [Перемога]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Roast Properties Roast tab
 (Expert and Standard modes)</source>
         <translation>Властивості обсмажування Вкладка «Обсмажування» (режими «Експерт» та «Стандарт»)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Open volume calculator</source>
         <translation>Відкрийте калькулятор об'єму</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>OPTION click Stock [Mac]
 ALT click Stock [Win]</source>
         <translation>OPTION натисніть Stock [Mac]
 Клацніть ALT Stock [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Roast Properties Roast tab</source>
         <translation>Властивості смаження Вкладка смаження</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Show inventory stock in alternate weight unit from artisan setting (imperial &lt;-&gt; metric)</source>
         <translation>Показувати запаси товару в альтернативній одиниці ваги з налаштувань ремісничого виробництва (імперська &lt;-&gt; метрична)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Requires a connection to the artisan platform</source>
         <translation>Потрібне підключення до платформи ремісників</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>OPTION click  &amp;#39;+&amp;#39;  button [Mac]
 ALT click  &amp;#39;+&amp;#39;  button [Win]</source>
         <translation>OPTION натисніть &amp;#39;+&amp;#39; кнопка [Mac]
 Натисніть ALT &amp;#39;+&amp;#39; кнопка [Виграти]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>Adds Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole, and Color Ground to the recent roast</source>
         <translation>До останнього обсмажування додається Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole і Color Ground</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>⌘+I [Mac]
 CTRL+I [Win]</source>
         <translation>⌘+I [Mac]
 CTRL+I [Виграти]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Adds scale weight to Green Weight field (same action as &amp;#39;in&amp;#39; button)</source>
         <translation>Додає вагу масштабу до поля «Зелена вага» (та сама дія, що й кнопка &amp;#39;в&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Requires a connected scale</source>
         <translation>Потрібні підключені ваги</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>⌘+O [Mac]
 CTRL+O [Win]</source>
         <translation>⌘+O [Mac]
 CTRL+O [перемога]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>Adds scale weight to Roasted Weight field (same action as &amp;#39;out&amp;#39; button)</source>
         <translation>Додає масштабну вагу до поля «Вага смаженого» (така сама дія, що й кнопка &amp;#39;out&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>⌘+P [Mac]
 CTRL+P [Win]</source>
         <translation>⌘+P [Mac]
 CTRL+P [Виграти]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>Clear accumulated scale weight preview display (same as clicking on the preview display)</source>
         <translation>Очистити дисплей попереднього перегляду накопиченої ваги (так само, як натиснути на екран попереднього перегляду)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Enter</source>
         <translation>Введіть</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Roast Properties Roast Tab
 Volume Calculator Unit, Green Unit  Weight or Roasted Unit Weight field</source>
         <translation>Властивості смаження Вкладка смаження
 Одиниця вимірювання об’єму, поле «Вага зеленої одиниці» або «Вага смаженої одиниці».</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Overwrite with current scale weight (same action as &amp;#39;unit&amp;#39;, &amp;#39;in&amp;#39;, &amp;#39;out&amp;#39; buttons)</source>
         <translation>Перезаписати поточною вагою шкали (та сама дія, що й кнопки &amp;#39;одиниця&amp;#39;, &amp;#39;вхід&amp;#39;, &amp;#39;вихід&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Roast Properties Roast tab
 Green Weight  or Roasted Weight field</source>
         <translation>Властивості смаження Вкладка смаження
 Поле Green Weight або Roasted Weight</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Overwrite with current scale weight</source>
         <translation>Перезаписати поточною вагою ваги</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>⌘+C [Mac]
 CTRL+C [Win]</source>
         <translation>⌘+C [Mac]
 CTRL+C [Перемога]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Roast Properties Data tab</source>
         <translation>Вкладка Roast Properties Data</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Copy table</source>
         <translation>Скопіюйте таблицю</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Click on Energy / CO2 result area</source>
         <translation>Клацніть область результатів Energy / CO2</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Roast Properties Energy tab</source>
         <translation>Вкладка «Властивості смаження» Енергія</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Toggle &amp;#39;per kg green coffee&amp;#39; result for Batch or Roast</source>
         <translation>Перемикач &amp;#39;на кг зеленої кави&amp;#39; результат для Batch або Roast</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>OPTION click &amp;#39;Copy Table&amp;#39; Button [Mac]
 ALT click &amp;#39;Copy Table&amp;#39; Button [Win]</source>
         <translation>OPTION натисніть &amp;#39;Копіювати таблицю&amp;#39; Кнопка [Mac]
 ALT натисніть &amp;#39;Копіювати таблицю&amp;#39; Кнопка [Виграти]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>Various</source>
         <translation>різноманітні</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>For various tables this copies the table in tabular form</source>
         <translation>Для різних таблиць це копіює таблицю в табличній формі</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Click on Home Icon
 While recording only</source>
         <translation>Натисніть піктограму «Домашня сторінка».
 Лише під час запису</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Navigation Toolbar</source>
         <translation>Панель інструментів навігації</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Toggle Zoom Follow (automatic panning)</source>
         <translation>Перемкнути Zoom Follow (автоматичне панорамування)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Zoom action while recording sets Follow ON</source>
         <translation>Дія масштабування під час запису встановлюється увімк</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Hold Shift+Option [Mac]
 Hold Shift+Alt [Win]</source>
         <translation>Утримуйте Shift+Option [Mac]
 Утримуйте Shift+Alt [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>When starting Artisan</source>
         <translation>Під час запуску Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Skip Settings Load</source>
         <translation>Пропустити завантаження параметрів</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>When quitting Artisan</source>
         <translation>При виході з Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>Skip Settings Save</source>
         <translation>Пропустити налаштування Зберегти</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>When opening a profile (.alog file)</source>
         <translation>Під час відкриття профілю (файл .alog)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>Skip creating settings cache and ask user to apply existing settings or settings from profile</source>
         <translation>Пропустіть створення кешу налаштувань і попросіть користувача застосувати наявні налаштування або налаштування з профілю</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="129" />
         <source>MENU SHORTCUTS</source>
         <translation>ЯРЛИКИ МЕНЮ</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
         <source>Menu</source>
         <translation>Меню</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>Open</source>
         <translation>відчинено</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
         <source>Save As...</source>
         <translation type="unfinished">Зберегти як...</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
         <source>Print</source>
         <translation>Роздрукувати</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Edit</source>
         <translation>Редагувати</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Cut</source>
         <translation>Вирізати</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
         <source>Copy</source>
         <translation>Копія</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
         <source>Paste</source>
         <translation>Вставити</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Roast</source>
         <translation>Смаження</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Open Roast Properties dialog</source>
         <translation>Відкрийте діалогове вікно Roast Properties</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
         <source>Open Profile Background dialog</source>
         <translation>Відкрити діалогове вікно «Тло профілю».</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Roast
 (Expert and Standard modes)</source>
         <translation>Обсмажування (режими «Експерт» та «Стандарт»)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Switch Profiles (Foreground&lt;=&gt;Background)</source>
         <translation>Перемикання профілів (передній план&lt;=&gt;фон)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Config
 (Expert mode)</source>
         <translation>Налаштування
 (Режим експерта)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Open Devices dialog</source>
         <translation>Відкрити діалогове вікно пристроїв</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
         <source>Open Curves dialog</source>
         <translation>Відкрити діалогове вікно «Криві».</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Config
 (Expert and Standard modes)</source>
         <translation>Конфігурація (режими «Експерт» та «Стандарт»)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Open Events dialog</source>
         <translation>Відкрити діалогове вікно Події</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
         <source>Open Alarms dialog</source>
         <translation>Відкрити діалогове вікно будильників</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
         <source>Open Axes dialog</source>
         <translation>Відкрити діалогове вікно «Осі».</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Tools
 (Expert mode)</source>
         <translation>Інструменти (режим експерта)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Analyzer Auto All</source>
         <translation>Аналізатор Авто Все</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
         <source>Analyzer Clear Results</source>
         <translation>Очистити результати аналізатора</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>View</source>
         <translation>Переглянути</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>Show/Hide Large Main LCDs</source>
         <translation>Показати/сховати великі головні РК-дисплеї</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
         <source>Toggle Full Screen Mode</source>
         <translation>Перемикання повноекранного режиму</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
         <source>Open QuickStart Guide in the system browser</source>
         <translation>Відкрийте Quick Start Guide у системному браузері</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="14" />
+        <location filename="../help/transposer_help.py" line="32" />
         <source>TRANSPOSER</source>
         <translation>ТРАНСПОЗИТОР</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="18" />
+        <location filename="../help/transposer_help.py" line="36" />
         <source>The Transposer allows to map the current profile w.r.t. the time and temperature axis by setting targets time and temperature at major events like yellow point (DRY END) or first crack (FC START) or for time transformations also by target phases duration. Temperature transformation are only applied to the bean temperature (BT) curve while time transformations are applied to the whole profile.
 
 Three different mapping methods are available to compute from the current profile and the given targets a resulting profile. The linear and quadratic mappings are continuous functions while the discrete option is defined stepwise between the given source/target pairs and extended at the borders
@@ -8174,12 +8174,12 @@ Pressing the "Apply" button applies the current computed mapping to the loaded p
 Натискання кнопки «Застосувати» застосовує поточне обчислене відображення до завантаженого профілю для перевірки. «Скидання» повертає початкову форму профілю. Якщо вийти з Transposer натиснути «OK», поточне відображення буде застосовано до профілю. Вихід із Transposer із «Скасуванням» повертає незмінний початково завантажений профіль.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="21" />
+        <location filename="../help/transposer_help.py" line="39" />
         <source>EXAMPLE 1: ADJUST TOTAL ROAST TIME</source>
         <translation>ПРИКЛАД 1: РЕГУЛЮВАННЯ ЗАГАЛЬНОГО ЧАСУ СМАЖЕННЯ</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="25" />
+        <location filename="../help/transposer_help.py" line="43" />
         <source>You might want to re-roast a profile, but extended/restricted to a total length of 10:00. 
 
 Load the profile and start the Transposer under Tools. Enter our target roast time of "10:00" minutes into the target DROP field under Time and select "linear" as mapping. Check the resulting times of the main events in the time tables last row, press "Apply" to view the transposed profile in the graph. If you are happy with the result, press "OK" and save the newly generated transposed profile such that you can use it as a template for future roasts.</source>
@@ -8188,12 +8188,12 @@ Load the profile and start the Transposer under Tools. Enter our target roast ti
 Завантажте профіль і запустіть Transposer в меню Tools. Введіть наш цільовий час смаження «10:00» хвилин у поле цільового DROP у розділі «Час» і виберіть «лінійний» як зіставлення. Перевірте отриманий час основних подій в останньому рядку таблиці часу, натисніть «Застосувати», щоб переглянути транспонований профіль на графіку. Якщо ви задоволені результатом, натисніть «OK» і збережіть щойно створений транспонований профіль, щоб використовувати його як шаблон для майбутніх печень.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="28" />
+        <location filename="../help/transposer_help.py" line="46" />
         <source>EXAMPLE 2: MAP BETWEEN TWO ROASTING MACHINES</source>
         <translation>ПРИКЛАД 2: КАРТА МІЖ ДВОМА СМАЖАЛЬНИМИ МАШИНАМИ</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="32" />
+        <location filename="../help/transposer_help.py" line="50" />
         <source>Transpose temperature readings from your smaller machine to your larger machine assuming on your larger machine the DRY and FC START events happen at different temperatures than on your smaller one.
 
 Load the profile recorded on the smaller machine and open the Transposer. Select the linear mapping and put the DRY and FC START target temperatures as observed on your larger machine into the into the corresponding fields under BT. Underneath the table you see the calculated symbolic formula that can be copy-pasted into the BT symbolic formula under Config &gt;&gt; Devices to adjust the computed mapping automatically while roasting on your smaller machine to see the temperature reading as you expect them on the larger machine.</source>
@@ -8202,1140 +8202,1140 @@ Load the profile recorded on the smaller machine and open the Transposer. Select
 Завантажте профіль, записаний на меншій машині, і відкрийте Transposer. Виберіть лінійне відображення та введіть цільові температури DRY і FC START, які спостерігаються на вашій більшій машині, у відповідні поля під BT. Під таблицею ви бачите обчислену символьну формулу, яку можна скопіювати в символьну формулу BT у розділі «Конфігурація» &gt;&gt; «Пристрої», щоб автоматично налаштувати обчислене відображення під час смаження на вашій меншій машині, щоб побачити показання температури, як ви очікуєте їх на більшій машині. .</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="14" />
+        <location filename="../help/eventsliders_help.py" line="32" />
         <source>EVENT CUSTOM SLIDERS</source>
         <translation>КОРИСТУВАЦЬКІ ПОВЗУНКИ ПОДІЙ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="17" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="35" />
         <source>Column</source>
         <translation>Колонка</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Event</source>
         <translation>Подія</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Hide or show the corresponding slider.</source>
         <translation>Приховати або показати відповідний повзунок.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="19" />
+        <location filename="../help/eventsliders_help.py" line="37" />
         <source>Perform an action on the slider release.</source>
         <translation>Виконайте дію з відпусканням повзунка.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="20" />
+        <location filename="../help/eventsliders_help.py" line="38" />
         <source>Command to perform, depends on the Action type. (&amp;#39;{}&amp;#39; is replaced by the slider value*Factor + Offset)</source>
         <translation>Команда для виконання залежить від типу дії. (&amp;#39;{}&amp;#39; замінюється значенням повзунка*Коефіцієнт + Зсув)</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset</source>
         <translation>Зсув</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset to be added to the Slider value (after scaling by Factor).</source>
         <translation>Зміщення, яке буде додано до значення повзунка (після масштабування за коефіцієнтом).</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Factor</source>
         <translation>Фактор</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Scale factor, Slider value is multiplied by this value.</source>
         <translation>Масштабний коефіцієнт, значення повзунка множиться на це значення.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Min</source>
         <translation>Хв</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Sets the minimum value for the range of the slider.</source>
         <translation>Встановлює мінімальне значення для діапазону повзунка.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Max</source>
         <translation>Макс</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Sets the maximum value for the range of the slider.</source>
         <translation>Встановлює максимальне значення для діапазону повзунка.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>Course</source>
         <translation>курс</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>When ticked the slider moves in steps of 10.</source>
         <translation>Якщо поставити прапорець, повзунок переміщується з кроком 10.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
+        <location filename="../help/eventsliders_help.py" line="44" />
         <source>Should be ticked when the slider&amp;#39;s value is a temperature to allow Artisan to properly scale the value between Centigrade and Fahrenheit.</source>
         <translation>Поставте прапорець, коли значення повзунка є температурою, щоб Artisan міг правильно масштабувати значення між градусами за Цельсієм і Фаренгейтом.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/energy_help.py" line="64" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Unit</source>
         <translation>одиниця</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Optional text used in annotations to the the units used for the slider value.</source>
         <translation>Додатковий текст, який використовується в анотаціях до одиниць, які використовуються для значення повзунка.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="90" />
-        <location filename="../help/eventsliders_help.py" line="30" />
+        <location filename="../help/eventbuttons_help.py" line="108" />
+        <location filename="../help/eventsliders_help.py" line="48" />
         <source>COMMANDS</source>
         <translation>КОМАНДИ</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by (value*factor + offset). In all slider command actions, but for IO, VOUT, S7 and RC Commands, the bound value is converted from a float to an int.
 </source>
         <translation>Примітка: "{}" можна використовувати як заповнювач, його буде замінено на (значення*фактор + зміщення). У всіх діях команд повзунка, крім команд IO, VOUT, S7 і RC, прив’язане значення перетворюється з числа з плаваючою точкою на значення int.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: The placeholders {ET}, {BT}, {time}, {ETB}, {BTB}, and {WEIGHTin} will be substituted by the current ET, BT, time, ET background, BT background value, and batch size (in g) in Serial/Artisan/CallProgram/MODBUS/S7/WebSocket commands
 </source>
         <translation>Примітка. Заповнювачі {ET}, {BT}, {time}, {ETB}, {BTB} і {WEIGHTin} буде замінено поточним ET, BT, часом, фоновим значенням ET, фоновим значенням BT і розміром партії. (у г) у командах Serial/Artisan/CallProgram/MODBUS/S7/WebSocket
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Примітка: команди можуть бути послідовними, розділеними крапками з комою, як у “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Примітка: у командах PHIDGET необов’язковий параметр &lt;sn&gt; має форму &lt;hub_serial&gt;[:&lt;hub_port&gt;], що дозволяє посилатися на певний Phidget HUB за його серійним номером і, за бажанням, вказуючи номер порту, до якого підключено адресований модуль .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in YOCTOPUCE commands, the optional parameters &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Примітка: у командах YOCTOPUCE додаткові параметри &lt;sn&gt; містять або серійний номер модуля, або його назву</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>Serial Command</source>
         <translation>Послідовна команда</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>ASCII serial command or binary a2b_uu(serial command)</source>
         <translation>Послідовна команда ASCII або двійковий a2b_uu (послідовна команда)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>Modbus Command</source>
         <translation>Команда Modbus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>variable holding the last value read via MODBUS</source>
         <translation>змінна, що містить останнє значення, прочитане через MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="276" />
-        <location filename="../help/eventbuttons_help.py" line="195" />
-        <location filename="../help/eventbuttons_help.py" line="175" />
-        <location filename="../help/eventbuttons_help.py" line="172" />
-        <location filename="../help/eventbuttons_help.py" line="144" />
-        <location filename="../help/eventbuttons_help.py" line="103" />
-        <location filename="../help/eventsliders_help.py" line="184" />
-        <location filename="../help/eventsliders_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="107" />
-        <location filename="../help/eventsliders_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="79" />
-        <location filename="../help/eventsliders_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="294" />
+        <location filename="../help/eventbuttons_help.py" line="213" />
+        <location filename="../help/eventbuttons_help.py" line="193" />
+        <location filename="../help/eventbuttons_help.py" line="190" />
+        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="121" />
+        <location filename="../help/eventsliders_help.py" line="202" />
+        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventsliders_help.py" line="58" />
         <source>sleep: add a delay of &lt;float&gt; seconds</source>
         <translation>сон: додайте затримку &lt;float&gt; секунд</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="177" />
-        <location filename="../help/eventbuttons_help.py" line="105" />
-        <location filename="../help/eventsliders_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="195" />
+        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventsliders_help.py" line="59" />
         <source>sets calling button to “pressed” if argument is 1 or True</source>
         <translation>встановлює кнопку виклику як «натиснуту», якщо аргумент дорівнює 1 або True</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="42" />
+        <location filename="../help/eventsliders_help.py" line="60" />
         <source>reads register from device deviceID using function 3 (Read Multiple Holding Registers). The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує регістр з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання). Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="108" />
-        <location filename="../help/eventsliders_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="126" />
+        <location filename="../help/eventsliders_help.py" line="61" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує 1 16-бітний регістр з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання), інтерпретованої як ціле число зі знаком. Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="109" />
-        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/eventbuttons_help.py" line="127" />
+        <location filename="../help/eventsliders_help.py" line="62" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує 1 16-бітний регістр з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання), інтерпретованої як BCD. Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="110" />
-        <location filename="../help/eventsliders_help.py" line="45" />
+        <location filename="../help/eventbuttons_help.py" line="128" />
+        <location filename="../help/eventsliders_help.py" line="63" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує 2 16-бітні регістри з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання), інтерпретованої як беззнакове ціле число. Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="111" />
-        <location filename="../help/eventsliders_help.py" line="46" />
+        <location filename="../help/eventbuttons_help.py" line="129" />
+        <location filename="../help/eventsliders_help.py" line="64" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує 2 16-бітні регістри з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання), інтерпретованої як ціле число зі знаком. Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="112" />
-        <location filename="../help/eventsliders_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="130" />
+        <location filename="../help/eventsliders_help.py" line="65" />
         <source>reads 2 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує 2 16-бітні регістри з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання), інтерпретованої як BCD. Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="113" />
-        <location filename="../help/eventsliders_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="131" />
+        <location filename="../help/eventsliders_help.py" line="66" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as float. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує 2 16-бітні регістри з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання), інтерпретованої як число з плаваючою комою. Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="114" />
-        <location filename="../help/eventsliders_help.py" line="49" />
+        <location filename="../help/eventbuttons_help.py" line="132" />
+        <location filename="../help/eventsliders_help.py" line="67" />
         <source>DEPRECATED: use writeSingle for MODBUS function 6 (int) or writeWord for function 16 (float)</source>
         <translation>ЗАСТАРЕЛО: використовуйте writeSingle для функції MODBUS 6 (інтелект) або writeWord для функції 16 (число з плаваючою комою)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="68" />
         <source>write coil: MODBUS function 5</source>
         <translation>запис котушки: функція MODBUS 5</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="69" />
         <source>write coils: MODBUS function 15</source>
         <translation>запис котушок: функція MODBUS 15</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source> </source>
         <translation />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="117" />
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="135" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source>mask write register: MODBUS function 22 or simulates function 22 with function 6 and the given value value</source>
         <translation>Регістр запису маски: функція MODBUS 22 або імітує функцію 22 з функцією 6 та заданим значенням value</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="118" />
-        <location filename="../help/eventsliders_help.py" line="53" />
+        <location filename="../help/eventbuttons_help.py" line="136" />
+        <location filename="../help/eventsliders_help.py" line="71" />
         <source>write registers: MODBUS function 16</source>
         <translation>регістри запису: функція MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="54" />
+        <location filename="../help/eventsliders_help.py" line="72" />
         <source>write 16bit BCD encoded value to register of device with deviceID </source>
         <translation>записує 16-бітове значення, закодоване двозначно-десятково (BCD), до регістру пристрою з ідентифікатором пристрою</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="120" />
-        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="138" />
+        <location filename="../help/eventsliders_help.py" line="73" />
         <source>write 32bit float to two 16bit int registers: MODBUS function 16</source>
         <translation>записати 32-розрядний float у два 16-розрядні регістри int: функція MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="121" />
-        <location filename="../help/eventsliders_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="139" />
+        <location filename="../help/eventsliders_help.py" line="74" />
         <source>write 32bit integer to two 16bit int registers: MODBUS function 16</source>
         <translation>запис 32-бітного цілого числа до двох 16-бітних регістрів int: функція MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="75" />
         <source>write 16bit integer to a single 16bit register: MODBUS function 6 (int)</source>
         <translation>запис 16-бітного цілого числа в один 16-бітний регістр: функція MODBUS 6 (int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>DTA Command</source>
         <translation>Команда DTA</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. </source>
         <translation>Вставте адресу даних: значення, напр. 4701:1000 і sv дорівнює 100.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Завжди множте на 10, якщо значення Одиниця: 0,1 / пр. 4719:0 припиняє нагрівання</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="59" />
+        <location filename="../help/eventsliders_help.py" line="77" />
         <source>start and external program</source>
         <translation>запуск і зовнішня програма</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>Hottop Heater</source>
         <translation>Нагрівач гарячої поверхні</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>sets heater to value</source>
         <translation>встановлює значення нагрівача</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>Hottop Fan</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>sets fan to value</source>
         <translation>встановлює вентилятор на значення</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>Hottop Command</source>
         <translation>Команда Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>with n={0 ,1},h={0,..100},f={0,..10}</source>
         <translation>з n={0 ,1},h={0,..100},f={0,..10}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="156" />
-        <location filename="../help/eventsliders_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="174" />
+        <location filename="../help/eventsliders_help.py" line="81" />
         <source>Fuji Command</source>
         <translation>Команда Фудзі</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PWM Command</source>
         <translation>Команда PWM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PHIDGET PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>Вихід ШІМ PHIDGET: &lt;значення&gt; в [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="158" />
-        <location filename="../help/eventsliders_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="176" />
+        <location filename="../help/eventsliders_help.py" line="83" />
         <source>PHIDGET PWM Frequency: &lt;value&gt; in Hz</source>
         <translation>Частота ШІМ PHIDGET: &lt;значення&gt; у Гц</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="159" />
-        <location filename="../help/eventsliders_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="84" />
         <source>PHIDGET PWM Output: toggles &lt;channel&gt;</source>
         <translation>Вихід ШІМ PHIDGET: перемикає &lt;канал&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="160" />
-        <location filename="../help/eventsliders_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="178" />
+        <location filename="../help/eventsliders_help.py" line="85" />
         <source>PHIDGET PWM Output: turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>Вихід ШІМ PHIDGET: увімкніть &lt;канал&gt; на &lt;мілісекунд&gt; мілісекунд</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="68" />
+        <location filename="../help/eventsliders_help.py" line="86" />
         <source>PHIDGET HUB PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>Вихід PWM PHIDGET HUB: &lt;значення&gt; в [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="69" />
+        <location filename="../help/eventsliders_help.py" line="87" />
         <source>PHIDGET HUB PWM Output: toggles &lt;channel&gt;</source>
         <translation>Вихід PWM PHIDGET HUB: перемикає &lt;канал&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="70" />
+        <location filename="../help/eventsliders_help.py" line="88" />
         <source>PHIDGET HUB PWM Output:  turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>ШІМ-вихід PHIDGET HUB: увімкніть &lt;канал&gt; на &lt;мілі&gt; мілісекунд</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="164" />
-        <location filename="../help/eventsliders_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="182" />
+        <location filename="../help/eventsliders_help.py" line="89" />
         <source>YOCTOPUCE PWM Output: PWM running state</source>
         <translation>Вихід ШІМ YOCTOPUCE: робочий стан ШІМ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="165" />
-        <location filename="../help/eventsliders_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="183" />
+        <location filename="../help/eventsliders_help.py" line="90" />
         <source>YOCTOPUCE PWM Output: set PWM frequency to f (Hz)</source>
         <translation>YOCTOPUCE PWM Output: встановіть частоту ШІМ на f (Гц)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="166" />
-        <location filename="../help/eventsliders_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventsliders_help.py" line="91" />
         <source>YOCTOPUCE PWM Output: set PWM period with the duty cycle in % as a float [0.0-100.0]</source>
         <translation>YOCTOPUCE PWM Output: встановіть період ШІМ із шпаруватістю у % як плаваюче значення [0,0-100,0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="167" />
-        <location filename="../help/eventsliders_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="185" />
+        <location filename="../help/eventsliders_help.py" line="92" />
         <source>YOCTOPUCE PWM Output: changes progressively the PWM to the specified value over the given time interval</source>
         <translation>YOCTOPUCE PWM Output: поступово змінює ШІМ до заданого значення протягом заданого інтервалу часу</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>VOUT Command</source>
         <translation>Команда VOUT</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for r5V and r=10 for 10V)</source>
         <translation>для модулів PHIDGET OUTPUT: встановлює діапазон напруги (r=5 для r5V і r=10 для 10V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="169" />
-        <location filename="../help/eventsliders_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="187" />
+        <location filename="../help/eventsliders_help.py" line="94" />
         <source>for PHIDGET OUTPUT modules: set analog output channel n to output voltage value v in V (eg. 5.5 for 5.5V)</source>
         <translation>для модулів PHIDGET OUTPUT: встановіть аналоговий вихідний канал n на значення вихідної напруги v у В (наприклад, 5,5 для 5,5 В)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="170" />
-        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="188" />
+        <location filename="../help/eventsliders_help.py" line="95" />
         <source>for YOCTOPUCE VOLTAGE OUT modules with c the channel (1 or 2),v the voltage as float [0.0-10.0]</source>
         <translation>для модулів YOCTOPUCE VOLTAGE OUT з c каналом (1 або 2), v напруга як плаваюча [0,0-10,0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="171" />
-        <location filename="../help/eventsliders_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventsliders_help.py" line="96" />
         <source>for YOCTOPUCE CURRENT OUT modules with c the current as float [3.0-21.0]</source>
         <translation>для модулів YOCTOPUCE CURRENT OUT з поточним значенням c [3,0-21,0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>IO Command</source>
         <translation>Команда IO</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="126" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="144" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>PHIDGET Binary Output: switches channel c off (b=0) and on (b=1)</source>
         <translation>Двійковий вихід PHIDGET: вимикає канал c (b=0) і вмикає (b=1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="127" />
-        <location filename="../help/eventsliders_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="145" />
+        <location filename="../help/eventsliders_help.py" line="99" />
         <source>PHIDGET Binary Output: toggles channel c</source>
         <translation>Двійковий вихід PHIDGET: перемикає канал c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="128" />
-        <location filename="../help/eventsliders_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="146" />
+        <location filename="../help/eventsliders_help.py" line="100" />
         <source>PHIDGET Binary Output: sets the output of channel c to on for time t in milliseconds</source>
         <translation>Двійковий вихід PHIDGET: вмикає вихід каналу c на час t у мілісекундах</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="129" />
-        <location filename="../help/eventsliders_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="147" />
+        <location filename="../help/eventsliders_help.py" line="101" />
         <source>PHIDGET Voltage Output: sets voltage output of channel c to v (float)</source>
         <translation>Вихідна напруга PHIDGET: встановлює вихідну напругу каналу c на v (плаваюче)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="130" />
-        <location filename="../help/eventsliders_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="102" />
         <source>PHIDGET DCMotor: sets acceleration of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: встановлює прискорення каналу c на v (плаваюче)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="131" />
-        <location filename="../help/eventsliders_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="149" />
+        <location filename="../help/eventsliders_help.py" line="103" />
         <source>PHIDGET DCMotor: sets target velocity of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: встановлює цільову швидкість каналу c на v (плаваюче)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="132" />
-        <location filename="../help/eventsliders_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="150" />
+        <location filename="../help/eventsliders_help.py" line="104" />
         <source>PHIDGET DCMotor: sets current limit of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: встановлює поточне обмеження каналу c на v (плаваюче)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="133" />
-        <location filename="../help/eventsliders_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="151" />
+        <location filename="../help/eventsliders_help.py" line="105" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module on</source>
         <translation>Релейний вихід YOCTOPUCE: увімкніть канал c релейного модуля</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="134" />
-        <location filename="../help/eventsliders_help.py" line="88" />
+        <location filename="../help/eventbuttons_help.py" line="152" />
+        <location filename="../help/eventsliders_help.py" line="106" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module off</source>
         <translation>Релейний вихід YOCTOPUCE: вимкніть канал c релейного модуля</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="135" />
-        <location filename="../help/eventsliders_help.py" line="89" />
+        <location filename="../help/eventbuttons_help.py" line="153" />
+        <location filename="../help/eventsliders_help.py" line="107" />
         <source>YOCTOPUCE Relay Output: switches channel c of the relay module off (b=0) and on (b=1)</source>
         <translation>Релейний вихід YOCTOPUCE: вимикає канал c релейного модуля (b=0) і вмикає (b=1)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="136" />
-        <location filename="../help/eventsliders_help.py" line="90" />
+        <location filename="../help/eventbuttons_help.py" line="154" />
+        <location filename="../help/eventsliders_help.py" line="108" />
         <source>YOCTOPUCE Relay Output: toggle the state of channel c</source>
         <translation>Релейний вихід YOCTOPUCE: перемикання стану каналу c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="137" />
-        <location filename="../help/eventsliders_help.py" line="91" />
+        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventsliders_help.py" line="109" />
         <source>YOCTOPUCE Relay Output: pulse the channel c on after a delay of delay milliseconds for the duration of duration milliseconds</source>
         <translation>Релейний вихід YOCTOPUCE: увімкніть канал c після затримки мілісекунд затримки на тривалість мілісекунд</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="138" />
-        <location filename="../help/eventsliders_help.py" line="92" />
+        <location filename="../help/eventbuttons_help.py" line="156" />
+        <location filename="../help/eventsliders_help.py" line="110" />
         <source>YOCTOPUCE resets the power counter of the Yocto-Watt module</source>
         <translation>YOCTOPUCE скидає лічильник потужності модуля Yocto-Watt</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="139" />
-        <location filename="../help/eventsliders_help.py" line="93" />
+        <location filename="../help/eventbuttons_help.py" line="157" />
+        <location filename="../help/eventsliders_help.py" line="111" />
         <source>move slider c to value v</source>
         <translation>перемістіть повзунок c до значення v</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="140" />
-        <location filename="../help/eventsliders_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="158" />
+        <location filename="../help/eventsliders_help.py" line="112" />
         <source>switches PHIDGET Binary Output channel c off (b=0) and on (b=1) and sets button i to pressed or normal depending on the value b</source>
         <translation>вимикає (b=0) і вмикає (b=1) канал c двійкового виводу PHIDGET і встановлює кнопку i на натиснуту або звичайну залежно від значення b</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="277" />
-        <location filename="../help/eventbuttons_help.py" line="176" />
-        <location filename="../help/eventbuttons_help.py" line="141" />
-        <location filename="../help/eventbuttons_help.py" line="104" />
-        <location filename="../help/eventsliders_help.py" line="95" />
+        <location filename="../help/eventbuttons_help.py" line="295" />
+        <location filename="../help/eventbuttons_help.py" line="194" />
+        <location filename="../help/eventbuttons_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="122" />
+        <location filename="../help/eventsliders_help.py" line="113" />
         <source>sets button i to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>встановлює кнопку i як натиснуту, якщо значення b дорівнює так, істина, t або 1, інакше як нормальне</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="142" />
-        <location filename="../help/eventsliders_help.py" line="96" />
+        <location filename="../help/eventbuttons_help.py" line="160" />
+        <location filename="../help/eventsliders_help.py" line="114" />
         <source>sets button to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>встановлює кнопку як натиснуту, якщо значення b дорівнює «так», «істина», t або 1, інакше — як «звичайне».</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="279" />
-        <location filename="../help/eventbuttons_help.py" line="228" />
-        <location filename="../help/eventbuttons_help.py" line="178" />
-        <location filename="../help/eventbuttons_help.py" line="143" />
-        <location filename="../help/eventbuttons_help.py" line="106" />
-        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventbuttons_help.py" line="297" />
+        <location filename="../help/eventbuttons_help.py" line="246" />
+        <location filename="../help/eventbuttons_help.py" line="196" />
+        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventsliders_help.py" line="115" />
         <source>toggles the state of the button</source>
         <translation>перемикає стан кнопки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="145" />
-        <location filename="../help/eventsliders_help.py" line="99" />
+        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventsliders_help.py" line="117" />
         <source>sends integer &lt;value&gt; to &lt;target&gt; register specified by as byte in hex notation like “fa” via the Santoker Network protocol</source>
         <translation>надсилає ціле число &lt;value&gt; до регістру &lt;target&gt;, визначеного як байт у шістнадцятковій нотації, наприклад «fa», через мережевий протокол Santoker</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="146" />
-        <location filename="../help/eventsliders_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="164" />
+        <location filename="../help/eventsliders_help.py" line="118" />
         <source>sends &lt;value&gt; to &lt;target&gt; via the Kaleido Serial or Network protocol</source>
         <translation>надсилає &lt;value&gt; до &lt;target&gt; через послідовний або мережевий протокол Kaleido</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="147" />
-        <location filename="../help/eventsliders_help.py" line="101" />
+        <location filename="../help/eventbuttons_help.py" line="165" />
+        <location filename="../help/eventsliders_help.py" line="119" />
         <source>sends &lt;cmd&gt; (1byte in HEX) and optional &lt;value&gt; (0-65535) and &lt;param&gt; (0-255) to Orbiter</source>
         <translation>надсилає &lt;cmd&gt; (1 байт у шістнадцятковому форматі) та необов'язкові &lt;value&gt; (0-65535) та &lt;param&gt; (0-255) до Orbiter</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="148" />
-        <location filename="../help/eventsliders_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="166" />
+        <location filename="../help/eventsliders_help.py" line="120" />
         <source>sends &lt;msg&gt; to the BLE connected RoastSeeNEXT device</source>
         <translation>надсилає &lt;msg&gt; на пристрій RoastSeeNEXT, підключений до BLE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="149" />
-        <location filename="../help/eventsliders_help.py" line="103" />
+        <location filename="../help/eventbuttons_help.py" line="167" />
+        <location filename="../help/eventsliders_help.py" line="121" />
         <source>sends &lt;target&gt; command like ‘heat’ and ‘fan’, with optional int &lt;value&gt;</source>
         <translation>надсилає команду &lt;target&gt;, наприклад, «heat» та «fan», з необов'язковим цілочисельним &lt;value&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="150" />
-        <location filename="../help/eventsliders_help.py" line="104" />
+        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventsliders_help.py" line="122" />
         <source>switches Shelly plug number &lt;n&gt; ON if b is true or 1, and OFF otherwise</source>
         <translation>вмикає штекер Shelly номер &lt;n&gt;, якщо b дорівнює true або 1, і вимикає інакше</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="151" />
-        <location filename="../help/eventsliders_help.py" line="105" />
+        <location filename="../help/eventbuttons_help.py" line="169" />
+        <location filename="../help/eventsliders_help.py" line="123" />
         <source>converts the given data to JSON and publishes it on the MQTT server to the given topic</source>
         <translation>конвертує надані дані в JSON та публікує їх на сервері MQTT у заданій темі</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>S7 Command</source>
         <translation>Команда S7</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>variable holding the last value read via S7</source>
         <translation>змінна, що містить останнє значення, прочитане через S7</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="278" />
-        <location filename="../help/eventsliders_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="108" />
+        <location filename="../help/eventbuttons_help.py" line="296" />
+        <location filename="../help/eventsliders_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="126" />
         <source>sets calling button to “pressed” if argument evaluates to 1 or True</source>
         <translation>встановлює кнопку виклику як «натиснуту», якщо аргумент має значення 1 або True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="179" />
-        <location filename="../help/eventsliders_help.py" line="109" />
+        <location filename="../help/eventbuttons_help.py" line="197" />
+        <location filename="../help/eventsliders_help.py" line="127" />
         <source>read bool from S7 DB</source>
         <translation>читати bool з S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="180" />
-        <location filename="../help/eventsliders_help.py" line="110" />
+        <location filename="../help/eventbuttons_help.py" line="198" />
+        <location filename="../help/eventsliders_help.py" line="128" />
         <source>read int from S7 DB</source>
         <translation>читати int з S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="181" />
-        <location filename="../help/eventsliders_help.py" line="111" />
+        <location filename="../help/eventbuttons_help.py" line="199" />
+        <location filename="../help/eventsliders_help.py" line="129" />
         <source>read float from S7 DB</source>
         <translation>читати float з S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="182" />
-        <location filename="../help/eventsliders_help.py" line="112" />
+        <location filename="../help/eventbuttons_help.py" line="200" />
+        <location filename="../help/eventsliders_help.py" line="130" />
         <source>write bool to S7 DB</source>
         <translation>записати bool до S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="183" />
-        <location filename="../help/eventsliders_help.py" line="113" />
+        <location filename="../help/eventbuttons_help.py" line="201" />
+        <location filename="../help/eventsliders_help.py" line="131" />
         <source>write int to S7 DB</source>
         <translation>записати int до S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="114" />
+        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="132" />
         <source>write float to S7 DB</source>
         <translation>записати float до S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventsliders_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventsliders_help.py" line="133" />
         <source>Aillio R1 Heater</source>
         <translation>Обігрівач Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventsliders_help.py" line="134" />
         <source>Aillio R1 Fan</source>
         <translation>Вентилятор Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>Aillio R1 Drum</source>
         <translation>Барабан Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>sets drum speed to value</source>
         <translation>встановлює значення швидкості барабана</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>Artisan Command</source>
         <translation>Реміснича команда</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="192" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="210" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>enables/disables alarms</source>
         <translation>вмикає/вимикає будильники</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="191" />
-        <location filename="../help/eventsliders_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="209" />
+        <location filename="../help/eventsliders_help.py" line="137" />
         <source>enables/disables alarm number n</source>
         <translation>вмикає/вимикає номер тривоги n</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="193" />
-        <location filename="../help/eventsliders_help.py" line="120" />
+        <location filename="../help/eventbuttons_help.py" line="211" />
+        <location filename="../help/eventsliders_help.py" line="138" />
         <source>enables/disables autoCHARGE</source>
         <translation>вмикає/вимикає автозаряд</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="194" />
-        <location filename="../help/eventsliders_help.py" line="121" />
+        <location filename="../help/eventbuttons_help.py" line="212" />
+        <location filename="../help/eventsliders_help.py" line="139" />
         <source>enables/disables autoDROP</source>
         <translation>вмикає/вимикає автовипад</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="196" />
-        <location filename="../help/eventsliders_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="214" />
+        <location filename="../help/eventsliders_help.py" line="141" />
         <source>tare channel &lt;int&gt; with 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</source>
         <translation>канал тарування &lt;int&gt; з 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="197" />
-        <location filename="../help/eventsliders_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="215" />
+        <location filename="../help/eventsliders_help.py" line="142" />
         <source>turns PID on</source>
         <translation>вмикає PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="198" />
-        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventbuttons_help.py" line="216" />
+        <location filename="../help/eventsliders_help.py" line="143" />
         <source>turns PID off</source>
         <translation>вимикає PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="199" />
-        <location filename="../help/eventsliders_help.py" line="126" />
+        <location filename="../help/eventbuttons_help.py" line="217" />
+        <location filename="../help/eventsliders_help.py" line="144" />
         <source>toggles the PID state</source>
         <translation>перемикає стан PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="200" />
-        <location filename="../help/eventsliders_help.py" line="127" />
+        <location filename="../help/eventbuttons_help.py" line="218" />
+        <location filename="../help/eventsliders_help.py" line="145" />
         <source>sets PID mode to 0: manual, 1: RS, 2: background follow</source>
         <translation>встановлює режим PID на 0: ручний, 1: RS, 2: фоновий режим</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="201" />
-        <location filename="../help/eventsliders_help.py" line="128" />
+        <location filename="../help/eventbuttons_help.py" line="219" />
+        <location filename="../help/eventsliders_help.py" line="146" />
         <source>sets the p-i-d parameters of the PID</source>
         <translation>встановлює параметри p-i-d PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="202" />
-        <location filename="../help/eventsliders_help.py" line="129" />
+        <location filename="../help/eventbuttons_help.py" line="220" />
+        <location filename="../help/eventsliders_help.py" line="147" />
         <source>sets the beta and gamma parameters of the PID</source>
         <translation>встановлює бета- та гамма-параметри ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="208" />
-        <location filename="../help/eventsliders_help.py" line="130" />
+        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventsliders_help.py" line="148" />
         <source>increases or decreases the current target SV value by &lt;float&gt;</source>
         <translation>збільшує або зменшує поточне цільове значення SV на &lt;float&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="209" />
-        <location filename="../help/eventsliders_help.py" line="131" />
+        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventsliders_help.py" line="149" />
         <source>sets the PID target set value SV</source>
         <translation>встановлює цільове задане значення PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="210" />
-        <location filename="../help/eventsliders_help.py" line="132" />
+        <location filename="../help/eventbuttons_help.py" line="228" />
+        <location filename="../help/eventsliders_help.py" line="150" />
         <source>sets the PID target set value SV given in C</source>
         <translation>встановлює цільове задане значення PID SV, указане в C</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="211" />
-        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventsliders_help.py" line="151" />
         <source>toggles the visibility of the PID SV buttons</source>
         <translation>перемикає видимість кнопок ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="212" />
-        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventbuttons_help.py" line="230" />
+        <location filename="../help/eventsliders_help.py" line="152" />
         <source>activates the PID Ramp-Soak pattern number &lt;rs&gt; (1-based!) or the one labeled &lt;rs&gt;</source>
         <translation>активує шаблон PID Ramp-Soak номер &lt;rs&gt; (на основі 1!) або той, що має позначку &lt;rs&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="213" />
-        <location filename="../help/eventsliders_help.py" line="135" />
+        <location filename="../help/eventbuttons_help.py" line="231" />
+        <location filename="../help/eventsliders_help.py" line="153" />
         <source>selects the PID input source with &lt;n&gt; 0: BT, 1: ET (Software PID); &lt;n&gt; in {0,..,3} (Arduino PID)</source>
         <translation>вибирає джерело входу PID за допомогою &lt;n&gt; 0: BT, 1: ET (програмний PID); &lt;n&gt; у {0,..,3} (Arduino PID)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="214" />
-        <location filename="../help/eventsliders_help.py" line="136" />
+        <location filename="../help/eventbuttons_help.py" line="232" />
+        <location filename="../help/eventsliders_help.py" line="154" />
         <source>sets the PID lookahead in seconds</source>
         <translation>встановлює випередження ПІД-регулятора в секундах</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="215" />
-        <location filename="../help/eventsliders_help.py" line="137" />
+        <location filename="../help/eventbuttons_help.py" line="233" />
+        <location filename="../help/eventsliders_help.py" line="155" />
         <source>sets the PID positive target range minium</source>
         <translation>встановлює мінімальний позитивний цільовий діапазон ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="216" />
-        <location filename="../help/eventsliders_help.py" line="138" />
+        <location filename="../help/eventbuttons_help.py" line="234" />
+        <location filename="../help/eventsliders_help.py" line="156" />
         <source>sets the PID positive target range maximum</source>
         <translation>встановлює максимальний діапазон позитивного цільового параметра ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="217" />
-        <location filename="../help/eventsliders_help.py" line="139" />
+        <location filename="../help/eventbuttons_help.py" line="235" />
+        <location filename="../help/eventsliders_help.py" line="157" />
         <source>sets the PID negative target range minium</source>
         <translation>встановлює мінімальний діапазон від'ємного цільового значення ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="218" />
-        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventbuttons_help.py" line="236" />
+        <location filename="../help/eventsliders_help.py" line="158" />
         <source>sets the PID negative target range maximum</source>
         <translation>встановлює максимальний діапазон негативного цільового значення ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="219" />
-        <location filename="../help/eventsliders_help.py" line="141" />
+        <location filename="../help/eventbuttons_help.py" line="237" />
+        <location filename="../help/eventsliders_help.py" line="159" />
         <source>sets the Ramping Event Replay lookahead in seconds</source>
         <translation>встановлює попереднє відтворення події наростання напруження в секундах</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="220" />
-        <location filename="../help/eventsliders_help.py" line="142" />
+        <location filename="../help/eventbuttons_help.py" line="238" />
+        <location filename="../help/eventsliders_help.py" line="160" />
         <source>shows popup with message &lt;msg&gt; which optionally automatically closes after &lt;int&gt; seconds</source>
         <translation>показує спливаюче вікно з повідомленням &lt;msg&gt;, яке за бажанням автоматично закривається через &lt;int&gt; секунд</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="221" />
-        <location filename="../help/eventsliders_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="239" />
+        <location filename="../help/eventsliders_help.py" line="161" />
         <source>shows message &lt;msg&gt; in the message line</source>
         <translation>відображає повідомлення &lt;msg&gt; у рядку повідомлень</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="222" />
-        <location filename="../help/eventsliders_help.py" line="144" />
+        <location filename="../help/eventbuttons_help.py" line="240" />
+        <location filename="../help/eventsliders_help.py" line="162" />
         <source>enables/disables notifications; while disabled issued notifications are ignored</source>
         <translation>вмикає/вимикає сповіщення; поки вимкнено, видані сповіщення ігноруються</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="223" />
-        <location filename="../help/eventsliders_help.py" line="145" />
+        <location filename="../help/eventbuttons_help.py" line="241" />
+        <location filename="../help/eventsliders_help.py" line="163" />
         <source>sends notification with title &lt;title&gt; and optional message &lt;msg&gt;</source>
         <translation>надсилає сповіщення із заголовком &lt;title&gt; і необов'язковим повідомленням &lt;msg&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="224" />
-        <location filename="../help/eventsliders_help.py" line="146" />
+        <location filename="../help/eventbuttons_help.py" line="242" />
+        <location filename="../help/eventsliders_help.py" line="164" />
         <source>sets canvas color to the RGB-hex &lt;color&gt; like #27f1d3</source>
         <translation>встановлює колір полотна в RGB-hex &lt;color&gt;, наприклад #27f1d3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="225" />
-        <location filename="../help/eventsliders_help.py" line="147" />
+        <location filename="../help/eventbuttons_help.py" line="243" />
+        <location filename="../help/eventsliders_help.py" line="165" />
         <source>resets canvas color</source>
         <translation>скидає колір полотна</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="166" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } </source>
         <translation>активує кнопку &lt;name&gt; з {START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF }</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="230" />
-        <location filename="../help/eventsliders_help.py" line="149" />
+        <location filename="../help/eventbuttons_help.py" line="248" />
+        <location filename="../help/eventsliders_help.py" line="167" />
         <source>activates palette &lt;p&gt; with &lt;p&gt; either a number 0-9 or a palette label</source>
         <translation>активує палітру &lt;p&gt; за допомогою &lt;p&gt; або числа 0-9, або мітки палітри</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="231" />
-        <location filename="../help/eventsliders_help.py" line="150" />
+        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventsliders_help.py" line="168" />
         <source>sets playback mode to 0: off, 1: time, 2: BT, 3: ET; 4: BT/time; 5: ET/time</source>
         <translation>встановлює режим відтворення на 0: вимкнено, 1: час, 2: BT, 3: ET; 4: BT/час; 5: ET/час</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="232" />
-        <location filename="../help/eventsliders_help.py" line="151" />
+        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventsliders_help.py" line="169" />
         <source>sets playback DROP mode to 0: off, 1: time, 2: BT, 3: ET</source>
         <translation>встановлює режим відтворення DROP на 0: вимкнено, 1: час, 2: BT, 3: ET</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="233" />
-        <location filename="../help/eventsliders_help.py" line="152" />
+        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventsliders_help.py" line="170" />
         <source>toggles playback per event type n from {1,2,3,4}</source>
         <translation>перемикає відтворення для кожного типу події n з {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="234" />
-        <location filename="../help/eventsliders_help.py" line="153" />
+        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventsliders_help.py" line="171" />
         <source>toggles playback ramping per event type n from {1,2,3,4}</source>
         <translation>перемикає збільшення відтворення для кожного типу події n з {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="235" />
-        <location filename="../help/eventsliders_help.py" line="154" />
+        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventsliders_help.py" line="172" />
         <source>show/hide slider per event type n from {1,2,3,4}; n=5 toggles the PID SV slider visibility</source>
         <translation>показати/приховати повзунок для кожного типу події n з {1,2,3,4}; n=5 перемикає видимість повзунка ПІД-регулятора</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="236" />
-        <location filename="../help/eventsliders_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventsliders_help.py" line="173" />
         <source>activate/deactivate quantification per event type n from {1,2,3,4}</source>
         <translation>активувати/деактивувати кількісне визначення для типу події n із {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="237" />
-        <location filename="../help/eventsliders_help.py" line="156" />
+        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventsliders_help.py" line="174" />
         <source>set the batch size to the given value. If the value is negative, the batch size is taken from the background profile, if any is loaded</source>
         <translation>встановити задане значення розміру партії. Якщо значення від’ємне, розмір партії береться з фонового профілю, якщо він завантажений</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="238" />
-        <location filename="../help/eventsliders_help.py" line="157" />
+        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventsliders_help.py" line="175" />
         <source>opens the Roast Properties dialog</source>
         <translation>відкриває діалогове вікно Roast Properties</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="239" />
-        <location filename="../help/eventsliders_help.py" line="158" />
+        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventsliders_help.py" line="176" />
         <source>loads the .alog profile at the given filepath as background profile</source>
         <translation>завантажує профіль .alog за заданим шляхом до файлу як фоновий профіль</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="240" />
-        <location filename="../help/eventsliders_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventsliders_help.py" line="177" />
         <source>clears the current background profile</source>
         <translation>очищає поточний фоновий профіль</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="241" />
-        <location filename="../help/eventsliders_help.py" line="160" />
+        <location filename="../help/eventbuttons_help.py" line="259" />
+        <location filename="../help/eventsliders_help.py" line="178" />
         <source>activates the alarmset with the given number or label</source>
         <translation>активує набір сигналів із заданим номером або міткою</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="242" />
-        <location filename="../help/eventsliders_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="260" />
+        <location filename="../help/eventsliders_help.py" line="179" />
         <source>moves the background profile the indicated number of steps towards &lt;direction&gt;, with &lt;direction&gt; one of up, down, left, right</source>
         <translation>переміщує фоновий профіль на вказану кількість кроків у бік &lt;напрямку&gt;, де &lt;напрямок&gt; вгору, вниз, ліворуч, праворуч</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="243" />
-        <location filename="../help/eventsliders_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="261" />
+        <location filename="../help/eventsliders_help.py" line="180" />
         <source>enables/disables keyboard mode</source>
         <translation>вмикає/вимикає режим клавіатури</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="244" />
-        <location filename="../help/eventsliders_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="262" />
+        <location filename="../help/eventsliders_help.py" line="181" />
         <source>enables/disables the Keep ON flag</source>
         <translation>вмикає/вимикає прапорець Keep ON</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="245" />
-        <location filename="../help/eventsliders_help.py" line="164" />
+        <location filename="../help/eventbuttons_help.py" line="263" />
+        <location filename="../help/eventsliders_help.py" line="182" />
         <source>shows/hides the curve indicated by &lt;name&gt; which is one of { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</source>
         <translation>показує/приховує криву, позначену &lt;name&gt;, яка є однією з { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="246" />
-        <location filename="../help/eventsliders_help.py" line="165" />
+        <location filename="../help/eventbuttons_help.py" line="264" />
+        <location filename="../help/eventsliders_help.py" line="183" />
         <source>shows/hides the &lt;curve&gt; (one of {T1,T2}) of the zero-based &lt;extra_device&gt; number</source>
         <translation>показує/приховує &lt;криву&gt; (одну з {T1,T2}) числа &lt;extra_device&gt; від нуля</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="247" />
-        <location filename="../help/eventsliders_help.py" line="166" />
+        <location filename="../help/eventbuttons_help.py" line="265" />
+        <location filename="../help/eventsliders_help.py" line="184" />
         <source>shows/hides the events of &lt;event_type&gt; in [1,..,5]</source>
         <translation>показує/приховує події &lt;event_type&gt; у [1,..,5]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="248" />
-        <location filename="../help/eventsliders_help.py" line="167" />
+        <location filename="../help/eventbuttons_help.py" line="266" />
+        <location filename="../help/eventsliders_help.py" line="185" />
         <source>shows/hides the events of the background profile</source>
         <translation>показує/приховує події фонового профілю</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>RC Command</source>
         <translation>Команда RC</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>for PHIDGET RC modules: sets the min/max pulse width in microseconds</source>
         <translation>для модулів PHIDGET RC: встановлює мінімальну/максимальну ширину імпульсу в мікросекундах</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="260" />
-        <location filename="../help/eventsliders_help.py" line="169" />
+        <location filename="../help/eventbuttons_help.py" line="278" />
+        <location filename="../help/eventsliders_help.py" line="187" />
         <source>for PHIDGET RC modules: sets the min/max position</source>
         <translation>для модулів PHIDGET RC: встановлює мінімальне/максимальне положення</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="261" />
-        <location filename="../help/eventsliders_help.py" line="170" />
+        <location filename="../help/eventbuttons_help.py" line="279" />
+        <location filename="../help/eventsliders_help.py" line="188" />
         <source>for PHIDGET RC modules: engage (b=1) or disengage (b = 0)</source>
         <translation>для модулів PHIDGET RC: увімкнути (b=1) або вимкнути (b=0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="262" />
-        <location filename="../help/eventsliders_help.py" line="171" />
+        <location filename="../help/eventbuttons_help.py" line="280" />
+        <location filename="../help/eventsliders_help.py" line="189" />
         <source>for PHIDGET RC modules: activates or deactivates the speed ramping state</source>
         <translation>для модулів PHIDGET RC: активує або деактивує стан підвищення швидкості</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="263" />
-        <location filename="../help/eventsliders_help.py" line="172" />
+        <location filename="../help/eventbuttons_help.py" line="281" />
+        <location filename="../help/eventsliders_help.py" line="190" />
         <source>for PHIDGET RC modules: set the voltage to one of 5, 6 or 7.4 in Volt</source>
         <translation>для модулів PHIDGET RC: встановіть значення напруги 5, 6 або 7,4 вольт</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="264" />
-        <location filename="../help/eventsliders_help.py" line="173" />
+        <location filename="../help/eventbuttons_help.py" line="282" />
+        <location filename="../help/eventsliders_help.py" line="191" />
         <source>for PHIDGET RC modules: set the acceleration</source>
         <translation>для модулів PHIDGET RC: встановити прискорення</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="265" />
-        <location filename="../help/eventsliders_help.py" line="174" />
+        <location filename="../help/eventbuttons_help.py" line="283" />
+        <location filename="../help/eventsliders_help.py" line="192" />
         <source>for PHIDGET RC modules: set the velocity</source>
         <translation>для модулів PHIDGET RC: встановити швидкість</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="266" />
-        <location filename="../help/eventsliders_help.py" line="175" />
+        <location filename="../help/eventbuttons_help.py" line="284" />
+        <location filename="../help/eventsliders_help.py" line="193" />
         <source>for PHIDGET RC modules: set the target position</source>
         <translation>для модулів PHIDGET RC: установіть цільову позицію</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="267" />
-        <location filename="../help/eventsliders_help.py" line="176" />
+        <location filename="../help/eventbuttons_help.py" line="285" />
+        <location filename="../help/eventsliders_help.py" line="194" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, b a bool (eg. enabled(0,1) or enabled(0,True))</source>
         <translation>для модулів YOCTOPUCE RC: з c:int канал, b логічне значення (наприклад, enabled(0,1) або enabled(0,True))</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="195" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms</source>
         <translation>для модулів YOCTOPUCE RC: c:int канал, p:int цільова позиція, необов’язковий t тривалість у мс</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="269" />
-        <location filename="../help/eventsliders_help.py" line="178" />
+        <location filename="../help/eventbuttons_help.py" line="287" />
+        <location filename="../help/eventsliders_help.py" line="196" />
         <source>for YOCTOPUCE RC modules: with n an int [0..65000] in us</source>
         <translation>для модулів YOCTOPUCE RC: з n int [0..65000] у нас</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="270" />
-        <location filename="../help/eventsliders_help.py" line="179" />
+        <location filename="../help/eventbuttons_help.py" line="288" />
+        <location filename="../help/eventsliders_help.py" line="197" />
         <source>for YOCTOPUCE RC modules: with r an int in %</source>
         <translation>для модулів YOCTOPUCE RC: з r an int у %</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>Stepper Command</source>
         <translation type="unfinished">Крокова команда</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>for PHIDGET Stepper Motors: set the target position</source>
         <translation>для крокових двигунів PHIDGET: установіть цільове положення</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="272" />
-        <location filename="../help/eventsliders_help.py" line="181" />
+        <location filename="../help/eventbuttons_help.py" line="290" />
+        <location filename="../help/eventsliders_help.py" line="199" />
         <source>for PHIDGET Stepper Motors: set the rescale factor</source>
         <translation>для крокових двигунів PHIDGET: установіть коефіцієнт масштабування</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="273" />
-        <location filename="../help/eventsliders_help.py" line="182" />
+        <location filename="../help/eventbuttons_help.py" line="291" />
+        <location filename="../help/eventsliders_help.py" line="200" />
         <source>for PHIDGET Stepper Motors: engage (b=1) or disengage (b = 0)</source>
         <translation>для крокових двигунів PHIDGET: увімкнути (b=1) або вимкнути (b=0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>WebSocket Command</source>
         <translation>Команда WebSocket</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="275" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="293" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>If {} substitutions are used, json brackets need to be duplicated to escape them like in send({{ “value”: {}}})</source>
         <translation>Якщо використовуються заміни {}, дужки json потрібно продублювати, щоб уникнути їх, як у надсиланні ({{ “value”: {}}})</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="280" />
-        <location filename="../help/eventsliders_help.py" line="186" />
+        <location filename="../help/eventbuttons_help.py" line="298" />
+        <location filename="../help/eventsliders_help.py" line="204" />
         <source>if the `&lt;json&gt;` text respects the JSON format it is send to the connected WebSocket server and the response is bound to the variable `_`</source>
         <translation>якщо текст «&lt;json&gt;» відповідає формату JSON, він надсилається на підключений сервер WebSocket, а відповідь прив’язується до змінної «_».</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="14" />
-        <location filename="../help/mqtt_help.py" line="14" />
-        <location filename="../help/modbus_help.py" line="14" />
+        <location filename="../help/s7_help.py" line="32" />
+        <location filename="../help/mqtt_help.py" line="32" />
+        <location filename="../help/modbus_help.py" line="32" />
         <source>PORTS CONFIGURATION</source>
         <translation>КОНФІГУРАЦІЯ ПОРТІВ</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="17" />
+        <location filename="../help/modbus_help.py" line="35" />
         <source>MODBUS SETTINGS</source>
         <translation>НАЛАШТУВАННЯ MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="18" />
+        <location filename="../help/modbus_help.py" line="36" />
         <source>The MODBUS serial protocols RTU, ASCII, and Binary is using the specified serial port parameters. The MODBUS IP protocol on TCP and UDP is respecting the host IP and port.</source>
         <translation>Послідовні протоколи MODBUS RTU, ASCII і Binary використовують вказані параметри послідовного порту. IP-протокол MODBUS на TCP і UDP поважає IP-адресу та порт хоста.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="19" />
+        <location filename="../help/modbus_help.py" line="37" />
         <source>The inputs 1+2 configure the MODBUS device, inputs 3+4 configure the MODBUS_34 device and so on.
 Inputs with the device id set to 0 are turned off.</source>
         <translation>Входи 1+2 налаштовують пристрій MODBUS, входи 3+4 налаштовують пристрій MODBUS_34 тощо.
 Входи з ідентифікатором пристрою, встановленим на 0, вимкнені.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="20" />
+        <location filename="../help/modbus_help.py" line="38" />
         <source>Function 1 (Read Coils): registers 0 to 65535 corresponding to numbers 000001 to 065536
 Function 2 (Read Discrete Inputs): registers 0 to 65535 corresponding to numbers 100001 to 165536
 Function 3 (Read Multiple Holding Registers): registers 0 to 65535 corresponding to numbers 400001 to 465536
@@ -9346,709 +9346,709 @@ Function 4 (Read Input Registers): registers 0 to 65535 corresponding to numbers
 Функція 4 (Читання вхідних регістрів): регістри від 0 до 65535, що відповідають числам від 300001 до 365536</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="21" />
+        <location filename="../help/modbus_help.py" line="39" />
         <source>Dividers 1/10 and 1/100 can be set to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Дільники 1/10 і 1/100 можна налаштувати для відтворення десяткових дробів чисел з плаваючою точкою, що транспортуються як цілі числа, помножені на 10 або 100. Наприклад. значення 145,2 може передаватися як 1452, яке перетворюється на 145,2 дільником 1/10.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="21" />
-        <location filename="../help/modbus_help.py" line="22" />
+        <location filename="../help/s7_help.py" line="39" />
+        <location filename="../help/modbus_help.py" line="40" />
         <source>Temperature readings are automatically converted based on the specified unit per input channel.</source>
         <translation>Показання температури автоматично перетворюються на основі вказаних одиниць для кожного вхідного каналу.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="23" />
+        <location filename="../help/modbus_help.py" line="41" />
         <source>If a 32bit decoder is set two succeeding 16bit registers are requested and the received 4 bytes are interpreted using the byte and word order as specified by the corresponding flag.</source>
         <translation>Якщо встановлено 32-бітний декодер, запитуються два послідовних 16-бітних регістри, а отримані 4 байти інтерпретуються з використанням порядку байтів і слів, як зазначено відповідним прапором.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="24" />
+        <location filename="../help/modbus_help.py" line="42" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). MODBUS commands can be specified to turn the PID  on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available MODBUS write commands.</source>
         <translation>Діалогове вікно PID-керування може керувати підключеним PID-регулятором, використовуючи задані регістри PID для встановлення параметрів p-i-d та заданого значення (SV). Команди MODBUS можна вказати для ввімкнення та вимкнення PID-регулятора з цього діалогового вікна PID-керування. Див. сторінку довідки в діалоговому вікні подій документацію щодо доступних команд запису MODBUS.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="25" />
+        <location filename="../help/modbus_help.py" line="43" />
         <source>The Scan button opens a simple MODBUS scanner to search for data holding registers in the connected device.</source>
         <translation>Кнопка «Сканувати» відкриває простий сканер MODBUS для пошуку регістрів зберігання даних у підключеному пристрої.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="26" />
+        <location filename="../help/modbus_help.py" line="44" />
         <source>Refer to the User Manual of your MODBUS device for information specific to the setup required for your device.</source>
         <translation>Зверніться до Посібника користувача вашого пристрою MODBUS, щоб отримати інформацію щодо налаштування, необхідного для вашого пристрою.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="17" />
+        <location filename="../help/mqtt_help.py" line="35" />
         <source>MQTT SETTINGS</source>
         <translation>НАЛАШТУВАННЯ MQTT</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="18" />
+        <location filename="../help/mqtt_help.py" line="36" />
         <source>The MQTT communication is respecting the broker&amp;#39;s host IP and port for communication over TCP or WebSockets using the MQTT protocol v3.1, v3.1.1, or v5. Encryption can be enabled by ticking the TLS option. Connect timeout and keepalive periods can be configured in seconds, and access credentials can be set.</source>
         <translation>Зв'язок MQTT здійснюється з урахуванням IP-адреси та порту хоста брокера для зв'язку через TCP або WebSockets за допомогою протоколу MQTT версії 3.1, 3.1.1 або 5. Шифрування можна ввімкнути, встановивши прапорець біля опції TLS. Періоди очікування підключення та keepalive можна налаштувати в секундах, а також встановити облікові дані доступу.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="19" />
+        <location filename="../help/mqtt_help.py" line="37" />
         <source>Artisan establishes a connection with the broker and subscribes to the specified topics if the ON button is pressed. Each input extracts its data from the payloads received for the main topic or, if provided, the input-specific topics. For each input, a JMESPath (jmespath.org) expression is used to determine how to extract the data for that input is extracted from the received payload.</source>
         <translation>Artisan встановлює з'єднання з брокером і підписується на вказані теми, якщо натиснуто кнопку ON. Кожен вхідний елемент витягує свої дані з корисного навантаження, отриманого для основної теми, або, якщо це передбачено, з тем, специфічних для вхідного елемента. Для кожного вхідного елемента використовується вираз JMESPath (jmespath.org), щоб визначити, як витягувати дані для цього вхідного елемента з отриманого корисного навантаження.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="20" />
+        <location filename="../help/mqtt_help.py" line="38" />
         <source>For example, for the payload {"foo": {"bar": [1, 2]}}, the JMESPath expression foo.bar[0] will result in the value 1.</source>
         <translation>Наприклад, для корисного навантаження {"foo": {"bar": [1, 2]}}, вираз JMESPath foo.bar[0] призведе до значення 1.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="22" />
-        <location filename="../help/mqtt_help.py" line="21" />
+        <location filename="../help/s7_help.py" line="40" />
+        <location filename="../help/mqtt_help.py" line="39" />
         <source>If mode is set to C or F, readings are automatically converted to the temperature unit set for display.</source>
         <translation>Якщо встановлено режим C або F, показання автоматично перетворюються на одиниці температури, встановлені для відображення.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="14" />
+        <location filename="../help/eventbuttons_help.py" line="32" />
         <source>EVENT CUSTOM BUTTONS</source>
         <translation>СПЕЦІАЛЬНІ КНОПКИ ПОДІЇ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="18" />
+        <location filename="../help/eventbuttons_help.py" line="36" />
         <source>Button numbers can be drag and dropped to a new position. While holding the ALT key (Windows) / OPTION (macOS) buttons are swapped
 </source>
         <translation>Номери кнопок можна перетягувати на нове місце. Утримуючи клавішу ALT (Windows) / OPTION (macOS), кнопки міняються місцями
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Button Label</source>
         <translation>Мітка кнопки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Enter \n to create labels with multiple lines. \t is substituted by the event type.</source>
         <translation>Введіть \n, щоб створити мітки з кількома рядками. \t замінюється типом події.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Event Description</source>
         <translation>Опис події</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Description of the Event to be recorded.</source>
         <translation>Опис події, яку потрібно записати.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event Type</source>
         <translation>Тип події</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event type to be recorded or leave blank for no event. '±' types add a chosen offset (positive or negative) to the present value of the chosen event.</source>
         <translation>Тип події, який потрібно записати, або залиште поле порожнім, щоб події не було. Типи «±» додають вибране зміщення (позитивне чи від’ємне) до поточного значення вибраної події.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Event Value</source>
         <translation>Значення події</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Value of event (1-100) to be recorded.</source>
         <translation>Значення події (1-100) для запису.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
         <source>Perform an action at the time of the event.</source>
         <translation>Виконати дію в момент події.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>Documentation</source>
         <translation>Документація</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>The action Command.  Depends on the action type, &amp;#39;{}&amp;#39; is replaced by the event value and the offset in case of a ± event type.</source>
         <translation>Команда дії. Залежить від типу дії, &amp;#39;{}&amp;#39; замінюється значенням події та зміщенням у випадку типу події ±.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Button Visibility</source>
         <translation>Видимість кнопки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Hides/shows individual button.</source>
         <translation>Приховує/показує окрему кнопку.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="31" />
+        <location filename="../help/eventbuttons_help.py" line="49" />
         <source>EVENT BUTTONS CONFIGURATION OPTIONS</source>
         <translation>ПАРАМЕТРИ КОНФІГУРАЦІЇ КНОПОК ПОДІЇ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Max buttons per row</source>
         <translation>Максимальна кількість кнопок на ряд</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Sets a maximum number of buttons to display on a single row.</source>
         <translation>Встановлює максимальну кількість кнопок для відображення в одному рядку.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Button size</source>
         <translation>Розмір кнопки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Sets a size for the buttons.  Choices are tiny, small and large.</source>
         <translation>Встановлює розмір кнопок. Вибір буває крихітним, малим і великим.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Color Pattern</source>
         <translation>Кольоровий візерунок</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Applies one of 99 autogenerated color patterns to the buttons.  Set to "0" to manually choose the button colors.</source>
         <translation>Застосовує один із 99 автоматично згенерованих кольорових візерунків до кнопок. Встановіть «0», щоб вручну вибрати кольори кнопок.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Mark Last Pressed</source>
         <translation>Позначити останнє натискання</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Invert state and color of last button pressed</source>
         <translation>Інвертувати стан і колір останньої натиснутої кнопки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Tooltips</source>
         <translation>Підказки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Show button specification as tooltips on hovering a button</source>
         <translation>Показувати специфікацію кнопки у вигляді підказок при наведенні кнопки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
         <source>Adds a new button to the bottom of the table.</source>
         <translation>Додає нову кнопку внизу таблиці.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
         <source>Inserts a new button above the selected button.</source>
         <translation>Вставляє нову кнопку над вибраною кнопкою.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
         <source>Deletes the selected button.</source>
         <translation>Видаляє вибрану кнопку.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
         <source>Copy the button table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Скопіюйте таблицю кнопок у форматі, розділеному вкладками, у буфер обміну. Клацніть Option або ALT, щоб скопіювати табличний формат у буфер обміну.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="65" />
         <source>LABELS</source>
         <translation>ЕТИКЕТКИ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="69" />
         <source>The following substitutions are applied to button labels
 </source>
         <translation>Наступні заміни застосовані до написів кнопок
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>String</source>
         <translation>Рядок</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>Substitution</source>
         <translation>Заміна</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="73" />
         <source>New line character</source>
         <translation>Новий рядковий символ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="74" />
         <source>Event name (translated if using default event names)</source>
         <translation>Назва події (перекладається, якщо використовуються назви подій за замовчуванням)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="75" />
         <source>Event type 1</source>
         <translation>Тип події 1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="76" />
         <source>Event type 2</source>
         <translation>Тип події 2</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/eventbuttons_help.py" line="77" />
         <source>Event type 3</source>
         <translation>Тип події 3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="78" />
         <source>Event type 4</source>
         <translation>Тип події 4</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="79" />
         <source>OFF (translated)</source>
         <translation>ВИМКНЕНО (перекладено)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="80" />
         <source>ON (translated)</source>
         <translation>ON (перекладено)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="81" />
         <source>OFF (translated, respecting button state)</source>
         <translation>ВИМК. (перекладено, враховуючи стан кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="82" />
         <source>ON (translated, respecting button state)</source>
         <translation>ON (перекладено, з урахуванням стану кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="83" />
         <source>STOP (translated)</source>
         <translation>СТОП (переклад)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="84" />
         <source>START (translated)</source>
         <translation>СТАРТ (переклад)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="85" />
         <source>STOP (translated, respecting button state)</source>
         <translation>STOP (перекладено, з урахуванням стану кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="68" />
+        <location filename="../help/eventbuttons_help.py" line="86" />
         <source>START (translated, respecting button state)</source>
         <translation>СТАРТ (перекладено, з урахуванням стану кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="69" />
+        <location filename="../help/eventbuttons_help.py" line="87" />
         <source>CLOSE (translated)</source>
         <translation>ЗАКРИТИ (переклад)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="70" />
+        <location filename="../help/eventbuttons_help.py" line="88" />
         <source>OPEN (translated)</source>
         <translation>ВІДКРИТИЙ (переклад)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="89" />
         <source>CLOSE (translated, respecting button state)</source>
         <translation>ЗАКРИТИ (перекладено, з урахуванням стану кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="90" />
         <source>OPEN (translated, respecting button state)</source>
         <translation>OPEN (перекладено, з урахуванням стану кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="91" />
         <source>AUTO (translated)</source>
         <translation>AUTO (перекладено)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="92" />
         <source>MANUAL (translated)</source>
         <translation>ПОСІБНИК (переклад)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="93" />
         <source>AUTO (translated, respecting button state)</source>
         <translation>АВТО (перекладено, з урахуванням стану кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="94" />
         <source>MANUAL (translated, respecting button state)</source>
         <translation>MANUAL (перекладено, з урахуванням стану кнопки)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="95" />
         <source>STIRRER</source>
         <translation>МІШАЛКА</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="96" />
         <source>FILL</source>
         <translation>ЗАПОВНИТИ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="79" />
+        <location filename="../help/eventbuttons_help.py" line="97" />
         <source>DISCHARGE</source>
         <translation>РОЗРЯД</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="98" />
         <source>RELEASE</source>
         <translation>ЗВІЛЬНИТИ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="99" />
         <source>HEATING</source>
         <translation>ОПАЛЕННЯ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="100" />
         <source>COOLING</source>
         <translation>ОХОЛОДЖЕННЯ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="101" />
         <source>FLAP</source>
         <translation>КЛАПАН</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="102" />
         <source>CONTROL</source>
         <translation type="unfinished">КОНТРОЛЬ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="103" />
         <source>event value</source>
         <translation>значення події</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="104" />
         <source>event value interpreted as temperature in Fahrenheit converted to the current temperature mode</source>
         <translation>значення події, інтерпретоване як температура у Фаренгейтах, перетворена на поточний температурний режим</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="105" />
         <source>event value interpreted as temperature in Celsius converted to the current temperature mode</source>
         <translation>значення події, інтерпретоване як температура в градусах Цельсія, перетворена на поточний температурний режим</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by the current button value plus the offset for ± event types.  If a placeholder occurs several times in a description/command, all those occurrences are replaced by the value.
 </source>
         <translation>Примітка: "{}" можна використовувати як заповнювач, його буде замінено поточним значенням кнопки плюс зсув для типів подій ±. Якщо заповнювач зустрічається кілька разів в описі/команді, усі ці випадки замінюються значенням.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: Commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Примітка. Команди можуть бути послідовними, розділеними крапками з комою, як у “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: All characters given as documentation to a Serial Command action are sent as one string to the connected device. If the device can interpret this string as separate commands separated by semicolon this is fine. Otherwise you can use a Multiple Event referencing a number of event buttons (using a comma separated list of event button numbers as documentation string) where each of the referenced event buttons issues one of the commands via a corresponding Serial Command action. Those event buttons can be hidden thus having the same effect as if the Serial Command allowed a sequence of commands.
 </source>
         <translation>Примітка. Усі символи, надані як документація для дії послідовної команди, надсилаються як один рядок на підключений пристрій. Якщо пристрій може інтерпретувати цей рядок як окремі команди, розділені крапкою з комою, це нормально. В іншому випадку ви можете використовувати кілька подій, які посилаються на кілька кнопок подій (використовуючи розділений комами список номерів кнопок подій як рядок документації), де кожна з кнопок події, на яку посилаються, видає одну з команд за допомогою відповідної дії послідовної команди. Ці кнопки подій можна приховати, що матиме такий самий ефект, як якщо б серійна команда дозволяла послідовність команд.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Примітка. У командах PHIDGET необов’язковий параметр &lt;sn&gt; має форму &lt;hub_serial&gt;[:&lt;hub_port&gt;], що дозволяє посилатися на певний Phidget HUB за допомогою його серійного номера та, за бажанням, вказуючи номер порту, до якого підключено адресований модуль .
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In YOCTOPUCE commands, the optional parameter &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Примітка. У командах YOCTOPUCE необов’язковий параметр &lt;sn&gt; містить або серійний номер модуля, або його назву</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>Multiple Event</source>
         <translation>Множинна подія</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>button numbers or sleep(&lt;float&gt;) separated by a comma: 1,2,sleep(2.5), 3..</source>
         <translation>номери кнопок або сон (&lt;float&gt;), розділені комою: 1,2,сон (2.5), 3..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>triggers other buttons</source>
         <translation>запускає інші кнопки</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventbuttons_help.py" line="174" />
-        <location filename="../help/eventbuttons_help.py" line="125" />
-        <location filename="../help/eventbuttons_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventbuttons_help.py" line="192" />
+        <location filename="../help/eventbuttons_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="120" />
         <source>variable holding the last state of the button pressed (1 or 0)</source>
         <translation>змінна, що утримує останній стан натиснутої кнопки (1 або 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="107" />
+        <location filename="../help/eventbuttons_help.py" line="125" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>зчитує 1 16-бітний регістр з пристрою deviceID за допомогою функції 3 (Читання кількох регістрів зберігання), інтерпретованої як беззнакове ціле число. Результат прив'язується до заповнювача `_` і, таким чином, до нього можна отримати доступ у наступних командах.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="137" />
         <source>write 16bit BCD encoded value to register of device with DeviceID</source>
         <translation>записує 16-бітне BCD-кодоване значення до регістру пристрою з DeviceID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. 
 Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Вставте адресу даних: значення, напр. 4701:1000 і sv дорівнює 100.
 Завжди множте на 10, якщо значення Одиниця: 0,1 / пр. 4719:0 припиняє нагрівання</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
         <source>variable holding the last result value</source>
         <translation>змінна, що містить останнє значення результату</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>p-i-d</source>
         <translation>п-і-д</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>configures PID to the values &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</source>
         <translation>налаштовує PID на значення &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="179" />
         <source>PHIDGET HUB PWM Output ON port &lt;port&gt; to  &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM Вихід НА порт &lt;порт&gt; до &lt;значення&gt; в [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="180" />
         <source>PHIDGET HUB PWM Output: toggles &lt;port&gt;</source>
         <translation>Вихід PWM PHIDGET HUB: перемикає &lt;порт&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="181" />
         <source>PHIDGET HUB PWM Output:  turn &lt;port&gt; ON for &lt;millis&gt; milliseconds</source>
         <translation>ШІМ-вихід PHIDGET HUB: увімкніть &lt;порт&gt; на &lt;мілі&gt; мілісекунд</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for 5V and r=10 for 10V)</source>
         <translation>для модулів PHIDGET OUTPUT: встановлює діапазон напруги (r=5 для 5В і r=10 для 10В)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventbuttons_help.py" line="202" />
         <source>write value where bits are replaced by those from orMask at positions where andMask bits are not set</source>
         <translation>записувати значення, де біти замінюються на біти з orMask у позиціях, де біти andMask не встановлені</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Aillio R1 Command</source>
         <translation>Команда Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Sends PRS command</source>
         <translation>Надсилає команду PRS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventbuttons_help.py" line="221" />
         <source>sets derivative filter size;  0 &lt;= n &lt; 6 (n:int)</source>
         <translation>встановлює розмір фільтра похідної; 0 &lt;= n &lt; 6 (n:int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="222" />
         <source>sets derivative limit (Dlimit); n &gt;= 0</source>
         <translation>встановлює граничну похідну (Dlimit); n &gt;= 0</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="223" />
         <source>sets integral limit factor; 0&lt;=n&lt;=1 (n:float)</source>
         <translation>встановлює граничний коефіцієнт інтеграла; 0&lt;=n&lt;=1 (n:float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventbuttons_help.py" line="224" />
         <source>toggles integral windup prevention</source>
         <translation>перемикає інтегральне запобігання заводу</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="207" />
+        <location filename="../help/eventbuttons_help.py" line="225" />
         <source>toggles integral reset on target</source>
         <translation>перемикає скидання інтеграла на ціль</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventbuttons_help.py" line="244" />
         <source>sets button i to pressed if value of b is yes, true, t, or 1, otherwise to normal</source>
         <translation>встановлює кнопку i як натиснуту, якщо значення b дорівнює yes, true, t або 1, інакше як normal</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventbuttons_help.py" line="245" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; sets calling button to “pressed” if argument is 1 or True</source>
         <translation>активує кнопку &lt;name&gt; з {START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF }; встановлює кнопку виклику як «натиснуту», якщо аргумент дорівнює 1 або True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventbuttons_help.py" line="247" />
         <source>sets button i to visible if value of b is yes, true, t, or 1, otherwise to hidden</source>
         <translation>встановлює кнопку i на видиму, якщо значення b має значення yes, true, t або 1, інакше на приховану</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventbuttons_help.py" line="267" />
         <source>zooms the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Масштабує полотно на коефіцієнт &lt;x&gt; по горизонталі та (необов'язковий) &lt;y&gt; по вертикалі. &lt;y&gt; за замовчуванням має значення &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventbuttons_help.py" line="268" />
         <source>pans the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. A factor 0 does not apply any panning, a factor 1 moves by one full screen to the left/bottom, a factor -1 by one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>Панорамує полотно на коефіцієнт &lt;x&gt; по горизонталі та (необов'язковий) &lt;y&gt; по вертикалі. Коефіцієнт 0 не застосовує жодного панорамування, коефіцієнт 1 переміщує на один повний екран ліворуч/вниз, коефіцієнт -1 — на один повний екран праворуч/вгору. &lt;y&gt; за замовчуванням має значення &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventbuttons_help.py" line="269" />
         <source>centers canvas and then applies panning according to the given x/y parameters in horizontal and vertical direction. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. If &lt;clamp&gt; is 0 the canvas is centered w.r.t. both axis limits. If not recording, and &lt;clamp&gt; i -1 the canvas is centered only horizontally wr.t. its x-axis limits and with clamp in {1,..,4} w.r.t. to both axis limits. While recording if &lt;clamp&gt; is -1 the canvas is centered horizontally to the current time, if 1 also centered to current BT, 2 current ET, 3 current BT RoR, 4 current ET RoR. &lt;clamp&gt; defaults to -1 if xy-cursor widget is clamped to any temp or RoR curve (z-key), 0 if zoom follow is OFF and xy-cursor not clamped, 1-4 if zoom follow is ON and xy-cursor not clamped, centering on the value zoom followed.</source>
         <translation>Центрує полотно, а потім застосовує панорамування відповідно до заданих параметрів x/y у горизонтальному та вертикальному напрямку. 0: без панорамування, 1: панорамування полотна на один повний екран ліворуч/вниз, -1: панорамування полотна на один повний екран праворуч/вгору. Якщо &lt;clamp&gt; дорівнює 0, полотно центрується відносно обох меж осі. Якщо запис не виконується, і &lt;clamp&gt; = -1, полотно центрується лише горизонтально відносно його меж осі x та з обмеженням у {1,..,4} відносно обох меж осі. Під час запису, якщо &lt;clamp&gt; дорівнює -1, полотно центрується горизонтально відносно поточного часу, якщо 1, то також центрується відносно поточного BT, 2 поточного ET, 3 поточного BT RoR, 4 поточного ET RoR. &lt;clamp&gt; за замовчуванням має значення -1, якщо віджет xy-курсора прив'язаний до будь-якої кривої температури або RoR (клавіша z), 0, якщо відстеження масштабування вимкнено, а xy-курсор не прив'язаний, від 1 до 4, якщо відстеження масштабування увімкнено, а xy-курсор не прив'язаний, центрування відбувається за значенням відстежуваного масштабування.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventbuttons_help.py" line="270" />
         <source>set xy cursor clamp mode (shortcut key z) to 0: off, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</source>
         <translation>встановити режим затискання курсора xy (клавіша швидкого доступу z) на 0: вимкнено, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventbuttons_help.py" line="271" />
         <source>enables/disables follow mode</source>
         <translation>вмикає/вимикає режим стеження</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventbuttons_help.py" line="272" />
         <source>sets additional panning in horizontal and vertical direction, applied in follow mode after the centering. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>встановлює додаткове панорамування в горизонтальному та вертикальному напрямку, що застосовується в режимі слідування після центрування. 0: без панорамування, 1: панорамування полотна на один повний екран ліворуч/вниз, -1: панорамування полотна на один повний екран праворуч/вгору. &lt;y&gt; за замовчуванням має значення &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventbuttons_help.py" line="273" />
         <source>toolbar home action</source>
         <translation>Дія домашньої сторінки панелі інструментів</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventbuttons_help.py" line="274" />
         <source>toolbar back action</source>
         <translation>дія «Назад» на панелі інструментів</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventbuttons_help.py" line="275" />
         <source>toolbar forward action</source>
         <translation>дія вперед на панелі інструментів</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventbuttons_help.py" line="276" />
         <source>show/hides dashboard; without argument visibility is toggled</source>
         <translation>показати/приховати панель інструментів; без аргументу видимість перемикається</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="268" />
+        <location filename="../help/eventbuttons_help.py" line="286" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms, sn the optional modules serial number or logical name</source>
         <translation>для модулів YOCTOPUCE RC: c:int канал, p:int цільова позиція, необов’язковий t тривалість у мс, sn серійний номер додаткового модуля або логічне ім’я</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="17" />
+        <location filename="../help/s7_help.py" line="35" />
         <source>S7 SETTINGS</source>
         <translation>НАЛАШТУВАННЯ S7</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="18" />
+        <location filename="../help/s7_help.py" line="36" />
         <source>The Siemens S7 is respecting the host IP and port.</source>
         <translation>Siemens S7 поважає IP та порт хоста.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="19" />
+        <location filename="../help/s7_help.py" line="37" />
         <source>The inputs 1+2 configure the S7 device, inputs 3+4 configure the S7_34 device and so on.
 Inputs with the area set to the empty input are turned off.</source>
         <translation>Входи 1+2 налаштовують пристрій S7, входи 3+4 налаштовують пристрій S7_34 і так далі.
 Входи з областю, встановленою як порожній вхід, вимкнено.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="20" />
+        <location filename="../help/s7_help.py" line="38" />
         <source>Factors 1/10 and 1/100 can be set as dividers to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Коефіцієнти 1/10 і 1/100 можна встановити як дільники, щоб відтворити десяткові числа з плаваючою точкою, що транспортуються як цілі числа, помножені на 10 або 100. Наприклад. значення 145,2 може передаватися як 1452, яке перетворюється на 145,2 дільником 1/10.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="23" />
+        <location filename="../help/s7_help.py" line="41" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). S7 commands can be specified to turn the PID on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available S7 write commands.</source>
         <translation>Діалогове вікно PID-керування може керувати підключеним PID-регулятором, використовуючи задані регістри PID для встановлення параметрів p-i-d та заданого значення (SV). Команди S7 можна задати для ввімкнення та вимкнення PID-регулятора з цього діалогового вікна PID-керування. Див. сторінку довідки в діалоговому вікні подій документацію щодо доступних команд запису S7.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="24" />
+        <location filename="../help/s7_help.py" line="42" />
         <source>The Scan button opens a simple S7 scanner to search for data holding registers in the connected device.</source>
         <translation>Кнопка «Сканувати» відкриває простий сканер S7 для пошуку регістрів, що містять дані, у підключеному пристрої.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="25" />
+        <location filename="../help/s7_help.py" line="43" />
         <source>Refer to the User Manual of your S7 device for information specific to the setup required for your device.</source>
         <translation>Зверніться до посібника користувача вашого пристрою S7, щоб отримати інформацію щодо налаштування, необхідного для вашого пристрою.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="14" />
+        <location filename="../help/eventannotations_help.py" line="32" />
         <source>EVENT ANNOTATIONS</source>
         <translation>АНОТАЦІЯ ПОДІЇ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Prefix Field</source>
         <translation>Поле префікса</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Example</source>
         <translation>приклад</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="18" />
+        <location filename="../help/eventannotations_help.py" line="36" />
         <source>The value of Event</source>
         <translation>Значення події</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/eventannotations_help.py" line="19" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/eventannotations_help.py" line="37" />
         <source>ET value</source>
         <translation>значення ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/eventannotations_help.py" line="20" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/eventannotations_help.py" line="38" />
         <source>BT value</source>
         <translation>значення BT</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="21" />
+        <location filename="../help/eventannotations_help.py" line="39" />
         <source>The Description field of the Event</source>
         <translation>Поле опису події</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="22" />
+        <location filename="../help/eventannotations_help.py" line="40" />
         <source>The Type field of the Event</source>
         <translation>Поле Тип події</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="23" />
+        <location filename="../help/eventannotations_help.py" line="41" />
         <source>The value of the Slider Unit for this Event</source>
         <translation>Значення повзунка для цієї події</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="24" />
+        <location filename="../help/eventannotations_help.py" line="42" />
         <source>Number of seconds before or after CHARGE 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10057,7 +10057,7 @@ Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
 Відображення &amp;#39;*&amp;#39; коли не існує події CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="25" />
+        <location filename="../help/eventannotations_help.py" line="43" />
         <source>Time before or after CHARGE in min:sec 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10066,7 +10066,7 @@ Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
 Відображення &amp;#39;*&amp;#39; коли не існує події CHARGE</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="26" />
+        <location filename="../help/eventannotations_help.py" line="44" />
         <source>Number of seconds before or after FCs 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10077,7 +10077,7 @@ Displays &amp;#39;*&amp;#39; when no FCs event exists</source>
 Відображення &amp;#39;*&amp;#39; коли не існує події FCs</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="27" />
+        <location filename="../help/eventannotations_help.py" line="45" />
         <source>Time after FCs in min:sec 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10088,7 +10088,7 @@ Displays &amp;#39;*&amp;#39; when no FCs event exists</source>
 Відображення &amp;#39;*&amp;#39; коли не існує події FCs</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="28" />
+        <location filename="../help/eventannotations_help.py" line="46" />
         <source>Number of seconds before FCs 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10099,7 +10099,7 @@ Displays &amp;#39;*&amp;#39; after FCs or when no FCs event exists</source>
 Відображення &amp;#39;*&amp;#39; після FCs або коли жодної події FCs не існує</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="29" />
+        <location filename="../help/eventannotations_help.py" line="47" />
         <source>Time before FCs  in min:sec 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10110,142 +10110,142 @@ Displays &amp;#39;*&amp;#39; after FCs or when no FCs event exists</source>
 Відображення &amp;#39;*&amp;#39; після FCs або коли жодної події FCs не існує</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="30" />
+        <location filename="../help/eventannotations_help.py" line="48" />
         <source>Development time ratio (percent). Note: DTR=0 before FCs 
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</source>
         <translation>Коефіцієнт часу розробки (у відсотках). Примітка: DTR=0 перед FC
 100*(t{Подія}-t{FCs})/(t{FCs}-t{CHARGE})</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="31" />
+        <location filename="../help/eventannotations_help.py" line="49" />
         <source>The degree symbol</source>
         <translation>Символ ступеня</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="32" />
+        <location filename="../help/eventannotations_help.py" line="50" />
         <source>Temperature mode (&amp;#39;C&amp;#39; or &amp;#39;F&amp;#39;)</source>
         <translation>Температурний режим (&amp;#39;C&amp;#39; або &amp;#39;F&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="33" />
+        <location filename="../help/eventannotations_help.py" line="51" />
         <source>Degree symbol with Temperature mode</source>
         <translation>Символ градуса з температурним режимом</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="34" />
+        <location filename="../help/eventannotations_help.py" line="52" />
         <source>ET RoR value
 Displays &amp;#39;--&amp;#39; when the RoR value is not available.</source>
         <translation>Значення ET RoR
 Відображення &amp;#39;--&amp;#39; коли значення RoR недоступне.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/eventannotations_help.py" line="53" />
         <source>BT RoR value
 Shows &amp;#39;--&amp;#39; when the RoR value Is not available.</source>
         <translation>Значення BT RoR
 Шоу &amp;#39;--&amp;#39; коли значення RoR недоступне.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="36" />
+        <location filename="../help/eventannotations_help.py" line="54" />
         <source>RoR units
 Shorthand for &amp;#39;~deg~mode/min&amp;#39;</source>
         <translation>Одиниці RoR
 Скорочення &amp;#39;~deg~mode/min&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="37" />
+        <location filename="../help/eventannotations_help.py" line="55" />
         <source>ET RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>ET RoR з од
 Поле приховано, якщо значення RoR недоступне.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="38" />
+        <location filename="../help/eventannotations_help.py" line="56" />
         <source>BT RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>БТ РоР з од
 Поле приховано, якщо значення RoR недоступне.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="39" />
+        <location filename="../help/eventannotations_help.py" line="57" />
         <source>Quote symbol</source>
         <translation>Цитата символ</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="40" />
+        <location filename="../help/eventannotations_help.py" line="58" />
         <source>Single quote symbol</source>
         <translation>Символ одиночної лапки</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="123" />
-        <location filename="../help/eventannotations_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="141" />
+        <location filename="../help/eventannotations_help.py" line="61" />
         <source>EXAMPLES</source>
         <translation>ПРИКЛАДИ</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="47" />
+        <location filename="../help/eventannotations_help.py" line="65" />
         <source>Assumptions:  The event value is 50.  In the case of Gas the value 50 corresponds to either 5.0kPh or 50%.  
 For a sensory milestone (see notes above) the value 50 corresponds to the "Hay" aroma.</source>
         <translation>Припущення: Значення події дорівнює 50. У випадку газу значення 50 відповідає або 5,0 кФ/год, або 50%.
 Для сенсорної віхи (див. примітки вище) значення 50 відповідає аромату «Сіна».</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Annotation Field</source>
         <translation>Поле анотації</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Displays</source>
         <translation>Дисплеї</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas ~E @~Y2~degmode</source>
         <translation>Газ ~E @~Y2~градусний режим</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas 50 @340°F</source>
         <translation>Газ 50 при 340°F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas ~E% @~Y2~mode</source>
         <translation>Газ ~E% @~Y2~режим</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas 50% @340F</source>
         <translation>Газ 50% при 340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas ~E/10kPh @~Y2~mode</source>
         <translation>Газ ~E/10kPh @~Y2~режим</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas 5.0kPh @340F</source>
         <translation>Газ 5.0kPh @340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas ~E/10kPh @~Y2~mode and ~R2~degmin</source>
         <translation>Газ ~E/10kPh @~Y2~режим і ~R2~degmin</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas 5.0kPh @340F and 32.8°F/min</source>
         <translation>Газ 5,0 кФон при 340F і 32,8°F/хв</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</source>
         <translation>Газ ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Before FCs:
 Gas 50% @340 °F
 
@@ -10258,12 +10258,12 @@ Gas 50% @12% DTR</source>
 Газ 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs sec before FCs`&amp;#39;"@~DTR% DTR"</source>
         <translation>Газ ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs сек перед FCs`&amp;#39;"@~DTR% DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>More than 90 seconds before FCs:
 Gas 50% @340 °F
 
@@ -10282,52 +10282,52 @@ Gas 50% @12% DTR</source>
 Газ 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>{20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} @~Y2~degmode</source>
         <translation>{20Свіжа скошена трава|50Сіно|80Випікання хліба|100A Point} @~Y2~degmode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>Hay @340 °F</source>
         <translation>Сіно при 340 °F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="60" />
+        <location filename="../help/eventannotations_help.py" line="78" />
         <source>NOTES:</source>
         <translation>ПРИМІТКИ:</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="64" />
+        <location filename="../help/eventannotations_help.py" line="82" />
         <source>Event annotations apply only for &amp;#39;Step&amp;#39; and &amp;#39;Step+&amp;#39; Events settings</source>
         <translation>Анотації подій застосовуються лише до &amp;#39;Step&amp;#39; і &amp;#39;Крок+&amp;#39; Налаштування подій</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="65" />
+        <location filename="../help/eventannotations_help.py" line="83" />
         <source>Anything between double quotes " will show only after FCs. Example: "~E1 @~DTR%"</source>
         <translation>Все, що знаходиться в подвійних лапках ", відображатиметься лише після FC. Приклад: "~E1 @~DTR%"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="66" />
+        <location filename="../help/eventannotations_help.py" line="84" />
         <source>Anything between single quotes &amp;#39; will show only before FCs. Example: &amp;#39;~E1 @~degmode&amp;#39;</source>
         <translation>Все, що знаходиться в одинарних лапках &amp;#39; відображатиметься лише перед FC. Приклад: &amp;#39;~E1 @~degmode&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="67" />
+        <location filename="../help/eventannotations_help.py" line="85" />
         <source>Anything between back ticks ` will show only within 90 seconds before FCs. Example: `~E1 `FCs~dFCs sec`</source>
         <translation>Будь-що між зворотними тиками ` відображатиметься лише протягом 90 секунд перед FC. Приклад: `~E1 `FCs~dFCs sec`</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="68" />
+        <location filename="../help/eventannotations_help.py" line="86" />
         <source>When combining back ticks with single or double quotes the back ticks should be inside the quotes.</source>
         <translation>При поєднанні задніх позначок із одинарними або подвійними лапками, зворотні галочки мають бути всередині лапок.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="69" />
+        <location filename="../help/eventannotations_help.py" line="87" />
         <source>Background event annotations can be seen during a roast when &amp;#39;Annotations&amp;#39; is checked in the Profile Background window.</source>
         <translation>Анотації фонових подій можна побачити під час смаження, коли &amp;#39;Анотації&amp;#39; у вікні Фон профілю.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="70" />
+        <location filename="../help/eventannotations_help.py" line="88" />
         <source>Simple scaling of the event value is possible. Use a single math operator (&amp;#39;*&amp;#39;, &amp;#39;/&amp;#39;, &amp;#39;+&amp;#39; or &amp;#39;-&amp;#39;) immediately following the field name "E". For example: 
 &amp;#39;~E/10&amp;#39; will divide the E value by 10. 
 &amp;#39;~E+5&amp;#39; adds 5 to the the value of E.</source>
@@ -10336,7 +10336,7 @@ Gas 50% @12% DTR</source>
 &amp;#39;~E+5&amp;#39; додає 5 до значення E.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="71" />
+        <location filename="../help/eventannotations_help.py" line="89" />
         <source>Another style of annotations allows to replace an event&amp;#39;s numeric value with a text string, known as a nominal value. One example where this can be useful is when an event is used to record sensory milestones. The value 20 might be used for &amp;#39;Fresh Cut Grass&amp;#39; aroma, 50 for &amp;#39;Hay&amp;#39;, 80 for &amp;#39;Baking Bread&amp;#39;, and 100 to represent the &amp;#39;A Point&amp;#39;.  
 
 This form of annotation must be enclosed in curly brackets &amp;#39;{}&amp;#39;. Entries are numeric values immediately followed by their nominal representation text.  Entries are separated by the vertical bar &amp;#39;|&amp;#39;. The following Annotation string implements this example.   
@@ -10351,17 +10351,17 @@ Note that if the event value  does not match any value in the Annotation definit
 Зауважте, що якщо значення події не збігається з жодним значенням у визначенні анотації, буде повернено порожній рядок. У наведеному вище прикладі значення події 30 поверне порожній рядок. Найпростіший спосіб переконатися, що ці значення збігаються, — це використовувати спеціальні кнопки для події.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="72" />
+        <location filename="../help/eventannotations_help.py" line="90" />
         <source>When annotations overlap to the point they can not be read, try reducing the value of the &amp;#39;Allowed Annotation Overlap&amp;#39; found on the Annotations configuration page.  The default value for this setting is 100%.</source>
         <translation>Якщо анотації накладаються настільки, що їх неможливо прочитати, спробуйте зменшити значення &amp;#39;Дозволене накладання анотацій&amp;#39; можна знайти на сторінці конфігурації анотацій. Стандартне значення для цього параметра становить 100%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="14" />
+        <location filename="../help/energy_help.py" line="32" />
         <source>Energy and CO2 Calculator</source>
         <translation>Калькулятор енергії та CO2</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>The Energy tab displays a roast&amp;#39;s energy consumption.   CO2 emissions are also calculated to monitor the impact of the roasting operation.  Settings must be made for each energy load.  Loads are the main burners, motors and blowers, and an afterburner if one is used.  The energy used for pre-heating, between batch, and roaster cooling protocols are included in the calculations, and settings are available for them as well.
 
 Note that pre-heating and roaster cooling energy values are applied to the first roast of a roasting session.  Between batch energies are applied to every roast except the first.  Tick the "Between batches after Pre-Heating box to apply the between batch value to the first roast.
@@ -10374,112 +10374,112 @@ Follow the steps below to set the energy inputs for the roast machine and afterb
 Виконайте наведені нижче кроки, щоб налаштувати споживану енергію для жаровні та допалювача.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>Blank entries  are the same as a zero entry.  Negative values are not allowed.</source>
         <translation>Порожні записи те саме, що нульовий запис. Негативні значення не допускаються.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="22" />
+        <location filename="../help/energy_help.py" line="40" />
         <source>Once you set up the Loads sub-tab and the Protocols sub-tab, it is a good idea to click "Save Defaults" on both  sub-tabs (they are saved separately).  When loading a profile with existing energy values, the profile settings will be read and will overwrite the values on the Loads and Profiles sub-tabs.  Having them saved as defaults allow for them to be quickly restored by clicking "Restore Defaults" on each sub-tab.</source>
         <translation>Після налаштування підвкладок «Навантаження» та підвкладок «Протоколи» доцільно натиснути «Зберегти значення за замовчуванням» на обох підвкладках (вони зберігаються окремо). Під час завантаження профілю з наявними значеннями енергії налаштування профілю будуть зчитані та перезапишуть значення на підвкладках «Навантаження» та «Профілі». Зберігши їх як стандартні, можна швидко відновити, натиснувши «Відновити стандартні» на кожній підвкладці.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="25" />
+        <location filename="../help/energy_help.py" line="43" />
         <source>1. Details Sub-Tab</source>
         <translation>1. Підвкладка «Деталі».</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="29" />
+        <location filename="../help/energy_help.py" line="47" />
         <source>This sub-tab shows a detailed table of the energy consumption and CO2 production data for the roast.  The values in this table are based on current Profile and the settings made on the Loads and Protocols sub-tabs.  Columns may be sorted by clicking on the column title.  To return to original sort click on the &amp;#39;Kind&amp;#39; column title.</source>
         <translation>Ця підвкладка показує детальну таблицю споживання енергії та даних про виробництво CO2 для смаження. Значення в цій таблиці базуються на поточному профілі та параметрах, зроблених на підвкладках «Навантаження» та «Протоколи». Стовпці можна відсортувати, натиснувши на назву стовпця. Щоб повернутися до початкового сортування, натисніть &amp;#39;Вид&amp;#39; заголовок колонки.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Results in</source>
         <translation>Призводить до</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Choose the energy units for the summary displays and the Details sub-tab.</source>
         <translation>Виберіть одиниці вимірювання енергії для відображення підсумків і підвкладки «Деталі».</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="36" />
+        <location filename="../help/energy_help.py" line="54" />
         <source>2. Loads Sub-Tab</source>
         <translation>2. Підвкладка «Завантажує».</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Begin by making entries on the Loads sub-tab  to define the sources of energy used by this roast. It might be a good idea to save those settings as defaults to be used to calculate the energy consumption of future roasts</source>
         <translation>Почніть із введення записів на підвкладці «Завантаження», щоб визначити джерела енергії, які використовуються для цього смаження. Було б гарною ідеєю зберегти ці параметри як стандартні, щоб використовувати їх для розрахунку енергоспоживання майбутнього смаження</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Power ratings for up to four energy loads may be entered.  Loads will be the main burners or heaters, motors and blowers, and the afterburner if one is used.  Enter one load per line.  Motors and blowers that run continuously may be aggregated and entered as one load.</source>
         <translation>Можна ввести номінальні значення потужності для чотирьох енергетичних навантажень. Навантаженнями будуть основні пальники або нагрівачі, двигуни та повітродувки, а також камера допалювання, якщо така використовується. Введіть одне навантаження на рядок. Двигуни та повітродувки, які працюють безперервно, можуть бути об’єднані та введені як одне навантаження.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Loads are assumed to run continuously. Variable loads, such as the main burner setting, can be recorded in Artisan using one of the four special events.  The settings can be captured from a button, slider or in some cases read directly from the roaster.  The load setup allows linking a load to one of these events.  The energy calculator will then determine the setting percentage and the duration of the setting to calculate the energy consumed.</source>
         <translation>Передбачається, що навантаження працюють безперервно. Змінні навантаження, наприклад налаштування основного пальника, можна записати в Artisan за допомогою однієї з чотирьох спеціальних подій. Параметри можна записати за допомогою кнопки, повзунка або в деяких випадках зчитати безпосередньо з ростера. Налаштування навантаження дозволяє прив’язати навантаження до однієї з цих подій. Потім калькулятор енергії визначить відсоток налаштування та тривалість налаштування для розрахунку спожитої енергії.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Burner entries require knowing the power rating of the burner.  Roasting machine manufacturer&amp;#39;s typically provide this information.  If this information can not be found for your machine this table provides approximate values based on roaster capacities.  https://docs.artisan.tools/desktop/resources/ratings/</source>
         <translation>Для введення даних про пальники потрібно знати їхню номінальну потужність. Виробники обсмажувальних машин зазвичай надають цю інформацію. Якщо цю інформацію для вашої машини неможливо знайти, у цій таблиці наведено приблизні значення на основі потужності обсмажувальних камер. https://docs.artisan.tools/desktop/resources/ratings/</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy Meters</source>
         <translation>Лічильники енергії</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Artisan allows the direct reading of 2 energy meters to support the use of measured energy consumption values in place of estimated values defined by the Loads. These energy meters could measure gas or electricity. As an energy meter the instantaneous power reading must be accumulated over a period of time.  Energy readings are typically in kWh or BTU, though other units are supported.  Artisan will use the Meter reading at the start of recording and end of recording to calculate energy consumption for the roast batch.  Intermediate reads at major roast events are also used in presenting phase energy consumption.</source>
         <translation>Artisan дозволяє пряме зчитування показників з 2 лічильників енергії для використання виміряних значень споживання енергії замість розрахункових значень, визначених навантаженнями. Ці лічильники енергії можуть вимірювати газ або електроенергію. Як лічильник енергії, миттєві показники потужності повинні накопичуватися протягом певного періоду часу. Показники енергії зазвичай вимірюються в кВт⋅год або BTU, хоча підтримуються й інші одиниці. Artisan використовуватиме показники лічильника на початку та в кінці запису для розрахунку споживання енергії для партії обсмаження. Проміжні показники на основних заходах обсмажування також використовуються для представлення споживання енергії на етапі.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy meter data must be recorded in an Extra Device (Config&gt;&gt; Devices&gt;&gt; Extra devices tab).  The Extra Device is then used as the Source for the meter in the Energy tab.  Connectivity to the meter is typically via MODBUS. Some devices, like the YoctoWatt, have direct connection support in Artisan.  The data recorded in the Extra Device must be scaled to one of the units supported in the Energy tab such as kWh, BTU, kJ, kCal or therms (thm).  For instance, an electricity meter that returns energy readings in Wh that must be scaled to kWh buy using the symbolic equation "x/1000".</source>
         <translation>Дані лічильника енергії необхідно записувати в Додатковий пристрій (вкладка «Конфігурація» &gt;&gt; «Пристрої» &gt;&gt; «Додаткові пристрої»). Потім Додатковий пристрій використовується як джерело для лічильника на вкладці «Енергія». Підключення до лічильника зазвичай здійснюється через MODBUS. Деякі пристрої, такі як YoctoWatt, мають підтримку прямого підключення в Artisan. Дані, записані в Додатковий пристрій, необхідно масштабувати до однієї з одиниць вимірювання, що підтримуються на вкладці «Енергія», таких як кВт·год, BTU, кДж, ккал або терми (тм). Наприклад, лічильник електроенергії, який повертає показники енергії у Вт·год, необхідно масштабувати до кВт·год за допомогою символічного рівняння «x/1000».</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Label</source>
         <translation>Мітка</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Enter your personal description for this burner.  Examples are &amp;#39;Main&amp;#39; and &amp;#39;Afterburner&amp;#39;.</source>
         <translation>Введіть свій особистий опис для цього пальника. Приклади: &amp;#39;Main&amp;#39; і &amp;#39;Afterburner&amp;#39;.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>Rating</source>
         <translation>Рейтинг</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>This is the power rating of the load.  Choose the units in the next column.</source>
         <translation>Це номінальна потужність навантаження. Виберіть одиниці вимірювання в наступному стовпці.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
+        <location filename="../help/energy_help.py" line="64" />
         <source>Select the appropriate power unit. Some manufacturers incorrectly use BTU.  In that case use BTU/h for the unit.</source>
         <translation>Виберіть відповідний блок живлення. Деякі виробники неправильно використовують BTU. У цьому випадку використовуйте BTU/год для одиниці.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Fuel</source>
         <translation>паливо</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Select the type of fuel used by this load  &amp;#39;Elec&amp;#39; is assumed to be electricity generated from dirty coal.  There is a setting below to adjust for renewable clean energy sources.</source>
         <translation>Виберіть тип палива, який використовується цим завантаженням &amp;#39;Elec&amp;#39; передбачається, що це електроенергія, вироблена з брудного вугілля. Нижче наведено налаштування для відновлюваних чистих джерел енергії.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
+        <location filename="../help/energy_help.py" line="66" />
         <source>Special Events are often used to record load settings, such as a burner setting, in the roast profile.  Select the Event that corresponds to the load setting here.  
 
 When blank the load is assumed to be at a constant setting, which is the percent &amp;#39;Value 100%&amp;#39; multiplied by the rating.  A 10 kW load at &amp;#39;100% Value&amp;#39;= 60 would thus be 10 kW * 60% = 6 kW. Continuous loads are typically motors and blowers and the afterburner.</source>
@@ -10488,150 +10488,150 @@ When blank the load is assumed to be at a constant setting, which is the percent
 Якщо поле пусте, передбачається, що навантаження має постійне значення, яке є відсотком &amp;#39;Значення 100%&amp;#39; помножити на рейтинг. Таким чином, навантаження 10 кВт при &amp;#39;100% значенні&amp;#39;= 60 буде 10 кВт * 60% = 6 кВт. Безперервними навантаженнями зазвичай є двигуни, повітродувки та допалювальна камера.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>Pressure %</source>
         <translation>Тиск %</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>For gas loads tick this box when  the readings are made in units of pressure.  Some roasters and some controllers provide readings in heat energy.  When the readings are made in heat energy leave this box unticked.</source>
         <translation>Для газових навантажень поставте галочку в цьому полі, якщо показання зроблені в одиницях тиску. Деякі жаровні та деякі контролери дають показання теплової енергії. Під час вимірювання теплової енергії залиште це поле непозначеним.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>Value 0%</source>
         <translation>Значення 0%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>When an Event is selected in the previous column this value can be set to match the 0% burner setting to the event setting.  In most cases a 0 Event value will correspond to the 0% load setting.</source>
         <translation>Якщо в попередньому стовпці вибрано подію, це значення можна встановити так, щоб налаштування пальника 0% відповідало налаштуванню події. У більшості випадків значення події 0 відповідатиме налаштуванню навантаження 0%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>Value 100%</source>
         <translation>Значення 100%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>When an Event is selected this value can be set to match the 100% load setting to the event setting.  This is useful when the 100% load setting is recorded as a different number in the Event.  For instance, maybe the burner event is recorded as 10x the kPa reading on the gas manometer.  An event value of 35 is recoded to signify 3.5 kPa, which is 50% pressure.  If the 100% burner setting corresponds to 7 kPa then the &amp;#39;Value 100%&amp;#39; should be set to 70, which is 7 * 10  = 70.  Thus 3.5 kPa will be seen by he energy calculator as 50%.  For pressure readings be sure to tick the Pressure box.  Heat energy readings are normally 0%-100% and do not require any adjustment to this  setting.</source>
         <translation>Якщо вибрано подію, це значення можна встановити так, щоб налаштування навантаження 100% відповідало налаштуванню події. Це корисно, коли налаштування навантаження 100% записане як інше число в події. Наприклад, можливо, подія пальника реєструється як 10-кратне значення кПа на газовому манометрі. Значення події 35 перекодується для позначення 3,5 кПа, що становить 50% тиску. Якщо налаштування пальника на 100% відповідає 7 кПа, тоді &amp;#39;Значення 100%&amp;#39; має бути встановлено на 70, що дорівнює 7 * 10 = 70. Таким чином, 3,5 кПа буде розглядатися калькулятором енергії як 50%. Для вимірювання тиску обов’язково встановіть прапорець «Тиск». Показники теплової енергії зазвичай становлять 0%-100% і не потребують жодного коригування цього параметра.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>Meter Label</source>
         <translation>Мітка лічильника</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>A user defined label for the meter.</source>
         <translation>Визначена користувачем мітка для лічильника.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>Meter Unit</source>
         <translation>Одиниця вимірювання</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>The energy unit for the data read from the Extra Device.</source>
         <translation>Одиниця енергії для даних, зчитованих із додаткового пристрою.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>Meter Type</source>
         <translation>Тип лічильника</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>The type of fuel measured by this meter.</source>
         <translation>Тип палива, який вимірюється цим лічильником.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>Meter Source</source>
         <translation>Метр Джерело</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>The Extra Device holding the scaled energy data.</source>
         <translation>Додатковий пристрій, що містить масштабовані дані про енергію.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>Electric Energy Mix</source>
         <translation>Суміш електричної енергії</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>This setting allows to set a mix of renewable energy that sources the electric loads.  0% assumes all the energy comes from burning dirty coal and maximizes the CO2 in the calculations.  100% assumes the energy comes only from renewable sources with no CO2 produced.</source>
         <translation>Цей параметр дозволяє встановити суміш відновлюваних джерел енергії, які є джерелом електричних навантажень. 0% передбачає, що вся енергія надходить від спалювання брудного вугілля та максимізує CO2 у розрахунках. 100% припускає, що енергія надходить лише з відновлюваних джерел без утворення CO2.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>Gas Energy Mix</source>
         <translation>Газова енергетична суміш</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>This setting allows to set a mix of bio gas in the NG source.  0% thus means no bio gas.  100% bio gas is estimated to reduce GHG emissions by approximately 24%.</source>
         <translation>Це налаштування дозволяє встановити суміш біогазу в джерелі ПГ.  Таким чином, 0% означає відсутність біогазу.  За оцінками, 100% біогаз скорочує викиди парникових газів приблизно на 24%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="95" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Save Defaults</source>
         <translation>Зберегти параметри за замовчуванням</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later. The default values will be stored when saving settings (Help&gt;Save Settings) to a file.</source>
         <translation>Зберігає поточні налаштування на цій підвкладці як значення за замовчуванням для подальшого виклику. Значення за замовчуванням будуть збережені під час збереження налаштувань (Довідка&gt;Зберегти налаштування) у файл.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Restore Defaults</source>
         <translation>Відновити значення за замовчуванням</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Overwrites the values on this sub-tab with those stored as the defaults.  When a profile with energy settings is opened, the values on this tab will be read from the profile.   They will be overwritten when clicking Restore Defaults.</source>
         <translation>Перезаписує значення на цій підвкладці тими, що зберігаються як значення за замовчуванням. Коли відкритий профіль із налаштуваннями енергоспоживання, значення на цій вкладці будуть зчитані з профілю. Вони будуть перезаписані, якщо натиснути «Відновити за замовчуванням».</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="62" />
+        <location filename="../help/energy_help.py" line="80" />
         <source>3. Protocol Sub-Tab</source>
         <translation>3. Підвкладка «Протокол».</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Protocol settings allow including Pre-Heating, Between Batch (BBP) and Cooling protocol energy consumption.  There are two ways to specify these values.  The first assumes a constant load setting for a defined period of time.  An example for pre-heating is to set a Duration of 45:00 (45 minutes) at 30% Burner setting.  Percentages must be entered with the percent sign (30%).  When a percentage is entered  a corresponding Duration must be entered.</source>
         <translation>Параметри протоколу дозволяють включати протоколи споживання енергії перед нагріванням, між партіями (BBP) і охолодженням. Є два способи вказати ці значення. Перший передбачає постійне налаштування навантаження протягом певного періоду часу. Прикладом для попереднього нагрівання є встановлення тривалості 45:00 (45 хвилин) при рівні пальника 30%. Відсотки необхідно вводити зі знаком відсотка (30%). Коли вводиться відсоток, необхідно ввести відповідну тривалість.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The second type of entry is a "measured" energy value.  This can be any value greater than 1.0.  Artisan can inspect the open profile to determine energy values for each Load that is associated with an Event on the Loads sub-tab.  Click the [...] button for each Protocol to auto fill the Measured Energy fields.   The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Другий вид запису – «виміряна» енергетична цінність. Це може бути будь-яке значення більше 1,0. Artisan може перевірити відкритий профіль, щоб визначити значення енергії для кожного навантаження, пов’язаного з подією на підвкладці «Навантаження». Натисніть кнопку [...] для кожного протоколу, щоб автоматично заповнити поля виміряної енергії. Вимірювання Artisan для попереднього нагрівання та між партіями виконуються від початку профілю до ЗАРЯДЖЕННЯ. Якщо події CHARGE немає, вимірювання проводиться від початку до кінця профілю. Значення, виміряні для попереднього нагрівання та між партіями, однакові. Переконайтеся, що ви не використовуєте той самий профіль для введення обох значень. Енергія охолодження вимірюється від DROP до кінця профілю. Якщо події DROP немає, вимірювання починається з CHARGE. Якщо події CHARGE немає, вимірювання проводиться від початку до кінця профілю.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>To use the Artisan energy measurement feature you will need to record one or more profiles that include the protocol of interest.  For example, to measure the Pre-Heating energy, START recording when the roaster is turned on.  Let Artisan record the entire pre-heating procedure.  At the end of the pre-heating you can either STOP recording the profile or go forward with the roast.  The CHARGE event will mark the end of pre-heating when Artisan measures the pre-heat energy.  Similarly a Between Batches protocol can be recorded with START followed by a normal roast.  A Cooling protocol would be captured by not turning the Artisan recording OFF until the roaster is fully cooled.</source>
         <translation>Щоб скористатися функцією вимірювання енергії Artisan, вам потрібно буде записати один або кілька профілів, які містять потрібний протокол. Наприклад, щоб виміряти енергію попереднього нагрівання, ПОЧИНАЙТЕ запис, коли ростер увімкнено. Дозвольте Artisan записати всю процедуру попереднього нагрівання. Наприкінці попереднього нагрівання ви можете ЗУПИНИТИ запис профілю або продовжити процес смаження. Подія CHARGE позначатиме кінець попереднього нагріву, коли Artisan вимірює енергію попереднього нагріву. Подібним чином можна записати протокол «Між партіями» зі СТАРТом, а потім звичайним смаженням. Протокол охолодження буде зафіксовано, якщо не ВИМКНУТИ запис Artisan, доки жаровня повністю не охолоне.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Вимірювання Artisan для попереднього нагрівання та між партіями виконуються від початку профілю до ЗАРЯДЖЕННЯ. Якщо події CHARGE немає, вимірювання проводиться від початку до кінця профілю. Значення, виміряні для попереднього нагрівання та між партіями, однакові. Переконайтеся, що ви не використовуєте той самий профіль для введення обох значень. Енергія охолодження вимірюється від DROP до кінця профілю. Якщо події DROP немає, вимірювання починається з CHARGE. Якщо події CHARGE немає, вимірювання проводиться від початку до кінця профілю.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>Pre-Heating</source>
         <translation>Попереднє нагрівання</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>This row sets the values for pre-heating energy.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10640,12 +10640,12 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Енергія попереднього нагрівання застосовується лише до першої партії сеансу смаження.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>Between Batches</source>
         <translation>Між партіями</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>This row sets the values for between batches protocol for the roasting session.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Between Batches energy is applied to each batch of the roasting session, except the first batch.  Tick the &amp;#39;Between Batches after Pre-Heating&amp;#39; box to apply Between Batches energies to the first batch of the session too.</source>
@@ -10654,12 +10654,12 @@ Between Batches energy is applied to each batch of the roasting session, except 
 Енергія між партіями подається на кожну партію сеансу смаження, крім першої партії. Поставте прапорець біля пункту &amp;#39;Між партіями після попереднього нагрівання&amp;#39; вікно для застосування енергій між партіями також до першої партії сеансу.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>Cooling</source>
         <translation>Охолодження</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>This row sets the values for the energy used for cooling.  Most common loads are motors and blowers that consume energy during the roaster cool down period.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10668,1143 +10668,1143 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Енергія попереднього нагрівання застосовується лише до першої партії сеансу смаження.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>Duration</source>
         <translation>Тривалість</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>The length (mm:ss) of protocol.  It is used with a burner&amp;#39;s percentage setting to calculate the energy consumed  by that burner.  When a percentage entry is made for the burner, the Duration field must be set.</source>
         <translation>Довжина (мм:сс) протоколу. Він використовується з налаштуванням відсотка пальника для розрахунку енергії, спожитої цим пальником. Коли для пальника вводиться відсоток, необхідно встановити поле Тривалість.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>Measured Energy or Output %</source>
         <translation>Виміряна енергія або вихідний %</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>The value is either the measured energy for the protocol or the burner constant percentage setting for the length of the Duration field.</source>
         <translation>Значенням є або виміряна енергія для протоколу, або відсоткове значення константи пальника для довжини поля Тривалість.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Measure Profile [...]</source>
         <translation>Виміряти профіль [...]</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Energy is measured from the open profile for each load where an event is specified on the Loads tab.  Click OK to auto fill in the associated Measured Energy field.</source>
         <translation>Енергія вимірюється за відкритим профілем для кожного навантаження, де подія вказана на вкладці «Навантаження». Натисніть OK, щоб автоматично заповнити відповідне поле вимірюваної енергії.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>Between Batches after Pre-Heating</source>
         <translation>Між партіями після попереднього нагрівання</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>This box should be ticked when a Between Batches protocol run is done after the Pre-heating and before the roast.</source>
         <translation>У цьому полі потрібно поставити позначку, коли протокол між партіями виконується після попереднього нагрівання та перед смаженням.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
+        <location filename="../help/energy_help.py" line="95" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later.  The default values will be stored when saving settings (Help&gt;Save Settings) to a file.  </source>
         <translation>Зберігає поточні параметри на цій підвкладці як стандартні, які можна викликати пізніше. Значення за замовчуванням будуть збережені під час збереження налаштувань (Довідка&gt;Зберегти налаштування) у файл.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="14" />
+        <location filename="../help/autosave_help.py" line="32" />
         <source>AUTOSAVE DIALOG</source>
         <translation>ДІАЛОГ АВТОЗБЕРЕЖЕННЯ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="35" />
         <source>Dialog Field</source>
         <translation>Поле діалогу</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Autosave [a]</source>
         <translation>Автозбереження [a]</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Turn Autosave ON or OFF.  When sampling, the keyboard &amp;#39;a&amp;#39; will save the profile at that moment.
 NOTE: Files with the same file name will be silently overwritten.  Use ~currdatetime in the file name prefix to get unique file names.</source>
         <translation>Увімкніть або вимкніть автозбереження. Під час семплювання клавіатура &amp;#39;a&amp;#39; збереже профіль у цей момент.
 ПРИМІТКА. Файли з однаковою назвою файлу буде автоматично перезаписано. Використовуйте ~currdatetime у префіксі імені файлу, щоб отримати унікальні імена файлів.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>Add to recent file list</source>
         <translation>Додати до списку останніх файлів</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>When checked, Autosaved files will be added to the Files&gt;&gt; Open Recent files list.</source>
         <translation>Якщо позначено, автоматично збережені файли буде додано до списку Файли&gt;&gt; Відкрити останні файли.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>File Name Prefix</source>
         <translation>Префікс імені файлу</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>Defines the file name to use for Autosave.  See the Autosave Fields section below.</source>
         <translation>Визначає назву файлу для автозбереження. Див. розділ «Поля автозбереження» нижче.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Preview:</source>
         <translation>Попередній перегляд:</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Shows an example of the file name based on the File Name Prefix field.
 A &amp;#39;While Recording:&amp;#39; example will also be shown if the file name will be different when the scope is sampling.</source>
         <translation>Показує приклад назви файлу на основі поля «Префікс імені файлу».
 A &amp;#39;Під час запису:&amp;#39; приклад також буде показано, якщо ім’я файлу буде іншим під час вибірки.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Path</source>
         <translation>шлях</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Where to store the Autosaved files.</source>
         <translation>Де зберігати автоматично збережені файли.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Save Also</source>
         <translation>Зберегти також</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Allows to save an additional file.  Choose the file type from the pull-down menu.</source>
         <translation>Дозволяє зберегти додатковий файл. Виберіть тип файлу зі спадного меню.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
+        <location filename="../help/autosave_help.py" line="42" />
         <source>Where to store the additional files.</source>
         <translation>Де зберігати додаткові файли.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="27" />
+        <location filename="../help/autosave_help.py" line="45" />
         <source>AUTOSAVE FIELDS</source>
         <translation>АВТОЗБЕРЕЖЕННЯ ПОЛІВ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="31" />
+        <location filename="../help/autosave_help.py" line="49" />
         <source>The batch prefix set in Config&gt;Batch&gt;Prefix</source>
         <translation>Префікс пакета, встановлений у Config&gt;Batch&gt;Prefix</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="32" />
+        <location filename="../help/autosave_help.py" line="50" />
         <source>The current batch number</source>
         <translation>Поточний номер партії</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="33" />
+        <location filename="../help/autosave_help.py" line="51" />
         <source>Same as "~batchprefix~batchnum"</source>
         <translation>Те саме, що "~префікс партії~номер партії"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="34" />
+        <location filename="../help/autosave_help.py" line="52" />
         <source>The current batch position, or "Roast of the Day"</source>
         <translation>Поточна позиція партії, або «Смаження дня»</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/autosave_help.py" line="53" />
         <source>Same as Batch field in Roast Properties
 "~batchprefix~batchnum (~batchposition)"</source>
         <translation>Те саме, що й поле «Партія» у «Властивості смаження».
 "~префікс партії~номер партії (~позиція партії)"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="36" />
+        <location filename="../help/autosave_help.py" line="54" />
         <source>From Roast&gt;Properties&gt;Title</source>
         <translation>З Roast&gt;Properties&gt;Title</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="37" />
+        <location filename="../help/autosave_help.py" line="55" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Beans field.
 From Roast&gt;Properties&gt;Beans</source>
         <translation>Замініть «nn» на 10, 15, 20, 25 або 30, щоб показати перші символи «nn» у полі Bean.
 З Смаження&gt;Властивості&gt;Квасоля</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="38" />
+        <location filename="../help/autosave_help.py" line="56" />
         <source>The entire first line From Roast&gt;Properties&gt;Beans</source>
         <translation>Весь перший рядок зі Смаження&gt;Властивості&gt;Квасоля</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="39" />
+        <location filename="../help/autosave_help.py" line="57" />
         <source>Roast date in format yy-MM-dd</source>
         <translation>Дата смаження у форматі рр-мм-дд</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="40" />
+        <location filename="../help/autosave_help.py" line="58" />
         <source>Roast date in format yyyy-MM-dd</source>
         <translation>Дата смаження у форматі рррр-ММ-дд</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="41" />
+        <location filename="../help/autosave_help.py" line="59" />
         <source>Roast time in format hhmm</source>
         <translation>Час смаження у форматі hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="60" />
         <source>Roast date and time in format yy-MM-dd_hhmm</source>
         <translation>Дата й час обсмажування у форматі рр-ММ-дд_ггхм</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="61" />
         <source>Roast date and time in format yyyy-MM-dd_hhmm</source>
         <translation>Дата й час обсмажування у форматі рррр-ММ-дд_гчхм</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="44" />
+        <location filename="../help/autosave_help.py" line="62" />
         <source>Roast year in format yyyy</source>
         <translation>Рік обсмажування у форматі рррр</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="45" />
+        <location filename="../help/autosave_help.py" line="63" />
         <source>Roast year in format yy</source>
         <translation>Рік обсмажування у форматі рр</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="46" />
+        <location filename="../help/autosave_help.py" line="64" />
         <source>Roast month in format MMM (localized)</source>
         <translation>Смажений місяць у форматі МММ (локалізовано)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="47" />
+        <location filename="../help/autosave_help.py" line="65" />
         <source>Roast month in format MM</source>
         <translation>Смажений місяць у форматі ММ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/autosave_help.py" line="66" />
         <source>Roast day in format ddd (localized)</source>
         <translation>День смаження у форматі ddd (локалізовано)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="49" />
+        <location filename="../help/autosave_help.py" line="67" />
         <source>Roast day in format dd</source>
         <translation>День смаження у форматі дд</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="50" />
+        <location filename="../help/autosave_help.py" line="68" />
         <source>Roast hour in format hh</source>
         <translation>Година смаження у форматі hh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="51" />
+        <location filename="../help/autosave_help.py" line="69" />
         <source>Roast minute in format mm</source>
         <translation>Хвилина смаження у форматі мм</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="52" />
+        <location filename="../help/autosave_help.py" line="70" />
         <source>Current date and time with seconds in format yy-MM-dd_hhmmss. Not the same as roast time.</source>
         <translation>Поточна дата та час із секундами у форматі рр-ММ-дд_ггхмсс. Не те саме, що час смаження.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="53" />
+        <location filename="../help/autosave_help.py" line="71" />
         <source>From Roast&gt;Properties&gt;Operator</source>
         <translation>З Roast&gt;Properties&gt;Operator</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="54" />
+        <location filename="../help/autosave_help.py" line="72" />
         <source>From Roast&gt;Properties&gt;Organization</source>
         <translation>У меню Roast&gt;Properties&gt;Organization</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="55" />
+        <location filename="../help/autosave_help.py" line="73" />
         <source>From Roast&gt;Properties&gt;Machine</source>
         <translation>У розділі Смаження&gt;Властивості&gt;Машина</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="56" />
+        <location filename="../help/autosave_help.py" line="74" />
         <source>From Roast&gt;Properties&gt;Weight Green</source>
         <translation>У розділі Смаження&gt;Властивості&gt;Вага зеленого</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="57" />
+        <location filename="../help/autosave_help.py" line="75" />
         <source>From Roast&gt;Properties&gt;Weight Roasted</source>
         <translation>У меню «Смаження» &gt; «Властивості» &gt; «Вага смаженого».</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="58" />
+        <location filename="../help/autosave_help.py" line="76" />
         <source>From Roast&gt;Properties&gt;Weight</source>
         <translation>З Смаження&gt;Властивості&gt;Вага</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="59" />
+        <location filename="../help/autosave_help.py" line="77" />
         <source>Calculated weight loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Розрахована втрата ваги у відсотках (знак «-» не відображається, за бажанням його можна додати перед полем вручну)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="60" />
+        <location filename="../help/autosave_help.py" line="78" />
         <source>From Roast&gt;Properties&gt;Volume Green</source>
         <translation>У меню Roast&gt;Properties&gt;Volume Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="79" />
         <source>From Roast&gt;Properties&gt;Volume Roasted</source>
         <translation>З «Смаження»&gt; «Властивості»&gt; «Об’єм смаження».</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="62" />
+        <location filename="../help/autosave_help.py" line="80" />
         <source>From Roast&gt;Properties&gt;Volume</source>
         <translation>У розділі Смаження&gt;Властивості&gt;Обсяг</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="63" />
+        <location filename="../help/autosave_help.py" line="81" />
         <source>Calculated volume gain in percent</source>
         <translation>Розрахований приріст обсягу у відсотках</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="64" />
+        <location filename="../help/autosave_help.py" line="82" />
         <source>From Roast&gt;Properties&gt;Density Green</source>
         <translation>У меню Roast&gt;Properties&gt;Density Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="65" />
+        <location filename="../help/autosave_help.py" line="83" />
         <source>From Roast&gt;Properties&gt;Density Roasted</source>
         <translation>Від Смаження&gt;Властивості&gt;Щільність Смаження</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="66" />
+        <location filename="../help/autosave_help.py" line="84" />
         <source>From Roast&gt;Properties&gt;Density</source>
         <translation>Від Смаження&gt;Властивості&gt;Щільність</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="67" />
+        <location filename="../help/autosave_help.py" line="85" />
         <source>Calculated density loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Розрахована втрата щільності у відсотках (знак «-» не відображається, за бажанням його можна додати перед полем вручну)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="68" />
+        <location filename="../help/autosave_help.py" line="86" />
         <source>From Roast&gt;Properties&gt;Moisture Green</source>
         <translation>З Roast&gt;Properties&gt;Moisture Green</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="69" />
+        <location filename="../help/autosave_help.py" line="87" />
         <source>From Roast&gt;Properties&gt;Defects</source>
         <translation>З «Смаження»&gt; «Властивості»&gt; «Дефекти».</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="70" />
+        <location filename="../help/autosave_help.py" line="88" />
         <source>From Roast&gt;Properties&gt;Yield</source>
         <translation>Від Смаження&gt;Властивості&gt;Вихід</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="71" />
+        <location filename="../help/autosave_help.py" line="89" />
         <source>Calculated defects loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Розраховані втрати дефектів у відсотках (знак «-» не відображається, за бажанням його можна додати перед полем вручну)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="72" />
+        <location filename="../help/autosave_help.py" line="90" />
         <source>Calculated total loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Розрахований загальний збиток у відсотках (знак «-» не відображається, за бажанням його можна додати перед полем вручну)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="73" />
+        <location filename="../help/autosave_help.py" line="91" />
         <source>From Roast&gt;Properties&gt;Moisture Roasted</source>
         <translation>Від Смаження&gt;Властивості&gt;Смаження у вологості</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="74" />
+        <location filename="../help/autosave_help.py" line="92" />
         <source>Calculated moisture loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Розрахована втрата вологи у відсотках (знак «-» не відображається, за бажанням його можна додати вручну перед полем)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="75" />
+        <location filename="../help/autosave_help.py" line="93" />
         <source>From Roast&gt;Properties&gt;Drum Speed</source>
         <translation>У розділі Смаження&gt;Властивості&gt;Швидкість барабана</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="76" />
+        <location filename="../help/autosave_help.py" line="94" />
         <source>From Roast&gt;Properties&gt;Color Whole</source>
         <translation>У розділі «Смаження» &gt; «Властивості» &gt; «Колір цілий».</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="77" />
+        <location filename="../help/autosave_help.py" line="95" />
         <source>From Roast&gt;Properties&gt;Color Ground</source>
         <translation>З Roast&gt;Properties&gt;Colour Ground</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="78" />
+        <location filename="../help/autosave_help.py" line="96" />
         <source>From Roast&gt;Properties&gt;Color System</source>
         <translation>У меню Roast&gt;Properties&gt;Color System</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="79" />
+        <location filename="../help/autosave_help.py" line="97" />
         <source>From Roast&gt;Properties&gt;Screen Min</source>
         <translation>У розділі «Смаження»&gt; «Властивості»&gt; «Мін. екрана»</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="80" />
+        <location filename="../help/autosave_help.py" line="98" />
         <source>From Roast&gt;Properties&gt;Screen Max</source>
         <translation>У розділі Смаження&gt;Властивості&gt;Макс</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="81" />
+        <location filename="../help/autosave_help.py" line="99" />
         <source>From Roast&gt;Properties&gt;(Green) Beans Temperature</source>
         <translation>Від Смаження&gt;Властивості&gt;Температура (зеленої) квасолі</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="82" />
+        <location filename="../help/autosave_help.py" line="100" />
         <source>From Roast&gt;Properties&gt;Ambient Temperature</source>
         <translation>У розділі Смаження&gt;Властивості&gt;Температура навколишнього середовища</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="83" />
+        <location filename="../help/autosave_help.py" line="101" />
         <source>From Roast&gt;Properties&gt;Ambient Humidity</source>
         <translation>Від Смаження&gt;Властивості&gt;Вологість навколишнього середовища</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="102" />
         <source>From Roast&gt;Properties&gt;Ambient Pressure</source>
         <translation>У розділі Смаження&gt;Властивості&gt;Тиск навколишнього середовища</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="85" />
+        <location filename="../help/autosave_help.py" line="103" />
         <source>Calculated time from FCs to DROP in seconds</source>
         <translation>Розрахований час від FCs до DROP у секундах</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="86" />
+        <location filename="../help/autosave_help.py" line="104" />
         <source>Calculated time from FCs to DROP in min_secs</source>
         <translation>Розрахований час від FCs до DROP у хв_сек</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="87" />
+        <location filename="../help/autosave_help.py" line="105" />
         <source>From Profile Statistics - DTR (in percent)</source>
         <translation>Зі статистики профілю - DTR (у відсотках)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="88" />
+        <location filename="../help/autosave_help.py" line="106" />
         <source>From the Profile Statistics - AUC</source>
         <translation>Із статистики профілю - AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="89" />
+        <location filename="../help/autosave_help.py" line="107" />
         <source>From the Profile Statistics - AUC Base</source>
         <translation>Зі статистики профілю - AUC Base</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="90" />
+        <location filename="../help/autosave_help.py" line="108" />
         <source>From Config&gt;Temperature - the current temperature mode C or F</source>
         <translation>З Config&gt;Temperature - поточний температурний режим C або F</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="91" />
+        <location filename="../help/autosave_help.py" line="109" />
         <source>From the Profile - ET at CHARGE</source>
         <translation>З профілю - ЕТ за ПЛАТУ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="92" />
+        <location filename="../help/autosave_help.py" line="110" />
         <source>From the Profile - BT at CHARGE</source>
         <translation>З Профілю - БТ за ПЛАТУ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="93" />
+        <location filename="../help/autosave_help.py" line="111" />
         <source>From the Profile - ET at FCs</source>
         <translation>З профілю - ET at FCs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="94" />
+        <location filename="../help/autosave_help.py" line="112" />
         <source>From the Profile -BT at FCs</source>
         <translation>З профілю -BT на FCs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="95" />
+        <location filename="../help/autosave_help.py" line="113" />
         <source>From the Profile - FCs time in seconds</source>
         <translation>З профілю - час FCs у секундах</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="96" />
+        <location filename="../help/autosave_help.py" line="114" />
         <source>From the Profile - FCs time in min_secs</source>
         <translation>З профілю - час FCs у хв_сек</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="97" />
+        <location filename="../help/autosave_help.py" line="115" />
         <source>From the Profile - ET at DROP</source>
         <translation>З профілю - ET at DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="98" />
+        <location filename="../help/autosave_help.py" line="116" />
         <source>From the Profile - BT at DROP</source>
         <translation>З профілю - BT на DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="99" />
+        <location filename="../help/autosave_help.py" line="117" />
         <source>From the Profile - DROP time in seconds</source>
         <translation>З профілю - час DROP в секундах</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="100" />
+        <location filename="../help/autosave_help.py" line="118" />
         <source>From the Profile - DROP time in min_secs</source>
         <translation>З профілю - час DROP в хв_сек</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="101" />
+        <location filename="../help/autosave_help.py" line="119" />
         <source>From the Profile - BT temperature change from TP to DRY</source>
         <translation>З профілю - зміна температури BT від TP до DRY</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="102" />
+        <location filename="../help/autosave_help.py" line="120" />
         <source>From the Profile - BT temperature change from DRY to FCs</source>
         <translation>З профілю - зміна температури BT від DRY до FCs</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="103" />
+        <location filename="../help/autosave_help.py" line="121" />
         <source>From the Profile - BT temperature change from FCs to DROP</source>
         <translation>З профілю - зміна температури BT з FCs на DROP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="104" />
+        <location filename="../help/autosave_help.py" line="122" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Roasting Notes field.
 From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Замініть «nn» на 10, 15, 20, 25 або 30, щоб показати перші символи «nn» у полі «Примітки до смаження».
 У розділі Смаження&gt;Властивості&gt;Примітки про смаження</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="105" />
+        <location filename="../help/autosave_help.py" line="123" />
         <source>The entire first line From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Весь перший рядок у Roast&gt;Properties&gt;Roasting Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="106" />
+        <location filename="../help/autosave_help.py" line="124" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Cupping Notes field.
 From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Замініть «nn» на 10, 15, 20, 25 або 30, щоб відобразити перші символи «nn» у полі «Примітки до купівлі».
 У розділі «Смаження»&gt; «Властивості»&gt; «Примітки до чашки».</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="107" />
+        <location filename="../help/autosave_help.py" line="125" />
         <source>The entire first line From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Весь перший рядок у Roast&gt;Properties&gt;Cupping Notes</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="108" />
+        <location filename="../help/autosave_help.py" line="126" />
         <source>From the Profile Energy Use - Total energy used by the batch in BTU</source>
         <translation>З використання енергії профілю - загальна енергія, споживана партією в BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="109" />
+        <location filename="../help/autosave_help.py" line="127" />
         <source>From the Profile Energy Use - CO2 produced by the batch in g</source>
         <translation>З профілю використання енергії - CO2, вироблений партією в г</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="110" />
+        <location filename="../help/autosave_help.py" line="128" />
         <source>From the Profile Energy Use - Energy used during preheat in BTU</source>
         <translation>З використання енергії профілю – Енергія, використана під час попереднього нагріву в BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="111" />
+        <location filename="../help/autosave_help.py" line="129" />
         <source>From the Profile Energy Use - CO2 produced during preheat in g</source>
         <translation>З Профілю споживання енергії - CO2, що виробляється під час попереднього нагріву в г</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="112" />
+        <location filename="../help/autosave_help.py" line="130" />
         <source>From the Profile Energy Use - Energy used during Between Batch Protocol in BTU</source>
         <translation>З профілю Energy Use (Використання енергії в профілі) – енергія, яка використовується під час міжпакетного протоколу в BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="113" />
+        <location filename="../help/autosave_help.py" line="131" />
         <source>From the Profile Energy Use - CO2 produced during Between Batch Protocol in g</source>
         <translation>З профілю використання енергії – CO2, вироблений під час міжсерійного протоколу в g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="114" />
+        <location filename="../help/autosave_help.py" line="132" />
         <source>From the Profile Energy Use - Energy used from CHARGE to DROP in BTU</source>
         <translation>З профілю Energy Use (Використання енергії в профілі) – споживана енергія від CHARGE до DROP у BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="115" />
+        <location filename="../help/autosave_help.py" line="133" />
         <source>From the Profile Energy Use - CO2 produced from CHARGE to DROP in g</source>
         <translation>З профілю використання енергії - CO2, що виробляється від CHARGE до DROP в g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="116" />
+        <location filename="../help/autosave_help.py" line="134" />
         <source>From the Profile Energy Use - CO2 produced per kg of green beans in g</source>
         <translation>З профілю споживання енергії - вироблення CO2 на кг зеленої квасолі в г</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="127" />
+        <location filename="../help/autosave_help.py" line="145" />
         <source>Data used to replace the fields in the Autosave File Name Prefix are pulled from the current Roast Properties.</source>
         <translation>Дані, що використовуються для заміни полів у префіксі імені файлу автозбереження, отримуються з поточних властивостей обсмажування.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Autosave Field</source>
         <translation>Поле автозбереження</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Example File Name</source>
         <translation>Приклад імені файлу</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="14" />
+        <location filename="../help/symbolic_help.py" line="32" />
         <source>SYMBOLIC VARIABLES</source>
         <translation>СИМВОЛІЧНІ ЗМІННІ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="18" />
+        <location filename="../help/symbolic_help.py" line="36" />
         <source>Note: All symbolic variables are case sensitive!</source>
         <translation>Примітка: Усі символьні змінні чутливі до регістру!</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="185" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="203" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Symbol</source>
         <translation>символ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Can  shift?
 (see below)</source>
         <translation>Можна зрушити?
 (Дивіться нижче)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Absolute time (seconds) from begin of recording (not only the time after CHARGE!)</source>
         <translation>Абсолютний час (у секундах) від початку запису (не лише час після ЗАРЯДЖЕННЯ!)</translation>
     </message>
     <message>
+        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="54" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <location filename="../help/symbolic_help.py" line="52" />
         <location filename="../help/symbolic_help.py" line="51" />
         <location filename="../help/symbolic_help.py" line="50" />
         <location filename="../help/symbolic_help.py" line="49" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="36" />
-        <location filename="../help/symbolic_help.py" line="35" />
-        <location filename="../help/symbolic_help.py" line="34" />
-        <location filename="../help/symbolic_help.py" line="33" />
-        <location filename="../help/symbolic_help.py" line="32" />
-        <location filename="../help/symbolic_help.py" line="31" />
-        <location filename="../help/symbolic_help.py" line="30" />
-        <location filename="../help/symbolic_help.py" line="29" />
-        <location filename="../help/symbolic_help.py" line="28" />
-        <location filename="../help/symbolic_help.py" line="27" />
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/symbolic_help.py" line="23" />
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="48" />
+        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Yes</source>
         <translation>Так</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="23" />
+        <location filename="../help/symbolic_help.py" line="41" />
         <source>Absolute time (seconds) from begin of recording of the background profile</source>
         <translation>Абсолютний час (у секундах) від початку запису фонового профілю</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="24" />
+        <location filename="../help/symbolic_help.py" line="42" />
         <source>Current channel reading (not available in the Plotter)</source>
         <translation>Поточне зчитування каналу (недоступно в Plotter)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="27" />
+        <location filename="../help/symbolic_help.py" line="45" />
         <source>Extra #1 T1 value</source>
         <translation>Додаткове значення №1 T1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="28" />
+        <location filename="../help/symbolic_help.py" line="46" />
         <source>Extra #1 T2 value</source>
         <translation>Додаткове значення T2 #1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="29" />
+        <location filename="../help/symbolic_help.py" line="47" />
         <source>Extra #2 T1 value</source>
         <translation>Додаткове значення №2 T1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="30" />
+        <location filename="../help/symbolic_help.py" line="48" />
         <source>Extra #2 T2 value</source>
         <translation>Додаткове значення T2 #2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="43" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="31" />
+        <location filename="../help/symbolic_help.py" line="61" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="49" />
         <source>...and so forth</source>
         <translation>...і так далі</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="32" />
+        <location filename="../help/symbolic_help.py" line="50" />
         <source>ET background</source>
         <translation>ET фону</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="33" />
+        <location filename="../help/symbolic_help.py" line="51" />
         <source>BT background</source>
         <translation>BT фон</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="34" />
+        <location filename="../help/symbolic_help.py" line="52" />
         <source>ExtraBackground #1-A</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="35" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <source>ExtraBackground #1-B</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="36" />
+        <location filename="../help/symbolic_help.py" line="54" />
         <source>ExtraBackground #2-A</source>
         <translation />
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="38" />
+        <location filename="../help/symbolic_help.py" line="56" />
         <source>ET tare value</source>
         <translation>ET значення тари</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/symbolic_help.py" line="57" />
         <source>BT tare value</source>
         <translation>Значення тари BT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="40" />
+        <location filename="../help/symbolic_help.py" line="58" />
         <source>Extra Device #1 channel 1 tare value</source>
         <translation>Значення маси додаткового пристрою №1 каналу 1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="59" />
         <source>Extra Device #1 channel 2 tare value</source>
         <translation>Значення маси додаткового пристрою №1 каналу 2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="42" />
+        <location filename="../help/symbolic_help.py" line="60" />
         <source>Extra Device #2 channel 1 tare value</source>
         <translation>Значення маси додаткового пристрою №2 каналу 1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="62" />
         <source>Last event value of the first event type</source>
         <translation>Останнє значення події першого типу події</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="63" />
         <source>Last event value of the second event type</source>
         <translation>Останнє значення події другого типу</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="64" />
         <source>Last event value of the third event type</source>
         <translation>Останнє значення події третього типу</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="65" />
         <source>Last event value of the fourth event type</source>
         <translation>Останнє значення події четвертого типу</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="49" />
+        <location filename="../help/symbolic_help.py" line="67" />
         <source>ET rate of rise (smoothed)</source>
         <translation>Швидкість зростання ET (згладжена)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="50" />
+        <location filename="../help/symbolic_help.py" line="68" />
         <source>BT rate of rise  (smoothed)</source>
         <translation>Швидкість зростання BT (згладжена)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="51" />
+        <location filename="../help/symbolic_help.py" line="69" />
         <source>Background ET rate of rise  (smoothed)</source>
         <translation>Темпи зростання фонового ET (згладжені)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="52" />
+        <location filename="../help/symbolic_help.py" line="70" />
         <source>Background BT rate of rise  (smoothed)</source>
         <translation>Темпи зростання фонового BT (згладжені)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="56" />
+        <location filename="../help/symbolic_help.py" line="74" />
         <source>Note: Smoothing is normally applied to all Extra Devices.  Smoothing is not applied when an Extra Device symbolic equation includes a rate of rise variable (R1, R2, RB1 or RB2).  Rate of rise variables already have smoothing applied.</source>
         <translation>Примітка: Згладжування зазвичай застосовується до всіх додаткових пристроїв. Згладжування не застосовується, якщо символічне рівняння додаткового пристрою містить змінну швидкості наростання (R1, R2, RB1 або RB2). До змінних швидкості наростання вже застосовано згладжування.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="59" />
+        <location filename="../help/symbolic_help.py" line="77" />
         <source>SHIFTED SYMBOLIC VARIABLES</source>
         <translation>ЗМІЩЕНІ СИМВОЛІЧНІ ЗМІННІ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>The symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; evaluate to the current value of a sequence of values that define a roast profile. To access earlier or later values one can apply a shift value.</source>
         <translation>Символічні змінні t, b, Y&lt;n&gt;, B&lt;n&gt; і R&lt;n&gt; обчислюють поточне значення послідовності значень, які визначають профіль смаження. Щоб отримати доступ до попередніх чи пізніших значень, можна застосувати значення зсуву.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>
 For example, while "Y2" returns the current bean temperature (BT), "Y2[-1]" returns the previous BT temperature and "Y2[-2]" the one before that. Formulas used in the Plotter are applied in sequence to all values, thus there "Y2" points to the current BT temperature processed, "Y2[-1]" the previous BT temperature processed and "Y2[+1]" the next BT temperature to be processed. A positive shift is only available in the Plotter, obviously not during recording.</source>
         <translation>
 Наприклад, тоді як «Y2» повертає поточну температуру бобів (BT), «Y2[-1]» повертає попередню температуру BT, а «Y2[-2]» — попередню. Формули, які використовуються в плоттері, застосовуються послідовно до всіх значень, таким чином, «Y2» вказує на поточну оброблену температуру BT, «Y2[-1]» — попередню оброблену температуру BT, а «Y2[+1]» — наступну температуру BT. підлягає обробці. Позитивний зсув доступний лише в плоттері, очевидно, не під час запису.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="85" />
         <source>Time one index ahead (plotter only)</source>
         <translation>Час на один індекс вперед (тільки плотер)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="86" />
         <source>Time three indexes delayed</source>
         <translation>Час три затримки індексів</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="87" />
         <source>ET value delayed by 2 indexes</source>
         <translation>Значення ET із затримкою на 2 індекси</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="88" />
         <source>BT value index advanced by one index (plotter only)</source>
         <translation>Індекс значення BT збільшений на один індекс (тільки для плоттера)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="71" />
+        <location filename="../help/symbolic_help.py" line="89" />
         <source>ExtraBackground #1-B delayed 6 indexes</source>
         <translation>ExtraBackground #1-B затримано 6 індексів</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="72" />
+        <location filename="../help/symbolic_help.py" line="90" />
         <source>ExtraBackground #2-A advanced 2 indexes (plotter only)</source>
         <translation>ExtraBackground #2-A advanced 2 індекси (лише для плоттера)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="73" />
+        <location filename="../help/symbolic_help.py" line="91" />
         <source>ET rate of rise delayed two indexes</source>
         <translation>Темп зростання ET затримав два індекси</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="76" />
+        <location filename="../help/symbolic_help.py" line="94" />
         <source>INDEXED SYMBOLIC VARIABLES</source>
         <translation>ІНДЕКСОВАНІ СИМВОЛЬНІ ЗМІННІ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt;</source>
         <translation>t, b, Y&lt;n&gt;, B&lt;n&gt; і R&lt;n&gt;</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>Previously recorded data assigned to the symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; can also directly accessed by index. "Y2{0}" evaluates to the first recorded bean temperature (BT) and "Y2{CHARGE}" to the bean temperature at CHARGE. Additionally, the symbolic variable b can be used to access the recording time at a certain index of the background profile. Thus "b{CHARGE}" returns the recording time at CHARGE of the background profile.</source>
         <translation>Попередньо записані дані, призначені символічним змінним t, b, Y&lt;n&gt;, B&lt;n&gt; і R&lt;n&gt;, також можуть бути прямими доступними за допомогою індексу. "Y2{0}" оцінює першу зафіксовану температуру зерен (BT), а "Y2{CHARGE}" – температуру зерен на CHARGE. Крім того, символьна змінна b може використовуватися для доступу до часу запису за певним індексом фонового профілю. Таким чином, "b{CHARGE}" повертає час запису CHARGE фонового профілю.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="83" />
+        <location filename="../help/symbolic_help.py" line="101" />
         <source>AXIS MAPPING</source>
         <translation>ВІДОБРАЖЕННЯ ОСІ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="87" />
+        <location filename="../help/symbolic_help.py" line="105" />
         <source>Scaling factor from RoR to Temp axis. The range of the temperature scale divided by the range of the delta scale.</source>
         <translation>Коефіцієнт масштабування від осі RoR до осі Temp. Діапазон температурної шкали, поділений на діапазон дельта-шкали.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="88" />
+        <location filename="../help/symbolic_help.py" line="106" />
         <source>Offset from RoR to Temp axis.</source>
         <translation>Зсув від осі RoR до осі Temp.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="92" />
+        <location filename="../help/symbolic_help.py" line="110" />
         <source>Note: RoR values r can be scaled to the temperature axis using a linear approximation of the form "r*k + o". As the variables k and o depend on the actual axis settings which can be changed by the user without triggering a recomputation, those variable are less useful for use in a recording, but useful in the Plotter to plot w.r.t. the RoR y-axis instead of the temperature y-axis.</source>
         <translation>Примітка: значення RoR r можна масштабувати до осі температури за допомогою лінійної апроксимації у формі "r*k + o". Оскільки змінні k і o залежать від фактичних налаштувань осі, які користувач може змінити без запуску повторного обчислення, ці змінні менш корисні для використання в записі, але корисні в плоттері для побудови графіка w.r.t. вісь y RoR замість осі y температури.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="95" />
+        <location filename="../help/symbolic_help.py" line="113" />
         <source>EVENT INDEX and TIME DELTA</source>
         <translation>ІНДЕКС ПОДІЇ та ДЕЛЬТА ЧАСУ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="99" />
+        <location filename="../help/symbolic_help.py" line="117" />
         <source>Index of the corresponding event of the profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Індекс відповідної події профілю для отримання часу та значень із відповідних структур даних. Оцінюється як -1, якщо не встановлено.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="100" />
+        <location filename="../help/symbolic_help.py" line="118" />
         <source>Index of the corresponding event of the background profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Індекс відповідної події фонового профілю для отримання часу та значень із відповідних структур даних. Оцінюється як -1, якщо не встановлено.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="102" />
+        <location filename="../help/symbolic_help.py" line="120" />
         <source>Time distance in seconds after the corresponding event. Thus dCHARGE is bound to the current roast time (after CHARGE) in seconds while t is bound to the time in seconds from the start of the recording.</source>
         <translation>Відстань у секундах після відповідної події. Таким чином dCHARGE прив’язаний до поточного часу смаження (після CHARGE) у секундах, тоді як t прив’язаний до часу в секундах від початку запису.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="105" />
+        <location filename="../help/symbolic_help.py" line="123" />
         <source>AREA UNDER THE CURVE (AUC)</source>
         <translation>ПЛОЩА ПІД КРИВОЮ (AUC)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="109" />
+        <location filename="../help/symbolic_help.py" line="127" />
         <source>AUC base temperature (could be from the selected event, if set)</source>
         <translation>Основна температура AUC (може бути від вибраної події, якщо встановлено)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="110" />
+        <location filename="../help/symbolic_help.py" line="128" />
         <source>AUC target value (could be from the background profile, if set)</source>
         <translation>Цільове значення AUC (може бути з фонового профілю, якщо встановлено)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="111" />
+        <location filename="../help/symbolic_help.py" line="129" />
         <source>the current AUC value. -1 if none available.</source>
         <translation>поточне значення AUC. -1, якщо немає.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="114" />
+        <location filename="../help/symbolic_help.py" line="132" />
         <source>PREDICTIONS</source>
         <translation>ПЕРЕДБАЧЕННЯ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="118" />
+        <location filename="../help/symbolic_help.py" line="136" />
         <source>Prediction of the time distance to the DRY event based on the current RoR. Evaluates to -1 on negative RoR and to 0 if the DRY event is already set.</source>
         <translation>Прогноз часової відстані до події DRY на основі поточного RoR. Оцінюється як -1 при негативному RoR і до 0, якщо подія DRY вже встановлена.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="119" />
+        <location filename="../help/symbolic_help.py" line="137" />
         <source>Same as pDRY, just for the FCs event.</source>
         <translation>Те саме, що й pDRY, лише для події FCs.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>Note: The same rules as for the corresponding PhasesLCDs apply to pDRY and pFCs:</source>
         <translation>Примітка. Для pDRY та pFC застосовуються ті самі правила, що й для відповідних PhasesLCD:</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is no background profile the DRY or FCs bean temperature used for the prediction is taken from the Config&gt;Phases setup.</source>
         <translation>
 Якщо профіль фону відсутній, температура бобів DRY або FCs, яка використовується для прогнозу, береться з налаштувань Config&gt;Phase.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is a background profile and there is DRY or FCs event in the background profile, the DRY or FCs bean temperature used for the prediction is taken from the background profile.</source>
         <translation>
 Якщо існує фоновий профіль і у фоновому профілі є подія DRY або FCs, температура бобів DRY або FCs, яка використовується для прогнозування, береться з фонового профілю.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 Exception to the above for DRY only: if AutoDRY is checked the DRY temperature used for the prediction is taken from the Config&gt;Phases setup.  This does not apply to FCs and AutoFCs.</source>
         <translation>
 Виняток із зазначеного вище лише для DRY: якщо позначено AutoDRY, температура DRY, яка використовується для прогнозу, береться з налаштування Config&gt;Phase. Це не стосується FC і AutoFC.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 The prediction value is the calculated time in seconds to reach the DRY or FCs temperature.</source>
         <translation>
 Прогнозованим значенням є розрахований час у секундах для досягнення температури DRY або FCs.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="144" />
         <source>AMBIENT</source>
         <translation>ЕМБІЄНТ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="130" />
+        <location filename="../help/symbolic_help.py" line="148" />
         <source>ambient temperature (default 0)</source>
         <translation>температура навколишнього середовища (за замовчуванням 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="131" />
+        <location filename="../help/symbolic_help.py" line="149" />
         <source>ambient humidity (default 0)</source>
         <translation>вологість навколишнього середовища (за замовчуванням 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="132" />
+        <location filename="../help/symbolic_help.py" line="150" />
         <source>ambient pressure (default 0)</source>
         <translation>тиск навколишнього середовища (за замовчуванням 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="136" />
+        <location filename="../help/symbolic_help.py" line="154" />
         <source>Note: The data is (re-)sampled some seconds after the start of recording</source>
         <translation>Примітка: дані (повторно) відбираються через кілька секунд після початку запису</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="139" />
+        <location filename="../help/symbolic_help.py" line="157" />
         <source>ROAST PROPERTIES</source>
         <translation>ВЛАСТИВОСТІ СМАЖЕННЯ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="143" />
+        <location filename="../help/symbolic_help.py" line="161" />
         <source>batch size (g)</source>
         <translation>розмір партії (г)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="144" />
+        <location filename="../help/symbolic_help.py" line="162" />
         <source>green moisture (%)</source>
         <translation>зелена вологість (%)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="145" />
+        <location filename="../help/symbolic_help.py" line="163" />
         <source>temperature unit (Celsius: 0, Fahrenheit: 1)</source>
         <translation>одиниця вимірювання температури (Цельсій: 0, Фаренгейт: 1)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="148" />
+        <location filename="../help/symbolic_help.py" line="166" />
         <source>EXPRESSIONS</source>
         <translation>ВИРАЗИ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="151" />
+        <location filename="../help/symbolic_help.py" line="169" />
         <source>Expression</source>
         <translation>експресія</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="152" />
+        <location filename="../help/symbolic_help.py" line="170" />
         <source>Conditional. Evaluates to the value of the expression &lt;true-expr&gt; if the condition &lt;cond&gt; holds, otherwise to the value of the expression &lt;false-expr&gt;. The rules of Python are applied to decide if a value holds or not. Thus the boolean values "True" and "False" have the obvious semantic. Any number unequal to 0 evaluates to True and 0 evaluates to False. The value "None" is also evaluated to False.</source>
         <translation>Умовний. Обчислює значення виразу &lt;true-expr&gt;, якщо виконується умова &lt;cond&gt;, інакше — значення виразу &lt;false-expr&gt;. Правила Python застосовуються, щоб вирішити, чи значення зберігається чи ні. Таким чином, логічні значення "Істина" і "Хибно" мають очевидну семантику. Будь-яке число, що не дорівнює 0, має значення Істина, а 0 – хибність. Значення "Немає" також оцінюється як False.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="156" />
+        <location filename="../help/symbolic_help.py" line="174" />
         <source>Note: If any of the referenced symbolic variables contained in a symbolic expression evaluates to the error value -1, the whole expression evaluates to -1. This can be prevented by surrounding the whole expression by regular brackets. Thus, with Y1 evaluating to -1, the expression "Y1 + 1" evaluates to -1, but "(Y1 + 1)" evaluates to 0.</source>
         <translation>Примітка: Якщо будь-яка зі згаданих символічних змінних, що містяться в символьному виразі, обчислюється як значення помилки -1, весь вираз обчислюється як -1. Цього можна уникнути, взято весь вираз у звичайні дужки. Таким чином, якщо Y1 обчислюється як -1, вираз "Y1 + 1" обчислюється як -1, але "(Y1 + 1)" обчислюється як 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="159" />
+        <location filename="../help/symbolic_help.py" line="177" />
         <source>MATHEMATICAL FORMULAS</source>
         <translation>МАТЕМАТИЧНІ ФОРМУЛИ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="162" />
+        <location filename="../help/symbolic_help.py" line="180" />
         <source>Formula</source>
         <translation>Формула</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="163" />
+        <location filename="../help/symbolic_help.py" line="181" />
         <source>Return the absolute value of x.</source>
         <translation>Повертає абсолютне значення x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="164" />
+        <location filename="../help/symbolic_help.py" line="182" />
         <source>Return the arc cosine (measured in radians) of x.</source>
         <translation>Повертає арккосинус (вимірюється в радіанах) x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="165" />
+        <location filename="../help/symbolic_help.py" line="183" />
         <source>Return the arc sine (measured in radians) of x.</source>
         <translation>Повертає арксинус (вимірюється в радіанах) x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="166" />
+        <location filename="../help/symbolic_help.py" line="184" />
         <source>Return the arc tangent (measured in radians) of x.</source>
         <translation>Повертає арктангенс (виміряний у радіанах) x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="167" />
+        <location filename="../help/symbolic_help.py" line="185" />
         <source>Return the cosine of x (measured in radians).</source>
         <translation>Повертає косинус x (вимірюється в радіанах).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="168" />
+        <location filename="../help/symbolic_help.py" line="186" />
         <source>Convert angle x from radians to degrees.</source>
         <translation>Перетворіть кут х із радіанів у градуси.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="187" />
         <source>Return e raised to the power of x.</source>
         <translation>Поверніть e у степені x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="170" />
+        <location filename="../help/symbolic_help.py" line="188" />
         <source>Return the logarithm of x to the given base.</source>
         <translation>Повернути логарифм х за заданою основою.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="171" />
+        <location filename="../help/symbolic_help.py" line="189" />
         <source>Return the minimum of the given values.</source>
         <translation>Повертає мінімальне із заданих значень.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="172" />
+        <location filename="../help/symbolic_help.py" line="190" />
         <source>Return the maximum of the given values.</source>
         <translation>Повертає максимальне із заданих значень.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="173" />
+        <location filename="../help/symbolic_help.py" line="191" />
         <source>Return x**y (x to the power of y).</source>
         <translation>Повернути x**y (x у степені y).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="174" />
+        <location filename="../help/symbolic_help.py" line="192" />
         <source>Convert angle x from degrees to radians.</source>
         <translation>Переведіть кут x із градусів у радіани.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="175" />
+        <location filename="../help/symbolic_help.py" line="193" />
         <source>Return the sine of x (measured in radians).</source>
         <translation>Повертає синус x (вимірюється в радіанах).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="176" />
+        <location filename="../help/symbolic_help.py" line="194" />
         <source>Return the square root of x.</source>
         <translation>Поверніть квадратний корінь з x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="177" />
+        <location filename="../help/symbolic_help.py" line="195" />
         <source>Return the tangent of x (measured in radians).</source>
         <translation>Повертає тангенс x (вимірюється в радіанах).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="178" />
+        <location filename="../help/symbolic_help.py" line="196" />
         <source>Return 1 if the bit n of value x (interpreted as integer) is set, otherwise 0.</source>
         <translation>X değerinin (integral olarak yorumlanır) bit n'si ayarlanmışsa 1'i döndürün, 0'ı döndürün.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="179" />
+        <location filename="../help/symbolic_help.py" line="197" />
         <source>Return the rounded value of x.</source>
         <translation>Повернути округлене значення x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="182" />
+        <location filename="../help/symbolic_help.py" line="200" />
         <source>MATHEMATICAL CONSTANTS</source>
         <translation>МАТЕМАТИЧНІ КОНСТАНТИ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="185" />
+        <location filename="../help/symbolic_help.py" line="203" />
         <source>Value</source>
         <translation>Значення</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="190" />
+        <location filename="../help/symbolic_help.py" line="208" />
         <source>PLOTTER EXTENSIONS</source>
         <translation>ПЛОТЕРНІ РОЗШИРЮВАЧІ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="194" />
+        <location filename="../help/symbolic_help.py" line="212" />
         <source>Note:  This section applies only to the Plotter
 Using math formulas in the plotter also allows to use the symbolic variables P and F (see Signals, Symbolic Assignments and the Plotter).</source>
         <translation>Примітка. Цей розділ стосується лише плоттера
 Використання математичних формул у почерку також дозволяє використовувати символічні змінні P і F (див. Сигнали, символічні призначення та почерк).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="198" />
+        <location filename="../help/symbolic_help.py" line="216" />
         <source>The variables P1,..,P9 represent the results from plot #1,..,#9. You can perform calculations in a later plot on variables of an earlier plot. That way, the plot variables P1,..,P9 allow the cascading or intermediate results. For example, plot #3 can refer to the results of plot 1 using the variable P1.</source>
         <translation>Змінні P1,..,P9 представляють результати з графіка #1,..,#9. Ви можете виконати обчислення на пізнішому графіку на змінних попереднього графіка. Таким чином, змінні графіка P1,..,P9 дозволяють отримувати каскадні або проміжні результати. Наприклад, графік №3 може посилатися на результати графіка 1 за допомогою змінної P1.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="199" />
+        <location filename="../help/symbolic_help.py" line="217" />
         <source>F1 refers to the previous result of the actual formula to realize a feedback loop. This is useful in filter designs. Similarly, F2 refers to the second previous result etc.</source>
         <translation>F1 посилається на попередній результат фактичної формули для реалізації циклу зворотного зв’язку. Це корисно в конструкціях фільтрів. Так само F2 посилається на другий попередній результат тощо.</translation>
     </message>
@@ -12061,9 +12061,110 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
 </context><context>
     <name>Label</name>
     <message>
-        <location filename="../artisanlib/events.py" line="4076" />
-        <location filename="../artisanlib/events.py" line="1148" />
-        <location filename="../artisanlib/events.py" line="829" />
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/roast_properties.py" line="894" />
+        <location filename="../artisanlib/roast_properties.py" line="244" />
+        <location filename="../artisanlib/roast_properties.py" line="164" />
+        <location filename="../plus/schedule.py" line="2096" />
+        <location filename="../plus/blend.py" line="210" />
+        <source>Weight</source>
+        <translation>Вага</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="217" />
+        <location filename="../artisanlib/dashboard.py" line="322" />
+        <location filename="../artisanlib/roast_properties.py" line="1129" />
+        <location filename="../artisanlib/roast_properties.py" line="883" />
+        <location filename="../plus/blend.py" line="401" />
+        <source>Beans</source>
+        <translation>Квасоля</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="246" />
+        <location filename="../artisanlib/roast_properties.py" line="1817" />
+        <location filename="../plus/schedule.py" line="2120" />
+        <source>Yield</source>
+        <translation>Врожайність</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="24029" />
+        <location filename="../artisanlib/roast_properties.py" line="1816" />
+        <location filename="../plus/schedule.py" line="2131" />
+        <source>Defects</source>
+        <translation type="unfinished">дефекти</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/roast_properties.py" line="1008" />
+        <location filename="../plus/schedule.py" line="2142" />
+        <source>Density</source>
+        <translation>Щільність</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/roast_properties.py" line="1102" />
+        <location filename="../artisanlib/events.py" line="481" />
+        <location filename="../plus/schedule.py" line="2153" />
+        <source>Color</source>
+        <translation>Колір</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/roast_properties.py" line="1142" />
+        <location filename="../plus/schedule.py" line="2164" />
+        <source>Moisture</source>
+        <translation>Вологість</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="228" />
+        <location filename="../artisanlib/roast_properties.py" line="1221" />
+        <location filename="../plus/schedule.py" line="2175" />
+        <location filename="../plus/schedule.py" line="2174" />
+        <source>Roasting Notes</source>
+        <translation>Нотатки про смаження</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2180" />
+        <source>Score</source>
+        <translation>Оцінка</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="229" />
+        <location filename="../plus/schedule.py" line="2181" />
+        <source>Cupping Score</source>
+        <translation>Оцінка купінгу</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="230" />
+        <location filename="../artisanlib/roast_properties.py" line="1228" />
+        <location filename="../plus/schedule.py" line="2188" />
+        <location filename="../plus/schedule.py" line="2187" />
+        <source>Cupping Notes</source>
+        <translation>Примітки для купірування</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/devices.py" line="2122" />
+        <location filename="../artisanlib/roast_properties.py" line="893" />
+        <location filename="../artisanlib/roast_properties.py" line="308" />
+        <location filename="../plus/schedule.py" line="4279" />
+        <location filename="../plus/schedule.py" line="2277" />
+        <source>Roasted</source>
+        <translation>Смажені</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/devices.py" line="2111" />
+        <location filename="../artisanlib/roast_properties.py" line="892" />
+        <location filename="../artisanlib/roast_properties.py" line="228" />
+        <location filename="../plus/schedule.py" line="4277" />
+        <source>Green</source>
+        <translation>Зелений</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="4087" />
+        <location filename="../artisanlib/events.py" line="1153" />
+        <location filename="../artisanlib/events.py" line="834" />
         <location filename="../artisanlib/pid_dialogs.py" line="590" />
         <location filename="../artisanlib/pid_dialogs.py" line="527" />
         <location filename="../artisanlib/pid_dialogs.py" line="367" />
@@ -12075,9 +12176,9 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Макс</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4075" />
-        <location filename="../artisanlib/events.py" line="1146" />
-        <location filename="../artisanlib/events.py" line="827" />
+        <location filename="../artisanlib/events.py" line="4086" />
+        <location filename="../artisanlib/events.py" line="1151" />
+        <location filename="../artisanlib/events.py" line="832" />
         <location filename="../artisanlib/pid_dialogs.py" line="581" />
         <location filename="../artisanlib/pid_dialogs.py" line="517" />
         <location filename="../artisanlib/pid_dialogs.py" line="366" />
@@ -12099,8 +12200,8 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>ЗАПИС</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1150" />
-        <location filename="../artisanlib/events.py" line="833" />
+        <location filename="../artisanlib/events.py" line="1155" />
+        <location filename="../artisanlib/events.py" line="838" />
         <location filename="../artisanlib/axis.py" line="275" />
         <location filename="../artisanlib/axis.py" line="264" />
         <location filename="../artisanlib/axis.py" line="224" />
@@ -12114,7 +12215,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Стиль</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="846" />
+        <location filename="../artisanlib/main.py" line="847" />
         <location filename="../artisanlib/axis.py" line="315" />
         <source>Width</source>
         <translation>Ширина</translation>
@@ -12137,7 +12238,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Край</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="843" />
+        <location filename="../artisanlib/main.py" line="844" />
         <location filename="../artisanlib/wheels.py" line="133" />
         <source>Line</source>
         <translation>Лінія</translation>
@@ -12153,19 +12254,19 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation> дг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18155" />
-        <location filename="../artisanlib/canvas.py" line="18145" />
-        <location filename="../artisanlib/canvas.py" line="8857" />
-        <location filename="../artisanlib/canvas.py" line="8801" />
-        <location filename="../artisanlib/main.py" line="19016" />
-        <location filename="../artisanlib/main.py" line="6062" />
-        <location filename="../artisanlib/main.py" line="6056" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6008" />
-        <location filename="../artisanlib/main.py" line="6002" />
-        <location filename="../artisanlib/main.py" line="3346" />
-        <location filename="../artisanlib/main.py" line="3100" />
-        <location filename="../artisanlib/main.py" line="3090" />
+        <location filename="../artisanlib/canvas.py" line="18172" />
+        <location filename="../artisanlib/canvas.py" line="18162" />
+        <location filename="../artisanlib/canvas.py" line="8863" />
+        <location filename="../artisanlib/canvas.py" line="8807" />
+        <location filename="../artisanlib/main.py" line="19031" />
+        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6060" />
+        <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6012" />
+        <location filename="../artisanlib/main.py" line="6006" />
+        <location filename="../artisanlib/main.py" line="3347" />
+        <location filename="../artisanlib/main.py" line="3101" />
+        <location filename="../artisanlib/main.py" line="3091" />
         <location filename="../artisanlib/curves.py" line="2373" />
         <location filename="../artisanlib/curves.py" line="1700" />
         <location filename="../artisanlib/curves.py" line="1454" />
@@ -12176,29 +12277,29 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/curves.py" line="365" />
         <location filename="../artisanlib/designer.py" line="273" />
         <location filename="../artisanlib/designer.py" line="89" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="317" />
         <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="312" />
-        <location filename="../artisanlib/events.py" line="310" />
         <location filename="../artisanlib/comm.py" line="211" />
         <location filename="../artisanlib/comparator.py" line="862" />
         <source>BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18152" />
-        <location filename="../artisanlib/canvas.py" line="18141" />
-        <location filename="../artisanlib/canvas.py" line="8830" />
-        <location filename="../artisanlib/canvas.py" line="8779" />
-        <location filename="../artisanlib/main.py" line="19009" />
-        <location filename="../artisanlib/main.py" line="6059" />
-        <location filename="../artisanlib/main.py" line="6053" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6011" />
-        <location filename="../artisanlib/main.py" line="6005" />
-        <location filename="../artisanlib/main.py" line="3345" />
-        <location filename="../artisanlib/main.py" line="3095" />
-        <location filename="../artisanlib/main.py" line="3085" />
+        <location filename="../artisanlib/canvas.py" line="18169" />
+        <location filename="../artisanlib/canvas.py" line="18158" />
+        <location filename="../artisanlib/canvas.py" line="8836" />
+        <location filename="../artisanlib/canvas.py" line="8785" />
+        <location filename="../artisanlib/main.py" line="19024" />
+        <location filename="../artisanlib/main.py" line="6063" />
+        <location filename="../artisanlib/main.py" line="6057" />
+        <location filename="../artisanlib/main.py" line="6033" />
+        <location filename="../artisanlib/main.py" line="6015" />
+        <location filename="../artisanlib/main.py" line="6009" />
+        <location filename="../artisanlib/main.py" line="3346" />
+        <location filename="../artisanlib/main.py" line="3096" />
+        <location filename="../artisanlib/main.py" line="3086" />
         <location filename="../artisanlib/curves.py" line="2368" />
         <location filename="../artisanlib/curves.py" line="1709" />
         <location filename="../artisanlib/curves.py" line="1450" />
@@ -12209,8 +12310,8 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/curves.py" line="360" />
         <location filename="../artisanlib/designer.py" line="272" />
         <location filename="../artisanlib/designer.py" line="91" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="315" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="320" />
         <location filename="../artisanlib/comparator.py" line="878" />
         <source>ET</source>
         <translation />
@@ -12227,19 +12328,19 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Вирівняти</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18514" />
-        <location filename="../artisanlib/canvas.py" line="14291" />
-        <location filename="../artisanlib/canvas.py" line="14224" />
-        <location filename="../artisanlib/canvas.py" line="11890" />
-        <location filename="../artisanlib/canvas.py" line="11569" />
-        <location filename="../artisanlib/canvas.py" line="8306" />
-        <location filename="../artisanlib/canvas.py" line="8301" />
+        <location filename="../artisanlib/canvas.py" line="18531" />
+        <location filename="../artisanlib/canvas.py" line="14305" />
+        <location filename="../artisanlib/canvas.py" line="14236" />
+        <location filename="../artisanlib/canvas.py" line="11896" />
+        <location filename="../artisanlib/canvas.py" line="11575" />
+        <location filename="../artisanlib/canvas.py" line="8312" />
+        <location filename="../artisanlib/canvas.py" line="8307" />
         <location filename="../artisanlib/canvas.py" line="3967" />
         <location filename="../artisanlib/canvas.py" line="952" />
         <location filename="../artisanlib/transposer.py" line="1254" />
         <location filename="../artisanlib/devices.py" line="1226" />
-        <location filename="../artisanlib/alarms.py" line="992" />
-        <location filename="../artisanlib/alarms.py" line="922" />
+        <location filename="../artisanlib/alarms.py" line="1022" />
+        <location filename="../artisanlib/alarms.py" line="952" />
         <location filename="../artisanlib/statistics.py" line="110" />
         <location filename="../artisanlib/curves.py" line="2254" />
         <location filename="../artisanlib/designer.py" line="713" />
@@ -12250,26 +12351,26 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/background.py" line="1099" />
         <location filename="../artisanlib/background.py" line="117" />
         <location filename="../artisanlib/ports.py" line="1460" />
-        <location filename="../artisanlib/events.py" line="1428" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
-        <location filename="../artisanlib/events.py" line="597" />
-        <location filename="../artisanlib/events.py" line="594" />
-        <location filename="../artisanlib/events.py" line="591" />
+        <location filename="../artisanlib/events.py" line="1433" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
+        <location filename="../artisanlib/events.py" line="602" />
+        <location filename="../artisanlib/events.py" line="599" />
+        <location filename="../artisanlib/events.py" line="596" />
         <location filename="../artisanlib/pid_dialogs.py" line="899" />
         <location filename="../artisanlib/comparator.py" line="1037" />
         <source>CHARGE</source>
         <translation>ЗАРЯДКУ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8147" />
-        <location filename="../artisanlib/main.py" line="8141" />
-        <location filename="../artisanlib/main.py" line="7974" />
-        <location filename="../artisanlib/main.py" line="7942" />
-        <location filename="../artisanlib/main.py" line="3473" />
+        <location filename="../artisanlib/main.py" line="8146" />
+        <location filename="../artisanlib/main.py" line="8140" />
+        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="3474" />
         <location filename="../artisanlib/statistics.py" line="111" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="642" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="647" />
         <location filename="../artisanlib/comparator.py" line="1038" />
         <source>TP</source>
         <translation />
@@ -12277,12 +12378,12 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
     <message>
         <location filename="../artisanlib/canvas.py" line="953" />
         <location filename="../artisanlib/devices.py" line="1227" />
-        <location filename="../artisanlib/main.py" line="8148" />
-        <location filename="../artisanlib/main.py" line="8034" />
-        <location filename="../artisanlib/main.py" line="8032" />
-        <location filename="../artisanlib/main.py" line="8020" />
-        <location filename="../artisanlib/main.py" line="7999" />
-        <location filename="../artisanlib/main.py" line="3491" />
+        <location filename="../artisanlib/main.py" line="8147" />
+        <location filename="../artisanlib/main.py" line="8033" />
+        <location filename="../artisanlib/main.py" line="8031" />
+        <location filename="../artisanlib/main.py" line="8019" />
+        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="3492" />
         <location filename="../artisanlib/background.py" line="118" />
         <location filename="../artisanlib/ports.py" line="1532" />
         <location filename="../artisanlib/comparator.py" line="1039" />
@@ -12292,15 +12393,15 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
     <message>
         <location filename="../artisanlib/canvas.py" line="954" />
         <location filename="../artisanlib/devices.py" line="1228" />
-        <location filename="../artisanlib/main.py" line="8149" />
-        <location filename="../artisanlib/main.py" line="8112" />
-        <location filename="../artisanlib/main.py" line="8108" />
-        <location filename="../artisanlib/main.py" line="8104" />
-        <location filename="../artisanlib/main.py" line="8085" />
-        <location filename="../artisanlib/main.py" line="8069" />
-        <location filename="../artisanlib/main.py" line="7919" />
-        <location filename="../artisanlib/main.py" line="7910" />
-        <location filename="../artisanlib/main.py" line="3509" />
+        <location filename="../artisanlib/main.py" line="8148" />
+        <location filename="../artisanlib/main.py" line="8111" />
+        <location filename="../artisanlib/main.py" line="8107" />
+        <location filename="../artisanlib/main.py" line="8103" />
+        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="7918" />
+        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="3510" />
         <location filename="../artisanlib/background.py" line="119" />
         <location filename="../artisanlib/ports.py" line="1534" />
         <location filename="../artisanlib/comparator.py" line="1040" />
@@ -12335,15 +12436,15 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18532" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
+        <location filename="../artisanlib/canvas.py" line="18549" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
         <location filename="../artisanlib/canvas.py" line="3973" />
         <location filename="../artisanlib/canvas.py" line="958" />
         <location filename="../artisanlib/transposer.py" line="1258" />
         <location filename="../artisanlib/transposer.py" line="1183" />
         <location filename="../artisanlib/devices.py" line="1232" />
-        <location filename="../artisanlib/alarms.py" line="989" />
-        <location filename="../artisanlib/alarms.py" line="929" />
+        <location filename="../artisanlib/alarms.py" line="1019" />
+        <location filename="../artisanlib/alarms.py" line="959" />
         <location filename="../artisanlib/curves.py" line="2261" />
         <location filename="../artisanlib/designer.py" line="719" />
         <location filename="../artisanlib/designer.py" line="426" />
@@ -12353,10 +12454,10 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/background.py" line="1117" />
         <location filename="../artisanlib/background.py" line="123" />
         <location filename="../artisanlib/ports.py" line="1462" />
-        <location filename="../artisanlib/events.py" line="1512" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="623" />
-        <location filename="../artisanlib/events.py" line="620" />
+        <location filename="../artisanlib/events.py" line="1517" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="625" />
         <location filename="../artisanlib/pid_dialogs.py" line="896" />
         <location filename="../artisanlib/comparator.py" line="1044" />
         <source>DROP</source>
@@ -12369,20 +12470,20 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>/хв</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26817" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26832" />
         <location filename="../artisanlib/ports.py" line="1228" />
         <location filename="../artisanlib/ports.py" line="735" />
-        <location filename="../artisanlib/events.py" line="1540" />
+        <location filename="../artisanlib/events.py" line="1545" />
         <location filename="../artisanlib/comparator.py" line="1600" />
         <source>ON</source>
         <translation>УВІМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23488" />
-        <location filename="../artisanlib/main.py" line="22119" />
-        <location filename="../artisanlib/main.py" line="6044" />
+        <location filename="../artisanlib/main.py" line="23503" />
+        <location filename="../artisanlib/main.py" line="22134" />
+        <location filename="../artisanlib/main.py" line="6048" />
         <location filename="../artisanlib/statistics.py" line="211" />
         <location filename="../artisanlib/dashboard.py" line="315" />
         <location filename="../artisanlib/roast_properties.py" line="836" />
@@ -12401,12 +12502,12 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Фотозйомка</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8373" />
-        <location filename="../artisanlib/main.py" line="3789" />
+        <location filename="../artisanlib/main.py" line="8372" />
+        <location filename="../artisanlib/main.py" line="3790" />
         <location filename="../artisanlib/ports.py" line="1137" />
         <location filename="../artisanlib/ports.py" line="645" />
-        <location filename="../artisanlib/events.py" line="838" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
+        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4882" />
         <location filename="../artisanlib/pid_dialogs.py" line="471" />
         <location filename="../artisanlib/pid_dialogs.py" line="191" />
         <source>SV</source>
@@ -12440,7 +12541,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Негативний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6117" />
+        <location filename="../artisanlib/main.py" line="6121" />
         <location filename="../artisanlib/pid_dialogs.py" line="505" />
         <location filename="../artisanlib/pid_dialogs.py" line="364" />
         <source>Slider</source>
@@ -12458,8 +12559,8 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="486" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2985" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2161" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2986" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2162" />
         <location filename="../artisanlib/pid_dialogs.py" line="481" />
         <source>Lookahead</source>
         <translation>Дивитися вперед</translation>
@@ -12566,7 +12667,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>ІРоК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="842" />
+        <location filename="../artisanlib/main.py" line="843" />
         <location filename="../artisanlib/alarms.py" line="183" />
         <location filename="../artisanlib/roast_properties.py" line="3085" />
         <location filename="../artisanlib/roast_properties.py" line="3084" />
@@ -12577,12 +12678,12 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Етикетка</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18517" />
+        <location filename="../artisanlib/canvas.py" line="18534" />
         <location filename="../artisanlib/canvas.py" line="3968" />
         <location filename="../artisanlib/transposer.py" line="1255" />
         <location filename="../artisanlib/transposer.py" line="1180" />
-        <location filename="../artisanlib/alarms.py" line="984" />
-        <location filename="../artisanlib/alarms.py" line="924" />
+        <location filename="../artisanlib/alarms.py" line="1014" />
+        <location filename="../artisanlib/alarms.py" line="954" />
         <location filename="../artisanlib/statistics.py" line="112" />
         <location filename="../artisanlib/curves.py" line="2256" />
         <location filename="../artisanlib/curves.py" line="1087" />
@@ -12593,18 +12694,18 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4661" />
         <location filename="../artisanlib/roast_properties.py" line="629" />
         <location filename="../artisanlib/background.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="1442" />
+        <location filename="../artisanlib/events.py" line="1447" />
         <location filename="../artisanlib/pid_dialogs.py" line="891" />
         <source>DRY END</source>
         <translation>СУХИЙ КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18520" />
+        <location filename="../artisanlib/canvas.py" line="18537" />
         <location filename="../artisanlib/canvas.py" line="3969" />
         <location filename="../artisanlib/transposer.py" line="1256" />
         <location filename="../artisanlib/transposer.py" line="1181" />
-        <location filename="../artisanlib/alarms.py" line="985" />
-        <location filename="../artisanlib/alarms.py" line="925" />
+        <location filename="../artisanlib/alarms.py" line="1015" />
+        <location filename="../artisanlib/alarms.py" line="955" />
         <location filename="../artisanlib/statistics.py" line="113" />
         <location filename="../artisanlib/curves.py" line="2257" />
         <location filename="../artisanlib/designer.py" line="715" />
@@ -12613,16 +12714,16 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4664" />
         <location filename="../artisanlib/roast_properties.py" line="645" />
         <location filename="../artisanlib/background.py" line="1105" />
-        <location filename="../artisanlib/events.py" line="1456" />
+        <location filename="../artisanlib/events.py" line="1461" />
         <location filename="../artisanlib/pid_dialogs.py" line="892" />
         <source>FC START</source>
         <translation>ФК СТАРТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18523" />
+        <location filename="../artisanlib/canvas.py" line="18540" />
         <location filename="../artisanlib/canvas.py" line="3970" />
-        <location filename="../artisanlib/alarms.py" line="986" />
-        <location filename="../artisanlib/alarms.py" line="926" />
+        <location filename="../artisanlib/alarms.py" line="1016" />
+        <location filename="../artisanlib/alarms.py" line="956" />
         <location filename="../artisanlib/curves.py" line="2258" />
         <location filename="../artisanlib/designer.py" line="716" />
         <location filename="../artisanlib/designer.py" line="423" />
@@ -12630,18 +12731,18 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4667" />
         <location filename="../artisanlib/roast_properties.py" line="662" />
         <location filename="../artisanlib/background.py" line="1108" />
-        <location filename="../artisanlib/events.py" line="1470" />
+        <location filename="../artisanlib/events.py" line="1475" />
         <location filename="../artisanlib/pid_dialogs.py" line="893" />
         <source>FC END</source>
         <translation>ФК КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18526" />
+        <location filename="../artisanlib/canvas.py" line="18543" />
         <location filename="../artisanlib/canvas.py" line="3971" />
         <location filename="../artisanlib/transposer.py" line="1257" />
         <location filename="../artisanlib/transposer.py" line="1182" />
-        <location filename="../artisanlib/alarms.py" line="987" />
-        <location filename="../artisanlib/alarms.py" line="927" />
+        <location filename="../artisanlib/alarms.py" line="1017" />
+        <location filename="../artisanlib/alarms.py" line="957" />
         <location filename="../artisanlib/curves.py" line="2259" />
         <location filename="../artisanlib/designer.py" line="717" />
         <location filename="../artisanlib/designer.py" line="424" />
@@ -12649,16 +12750,16 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4670" />
         <location filename="../artisanlib/roast_properties.py" line="678" />
         <location filename="../artisanlib/background.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="1484" />
+        <location filename="../artisanlib/events.py" line="1489" />
         <location filename="../artisanlib/pid_dialogs.py" line="894" />
         <source>SC START</source>
         <translation>СК СТАРТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18529" />
+        <location filename="../artisanlib/canvas.py" line="18546" />
         <location filename="../artisanlib/canvas.py" line="3972" />
-        <location filename="../artisanlib/alarms.py" line="988" />
-        <location filename="../artisanlib/alarms.py" line="928" />
+        <location filename="../artisanlib/alarms.py" line="1018" />
+        <location filename="../artisanlib/alarms.py" line="958" />
         <location filename="../artisanlib/curves.py" line="2260" />
         <location filename="../artisanlib/designer.py" line="718" />
         <location filename="../artisanlib/designer.py" line="425" />
@@ -12666,157 +12767,157 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="4673" />
         <location filename="../artisanlib/roast_properties.py" line="694" />
         <location filename="../artisanlib/background.py" line="1114" />
-        <location filename="../artisanlib/events.py" line="1498" />
+        <location filename="../artisanlib/events.py" line="1503" />
         <location filename="../artisanlib/pid_dialogs.py" line="895" />
         <source>SC END</source>
         <translation>СК КІНЕЦЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1998" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(1-4)</source>
         <translation>Замочування на швидкості HH:MM&lt;BR&gt;(1-4)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2001" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(5-8)</source>
         <translation>Замочування на рамці HH:MM&lt;BR&gt;(5-8)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2003" />
         <source>Ramp/Soak Pattern</source>
         <translation>Шаблон наростання/замочування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3054" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2042" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3055" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2043" />
         <source>SV Buttons</source>
         <translation>Кнопки SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3057" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2045" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2046" />
         <source>SV Slider</source>
         <translation>повзунок SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2056" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
         <source>WARNING</source>
         <translation>УВАГА</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
         <source>Writing eeprom memory</source>
         <translation>Запис в пам'ять eeprom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
         <source>&lt;u&gt;Max life&lt;/u&gt; 10,000 writes</source>
         <translation>&lt;u&gt;Максимальне життя&lt;/u&gt; 10 000 записів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
         <source>Infinite read life.</source>
         <translation>Нескінченне читане життя.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
         <source>After &lt;u&gt;writing&lt;/u&gt; an adjustment,&lt;br&gt;never power down the pid&lt;br&gt;for the next 5 seconds &lt;br&gt;or the pid may never recover.</source>
         <translation>Після &lt;u&gt;запису&lt;/u&gt; коригування&lt;br&gt;ніколи не вимикайте pid&lt;br&gt;на наступні 5 секунд &lt;br&gt;інакше pid може ніколи не відновитися.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2063" />
         <source>Read operations manual</source>
         <translation>Прочитайте посібник з експлуатації</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3215" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3216" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2107" />
         <source>NOTE: BT Thermocouple type is not stored in the Artisan settings</source>
         <translation>ПРИМІТКА. Тип термопари BT не зберігається в налаштуваннях Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3264" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2141" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3265" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2142" />
         <source>Artisan uses 1 decimal point</source>
         <translation>Artisan використовує 1 десяткову кому</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3380" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2239" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3381" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2240" />
         <source>ET Thermocouple type</source>
         <translation>ET Тип термопари</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3387" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2247" />
         <source>BT Thermocouple type</source>
         <translation>Тип термопари BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2853" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2854" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(1-7)</source>
         <translation>Намочування (MM:SS)&lt;br&gt;(1-7)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2859" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2860" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(8-16)</source>
         <translation>Замочування на рампі (MM:SS)&lt;br&gt;(8-16)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2919" />
         <source>Pattern</source>
         <translation>Візерунок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2991" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2992" />
         <source>SV (7-0)</source>
         <translation>СВ (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3118" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2998" />
         <source>Write</source>
         <translation>Пишіть</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3068" />
         <source>SV min</source>
         <translation>SV хв</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3075" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3076" />
         <source>SV max</source>
         <translation>SV макс</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1169" />
         <location filename="../artisanlib/ports.py" line="677" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3100" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3101" />
         <source>P</source>
         <translation>п</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1176" />
         <location filename="../artisanlib/ports.py" line="684" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3107" />
         <source>I</source>
         <translation>я</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1183" />
         <location filename="../artisanlib/ports.py" line="691" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3112" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3113" />
         <source>D</source>
         <translation>д</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3266" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3267" />
         <source>Artisan Fuji PXG uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Artisan Fuji PXG використовує одиниці ХВИЛИНИ:СЕКУНДи в рампі/замочуванні</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3268" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3269" />
         <source>Artisan Fuji PXF uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Artisan Fuji PXF використовує одиниці ХВИЛИНИ:СЕКУНДи в рампі/замочуванні</translation>
     </message>
@@ -12836,152 +12937,145 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Під час запису:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="173" />
+        <location filename="../artisanlib/events.py" line="178" />
         <source>Show</source>
         <translation>Показати</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="177" />
+        <location filename="../artisanlib/events.py" line="182" />
         <source>Annotation</source>
         <translation>Анотація</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="182" />
+        <location filename="../artisanlib/events.py" line="187" />
         <source>Example before FCs</source>
         <translation>Приклад перед ФК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="186" />
+        <location filename="../artisanlib/events.py" line="191" />
         <source>Example after FCs</source>
         <translation>Приклад після ФК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="264" />
+        <location filename="../artisanlib/events.py" line="269" />
         <source>Allowed Annotation Overlap</source>
         <translation>Дозволено накладання анотацій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6014" />
-        <location filename="../artisanlib/events.py" line="340" />
+        <location filename="../artisanlib/main.py" line="6018" />
+        <location filename="../artisanlib/events.py" line="345" />
         <source>Markers</source>
         <translation>Маркери</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2153" />
-        <location filename="../artisanlib/roast_properties.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="476" />
-        <source>Color</source>
-        <translation>Колір</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="478" />
+        <location filename="../artisanlib/events.py" line="483" />
         <source>Text Color</source>
         <translation>Колір тексту</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="848" />
+        <location filename="../artisanlib/main.py" line="849" />
         <location filename="../artisanlib/designer.py" line="85" />
-        <location filename="../artisanlib/events.py" line="480" />
+        <location filename="../artisanlib/events.py" line="485" />
         <source>Marker</source>
         <translation>Маркер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="482" />
+        <location filename="../artisanlib/events.py" line="487" />
         <source>Thickness</source>
         <translation>Товщина</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1471" />
-        <location filename="../artisanlib/events.py" line="484" />
+        <location filename="../artisanlib/events.py" line="489" />
         <source>Opacity</source>
         <translation>Непрозорість</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="850" />
-        <location filename="../artisanlib/events.py" line="486" />
+        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/events.py" line="491" />
         <source>Size</source>
         <translation>Розмір</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26842" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/events.py" line="1602" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26857" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/events.py" line="1607" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
         <source>START</source>
         <translation>СТАРТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15903" />
-        <location filename="../artisanlib/canvas.py" line="15894" />
-        <location filename="../artisanlib/events.py" line="647" />
+        <location filename="../artisanlib/canvas.py" line="15921" />
+        <location filename="../artisanlib/canvas.py" line="15912" />
+        <location filename="../artisanlib/events.py" line="652" />
         <source>MET</source>
         <translation>МЕТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="675" />
+        <location filename="../artisanlib/events.py" line="680" />
         <source>Max Buttons Per Row</source>
         <translation>Максимальна кількість кнопок на рядок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="683" />
+        <location filename="../artisanlib/events.py" line="688" />
         <source>Button Size</source>
         <translation>Розмір кнопки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="762" />
+        <location filename="../artisanlib/events.py" line="767" />
         <source>Color Pattern</source>
         <translation>Колірний візерунок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="781" />
+        <location filename="../artisanlib/events.py" line="786" />
         <source>current:</source>
         <translation>поточний:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6111" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6115" />
         <location filename="../artisanlib/roast_properties.py" line="3071" />
         <location filename="../artisanlib/ports.py" line="1527" />
-        <location filename="../artisanlib/events.py" line="1142" />
-        <location filename="../artisanlib/events.py" line="816" />
+        <location filename="../artisanlib/events.py" line="1147" />
+        <location filename="../artisanlib/events.py" line="821" />
         <source>Event</source>
         <translation>Подія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="835" />
-        <location filename="../artisanlib/events.py" line="818" />
+        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="823" />
         <source>Action</source>
         <translation>Дія</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="820" />
+        <location filename="../artisanlib/events.py" line="825" />
         <source>Command</source>
         <translation>Команда</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4080" />
-        <location filename="../artisanlib/events.py" line="823" />
+        <location filename="../artisanlib/events.py" line="4091" />
+        <location filename="../artisanlib/events.py" line="828" />
         <source>Offset</source>
         <translation>Зміщення</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1049" />
-        <location filename="../artisanlib/events.py" line="4079" />
-        <location filename="../artisanlib/events.py" line="825" />
+        <location filename="../artisanlib/events.py" line="4090" />
+        <location filename="../artisanlib/events.py" line="830" />
         <source>Factor</source>
         <translation>Фактор</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="831" />
+        <location filename="../artisanlib/events.py" line="836" />
         <source>Bernoulli</source>
         <translation>Бернуллі</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="841" />
+        <location filename="../artisanlib/events.py" line="846" />
         <source>Temp</source>
         <translation>Темп</translation>
     </message>
@@ -12990,60 +13084,60 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="3086" />
         <location filename="../artisanlib/roast_properties.py" line="3067" />
         <location filename="../artisanlib/roast_properties.py" line="128" />
-        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/events.py" line="848" />
         <source>Unit</source>
         <translation>одиниця</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3091" />
         <location filename="../artisanlib/roast_properties.py" line="3090" />
-        <location filename="../artisanlib/events.py" line="1144" />
+        <location filename="../artisanlib/events.py" line="1149" />
         <source>Source</source>
         <translation>Джерело</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1318" />
+        <location filename="../artisanlib/events.py" line="1323" />
         <source>Cluster</source>
         <translation>Кластер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26816" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26831" />
         <location filename="../artisanlib/ports.py" line="1224" />
         <location filename="../artisanlib/ports.py" line="731" />
-        <location filename="../artisanlib/events.py" line="1563" />
+        <location filename="../artisanlib/events.py" line="1568" />
         <source>OFF</source>
         <translation>ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1590" />
+        <location filename="../artisanlib/events.py" line="1595" />
         <source>RESET</source>
         <translation>СКИНУТИ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12954" />
-        <location filename="../artisanlib/main.py" line="12511" />
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="12949" />
+        <location filename="../artisanlib/main.py" line="12512" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>Event button</source>
         <translation>Кнопка події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>its text</source>
         <translation>його текст</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4077" />
+        <location filename="../artisanlib/events.py" line="4088" />
         <source>Slider Value</source>
         <translation>Значення повзунка</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4078" />
+        <location filename="../artisanlib/events.py" line="4089" />
         <source>Target Value</source>
         <translation>Цільове значення</translation>
     </message>
@@ -13075,7 +13169,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7332" />
         <location filename="../artisanlib/curves.py" line="1134" />
         <location filename="../artisanlib/ports.py" line="1046" />
         <location filename="../artisanlib/ports.py" line="271" />
@@ -13390,41 +13484,11 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation />
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2096" />
-        <location filename="../plus/blend.py" line="210" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/roast_properties.py" line="894" />
-        <location filename="../artisanlib/roast_properties.py" line="244" />
-        <location filename="../artisanlib/roast_properties.py" line="164" />
-        <source>Weight</source>
-        <translation>Вага</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="969" />
         <location filename="../artisanlib/roast_properties.py" line="261" />
         <location filename="../artisanlib/roast_properties.py" line="181" />
         <source>Volume</source>
         <translation>Обсяг</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4277" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/devices.py" line="2111" />
-        <location filename="../artisanlib/roast_properties.py" line="892" />
-        <location filename="../artisanlib/roast_properties.py" line="228" />
-        <source>Green</source>
-        <translation>Зелений</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4279" />
-        <location filename="../plus/schedule.py" line="2277" />
-        <location filename="../artisanlib/devices.py" line="2122" />
-        <location filename="../artisanlib/roast_properties.py" line="893" />
-        <location filename="../artisanlib/roast_properties.py" line="308" />
-        <source>Roasted</source>
-        <translation>Смажені</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="852" />
@@ -13436,22 +13500,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="857" />
         <source>Batch</source>
         <translation>Партія</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="401" />
-        <location filename="../artisanlib/statistics.py" line="217" />
-        <location filename="../artisanlib/dashboard.py" line="322" />
-        <location filename="../artisanlib/roast_properties.py" line="1129" />
-        <location filename="../artisanlib/roast_properties.py" line="883" />
-        <source>Beans</source>
-        <translation>Квасоля</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2142" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/roast_properties.py" line="1008" />
-        <source>Density</source>
-        <translation>Щільність</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1082" />
@@ -13469,13 +13517,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Земля</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2164" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/roast_properties.py" line="1142" />
-        <source>Moisture</source>
-        <translation>Вологість</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="1172" />
         <location filename="../artisanlib/roast_properties.py" line="1143" />
         <source>%</source>
@@ -13485,22 +13526,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="1170" />
         <source>Ambient Conditions</source>
         <translation>Умови навколишнього середовища</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2175" />
-        <location filename="../plus/schedule.py" line="2174" />
-        <location filename="../artisanlib/statistics.py" line="228" />
-        <location filename="../artisanlib/roast_properties.py" line="1221" />
-        <source>Roasting Notes</source>
-        <translation>Нотатки про смаження</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2188" />
-        <location filename="../plus/schedule.py" line="2187" />
-        <location filename="../artisanlib/statistics.py" line="230" />
-        <location filename="../artisanlib/roast_properties.py" line="1228" />
-        <source>Cupping Notes</source>
-        <translation>Примітки для купірування</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1429" />
@@ -13518,20 +13543,6 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <location filename="../artisanlib/roast_properties.py" line="1433" />
         <source>Blend</source>
         <translation>Змішайте</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2131" />
-        <location filename="../artisanlib/main.py" line="24014" />
-        <location filename="../artisanlib/roast_properties.py" line="1816" />
-        <source>Defects</source>
-        <translation type="unfinished">дефекти</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2120" />
-        <location filename="../artisanlib/statistics.py" line="246" />
-        <location filename="../artisanlib/roast_properties.py" line="1817" />
-        <source>Yield</source>
-        <translation>Врожайність</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="2053" />
@@ -13616,7 +13627,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>(мм:сс)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7328" />
+        <location filename="../artisanlib/main.py" line="7333" />
         <location filename="../artisanlib/roast_properties.py" line="3114" />
         <source>Duration</source>
         <translation>Тривалість</translation>
@@ -13639,7 +13650,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16027" />
+        <location filename="../artisanlib/canvas.py" line="16049" />
         <location filename="../artisanlib/roast_properties.py" line="3766" />
         <location filename="../artisanlib/roast_properties.py" line="3761" />
         <location filename="../artisanlib/roast_properties.py" line="3737" />
@@ -13681,7 +13692,7 @@ Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Модель</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5852" />
+        <location filename="../artisanlib/main.py" line="5856" />
         <location filename="../artisanlib/roast_properties.py" line="4339" />
         <source>Heating</source>
         <translation>Опалення</translation>
@@ -13799,7 +13810,7 @@ LCDs All</source>
         <translation>Кількість знайдених помилок {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="1253" />
+        <location filename="../artisanlib/main.py" line="1254" />
         <location filename="../artisanlib/designer.py" line="87" />
         <source>Time</source>
         <translation>Час</translation>
@@ -14075,12 +14086,6 @@ LCDs All</source>
         <translation>жаровня</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2181" />
-        <location filename="../artisanlib/statistics.py" line="229" />
-        <source>Cupping Score</source>
-        <translation>Оцінка купінгу</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/statistics.py" line="243" />
         <source>Cupping Correction</source>
         <translation>Корекція банки</translation>
@@ -14153,60 +14158,60 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>Поточна сигналізація</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1022" />
-        <location filename="../artisanlib/alarms.py" line="542" />
+        <location filename="../artisanlib/alarms.py" line="1052" />
+        <location filename="../artisanlib/alarms.py" line="544" />
         <source>Enter description</source>
         <translation>Введіть опис</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3105" />
+        <location filename="../artisanlib/main.py" line="3106" />
         <location filename="../artisanlib/large_lcds.py" line="621" />
         <source>PID SV</source>
         <translation>ПІД СВ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3109" />
+        <location filename="../artisanlib/main.py" line="3110" />
         <location filename="../artisanlib/large_lcds.py" line="629" />
         <source>PID %</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="844" />
+        <location filename="../artisanlib/main.py" line="845" />
         <source>Line style</source>
         <translation>Стиль лінії</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="845" />
+        <location filename="../artisanlib/main.py" line="846" />
         <source>Draw style</source>
         <translation>Стиль малювання</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="847" />
+        <location filename="../artisanlib/main.py" line="848" />
         <source>Color (RGBA)</source>
         <translation>Колір (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="849" />
+        <location filename="../artisanlib/main.py" line="850" />
         <source>Symbol</source>
         <translation>символ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/main.py" line="852" />
         <source>Face color (RGBA)</source>
         <translation>Колір обличчя (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="852" />
+        <location filename="../artisanlib/main.py" line="853" />
         <source>Edge color (RGBA)</source>
         <translation>Колір краю (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15891" />
-        <location filename="../artisanlib/main.py" line="7824" />
-        <location filename="../artisanlib/main.py" line="6936" />
-        <location filename="../artisanlib/main.py" line="6934" />
-        <location filename="../artisanlib/main.py" line="3518" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15909" />
+        <location filename="../artisanlib/main.py" line="7823" />
+        <location filename="../artisanlib/main.py" line="6942" />
+        <location filename="../artisanlib/main.py" line="6940" />
+        <location filename="../artisanlib/main.py" line="3519" />
         <source>AUC</source>
         <translation />
     </message>
@@ -14215,444 +14220,444 @@ Fewer nodes: simpler curve but may lose detail</source>
         <location filename="../artisanlib/canvas.py" line="2421" />
         <location filename="../artisanlib/devices.py" line="3659" />
         <location filename="../artisanlib/devices.py" line="3645" />
-        <location filename="../artisanlib/main.py" line="6117" />
-        <location filename="../artisanlib/main.py" line="6111" />
-        <location filename="../artisanlib/main.py" line="6102" />
-        <location filename="../artisanlib/main.py" line="6095" />
-        <location filename="../artisanlib/main.py" line="6069" />
+        <location filename="../artisanlib/main.py" line="6121" />
+        <location filename="../artisanlib/main.py" line="6115" />
+        <location filename="../artisanlib/main.py" line="6106" />
+        <location filename="../artisanlib/main.py" line="6099" />
+        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6040" />
+        <location filename="../artisanlib/main.py" line="6037" />
         <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6034" />
         <location filename="../artisanlib/main.py" line="6033" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6030" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6027" />
-        <location filename="../artisanlib/main.py" line="6024" />
-        <location filename="../artisanlib/main.py" line="6021" />
-        <location filename="../artisanlib/main.py" line="6018" />
-        <location filename="../artisanlib/main.py" line="6015" />
-        <location filename="../artisanlib/main.py" line="6012" />
-        <location filename="../artisanlib/main.py" line="6009" />
-        <location filename="../artisanlib/main.py" line="6006" />
-        <location filename="../artisanlib/main.py" line="6003" />
+        <location filename="../artisanlib/main.py" line="6031" />
+        <location filename="../artisanlib/main.py" line="6028" />
+        <location filename="../artisanlib/main.py" line="6025" />
+        <location filename="../artisanlib/main.py" line="6022" />
+        <location filename="../artisanlib/main.py" line="6019" />
+        <location filename="../artisanlib/main.py" line="6016" />
+        <location filename="../artisanlib/main.py" line="6013" />
+        <location filename="../artisanlib/main.py" line="6010" />
+        <location filename="../artisanlib/main.py" line="6007" />
         <source>Background</source>
         <translation>Фон</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6017" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6021" />
         <source>Text</source>
         <translation>Текст</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6020" />
+        <location filename="../artisanlib/main.py" line="6024" />
         <source>Time Guide</source>
         <translation>Довідник часу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6023" />
+        <location filename="../artisanlib/main.py" line="6027" />
         <source>Background ET</source>
         <translation>Фон ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6026" />
+        <location filename="../artisanlib/main.py" line="6030" />
         <source>Background BT</source>
         <translation>Фон БТ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6035" />
+        <location filename="../artisanlib/main.py" line="6039" />
         <source>Background Extra</source>
         <translation>Фон Додатковий</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6038" />
+        <location filename="../artisanlib/main.py" line="6042" />
         <source>X Label</source>
         <translation>Мітка X</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6045" />
-        <location filename="../artisanlib/main.py" line="6042" />
-        <location filename="../artisanlib/main.py" line="6039" />
+        <location filename="../artisanlib/main.py" line="6049" />
+        <location filename="../artisanlib/main.py" line="6046" />
+        <location filename="../artisanlib/main.py" line="6043" />
         <source>Canvas</source>
         <translation>Полотно</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6041" />
+        <location filename="../artisanlib/main.py" line="6045" />
         <source>Y Label</source>
         <translation>Мітка Y</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6047" />
+        <location filename="../artisanlib/main.py" line="6051" />
         <source>SpecialEventText</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6048" />
+        <location filename="../artisanlib/main.py" line="6052" />
         <source>SpecialEventBox</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6050" />
+        <location filename="../artisanlib/main.py" line="6054" />
         <source>Bg SpecialEventText</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6051" />
+        <location filename="../artisanlib/main.py" line="6055" />
         <source>Bg SpecialEventBox</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3660" />
         <location filename="../artisanlib/devices.py" line="3646" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6105" />
-        <location filename="../artisanlib/main.py" line="6098" />
-        <location filename="../artisanlib/main.py" line="6063" />
-        <location filename="../artisanlib/main.py" line="6060" />
-        <location filename="../artisanlib/main.py" line="6057" />
-        <location filename="../artisanlib/main.py" line="6054" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6109" />
+        <location filename="../artisanlib/main.py" line="6102" />
+        <location filename="../artisanlib/main.py" line="6067" />
+        <location filename="../artisanlib/main.py" line="6064" />
+        <location filename="../artisanlib/main.py" line="6061" />
+        <location filename="../artisanlib/main.py" line="6058" />
         <source>Legend bkgnd</source>
         <translation>Легенда bkgnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6065" />
+        <location filename="../artisanlib/main.py" line="6069" />
         <source>MET Text</source>
         <translation>Текст MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6068" />
-        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6070" />
         <source>MET Box</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6076" />
         <source>Timer LCD Digits</source>
         <translation>Таймер LCD Цифри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6077" />
         <source>Timer LCD Background</source>
         <translation>Таймер РК-фон</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6081" />
-        <location filename="../artisanlib/main.py" line="6075" />
+        <location filename="../artisanlib/main.py" line="6085" />
+        <location filename="../artisanlib/main.py" line="6079" />
         <source>ET LCD Digits</source>
         <translation>ET LCD цифри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6082" />
-        <location filename="../artisanlib/main.py" line="6076" />
+        <location filename="../artisanlib/main.py" line="6086" />
+        <location filename="../artisanlib/main.py" line="6080" />
         <source>ET LCD Background</source>
         <translation>ET РК-фон</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6084" />
-        <location filename="../artisanlib/main.py" line="6078" />
+        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6082" />
         <source>BT LCD Digits</source>
         <translation>Цифри BT LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6085" />
-        <location filename="../artisanlib/main.py" line="6079" />
+        <location filename="../artisanlib/main.py" line="6089" />
+        <location filename="../artisanlib/main.py" line="6083" />
         <source>BT LCD Background</source>
         <translation>BT РК-фон</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6087" />
+        <location filename="../artisanlib/main.py" line="6091" />
         <source>Extra/PID LCD Digits</source>
         <translation>Додаткові/PID РК-цифри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6092" />
         <source>Extra/PID LCD Background</source>
         <translation>Додатковий/PID РК-фон</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6938" />
+        <location filename="../artisanlib/main.py" line="6944" />
         <source>AUC FCs</source>
         <translation>ФК AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17429" />
-        <location filename="../artisanlib/main.py" line="27521" />
-        <location filename="../artisanlib/main.py" line="7305" />
+        <location filename="../artisanlib/canvas.py" line="17446" />
+        <location filename="../artisanlib/main.py" line="27536" />
+        <location filename="../artisanlib/main.py" line="7310" />
         <source>ln()</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27519" />
-        <location filename="../artisanlib/main.py" line="27517" />
-        <location filename="../artisanlib/main.py" line="7308" />
-        <location filename="../artisanlib/main.py" line="7307" />
+        <location filename="../artisanlib/main.py" line="27534" />
+        <location filename="../artisanlib/main.py" line="27532" />
+        <location filename="../artisanlib/main.py" line="7313" />
+        <location filename="../artisanlib/main.py" line="7312" />
         <source>x</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27515" />
-        <location filename="../artisanlib/main.py" line="27466" />
-        <location filename="../artisanlib/main.py" line="7309" />
+        <location filename="../artisanlib/main.py" line="27530" />
+        <location filename="../artisanlib/main.py" line="27481" />
+        <location filename="../artisanlib/main.py" line="7314" />
         <source>Bkgnd</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7320" />
-        <location filename="../artisanlib/main.py" line="7316" />
-        <location filename="../artisanlib/main.py" line="7312" />
+        <location filename="../artisanlib/main.py" line="7325" />
+        <location filename="../artisanlib/main.py" line="7321" />
+        <location filename="../artisanlib/main.py" line="7317" />
         <source>On</source>
         <translation>Увімкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7322" />
-        <location filename="../artisanlib/main.py" line="7318" />
-        <location filename="../artisanlib/main.py" line="7314" />
+        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7323" />
+        <location filename="../artisanlib/main.py" line="7319" />
         <source>Off</source>
         <translation>Вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7329" />
+        <location filename="../artisanlib/main.py" line="7334" />
         <source>Max Delta</source>
         <translation>Макс Дельта</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7330" />
+        <location filename="../artisanlib/main.py" line="7335" />
         <source>Swing</source>
         <translation>Гойдалки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7331" />
+        <location filename="../artisanlib/main.py" line="7336" />
         <source>ABC/secs</source>
         <translation>ABC/сек</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7342" />
+        <location filename="../artisanlib/main.py" line="7347" />
         <source>Segment Analysis (rise, crash and flick)</source>
         <translation>Аналіз сегментів (підйом, збій і рух)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7347" />
+        <location filename="../artisanlib/main.py" line="7352" />
         <source>Background Align</source>
         <translation>Вирівнювання фону</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7361" />
+        <location filename="../artisanlib/main.py" line="7366" />
         <source>Curve Fit</source>
         <translation>Підгонка кривої</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Samples Threshold</source>
         <translation>Поріг вибірки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Delta Threshold</source>
         <translation>Дельта поріг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Sample rate (secs)</source>
         <translation>Частота дискретизації (секунд)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Smooth Curves/Spikes</source>
         <translation>Плавні вигини/шипи</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Delta Span/Smoothing</source>
         <translation>Delta Span/Згладжування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Polyfit/Optimal Smoothing</source>
         <translation>Polyfit/Оптимальне згладжування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Fit RoRoR (C/min/min)</source>
         <translation>Fit RoRoR (C/хв/хв)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Actual RoR at FCs</source>
         <translation>Фактичний RoR у FCs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="7908" />
         <source>ALL FINISHING MODE</source>
         <translation>УСІ РЕЖИМ ФІНІШУВАННЯ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8074" />
-        <location filename="../artisanlib/main.py" line="7928" />
+        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="7927" />
         <source>DEV%</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8144" />
-        <location filename="../artisanlib/main.py" line="7960" />
+        <location filename="../artisanlib/main.py" line="8143" />
+        <location filename="../artisanlib/main.py" line="7959" />
         <source>DRY%</source>
         <translation>СУХИЙ%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8103" />
         <location filename="../artisanlib/main.py" line="8102" />
-        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="8101" />
         <location filename="../artisanlib/main.py" line="8067" />
-        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="8066" />
+        <location filename="../artisanlib/main.py" line="7997" />
         <source>TIME MODE</source>
         <translation>ЧАСОВИЙ РЕЖИМ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8107" />
         <location filename="../artisanlib/main.py" line="8106" />
-        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="8105" />
         <location filename="../artisanlib/main.py" line="8072" />
-        <location filename="../artisanlib/main.py" line="8002" />
+        <location filename="../artisanlib/main.py" line="8071" />
+        <location filename="../artisanlib/main.py" line="8001" />
         <source>PERCENTAGE MODE</source>
         <translation>ПРОЦЕНТНИЙ РЕЖИМ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8011" />
+        <location filename="../artisanlib/main.py" line="8010" />
         <source>RAMP%</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8111" />
         <location filename="../artisanlib/main.py" line="8110" />
-        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8109" />
         <location filename="../artisanlib/main.py" line="8083" />
-        <location filename="../artisanlib/main.py" line="8014" />
+        <location filename="../artisanlib/main.py" line="8082" />
+        <location filename="../artisanlib/main.py" line="8013" />
         <source>TEMP MODE</source>
         <translation>ТЕМП. РЕЖИМ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23906" />
+        <location filename="../artisanlib/main.py" line="23921" />
         <source>/m</source>
         <translation>/м</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23922" />
+        <location filename="../artisanlib/main.py" line="23937" />
         <source>greens</source>
         <translation>зелень</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23926" />
+        <location filename="../artisanlib/main.py" line="23941" />
         <source>roasted</source>
         <translation>смажені</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26821" />
-        <location filename="../artisanlib/main.py" line="26820" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26836" />
+        <location filename="../artisanlib/main.py" line="26835" />
         <source>AUTO</source>
         <translation>АВТО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26833" />
-        <location filename="../artisanlib/main.py" line="26821" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26848" />
+        <location filename="../artisanlib/main.py" line="26836" />
         <source>MANUAL</source>
         <translation>PУЧНИЙ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26822" />
+        <location filename="../artisanlib/main.py" line="26837" />
         <source>FLAP</source>
         <translation>КЛАПАН</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26824" />
-        <location filename="../artisanlib/main.py" line="26823" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26839" />
+        <location filename="../artisanlib/main.py" line="26838" />
         <source>CLOSE</source>
         <translation>ЗАКРИТИ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26835" />
-        <location filename="../artisanlib/main.py" line="26824" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26850" />
+        <location filename="../artisanlib/main.py" line="26839" />
         <source>OPEN</source>
         <translation>ВІДЧИНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26825" />
+        <location filename="../artisanlib/main.py" line="26840" />
         <source>CONTROL</source>
         <translation type="unfinished">КОНТРОЛЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26826" />
+        <location filename="../artisanlib/main.py" line="26841" />
         <source>DISCHARGE</source>
         <translation>РОЗРЯД</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26828" />
+        <location filename="../artisanlib/main.py" line="26843" />
         <source>HEATING</source>
         <translation>ОПАЛЕННЯ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26829" />
+        <location filename="../artisanlib/main.py" line="26844" />
         <source>STIRRER</source>
         <translation>МІШАЛКА</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26830" />
+        <location filename="../artisanlib/main.py" line="26845" />
         <source>FILL</source>
         <translation>ЗАПОВНИТИ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26832" />
+        <location filename="../artisanlib/main.py" line="26847" />
         <source>COOLING</source>
         <translation>ОХОЛОДЖЕННЯ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/main.py" line="26852" />
         <source>STOP</source>
         <translation>СТІЙ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26841" />
+        <location filename="../artisanlib/main.py" line="26856" />
         <source>RELEASE</source>
         <translation>ЗВІЛЬНИТИ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27508" />
+        <location filename="../artisanlib/main.py" line="27523" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
         <translation>Підходить</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27509" />
+        <location filename="../artisanlib/main.py" line="27524" />
         <source>RMSE BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27510" />
+        <location filename="../artisanlib/main.py" line="27525" />
         <source>MSE BT</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15893" />
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15911" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>RoR</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>@FCs</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27512" />
+        <location filename="../artisanlib/main.py" line="27527" />
         <source>Max+/Max- RoR</source>
         <translation>Макс+/Макс- RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27522" />
+        <location filename="../artisanlib/main.py" line="27537" />
         <source>Curve Fit Analysis</source>
         <translation>Аналіз апроксимації кривої</translation>
     </message>
@@ -15016,104 +15021,104 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>КРУТО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9490" />
+        <location filename="../artisanlib/canvas.py" line="9496" />
         <source>BackgroundXT</source>
         <translation>Фон XT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9549" />
+        <location filename="../artisanlib/canvas.py" line="9555" />
         <source>BackgroundYT</source>
         <translation>Фон YT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18120" />
-        <location filename="../artisanlib/canvas.py" line="9583" />
+        <location filename="../artisanlib/canvas.py" line="18137" />
+        <location filename="../artisanlib/canvas.py" line="9589" />
         <source>BackgroundET</source>
         <translation>ФонET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18124" />
-        <location filename="../artisanlib/canvas.py" line="9614" />
+        <location filename="../artisanlib/canvas.py" line="18141" />
+        <location filename="../artisanlib/canvas.py" line="9620" />
         <source>BackgroundBT</source>
         <translation>ФонBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9640" />
+        <location filename="../artisanlib/canvas.py" line="9646" />
         <source>BackgroundDeltaET</source>
         <translation>Фон DeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9659" />
+        <location filename="../artisanlib/canvas.py" line="9665" />
         <source>BackgroundDeltaBT</source>
         <translation>ФонDeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11075" />
+        <location filename="../artisanlib/canvas.py" line="11081" />
         <source>ETprojection</source>
         <translation>ET-проекція</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11082" />
+        <location filename="../artisanlib/canvas.py" line="11088" />
         <source>DeltaETprojection</source>
         <translation>ДельтаЕТпроекція</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11088" />
+        <location filename="../artisanlib/canvas.py" line="11094" />
         <source>BTprojection</source>
         <translation>BT-проекція</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11095" />
+        <location filename="../artisanlib/canvas.py" line="11101" />
         <source>DeltaBTprojection</source>
         <translation>ДельтаБТ-проекція</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11099" />
+        <location filename="../artisanlib/canvas.py" line="11105" />
         <source>TIMEguide</source>
         <translation>Довідник TIME</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11104" />
+        <location filename="../artisanlib/canvas.py" line="11110" />
         <source>AUCguide</source>
         <translation>Керівництво AUC</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="103" />
-        <location filename="../artisanlib/canvas.py" line="12680" />
-        <location filename="../artisanlib/canvas.py" line="12515" />
-        <location filename="../artisanlib/canvas.py" line="11740" />
+        <location filename="../artisanlib/canvas.py" line="12689" />
+        <location filename="../artisanlib/canvas.py" line="12521" />
+        <location filename="../artisanlib/canvas.py" line="11746" />
         <source>Correction</source>
         <translation>Виправлення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15685" />
+        <location filename="../artisanlib/canvas.py" line="15699" />
         <source>Event #&lt;b&gt;{0} &lt;/b&gt;</source>
         <translation>Подія №&lt;b&gt;{0} &lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15906" />
-        <location filename="../artisanlib/canvas.py" line="15897" />
+        <location filename="../artisanlib/canvas.py" line="15924" />
+        <location filename="../artisanlib/canvas.py" line="15915" />
         <source>CM</source>
         <translation>СМ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15908" />
-        <location filename="../artisanlib/canvas.py" line="15899" />
+        <location filename="../artisanlib/canvas.py" line="15926" />
+        <location filename="../artisanlib/canvas.py" line="15917" />
         <source>FC</source>
         <translation>ФК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18091" />
+        <location filename="../artisanlib/canvas.py" line="18108" />
         <source>Designer</source>
         <translation>Дизайнер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18925" />
+        <location filename="../artisanlib/canvas.py" line="18942" />
         <source>BT {0} {1}/min for {2}</source>
         <translation>BT {0} {1}/хв за {2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18938" />
+        <location filename="../artisanlib/canvas.py" line="18955" />
         <source>ET {0} {1}/min for {2}</source>
         <translation>ET {0} {1}/хв для {2}</translation>
     </message>
@@ -15136,11 +15141,6 @@ Fewer nodes: simpler curve but may lose detail</source>
         <location filename="../artisanlib/cup_profile.py" line="160" />
         <source>Aspect Ratio</source>
         <translation>Співвідношення сторін</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2180" />
-        <source>Score</source>
-        <translation>Оцінка</translation>
     </message>
     <message>
         <source>Open Completed Roast in Viewer</source>
@@ -15193,662 +15193,662 @@ Fewer nodes: simpler curve but may lose detail</source>
 </context><context>
     <name>MAC_APPLICATION_MENU</name>
     <message>
-        <location filename="../artisanlib/main.py" line="2017" />
+        <location filename="../artisanlib/main.py" line="2018" />
         <source>Services</source>
         <translation>послуги</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2018" />
+        <location filename="../artisanlib/main.py" line="2019" />
         <source>Hide {0}</source>
         <translation>Сховати {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2019" />
+        <location filename="../artisanlib/main.py" line="2020" />
         <source>Hide Others</source>
         <translation>Приховати інших</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2020" />
+        <location filename="../artisanlib/main.py" line="2021" />
         <source>Show All</source>
         <translation>Покажи все</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2021" />
+        <location filename="../artisanlib/main.py" line="2022" />
         <source>Preferences...</source>
         <translation>Уподобання...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2387" />
-        <location filename="../artisanlib/main.py" line="2022" />
+        <location filename="../artisanlib/main.py" line="2388" />
+        <location filename="../artisanlib/main.py" line="2023" />
         <source>Quit {0}</source>
         <translation>Вийти з {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2710" />
-        <location filename="../artisanlib/main.py" line="2708" />
-        <location filename="../artisanlib/main.py" line="2023" />
+        <location filename="../artisanlib/main.py" line="2711" />
+        <location filename="../artisanlib/main.py" line="2709" />
+        <location filename="../artisanlib/main.py" line="2024" />
         <source>About {0}</source>
         <translation>Про {0}</translation>
     </message>
 </context><context>
     <name>Marker</name>
     <message>
-        <location filename="../artisanlib/events.py" line="431" />
+        <location filename="../artisanlib/events.py" line="436" />
         <source>Circle</source>
         <translation>Коло</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="432" />
+        <location filename="../artisanlib/events.py" line="437" />
         <source>Square</source>
         <translation>Майдан</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="433" />
+        <location filename="../artisanlib/events.py" line="438" />
         <source>Pentagon</source>
         <translation>П'ятикутник</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="434" />
+        <location filename="../artisanlib/events.py" line="439" />
         <source>Diamond</source>
         <translation>діамант</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="435" />
+        <location filename="../artisanlib/events.py" line="440" />
         <source>Star</source>
         <translation>зірка</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="436" />
+        <location filename="../artisanlib/events.py" line="441" />
         <source>Hexagon 1</source>
         <translation>Шестикутник 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="437" />
+        <location filename="../artisanlib/events.py" line="442" />
         <source>Hexagon 2</source>
         <translation>Шестикутник 2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="438" />
+        <location filename="../artisanlib/events.py" line="443" />
         <source>+</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="439" />
+        <location filename="../artisanlib/events.py" line="444" />
         <source>x</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="440" />
+        <location filename="../artisanlib/events.py" line="445" />
         <source>None</source>
         <translation>Жодного</translation>
     </message>
 </context><context>
     <name>Menu</name>
     <message>
-        <location filename="../artisanlib/main.py" line="4081" />
+        <location filename="../artisanlib/main.py" line="2660" />
+        <location filename="../plus/schedule.py" line="2530" />
+        <source>Schedule</source>
+        <translation>План</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="4082" />
         <location filename="../artisanlib/pid_dialogs.py" line="807" />
         <source>Config</source>
         <translation>конфіг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4069" />
-        <location filename="../artisanlib/main.py" line="2328" />
+        <location filename="../artisanlib/main.py" line="4070" />
+        <location filename="../artisanlib/main.py" line="2329" />
         <location filename="../artisanlib/dashboard.py" line="314" />
         <source>Roast</source>
         <translation>Смаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2586" />
+        <location filename="../artisanlib/main.py" line="2587" />
         <location filename="../artisanlib/dashboard.py" line="350" />
         <source>Comparator</source>
         <translation>Компаратор</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2591" />
+        <location filename="../artisanlib/main.py" line="2592" />
         <location filename="../artisanlib/dashboard.py" line="364" />
         <source>Designer</source>
         <translation>Дизайнер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2666" />
+        <location filename="../artisanlib/main.py" line="2667" />
         <location filename="../artisanlib/large_lcds.py" line="393" />
         <source>Main LCDs</source>
         <translation>Основні РК-дисплеї</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2672" />
+        <location filename="../artisanlib/main.py" line="2673" />
         <location filename="../artisanlib/large_lcds.py" line="560" />
         <source>Delta LCDs</source>
         <translation>РК-дисплеї Delta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2677" />
+        <location filename="../artisanlib/main.py" line="2678" />
         <location filename="../artisanlib/large_lcds.py" line="614" />
         <source>PID LCDs</source>
         <translation>PID РК-дисплеї</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2682" />
+        <location filename="../artisanlib/main.py" line="2683" />
         <location filename="../artisanlib/large_lcds.py" line="662" />
         <source>Extra LCDs</source>
         <translation>Додаткові РК-дисплеї</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2687" />
+        <location filename="../artisanlib/main.py" line="2688" />
         <location filename="../artisanlib/large_lcds.py" line="784" />
         <source>Phases LCDs</source>
         <translation>Фази РК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2692" />
+        <location filename="../artisanlib/main.py" line="2693" />
         <location filename="../artisanlib/large_lcds.py" line="890" />
         <source>Scale LCDs</source>
         <translation>Масштабні РК-дисплеї</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5449" />
-        <location filename="../artisanlib/main.py" line="2039" />
+        <location filename="../artisanlib/main.py" line="5451" />
+        <location filename="../artisanlib/main.py" line="2040" />
         <source>New</source>
         <translation>Новий</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2043" />
+        <location filename="../artisanlib/main.py" line="2044" />
         <source>Open...</source>
         <translation>Відчинено...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2050" />
+        <location filename="../artisanlib/main.py" line="2051" />
         <source>Open Recent</source>
         <translation>Відкрийте Недавні</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2060" />
+        <location filename="../artisanlib/main.py" line="2061" />
         <source>Import</source>
         <translation>Імпорт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2147" />
+        <location filename="../artisanlib/main.py" line="2148" />
         <source>Convert From</source>
         <translation>Конвертувати з</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2201" />
+        <location filename="../artisanlib/main.py" line="2202" />
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2207" />
+        <location filename="../artisanlib/main.py" line="2208" />
         <source>Save As...</source>
         <translation>Зберегти як...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2214" />
+        <location filename="../artisanlib/main.py" line="2215" />
         <source>Save a Copy As...</source>
         <translation>Зберегти копію як...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2217" />
+        <location filename="../artisanlib/main.py" line="2218" />
         <source>Export</source>
         <translation>Експорт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2260" />
-        <location filename="../artisanlib/main.py" line="2220" />
+        <location filename="../artisanlib/main.py" line="2261" />
+        <location filename="../artisanlib/main.py" line="2221" />
         <source>artisan CSV...</source>
         <translation>CSV-файл ремісника...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2264" />
-        <location filename="../artisanlib/main.py" line="2224" />
+        <location filename="../artisanlib/main.py" line="2265" />
+        <location filename="../artisanlib/main.py" line="2225" />
         <source>artisan JSON...</source>
         <translation>JSON для ремісників...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2365" />
-        <location filename="../artisanlib/main.py" line="2350" />
-        <location filename="../artisanlib/main.py" line="2284" />
-        <location filename="../artisanlib/main.py" line="2230" />
+        <location filename="../artisanlib/main.py" line="2366" />
+        <location filename="../artisanlib/main.py" line="2351" />
+        <location filename="../artisanlib/main.py" line="2285" />
+        <location filename="../artisanlib/main.py" line="2231" />
         <source>Excel...</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2248" />
+        <location filename="../artisanlib/main.py" line="2249" />
         <source>Convert To</source>
         <translation>Перетворити в</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2250" />
+        <location filename="../artisanlib/main.py" line="2251" />
         <source>Fahrenheit...</source>
         <translation>Фаренгейт...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2254" />
+        <location filename="../artisanlib/main.py" line="2255" />
         <source>Celsius...</source>
         <translation>Цельсій...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2319" />
-        <location filename="../artisanlib/main.py" line="2290" />
+        <location filename="../artisanlib/main.py" line="2320" />
+        <location filename="../artisanlib/main.py" line="2291" />
         <source>PNG...</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2294" />
+        <location filename="../artisanlib/main.py" line="2295" />
         <source>JPEG...</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2298" />
+        <location filename="../artisanlib/main.py" line="2299" />
         <source>SVG...</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2370" />
-        <location filename="../artisanlib/main.py" line="2356" />
-        <location filename="../artisanlib/main.py" line="2341" />
-        <location filename="../artisanlib/main.py" line="2330" />
-        <location filename="../artisanlib/main.py" line="2302" />
+        <location filename="../artisanlib/main.py" line="2371" />
+        <location filename="../artisanlib/main.py" line="2357" />
+        <location filename="../artisanlib/main.py" line="2342" />
+        <location filename="../artisanlib/main.py" line="2331" />
+        <location filename="../artisanlib/main.py" line="2303" />
         <source>PDF...</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2306" />
+        <location filename="../artisanlib/main.py" line="2307" />
         <source>Roast Report PDF...</source>
         <translation>Прожарений звіт PDF...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2310" />
+        <location filename="../artisanlib/main.py" line="2311" />
         <source>Save Graph</source>
         <translation>Зберегти графік</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2327" />
+        <location filename="../artisanlib/main.py" line="2328" />
         <source>Report</source>
         <translation>Звіт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2359" />
-        <location filename="../artisanlib/main.py" line="2344" />
-        <location filename="../artisanlib/main.py" line="2334" />
+        <location filename="../artisanlib/main.py" line="2360" />
+        <location filename="../artisanlib/main.py" line="2345" />
+        <location filename="../artisanlib/main.py" line="2335" />
         <source>Web...</source>
         <translation>Інтернет...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2339" />
+        <location filename="../artisanlib/main.py" line="2340" />
         <source>Batches</source>
         <translation>Партії</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2362" />
-        <location filename="../artisanlib/main.py" line="2347" />
+        <location filename="../artisanlib/main.py" line="2363" />
+        <location filename="../artisanlib/main.py" line="2348" />
         <source>CSV...</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2354" />
+        <location filename="../artisanlib/main.py" line="2355" />
         <source>Ranking</source>
         <translation>Рейтинг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2377" />
+        <location filename="../artisanlib/main.py" line="2378" />
         <source>Print...</source>
         <translation>Роздрукувати...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2393" />
+        <location filename="../artisanlib/main.py" line="2394" />
         <source>Cut</source>
         <translation>Вирізати</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2396" />
+        <location filename="../artisanlib/main.py" line="2397" />
         <source>Copy</source>
         <translation>Копія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2399" />
+        <location filename="../artisanlib/main.py" line="2400" />
         <source>Paste</source>
         <translation>Вставити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2404" />
+        <location filename="../artisanlib/main.py" line="2405" />
         <source>Properties...</source>
         <translation>Властивості...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2409" />
+        <location filename="../artisanlib/main.py" line="2410" />
         <source>Template...</source>
         <translation>Шаблон...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2413" />
+        <location filename="../artisanlib/main.py" line="2414" />
         <source>Cup Profile...</source>
         <translation>Купування...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2416" />
+        <location filename="../artisanlib/main.py" line="2417" />
         <source>Switch Profiles</source>
         <translation>Змінити профілі</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2420" />
+        <location filename="../artisanlib/main.py" line="2421" />
         <source>Switch ET&lt;-&gt;BT</source>
         <translation>Перемикач ET&lt;-&gt;BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2426" />
+        <location filename="../artisanlib/main.py" line="2427" />
         <source>Machine</source>
         <translation>Машина</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2431" />
+        <location filename="../artisanlib/main.py" line="2432" />
         <source>Machine Display Name</source>
         <translation>Відображуване ім'я машини</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2434" />
+        <location filename="../artisanlib/main.py" line="2435" />
         <source>Device...</source>
         <translation>Пристрій...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2438" />
+        <location filename="../artisanlib/main.py" line="2439" />
         <source>Port...</source>
         <translation>порт...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2441" />
+        <location filename="../artisanlib/main.py" line="2442" />
         <source>Sampling...</source>
         <translation>Вибірка...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2444" />
+        <location filename="../artisanlib/main.py" line="2445" />
         <source>Curves...</source>
         <translation>Криві...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2448" />
+        <location filename="../artisanlib/main.py" line="2449" />
         <source>Events...</source>
         <translation>Події...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2452" />
+        <location filename="../artisanlib/main.py" line="2453" />
         <source>Alarms...</source>
         <translation>Будильники...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2460" />
+        <location filename="../artisanlib/main.py" line="2461" />
         <source>Phases...</source>
         <translation>Фази...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2463" />
+        <location filename="../artisanlib/main.py" line="2464" />
         <source>Statistics...</source>
         <translation>Статистика...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2466" />
+        <location filename="../artisanlib/main.py" line="2467" />
         <source>Axes...</source>
         <translation>сокири...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2470" />
+        <location filename="../artisanlib/main.py" line="2471" />
         <source>Colors...</source>
         <translation>Кольори...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2473" />
+        <location filename="../artisanlib/main.py" line="2474" />
         <source>Themes</source>
         <translation>Теми</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2479" />
+        <location filename="../artisanlib/main.py" line="2480" />
         <source>Autosave...</source>
         <translation>Автозбереження...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2482" />
+        <location filename="../artisanlib/main.py" line="2483" />
         <source>Batch...</source>
         <translation>Партія...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2485" />
+        <location filename="../artisanlib/main.py" line="2486" />
         <source>Temperature</source>
         <translation>Температура</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2489" />
+        <location filename="../artisanlib/main.py" line="2490" />
         <source>Fahrenheit Mode</source>
         <translation>Режим Фаренгейта</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2492" />
+        <location filename="../artisanlib/main.py" line="2493" />
         <source>Celsius Mode</source>
         <translation>Режим Цельсія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2496" />
+        <location filename="../artisanlib/main.py" line="2497" />
         <source>Language</source>
         <translation>Мову</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4271" />
-        <location filename="../artisanlib/main.py" line="2539" />
+        <location filename="../artisanlib/main.py" line="4272" />
+        <location filename="../artisanlib/main.py" line="2540" />
         <source>Mode</source>
         <translation type="unfinished">Режим</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4265" />
-        <location filename="../artisanlib/main.py" line="2540" />
+        <location filename="../artisanlib/main.py" line="4266" />
+        <location filename="../artisanlib/main.py" line="2541" />
         <source>Production</source>
         <translation>Виробництво</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4269" />
-        <location filename="../artisanlib/main.py" line="2546" />
+        <location filename="../artisanlib/main.py" line="4270" />
+        <location filename="../artisanlib/main.py" line="2547" />
         <source>Standard</source>
         <translation type="unfinished">Стандартний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4267" />
-        <location filename="../artisanlib/main.py" line="2552" />
+        <location filename="../artisanlib/main.py" line="4268" />
+        <location filename="../artisanlib/main.py" line="2553" />
         <source>Expert</source>
         <translation>Експерт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2561" />
+        <location filename="../artisanlib/main.py" line="2562" />
         <source>Analyzer</source>
         <translation>Аналізатор</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2562" />
+        <location filename="../artisanlib/main.py" line="2563" />
         <source>Auto All</source>
         <translation>Авто все</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2573" />
-        <location filename="../artisanlib/main.py" line="2570" />
-        <location filename="../artisanlib/main.py" line="2567" />
+        <location filename="../artisanlib/main.py" line="2574" />
+        <location filename="../artisanlib/main.py" line="2571" />
+        <location filename="../artisanlib/main.py" line="2568" />
         <source>Fit BT to</source>
         <translation>Підігнати BT до</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2577" />
+        <location filename="../artisanlib/main.py" line="2578" />
         <source>Fit BT to Bkgnd</source>
         <translation>Підігнати BT до Bkgnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2581" />
+        <location filename="../artisanlib/main.py" line="2582" />
         <source>Clear results</source>
         <translation>Чіткі результати</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2596" />
+        <location filename="../artisanlib/main.py" line="2597" />
         <source>Simulator</source>
         <translation>Симулятор</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2601" />
+        <location filename="../artisanlib/main.py" line="2602" />
         <source>Wheel Graph</source>
         <translation>Колісний графік</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2606" />
+        <location filename="../artisanlib/main.py" line="2607" />
         <source>Transposer</source>
         <translation>Транспозер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2609" />
+        <location filename="../artisanlib/main.py" line="2610" />
         <source>Convert Profile Temperature</source>
         <translation>Перетворення температури профілю</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2610" />
+        <location filename="../artisanlib/main.py" line="2611" />
         <source>Convert to Fahrenheit</source>
         <translation>Перетворити у Фаренгейт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2613" />
+        <location filename="../artisanlib/main.py" line="2614" />
         <source>Convert to Celsius</source>
         <translation>Перетворити в градус Цельсія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2624" />
+        <location filename="../artisanlib/main.py" line="2625" />
         <source>Calculator</source>
         <translation>Калькулятор</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2629" />
+        <location filename="../artisanlib/main.py" line="2630" />
         <source>Controls</source>
         <translation>Елементи керування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2635" />
+        <location filename="../artisanlib/main.py" line="2636" />
         <source>Readings</source>
         <translation>читання</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2641" />
+        <location filename="../artisanlib/main.py" line="2642" />
         <source>Events Editor</source>
         <translation>Редактор подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2647" />
+        <location filename="../artisanlib/main.py" line="2648" />
         <source>Buttons</source>
         <translation>Кнопки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2653" />
+        <location filename="../artisanlib/main.py" line="2654" />
         <source>Sliders</source>
         <translation>Повзунки</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2530" />
-        <location filename="../artisanlib/main.py" line="2659" />
-        <source>Schedule</source>
-        <translation>План</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="2697" />
+        <location filename="../artisanlib/main.py" line="2698" />
         <source>Full Screen</source>
         <translation>Повноекранний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2716" />
+        <location filename="../artisanlib/main.py" line="2717" />
         <source>About Qt</source>
         <translation>Про Qt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2720" />
+        <location filename="../artisanlib/main.py" line="2721" />
         <source>Documentation</source>
         <translation>Документація</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2726" />
+        <location filename="../artisanlib/main.py" line="2727" />
         <source>Keyboard Shortcuts</source>
         <translation>Гарячі клавіши</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2729" />
+        <location filename="../artisanlib/main.py" line="2730" />
         <source>Check for Updates</source>
         <translation>Перевірити наявність оновлень</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2733" />
+        <location filename="../artisanlib/main.py" line="2734" />
         <source>Errors</source>
         <translation>Помилки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2736" />
+        <location filename="../artisanlib/main.py" line="2737" />
         <source>Messages</source>
         <translation>Повідомлення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2739" />
+        <location filename="../artisanlib/main.py" line="2740" />
         <source>Serial</source>
         <translation>Серійний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2743" />
+        <location filename="../artisanlib/main.py" line="2744" />
         <source>Platform</source>
         <translation>Платформа</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2749" />
+        <location filename="../artisanlib/main.py" line="2750" />
         <source>Load Settings...</source>
         <translation>Завантажити налаштування...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2753" />
+        <location filename="../artisanlib/main.py" line="2754" />
         <source>Load Recent Settings</source>
         <translation>Завантажити останні налаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2758" />
+        <location filename="../artisanlib/main.py" line="2759" />
         <source>Save Settings...</source>
         <translation>Зберегти налаштування...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2762" />
+        <location filename="../artisanlib/main.py" line="2763" />
         <source>Factory Reset</source>
         <translation>Заводські налаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4033" />
+        <location filename="../artisanlib/main.py" line="4034" />
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4062" />
+        <location filename="../artisanlib/main.py" line="4063" />
         <source>Edit</source>
         <translation>Редагувати</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4119" />
+        <location filename="../artisanlib/main.py" line="4120" />
         <source>Tools</source>
         <translation>Інструменти</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4138" />
+        <location filename="../artisanlib/main.py" line="4139" />
         <source>View</source>
         <translation>Переглянути</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4173" />
+        <location filename="../artisanlib/main.py" line="4174" />
         <source>Help</source>
         <translation>Допоможіть</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5952" />
+        <location filename="../artisanlib/main.py" line="5956" />
         <source>Load Theme...</source>
         <translation>Завантажити тему...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5956" />
+        <location filename="../artisanlib/main.py" line="5960" />
         <source>Save Theme...</source>
         <translation>Зберегти тему...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24792" />
-        <location filename="../artisanlib/main.py" line="24791" />
+        <location filename="../artisanlib/main.py" line="24807" />
+        <location filename="../artisanlib/main.py" line="24806" />
         <source>Machine Name</source>
         <translation>Назва машини</translation>
     </message>
@@ -15899,6 +15899,63 @@ Fewer nodes: simpler curve but may lose detail</source>
 </context><context>
     <name>Message</name>
     <message>
+        <location filename="../plus/schedule.py" line="1563" />
+        <source>Register the currently loaded roast profile in the selected entry.
+This will overwrite some roast properties.</source>
+        <translation>Зареєструйте поточний завантажений профіль обсмаження у вибраному записі.
+Це перезапише деякі властивості обсмаження.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="1564" />
+        <source>Register Roast</source>
+        <translation>Зареєструвати Roast</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2587" />
+        <source>Scheduler started</source>
+        <translation>Планувальник запущено</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2957" />
+        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
+        <translation>Розклад смаження не буде змінено, поки вікно розкладу закрите.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2958" />
+        <source>Close Scheduler</source>
+        <translation>Закрити планувальник</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3016" />
+        <source>Scheduler stopped</source>
+        <translation>Планувальник зупинено</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3748" />
+        <location filename="../plus/schedule.py" line="3327" />
+        <source>Updating completed roast properties failed</source>
+        <translation>Не вдалося оновити готові властивості смаження</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3920" />
+        <location filename="../plus/schedule.py" line="3446" />
+        <source>1 batch</source>
+        <translation>1 партія</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3935" />
+        <location filename="../plus/schedule.py" line="3926" />
+        <location filename="../plus/schedule.py" line="3454" />
+        <location filename="../plus/schedule.py" line="3448" />
+        <source>{} batches</source>
+        <translation>{} партій</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3814" />
+        <source>Fetching completed roast properties failed</source>
+        <translation>Не вдалося отримати готові властивості смаження</translation>
+    </message>
+    <message>
         <location filename="../artisanlib/axis.py" line="924" />
         <source>xlimit = ({2},{3}) ylimit = ({0},{1}) zlimit = ({4},{5})</source>
         <translation />
@@ -15914,56 +15971,56 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>Колісний графік збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19067" />
+        <location filename="../artisanlib/canvas.py" line="19084" />
         <location filename="../artisanlib/wheels.py" line="830" />
         <source>Open Wheel Graph</source>
         <translation>Відкритий графік колеса</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13131" />
-        <location filename="../artisanlib/canvas.py" line="13114" />
-        <location filename="../artisanlib/canvas.py" line="13101" />
-        <location filename="../artisanlib/canvas.py" line="13088" />
-        <location filename="../artisanlib/canvas.py" line="13082" />
-        <location filename="../artisanlib/canvas.py" line="13061" />
-        <location filename="../artisanlib/canvas.py" line="13053" />
-        <location filename="../artisanlib/canvas.py" line="13038" />
-        <location filename="../artisanlib/canvas.py" line="13019" />
-        <location filename="../artisanlib/main.py" line="4301" />
+        <location filename="../artisanlib/canvas.py" line="13143" />
+        <location filename="../artisanlib/canvas.py" line="13126" />
+        <location filename="../artisanlib/canvas.py" line="13113" />
+        <location filename="../artisanlib/canvas.py" line="13100" />
+        <location filename="../artisanlib/canvas.py" line="13094" />
+        <location filename="../artisanlib/canvas.py" line="13073" />
+        <location filename="../artisanlib/canvas.py" line="13065" />
+        <location filename="../artisanlib/canvas.py" line="13050" />
+        <location filename="../artisanlib/canvas.py" line="13031" />
+        <location filename="../artisanlib/main.py" line="4302" />
         <location filename="../artisanlib/mqttport.py" line="101" />
-        <location filename="../artisanlib/comm.py" line="1867" />
-        <location filename="../artisanlib/comm.py" line="1122" />
-        <location filename="../artisanlib/wsport.py" line="293" />
+        <location filename="../artisanlib/comm.py" line="1871" />
+        <location filename="../artisanlib/comm.py" line="1126" />
+        <location filename="../artisanlib/wsport.py" line="296" />
         <source>{} connected</source>
         <translation>{} підключено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13132" />
-        <location filename="../artisanlib/canvas.py" line="13115" />
-        <location filename="../artisanlib/canvas.py" line="13102" />
-        <location filename="../artisanlib/canvas.py" line="13089" />
-        <location filename="../artisanlib/canvas.py" line="13083" />
-        <location filename="../artisanlib/canvas.py" line="13062" />
-        <location filename="../artisanlib/canvas.py" line="13054" />
-        <location filename="../artisanlib/canvas.py" line="13039" />
-        <location filename="../artisanlib/canvas.py" line="13020" />
-        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/canvas.py" line="13144" />
+        <location filename="../artisanlib/canvas.py" line="13127" />
+        <location filename="../artisanlib/canvas.py" line="13114" />
+        <location filename="../artisanlib/canvas.py" line="13101" />
+        <location filename="../artisanlib/canvas.py" line="13095" />
+        <location filename="../artisanlib/canvas.py" line="13074" />
+        <location filename="../artisanlib/canvas.py" line="13066" />
+        <location filename="../artisanlib/canvas.py" line="13051" />
+        <location filename="../artisanlib/canvas.py" line="13032" />
+        <location filename="../artisanlib/main.py" line="4309" />
         <location filename="../artisanlib/mqttport.py" line="129" />
-        <location filename="../artisanlib/comm.py" line="1868" />
-        <location filename="../artisanlib/comm.py" line="1123" />
-        <location filename="../artisanlib/wsport.py" line="344" />
-        <location filename="../artisanlib/wsport.py" line="329" />
-        <location filename="../artisanlib/wsport.py" line="322" />
+        <location filename="../artisanlib/comm.py" line="1872" />
+        <location filename="../artisanlib/comm.py" line="1127" />
+        <location filename="../artisanlib/wsport.py" line="347" />
+        <location filename="../artisanlib/wsport.py" line="332" />
+        <location filename="../artisanlib/wsport.py" line="325" />
         <source>{} disconnected</source>
         <translation>{} відключено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27949" />
-        <location filename="../artisanlib/main.py" line="15667" />
-        <location filename="../artisanlib/main.py" line="14738" />
-        <location filename="../artisanlib/main.py" line="14714" />
-        <location filename="../artisanlib/main.py" line="13845" />
-        <location filename="../artisanlib/comparator.py" line="2073" />
+        <location filename="../artisanlib/main.py" line="27964" />
+        <location filename="../artisanlib/main.py" line="15672" />
+        <location filename="../artisanlib/main.py" line="14743" />
+        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="13850" />
+        <location filename="../artisanlib/comparator.py" line="2074" />
         <source>Invalid artisan format</source>
         <translation>Недійсний формат artisan</translation>
     </message>
@@ -15973,203 +16030,203 @@ Fewer nodes: simpler curve but may lose detail</source>
         <translation>Таблиця зміни навантаження/витримки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1546" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1547" />
         <source>Save Ramp/Soak Table</source>
         <translation>Зберегти рампу/таблицю витримки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4452" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4446" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4416" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4410" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2517" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2511" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2505" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2499" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2493" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2487" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2481" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2475" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4498" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4486" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4474" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4462" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4450" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4438" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4414" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2563" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2539" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2515" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2503" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>OFF</source>
         <translation>ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
         <location filename="../artisanlib/pid_dialogs.py" line="4466" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
         <location filename="../artisanlib/pid_dialogs.py" line="4460" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
         <location filename="../artisanlib/pid_dialogs.py" line="4418" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
         <location filename="../artisanlib/pid_dialogs.py" line="4412" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
         <location filename="../artisanlib/pid_dialogs.py" line="2531" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
         <location filename="../artisanlib/pid_dialogs.py" line="2525" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
         <location filename="../artisanlib/pid_dialogs.py" line="2483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
         <location filename="../artisanlib/pid_dialogs.py" line="2477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>CONTINUOUS CONTROL</source>
         <translation>ПОСТІЙНИЙ КОНТРОЛЬ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4488" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4482" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4476" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4470" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4464" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4458" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2565" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2559" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2553" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2547" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2541" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2535" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2529" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2523" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4504" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4492" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4480" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4468" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4456" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4444" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4420" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2557" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2545" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2533" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2521" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2509" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2497" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2485" />
         <source>ON</source>
         <translation>УВІМКНЕНО</translation>
     </message>
     <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
         <location filename="../artisanlib/pid_dialogs.py" line="4502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
         <location filename="../artisanlib/pid_dialogs.py" line="4496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
         <location filename="../artisanlib/pid_dialogs.py" line="4454" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
         <location filename="../artisanlib/pid_dialogs.py" line="4448" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
         <location filename="../artisanlib/pid_dialogs.py" line="2567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
         <location filename="../artisanlib/pid_dialogs.py" line="2561" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
         <location filename="../artisanlib/pid_dialogs.py" line="2519" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
         <location filename="../artisanlib/pid_dialogs.py" line="2513" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
         <source>STANDBY MODE</source>
         <translation>РЕЖИМ ОЧІКУВАННЯ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2571" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
         <source>The rampsoak-mode tells how to start and end the ramp/soak</source>
         <translation>Режим rampsoak-mode розповідає, як розпочати та завершити рампу/витримку</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
         <source>Your rampsoak mode in this pid is:</source>
         <translation>Ваш режим нагрівання в цьому pid:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2574" />
         <source>Mode = {0}</source>
         <translation>Режим = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2575" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
         <source>Start to run from PV value: {0}</source>
         <translation>Почати запуск із значення PV: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
         <source>End output status at the end of ramp/soak: {0}</source>
         <translation>Кінцевий вихідний статус наприкінці зміни/витримки: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
         <source>Output status while ramp/soak operation set to OFF: {0}</source>
         <translation>Статус виведення під час режиму зміни/затримки вимкнено: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2579" />
         <source>
 Repeat Operation at the end: {0}</source>
         <translation>
 Повторіть операцію в кінці: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2580" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
         <source>Recommended Mode = 0</source>
         <translation>Рекомендований режим = 0</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
         <source>If you need to change it, change it now and come back later</source>
         <translation>Якщо вам потрібно це змінити, змініть це зараз і поверніться пізніше</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
         <source>Use the Parameter Loader Software by Fuji if you need to
 
 </source>
@@ -16178,281 +16235,281 @@ Repeat Operation at the end: {0}</source>
 </translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2584" />
         <source>Continue?</source>
         <translation>Продовжити?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4696" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2591" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4697" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2592" />
         <source>Ramp Soak start-end mode</source>
         <translation>Режим початку і кінця Ramp Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3479" />
         <source>Load PID Settings</source>
         <translation>Завантажити налаштування PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3560" />
         <source>Error writing PID RS value {0}</source>
         <translation>Помилка запису значення PID RS {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3570" />
         <source>Save PID Settings</source>
         <translation>Зберегти налаштування PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3782" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
         <source>Current sv = {0}. Change now to sv = {1}?</source>
         <translation>Поточний sv = {0}. Змінити зараз на sv = {1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3870" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3784" />
         <source>Change svN</source>
         <translation>Змінити svN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3868" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
         <source>Current pid = {0}. Change now to pid ={1}?</source>
         <translation>Поточний pid = {0}. Змінити зараз на pid ={1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4019" />
+        <location filename="../artisanlib/comm.py" line="4023" />
         <source>Phidget Temperature Sensor IR attached</source>
         <translation>Приєднаний інфрачервоний датчик температури Phidget</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4022" />
+        <location filename="../artisanlib/comm.py" line="4026" />
         <source>Phidget Temperature Sensor 1-input attached</source>
         <translation>Приєднаний датчик температури Phidget з 1 входом</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4025" />
+        <location filename="../artisanlib/comm.py" line="4029" />
         <source>Phidget Isolated Thermocouple 1-input attached</source>
         <translation>Приєднана ізольована термопара Phidget, 1 вхід</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4031" />
+        <location filename="../artisanlib/comm.py" line="4035" />
         <source>Phidget VINT RTD 1-input attached</source>
         <translation>Phidget VINT RTD 1-вхід додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4043" />
+        <location filename="../artisanlib/comm.py" line="4047" />
         <source>Phidget Temperature Sensor IR detached</source>
         <translation>ІЧ-датчик температури Phidget від’єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4045" />
+        <location filename="../artisanlib/comm.py" line="4049" />
         <source>Phidget Temperature Sensor 1-input detached</source>
         <translation>Датчик температури Phidget, 1 вхід відключений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4047" />
+        <location filename="../artisanlib/comm.py" line="4051" />
         <source>Phidget Isolated Thermocouple 1-input detached</source>
         <translation>Ізольована термопара Phidget, 1 вхід відокремлена</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4049" />
+        <location filename="../artisanlib/comm.py" line="4053" />
         <source>Phidget VINT RTD 1-input detached</source>
         <translation>Phidget VINT RTD 1-вхід відокремлений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4337" />
+        <location filename="../artisanlib/comm.py" line="4341" />
         <source>Phidget Temperature Sensor 4-input attached</source>
         <translation>Приєднаний датчик температури Phidget з 4 входами</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4348" />
+        <location filename="../artisanlib/comm.py" line="4352" />
         <source>Phidget Temperature Sensor 4-input detached</source>
         <translation>Датчик температури Phidget з 4 входами відключений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4648" />
+        <location filename="../artisanlib/comm.py" line="4652" />
         <source>Phidget 1046 attached</source>
         <translation>Phidget 1046 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4650" />
+        <location filename="../artisanlib/comm.py" line="4654" />
         <source>Phidget DAQ1500 attached</source>
         <translation>Додається Phidget DAQ1500</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4662" />
+        <location filename="../artisanlib/comm.py" line="4666" />
         <source>Phidget 1046 detached</source>
         <translation>Phidget 1046 відокремлено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4664" />
+        <location filename="../artisanlib/comm.py" line="4668" />
         <source>Phidget DAQ1500 detached</source>
         <translation>Phidget DAQ1500 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6347" />
+        <location filename="../artisanlib/comm.py" line="6351" />
         <source>Phidget IO 2/2/2 attached</source>
         <translation>Phidget IO 2/2/2 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6349" />
+        <location filename="../artisanlib/comm.py" line="6353" />
         <source>Phidget IO 6/6/6 attached</source>
         <translation>Phidget IO 6/6/6 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6351" />
+        <location filename="../artisanlib/comm.py" line="6355" />
         <source>Phidget IO 8/8/8 attached</source>
         <translation>Phidget IO 8/8/8 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6353" />
+        <location filename="../artisanlib/comm.py" line="6357" />
         <source>Phidget DAQ1000 attached</source>
         <translation>Додається Phidget DAQ1000</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6355" />
+        <location filename="../artisanlib/comm.py" line="6359" />
         <source>Phidget DAQ1200 attached</source>
         <translation>Додається Phidget DAQ1200</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6357" />
+        <location filename="../artisanlib/comm.py" line="6361" />
         <source>Phidget DAQ1300 attached</source>
         <translation>Додається Phidget DAQ1300</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6359" />
+        <location filename="../artisanlib/comm.py" line="6363" />
         <source>Phidget DAQ1301 attached</source>
         <translation>Додається Phidget DAQ1301</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6361" />
+        <location filename="../artisanlib/comm.py" line="6365" />
         <source>Phidget DAQ1400 attached</source>
         <translation>Додається Phidget DAQ1400</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6363" />
+        <location filename="../artisanlib/comm.py" line="6367" />
         <source>Phidget VCP1000 attached</source>
         <translation>Phidget VCP1000 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6365" />
+        <location filename="../artisanlib/comm.py" line="6369" />
         <source>Phidget VCP1001 attached</source>
         <translation>Phidget VCP1001 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6367" />
+        <location filename="../artisanlib/comm.py" line="6371" />
         <source>Phidget VCP1002 attached</source>
         <translation>Phidget VCP1002 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6369" />
+        <location filename="../artisanlib/comm.py" line="6373" />
         <source>Phidget IO attached</source>
         <translation>Phidget IO додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6381" />
+        <location filename="../artisanlib/comm.py" line="6385" />
         <source>Phidget IO 2/2/2 detached</source>
         <translation>Фіджет IO 2/2/2 відокремлений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6383" />
+        <location filename="../artisanlib/comm.py" line="6387" />
         <source>Phidget IO 6/6/6 detached</source>
         <translation>Фіджет IO 6/6/6 відокремлений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6385" />
+        <location filename="../artisanlib/comm.py" line="6389" />
         <source>Phidget IO 8/8/8 detached</source>
         <translation>Фіджет IO 8/8/8 відокремлений</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6387" />
+        <location filename="../artisanlib/comm.py" line="6391" />
         <source>Phidget DAQ1000 detached</source>
         <translation>Phidget DAQ1000 від’єднано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6389" />
+        <location filename="../artisanlib/comm.py" line="6393" />
         <source>Phidget DAQ1200 detached</source>
         <translation>Phidget DAQ1200 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6391" />
+        <location filename="../artisanlib/comm.py" line="6395" />
         <source>Phidget DAQ1300 detached</source>
         <translation>Phidget DAQ1300 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6393" />
+        <location filename="../artisanlib/comm.py" line="6397" />
         <source>Phidget DAQ1301 detached</source>
         <translation>Phidget DAQ1301 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6395" />
+        <location filename="../artisanlib/comm.py" line="6399" />
         <source>Phidget DAQ1400 detached</source>
         <translation>Phidget DAQ1400 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6397" />
+        <location filename="../artisanlib/comm.py" line="6401" />
         <source>Phidget VCP1000 detached</source>
         <translation>Phidget VCP1000 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6399" />
+        <location filename="../artisanlib/comm.py" line="6403" />
         <source>Phidget VCP1001 detached</source>
         <translation>Phidget VCP1001 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6401" />
+        <location filename="../artisanlib/comm.py" line="6405" />
         <source>Phidget VCP1002 detached</source>
         <translation>Phidget VCP1002 від'єднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6403" />
+        <location filename="../artisanlib/comm.py" line="6407" />
         <source>Phidget IO detached</source>
         <translation>Phidget IO від’єднано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6708" />
+        <location filename="../artisanlib/comm.py" line="6712" />
         <source>Yocto Thermocouple attached</source>
         <translation>Термопара Yocto додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6710" />
+        <location filename="../artisanlib/comm.py" line="6714" />
         <source>Yocto IR attached</source>
         <translation>Yocto IR додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6767" />
+        <location filename="../artisanlib/comm.py" line="6771" />
         <source>Yocto PT100 attached</source>
         <translation>Yocto PT100 додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6868" />
-        <location filename="../artisanlib/comm.py" line="6806" />
+        <location filename="../artisanlib/comm.py" line="6872" />
+        <location filename="../artisanlib/comm.py" line="6810" />
         <source>Yocto Sensor attached</source>
         <translation>Датчик Yocto приєднаний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6812" />
+        <location filename="../artisanlib/comm.py" line="6816" />
         <source>Yocto Watt Power attached</source>
         <translation>Підключена потужність Yocto Watt Power</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6818" />
+        <location filename="../artisanlib/comm.py" line="6822" />
         <source>Yocto Watt Energy attached</source>
         <translation>Yocto Watt Energy додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6835" />
+        <location filename="../artisanlib/comm.py" line="6839" />
         <source>Yocto Watt Voltage attached</source>
         <translation>Напруга Yocto Watt додається</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6852" />
+        <location filename="../artisanlib/comm.py" line="6856" />
         <source>Yocto Watt Current attached</source>
         <translation>Додається струм Yocto Watt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7137" />
+        <location filename="../artisanlib/comm.py" line="7141" />
         <source>TC4 initialized</source>
         <translation>TC4 ініціалізовано</translation>
     </message>
@@ -16476,23 +16533,23 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
 УВАГА: Записані дані будуть очищені без підтвердження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2164" />
+        <location filename="../artisanlib/events.py" line="2169" />
         <source>Load Palettes</source>
         <translation>Завантажити палітри</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="699" />
-        <location filename="../artisanlib/events.py" line="3184" />
+        <location filename="../artisanlib/events.py" line="3189" />
         <source>Event Button table copied to clipboard</source>
         <translation>Таблицю кнопок подій скопійовано в буфер обміну</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3954" />
+        <location filename="../artisanlib/events.py" line="3965" />
         <source>Event configuration saved</source>
         <translation>Конфігурацію події збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3968" />
+        <location filename="../artisanlib/events.py" line="3979" />
         <source>Found empty event type box</source>
         <translation>Знайдено пусте поле типу події</translation>
     </message>
@@ -16527,7 +16584,7 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Підтримка відтворення ввімкнено на {0} с</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12615" />
+        <location filename="../artisanlib/main.py" line="12616" />
         <location filename="../artisanlib/background.py" line="899" />
         <source>Load Background Roast Template</source>
         <translation>Завантажити шаблон фонового смаження</translation>
@@ -16754,13 +16811,13 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Короткий інтервал вибірки може призвести до нестабільності на деяких машинах. Ми рекомендуємо мінімум 1 с.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27755" />
+        <location filename="../artisanlib/main.py" line="27770" />
         <location filename="../artisanlib/curves.py" line="1888" />
         <source>Incompatible variables found in {}</source>
         <translation>Несумісні змінні знайдено в {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27756" />
+        <location filename="../artisanlib/main.py" line="27771" />
         <location filename="../artisanlib/curves.py" line="1889" />
         <source>Assignment problem</source>
         <translation>Проблема присвоєння</translation>
@@ -16806,8 +16863,8 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Помилка підключення S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5823" />
-        <location filename="../artisanlib/main.py" line="5630" />
+        <location filename="../artisanlib/main.py" line="5827" />
+        <location filename="../artisanlib/main.py" line="5632" />
         <location filename="../artisanlib/dialogs.py" line="671" />
         <source>Warning</source>
         <translation>УВАГА</translation>
@@ -16818,7 +16875,7 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Інформація</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5800" />
+        <location filename="../artisanlib/main.py" line="5804" />
         <location filename="../artisanlib/dialogs.py" line="1136" />
         <source>Port Configuration</source>
         <translation>Конфігурація порту</translation>
@@ -16829,648 +16886,648 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
         <translation>Комунікаційний порт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12620" />
-        <location filename="../artisanlib/alarms.py" line="693" />
+        <location filename="../artisanlib/main.py" line="12621" />
+        <location filename="../artisanlib/alarms.py" line="699" />
         <source>Load Alarms</source>
         <translation>Сигнали завантаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="737" />
+        <location filename="../artisanlib/alarms.py" line="767" />
         <source>Error loading alarm file</source>
         <translation>Помилка завантаження файлу сигналізації</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="743" />
+        <location filename="../artisanlib/alarms.py" line="773" />
         <source>Save Alarms</source>
         <translation>Зберегти будильники</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1237" />
+        <location filename="../artisanlib/alarms.py" line="1267" />
         <source>Alarm table copied to clipboard</source>
         <translation>Таблицю нагадувань скопійовано в буфер обміну</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="378" />
-        <location filename="../artisanlib/main.py" line="360" />
+        <location filename="../artisanlib/main.py" line="376" />
+        <location filename="../artisanlib/main.py" line="358" />
         <source>URL open profile: {0}</source>
         <translation>URL відкрити профіль: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26439" />
-        <location filename="../artisanlib/main.py" line="26432" />
-        <location filename="../artisanlib/main.py" line="26426" />
-        <location filename="../artisanlib/main.py" line="26420" />
-        <location filename="../artisanlib/main.py" line="26414" />
-        <location filename="../artisanlib/main.py" line="26408" />
-        <location filename="../artisanlib/main.py" line="26402" />
-        <location filename="../artisanlib/main.py" line="26396" />
-        <location filename="../artisanlib/main.py" line="26390" />
-        <location filename="../artisanlib/main.py" line="26384" />
-        <location filename="../artisanlib/main.py" line="26378" />
-        <location filename="../artisanlib/main.py" line="26372" />
-        <location filename="../artisanlib/main.py" line="26366" />
-        <location filename="../artisanlib/main.py" line="26360" />
-        <location filename="../artisanlib/main.py" line="26354" />
-        <location filename="../artisanlib/main.py" line="26348" />
-        <location filename="../artisanlib/main.py" line="26140" />
-        <location filename="../artisanlib/main.py" line="26074" />
-        <location filename="../artisanlib/main.py" line="17908" />
+        <location filename="../artisanlib/main.py" line="26454" />
+        <location filename="../artisanlib/main.py" line="26447" />
+        <location filename="../artisanlib/main.py" line="26441" />
+        <location filename="../artisanlib/main.py" line="26435" />
+        <location filename="../artisanlib/main.py" line="26429" />
+        <location filename="../artisanlib/main.py" line="26423" />
+        <location filename="../artisanlib/main.py" line="26417" />
+        <location filename="../artisanlib/main.py" line="26411" />
+        <location filename="../artisanlib/main.py" line="26405" />
+        <location filename="../artisanlib/main.py" line="26399" />
+        <location filename="../artisanlib/main.py" line="26393" />
+        <location filename="../artisanlib/main.py" line="26387" />
+        <location filename="../artisanlib/main.py" line="26381" />
+        <location filename="../artisanlib/main.py" line="26375" />
+        <location filename="../artisanlib/main.py" line="26369" />
+        <location filename="../artisanlib/main.py" line="26363" />
+        <location filename="../artisanlib/main.py" line="26155" />
+        <location filename="../artisanlib/main.py" line="26089" />
+        <location filename="../artisanlib/main.py" line="17915" />
+        <location filename="../artisanlib/main.py" line="17910" />
         <location filename="../artisanlib/main.py" line="17903" />
-        <location filename="../artisanlib/main.py" line="17896" />
-        <location filename="../artisanlib/main.py" line="431" />
-        <location filename="../artisanlib/main.py" line="426" />
-        <location filename="../artisanlib/main.py" line="421" />
-        <location filename="../artisanlib/main.py" line="416" />
+        <location filename="../artisanlib/main.py" line="432" />
+        <location filename="../artisanlib/main.py" line="427" />
+        <location filename="../artisanlib/main.py" line="422" />
+        <location filename="../artisanlib/main.py" line="417" />
         <source>Import {}</source>
         <translation>Імпорт {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11037" />
-        <location filename="../artisanlib/main.py" line="1005" />
+        <location filename="../artisanlib/main.py" line="11038" />
+        <location filename="../artisanlib/main.py" line="1006" />
         <source>follow on</source>
         <translation>слідувати далі</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11040" />
-        <location filename="../artisanlib/main.py" line="1007" />
+        <location filename="../artisanlib/main.py" line="11041" />
+        <location filename="../artisanlib/main.py" line="1008" />
         <source>follow off</source>
         <translation>слідувати</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22212" />
-        <location filename="../artisanlib/main.py" line="22173" />
-        <location filename="../artisanlib/main.py" line="2369" />
+        <location filename="../artisanlib/main.py" line="22227" />
+        <location filename="../artisanlib/main.py" line="22188" />
+        <location filename="../artisanlib/main.py" line="2370" />
         <source>Save Statistics</source>
         <translation>Зберегти статистику</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3904" />
+        <location filename="../artisanlib/main.py" line="3905" />
         <source>Welcome to the artisanViewer!</source>
         <translation>Ласкаво просимо до ArtisanViewer!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3905" />
+        <location filename="../artisanlib/main.py" line="3906" />
         <source>This is a one time message to introduce you to the artisanViewer.</source>
         <translation>Це одноразове повідомлення, щоб представити вам artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3906" />
+        <location filename="../artisanlib/main.py" line="3907" />
         <source>The artisanViewer opens whenever a copy of artisan is already running.</source>
         <translation>artisanViewer відкривається щоразу, коли копія artisan вже запущена.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3907" />
+        <location filename="../artisanlib/main.py" line="3908" />
         <source>artisanViewer will preserve all your configuration settings when you exit so they will automatically be available the next time you start artisanViewer.</source>
         <translation>artisanViewer збереже всі ваші налаштування конфігурації після виходу, тому вони будуть автоматично доступні під час наступного запуску artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3908" />
+        <location filename="../artisanlib/main.py" line="3909" />
         <source>Caution, the only way to share settings between artisan and artisanViewer is to explicitly save and load them using 'Help&gt;Save Settings' and 'Help&gt;Load Settings'.</source>
         <translation>Увага, єдиний спосіб обміну налаштуваннями між artisan та artisanViewer – це явно зберегти та завантажити їх за допомогою «Довідка&gt;Зберегти налаштування» та «Довідка&gt;Завантажити налаштування».</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3909" />
+        <location filename="../artisanlib/main.py" line="3910" />
         <source>Enjoy using artisanViewer,</source>
         <translation>Насолоджуйтесь використанням artisanViewer,</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3910" />
+        <location filename="../artisanlib/main.py" line="3911" />
         <source>The artisan team</source>
         <translation>Команда ремісників</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3912" />
+        <location filename="../artisanlib/main.py" line="3913" />
         <source>One time message about artisanViewer</source>
         <translation>Одноразове повідомлення про artisanViewer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4009" />
+        <location filename="../artisanlib/main.py" line="4010" />
         <source>Load background image</source>
         <translation>Завантажити фонове зображення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5562" />
+        <location filename="../artisanlib/main.py" line="5564" />
         <source>Configure for {0}?</source>
         <translation>Налаштувати для {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5563" />
+        <location filename="../artisanlib/main.py" line="5565" />
         <source>Adjust Settings</source>
         <translation>Налаштуйте параметри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5602" />
+        <location filename="../artisanlib/main.py" line="5604" />
         <source>Ambient</source>
         <translation>Ембіент</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5603" />
+        <location filename="../artisanlib/main.py" line="5605" />
         <source>Elevation (MASL)</source>
         <translation>Висота (MASL)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7671" />
-        <location filename="../artisanlib/main.py" line="5933" />
-        <location filename="../artisanlib/main.py" line="5665" />
-        <location filename="../artisanlib/main.py" line="5617" />
+        <location filename="../artisanlib/canvas.py" line="7674" />
+        <location filename="../artisanlib/main.py" line="5937" />
+        <location filename="../artisanlib/main.py" line="5669" />
+        <location filename="../artisanlib/main.py" line="5619" />
         <source>Action canceled</source>
         <translation>Акція скасована</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="4812" />
         <location filename="../artisanlib/devices.py" line="4549" />
-        <location filename="../artisanlib/main.py" line="5820" />
-        <location filename="../artisanlib/main.py" line="5627" />
+        <location filename="../artisanlib/main.py" line="5824" />
+        <location filename="../artisanlib/main.py" line="5629" />
         <source>Bluetootooth access denied</source>
         <translation>У доступі через Bluetooth відмовлено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5851" />
-        <location filename="../artisanlib/main.py" line="5828" />
-        <location filename="../artisanlib/main.py" line="5782" />
-        <location filename="../artisanlib/main.py" line="5758" />
-        <location filename="../artisanlib/main.py" line="5734" />
-        <location filename="../artisanlib/main.py" line="5709" />
-        <location filename="../artisanlib/main.py" line="5684" />
+        <location filename="../artisanlib/main.py" line="5855" />
+        <location filename="../artisanlib/main.py" line="5832" />
+        <location filename="../artisanlib/main.py" line="5786" />
+        <location filename="../artisanlib/main.py" line="5762" />
+        <location filename="../artisanlib/main.py" line="5738" />
+        <location filename="../artisanlib/main.py" line="5713" />
+        <location filename="../artisanlib/main.py" line="5688" />
         <source>Machine</source>
         <translation>машина</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5783" />
-        <location filename="../artisanlib/main.py" line="5759" />
-        <location filename="../artisanlib/main.py" line="5735" />
-        <location filename="../artisanlib/main.py" line="5710" />
-        <location filename="../artisanlib/main.py" line="5685" />
+        <location filename="../artisanlib/main.py" line="5787" />
+        <location filename="../artisanlib/main.py" line="5763" />
+        <location filename="../artisanlib/main.py" line="5739" />
+        <location filename="../artisanlib/main.py" line="5714" />
+        <location filename="../artisanlib/main.py" line="5689" />
         <source>Network name or IP address</source>
         <translation>Назва мережі або IP-адреса</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5829" />
+        <location filename="../artisanlib/main.py" line="5833" />
         <source>Machine Capacity (kg)</source>
         <translation>Ємність машини (кг)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5907" />
+        <location filename="../artisanlib/main.py" line="5911" />
         <source>Energy loads configured for {0} {1}kg</source>
         <translation>Налаштовані енергетичні навантаження для {0} {1} кг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5908" />
+        <location filename="../artisanlib/main.py" line="5912" />
         <source>artisan configured for {0}</source>
         <translation>майстер налаштований для {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5913" />
+        <location filename="../artisanlib/main.py" line="5917" />
         <source>Configured</source>
         <translation>Налаштовано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25440" />
-        <location filename="../artisanlib/main.py" line="5984" />
+        <location filename="../artisanlib/main.py" line="25455" />
+        <location filename="../artisanlib/main.py" line="5988" />
         <source>Load theme {0}?</source>
         <translation>Завантажити тему {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25447" />
-        <location filename="../artisanlib/main.py" line="5995" />
+        <location filename="../artisanlib/main.py" line="25462" />
+        <location filename="../artisanlib/main.py" line="5999" />
         <source>Loaded theme {0}</source>
         <translation>Завантажено тему {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6195" />
+        <location filename="../artisanlib/main.py" line="6199" />
         <source>Detected a color pair that may be hard to see: </source>
         <translation>Виявлено пару кольорів, яку важко побачити:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27946" />
-        <location filename="../artisanlib/main.py" line="27886" />
-        <location filename="../artisanlib/main.py" line="6908" />
+        <location filename="../artisanlib/main.py" line="27961" />
+        <location filename="../artisanlib/main.py" line="27901" />
+        <location filename="../artisanlib/main.py" line="6914" />
         <source>Simulator started @{}x</source>
         <translation>Симулятор запущено @{}x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6919" />
+        <location filename="../artisanlib/main.py" line="6925" />
         <source>super on</source>
         <translation>супер на</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6922" />
+        <location filename="../artisanlib/main.py" line="6928" />
         <source>super off</source>
         <translation>супер вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9305" />
+        <location filename="../artisanlib/main.py" line="9306" />
         <source>Failed to toggle ({})</source>
         <translation>Не вдалося перемкнути ({})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9326" />
+        <location filename="../artisanlib/main.py" line="9327" />
         <source>Pulse out of range (%d)</source>
         <translation>Пульс поза діапазоном (%d)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9619" />
+        <location filename="../artisanlib/main.py" line="9620" />
         <source>IO Command {}] unknown</source>
         <translation>Команда вводу-виводу {}] невідомо</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10140" />
+        <location filename="../artisanlib/main.py" line="10141" />
         <source>Alarms on</source>
         <translation>Сигналізація включена</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10143" />
+        <location filename="../artisanlib/main.py" line="10144" />
         <source>Alarms off</source>
         <translation>Будильники вимкнені</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10152" />
+        <location filename="../artisanlib/main.py" line="10153" />
         <source>autoCHARGE on</source>
         <translation>autoCHARGE увімкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10155" />
+        <location filename="../artisanlib/main.py" line="10156" />
         <source>autoCHARGE off</source>
         <translation>autoCHARGE вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10164" />
+        <location filename="../artisanlib/main.py" line="10165" />
         <source>autoDROP on</source>
         <translation>autoDROP увімкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10167" />
+        <location filename="../artisanlib/main.py" line="10168" />
         <source>autoDROP off</source>
         <translation>autoDrop вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25128" />
-        <location filename="../artisanlib/main.py" line="10215" />
-        <location filename="../artisanlib/main.py" line="10193" />
+        <location filename="../artisanlib/main.py" line="25143" />
+        <location filename="../artisanlib/main.py" line="10216" />
+        <location filename="../artisanlib/main.py" line="10194" />
         <source>PID set to OFF</source>
         <translation>ПІД встановлено на ВИМК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25132" />
-        <location filename="../artisanlib/main.py" line="10212" />
-        <location filename="../artisanlib/main.py" line="10202" />
+        <location filename="../artisanlib/main.py" line="25147" />
+        <location filename="../artisanlib/main.py" line="10213" />
+        <location filename="../artisanlib/main.py" line="10203" />
         <source>PID set to ON</source>
         <translation>PID встановлено на ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10240" />
-        <location filename="../artisanlib/main.py" line="10228" />
+        <location filename="../artisanlib/main.py" line="10241" />
+        <location filename="../artisanlib/main.py" line="10229" />
         <source>PID mode manual</source>
         <translation>Ручний режим PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10243" />
-        <location filename="../artisanlib/main.py" line="10232" />
+        <location filename="../artisanlib/main.py" line="10244" />
+        <location filename="../artisanlib/main.py" line="10233" />
         <source>PID mode Ramp/Soak</source>
         <translation>Режим PID Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10246" />
-        <location filename="../artisanlib/main.py" line="10236" />
+        <location filename="../artisanlib/main.py" line="10247" />
+        <location filename="../artisanlib/main.py" line="10237" />
         <source>PID mode background</source>
         <translation>Фон режиму PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10256" />
+        <location filename="../artisanlib/main.py" line="10257" />
         <source>playback off</source>
         <translation>відтворення вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10260" />
+        <location filename="../artisanlib/main.py" line="10261" />
         <source>playback by time</source>
         <translation>відтворення за часом</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10264" />
+        <location filename="../artisanlib/main.py" line="10265" />
         <source>playback by BT</source>
         <translation>відтворення по BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10268" />
+        <location filename="../artisanlib/main.py" line="10269" />
         <source>playback by ET</source>
         <translation>відтворення за допомогою ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10272" />
+        <location filename="../artisanlib/main.py" line="10273" />
         <source>playback by time/BT</source>
         <translation>відтворення за часом/BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10276" />
+        <location filename="../artisanlib/main.py" line="10277" />
         <source>playback by time/ET</source>
         <translation>відтворення за часом/ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10287" />
+        <location filename="../artisanlib/main.py" line="10288" />
         <source>playback DROP off</source>
         <translation>ЗУПИНЕННЯ відтворення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10291" />
+        <location filename="../artisanlib/main.py" line="10292" />
         <source>playback DROP by time</source>
         <translation>відтворення DROP за часом</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10295" />
+        <location filename="../artisanlib/main.py" line="10296" />
         <source>playback DROP by BT</source>
         <translation>відтворення DROP за допомогою BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10299" />
+        <location filename="../artisanlib/main.py" line="10300" />
         <source>playback DROP by ET</source>
         <translation>відтворення DROP за допомогою ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10408" />
+        <location filename="../artisanlib/main.py" line="10409" />
         <source>Notifications on</source>
         <translation>Сповіщення ввімкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10411" />
+        <location filename="../artisanlib/main.py" line="10412" />
         <source>Notifications off</source>
         <translation>Сповіщення вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10511" />
+        <location filename="../artisanlib/main.py" line="10512" />
         <source>PID SV buttons on</source>
         <translation>Кнопки PID SV увімкнені</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10515" />
+        <location filename="../artisanlib/main.py" line="10516" />
         <source>PID SV buttons off</source>
         <translation>Кнопки PID SV вимкнені</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12687" />
-        <location filename="../artisanlib/main.py" line="12684" />
-        <location filename="../artisanlib/main.py" line="12670" />
-        <location filename="../artisanlib/main.py" line="12667" />
-        <location filename="../artisanlib/main.py" line="10849" />
-        <location filename="../artisanlib/main.py" line="10846" />
+        <location filename="../artisanlib/main.py" line="12688" />
+        <location filename="../artisanlib/main.py" line="12685" />
+        <location filename="../artisanlib/main.py" line="12671" />
+        <location filename="../artisanlib/main.py" line="12668" />
+        <location filename="../artisanlib/main.py" line="10850" />
+        <location filename="../artisanlib/main.py" line="10847" />
         <source>PID Lookahead: {0}</source>
         <translation>Попередній PID: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10857" />
+        <location filename="../artisanlib/main.py" line="10858" />
         <source>Replay Lookahead: {0}</source>
         <translation>Попередній перегляд повтору: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10905" />
+        <location filename="../artisanlib/main.py" line="10906" />
         <source>Keep ON enabled</source>
         <translation>Тримайте ввімкненим</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10908" />
+        <location filename="../artisanlib/main.py" line="10909" />
         <source>Keep ON disable</source>
         <translation>Тримайте ввімкненим</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11736" />
+        <location filename="../artisanlib/main.py" line="11737" />
         <source>Do you want to reset all settings?
 ArtisanViewer has to be restarted!</source>
         <translation>Ви хочете скинути всі налаштування?
 ArtisanViewer потрібно перезапустити!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11738" />
+        <location filename="../artisanlib/main.py" line="11739" />
         <source>Do you want to reset all settings?
 Artisan has to be restarted!</source>
         <translation>Ви хочете скинути всі налаштування?
 Artisan потрібно перезапустити!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11757" />
+        <location filename="../artisanlib/main.py" line="11758" />
         <source>Factory Reset</source>
         <translation>Заводські налаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12444" />
+        <location filename="../artisanlib/main.py" line="12445" />
         <source>Show full foreground curve ON</source>
         <translation>Показувати повну криву переднього плану УВІМК.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12446" />
+        <location filename="../artisanlib/main.py" line="12447" />
         <source>Show full foreground curve OFF</source>
         <translation>Показувати повну криву переднього плану ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12458" />
+        <location filename="../artisanlib/main.py" line="12459" />
         <source>Show full background curve ON</source>
         <translation>Показати повну криву фону УВІМК.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12460" />
+        <location filename="../artisanlib/main.py" line="12461" />
         <source>Show full background curve OFF</source>
         <translation>Показувати повну криву фону ВИМК.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12581" />
+        <location filename="../artisanlib/main.py" line="12582" />
         <source>Auto Axis Graph Mode: Roast</source>
         <translation>Режим графіка автоматичної осі: Roast</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12583" />
+        <location filename="../artisanlib/main.py" line="12584" />
         <source>Auto Axis Graph Mode: BBP+Roast</source>
         <translation>Режим графіка автоматичної осі: BBP+Roast</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12585" />
+        <location filename="../artisanlib/main.py" line="12586" />
         <source>Auto Axis Graph Mode: BBP</source>
         <translation>Режим графіка автоматичної осі: BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12591" />
+        <location filename="../artisanlib/main.py" line="12592" />
         <source>Auto Axis Graph Mode is off</source>
         <translation>Режим автоматичного графіка осей вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12651" />
-        <location filename="../artisanlib/main.py" line="12635" />
+        <location filename="../artisanlib/main.py" line="12652" />
+        <location filename="../artisanlib/main.py" line="12636" />
         <source>PID Mode: Ramp/Soak</source>
         <translation>Режим PID: Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12653" />
-        <location filename="../artisanlib/main.py" line="12640" />
+        <location filename="../artisanlib/main.py" line="12654" />
+        <location filename="../artisanlib/main.py" line="12641" />
         <source>PID Mode: Background</source>
         <translation>Режим PID: Фон</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12649" />
-        <location filename="../artisanlib/main.py" line="12644" />
+        <location filename="../artisanlib/main.py" line="12650" />
+        <location filename="../artisanlib/main.py" line="12645" />
         <source>PID Mode: Manual</source>
         <translation>Режим PID: Ручний</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25916" />
-        <location filename="../artisanlib/main.py" line="12807" />
+        <location filename="../artisanlib/main.py" line="25931" />
+        <location filename="../artisanlib/main.py" line="12808" />
         <source>Exit Designer?</source>
         <translation>Вийти з Designer?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12897" />
+        <location filename="../artisanlib/main.py" line="12892" />
         <source>LCD cursor on profile data</source>
         <translation>РК-курсор на даних профілю</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12900" />
+        <location filename="../artisanlib/main.py" line="12895" />
         <source>LCD cursor on template data</source>
         <translation>РК-курсор на даних шаблону</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12903" />
+        <location filename="../artisanlib/main.py" line="12898" />
         <source>LCD cursor OFF</source>
         <translation>РК-курсор ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13125" />
+        <location filename="../artisanlib/main.py" line="13120" />
         <source>Keyboard moves turned ON</source>
         <translation>Переміщення клавіатури ввімкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13133" />
+        <location filename="../artisanlib/main.py" line="13128" />
         <source>Keyboard moves turned OFF</source>
         <translation>Рухи клавіатури вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13467" />
+        <location filename="../artisanlib/main.py" line="13472" />
         <source>Profile {0} saved in: {1}</source>
         <translation>Профіль {0} збережено в: {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13471" />
+        <location filename="../artisanlib/main.py" line="13476" />
         <source>Autosave path does not exist. Autosave failed.</source>
         <translation>Шлях автозбереження не існує. Помилка автозбереження.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13608" />
+        <location filename="../artisanlib/main.py" line="13613" />
         <source>Event #{0}:  {1} has been updated</source>
         <translation>Подія №{0}: {1} оновлено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13686" />
+        <location filename="../artisanlib/main.py" line="13691" />
         <source>Select</source>
         <translation>Виберіть</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13713" />
-        <location filename="../artisanlib/main.py" line="13701" />
+        <location filename="../artisanlib/main.py" line="13718" />
+        <location filename="../artisanlib/main.py" line="13706" />
         <source>Open</source>
         <translation>ВІДЧИНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13715" />
+        <location filename="../artisanlib/main.py" line="13720" />
         <source>URL</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13734" />
+        <location filename="../artisanlib/main.py" line="13739" />
         <source>Save</source>
         <translation>зберегти</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13751" />
+        <location filename="../artisanlib/main.py" line="13756" />
         <source>Select Directory</source>
         <translation>Виберіть Каталог</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13789" />
+        <location filename="../artisanlib/main.py" line="13794" />
         <source>NEW ROAST canceled: incomplete profile lacking CHARGE and DROP found</source>
         <translation>NEW ROAST скасовано: знайдено неповний профіль без CHARGE і DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13794" />
+        <location filename="../artisanlib/main.py" line="13799" />
         <source>NEW ROAST canceled: incomplete profile lacking DROP found</source>
         <translation>NEW ROAST скасовано: знайдено неповний профіль без DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13810" />
+        <location filename="../artisanlib/main.py" line="13815" />
         <source>New roast has started</source>
         <translation>Нове смаження розпочалося</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13956" />
+        <location filename="../artisanlib/main.py" line="13961" />
         <source>{0}  loaded </source>
         <translation>{0} завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14222" />
+        <location filename="../artisanlib/main.py" line="14227" />
         <source>No profile data.  ET/BT not recalculated</source>
         <translation>Немає даних профілю. ET/BT не перераховується</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14225" />
+        <location filename="../artisanlib/main.py" line="14230" />
         <source>Problem with the profile data.  ET/BT not recalculated</source>
         <translation>Проблема з даними профілю. ET/BT не перераховується</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14351" />
-        <location filename="../artisanlib/main.py" line="14347" />
+        <location filename="../artisanlib/main.py" line="14356" />
+        <location filename="../artisanlib/main.py" line="14352" />
         <source>Loading background template failed</source>
         <translation>Не вдалося завантажити шаблон фону</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14374" />
+        <location filename="../artisanlib/main.py" line="14379" />
         <source>Reading background profile...</source>
         <translation>Читання фонового профілю...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14699" />
+        <location filename="../artisanlib/main.py" line="14704" />
         <source>Background {0} loaded successfully {1}</source>
         <translation>Фон {0} успішно завантажено {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="14724" />
         <source>Not a genuine artisan profile</source>
         <translation>Не справжній профіль ремісника</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14724" />
+        <location filename="../artisanlib/main.py" line="14729" />
         <source>Modified artisan profile</source>
         <translation>Змінений профіль ремісника</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14980" />
-        <location filename="../artisanlib/main.py" line="14870" />
-        <location filename="../artisanlib/main.py" line="14857" />
+        <location filename="../artisanlib/main.py" line="14985" />
+        <location filename="../artisanlib/main.py" line="14875" />
+        <location filename="../artisanlib/main.py" line="14862" />
         <source>{} file saved successfully</source>
         <translation>{}-файл успішно збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14929" />
-        <location filename="../artisanlib/main.py" line="14907" />
+        <location filename="../artisanlib/main.py" line="14934" />
+        <location filename="../artisanlib/main.py" line="14912" />
         <source>artisan JSON file loaded successfully</source>
         <translation>JSON-файл artisan успішно завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14982" />
+        <location filename="../artisanlib/main.py" line="14987" />
         <source>Empty {} file not saved</source>
         <translation>Порожній файл {} не збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15633" />
+        <location filename="../artisanlib/main.py" line="15638" />
         <source>Not a genuine Artisan profile. Load it anyway?</source>
         <translation>Не справжній профіль Artisan. Завантажити його все одно?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15654" />
-        <location filename="../artisanlib/main.py" line="15634" />
+        <location filename="../artisanlib/main.py" line="15659" />
+        <location filename="../artisanlib/main.py" line="15639" />
         <source>Load Profile</source>
         <translation>Профіль навантаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15653" />
+        <location filename="../artisanlib/main.py" line="15658" />
         <source>Modified Artisan profile. Load it anyway?</source>
         <translation>Змінений профіль Artisan. Завантажити його все одно?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15713" />
+        <location filename="../artisanlib/main.py" line="15718" />
         <source>To fully load this profile the extra device configuration needs to be modified.
 
 Overwrite your extra device definitions using the values from the profile?
@@ -17483,375 +17540,375 @@ It is advisable to save your current settings beforehand via menu Help &gt;&gt; 
 Бажано заздалегідь зберегти ваші поточні налаштування за допомогою меню Довідка &gt;&gt; Зберегти налаштування.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15719" />
+        <location filename="../artisanlib/main.py" line="15724" />
         <source>Found a different set of extra devices</source>
         <translation>Знайдено інший набір додаткових пристроїв</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17337" />
+        <location filename="../artisanlib/main.py" line="17344" />
         <source>Save Profile</source>
         <translation>Зберегти профіль</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17347" />
+        <location filename="../artisanlib/main.py" line="17354" />
         <source>Profile saved</source>
         <translation>Профіль збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25498" />
-        <location filename="../artisanlib/main.py" line="25421" />
-        <location filename="../artisanlib/main.py" line="25353" />
-        <location filename="../artisanlib/main.py" line="25279" />
-        <location filename="../artisanlib/main.py" line="17868" />
-        <location filename="../artisanlib/main.py" line="17391" />
-        <location filename="../artisanlib/main.py" line="17375" />
-        <location filename="../artisanlib/main.py" line="17373" />
+        <location filename="../artisanlib/main.py" line="25513" />
+        <location filename="../artisanlib/main.py" line="25436" />
+        <location filename="../artisanlib/main.py" line="25368" />
+        <location filename="../artisanlib/main.py" line="25294" />
+        <location filename="../artisanlib/main.py" line="17875" />
+        <location filename="../artisanlib/main.py" line="17398" />
+        <location filename="../artisanlib/main.py" line="17382" />
+        <location filename="../artisanlib/main.py" line="17380" />
         <source>Cancelled</source>
         <translation>Скасовано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17389" />
+        <location filename="../artisanlib/main.py" line="17396" />
         <source>Readings exported</source>
         <translation>Показання експортовано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23808" />
-        <location filename="../artisanlib/main.py" line="23559" />
-        <location filename="../artisanlib/main.py" line="23548" />
-        <location filename="../artisanlib/main.py" line="23517" />
-        <location filename="../artisanlib/main.py" line="22293" />
-        <location filename="../artisanlib/main.py" line="22232" />
-        <location filename="../artisanlib/main.py" line="22135" />
-        <location filename="../artisanlib/main.py" line="17414" />
-        <location filename="../artisanlib/main.py" line="17409" />
-        <location filename="../artisanlib/main.py" line="17404" />
-        <location filename="../artisanlib/main.py" line="17399" />
+        <location filename="../artisanlib/main.py" line="23823" />
+        <location filename="../artisanlib/main.py" line="23574" />
+        <location filename="../artisanlib/main.py" line="23563" />
+        <location filename="../artisanlib/main.py" line="23532" />
+        <location filename="../artisanlib/main.py" line="22308" />
+        <location filename="../artisanlib/main.py" line="22247" />
+        <location filename="../artisanlib/main.py" line="22150" />
+        <location filename="../artisanlib/main.py" line="17421" />
+        <location filename="../artisanlib/main.py" line="17416" />
+        <location filename="../artisanlib/main.py" line="17411" />
+        <location filename="../artisanlib/main.py" line="17406" />
         <source>Export {}</source>
         <translation>Експорт {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17821" />
-        <location filename="../artisanlib/main.py" line="17768" />
-        <location filename="../artisanlib/main.py" line="17727" />
-        <location filename="../artisanlib/main.py" line="17664" />
-        <location filename="../artisanlib/main.py" line="17579" />
-        <location filename="../artisanlib/main.py" line="17522" />
+        <location filename="../artisanlib/main.py" line="17828" />
+        <location filename="../artisanlib/main.py" line="17775" />
+        <location filename="../artisanlib/main.py" line="17734" />
+        <location filename="../artisanlib/main.py" line="17671" />
+        <location filename="../artisanlib/main.py" line="17586" />
+        <location filename="../artisanlib/main.py" line="17529" />
         <source>Converting...</source>
         <translation>Перетворення...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17843" />
-        <location filename="../artisanlib/main.py" line="17790" />
-        <location filename="../artisanlib/main.py" line="17749" />
-        <location filename="../artisanlib/main.py" line="17696" />
-        <location filename="../artisanlib/main.py" line="17601" />
-        <location filename="../artisanlib/main.py" line="17558" />
-        <location filename="../artisanlib/main.py" line="17556" />
+        <location filename="../artisanlib/main.py" line="17850" />
+        <location filename="../artisanlib/main.py" line="17797" />
+        <location filename="../artisanlib/main.py" line="17756" />
+        <location filename="../artisanlib/main.py" line="17703" />
+        <location filename="../artisanlib/main.py" line="17608" />
+        <location filename="../artisanlib/main.py" line="17565" />
+        <location filename="../artisanlib/main.py" line="17563" />
         <source>Target file {0} exists. {1} not converted.</source>
         <translation>Цільовий файл {0} існує. {1} не перетворено.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17864" />
+        <location filename="../artisanlib/main.py" line="17871" />
         <source>Readings imported</source>
         <translation>Показання імпортовано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17866" />
+        <location filename="../artisanlib/main.py" line="17873" />
         <source>Import failed</source>
         <translation>Імпорт не вдалося</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18097" />
+        <location filename="../artisanlib/main.py" line="18104" />
         <source>Your batch counter is currently turned off. Turn it on and set it to {} from the settings file to be imported?</source>
         <translation>Ваш лічильник пакетів наразі вимкнено. Увімкнути його та встановити значення {} з файлу налаштувань для імпорту?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18099" />
+        <location filename="../artisanlib/main.py" line="18106" />
         <source>Your batch counter is set to {}. Turn it off as in the settings file to be imported?</source>
         <translation>Ваш лічильник пакетів встановлено на {}. Вимкнути його, як у файлі налаштувань для імпорту?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18101" />
+        <location filename="../artisanlib/main.py" line="18108" />
         <source>Overwrite your current batch counter {} by {} from the settings file to be imported?</source>
         <translation>Перезаписати поточний лічильник пакетів {} на {} з файлу налаштувань для імпорту?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18105" />
+        <location filename="../artisanlib/main.py" line="18112" />
         <source>Batch Counter</source>
         <translation>Лічильник партій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18107" />
+        <location filename="../artisanlib/main.py" line="18114" />
         <source>Load Settings canceled</source>
         <translation>Завантажити налаштування скасовано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22217" />
-        <location filename="../artisanlib/main.py" line="22178" />
+        <location filename="../artisanlib/main.py" line="22232" />
+        <location filename="../artisanlib/main.py" line="22193" />
         <source>Statistics Saved</source>
         <translation>Статистичні дані збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22200" />
+        <location filename="../artisanlib/main.py" line="22215" />
         <source>No statistics found</source>
         <translation>Немає статистики</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22396" />
+        <location filename="../artisanlib/main.py" line="22411" />
         <source>Excel Production Report exported to {0}</source>
         <translation>Виробничий звіт Excel експортовано до {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23202" />
+        <location filename="../artisanlib/main.py" line="23217" />
         <source>Ranking graphs are only generated up to {0} profiles</source>
         <translation>Графіки рейтингу створюються лише для {0} профілів</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23419" />
+        <location filename="../artisanlib/main.py" line="23434" />
         <source>Profile missing DRY event</source>
         <translation>У профілі відсутня подія DRY</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23434" />
+        <location filename="../artisanlib/main.py" line="23449" />
         <source>Profile missing phase events</source>
         <translation>Профіль відсутніх фазових подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23726" />
+        <location filename="../artisanlib/main.py" line="23741" />
         <source>CSV Ranking Report exported to {0}</source>
         <translation>Звіт про рейтинг CSV експортовано до {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23794" />
+        <location filename="../artisanlib/main.py" line="23809" />
         <source>Excel Ranking Report exported to {0}</source>
         <translation>Звіт про рейтинг Excel експортовано до {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25079" />
+        <location filename="../artisanlib/main.py" line="25094" />
         <source>Hottop control turned off</source>
         <translation>Керування гарячою поверхнею вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25106" />
+        <location filename="../artisanlib/main.py" line="25121" />
         <source>Hottop control turned on</source>
         <translation>Керування гарячою поверхнею ввімкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25113" />
+        <location filename="../artisanlib/main.py" line="25128" />
         <source>To control a Hottop you need to activate the super user mode via a right click on the timer LCD first!</source>
         <translation>Щоб керувати Hottop, вам потрібно спочатку активувати режим суперкористувача, клацнувши правою кнопкою миші на РК-дисплеї таймера!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25393" />
-        <location filename="../artisanlib/main.py" line="25323" />
+        <location filename="../artisanlib/main.py" line="25408" />
+        <location filename="../artisanlib/main.py" line="25338" />
         <source>Settings not found</source>
         <translation>Налаштування не знайдено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25333" />
+        <location filename="../artisanlib/main.py" line="25348" />
         <source>artisan-settings</source>
         <translation>артизан-налаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25334" />
+        <location filename="../artisanlib/main.py" line="25349" />
         <source>Save Settings</source>
         <translation>Зберегти налаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25338" />
+        <location filename="../artisanlib/main.py" line="25353" />
         <source>Settings saved</source>
         <translation>Налаштування збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25400" />
+        <location filename="../artisanlib/main.py" line="25415" />
         <source>artisan-theme</source>
         <translation>артизан-тема</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25401" />
+        <location filename="../artisanlib/main.py" line="25416" />
         <source>Save Theme</source>
         <translation>Зберегти тему</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25404" />
+        <location filename="../artisanlib/main.py" line="25419" />
         <source>Theme saved</source>
         <translation>Тему збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25432" />
+        <location filename="../artisanlib/main.py" line="25447" />
         <source>Load Theme</source>
         <translation>Завантажити тему</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25464" />
+        <location filename="../artisanlib/main.py" line="25479" />
         <source>Theme loaded</source>
         <translation>Тему завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25834" />
+        <location filename="../artisanlib/main.py" line="25849" />
         <source>Background profile removed</source>
         <translation>Фоновий профіль видалено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25918" />
+        <location filename="../artisanlib/main.py" line="25933" />
         <source>Exit Wheel Graph?</source>
         <translation>Вийти з графіка колеса?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25947" />
+        <location filename="../artisanlib/main.py" line="25962" />
         <source>Save as background roast template?</source>
         <translation>Зберегти як шаблон фонового обсмажування?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25956" />
+        <location filename="../artisanlib/main.py" line="25971" />
         <source>Save Background Roast Template</source>
         <translation>Зберегти шаблон смаження фону</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarm Config</source>
         <translation>Конфігурація будильника</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarms are not available for device None</source>
         <translation>Будильники недоступні для пристрою. Немає</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26029" />
+        <location filename="../artisanlib/main.py" line="26044" />
         <source>Switching the language needs a restart. Restart now?</source>
         <translation>Перемикання мови потребує перезапуску. Перезапустити зараз?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26030" />
+        <location filename="../artisanlib/main.py" line="26045" />
         <source>Restart</source>
         <translation>Перезапустіть</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26124" />
+        <location filename="../artisanlib/main.py" line="26139" />
         <source>K202 file loaded successfully</source>
         <translation>Файл K202 успішно завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26204" />
+        <location filename="../artisanlib/main.py" line="26219" />
         <source>K204 file loaded successfully</source>
         <translation>Файл K204 успішно завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26331" />
-        <location filename="../artisanlib/main.py" line="26285" />
+        <location filename="../artisanlib/main.py" line="26346" />
+        <location filename="../artisanlib/main.py" line="26300" />
         <source>{0} imported</source>
         <translation>{0} імпортовано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26288" />
+        <location filename="../artisanlib/main.py" line="26303" />
         <source>an error occurred on importing {0}</source>
         <translation>сталася помилка під час імпорту {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26488" />
+        <location filename="../artisanlib/main.py" line="26503" />
         <source>HH506RA file loaded successfully</source>
         <translation>Файл HH506RA успішно завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26568" />
+        <location filename="../artisanlib/main.py" line="26583" />
         <source>Save Graph as</source>
         <translation>Зберегти графік як</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26629" />
+        <location filename="../artisanlib/main.py" line="26644" />
         <source>{0}  size({1},{2}) saved</source>
         <translation>Розмір {0} ({1}, {2}) збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26640" />
+        <location filename="../artisanlib/main.py" line="26655" />
         <source>Save Graph as PDF</source>
         <translation>Зберегти графік як PDF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26642" />
+        <location filename="../artisanlib/main.py" line="26657" />
         <source>Save Graph as SVG</source>
         <translation>Зберегти графік як SVG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26681" />
+        <location filename="../artisanlib/main.py" line="26696" />
         <source>{0} saved</source>
         <translation>{0} збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26742" />
+        <location filename="../artisanlib/main.py" line="26757" />
         <source>Wheel {0} loaded</source>
         <translation>Колесо {0} завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26745" />
+        <location filename="../artisanlib/main.py" line="26760" />
         <source>Invalid Wheel graph format</source>
         <translation>Недійсний формат графіка колеса</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27004" />
+        <location filename="../artisanlib/main.py" line="27019" />
         <source>Buttons copied to Palette #</source>
         <translation>Кнопки скопійовано до палітри #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27069" />
+        <location filename="../artisanlib/main.py" line="27084" />
         <source>Palette #%i restored</source>
         <translation>Палітру #%i відновлено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27074" />
+        <location filename="../artisanlib/main.py" line="27089" />
         <source>Palette #%i empty</source>
         <translation>Палітра #%i порожня</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27099" />
+        <location filename="../artisanlib/main.py" line="27114" />
         <source>Save Palettes</source>
         <translation>Зберегти палітри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27103" />
+        <location filename="../artisanlib/main.py" line="27118" />
         <source>Palettes saved</source>
         <translation>Палітри збережені</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27240" />
+        <location filename="../artisanlib/main.py" line="27255" />
         <source>Palettes loaded</source>
         <translation>Палітри завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27243" />
+        <location filename="../artisanlib/main.py" line="27258" />
         <source>Invalid palettes file format</source>
         <translation>Недійсний формат файлу палітри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27281" />
+        <location filename="../artisanlib/main.py" line="27296" />
         <source>Alarms loaded</source>
         <translation>Сигналізації завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27359" />
+        <location filename="../artisanlib/main.py" line="27374" />
         <source>Fitting curves...</source>
         <translation>Підгонка кривих...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27622" />
+        <location filename="../artisanlib/main.py" line="27637" />
         <source>Warning: The start of the analysis interval of interest is earlier than the start of curve fitting.
 Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Попередження. Початок інтервалу аналізу, що цікавить, раніше, ніж початок підгонки кривої.
 Виправте це на вкладці Config&gt;Curves&gt;Analyze.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27623" />
+        <location filename="../artisanlib/main.py" line="27638" />
         <source>Analysis earlier than Curve fit</source>
         <translation>Аналіз раніше, ніж підгонка кривої</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27904" />
+        <location filename="../artisanlib/main.py" line="27919" />
         <source>Simulator stopped</source>
         <translation>Симулятор зупинено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="28237" />
+        <location filename="../artisanlib/main.py" line="28252" />
         <source>debug logging ON</source>
         <translation>журнал налагодження УВІМКНЕНО</translation>
     </message>
@@ -18068,392 +18125,392 @@ Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Сповіщення про тривогу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5986" />
+        <location filename="../artisanlib/canvas.py" line="5989" />
         <source>Alarm is calling: {0}</source>
         <translation>Будильник дзвонить: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5988" />
+        <location filename="../artisanlib/canvas.py" line="5991" />
         <source>Calling alarm failed on {0}</source>
         <translation>Помилка виклику будильника {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6003" />
+        <location filename="../artisanlib/canvas.py" line="6006" />
         <source>Alarm trigger button error, description '{0}' not a number</source>
         <translation>Помилка кнопки тривоги, опис "{0}" не номер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6031" />
+        <location filename="../artisanlib/canvas.py" line="6034" />
         <source>Alarm trigger slider error, description '{0}' not a valid number [0-100]</source>
         <translation>Помилка повзунка запуску тривоги, опис "{0}" недійсне число [0-100]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6113" />
+        <location filename="../artisanlib/canvas.py" line="6116" />
         <source>Alarm trigger SV slider error, description '{0}' not a valid number</source>
         <translation>Помилка повзунка SV тригера тривоги, опис "{0}" недійсне число</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6133" />
+        <location filename="../artisanlib/canvas.py" line="6136" />
         <source>Alarm {0} triggered</source>
         <translation>Спрацьовує будильник {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7650" />
+        <location filename="../artisanlib/canvas.py" line="7653" />
         <source>Save profile?</source>
         <translation>Зберегти профіль?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7663" />
+        <location filename="../artisanlib/canvas.py" line="7666" />
         <source>Profile unsaved</source>
         <translation>Профіль не збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="8145" />
+        <location filename="../artisanlib/canvas.py" line="8151" />
         <source>Scope has been reset</source>
         <translation>Область скинуто</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11493" />
+        <location filename="../artisanlib/canvas.py" line="11499" />
         <source>Load Image File</source>
         <translation>Завантажити файл зображення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11500" />
+        <location filename="../artisanlib/canvas.py" line="11506" />
         <source>Loaded watermark image {0}</source>
         <translation>Завантажене зображення водяного знака {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11511" />
+        <location filename="../artisanlib/canvas.py" line="11517" />
         <source>Unable to load watermark image {0}</source>
         <translation>Неможливо завантажити зображення водяного знака {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12216" />
+        <location filename="../artisanlib/canvas.py" line="12222" />
         <source>Convert profile data to Fahrenheit?</source>
         <translation>Перетворити дані профілю в шкалу Фаренгейта?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12321" />
-        <location filename="../artisanlib/canvas.py" line="12271" />
-        <location filename="../artisanlib/canvas.py" line="12264" />
-        <location filename="../artisanlib/canvas.py" line="12217" />
+        <location filename="../artisanlib/canvas.py" line="12327" />
+        <location filename="../artisanlib/canvas.py" line="12277" />
+        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12223" />
         <source>Convert Profile Temperature</source>
         <translation>Перетворення температури профілю</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12259" />
+        <location filename="../artisanlib/canvas.py" line="12265" />
         <source>Profile changed to Fahrenheit</source>
         <translation>Профіль змінено на Фаренгейт</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12263" />
+        <location filename="../artisanlib/canvas.py" line="12269" />
         <source>Unable to comply. You already are in Fahrenheit</source>
         <translation>Неможливо виконати. Ви вже в Фаренгейті</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12322" />
-        <location filename="../artisanlib/canvas.py" line="12265" />
+        <location filename="../artisanlib/canvas.py" line="12328" />
+        <location filename="../artisanlib/canvas.py" line="12271" />
         <source>Profile not changed</source>
         <translation>Профіль не змінено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12276" />
         <source>Convert profile data to Celsius?</source>
         <translation>Перетворити дані профілю в градуси Цельсія?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12316" />
+        <location filename="../artisanlib/canvas.py" line="12322" />
         <source>Profile changed to Celsius</source>
         <translation>Профіль змінено на Цельсій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12320" />
+        <location filename="../artisanlib/canvas.py" line="12326" />
         <source>Unable to comply. You already are in Celsius</source>
         <translation>Неможливо виконати. Ви вже в градусах Цельсія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12332" />
+        <location filename="../artisanlib/canvas.py" line="12338" />
         <source>No profile data found</source>
         <translation>Дані профілю не знайдено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12333" />
+        <location filename="../artisanlib/canvas.py" line="12339" />
         <source>Convert Profile Scale</source>
         <translation>Перетворення масштабу профілю</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12360" />
-        <location filename="../artisanlib/canvas.py" line="12344" />
+        <location filename="../artisanlib/canvas.py" line="12366" />
+        <location filename="../artisanlib/canvas.py" line="12350" />
         <source>Colors set to defaults</source>
         <translation>Кольори встановлені за замовчуванням</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12348" />
+        <location filename="../artisanlib/canvas.py" line="12354" />
         <source>Colors set to Default Theme</source>
         <translation>Для кольорів встановлено тему за замовчуванням</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12363" />
+        <location filename="../artisanlib/canvas.py" line="12369" />
         <source>Colors set to grey</source>
         <translation>Кольори встановлені на сірий</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="316" />
-        <location filename="../artisanlib/canvas.py" line="12571" />
+        <location filename="../artisanlib/canvas.py" line="12580" />
         <source>Background does not match number of labels</source>
         <translation>Фон не відповідає кількості міток</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12834" />
+        <location filename="../artisanlib/canvas.py" line="12846" />
         <source>Phidget service discovery started...</source>
         <translation>Розпочато пошук служби Phidget...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13105" />
-        <location filename="../artisanlib/canvas.py" line="13092" />
+        <location filename="../artisanlib/canvas.py" line="13117" />
+        <location filename="../artisanlib/canvas.py" line="13104" />
         <source>scanning for device</source>
         <translation>пошук пристрою</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13160" />
+        <location filename="../artisanlib/canvas.py" line="13172" />
         <source>Scope monitoring...</source>
         <translation>Обсяг моніторингу...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13367" />
+        <location filename="../artisanlib/canvas.py" line="13379" />
         <source>Scope stopped</source>
         <translation>Сферу зупинено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13675" />
+        <location filename="../artisanlib/canvas.py" line="13687" />
         <source>Humidity: {}%</source>
         <translation>Вологість: {}%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13683" />
+        <location filename="../artisanlib/canvas.py" line="13695" />
         <source>Temperature: {}{}</source>
         <translation>Температура: {}{}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13689" />
+        <location filename="../artisanlib/canvas.py" line="13701" />
         <source>Pressure: {}hPa</source>
         <translation>Тиск: {} гПа</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14008" />
+        <location filename="../artisanlib/canvas.py" line="14020" />
         <source>Scope recording...</source>
         <translation>Запис обсягу...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14117" />
+        <location filename="../artisanlib/canvas.py" line="14129" />
         <source>Scope recording stopped</source>
         <translation>Запис прицілу зупинено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14161" />
+        <location filename="../artisanlib/canvas.py" line="14173" />
         <source>artisan platform needs to know the beans you are roasting</source>
         <translation>Платформа Artisan потребує інформації про кавові зерна, які ви обсмажуєте</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14263" />
+        <location filename="../artisanlib/canvas.py" line="14277" />
         <source>Not enough data collected yet. Try again in a few seconds</source>
         <translation>Ще не зібрано достатньо даних. Повторіть спробу через кілька секунд</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14323" />
+        <location filename="../artisanlib/canvas.py" line="14337" />
         <source>CHARGE: Scope is not recording</source>
         <translation>ЗАРЯД: Приціл не записує</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14348" />
+        <location filename="../artisanlib/canvas.py" line="14362" />
         <source>Roast time starts now 00:00 BT = {0}</source>
         <translation>Час смаження починається зараз 00:00 BT = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14382" />
+        <location filename="../artisanlib/canvas.py" line="14396" />
         <source>[TP] recorded at {0} BT = {1}</source>
         <translation>[TP] записано о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14468" />
+        <location filename="../artisanlib/canvas.py" line="14482" />
         <source>DRY END: Scope is not recording</source>
         <translation>DRY END: Приціл не записує</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14504" />
+        <location filename="../artisanlib/canvas.py" line="14518" />
         <source>[DRY END] recorded at {0} BT = {1}</source>
         <translation>[DRY END] записано о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14597" />
         <source>FC START: Scope is not recording</source>
         <translation>FC START: Приціл не записується</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14621" />
+        <location filename="../artisanlib/canvas.py" line="14635" />
         <source>[FC START] recorded at {0} BT = {1}</source>
         <translation>[FC START] записано о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14691" />
+        <location filename="../artisanlib/canvas.py" line="14705" />
         <source>FC END: Scope is not recording</source>
         <translation>FC END: Приціл не записується</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14733" />
+        <location filename="../artisanlib/canvas.py" line="14747" />
         <source>[FC END] recorded at {0} BT = {1}</source>
         <translation>[FC END] записано о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14803" />
+        <location filename="../artisanlib/canvas.py" line="14817" />
         <source>SC START: Scope is not recording</source>
         <translation>SC START: Приціл не записується</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14851" />
+        <location filename="../artisanlib/canvas.py" line="14865" />
         <source>[SC START] recorded at {0} BT = {1}</source>
         <translation>[SC START] записано о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14921" />
+        <location filename="../artisanlib/canvas.py" line="14935" />
         <source>SC END: Scope is not recording</source>
         <translation>SC END: Обсяг не записується</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14968" />
+        <location filename="../artisanlib/canvas.py" line="14982" />
         <source>[SC END] recorded at {0} BT = {1}</source>
         <translation>[SC END] записано о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14977" />
+        <location filename="../artisanlib/canvas.py" line="14991" />
         <source>Uploaded to {} platform</source>
         <translation>Завантажено на платформу {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14979" />
+        <location filename="../artisanlib/canvas.py" line="14993" />
         <source>Upload to {} platform failed</source>
         <translation>Не вдалося завантажити на платформу {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15148" />
+        <location filename="../artisanlib/canvas.py" line="15162" />
         <source>DROP: Scope is not recording</source>
         <translation>DROP: приціл не записує</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15201" />
+        <location filename="../artisanlib/canvas.py" line="15215" />
         <source>Roast ended at {0} BT = {1}</source>
         <translation>Смаження закінчилося о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15283" />
+        <location filename="../artisanlib/canvas.py" line="15297" />
         <source>COOL: Scope is not recording</source>
         <translation>КРУТО: Приціл не записує</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15332" />
+        <location filename="../artisanlib/canvas.py" line="15346" />
         <source>[COOL END] recorded at {0} BT = {1}</source>
         <translation>[COOL END] записано о {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15732" />
-        <location filename="../artisanlib/canvas.py" line="15682" />
+        <location filename="../artisanlib/canvas.py" line="15746" />
+        <location filename="../artisanlib/canvas.py" line="15696" />
         <source>Event # {0} recorded at BT = {1}{2} Time = {3}</source>
         <translation>Подія № {0} записана на BT = {1}{2} Час = {3}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15702" />
+        <location filename="../artisanlib/canvas.py" line="15716" />
         <source>Timer is OFF</source>
         <translation>Таймер вимкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17187" />
+        <location filename="../artisanlib/canvas.py" line="17204" />
         <source>Unable to move background</source>
         <translation>Неможливо перемістити фон</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17239" />
+        <location filename="../artisanlib/canvas.py" line="17256" />
         <source>No finished profile found</source>
         <translation>Готовий профіль не знайдено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17256" />
+        <location filename="../artisanlib/canvas.py" line="17273" />
         <source>Polynomial coefficients (Horner form):</source>
         <translation>Коефіцієнти полінома (форма Горнера):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17258" />
+        <location filename="../artisanlib/canvas.py" line="17275" />
         <source>Knots:</source>
         <translation>Вузли:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17260" />
+        <location filename="../artisanlib/canvas.py" line="17277" />
         <source>Residual:</source>
         <translation>Залишок:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17262" />
+        <location filename="../artisanlib/canvas.py" line="17279" />
         <source>Roots:</source>
         <translation>коріння:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17266" />
+        <location filename="../artisanlib/canvas.py" line="17283" />
         <source>Profile information</source>
         <translation>Інформація профілю</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17763" />
+        <location filename="../artisanlib/canvas.py" line="17780" />
         <source>Save Points</source>
         <translation>Зберегти бали</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17772" />
+        <location filename="../artisanlib/canvas.py" line="17789" />
         <source>Points saved</source>
         <translation>Очки збережено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17782" />
+        <location filename="../artisanlib/canvas.py" line="17799" />
         <source>Load Points</source>
         <translation>Точки навантаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17795" />
+        <location filename="../artisanlib/canvas.py" line="17812" />
         <source>Points loaded</source>
         <translation>Бали завантажено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17878" />
+        <location filename="../artisanlib/canvas.py" line="17895" />
         <source>Unable to start designer.
 Profile missing [CHARGE] or [DROP]</source>
         <translation>Неможливо запустити конструктор.
 Профіль відсутній [CHARGE] або [DROP]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17879" />
+        <location filename="../artisanlib/canvas.py" line="17896" />
         <source>Designer Init</source>
         <translation>Конструктор Ініц</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18857" />
+        <location filename="../artisanlib/canvas.py" line="18874" />
         <source>New profile created</source>
         <translation>Створено новий профіль</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19081" />
+        <location filename="../artisanlib/canvas.py" line="19098" />
         <source> added to cupping notes</source>
         <translation> додається до купінгових нот</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19092" />
+        <location filename="../artisanlib/canvas.py" line="19109" />
         <source> added to roasting notes</source>
         <translation> додається до нот про смаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19364" />
+        <location filename="../artisanlib/canvas.py" line="19381" />
         <source>Mouse Cross ON: move mouse around</source>
         <translation>Хрестик миші УВІМКНЕНО: рухайте мишкою</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19409" />
+        <location filename="../artisanlib/canvas.py" line="19426" />
         <source>Mouse cross OFF</source>
         <translation>Хрестик мишки ВИМКНЕНО</translation>
     </message>
@@ -18477,63 +18534,6 @@ Profile missing [CHARGE] or [DROP]</source>
         <location filename="../artisanlib/cup_profile.py" line="312" />
         <source>Background profile not found</source>
         <translation>Фоновий профіль не знайдено</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1563" />
-        <source>Register the currently loaded roast profile in the selected entry.
-This will overwrite some roast properties.</source>
-        <translation>Зареєструйте поточний завантажений профіль обсмаження у вибраному записі.
-Це перезапише деякі властивості обсмаження.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1564" />
-        <source>Register Roast</source>
-        <translation>Зареєструвати Roast</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2587" />
-        <source>Scheduler started</source>
-        <translation>Планувальник запущено</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2957" />
-        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
-        <translation>Розклад смаження не буде змінено, поки вікно розкладу закрите.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2958" />
-        <source>Close Scheduler</source>
-        <translation>Закрити планувальник</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3016" />
-        <source>Scheduler stopped</source>
-        <translation>Планувальник зупинено</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3748" />
-        <location filename="../plus/schedule.py" line="3327" />
-        <source>Updating completed roast properties failed</source>
-        <translation>Не вдалося оновити готові властивості смаження</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3920" />
-        <location filename="../plus/schedule.py" line="3446" />
-        <source>1 batch</source>
-        <translation>1 партія</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3935" />
-        <location filename="../plus/schedule.py" line="3926" />
-        <location filename="../plus/schedule.py" line="3454" />
-        <location filename="../plus/schedule.py" line="3448" />
-        <source>{} batches</source>
-        <translation>{} партій</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3814" />
-        <source>Fetching completed roast properties failed</source>
-        <translation>Не вдалося отримати готові властивості смаження</translation>
     </message>
     <message>
         <source>Uploaded to {}</source>
@@ -18928,69 +18928,6 @@ Continue?</source>
 </context><context>
     <name>Plus</name>
     <message>
-        <location filename="../artisanlib/mqttport.py" line="221" />
-        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
-        <translation>Помилка Keyring: Переконайтеся, що встановлено gnome-keyring.</translation>
-    </message>
-    <message>
-        <location filename="../plus/login.py" line="94" />
-        <location filename="../plus/schedule.py" line="2484" />
-        <location filename="../artisanlib/main.py" line="5117" />
-        <location filename="../artisanlib/dashboard.py" line="336" />
-        <source>Sign in to your artisan account</source>
-        <translation>Увійдіть до свого облікового запису ремісника</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/dashboard.py" line="337" />
-        <source>Links to selected beans, blend and space on the platform</source>
-        <translation>Посилання на вибрані зерна, купажі та місце на платформі</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1156" />
-        <source>debug logging ON</source>
-        <translation>ведення журналу налагодження УВІМКНЕНО</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1157" />
-        <source>debug logging OFF</source>
-        <translation>налагодження журналу ВИМКНЕНО</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1171" />
-        <source>1 day left</source>
-        <translation>Залишився 1 день</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1173" />
-        <source>{} days left</source>
-        <translation>{} Днів залишилось</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1175" />
-        <source>Paid until</source>
-        <translation>Оплачено до</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1203" />
-        <source>Please visit our {0}shop{1} to extend your subscription</source>
-        <translation>Щоб продовжити підписку, відвідайте наш {0}магазин{1}</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1220" />
-        <source>Do you want to extend your subscription?</source>
-        <translation>Бажаєте продовжити підписку?</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ends on</source>
-        <translation>Ваша підписка закінчується</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ended on</source>
-        <translation>Ваша підписка закінчилася</translation>
-    </message>
-    <message>
         <location filename="../plus/queue.py" line="148" />
         <source>Roast successfully uploaded to the artisan platform</source>
         <translation>Смаження успішно завантажено на платформу ремісників</translation>
@@ -19166,6 +19103,14 @@ Continue?</source>
         <translation>Графік смаження оновлено!</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="5119" />
+        <location filename="../artisanlib/dashboard.py" line="336" />
+        <location filename="../plus/login.py" line="94" />
+        <location filename="../plus/schedule.py" line="2484" />
+        <source>Sign in to your artisan account</source>
+        <translation>Увійдіть до свого облікового запису ремісника</translation>
+    </message>
+    <message>
         <location filename="../plus/schedule.py" line="3506" />
         <source>List only items scheduled for the current user {}</source>
         <translation>Показати лише елементи, заплановані для поточного користувача {}</translation>
@@ -19209,6 +19154,61 @@ Continue?</source>
         <location filename="../plus/login.py" line="137" />
         <source>Email</source>
         <translation>Електронна пошта</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/mqttport.py" line="221" />
+        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
+        <translation>Помилка Keyring: Переконайтеся, що встановлено gnome-keyring.</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="337" />
+        <source>Links to selected beans, blend and space on the platform</source>
+        <translation>Посилання на вибрані зерна, купажі та місце на платформі</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1157" />
+        <source>debug logging ON</source>
+        <translation>ведення журналу налагодження УВІМКНЕНО</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1158" />
+        <source>debug logging OFF</source>
+        <translation>налагодження журналу ВИМКНЕНО</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1172" />
+        <source>1 day left</source>
+        <translation>Залишився 1 день</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1174" />
+        <source>{} days left</source>
+        <translation>{} Днів залишилось</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1176" />
+        <source>Paid until</source>
+        <translation>Оплачено до</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1204" />
+        <source>Please visit our {0}shop{1} to extend your subscription</source>
+        <translation>Щоб продовжити підписку, відвідайте наш {0}магазин{1}</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1221" />
+        <source>Do you want to extend your subscription?</source>
+        <translation>Бажаєте продовжити підписку?</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ends on</source>
+        <translation>Ваша підписка закінчується</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ended on</source>
+        <translation>Ваша підписка закінчилася</translation>
     </message>
     <message>
         <source>Register</source>
@@ -19303,58 +19303,58 @@ Continue?</source>
 </context><context>
     <name>Scope Annotation</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14373" />
-        <location filename="../artisanlib/canvas.py" line="8330" />
-        <location filename="../artisanlib/canvas.py" line="8318" />
+        <location filename="../artisanlib/canvas.py" line="14387" />
+        <location filename="../artisanlib/canvas.py" line="8336" />
+        <location filename="../artisanlib/canvas.py" line="8324" />
         <source>TP {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14452" />
-        <location filename="../artisanlib/canvas.py" line="14418" />
-        <location filename="../artisanlib/canvas.py" line="8344" />
+        <location filename="../artisanlib/canvas.py" line="14466" />
+        <location filename="../artisanlib/canvas.py" line="14432" />
+        <location filename="../artisanlib/canvas.py" line="8350" />
         <source>DE {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14569" />
-        <location filename="../artisanlib/canvas.py" line="14535" />
-        <location filename="../artisanlib/canvas.py" line="8359" />
+        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14549" />
+        <location filename="../artisanlib/canvas.py" line="8365" />
         <source>FCs {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14679" />
-        <location filename="../artisanlib/canvas.py" line="14648" />
-        <location filename="../artisanlib/canvas.py" line="8373" />
+        <location filename="../artisanlib/canvas.py" line="14693" />
+        <location filename="../artisanlib/canvas.py" line="14662" />
+        <location filename="../artisanlib/canvas.py" line="8379" />
         <source>FCe {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14791" />
-        <location filename="../artisanlib/canvas.py" line="14761" />
-        <location filename="../artisanlib/canvas.py" line="8395" />
+        <location filename="../artisanlib/canvas.py" line="14805" />
+        <location filename="../artisanlib/canvas.py" line="14775" />
+        <location filename="../artisanlib/canvas.py" line="8401" />
         <source>SCs {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14909" />
-        <location filename="../artisanlib/canvas.py" line="14879" />
-        <location filename="../artisanlib/canvas.py" line="8409" />
+        <location filename="../artisanlib/canvas.py" line="14923" />
+        <location filename="../artisanlib/canvas.py" line="14893" />
+        <location filename="../artisanlib/canvas.py" line="8415" />
         <source>SCe {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15088" />
-        <location filename="../artisanlib/canvas.py" line="15044" />
-        <location filename="../artisanlib/canvas.py" line="11888" />
-        <location filename="../artisanlib/canvas.py" line="8443" />
+        <location filename="../artisanlib/canvas.py" line="15102" />
+        <location filename="../artisanlib/canvas.py" line="15058" />
+        <location filename="../artisanlib/canvas.py" line="11894" />
+        <location filename="../artisanlib/canvas.py" line="8449" />
         <source>DROP {0}</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15271" />
-        <location filename="../artisanlib/canvas.py" line="15239" />
+        <location filename="../artisanlib/canvas.py" line="15285" />
+        <location filename="../artisanlib/canvas.py" line="15253" />
         <source>CE {0}</source>
         <translation type="unfinished" />
     </message>
@@ -19365,13 +19365,12 @@ Continue?</source>
 </context><context>
     <name>Scope Title</name>
     <message>
-        <location filename="../plus/schedule.py" line="3125" />
-        <location filename="../artisanlib/canvas.py" line="8690" />
-        <location filename="../artisanlib/canvas.py" line="7878" />
+        <location filename="../artisanlib/canvas.py" line="8696" />
+        <location filename="../artisanlib/canvas.py" line="7884" />
         <location filename="../artisanlib/canvas.py" line="989" />
-        <location filename="../artisanlib/main.py" line="15924" />
-        <location filename="../artisanlib/main.py" line="14610" />
-        <location filename="../artisanlib/main.py" line="13178" />
+        <location filename="../artisanlib/main.py" line="15929" />
+        <location filename="../artisanlib/main.py" line="14615" />
+        <location filename="../artisanlib/main.py" line="13176" />
         <location filename="../artisanlib/dashboard.py" line="1391" />
         <location filename="../artisanlib/dashboard.py" line="1303" />
         <location filename="../artisanlib/dashboard.py" line="798" />
@@ -19380,343 +19379,344 @@ Continue?</source>
         <location filename="../artisanlib/roast_properties.py" line="2618" />
         <location filename="../artisanlib/roast_properties.py" line="2273" />
         <location filename="../artisanlib/roast_properties.py" line="2260" />
-        <location filename="../artisanlib/orbiter.py" line="599" />
+        <location filename="../artisanlib/orbiter.py" line="674" />
         <location filename="../artisanlib/hibean.py" line="75" />
         <location filename="../artisanlib/roastpath.py" line="58" />
+        <location filename="../plus/schedule.py" line="3125" />
         <source>Roaster Scope</source>
         <translation>Область жаровні</translation>
     </message>
 </context><context>
     <name>StatusBar</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1850" />
         <source>Decimal position successfully set to 1</source>
         <translation>Десяткова позиція успішно встановлена на 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1852" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1853" />
         <source>Problem setting decimal position</source>
         <translation>Проблема встановлення десяткової коми</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1906" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1907" />
         <source>Thermocouple type successfully set</source>
         <translation>Тип термопари успішно встановлено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1909" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1910" />
         <source>Problem setting thermocouple type</source>
         <translation>Проблема з налаштуванням типу термопари</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2007" />
         <source>Ready</source>
         <translation>Готовий</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4675" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2373" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4676" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2374" />
         <source>setting autotune...</source>
         <translation>налаштування автоналаштування...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4708" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2385" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4709" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2386" />
         <source>Autotune successfully turned OFF</source>
         <translation>Автоналаштування успішно ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4711" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4712" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2389" />
         <source>Autotune successfully turned ON</source>
         <translation>Автоналаштування успішно ввімкнено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2406" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2407" />
         <source>wait...</source>
         <translation>чекай...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2410" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2411" />
         <source>PID OFF</source>
         <translation>PID ВИМК</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1528" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2412" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2413" />
         <source>PID ON</source>
         <translation>PID УВІМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2431" />
         <source>SV successfully set to {0}</source>
         <translation>SV успішно встановлено на {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2451" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2452" />
         <source>Empty SV box</source>
         <translation>Порожня коробка SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2461" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2462" />
         <source>Unable to read SV</source>
         <translation>Неможливо прочитати SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4546" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2609" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4547" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2610" />
         <source>Ramp/Soak operation cancelled</source>
         <translation>Операцію Ramp/Soak скасовано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2612" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
         <source>No RX data</source>
         <translation>Немає даних прийому</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2635" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4568" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2614" />
         <source>RS ON</source>
         <translation>RS УВІМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2623" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2624" />
         <source>Need to change pattern mode...</source>
         <translation>Потрібно змінити режим шаблону...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4558" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2627" />
         <source>Pattern has been changed. Wait 5 secs.</source>
         <translation>Візерунок змінено. Зачекайте 5 секунд.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2628" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4561" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2629" />
         <source>Pattern could not be changed</source>
         <translation>Шаблон не можна змінити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4589" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4590" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2653" />
         <source>RampSoak could not be changed</source>
         <translation>Не вдалося змінити RampSoak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4592" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2659" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4593" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2660" />
         <source>RS OFF</source>
         <translation>RS ВИМКНЕНО</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4651" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2666" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2667" />
         <source>Reading Ramp/Soak {0} ...</source>
         <translation>Пандус для читання/залишення {0} ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4656" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2671" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4657" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2672" />
         <source>problem reading Ramp/Soak</source>
         <translation>проблема читання Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4659" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2674" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4660" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2675" />
         <source>Finished reading Ramp/Soak val.</source>
         <translation>Зчитування завершено.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2723" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2724" />
         <source>Finished reading pid values</source>
         <translation>Зчитування значень pid завершено</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4863" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2830" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4864" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2831" />
         <source>Ramp/Soak successfully written</source>
         <translation>Ramp/Soak успішно записано</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3627" />
         <source>Time Units successfully set to MM:SS</source>
         <translation>Одиниці часу успішно встановлено на MM:SS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3629" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3630" />
         <source>Problem setting time units</source>
         <translation>Проблема встановлення одиниць часу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3797" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3798" />
         <source>SV{0} set to {1}</source>
         <translation>SV{0} встановлено на {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3801" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3802" />
         <source>Problem setting SV</source>
         <translation>Проблема встановлення СВ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3805" />
         <source>Cancelled svN change</source>
         <translation>Скасовано зміну svN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3822" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3823" />
         <source>PID already using sv{0}</source>
         <translation>PID уже використовує sv{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3825" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3826" />
         <source>setNsv(): bad response</source>
         <translation>setNsv(): погана відповідь</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3882" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3883" />
         <source>pid changed to {0}</source>
         <translation>pid змінено на {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3885" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3886" />
         <source>setNpid(): bad confirmation</source>
         <translation>setNpid(): погане підтвердження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3890" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3891" />
         <source>Cancelled pid change</source>
         <translation>Скасовано зміну pid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3915" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3916" />
         <source>PID was already using pid {0}</source>
         <translation>PID уже використовував pid {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3919" />
         <source>setNpid(): Unable to set pid {0} </source>
         <translation>setNpid(): Неможливо встановити pid {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4039" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4032" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4025" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4018" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4011" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4004" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4040" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4033" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4026" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4005" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3998" />
         <source>SV{0} successfully set to {1}</source>
         <translation>SV{0} успішно встановлено на {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4048" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4049" />
         <source>setsv(): Unable to set SV</source>
         <translation>setsv(): Неможливо встановити SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="374" />
         <location filename="../artisanlib/pid_control.py" line="329" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4183" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4175" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4167" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4159" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4151" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4143" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4184" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4176" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4152" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4144" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4136" />
         <source>pid #{0} successfully set to ({1},{2},{3})</source>
         <translation>pid #{0} успішно встановлено на ({1},{2},{3})</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="381" />
         <location filename="../artisanlib/pid_control.py" line="336" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4191" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4192" />
         <source>pid command failed. Bad data at pid{0} (8,8,8): ({1},{2},{3}) </source>
         <translation>помилка команди pid. Неправильні дані на pid{0} (8,8,8): ({1},{2},{3})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4206" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4207" />
         <source>sending commands for p{0} i{1} d{2}</source>
         <translation>надсилання команд для p{0} i{1} d{2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4294" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4295" />
         <source>getallpid(): Unable to read pid values</source>
         <translation>getallpid(): Неможливо прочитати значення pid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4322" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4323" />
         <source>PID is using pid = {0}</source>
         <translation>PID використовує pid = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4325" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4326" />
         <source>getallpid(): Unable to read current sv</source>
         <translation>getallpid(): Неможливо прочитати поточний sv</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4403" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4404" />
         <source>PID is using SV = {0}</source>
         <translation>PID використовує SV = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4637" />
         <source>PID set to OFF</source>
         <translation>ПІД встановлено на ВИМК</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4638" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4639" />
         <source>PID set to ON</source>
         <translation>PID встановлено на ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4641" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
         <source>Unable</source>
         <translation>Неможливо</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4643" />
         <source>No data received</source>
         <translation>Немає даних</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4686" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4687" />
         <source>Current pid = {0}. Proceed with autotune command?</source>
         <translation>Поточний pid = {0}. Продовжити команду автоналаштування?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4713" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4714" />
         <source>UNABLE to set Autotune</source>
         <translation>НЕМОЖЛИВО встановити автоналаштування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4776" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
         <source>SV</source>
         <translation>СВ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
         <source>Ramp (MM:SS)</source>
         <translation>Рампа (MM:SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4779" />
         <source>Soak (MM:SS)</source>
         <translation>Замочування (MM:SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4880" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
         <source>Work in Progress</source>
         <translation>Робота в процесі</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4917" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4918" />
         <source>SV =</source>
         <translation type="unfinished" />
     </message>
@@ -19756,8 +19756,18 @@ Continue?</source>
 </context><context>
     <name>Tab</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2275" />
+        <location filename="../plus/schedule.py" line="2423" />
+        <source>To-Do</source>
+        <translation>Зробити</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2424" />
+        <source>Completed</source>
+        <translation>Виконано</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="3429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2276" />
         <location filename="../artisanlib/pid_dialogs.py" line="1023" />
         <source>PID</source>
         <translation />
@@ -19768,69 +19778,69 @@ Continue?</source>
         <translation>Рамп/замочування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2262" />
         <location filename="../artisanlib/pid_dialogs.py" line="1141" />
         <source>RS</source>
         <translation>РС</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2264" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2265" />
         <source>SV</source>
         <translation>СВ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2278" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2279" />
         <source>Set RS</source>
         <translation>Встановіть RS</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1842" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2281" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2282" />
         <source>Extra</source>
         <translation>Додатково</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4898" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4899" />
         <source>General</source>
         <translation>Генеральний</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="593" />
-        <location filename="../artisanlib/events.py" line="1939" />
+        <location filename="../artisanlib/events.py" line="1944" />
         <source>Config</source>
         <translation>конфіг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1946" />
+        <location filename="../artisanlib/events.py" line="1951" />
         <source>Buttons</source>
         <translation>Кнопки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1952" />
+        <location filename="../artisanlib/events.py" line="1957" />
         <source>Sliders</source>
         <translation>Повзунки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1958" />
+        <location filename="../artisanlib/events.py" line="1963" />
         <source>Quantifiers</source>
         <translation>Квантори</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1965" />
+        <location filename="../artisanlib/events.py" line="1970" />
         <source>Palettes</source>
         <translation>Палітри</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1973" />
+        <location filename="../artisanlib/events.py" line="1978" />
         <source>Style</source>
         <translation>Стиль</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1977" />
+        <location filename="../artisanlib/events.py" line="1982" />
         <source>Annotations</source>
         <translation>Анотації</translation>
     </message>
@@ -19939,8 +19949,8 @@ Continue?</source>
         <translation>Набори сигналізації</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4307" />
-        <location filename="../artisanlib/main.py" line="4300" />
+        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/main.py" line="4301" />
         <source>Scale</source>
         <translation>Масштаб</translation>
     </message>
@@ -19980,16 +19990,6 @@ Continue?</source>
         <translation>РК-дисплеї</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2423" />
-        <source>To-Do</source>
-        <translation>Зробити</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2424" />
-        <source>Completed</source>
-        <translation>Виконано</translation>
-    </message>
-    <message>
         <source>Color</source>
         <translation type="vanished">Колір</translation>
     </message>
@@ -19997,7 +19997,7 @@ Continue?</source>
     <name>Table</name>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="276" />
-        <location filename="../artisanlib/events.py" line="2952" />
+        <location filename="../artisanlib/events.py" line="2957" />
         <location filename="../artisanlib/wheels.py" line="336" />
         <source>Label</source>
         <translation>Етикетка</translation>
@@ -20013,7 +20013,7 @@ Continue?</source>
         <translation>Ширина</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2959" />
+        <location filename="../artisanlib/events.py" line="2964" />
         <location filename="../artisanlib/wheels.py" line="575" />
         <location filename="../artisanlib/wheels.py" line="339" />
         <source>Color</source>
@@ -20061,7 +20061,7 @@ Continue?</source>
         <translation>Колірний візерунок</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2746" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
         <location filename="../artisanlib/pid_dialogs.py" line="1047" />
         <location filename="../artisanlib/pid_dialogs.py" line="876" />
         <source>SV</source>
@@ -20080,71 +20080,71 @@ Continue?</source>
         <translation>Замочити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1085" />
-        <location filename="../artisanlib/events.py" line="2956" />
+        <location filename="../artisanlib/alarms.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="2961" />
         <location filename="../artisanlib/pid_dialogs.py" line="1050" />
         <location filename="../artisanlib/pid_dialogs.py" line="879" />
         <source>Action</source>
         <translation>Дія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1086" />
+        <location filename="../artisanlib/alarms.py" line="1116" />
         <location filename="../artisanlib/pid_dialogs.py" line="1051" />
         <location filename="../artisanlib/pid_dialogs.py" line="880" />
         <source>Beep</source>
         <translation>Звуковий сигнал</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1087" />
+        <location filename="../artisanlib/alarms.py" line="1117" />
         <location filename="../artisanlib/roast_properties.py" line="4732" />
         <location filename="../artisanlib/background.py" line="944" />
-        <location filename="../artisanlib/events.py" line="4180" />
-        <location filename="../artisanlib/events.py" line="2953" />
+        <location filename="../artisanlib/events.py" line="4191" />
+        <location filename="../artisanlib/events.py" line="2958" />
         <location filename="../artisanlib/pid_dialogs.py" line="1052" />
         <location filename="../artisanlib/pid_dialogs.py" line="881" />
         <source>Description</source>
         <translation>Опис</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
         <source>Ramp HH:MM</source>
         <translation>Пандус HH:MM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2749" />
         <source>Soak HH:MM</source>
         <translation>Замочити HH:MM</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4733" />
         <location filename="../artisanlib/background.py" line="945" />
-        <location filename="../artisanlib/events.py" line="4183" />
-        <location filename="../artisanlib/events.py" line="2954" />
+        <location filename="../artisanlib/events.py" line="4194" />
+        <location filename="../artisanlib/events.py" line="2959" />
         <source>Type</source>
         <translation>Тип</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="277" />
-        <location filename="../artisanlib/alarms.py" line="1084" />
+        <location filename="../artisanlib/alarms.py" line="1114" />
         <location filename="../artisanlib/roast_properties.py" line="4734" />
         <location filename="../artisanlib/background.py" line="946" />
-        <location filename="../artisanlib/events.py" line="4189" />
-        <location filename="../artisanlib/events.py" line="2955" />
+        <location filename="../artisanlib/events.py" line="4200" />
+        <location filename="../artisanlib/events.py" line="2960" />
         <source>Value</source>
         <translation>Значення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2957" />
+        <location filename="../artisanlib/events.py" line="2962" />
         <source>Documentation</source>
         <translation>Документація</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2958" />
+        <location filename="../artisanlib/events.py" line="2963" />
         <source>Visibility</source>
         <translation>Видимість</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2960" />
+        <location filename="../artisanlib/events.py" line="2965" />
         <source>Text Color</source>
         <translation>Колір тексту</translation>
     </message>
@@ -20186,7 +20186,7 @@ Continue?</source>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="223" />
-        <location filename="../artisanlib/alarms.py" line="1081" />
+        <location filename="../artisanlib/alarms.py" line="1111" />
         <location filename="../artisanlib/curves.py" line="150" />
         <location filename="../artisanlib/roast_properties.py" line="4729" />
         <location filename="../artisanlib/roast_properties.py" line="4570" />
@@ -20222,7 +20222,7 @@ Continue?</source>
         <translation>Завантажити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1082" />
+        <location filename="../artisanlib/alarms.py" line="1112" />
         <location filename="../artisanlib/roast_properties.py" line="3042" />
         <source>Source</source>
         <translation>Джерело</translation>
@@ -20301,32 +20301,32 @@ Continue?</source>
         <translation>Вага</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1076" />
+        <location filename="../artisanlib/alarms.py" line="1106" />
         <source>Nr</source>
         <translation>№</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1077" />
+        <location filename="../artisanlib/alarms.py" line="1107" />
         <source>Status</source>
         <translation>Статус</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1078" />
+        <location filename="../artisanlib/alarms.py" line="1108" />
         <source>If Alarm</source>
         <translation>Якщо Будильник</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1079" />
+        <location filename="../artisanlib/alarms.py" line="1109" />
         <source>But Not</source>
         <translation>Але ні</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1080" />
+        <location filename="../artisanlib/alarms.py" line="1110" />
         <source>From</source>
         <translation>Від</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1083" />
+        <location filename="../artisanlib/alarms.py" line="1113" />
         <source>Condition</source>
         <translation>Хвороба</translation>
     </message>
@@ -20675,43 +20675,63 @@ Continue?</source>
 </context><context>
     <name>Toolbar</name>
     <message>
-        <location filename="../artisanlib/main.py" line="755" />
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="756" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Home</source>
         <translation>Додому</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="756" />
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="757" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="757" />
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="758" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward</source>
         <translation>Вперед</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="758" />
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="759" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan</source>
         <translation>Пан</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="759" />
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="760" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom</source>
         <translation>Збільшити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="907" />
-        <location filename="../artisanlib/main.py" line="793" />
+        <location filename="../artisanlib/main.py" line="908" />
+        <location filename="../artisanlib/main.py" line="794" />
         <source>Lines</source>
         <translation>Лінії</translation>
     </message>
 </context><context>
     <name>Tooltip</name>
+    <message>
+        <location filename="../plus/blend.py" line="204" />
+        <source>add a component</source>
+        <translation>додати компонент</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2320" />
+        <source>Update schedule</source>
+        <translation>Розклад оновлення</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2323" />
+        <source>Open scale task display green</source>
+        <translation>Відкрити масштаб завдання дисплей зелений</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2326" />
+        <source>Open scale task display roasted</source>
+        <translation>Відкритий масштаб завдання дисплей смажений</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="95" />
         <source>100% event values in step mode are aligned with the given y-axis value or the lowest phases limit if left empty</source>
@@ -21132,122 +21152,122 @@ initiated by the PID</source>
         <translation>Встановлює каталог для зберігання файлів збереження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="230" />
-        <location filename="../artisanlib/events.py" line="222" />
-        <location filename="../artisanlib/events.py" line="214" />
-        <location filename="../artisanlib/events.py" line="206" />
+        <location filename="../artisanlib/events.py" line="235" />
+        <location filename="../artisanlib/events.py" line="227" />
+        <location filename="../artisanlib/events.py" line="219" />
+        <location filename="../artisanlib/events.py" line="211" />
         <source>Definition string for special event annotation</source>
         <translation>Рядок визначення для анотації спеціальної події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="303" />
+        <location filename="../artisanlib/events.py" line="308" />
         <source>Display a button that registers events during the roast</source>
         <translation>Відображення кнопки, яка реєструє події під час смаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="308" />
+        <location filename="../artisanlib/events.py" line="313" />
         <source>Display roast events time and temperature on {} curve</source>
         <comment>Display roast events time and temperature on BT curve</comment>
         <translation>Відображати час і температуру подій смаження на кривій {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="313" />
+        <location filename="../artisanlib/events.py" line="318" />
         <source>Show event type 5 flags anchored on {}, when un-ticked they anchor to the greater of {} or {}</source>
         <comment>Show event type 5 flags anchored on BT, when un-ticked they anchor to the greater of ET or BT</comment>
         <translation>Показувати прапорці типу події 5, прив’язані до {}, якщо не позначено, вони прив’язуються до більшого з {} або {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="325" />
         <source>Custom events are drawn using the temperature scale</source>
         <translation>Користувальницькі події відображаються за температурною шкалою</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="324" />
+        <location filename="../artisanlib/events.py" line="329" />
         <source>Custom event descriptions are shown instead of type/value tags</source>
         <translation>Замість тегів типу/значення відображаються спеціальні описи подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="334" />
+        <location filename="../artisanlib/events.py" line="339" />
         <source>Length of text in event marks</source>
         <translation>Довжина тексту в позначках подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="349" />
+        <location filename="../artisanlib/events.py" line="354" />
         <source>Choose display style of custom events</source>
         <translation>Виберіть стиль відображення настроюваних подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="372" />
-        <location filename="../artisanlib/events.py" line="371" />
-        <location filename="../artisanlib/events.py" line="370" />
-        <location filename="../artisanlib/events.py" line="369" />
-        <location filename="../artisanlib/events.py" line="368" />
+        <location filename="../artisanlib/events.py" line="377" />
+        <location filename="../artisanlib/events.py" line="376" />
+        <location filename="../artisanlib/events.py" line="375" />
+        <location filename="../artisanlib/events.py" line="374" />
+        <location filename="../artisanlib/events.py" line="373" />
         <source>Tick to display events of type {}</source>
         <comment>Tick to display events of type 1</comment>
         <translation>Поставте прапорець, щоб відобразити події типу {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="400" />
-        <location filename="../artisanlib/events.py" line="399" />
-        <location filename="../artisanlib/events.py" line="398" />
-        <location filename="../artisanlib/events.py" line="397" />
-        <location filename="../artisanlib/events.py" line="396" />
+        <location filename="../artisanlib/events.py" line="405" />
+        <location filename="../artisanlib/events.py" line="404" />
+        <location filename="../artisanlib/events.py" line="403" />
+        <location filename="../artisanlib/events.py" line="402" />
+        <location filename="../artisanlib/events.py" line="401" />
         <source>Event type label</source>
         <translation>Мітка типу події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="592" />
+        <location filename="../artisanlib/events.py" line="597" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of CHARGE</comment>
         <translation>Автоматичне визначення {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="598" />
+        <location filename="../artisanlib/events.py" line="603" />
         <source>Countdown timer that sets {} after {}</source>
         <comment>Countdown timer that sets CHARGE after START</comment>
         <translation>Таймер зворотного відліку, який встановлює {} після {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="610" />
+        <location filename="../artisanlib/events.py" line="615" />
         <source>Countdown seconds from {} to {}</source>
         <comment>Countdown seconds from START to CHARGE</comment>
         <translation>Зворотний відлік секунд від {} до {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="621" />
+        <location filename="../artisanlib/events.py" line="626" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of DROP</comment>
         <translation>Автоматичне визначення {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="640" />
-        <location filename="../artisanlib/events.py" line="630" />
+        <location filename="../artisanlib/events.py" line="645" />
+        <location filename="../artisanlib/events.py" line="635" />
         <source>Detection sensitivity</source>
         <translation>Чутливість виявлення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="643" />
+        <location filename="../artisanlib/events.py" line="648" />
         <source>Show marker at the turning point</source>
         <translation>Показати маркер у точці повороту</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="648" />
+        <location filename="../artisanlib/events.py" line="653" />
         <source>Show marker at Maximum {} between {} and {}</source>
         <comment>Show marker at Maximum ET between TP and DROP</comment>
         <translation>Показати маркер на максимумі {} між {} і {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="661" />
         <source>During roast display a vertical line at the current time</source>
         <translation>Під час смаження відображається вертикальна лінія поточного часу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="693" />
+        <location filename="../artisanlib/events.py" line="698" />
         <source>Invert color of last button pressed</source>
         <translation>Інвертувати колір останньої натиснутої кнопки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="697" />
+        <location filename="../artisanlib/events.py" line="702" />
         <source>Show custom event button specification as button tooltip</source>
         <translation>Показати специфікацію кнопки спеціальної події як спливаючу підказку кнопки</translation>
     </message>
@@ -21261,57 +21281,57 @@ initiated by the PID</source>
         <location filename="../artisanlib/roast_properties.py" line="810" />
         <location filename="../artisanlib/background.py" line="252" />
         <location filename="../artisanlib/background.py" line="233" />
-        <location filename="../artisanlib/events.py" line="720" />
+        <location filename="../artisanlib/events.py" line="725" />
         <source>Copy table to clipboard, OPTION or ALT click for tabular text</source>
         <translation>Скопіюйте таблицю в буфер обміну, клацніть OPTION або ALT для табличного тексту</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="727" />
+        <location filename="../artisanlib/events.py" line="732" />
         <source>Add new extra Event button</source>
         <translation>Додати нову додаткову кнопку події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="735" />
+        <location filename="../artisanlib/events.py" line="740" />
         <source>Delete the last extra Event button</source>
         <translation>Видалити останню додаткову кнопку події</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="152" />
         <location filename="../artisanlib/ports.py" line="853" />
-        <location filename="../artisanlib/events.py" line="751" />
+        <location filename="../artisanlib/events.py" line="756" />
         <source>Show help</source>
         <translation>Показати допомогу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/events.py" line="814" />
         <source>Backup all palettes to a text file</source>
         <translation>Резервне копіювання всіх палітр у текстовий файл</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="810" />
+        <location filename="../artisanlib/events.py" line="815" />
         <source>Restore all palettes from a text file</source>
         <translation>Відновити всі палітри з текстового файлу</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="837" />
+        <location filename="../artisanlib/events.py" line="842" />
         <source>Triggered quantifier fires slider action</source>
         <translation>Запущений квантифікатор запускає дію повзунка</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="845" />
         <source>No processing delay if source delivers the set value (SV) instead of the process value (PV)</source>
         <translation>Відсутність затримки обробки, якщо джерело передає встановлене значення (SV) замість значення процесу (PV)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="891" />
-        <location filename="../artisanlib/events.py" line="883" />
-        <location filename="../artisanlib/events.py" line="875" />
-        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="896" />
+        <location filename="../artisanlib/events.py" line="888" />
+        <location filename="../artisanlib/events.py" line="880" />
+        <location filename="../artisanlib/events.py" line="872" />
         <source>Action Type</source>
         <translation>Тип дії</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1030" />
+        <location filename="../artisanlib/events.py" line="1035" />
         <source>Applies the Bernoulli's gas law to the values computed
 by applying the given factor and offset to the slider value
 assuming that the gas pressure and not the gas flow is controlled.
@@ -21324,70 +21344,87 @@ has to be reduced by 4 times.</source>
 потрібно зменшити в 4 рази.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1188" />
-        <location filename="../artisanlib/events.py" line="1182" />
-        <location filename="../artisanlib/events.py" line="1176" />
-        <location filename="../artisanlib/events.py" line="1170" />
+        <location filename="../artisanlib/events.py" line="1193" />
+        <location filename="../artisanlib/events.py" line="1187" />
+        <location filename="../artisanlib/events.py" line="1181" />
+        <location filename="../artisanlib/events.py" line="1175" />
+        <location filename="../artisanlib/events.py" line="1070" />
         <location filename="../artisanlib/events.py" line="1065" />
         <location filename="../artisanlib/events.py" line="1060" />
         <location filename="../artisanlib/events.py" line="1055" />
-        <location filename="../artisanlib/events.py" line="1050" />
         <source>Step Size</source>
         <translation>Розмір кроку</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1070" />
+        <location filename="../artisanlib/events.py" line="1075" />
         <source>Slider values interpreted as temperatures</source>
         <translation>Значення повзунка інтерпретуються як температури</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1088" />
+        <location filename="../artisanlib/events.py" line="1093" />
         <source>Unit to be added to generated event descriptions</source>
         <translation>Одиниця, яку потрібно додати до згенерованих описів подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="1121" />
         <source>Move slider under focus using the up/down cursor keys</source>
         <translation>Перемістіть повзунок під фокус за допомогою клавіш курсора вгору/вниз</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1119" />
+        <location filename="../artisanlib/events.py" line="1124" />
         <source>Group Slider 1 with Slider 4 and Slider 2 with Slider 3</source>
         <translation>Згрупуйте повзунок 1 із повзунком 4 і повзунок 2 із повзунком 3</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1216" />
         <location filename="../artisanlib/events.py" line="1211" />
         <location filename="../artisanlib/events.py" line="1206" />
         <location filename="../artisanlib/events.py" line="1201" />
-        <location filename="../artisanlib/events.py" line="1196" />
         <source>fire slider action</source>
         <translation>вогонь повзунок</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1236" />
         <location filename="../artisanlib/events.py" line="1231" />
         <location filename="../artisanlib/events.py" line="1226" />
         <location filename="../artisanlib/events.py" line="1221" />
-        <location filename="../artisanlib/events.py" line="1216" />
         <source>If source is a Set Value quantification gets never blocked</source>
         <translation>Якщо джерелом є встановлене значення, кількісне визначення ніколи не блокується</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1528" />
-        <location filename="../artisanlib/events.py" line="1514" />
-        <location filename="../artisanlib/events.py" line="1500" />
-        <location filename="../artisanlib/events.py" line="1486" />
-        <location filename="../artisanlib/events.py" line="1472" />
-        <location filename="../artisanlib/events.py" line="1458" />
-        <location filename="../artisanlib/events.py" line="1443" />
-        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="1533" />
+        <location filename="../artisanlib/events.py" line="1519" />
+        <location filename="../artisanlib/events.py" line="1505" />
+        <location filename="../artisanlib/events.py" line="1491" />
+        <location filename="../artisanlib/events.py" line="1477" />
+        <location filename="../artisanlib/events.py" line="1463" />
+        <location filename="../artisanlib/events.py" line="1448" />
+        <location filename="../artisanlib/events.py" line="1435" />
         <source>Display the button during roast</source>
         <translation>Показувати кнопку під час смаження</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1604" />
-        <location filename="../artisanlib/events.py" line="1592" />
-        <location filename="../artisanlib/events.py" line="1553" />
-        <location filename="../artisanlib/events.py" line="1542" />
+        <location filename="../artisanlib/events.py" line="1609" />
+        <location filename="../artisanlib/events.py" line="1597" />
+        <location filename="../artisanlib/events.py" line="1558" />
+        <location filename="../artisanlib/events.py" line="1547" />
+        <location filename="../artisanlib/events.py" line="1535" />
+        <location filename="../artisanlib/events.py" line="1521" />
+        <location filename="../artisanlib/events.py" line="1507" />
+        <location filename="../artisanlib/events.py" line="1493" />
+        <location filename="../artisanlib/events.py" line="1479" />
+        <location filename="../artisanlib/events.py" line="1465" />
+        <location filename="../artisanlib/events.py" line="1451" />
+        <location filename="../artisanlib/events.py" line="1437" />
+        <source>Action type to fire when the button is clicked</source>
+        <translation>Тип дії, яка запускається після натискання кнопки</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1618" />
+        <location filename="../artisanlib/events.py" line="1606" />
+        <location filename="../artisanlib/events.py" line="1567" />
+        <location filename="../artisanlib/events.py" line="1556" />
+        <location filename="../artisanlib/events.py" line="1544" />
         <location filename="../artisanlib/events.py" line="1530" />
         <location filename="../artisanlib/events.py" line="1516" />
         <location filename="../artisanlib/events.py" line="1502" />
@@ -21395,43 +21432,26 @@ has to be reduced by 4 times.</source>
         <location filename="../artisanlib/events.py" line="1474" />
         <location filename="../artisanlib/events.py" line="1460" />
         <location filename="../artisanlib/events.py" line="1446" />
-        <location filename="../artisanlib/events.py" line="1432" />
-        <source>Action type to fire when the button is clicked</source>
-        <translation>Тип дії, яка запускається після натискання кнопки</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1613" />
-        <location filename="../artisanlib/events.py" line="1601" />
-        <location filename="../artisanlib/events.py" line="1562" />
-        <location filename="../artisanlib/events.py" line="1551" />
-        <location filename="../artisanlib/events.py" line="1539" />
-        <location filename="../artisanlib/events.py" line="1525" />
-        <location filename="../artisanlib/events.py" line="1511" />
-        <location filename="../artisanlib/events.py" line="1497" />
-        <location filename="../artisanlib/events.py" line="1483" />
-        <location filename="../artisanlib/events.py" line="1469" />
-        <location filename="../artisanlib/events.py" line="1455" />
-        <location filename="../artisanlib/events.py" line="1441" />
         <source>Event action command</source>
         <translation>Команда дії події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1565" />
+        <location filename="../artisanlib/events.py" line="1570" />
         <source>Sampling action type</source>
         <translation>Тип дії вибірки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1577" />
+        <location filename="../artisanlib/events.py" line="1582" />
         <source>Sampling action command</source>
         <translation>Команда дії вибірки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1579" />
+        <location filename="../artisanlib/events.py" line="1584" />
         <source>Run the sampling action synchronously ({}) every sampling interval or select a repating time interval to run it asynchronously while sampling</source>
         <translation>Виконуйте дію вибірки синхронно ({}) з кожним інтервалом вибірки або виберіть часовий інтервал повторення, щоб виконувати її асинхронно під час вибірки</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1657" />
+        <location filename="../artisanlib/events.py" line="1662" />
         <source>Undoing of event markers by pressing the corresponding main event button again</source>
         <translation>Скасування маркерів подій повторним натисканням відповідної кнопки основної події</translation>
     </message>
@@ -21546,7 +21566,7 @@ specified by the lookahead</source>
         <translation>При нарощуванні/збільшенні значення нарощування береться з позитивним часовим зміщенням, заданим попереднім переглядом.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roest.py" line="488" />
+        <location filename="../artisanlib/roest.py" line="486" />
         <source>Update machines</source>
         <translation>Оновлення машин</translation>
     </message>
@@ -22284,292 +22304,292 @@ Unchecked: Fits a smooth spline to preserve curve shape.</source>
         <translation>Кількість контрольних точок для підбору шліців</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="709" />
+        <location filename="../artisanlib/main.py" line="710" />
         <source>Connect to plus service</source>
         <translation>Підключіться до послуги плюс</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="710" />
+        <location filename="../artisanlib/main.py" line="711" />
         <source>Subscription</source>
         <translation>Підписка</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="712" />
+        <location filename="../artisanlib/main.py" line="713" />
         <source>View Dashboard</source>
         <translation>Переглянути інформаційну панель</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Reset original view / activate follow mode</source>
         <translation>Скинути оригінальний вигляд / активувати режим слідкування</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back to  previous view</source>
         <translation>Назад до попереднього перегляду</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward to next view</source>
         <translation>Перейти до наступного перегляду</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan axes with left mouse, zoom with right</source>
         <translation>Панорамування лівою кнопкою миші, масштабування правою</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom to rectangle</source>
         <translation>Збільшити до прямокутника</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="795" />
+        <location filename="../artisanlib/main.py" line="796" />
         <source>Line styles</source>
         <translation>Стилі ліній</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="806" />
+        <location filename="../artisanlib/main.py" line="807" />
         <source>View graph</source>
         <translation>Переглянути графік</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="809" />
+        <location filename="../artisanlib/main.py" line="810" />
         <source>View dashboard</source>
         <translation>Переглянути інформаційну панель</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13366" />
-        <location filename="../artisanlib/main.py" line="2869" />
+        <location filename="../artisanlib/canvas.py" line="13378" />
+        <location filename="../artisanlib/main.py" line="2870" />
         <source>Start monitoring</source>
         <translation>Почніть моніторинг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2881" />
+        <location filename="../artisanlib/main.py" line="2882" />
         <source>Start recording</source>
         <translation>Почніть запис</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2893" />
+        <location filename="../artisanlib/main.py" line="2894" />
         <source>Reset</source>
         <translation>Скинути</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2930" />
+        <location filename="../artisanlib/main.py" line="2931" />
         <source>Charge</source>
         <translation>Зарядити</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2935" />
+        <location filename="../artisanlib/main.py" line="2936" />
         <source>First Crack Start</source>
         <translation>Перший Crack Start</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2939" />
+        <location filename="../artisanlib/main.py" line="2940" />
         <source>First Crack End</source>
         <translation>Перший Crack End</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2943" />
+        <location filename="../artisanlib/main.py" line="2944" />
         <source>Second Crack Start</source>
         <translation>Другий старт крека</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2947" />
+        <location filename="../artisanlib/main.py" line="2948" />
         <source>Second Crack End</source>
         <translation>Другий крак</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2952" />
+        <location filename="../artisanlib/main.py" line="2953" />
         <source>Drop</source>
         <translation>Падіння</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2957" />
+        <location filename="../artisanlib/main.py" line="2958" />
         <source>Event</source>
         <translation>Подія</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2964" />
+        <location filename="../artisanlib/main.py" line="2965" />
         <source>Increases the current SV value by 5</source>
         <translation>Збільшує поточне значення SV на 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2968" />
+        <location filename="../artisanlib/main.py" line="2969" />
         <source>Increases the current SV value by 10</source>
         <translation>Збільшує поточне значення SV на 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2972" />
+        <location filename="../artisanlib/main.py" line="2973" />
         <source>Increases the current SV value by 20</source>
         <translation>Збільшує поточне значення SV на 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2976" />
+        <location filename="../artisanlib/main.py" line="2977" />
         <source>Decreases the current SV value by 20</source>
         <translation>Зменшує поточне значення SV на 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2980" />
+        <location filename="../artisanlib/main.py" line="2981" />
         <source>Decreases the current SV value by 10</source>
         <translation>Зменшує поточне значення SV на 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2984" />
+        <location filename="../artisanlib/main.py" line="2985" />
         <source>Decreases the current SV value by 5</source>
         <translation>Зменшує поточне значення SV на 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3014" />
+        <location filename="../artisanlib/main.py" line="3015" />
         <source>Dry End</source>
         <translation>Сухий кінець</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3019" />
+        <location filename="../artisanlib/main.py" line="3020" />
         <source>Cool End</source>
         <translation>Крутий кінець</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3070" />
+        <location filename="../artisanlib/main.py" line="3071" />
         <source>Timer</source>
         <translation>Таймер</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3071" />
+        <location filename="../artisanlib/main.py" line="3072" />
         <source>ET Temperature</source>
         <translation>ET Температура</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3072" />
+        <location filename="../artisanlib/main.py" line="3073" />
         <source>BT Temperature</source>
         <translation>Температура BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3073" />
+        <location filename="../artisanlib/main.py" line="3074" />
         <source>ET/time (degrees/min)</source>
         <translation>ET/час (градуси/хв)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3074" />
+        <location filename="../artisanlib/main.py" line="3075" />
         <source>BT/time (degrees/min)</source>
         <translation>BT/час (градуси/хв)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3075" />
+        <location filename="../artisanlib/main.py" line="3076" />
         <source>Value of SV in PID</source>
         <translation>Значення SV у PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3076" />
+        <location filename="../artisanlib/main.py" line="3077" />
         <source>PID power %</source>
         <translation>Потужність PID %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3184" />
+        <location filename="../artisanlib/main.py" line="3185" />
         <source>Number of events found</source>
         <translation>Кількість знайдених подій</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3199" />
+        <location filename="../artisanlib/main.py" line="3200" />
         <source>Type of event</source>
         <translation>Тип події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3207" />
+        <location filename="../artisanlib/main.py" line="3208" />
         <source>Value of event</source>
         <translation>Цінність події</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3220" />
+        <location filename="../artisanlib/main.py" line="3221" />
         <source>Updates the event</source>
         <translation>Оновлює подію</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3555" />
+        <location filename="../artisanlib/main.py" line="3556" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE</source>
         <translation>Фазові РК-дисплеї: клацніть правою кнопкою миші для циклічного переходу між ЧАСОМ, ВІДСОТКАМИ та ТЕМПЕРАТУРНИМ РЕЖИМОМ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5105" />
+        <location filename="../artisanlib/main.py" line="5107" />
         <source>Syncing with the artisan platform</source>
         <translation>Синхронізація з платформою Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5114" />
-        <location filename="../artisanlib/main.py" line="5108" />
+        <location filename="../artisanlib/main.py" line="5116" />
+        <location filename="../artisanlib/main.py" line="5110" />
         <source>Disconnect from the artisan platform</source>
         <translation>Відключитися від платформи для ремісників</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5111" />
+        <location filename="../artisanlib/main.py" line="5113" />
         <source>Upload to the artisan platform</source>
         <translation>Завантажити на платформу ремісників</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7904" />
+        <location filename="../artisanlib/main.py" line="7903" />
         <source>Phase LCDs
 Currently in ALL FINISHING MODE</source>
         <translation>Фазові РКД
 Зараз у РЕЖИМІ ВСІЙ ОБРОБКИ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="7940" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TIME MODE</source>
         <translation>Фазові РК-дисплеї: клацніть правою кнопкою миші для циклічного переходу між ЧАСОМ, ВІДСОТКАМИ та ТЕМПЕРАТУРНИМ РЕЖИМОМ
 Зараз у режимі ЧАС</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7959" />
+        <location filename="../artisanlib/main.py" line="7958" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in PERCENTAGE MODE</source>
         <translation>Фазові РК-дисплеї: клацніть правою кнопкою миші для циклічного переходу між ЧАСОМ, ВІДСОТКАМИ та ТЕМПЕРАТУРНИМ РЕЖИМОМ
 Зараз у ПРОЦЕНТНОМУ РЕЖИМІ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7972" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TEMP MODE</source>
         <translation>Фазові РК-дисплеї: клацніть правою кнопкою миші для циклічного переходу між ЧАСОМ, ВІДСОТКАМИ та ТЕМПЕРАТУРНИМ РЕЖИМОМ
 Зараз у ТЕМПЕРАТУРНОМУ РЕЖИМІ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25747" />
+        <location filename="../artisanlib/main.py" line="25762" />
         <source>Set background image</source>
         <translation>Встановити фонове зображення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25748" />
+        <location filename="../artisanlib/main.py" line="25763" />
         <source>Remove background image</source>
         <translation>Видалити фонове зображення</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26963" />
+        <location filename="../artisanlib/main.py" line="26978" />
         <source>&lt;b&gt;Label&lt;/b&gt;= </source>
         <translation>&lt;b&gt;Мітка&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26964" />
+        <location filename="../artisanlib/main.py" line="26979" />
         <source>&lt;b&gt;Description &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Опис &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26965" />
+        <location filename="../artisanlib/main.py" line="26980" />
         <source>&lt;b&gt;Type &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Тип &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26967" />
+        <location filename="../artisanlib/main.py" line="26982" />
         <source>&lt;b&gt;Value &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Значення &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26969" />
+        <location filename="../artisanlib/main.py" line="26984" />
         <source>&lt;b&gt;Documentation &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Документація &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26970" />
+        <location filename="../artisanlib/main.py" line="26985" />
         <source>&lt;b&gt;Button# &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Кнопка № &lt;/b&gt;=</translation>
     </message>
@@ -22752,12 +22772,12 @@ enabling the addition of more batches</source>
         <translation>Приклад: 100 + х</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13178" />
+        <location filename="../artisanlib/canvas.py" line="13190" />
         <source>Stop monitoring</source>
         <translation>Припинити моніторинг</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14015" />
+        <location filename="../artisanlib/canvas.py" line="14027" />
         <source>Stop recording</source>
         <translation>Зупинити запис</translation>
     </message>
@@ -22830,26 +22850,6 @@ enabling the addition of more batches</source>
         <location filename="../artisanlib/cup_profile.py" line="163" />
         <source>Graph aspect ratio</source>
         <translation>Співвідношення сторін графіка</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="204" />
-        <source>add a component</source>
-        <translation>додати компонент</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2320" />
-        <source>Update schedule</source>
-        <translation>Розклад оновлення</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2323" />
-        <source>Open scale task display green</source>
-        <translation>Відкрити масштаб завдання дисплей зелений</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2326" />
-        <source>Open scale task display roasted</source>
-        <translation>Відкритий масштаб завдання дисплей смажений</translation>
     </message>
     <message>
         <source>ON/OFF logs serial communication</source>

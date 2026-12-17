@@ -1486,6 +1486,7 @@ class Dashboard(QWidget):
         self.ui.weightinedit.setText(f'{float2floatWeightVolume(new_weight_in):g}')
         self.aw.qmc.weight = (new_weight_in,new_weight_out,weightUnit)
         self.weightin_edited()
+        self.aw.weight_unit_changed()
 
     @pyqtSlot(int)
     def recent_files_index_changed(self, i:int) -> None:

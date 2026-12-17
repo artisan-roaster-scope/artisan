@@ -1123,8 +1123,8 @@ class WeightManager(QObject): # pyright:ignore[reportGeneralTypeIssues]
             last_stable_weight = self.scale2_last_stable_weight
         step = stable_weight - last_stable_weight
 
-#        _log.debug("PRINT self.scale1_last_stable_weight: %s",self.scale1_last_stable_weight)
-#        _log.debug("PRINT self.scale2_last_stable_weight: %s",self.scale2_last_stable_weight)
+#        _log.debug('PRINT self.scale1_last_stable_weight: %s',self.scale1_last_stable_weight)
+#        _log.debug('PRINT self.scale2_last_stable_weight: %s',self.scale2_last_stable_weight)
 #        _log.debug('PRINT scale_stable_weight_changed(%s,%s) => step: %s', scale_nr, stable_weight, step)
 
         if abs(step) <= self.MIN_STABLE_WIGHT_CHANGE:
@@ -1821,13 +1821,19 @@ class WeightManager(QObject): # pyright:ignore[reportGeneralTypeIssues]
         self.scale_manager.scale2_tare_pressed_signal.connect(self.scale2_tare_pressed_slot)
         self.scale_manager.connect_all_signal.emit(self.aw.qmc.device_logging)
         _log.debug('BatchManager started')
+        self.scale1_last_stable_weight = 0
+        self.scale2_last_stable_weight = 0
         self.scale_manager.tare_scale1_signal.emit()
         self.scale_manager.tare_scale2_signal.emit()
+        # register available scales
+        self.scales_available()
 
     def stop(self) -> None:
         self.reset()
         self.sm_green.send('reset')
         self.sm_roasted.send('reset')
+        self.sm_green.send('unavailable')
+        self.sm_roasted.send('unavailable')
         # disconnect scale manager signals
         try:
             # disconnect can fail if not connected

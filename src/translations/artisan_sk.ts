@@ -14,42 +14,42 @@
         <translation>Licencia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24725" />
+        <location filename="../artisanlib/main.py" line="24740" />
         <source>There was a problem retrieving the latest version information.  Please check your Internet connection, try again later, or check manually.</source>
         <translation>Nepodarilo sa získať informácie o najnovšej verzii.  Skontrolujte pripojenie na internet, skúste to neskôr alebo to overte ručne.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24737" />
+        <location filename="../artisanlib/main.py" line="24752" />
         <source>A new release is available.</source>
         <translation>K dispozícii je nová verzia.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24739" />
+        <location filename="../artisanlib/main.py" line="24754" />
         <source>Show Change list</source>
         <translation>Zobraziť zoznam zmien</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24741" />
+        <location filename="../artisanlib/main.py" line="24756" />
         <source>Download Release</source>
         <translation>Stiahnuť verziu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24743" />
+        <location filename="../artisanlib/main.py" line="24758" />
         <source>You are using the latest release.</source>
         <translation>Používate najnovšiu verziu.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You are using a beta continuous build.</source>
         <translation>Používate priebežné beta zostavenie.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24745" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>You will see a notice here once a new official release is available.</source>
         <translation>Keď bude k dispozícii nová oficiálna verzia, zobrazí sa tu upozornenie.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24758" />
+        <location filename="../artisanlib/main.py" line="24773" />
         <source>Update status</source>
         <translation>Stav aktualizácie</translation>
     </message>
@@ -68,13 +68,13 @@
 </context><context>
     <name>AddlInfo</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11531" />
+        <location filename="../artisanlib/canvas.py" line="11537" />
         <location filename="../artisanlib/statistics.py" line="213" />
         <source>Roast of the Day</source>
         <translation>Praženie dňa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11608" />
+        <location filename="../artisanlib/canvas.py" line="11614" />
         <location filename="../artisanlib/statistics.py" line="218" />
         <source>Screen Size</source>
         <translation>Veľkosť zrna (screen)</translation>
@@ -90,90 +90,141 @@
         <translation>Vlhkosť zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11626" />
+        <location filename="../artisanlib/canvas.py" line="11632" />
         <location filename="../artisanlib/statistics.py" line="221" />
         <source>Batch Size</source>
         <translation>Veľkosť várky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11634" />
+        <location filename="../artisanlib/canvas.py" line="11640" />
         <location filename="../artisanlib/statistics.py" line="222" />
         <source>Density Roasted</source>
         <translation>Hustota praženej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11638" />
+        <location filename="../artisanlib/canvas.py" line="11644" />
         <location filename="../artisanlib/statistics.py" line="223" />
         <source>Moisture Roasted</source>
         <translation>Vlhkosť praženej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11642" />
+        <location filename="../artisanlib/canvas.py" line="11648" />
         <location filename="../artisanlib/statistics.py" line="224" />
         <source>Ground Color</source>
         <translation>Farba mletej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11646" />
+        <location filename="../artisanlib/canvas.py" line="11652" />
         <location filename="../artisanlib/statistics.py" line="225" />
         <source>Energy</source>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11652" />
+        <location filename="../artisanlib/canvas.py" line="11658" />
         <location filename="../artisanlib/statistics.py" line="226" />
         <source>CO2</source>
         <translation>CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11684" />
+        <location filename="../artisanlib/canvas.py" line="11690" />
         <location filename="../artisanlib/statistics.py" line="232" />
         <source>Weight Roasted</source>
         <translation>Hmotnosť pražená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11688" />
+        <location filename="../artisanlib/canvas.py" line="11694" />
         <location filename="../artisanlib/statistics.py" line="233" />
         <source>Weight Loss</source>
         <translation>Úbytok hmotnosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11571" />
+        <location filename="../artisanlib/canvas.py" line="11577" />
         <source>From</source>
         <translation>Od</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11572" />
+        <location filename="../artisanlib/canvas.py" line="11578" />
         <source>Bottom</source>
         <translation>Dno</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11657" />
+        <location filename="../artisanlib/canvas.py" line="11663" />
         <source>AUC</source>
         <translation>AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11745" />
+        <location filename="../artisanlib/canvas.py" line="11751" />
         <source>Defects Weight</source>
         <translation>Hmotnosť defektov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11750" />
+        <location filename="../artisanlib/canvas.py" line="11756" />
         <source>Defects Loss</source>
         <translation>Strata defektmi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11755" />
+        <location filename="../artisanlib/canvas.py" line="11761" />
         <source>Yield</source>
         <translation>Výťažnosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11761" />
+        <location filename="../artisanlib/canvas.py" line="11767" />
         <source>Total Loss</source>
         <translation>Celková strata</translation>
     </message>
 </context><context>
     <name>Button</name>
+    <message>
+        <location filename="../artisanlib/transposer.py" line="147" />
+        <location filename="../artisanlib/designer.py" line="296" />
+        <location filename="../artisanlib/roast_properties.py" line="6110" />
+        <location filename="../artisanlib/events.py" line="4143" />
+        <location filename="../artisanlib/events.py" line="1316" />
+        <location filename="../plus/blend.py" line="147" />
+        <source>Apply</source>
+        <translation>Použiť</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1248" />
+        <location filename="../artisanlib/dialogs.py" line="981" />
+        <location filename="../artisanlib/dialogs.py" line="916" />
+        <location filename="../artisanlib/dialogs.py" line="827" />
+        <location filename="../artisanlib/dialogs.py" line="761" />
+        <location filename="../artisanlib/dialogs.py" line="656" />
+        <location filename="../artisanlib/dialogs.py" line="617" />
+        <location filename="../artisanlib/dialogs.py" line="123" />
+        <location filename="../artisanlib/comm.py" line="228" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3181" />
+        <location filename="../plus/blend.py" line="165" />
+        <source>Cancel</source>
+        <translation>Zrušiť</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2012" />
+        <source>CREATE SCHEDULE</source>
+        <translation>VYTVORIŤ PLÁN</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dialogs.py" line="1570" />
+        <location filename="../artisanlib/dialogs.py" line="1247" />
+        <location filename="../artisanlib/dialogs.py" line="655" />
+        <location filename="../artisanlib/dialogs.py" line="606" />
+        <location filename="../artisanlib/dialogs.py" line="195" />
+        <location filename="../artisanlib/dialogs.py" line="122" />
+        <location filename="../artisanlib/comm.py" line="227" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2029" />
+        <location filename="../artisanlib/pid_dialogs.py" line="991" />
+        <location filename="../plus/schedule.py" line="2390" />
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="321" />
+        <location filename="../plus/schedule.py" line="2481" />
+        <source>LOGIN TO UNLOCK</source>
+        <translation>PRIHLÁSIŤ SA A ODOMKNÚŤ</translation>
+    </message>
     <message>
         <location filename="../artisanlib/colors.py" line="594" />
         <location filename="../artisanlib/designer.py" line="304" />
@@ -211,7 +262,7 @@
         <location filename="../artisanlib/dialogs.py" line="1232" />
         <location filename="../artisanlib/statistics.py" line="304" />
         <location filename="../artisanlib/roast_properties.py" line="794" />
-        <location filename="../artisanlib/events.py" line="723" />
+        <location filename="../artisanlib/events.py" line="728" />
         <location filename="../artisanlib/comparator.py" line="1006" />
         <location filename="../artisanlib/wheels.py" line="162" />
         <source>Add</source>
@@ -224,7 +275,7 @@
         <location filename="../artisanlib/dialogs.py" line="1237" />
         <location filename="../artisanlib/statistics.py" line="312" />
         <location filename="../artisanlib/roast_properties.py" line="800" />
-        <location filename="../artisanlib/events.py" line="731" />
+        <location filename="../artisanlib/events.py" line="736" />
         <location filename="../artisanlib/comparator.py" line="1012" />
         <location filename="../artisanlib/wheels.py" line="169" />
         <source>Delete</source>
@@ -259,12 +310,12 @@
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1309" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4807" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3235" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3230" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2778" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2121" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4808" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3236" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3231" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2779" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2122" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2120" />
         <location filename="../artisanlib/pid_dialogs.py" line="483" />
         <location filename="../artisanlib/pid_dialogs.py" line="323" />
         <source>Set</source>
@@ -275,8 +326,8 @@
         <location filename="../artisanlib/curves.py" line="1485" />
         <location filename="../artisanlib/dashboard.py" line="354" />
         <location filename="../artisanlib/background.py" line="95" />
-        <location filename="../artisanlib/events.py" line="804" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2903" />
+        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2904" />
         <location filename="../artisanlib/pid_dialogs.py" line="961" />
         <source>Load</source>
         <translation>Načítať</translation>
@@ -285,26 +336,11 @@
         <location filename="../artisanlib/alarms.py" line="137" />
         <location filename="../artisanlib/dialogs.py" line="826" />
         <location filename="../artisanlib/dialogs.py" line="753" />
-        <location filename="../artisanlib/events.py" line="799" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2908" />
+        <location filename="../artisanlib/events.py" line="804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2909" />
         <location filename="../artisanlib/pid_dialogs.py" line="968" />
         <source>Save</source>
         <translation>Uložiť</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2390" />
-        <location filename="../artisanlib/dialogs.py" line="1570" />
-        <location filename="../artisanlib/dialogs.py" line="1247" />
-        <location filename="../artisanlib/dialogs.py" line="655" />
-        <location filename="../artisanlib/dialogs.py" line="606" />
-        <location filename="../artisanlib/dialogs.py" line="195" />
-        <location filename="../artisanlib/dialogs.py" line="122" />
-        <location filename="../artisanlib/comm.py" line="227" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2928" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2028" />
-        <location filename="../artisanlib/pid_dialogs.py" line="991" />
-        <source>OK</source>
-        <translation>OK</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="993" />
@@ -322,224 +358,209 @@
         <translation>RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2017" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2018" />
         <source>Read Ra/So values</source>
         <translation>Načítať hodnoty Ra/So</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2924" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2925" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2020" />
         <source>RampSoak ON</source>
         <translation>RampSoak ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2926" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2021" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2927" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2022" />
         <source>RampSoak OFF</source>
         <translation>RampSoak VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2929" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2023" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2930" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2024" />
         <source>PID OFF</source>
         <translation>PID VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2931" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2025" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2932" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2026" />
         <source>PID ON</source>
         <translation>PID ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2039" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2040" />
         <source>Write SV</source>
         <translation>Zapísať SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2050" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2051" />
         <source>Read SV</source>
         <translation>Načítať SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2068" />
         <source>Set p</source>
         <translation>Nastaviť p</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2069" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2070" />
         <source>Set i</source>
         <translation>Nastaviť i</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2071" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2072" />
         <source>Set d</source>
         <translation>Nastaviť d</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3176" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2087" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3177" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2088" />
         <source>Autotune ON</source>
         <translation>Autotuning ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3178" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2089" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3179" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2090" />
         <source>Autotune OFF</source>
         <translation>Autotuning VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2091" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2092" />
         <source>Read PID Values</source>
         <translation>Načítať hodnoty PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4885" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3245" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3240" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2125" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2123" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3241" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2126" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2124" />
         <source>Read</source>
         <translation>Načítať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3258" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3259" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2136" />
         <source>Set ET PID to 1 decimal point</source>
         <translation>Nastaviť ET PID na 1 desatinné miesto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3260" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2137" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2138" />
         <source>Set BT PID to 1 decimal point</source>
         <translation>Nastaviť BT PID na 1 desatinné miesto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2914" />
         <source>Write All</source>
         <translation>Zapísať všetko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2920" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2921" />
         <source>Read RS values</source>
         <translation>Načítať hodnoty RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2922" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2923" />
         <source>Write RS values</source>
         <translation>Zapísať hodnoty RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3000" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3001" />
         <source>Write SV1</source>
         <translation>Zapísať SV1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3003" />
         <source>Write SV2</source>
         <translation>Zapísať SV2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3004" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3005" />
         <source>Write SV3</source>
         <translation>Zapísať SV3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3007" />
         <source>Write SV4</source>
         <translation>Zapísať SV4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3008" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3009" />
         <source>Write SV5</source>
         <translation>Zapísať SV5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3010" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3011" />
         <source>Write SV6</source>
         <translation>Zapísať SV6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3013" />
         <source>Write SV7</source>
         <translation>Zapísať SV7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3083" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3084" />
         <source>Read SV (7-0)</source>
         <translation>Načítať SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3085" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3086" />
         <source>Write SV (7-0)</source>
         <translation>Zapísať SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3158" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3159" />
         <source>pid 1</source>
         <translation>pid 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3161" />
         <source>pid 2</source>
         <translation>pid 2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3162" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3163" />
         <source>pid 3</source>
         <translation>pid 3</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3164" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3165" />
         <source>pid 4</source>
         <translation>pid 4</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3166" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3167" />
         <source>pid 5</source>
         <translation>pid 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3169" />
         <source>pid 6</source>
         <translation>pid 6</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3170" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3171" />
         <source>pid 7</source>
         <translation>pid 7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3172" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3173" />
         <source>Read PIDs</source>
         <translation>Načítať PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3174" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3175" />
         <source>Write PIDs</source>
         <translation>Zapísať PID</translation>
     </message>
     <message>
-        <location filename="../plus/blend.py" line="165" />
-        <location filename="../artisanlib/dialogs.py" line="1248" />
-        <location filename="../artisanlib/dialogs.py" line="981" />
-        <location filename="../artisanlib/dialogs.py" line="916" />
-        <location filename="../artisanlib/dialogs.py" line="827" />
-        <location filename="../artisanlib/dialogs.py" line="761" />
-        <location filename="../artisanlib/dialogs.py" line="656" />
-        <location filename="../artisanlib/dialogs.py" line="617" />
-        <location filename="../artisanlib/dialogs.py" line="123" />
-        <location filename="../artisanlib/comm.py" line="228" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3180" />
-        <source>Cancel</source>
-        <translation>Zrušiť</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3262" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3263" />
         <source>Set ET PID to MM:SS time units</source>
         <translation>Nastaviť čas ET PID v jednotkách MM:SS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4886" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4887" />
         <source>Write</source>
         <translation>Zapísať</translation>
     </message>
@@ -551,9 +572,9 @@
         <location filename="../artisanlib/curves.py" line="933" />
         <location filename="../artisanlib/roast_properties.py" line="3008" />
         <location filename="../artisanlib/ports.py" line="854" />
-        <location filename="../artisanlib/events.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="754" />
-        <location filename="../artisanlib/events.py" line="279" />
+        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="759" />
+        <location filename="../artisanlib/events.py" line="284" />
         <location filename="../artisanlib/autosave.py" line="96" />
         <source>Help</source>
         <translation>Pomocník</translation>
@@ -574,36 +595,26 @@
         <location filename="../artisanlib/roast_properties.py" line="806" />
         <location filename="../artisanlib/background.py" line="248" />
         <location filename="../artisanlib/background.py" line="229" />
-        <location filename="../artisanlib/events.py" line="716" />
+        <location filename="../artisanlib/events.py" line="721" />
         <source>Copy table</source>
         <translation>Kopírovať tabuľku</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="108" />
         <location filename="../artisanlib/statistics.py" line="320" />
-        <location filename="../artisanlib/events.py" line="739" />
+        <location filename="../artisanlib/events.py" line="744" />
         <source>Insert</source>
         <translation>Vložiť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="771" />
+        <location filename="../artisanlib/events.py" line="776" />
         <source>Store Palette</source>
         <translation>Uložiť paletu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="776" />
+        <location filename="../artisanlib/events.py" line="781" />
         <source>Activate Palette</source>
         <translation>Aktivovať paletu</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="147" />
-        <location filename="../artisanlib/transposer.py" line="147" />
-        <location filename="../artisanlib/designer.py" line="296" />
-        <location filename="../artisanlib/roast_properties.py" line="6110" />
-        <location filename="../artisanlib/events.py" line="4132" />
-        <location filename="../artisanlib/events.py" line="1311" />
-        <source>Apply</source>
-        <translation>Použiť</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="384" />
@@ -694,7 +705,7 @@
         <translation>výťažnosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3217" />
+        <location filename="../artisanlib/main.py" line="3218" />
         <location filename="../artisanlib/roast_properties.py" line="1328" />
         <source>Update</source>
         <translation>Aktualizovať</translation>
@@ -710,12 +721,6 @@
         <location filename="../artisanlib/dashboard.py" line="318" />
         <source>Compare</source>
         <translation>Porovnať</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2481" />
-        <location filename="../artisanlib/dashboard.py" line="321" />
-        <source>LOGIN TO UNLOCK</source>
-        <translation>PRIHLÁSIŤ SA A ODOMKNÚŤ</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="356" />
@@ -857,117 +862,117 @@ Extra Device</source>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="192" />
-        <location filename="../artisanlib/main.py" line="2373" />
+        <location filename="../artisanlib/main.py" line="2374" />
         <source>Text</source>
         <translation>Text</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13368" />
-        <location filename="../artisanlib/canvas.py" line="7845" />
-        <location filename="../artisanlib/main.py" line="2868" />
+        <location filename="../artisanlib/canvas.py" line="13380" />
+        <location filename="../artisanlib/canvas.py" line="7851" />
+        <location filename="../artisanlib/main.py" line="2869" />
         <source>ON</source>
         <translation>ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14118" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
-        <location filename="../artisanlib/canvas.py" line="7851" />
-        <location filename="../artisanlib/main.py" line="2880" />
+        <location filename="../artisanlib/canvas.py" line="14130" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
+        <location filename="../artisanlib/canvas.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="2881" />
         <source>START</source>
         <translation>ŠTART</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2892" />
+        <location filename="../artisanlib/main.py" line="2893" />
         <source>RESET</source>
         <translation>RESET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2902" />
+        <location filename="../artisanlib/main.py" line="2903" />
         <source>CONTROL</source>
         <translation>OVLÁDANIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2929" />
+        <location filename="../artisanlib/main.py" line="2930" />
         <source>CHARGE</source>
         <translation>NÁSYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2934" />
+        <location filename="../artisanlib/main.py" line="2935" />
         <source>FC
 START</source>
         <translation>1. CRACK
 ZAČIATOK</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2938" />
+        <location filename="../artisanlib/main.py" line="2939" />
         <source>FC
 END</source>
         <translation>1. CRACK
 KONIEC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2942" />
+        <location filename="../artisanlib/main.py" line="2943" />
         <source>SC
 START</source>
         <translation>2. CRACK
 ZAČIATOK</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2946" />
+        <location filename="../artisanlib/main.py" line="2947" />
         <source>SC
 END</source>
         <translation>2. CRACK
 KONIEC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2951" />
+        <location filename="../artisanlib/main.py" line="2952" />
         <source>DROP</source>
         <translation>VÝSYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2956" />
+        <location filename="../artisanlib/main.py" line="2957" />
         <source>EVENT</source>
         <translation>UDALOSŤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2963" />
+        <location filename="../artisanlib/main.py" line="2964" />
         <source>SV +5</source>
         <translation>SV +5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2967" />
+        <location filename="../artisanlib/main.py" line="2968" />
         <source>SV +10</source>
         <translation>SV +10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2971" />
+        <location filename="../artisanlib/main.py" line="2972" />
         <source>SV +20</source>
         <translation>SV +20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2975" />
+        <location filename="../artisanlib/main.py" line="2976" />
         <source>SV -20</source>
         <translation>SV -20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2979" />
+        <location filename="../artisanlib/main.py" line="2980" />
         <source>SV -10</source>
         <translation>SV -10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2983" />
+        <location filename="../artisanlib/main.py" line="2984" />
         <source>SV -5</source>
         <translation>SV -5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3013" />
+        <location filename="../artisanlib/main.py" line="3014" />
         <source>DRY
 END</source>
         <translation>KONIEC
 SUŠENIA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3018" />
+        <location filename="../artisanlib/main.py" line="3019" />
         <source>COOL
 END</source>
         <translation>KONIEC
@@ -987,25 +992,25 @@ CHLADENIA</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="172" />
-        <location filename="../artisanlib/canvas.py" line="11714" />
+        <location filename="../artisanlib/canvas.py" line="11720" />
         <source>Finishing Phase</source>
         <translation>Fáza vývoja</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="167" />
-        <location filename="../artisanlib/canvas.py" line="11722" />
+        <location filename="../artisanlib/canvas.py" line="11728" />
         <source>Maillard Phase</source>
         <translation>Maillardova fáza</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="162" />
-        <location filename="../artisanlib/canvas.py" line="11729" />
+        <location filename="../artisanlib/canvas.py" line="11735" />
         <source>Drying Phase</source>
         <translation>Fáza sušenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14014" />
-        <location filename="../artisanlib/canvas.py" line="13177" />
+        <location filename="../artisanlib/canvas.py" line="14026" />
+        <location filename="../artisanlib/canvas.py" line="13189" />
         <source>OFF</source>
         <translation>VYP</translation>
     </message>
@@ -1175,11 +1180,6 @@ CHLADENIA</translation>
         <translation>Uložiť PDF</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2012" />
-        <source>CREATE SCHEDULE</source>
-        <translation>VYTVORIŤ PLÁN</translation>
-    </message>
-    <message>
         <source>Activate Palette &gt;&gt;</source>
         <translation type="vanished">Aktivovať paletu &gt;&gt;</translation>
     </message>
@@ -1245,6 +1245,17 @@ CHLADENIA</translation>
     </message>
 </context><context>
     <name>CheckBox</name>
+    <message>
+        <location filename="../artisanlib/curves.py" line="1128" />
+        <location filename="../artisanlib/curves.py" line="1033" />
+        <location filename="../artisanlib/curves.py" line="1027" />
+        <location filename="../artisanlib/curves.py" line="1017" />
+        <location filename="../artisanlib/curves.py" line="999" />
+        <location filename="../artisanlib/background.py" line="74" />
+        <location filename="../plus/schedule.py" line="1605" />
+        <source>Show</source>
+        <translation>Zobraziť</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="187" />
         <source>Expand</source>
@@ -1326,8 +1337,8 @@ CHLADENIA</translation>
         <translation>Načítať zo šablóny</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2971" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2147" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2972" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2148" />
         <source>Follow Template</source>
         <translation>Sledovať šablónu</translation>
     </message>
@@ -1348,65 +1359,65 @@ CHLADENIA</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="75" />
-        <location filename="../artisanlib/events.py" line="306" />
+        <location filename="../artisanlib/events.py" line="311" />
         <source>Annotations</source>
         <translation>Anotácie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="312" />
+        <location filename="../artisanlib/events.py" line="317" />
         <source>Show on {}</source>
         <comment>Show on BT</comment>
         <translation>Zobraziť na {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="319" />
+        <location filename="../artisanlib/events.py" line="324" />
         <source>Snap</source>
         <translation>Prichytiť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="323" />
+        <location filename="../artisanlib/events.py" line="328" />
         <source>Descr.</source>
         <translation>Popis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="597" />
+        <location filename="../artisanlib/events.py" line="602" />
         <source>{} Timer</source>
         <comment>CHARGE Timer</comment>
         <translation>Časovač {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="655" />
+        <location filename="../artisanlib/events.py" line="660" />
         <source>Time Guide</source>
         <translation>Časový sprievodca</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="692" />
+        <location filename="../artisanlib/events.py" line="697" />
         <source>Mark Last Pressed</source>
         <translation>Označiť naposledy stlačené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="696" />
+        <location filename="../artisanlib/events.py" line="701" />
         <source>Tooltips</source>
         <translation>Bublinové tipy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="794" />
+        <location filename="../artisanlib/events.py" line="799" />
         <source>Switch Using Number Keys + Cmd</source>
         <translation>Prepínať číselnými klávesmi + Cmd</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="84" />
-        <location filename="../artisanlib/events.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="1120" />
         <source>Keyboard Control</source>
         <translation>Ovládanie klávesnicou</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1118" />
+        <location filename="../artisanlib/events.py" line="1123" />
         <source>Alternative Layout</source>
         <translation>Alternatívne rozloženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1656" />
+        <location filename="../artisanlib/events.py" line="1661" />
         <source>UNDO</source>
         <translation>SPÄŤ</translation>
     </message>
@@ -1439,17 +1450,6 @@ CHLADENIA</translation>
         <location filename="../artisanlib/ports.py" line="1472" />
         <source>OFF on DROP</source>
         <translation>VYP pri VÝSYPE</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1605" />
-        <location filename="../artisanlib/curves.py" line="1128" />
-        <location filename="../artisanlib/curves.py" line="1033" />
-        <location filename="../artisanlib/curves.py" line="1027" />
-        <location filename="../artisanlib/curves.py" line="1017" />
-        <location filename="../artisanlib/curves.py" line="999" />
-        <location filename="../artisanlib/background.py" line="74" />
-        <source>Show</source>
-        <translation>Zobraziť</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="431" />
@@ -1514,61 +1514,61 @@ CHLADENIA</translation>
         <translation>Zobrazovať vždy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24130" />
+        <location filename="../artisanlib/main.py" line="24145" />
         <location filename="../artisanlib/roast_properties.py" line="1235" />
         <source>Heavy FC</source>
         <translation>Silný 1. crack</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24132" />
+        <location filename="../artisanlib/main.py" line="24147" />
         <location filename="../artisanlib/roast_properties.py" line="1238" />
         <source>Low FC</source>
         <translation>Slabý 1. crack</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24134" />
+        <location filename="../artisanlib/main.py" line="24149" />
         <location filename="../artisanlib/roast_properties.py" line="1241" />
         <source>Light Cut</source>
         <translation>Svetlý stred (light cut)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24136" />
+        <location filename="../artisanlib/main.py" line="24151" />
         <location filename="../artisanlib/roast_properties.py" line="1244" />
         <source>Dark Cut</source>
         <translation>Tmavý stred (dark cut)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24138" />
+        <location filename="../artisanlib/main.py" line="24153" />
         <location filename="../artisanlib/roast_properties.py" line="1247" />
         <source>Drops</source>
         <translation>Kvapky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24140" />
+        <location filename="../artisanlib/main.py" line="24155" />
         <location filename="../artisanlib/roast_properties.py" line="1250" />
         <source>Oily</source>
         <translation>Mastné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24142" />
+        <location filename="../artisanlib/main.py" line="24157" />
         <location filename="../artisanlib/roast_properties.py" line="1253" />
         <source>Uneven</source>
         <translation>Nerovnomerné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24144" />
+        <location filename="../artisanlib/main.py" line="24159" />
         <location filename="../artisanlib/roast_properties.py" line="1255" />
         <source>Tipping</source>
         <translation>Pripálené špičky (tipping)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24146" />
+        <location filename="../artisanlib/main.py" line="24161" />
         <location filename="../artisanlib/roast_properties.py" line="1257" />
         <source>Scorching</source>
         <translation>Pripálenie (scorching)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24148" />
+        <location filename="../artisanlib/main.py" line="24163" />
         <location filename="../artisanlib/roast_properties.py" line="1259" />
         <source>Divots</source>
         <translation>Krátery (divots)</translation>
@@ -1976,32 +1976,32 @@ CHLADENIA</translation>
         <translation>Radiálny</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="976" />
+        <location filename="../artisanlib/alarms.py" line="1006" />
         <location filename="../artisanlib/pid_dialogs.py" line="883" />
         <source>Pop Up</source>
         <translation>Vyskakovacie okno</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="977" />
-        <location filename="../artisanlib/events.py" line="1407" />
-        <location filename="../artisanlib/events.py" line="849" />
-        <location filename="../artisanlib/events.py" line="136" />
+        <location filename="../artisanlib/alarms.py" line="1007" />
+        <location filename="../artisanlib/events.py" line="1412" />
+        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="141" />
         <location filename="../artisanlib/pid_dialogs.py" line="884" />
         <source>Call Program</source>
         <translation>Spustiť program</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="978" />
-        <location filename="../artisanlib/events.py" line="302" />
+        <location filename="../artisanlib/alarms.py" line="1008" />
+        <location filename="../artisanlib/events.py" line="307" />
         <location filename="../artisanlib/pid_dialogs.py" line="885" />
         <source>Event Button</source>
         <translation>Tlačidlo udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="982" />
-        <location filename="../artisanlib/alarms.py" line="981" />
-        <location filename="../artisanlib/alarms.py" line="980" />
-        <location filename="../artisanlib/alarms.py" line="979" />
+        <location filename="../artisanlib/alarms.py" line="1012" />
+        <location filename="../artisanlib/alarms.py" line="1011" />
+        <location filename="../artisanlib/alarms.py" line="1010" />
+        <location filename="../artisanlib/alarms.py" line="1009" />
         <location filename="../artisanlib/pid_dialogs.py" line="889" />
         <location filename="../artisanlib/pid_dialogs.py" line="888" />
         <location filename="../artisanlib/pid_dialogs.py" line="887" />
@@ -2010,297 +2010,297 @@ CHLADENIA</translation>
         <translation>Posuvník</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="983" />
-        <location filename="../artisanlib/alarms.py" line="921" />
+        <location filename="../artisanlib/alarms.py" line="1013" />
+        <location filename="../artisanlib/alarms.py" line="951" />
         <location filename="../artisanlib/pid_dialogs.py" line="890" />
         <source>START</source>
         <translation>ŠTART</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18535" />
-        <location filename="../artisanlib/alarms.py" line="990" />
-        <location filename="../artisanlib/alarms.py" line="930" />
+        <location filename="../artisanlib/canvas.py" line="18552" />
+        <location filename="../artisanlib/alarms.py" line="1020" />
+        <location filename="../artisanlib/alarms.py" line="960" />
         <location filename="../artisanlib/curves.py" line="2262" />
         <location filename="../artisanlib/roast_properties.py" line="4679" />
         <location filename="../artisanlib/roast_properties.py" line="726" />
         <location filename="../artisanlib/background.py" line="1120" />
-        <location filename="../artisanlib/events.py" line="1526" />
+        <location filename="../artisanlib/events.py" line="1531" />
         <location filename="../artisanlib/pid_dialogs.py" line="897" />
         <source>COOL END</source>
         <translation>KONIEC CHLADENIA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="991" />
-        <location filename="../artisanlib/events.py" line="2980" />
+        <location filename="../artisanlib/alarms.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="2985" />
         <location filename="../artisanlib/pid_dialogs.py" line="898" />
         <source>OFF</source>
         <translation>VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="993" />
+        <location filename="../artisanlib/alarms.py" line="1023" />
         <location filename="../artisanlib/pid_dialogs.py" line="900" />
         <source>RampSoak ON</source>
         <translation>RampSoak ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="994" />
+        <location filename="../artisanlib/alarms.py" line="1024" />
         <location filename="../artisanlib/pid_dialogs.py" line="901" />
         <source>RampSoak OFF</source>
         <translation>RampSoak VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="995" />
+        <location filename="../artisanlib/alarms.py" line="1025" />
         <location filename="../artisanlib/pid_dialogs.py" line="902" />
         <source>PID ON</source>
         <translation>PID ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="996" />
+        <location filename="../artisanlib/alarms.py" line="1026" />
         <location filename="../artisanlib/pid_dialogs.py" line="903" />
         <source>PID OFF</source>
         <translation>PID VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="997" />
+        <location filename="../artisanlib/alarms.py" line="1027" />
         <location filename="../artisanlib/pid_dialogs.py" line="904" />
         <source>SV</source>
         <translation>SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12482" />
-        <location filename="../artisanlib/alarms.py" line="998" />
+        <location filename="../artisanlib/main.py" line="12483" />
+        <location filename="../artisanlib/alarms.py" line="1028" />
         <location filename="../artisanlib/pid_dialogs.py" line="905" />
         <source>Playback ON</source>
         <translation>Prehrávanie ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12484" />
-        <location filename="../artisanlib/alarms.py" line="999" />
+        <location filename="../artisanlib/main.py" line="12485" />
+        <location filename="../artisanlib/alarms.py" line="1029" />
         <location filename="../artisanlib/pid_dialogs.py" line="906" />
         <source>Playback OFF</source>
         <translation>Prehrávanie VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1000" />
+        <location filename="../artisanlib/alarms.py" line="1030" />
         <location filename="../artisanlib/pid_dialogs.py" line="907" />
         <source>Set Canvas Color</source>
         <translation>Nastaviť farbu plátna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1001" />
+        <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="908" />
         <source>Reset Canvas Color</source>
         <translation>Obnoviť farbu plátna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1406" />
-        <location filename="../artisanlib/events.py" line="846" />
-        <location filename="../artisanlib/events.py" line="135" />
+        <location filename="../artisanlib/events.py" line="1411" />
+        <location filename="../artisanlib/events.py" line="851" />
+        <location filename="../artisanlib/events.py" line="140" />
         <source>Serial Command</source>
         <translation>Sériový príkaz</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="137" />
+        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="142" />
         <source>Multiple Event</source>
         <translation>Viacnásobná udalosť</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1408" />
-        <location filename="../artisanlib/events.py" line="847" />
-        <location filename="../artisanlib/events.py" line="138" />
-        <source>Modbus Command</source>
-        <translation>Príkaz Modbus</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1409" />
-        <location filename="../artisanlib/events.py" line="848" />
-        <location filename="../artisanlib/events.py" line="139" />
-        <source>DTA Command</source>
-        <translation>Príkaz DTA</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1410" />
-        <location filename="../artisanlib/events.py" line="856" />
-        <location filename="../artisanlib/events.py" line="140" />
-        <source>IO Command</source>
-        <translation>Príkaz IO</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1411" />
-        <location filename="../artisanlib/events.py" line="850" />
-        <location filename="../artisanlib/events.py" line="141" />
-        <source>Hottop Heater</source>
-        <translation>Hottop ohrev</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1412" />
-        <location filename="../artisanlib/events.py" line="851" />
-        <location filename="../artisanlib/events.py" line="142" />
-        <source>Hottop Fan</source>
-        <translation>Hottop ventilátor</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1413" />
         <location filename="../artisanlib/events.py" line="852" />
         <location filename="../artisanlib/events.py" line="143" />
-        <source>Hottop Command</source>
-        <translation>Príkaz Hottop</translation>
+        <source>Modbus Command</source>
+        <translation>Príkaz Modbus</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1414" />
+        <location filename="../artisanlib/events.py" line="853" />
         <location filename="../artisanlib/events.py" line="144" />
-        <source>p-i-d</source>
-        <translation>p-i-d</translation>
+        <source>DTA Command</source>
+        <translation>Príkaz DTA</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1415" />
-        <location filename="../artisanlib/events.py" line="853" />
+        <location filename="../artisanlib/events.py" line="861" />
         <location filename="../artisanlib/events.py" line="145" />
-        <source>Fuji Command</source>
-        <translation>Príkaz Fuji</translation>
+        <source>IO Command</source>
+        <translation>Príkaz IO</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1416" />
-        <location filename="../artisanlib/events.py" line="854" />
+        <location filename="../artisanlib/events.py" line="855" />
         <location filename="../artisanlib/events.py" line="146" />
-        <source>PWM Command</source>
-        <translation>Príkaz PWM</translation>
+        <source>Hottop Heater</source>
+        <translation>Hottop ohrev</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1417" />
-        <location filename="../artisanlib/events.py" line="855" />
+        <location filename="../artisanlib/events.py" line="856" />
         <location filename="../artisanlib/events.py" line="147" />
-        <source>VOUT Command</source>
-        <translation>Príkaz VOUT</translation>
+        <source>Hottop Fan</source>
+        <translation>Hottop ventilátor</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1418" />
         <location filename="../artisanlib/events.py" line="857" />
         <location filename="../artisanlib/events.py" line="148" />
+        <source>Hottop Command</source>
+        <translation>Príkaz Hottop</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1419" />
+        <location filename="../artisanlib/events.py" line="149" />
+        <source>p-i-d</source>
+        <translation>p-i-d</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1420" />
+        <location filename="../artisanlib/events.py" line="858" />
+        <location filename="../artisanlib/events.py" line="150" />
+        <source>Fuji Command</source>
+        <translation>Príkaz Fuji</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1421" />
+        <location filename="../artisanlib/events.py" line="859" />
+        <location filename="../artisanlib/events.py" line="151" />
+        <source>PWM Command</source>
+        <translation>Príkaz PWM</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1422" />
+        <location filename="../artisanlib/events.py" line="860" />
+        <location filename="../artisanlib/events.py" line="152" />
+        <source>VOUT Command</source>
+        <translation>Príkaz VOUT</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1423" />
+        <location filename="../artisanlib/events.py" line="862" />
+        <location filename="../artisanlib/events.py" line="153" />
         <source>S7 Command</source>
         <translation>Príkaz S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1419" />
-        <location filename="../artisanlib/events.py" line="858" />
-        <location filename="../artisanlib/events.py" line="149" />
+        <location filename="../artisanlib/events.py" line="1424" />
+        <location filename="../artisanlib/events.py" line="863" />
+        <location filename="../artisanlib/events.py" line="154" />
         <source>Aillio R1 Heater</source>
         <translation>Aillio R1 ohrev</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1420" />
-        <location filename="../artisanlib/events.py" line="859" />
-        <location filename="../artisanlib/events.py" line="150" />
+        <location filename="../artisanlib/events.py" line="1425" />
+        <location filename="../artisanlib/events.py" line="864" />
+        <location filename="../artisanlib/events.py" line="155" />
         <source>Aillio R1 Fan</source>
         <translation>Aillio R1 ventilátor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1421" />
-        <location filename="../artisanlib/events.py" line="860" />
-        <location filename="../artisanlib/events.py" line="151" />
+        <location filename="../artisanlib/events.py" line="1426" />
+        <location filename="../artisanlib/events.py" line="865" />
+        <location filename="../artisanlib/events.py" line="156" />
         <source>Aillio R1 Drum</source>
         <translation>Aillio R1 bubon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1422" />
-        <location filename="../artisanlib/events.py" line="152" />
+        <location filename="../artisanlib/events.py" line="1427" />
+        <location filename="../artisanlib/events.py" line="157" />
         <source>Aillio R1 Command</source>
         <translation>Príkaz Aillio R1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1423" />
-        <location filename="../artisanlib/events.py" line="861" />
-        <location filename="../artisanlib/events.py" line="153" />
+        <location filename="../artisanlib/events.py" line="1428" />
+        <location filename="../artisanlib/events.py" line="866" />
+        <location filename="../artisanlib/events.py" line="158" />
         <source>Artisan Command</source>
         <translation>Príkaz Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1424" />
-        <location filename="../artisanlib/events.py" line="862" />
-        <location filename="../artisanlib/events.py" line="154" />
+        <location filename="../artisanlib/events.py" line="1429" />
+        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="159" />
         <source>RC Command</source>
         <translation>Príkaz RC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1426" />
-        <location filename="../artisanlib/events.py" line="863" />
-        <location filename="../artisanlib/events.py" line="155" />
+        <location filename="../artisanlib/events.py" line="1431" />
+        <location filename="../artisanlib/events.py" line="868" />
+        <location filename="../artisanlib/events.py" line="160" />
         <source>WebSocket Command</source>
         <translation>Príkaz WebSocket</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="864" />
-        <location filename="../artisanlib/events.py" line="156" />
+        <location filename="../artisanlib/events.py" line="869" />
+        <location filename="../artisanlib/events.py" line="161" />
         <source>Stepper Command</source>
         <translation>Príkaz krokového motora</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="342" />
+        <location filename="../artisanlib/events.py" line="347" />
         <source>Flag</source>
         <translation>Vlajka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="343" />
+        <location filename="../artisanlib/events.py" line="348" />
         <source>Bar</source>
         <translation>Pruh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="344" />
+        <location filename="../artisanlib/events.py" line="349" />
         <source>Step</source>
         <translation>Krok</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="345" />
+        <location filename="../artisanlib/events.py" line="350" />
         <source>Step+</source>
         <translation>Krok+</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="346" />
+        <location filename="../artisanlib/events.py" line="351" />
         <source>Combo</source>
         <translation>Kombinácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Standard</source>
         <translation>Štandardný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="633" />
         <source>Sensitive</source>
         <translation>Citlivý</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="686" />
+        <location filename="../artisanlib/events.py" line="691" />
         <source>tiny</source>
         <translation>drobné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="687" />
+        <location filename="../artisanlib/events.py" line="692" />
         <source>small</source>
         <translation>malé</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="688" />
+        <location filename="../artisanlib/events.py" line="693" />
         <source>large</source>
         <translation>veľké</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2377" />
-        <location filename="../artisanlib/events.py" line="1235" />
+        <location filename="../artisanlib/events.py" line="1240" />
         <source>ET</source>
         <translation>ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2378" />
-        <location filename="../artisanlib/events.py" line="1236" />
+        <location filename="../artisanlib/events.py" line="1241" />
         <source>BT</source>
         <translation>BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="920" />
-        <location filename="../artisanlib/alarms.py" line="889" />
-        <location filename="../artisanlib/events.py" line="2981" />
+        <location filename="../artisanlib/alarms.py" line="950" />
+        <location filename="../artisanlib/alarms.py" line="919" />
+        <location filename="../artisanlib/events.py" line="2986" />
         <source>ON</source>
         <translation>ZAP</translation>
     </message>
@@ -2442,12 +2442,12 @@ CHLADENIA</translation>
         <translation>Hmotnosť zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="923" />
+        <location filename="../artisanlib/alarms.py" line="953" />
         <source>TP</source>
         <translation>TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="931" />
+        <location filename="../artisanlib/alarms.py" line="961" />
         <source>If Alarm</source>
         <translation>Ak alarm</translation>
     </message>
@@ -2567,57 +2567,6 @@ CHLADENIA</translation>
 </context><context>
     <name>Contextual Menu</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18304" />
-        <source>Add point</source>
-        <translation>Pridať bod</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18308" />
-        <source>Remove point</source>
-        <translation>Odstrániť bod</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18314" />
-        <source>Load points</source>
-        <translation>Načítať body</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18318" />
-        <source>Save points</source>
-        <translation>Uložiť body</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18324" />
-        <source>Reset</source>
-        <translation>Resetovať</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="18328" />
-        <source>Config...</source>
-        <translation>Nastavenia...</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19142" />
-        <location filename="../artisanlib/canvas.py" line="18334" />
-        <source>Exit</source>
-        <translation>Ukončiť</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19126" />
-        <source>Add to cupping notes</source>
-        <translation>Pridať do poznámok z cuppingu</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19130" />
-        <source>Add to roasting notes</source>
-        <translation>Pridať do poznámok z praženia</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/canvas.py" line="19136" />
-        <source>Edit</source>
-        <translation>Upraviť</translation>
-    </message>
-    <message>
         <location filename="../plus/schedule.py" line="1579" />
         <source>All batches prepared</source>
         <translation>Všetky várky pripravené</translation>
@@ -2646,6 +2595,57 @@ CHLADENIA</translation>
         <location filename="../plus/schedule.py" line="1609" />
         <source>Hide</source>
         <translation>Skryť</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18321" />
+        <source>Add point</source>
+        <translation>Pridať bod</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18325" />
+        <source>Remove point</source>
+        <translation>Odstrániť bod</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18331" />
+        <source>Load points</source>
+        <translation>Načítať body</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18335" />
+        <source>Save points</source>
+        <translation>Uložiť body</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18341" />
+        <source>Reset</source>
+        <translation>Resetovať</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="18345" />
+        <source>Config...</source>
+        <translation>Nastavenia...</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19159" />
+        <location filename="../artisanlib/canvas.py" line="18351" />
+        <source>Exit</source>
+        <translation>Ukončiť</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19143" />
+        <source>Add to cupping notes</source>
+        <translation>Pridať do poznámok z cuppingu</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19147" />
+        <source>Add to roasting notes</source>
+        <translation>Pridať do poznámok z praženia</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="19153" />
+        <source>Edit</source>
+        <translation>Upraviť</translation>
     </message>
     <message>
         <source>Reset Designer</source>
@@ -3991,98 +3991,98 @@ CHLADENIA</translation>
 </context><context>
     <name>Error Message</name>
     <message>
-        <location filename="../artisanlib/main.py" line="27285" />
-        <location filename="../artisanlib/main.py" line="27248" />
-        <location filename="../artisanlib/main.py" line="27105" />
-        <location filename="../artisanlib/main.py" line="26753" />
-        <location filename="../artisanlib/main.py" line="26683" />
-        <location filename="../artisanlib/main.py" line="26632" />
-        <location filename="../artisanlib/main.py" line="26491" />
-        <location filename="../artisanlib/main.py" line="26335" />
-        <location filename="../artisanlib/main.py" line="26207" />
-        <location filename="../artisanlib/main.py" line="26127" />
-        <location filename="../artisanlib/main.py" line="24113" />
-        <location filename="../artisanlib/main.py" line="23538" />
-        <location filename="../artisanlib/main.py" line="22157" />
-        <location filename="../artisanlib/main.py" line="17394" />
-        <location filename="../artisanlib/main.py" line="14709" />
-        <location filename="../artisanlib/main.py" line="13973" />
+        <location filename="../artisanlib/main.py" line="27300" />
+        <location filename="../artisanlib/main.py" line="27263" />
+        <location filename="../artisanlib/main.py" line="27120" />
+        <location filename="../artisanlib/main.py" line="26768" />
+        <location filename="../artisanlib/main.py" line="26698" />
+        <location filename="../artisanlib/main.py" line="26647" />
+        <location filename="../artisanlib/main.py" line="26506" />
+        <location filename="../artisanlib/main.py" line="26350" />
+        <location filename="../artisanlib/main.py" line="26222" />
+        <location filename="../artisanlib/main.py" line="26142" />
+        <location filename="../artisanlib/main.py" line="24128" />
+        <location filename="../artisanlib/main.py" line="23553" />
+        <location filename="../artisanlib/main.py" line="22172" />
+        <location filename="../artisanlib/main.py" line="17401" />
+        <location filename="../artisanlib/main.py" line="14714" />
+        <location filename="../artisanlib/main.py" line="13978" />
         <location filename="../artisanlib/wheels.py" line="826" />
         <source>IO Error:</source>
         <translation>Chyba V/V:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19316" />
-        <location filename="../artisanlib/canvas.py" line="18866" />
-        <location filename="../artisanlib/canvas.py" line="18752" />
-        <location filename="../artisanlib/canvas.py" line="18710" />
-        <location filename="../artisanlib/canvas.py" line="18605" />
-        <location filename="../artisanlib/canvas.py" line="18587" />
-        <location filename="../artisanlib/canvas.py" line="17799" />
-        <location filename="../artisanlib/canvas.py" line="17776" />
-        <location filename="../artisanlib/canvas.py" line="17488" />
-        <location filename="../artisanlib/canvas.py" line="17462" />
-        <location filename="../artisanlib/canvas.py" line="17277" />
-        <location filename="../artisanlib/canvas.py" line="17114" />
-        <location filename="../artisanlib/canvas.py" line="17057" />
-        <location filename="../artisanlib/canvas.py" line="17027" />
-        <location filename="../artisanlib/canvas.py" line="16394" />
-        <location filename="../artisanlib/canvas.py" line="16354" />
-        <location filename="../artisanlib/canvas.py" line="16089" />
-        <location filename="../artisanlib/canvas.py" line="15800" />
-        <location filename="../artisanlib/canvas.py" line="15706" />
-        <location filename="../artisanlib/canvas.py" line="15477" />
-        <location filename="../artisanlib/canvas.py" line="15288" />
-        <location filename="../artisanlib/canvas.py" line="15153" />
-        <location filename="../artisanlib/canvas.py" line="14926" />
-        <location filename="../artisanlib/canvas.py" line="14808" />
-        <location filename="../artisanlib/canvas.py" line="14696" />
-        <location filename="../artisanlib/canvas.py" line="14588" />
-        <location filename="../artisanlib/canvas.py" line="14473" />
-        <location filename="../artisanlib/canvas.py" line="14388" />
-        <location filename="../artisanlib/canvas.py" line="14328" />
-        <location filename="../artisanlib/canvas.py" line="14133" />
-        <location filename="../artisanlib/canvas.py" line="14065" />
-        <location filename="../artisanlib/canvas.py" line="13495" />
-        <location filename="../artisanlib/canvas.py" line="13438" />
-        <location filename="../artisanlib/canvas.py" line="13208" />
-        <location filename="../artisanlib/canvas.py" line="13109" />
-        <location filename="../artisanlib/canvas.py" line="13096" />
-        <location filename="../artisanlib/canvas.py" line="11999" />
-        <location filename="../artisanlib/canvas.py" line="11763" />
-        <location filename="../artisanlib/canvas.py" line="11517" />
-        <location filename="../artisanlib/canvas.py" line="11476" />
-        <location filename="../artisanlib/canvas.py" line="11431" />
-        <location filename="../artisanlib/canvas.py" line="11176" />
-        <location filename="../artisanlib/canvas.py" line="11114" />
-        <location filename="../artisanlib/canvas.py" line="10870" />
-        <location filename="../artisanlib/canvas.py" line="10812" />
-        <location filename="../artisanlib/canvas.py" line="10431" />
-        <location filename="../artisanlib/canvas.py" line="10391" />
-        <location filename="../artisanlib/canvas.py" line="10351" />
-        <location filename="../artisanlib/canvas.py" line="10310" />
-        <location filename="../artisanlib/canvas.py" line="9859" />
-        <location filename="../artisanlib/canvas.py" line="9823" />
-        <location filename="../artisanlib/canvas.py" line="9787" />
-        <location filename="../artisanlib/canvas.py" line="9751" />
-        <location filename="../artisanlib/canvas.py" line="8971" />
-        <location filename="../artisanlib/canvas.py" line="8917" />
-        <location filename="../artisanlib/canvas.py" line="8573" />
-        <location filename="../artisanlib/canvas.py" line="8500" />
-        <location filename="../artisanlib/canvas.py" line="8085" />
-        <location filename="../artisanlib/canvas.py" line="7740" />
-        <location filename="../artisanlib/canvas.py" line="7488" />
-        <location filename="../artisanlib/canvas.py" line="6669" />
-        <location filename="../artisanlib/canvas.py" line="6483" />
-        <location filename="../artisanlib/canvas.py" line="6155" />
-        <location filename="../artisanlib/canvas.py" line="6137" />
-        <location filename="../artisanlib/canvas.py" line="6112" />
-        <location filename="../artisanlib/canvas.py" line="5755" />
-        <location filename="../artisanlib/canvas.py" line="5628" />
-        <location filename="../artisanlib/canvas.py" line="5614" />
-        <location filename="../artisanlib/canvas.py" line="5171" />
-        <location filename="../artisanlib/canvas.py" line="5158" />
-        <location filename="../artisanlib/canvas.py" line="4386" />
+        <location filename="../artisanlib/canvas.py" line="19333" />
+        <location filename="../artisanlib/canvas.py" line="18883" />
+        <location filename="../artisanlib/canvas.py" line="18769" />
+        <location filename="../artisanlib/canvas.py" line="18727" />
+        <location filename="../artisanlib/canvas.py" line="18622" />
+        <location filename="../artisanlib/canvas.py" line="18604" />
+        <location filename="../artisanlib/canvas.py" line="17816" />
+        <location filename="../artisanlib/canvas.py" line="17793" />
+        <location filename="../artisanlib/canvas.py" line="17505" />
+        <location filename="../artisanlib/canvas.py" line="17479" />
+        <location filename="../artisanlib/canvas.py" line="17294" />
+        <location filename="../artisanlib/canvas.py" line="17131" />
+        <location filename="../artisanlib/canvas.py" line="17074" />
+        <location filename="../artisanlib/canvas.py" line="17044" />
+        <location filename="../artisanlib/canvas.py" line="16411" />
+        <location filename="../artisanlib/canvas.py" line="16371" />
+        <location filename="../artisanlib/canvas.py" line="16112" />
+        <location filename="../artisanlib/canvas.py" line="15814" />
+        <location filename="../artisanlib/canvas.py" line="15720" />
+        <location filename="../artisanlib/canvas.py" line="15491" />
+        <location filename="../artisanlib/canvas.py" line="15302" />
+        <location filename="../artisanlib/canvas.py" line="15167" />
+        <location filename="../artisanlib/canvas.py" line="14940" />
+        <location filename="../artisanlib/canvas.py" line="14822" />
+        <location filename="../artisanlib/canvas.py" line="14710" />
+        <location filename="../artisanlib/canvas.py" line="14602" />
+        <location filename="../artisanlib/canvas.py" line="14487" />
+        <location filename="../artisanlib/canvas.py" line="14402" />
+        <location filename="../artisanlib/canvas.py" line="14342" />
+        <location filename="../artisanlib/canvas.py" line="14145" />
+        <location filename="../artisanlib/canvas.py" line="14077" />
+        <location filename="../artisanlib/canvas.py" line="13507" />
+        <location filename="../artisanlib/canvas.py" line="13450" />
+        <location filename="../artisanlib/canvas.py" line="13220" />
+        <location filename="../artisanlib/canvas.py" line="13121" />
+        <location filename="../artisanlib/canvas.py" line="13108" />
+        <location filename="../artisanlib/canvas.py" line="12005" />
+        <location filename="../artisanlib/canvas.py" line="11769" />
+        <location filename="../artisanlib/canvas.py" line="11523" />
+        <location filename="../artisanlib/canvas.py" line="11482" />
+        <location filename="../artisanlib/canvas.py" line="11437" />
+        <location filename="../artisanlib/canvas.py" line="11182" />
+        <location filename="../artisanlib/canvas.py" line="11120" />
+        <location filename="../artisanlib/canvas.py" line="10876" />
+        <location filename="../artisanlib/canvas.py" line="10818" />
+        <location filename="../artisanlib/canvas.py" line="10437" />
+        <location filename="../artisanlib/canvas.py" line="10397" />
+        <location filename="../artisanlib/canvas.py" line="10357" />
+        <location filename="../artisanlib/canvas.py" line="10316" />
+        <location filename="../artisanlib/canvas.py" line="9865" />
+        <location filename="../artisanlib/canvas.py" line="9829" />
+        <location filename="../artisanlib/canvas.py" line="9793" />
+        <location filename="../artisanlib/canvas.py" line="9757" />
+        <location filename="../artisanlib/canvas.py" line="8977" />
+        <location filename="../artisanlib/canvas.py" line="8923" />
+        <location filename="../artisanlib/canvas.py" line="8579" />
+        <location filename="../artisanlib/canvas.py" line="8506" />
+        <location filename="../artisanlib/canvas.py" line="8091" />
+        <location filename="../artisanlib/canvas.py" line="7743" />
+        <location filename="../artisanlib/canvas.py" line="7491" />
+        <location filename="../artisanlib/canvas.py" line="6672" />
+        <location filename="../artisanlib/canvas.py" line="6486" />
+        <location filename="../artisanlib/canvas.py" line="6158" />
+        <location filename="../artisanlib/canvas.py" line="6140" />
+        <location filename="../artisanlib/canvas.py" line="6115" />
+        <location filename="../artisanlib/canvas.py" line="5757" />
+        <location filename="../artisanlib/canvas.py" line="5630" />
+        <location filename="../artisanlib/canvas.py" line="5616" />
+        <location filename="../artisanlib/canvas.py" line="5173" />
+        <location filename="../artisanlib/canvas.py" line="5160" />
+        <location filename="../artisanlib/canvas.py" line="4388" />
         <location filename="../artisanlib/canvas.py" line="4014" />
         <location filename="../artisanlib/canvas.py" line="3583" />
         <location filename="../artisanlib/canvas.py" line="3136" />
@@ -4096,82 +4096,82 @@ CHLADENIA</translation>
         <location filename="../artisanlib/devices.py" line="3370" />
         <location filename="../artisanlib/devices.py" line="3355" />
         <location filename="../artisanlib/devices.py" line="3157" />
-        <location filename="../artisanlib/main.py" line="27829" />
-        <location filename="../artisanlib/main.py" line="27720" />
-        <location filename="../artisanlib/main.py" line="27544" />
-        <location filename="../artisanlib/main.py" line="27530" />
-        <location filename="../artisanlib/main.py" line="27290" />
-        <location filename="../artisanlib/main.py" line="27253" />
-        <location filename="../artisanlib/main.py" line="26763" />
-        <location filename="../artisanlib/main.py" line="26497" />
-        <location filename="../artisanlib/main.py" line="26341" />
-        <location filename="../artisanlib/main.py" line="26294" />
-        <location filename="../artisanlib/main.py" line="26213" />
-        <location filename="../artisanlib/main.py" line="26133" />
-        <location filename="../artisanlib/main.py" line="25502" />
-        <location filename="../artisanlib/main.py" line="25283" />
-        <location filename="../artisanlib/main.py" line="24756" />
-        <location filename="../artisanlib/main.py" line="24602" />
-        <location filename="../artisanlib/main.py" line="24124" />
-        <location filename="../artisanlib/main.py" line="23802" />
-        <location filename="../artisanlib/main.py" line="23797" />
-        <location filename="../artisanlib/main.py" line="23728" />
-        <location filename="../artisanlib/main.py" line="23712" />
-        <location filename="../artisanlib/main.py" line="23467" />
-        <location filename="../artisanlib/main.py" line="23311" />
-        <location filename="../artisanlib/main.py" line="23176" />
-        <location filename="../artisanlib/main.py" line="22800" />
-        <location filename="../artisanlib/main.py" line="22400" />
-        <location filename="../artisanlib/main.py" line="22222" />
-        <location filename="../artisanlib/main.py" line="22183" />
-        <location filename="../artisanlib/main.py" line="22164" />
-        <location filename="../artisanlib/main.py" line="20230" />
-        <location filename="../artisanlib/main.py" line="17872" />
-        <location filename="../artisanlib/main.py" line="17380" />
-        <location filename="../artisanlib/main.py" line="17300" />
-        <location filename="../artisanlib/main.py" line="17281" />
-        <location filename="../artisanlib/main.py" line="17266" />
-        <location filename="../artisanlib/main.py" line="16990" />
-        <location filename="../artisanlib/main.py" line="16977" />
-        <location filename="../artisanlib/main.py" line="16923" />
-        <location filename="../artisanlib/main.py" line="16907" />
-        <location filename="../artisanlib/main.py" line="16796" />
-        <location filename="../artisanlib/main.py" line="16772" />
-        <location filename="../artisanlib/main.py" line="16754" />
-        <location filename="../artisanlib/main.py" line="15174" />
-        <location filename="../artisanlib/main.py" line="14986" />
-        <location filename="../artisanlib/main.py" line="14973" />
-        <location filename="../artisanlib/main.py" line="14934" />
-        <location filename="../artisanlib/main.py" line="14912" />
-        <location filename="../artisanlib/main.py" line="14875" />
-        <location filename="../artisanlib/main.py" line="14862" />
-        <location filename="../artisanlib/main.py" line="14735" />
-        <location filename="../artisanlib/main.py" line="14307" />
-        <location filename="../artisanlib/main.py" line="14256" />
-        <location filename="../artisanlib/main.py" line="14215" />
-        <location filename="../artisanlib/main.py" line="13991" />
-        <location filename="../artisanlib/main.py" line="13824" />
-        <location filename="../artisanlib/main.py" line="13563" />
-        <location filename="../artisanlib/main.py" line="9631" />
-        <location filename="../artisanlib/main.py" line="8895" />
-        <location filename="../artisanlib/main.py" line="8596" />
-        <location filename="../artisanlib/main.py" line="8218" />
-        <location filename="../artisanlib/main.py" line="8157" />
-        <location filename="../artisanlib/main.py" line="7858" />
-        <location filename="../artisanlib/main.py" line="7504" />
-        <location filename="../artisanlib/main.py" line="7373" />
-        <location filename="../artisanlib/main.py" line="6611" />
-        <location filename="../artisanlib/main.py" line="6222" />
-        <location filename="../artisanlib/main.py" line="6202" />
-        <location filename="../artisanlib/main.py" line="6168" />
-        <location filename="../artisanlib/main.py" line="6132" />
-        <location filename="../artisanlib/main.py" line="5415" />
-        <location filename="../artisanlib/main.py" line="5136" />
-        <location filename="../artisanlib/main.py" line="1279" />
-        <location filename="../artisanlib/alarms.py" line="1137" />
-        <location filename="../artisanlib/alarms.py" line="868" />
+        <location filename="../artisanlib/main.py" line="27844" />
+        <location filename="../artisanlib/main.py" line="27735" />
+        <location filename="../artisanlib/main.py" line="27559" />
+        <location filename="../artisanlib/main.py" line="27545" />
+        <location filename="../artisanlib/main.py" line="27305" />
+        <location filename="../artisanlib/main.py" line="27268" />
+        <location filename="../artisanlib/main.py" line="26778" />
+        <location filename="../artisanlib/main.py" line="26512" />
+        <location filename="../artisanlib/main.py" line="26356" />
+        <location filename="../artisanlib/main.py" line="26309" />
+        <location filename="../artisanlib/main.py" line="26228" />
+        <location filename="../artisanlib/main.py" line="26148" />
+        <location filename="../artisanlib/main.py" line="25517" />
+        <location filename="../artisanlib/main.py" line="25298" />
+        <location filename="../artisanlib/main.py" line="24771" />
+        <location filename="../artisanlib/main.py" line="24617" />
+        <location filename="../artisanlib/main.py" line="24139" />
+        <location filename="../artisanlib/main.py" line="23817" />
+        <location filename="../artisanlib/main.py" line="23812" />
+        <location filename="../artisanlib/main.py" line="23743" />
+        <location filename="../artisanlib/main.py" line="23727" />
+        <location filename="../artisanlib/main.py" line="23482" />
+        <location filename="../artisanlib/main.py" line="23326" />
+        <location filename="../artisanlib/main.py" line="23191" />
+        <location filename="../artisanlib/main.py" line="22815" />
+        <location filename="../artisanlib/main.py" line="22415" />
+        <location filename="../artisanlib/main.py" line="22237" />
+        <location filename="../artisanlib/main.py" line="22198" />
+        <location filename="../artisanlib/main.py" line="22179" />
+        <location filename="../artisanlib/main.py" line="20245" />
+        <location filename="../artisanlib/main.py" line="17879" />
+        <location filename="../artisanlib/main.py" line="17387" />
+        <location filename="../artisanlib/main.py" line="17307" />
+        <location filename="../artisanlib/main.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="17273" />
+        <location filename="../artisanlib/main.py" line="16997" />
+        <location filename="../artisanlib/main.py" line="16984" />
+        <location filename="../artisanlib/main.py" line="16930" />
+        <location filename="../artisanlib/main.py" line="16914" />
+        <location filename="../artisanlib/main.py" line="16801" />
+        <location filename="../artisanlib/main.py" line="16777" />
+        <location filename="../artisanlib/main.py" line="16759" />
+        <location filename="../artisanlib/main.py" line="15179" />
+        <location filename="../artisanlib/main.py" line="14991" />
+        <location filename="../artisanlib/main.py" line="14978" />
+        <location filename="../artisanlib/main.py" line="14939" />
+        <location filename="../artisanlib/main.py" line="14917" />
+        <location filename="../artisanlib/main.py" line="14880" />
+        <location filename="../artisanlib/main.py" line="14867" />
+        <location filename="../artisanlib/main.py" line="14740" />
+        <location filename="../artisanlib/main.py" line="14312" />
+        <location filename="../artisanlib/main.py" line="14261" />
+        <location filename="../artisanlib/main.py" line="14220" />
+        <location filename="../artisanlib/main.py" line="13996" />
+        <location filename="../artisanlib/main.py" line="13829" />
+        <location filename="../artisanlib/main.py" line="13568" />
+        <location filename="../artisanlib/main.py" line="9632" />
+        <location filename="../artisanlib/main.py" line="8896" />
+        <location filename="../artisanlib/main.py" line="8595" />
+        <location filename="../artisanlib/main.py" line="8217" />
+        <location filename="../artisanlib/main.py" line="8156" />
+        <location filename="../artisanlib/main.py" line="7857" />
+        <location filename="../artisanlib/main.py" line="7509" />
+        <location filename="../artisanlib/main.py" line="7378" />
+        <location filename="../artisanlib/main.py" line="6615" />
+        <location filename="../artisanlib/main.py" line="6226" />
+        <location filename="../artisanlib/main.py" line="6206" />
+        <location filename="../artisanlib/main.py" line="6172" />
+        <location filename="../artisanlib/main.py" line="6136" />
+        <location filename="../artisanlib/main.py" line="5417" />
+        <location filename="../artisanlib/main.py" line="5138" />
+        <location filename="../artisanlib/main.py" line="1280" />
+        <location filename="../artisanlib/alarms.py" line="1167" />
+        <location filename="../artisanlib/alarms.py" line="898" />
+        <location filename="../artisanlib/alarms.py" line="798" />
         <location filename="../artisanlib/alarms.py" line="768" />
-        <location filename="../artisanlib/alarms.py" line="738" />
         <location filename="../artisanlib/statistics.py" line="808" />
         <location filename="../artisanlib/curves.py" line="2633" />
         <location filename="../artisanlib/curves.py" line="2573" />
@@ -4195,63 +4195,63 @@ CHLADENIA</translation>
         <location filename="../artisanlib/roast_properties.py" line="2726" />
         <location filename="../artisanlib/ports.py" line="2051" />
         <location filename="../artisanlib/ports.py" line="2005" />
-        <location filename="../artisanlib/events.py" line="3971" />
-        <location filename="../artisanlib/comm.py" line="7588" />
-        <location filename="../artisanlib/comm.py" line="7559" />
-        <location filename="../artisanlib/comm.py" line="7448" />
-        <location filename="../artisanlib/comm.py" line="7263" />
-        <location filename="../artisanlib/comm.py" line="7049" />
-        <location filename="../artisanlib/comm.py" line="6574" />
-        <location filename="../artisanlib/comm.py" line="4762" />
-        <location filename="../artisanlib/comm.py" line="4545" />
-        <location filename="../artisanlib/comm.py" line="4475" />
-        <location filename="../artisanlib/comm.py" line="4225" />
-        <location filename="../artisanlib/comm.py" line="4103" />
-        <location filename="../artisanlib/comm.py" line="3873" />
-        <location filename="../artisanlib/comm.py" line="3789" />
-        <location filename="../artisanlib/comm.py" line="3726" />
-        <location filename="../artisanlib/comm.py" line="3677" />
-        <location filename="../artisanlib/comm.py" line="3632" />
-        <location filename="../artisanlib/comm.py" line="3572" />
-        <location filename="../artisanlib/comm.py" line="3519" />
-        <location filename="../artisanlib/comm.py" line="3458" />
-        <location filename="../artisanlib/comm.py" line="3413" />
-        <location filename="../artisanlib/comm.py" line="3205" />
-        <location filename="../artisanlib/comm.py" line="3168" />
-        <location filename="../artisanlib/comm.py" line="3141" />
-        <location filename="../artisanlib/comm.py" line="3100" />
-        <location filename="../artisanlib/comm.py" line="3077" />
-        <location filename="../artisanlib/comm.py" line="3023" />
-        <location filename="../artisanlib/comm.py" line="2975" />
-        <location filename="../artisanlib/comm.py" line="2543" />
-        <location filename="../artisanlib/comm.py" line="1031" />
+        <location filename="../artisanlib/events.py" line="3982" />
+        <location filename="../artisanlib/comm.py" line="7592" />
+        <location filename="../artisanlib/comm.py" line="7563" />
+        <location filename="../artisanlib/comm.py" line="7452" />
+        <location filename="../artisanlib/comm.py" line="7267" />
+        <location filename="../artisanlib/comm.py" line="7053" />
+        <location filename="../artisanlib/comm.py" line="6578" />
+        <location filename="../artisanlib/comm.py" line="4766" />
+        <location filename="../artisanlib/comm.py" line="4549" />
+        <location filename="../artisanlib/comm.py" line="4479" />
+        <location filename="../artisanlib/comm.py" line="4229" />
+        <location filename="../artisanlib/comm.py" line="4107" />
+        <location filename="../artisanlib/comm.py" line="3877" />
+        <location filename="../artisanlib/comm.py" line="3793" />
+        <location filename="../artisanlib/comm.py" line="3730" />
+        <location filename="../artisanlib/comm.py" line="3681" />
+        <location filename="../artisanlib/comm.py" line="3636" />
+        <location filename="../artisanlib/comm.py" line="3576" />
+        <location filename="../artisanlib/comm.py" line="3523" />
+        <location filename="../artisanlib/comm.py" line="3462" />
+        <location filename="../artisanlib/comm.py" line="3417" />
+        <location filename="../artisanlib/comm.py" line="3209" />
+        <location filename="../artisanlib/comm.py" line="3172" />
+        <location filename="../artisanlib/comm.py" line="3145" />
+        <location filename="../artisanlib/comm.py" line="3104" />
+        <location filename="../artisanlib/comm.py" line="3081" />
+        <location filename="../artisanlib/comm.py" line="3027" />
+        <location filename="../artisanlib/comm.py" line="2979" />
+        <location filename="../artisanlib/comm.py" line="2547" />
+        <location filename="../artisanlib/comm.py" line="1035" />
         <location filename="../artisanlib/comm.py" line="655" />
         <location filename="../artisanlib/comm.py" line="651" />
         <location filename="../artisanlib/comm.py" line="647" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4645" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3607" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3540" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2654" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2420" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2415" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2392" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2390" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1979" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1912" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1855" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1569" />
-        <location filename="../artisanlib/pid_dialogs.py" line="1537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4646" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3608" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3541" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2655" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2448" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2421" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2416" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2393" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2391" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1980" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1913" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1856" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1570" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1538" />
         <location filename="../artisanlib/comparator.py" line="1630" />
-        <location filename="../artisanlib/wsport.py" line="413" />
+        <location filename="../artisanlib/wsport.py" line="425" />
         <source>Exception:</source>
         <translation>Výnimka:</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1059" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4865" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2832" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4866" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2833" />
         <source>Segment values could not be written into PID</source>
         <translation>Hodnoty segmentov sa nepodarilo zapísať do PID</translation>
     </message>
@@ -4273,140 +4273,140 @@ CHLADENIA</translation>
         <translation>Neprijaté žiadne dáta RX</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7666" />
-        <location filename="../artisanlib/comm.py" line="7658" />
-        <location filename="../artisanlib/comm.py" line="7641" />
-        <location filename="../artisanlib/comm.py" line="2842" />
-        <location filename="../artisanlib/comm.py" line="970" />
+        <location filename="../artisanlib/comm.py" line="7670" />
+        <location filename="../artisanlib/comm.py" line="7662" />
+        <location filename="../artisanlib/comm.py" line="7645" />
+        <location filename="../artisanlib/comm.py" line="2846" />
+        <location filename="../artisanlib/comm.py" line="974" />
         <location filename="../artisanlib/comm.py" line="670" />
         <source>Serial Exception:</source>
         <translation>Výnimka sériového portu:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="964" />
+        <location filename="../artisanlib/comm.py" line="968" />
         <source>DTAcommand(): {0} bytes received but 15 needed</source>
         <translation>DTAcommand(): prijatých {0} bajtov, potrebných 15</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="1033" />
+        <location filename="../artisanlib/comm.py" line="1037" />
         <source>callprogram() received:</source>
         <translation>callprogram() prijal:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2520" />
+        <location filename="../artisanlib/comm.py" line="2524" />
         <source>Extech755pressure(): conversion error, {0} bytes received</source>
         <translation>Extech755pressure(): chyba konverzie, prijatých {0} bajtov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2531" />
+        <location filename="../artisanlib/comm.py" line="2535" />
         <source>Extech755pressure(): {0} bytes received but 10 needed</source>
         <translation>Extech755pressure(): prijatých {0} bajtov, potrebných 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2842" />
+        <location filename="../artisanlib/comm.py" line="2846" />
         <source>Unable to open serial port</source>
         <translation>Nepodarilo sa otvoriť sériový port</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="2969" />
+        <location filename="../artisanlib/comm.py" line="2973" />
         <source>MS6514temperature(): {0} bytes received but 18 needed</source>
         <translation>MS6514temperature(): prijatých {0} bajtov, potrebných 18</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3017" />
+        <location filename="../artisanlib/comm.py" line="3021" />
         <source>DT301temperature(): {0} bytes received but 11 needed</source>
         <translation>DT301temperature(): prijatých {0} bajtov, potrebných 11</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3135" />
+        <location filename="../artisanlib/comm.py" line="3139" />
         <source>HH806AUtemperature(): {0} bytes received</source>
         <translation>HH806AUtemperature(): prijatých {0} bajtov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3181" />
+        <location filename="../artisanlib/comm.py" line="3185" />
         <source>HH806Wtemperature(): Unable to initiate device</source>
         <translation>HH806Wtemperature(): Zariadenie sa nepodarilo inicializovať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3408" />
+        <location filename="../artisanlib/comm.py" line="3412" />
         <source>HH506RAGetID: {0} bytes received but 5 needed</source>
         <translation>HH506RAGetID: prijatých {0} bajtov, potrebných 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3427" />
+        <location filename="../artisanlib/comm.py" line="3431" />
         <source>HH506RAtemperature(): Unable to get id from HH506RA device </source>
         <translation>HH506RAtemperature(): Nepodarilo sa získať ID zo zariadenia HH506RA </translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3452" />
+        <location filename="../artisanlib/comm.py" line="3456" />
         <source>HH506RAtemperature(): {0} bytes received but 14 needed</source>
         <translation>HH506RAtemperature(): prijatých {0} bajtov, potrebných 14</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3511" />
+        <location filename="../artisanlib/comm.py" line="3515" />
         <source>TA612C(): {0} bytes received but 13 needed</source>
         <translation>TA612C(): prijatých {0} bajtov, potrebných 13</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3564" />
+        <location filename="../artisanlib/comm.py" line="3568" />
         <source>CENTER302temperature(): {0} bytes received but 7 needed</source>
         <translation>CENTER302temperature(): prijatých {0} bajtov, potrebných 7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3624" />
+        <location filename="../artisanlib/comm.py" line="3628" />
         <source>CENTER303temperature(): {0} bytes received but 8 needed</source>
         <translation>CENTER303temperature(): prijatých {0} bajtov, potrebných 8</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3668" />
+        <location filename="../artisanlib/comm.py" line="3672" />
         <source>VOLTCRAFTPL125T2temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T2temperature(): prijatých {0} bajtov, potrebných 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3717" />
+        <location filename="../artisanlib/comm.py" line="3721" />
         <source>VOLTCRAFTPL125T4temperature(): {0} bytes received but 26 needed</source>
         <translation>VOLTCRAFTPL125T4temperature(): prijatých {0} bajtov, potrebných 26</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3780" />
+        <location filename="../artisanlib/comm.py" line="3784" />
         <source>CENTER306temperature(): {0} bytes received but 10 needed</source>
         <translation>CENTER306temperature(): prijatých {0} bajtov, potrebných 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="3867" />
+        <location filename="../artisanlib/comm.py" line="3871" />
         <source>CENTER309temperature(): {0} bytes received but 45 needed</source>
         <translation>CENTER309temperature(): prijatých {0} bajtov, potrebných 45</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7108" />
+        <location filename="../artisanlib/comm.py" line="7112" />
         <source>Arduino could not set channels</source>
         <translation>Arduino nedokázalo nastaviť kanály</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7124" />
+        <location filename="../artisanlib/comm.py" line="7128" />
         <source>Arduino could not set temperature unit</source>
         <translation>Arduino nedokázalo nastaviť jednotku teploty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7134" />
+        <location filename="../artisanlib/comm.py" line="7138" />
         <source>Arduino could not set filters</source>
         <translation>Arduino nedokázalo nastaviť filtre</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19310" />
-        <location filename="../artisanlib/canvas.py" line="18861" />
-        <location filename="../artisanlib/canvas.py" line="17483" />
-        <location filename="../artisanlib/canvas.py" line="17457" />
-        <location filename="../artisanlib/canvas.py" line="17271" />
-        <location filename="../artisanlib/main.py" line="26758" />
-        <location filename="../artisanlib/main.py" line="26493" />
-        <location filename="../artisanlib/main.py" line="26337" />
-        <location filename="../artisanlib/main.py" line="26209" />
-        <location filename="../artisanlib/main.py" line="26129" />
-        <location filename="../artisanlib/main.py" line="14729" />
-        <location filename="../artisanlib/main.py" line="13987" />
-        <location filename="../artisanlib/comm.py" line="7542" />
-        <location filename="../artisanlib/comm.py" line="7439" />
+        <location filename="../artisanlib/canvas.py" line="19327" />
+        <location filename="../artisanlib/canvas.py" line="18878" />
+        <location filename="../artisanlib/canvas.py" line="17500" />
+        <location filename="../artisanlib/canvas.py" line="17474" />
+        <location filename="../artisanlib/canvas.py" line="17288" />
+        <location filename="../artisanlib/main.py" line="26773" />
+        <location filename="../artisanlib/main.py" line="26508" />
+        <location filename="../artisanlib/main.py" line="26352" />
+        <location filename="../artisanlib/main.py" line="26224" />
+        <location filename="../artisanlib/main.py" line="26144" />
+        <location filename="../artisanlib/main.py" line="14734" />
+        <location filename="../artisanlib/main.py" line="13992" />
+        <location filename="../artisanlib/comm.py" line="7546" />
+        <location filename="../artisanlib/comm.py" line="7443" />
         <source>Value Error:</source>
         <translation>Chyba hodnoty:</translation>
     </message>
@@ -4451,25 +4451,25 @@ CHLADENIA</translation>
         <translation>Chyba Modbus: pripojenie zlyhalo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="767" />
-        <location filename="../artisanlib/modbusport.py" line="741" />
-        <location filename="../artisanlib/modbusport.py" line="716" />
-        <location filename="../artisanlib/modbusport.py" line="689" />
-        <location filename="../artisanlib/modbusport.py" line="653" />
-        <location filename="../artisanlib/modbusport.py" line="622" />
-        <location filename="../artisanlib/modbusport.py" line="580" />
-        <location filename="../artisanlib/modbusport.py" line="556" />
+        <location filename="../artisanlib/modbusport.py" line="768" />
+        <location filename="../artisanlib/modbusport.py" line="742" />
+        <location filename="../artisanlib/modbusport.py" line="717" />
+        <location filename="../artisanlib/modbusport.py" line="690" />
+        <location filename="../artisanlib/modbusport.py" line="654" />
+        <location filename="../artisanlib/modbusport.py" line="623" />
+        <location filename="../artisanlib/modbusport.py" line="581" />
+        <location filename="../artisanlib/modbusport.py" line="557" />
         <location filename="../artisanlib/modbusport.py" line="385" />
         <source>Modbus Error:</source>
         <translation>Chyba Modbus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="1085" />
-        <location filename="../artisanlib/modbusport.py" line="1041" />
-        <location filename="../artisanlib/modbusport.py" line="995" />
-        <location filename="../artisanlib/modbusport.py" line="909" />
-        <location filename="../artisanlib/modbusport.py" line="868" />
-        <location filename="../artisanlib/modbusport.py" line="531" />
+        <location filename="../artisanlib/modbusport.py" line="1086" />
+        <location filename="../artisanlib/modbusport.py" line="1042" />
+        <location filename="../artisanlib/modbusport.py" line="996" />
+        <location filename="../artisanlib/modbusport.py" line="910" />
+        <location filename="../artisanlib/modbusport.py" line="869" />
+        <location filename="../artisanlib/modbusport.py" line="532" />
         <source>Modbus Communication Error</source>
         <translation>Chyba komunikácie Modbus</translation>
     </message>
@@ -4505,166 +4505,173 @@ CHLADENIA</translation>
         <translation>Polyfit: nie sú k dispozícii dáta profilu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="743" />
-        <location filename="../artisanlib/s7port.py" line="649" />
-        <location filename="../artisanlib/s7port.py" line="555" />
-        <location filename="../artisanlib/s7port.py" line="353" />
+        <location filename="../artisanlib/s7port.py" line="749" />
+        <location filename="../artisanlib/s7port.py" line="655" />
+        <location filename="../artisanlib/s7port.py" line="561" />
+        <location filename="../artisanlib/s7port.py" line="366" />
         <source>S7 Communication Resumed</source>
         <translation>Komunikácia S7 obnovená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="364" />
+        <location filename="../artisanlib/s7port.py" line="370" />
         <source>readActiveRegisters() S7 Communication Error</source>
         <translation>readActiveRegisters() Chyba komunikácie S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/s7port.py" line="750" />
-        <location filename="../artisanlib/s7port.py" line="656" />
-        <location filename="../artisanlib/s7port.py" line="562" />
-        <location filename="../artisanlib/s7port.py" line="491" />
-        <location filename="../artisanlib/s7port.py" line="459" />
-        <location filename="../artisanlib/s7port.py" line="426" />
-        <location filename="../artisanlib/s7port.py" line="394" />
-        <source>S7 Error: connecting to PLC failed</source>
-        <translation>Chyba S7: pripojenie k PLC zlyhalo</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/s7port.py" line="757" />
-        <location filename="../artisanlib/s7port.py" line="664" />
-        <location filename="../artisanlib/s7port.py" line="569" />
+        <location filename="../artisanlib/s7port.py" line="756" />
+        <location filename="../artisanlib/s7port.py" line="662" />
+        <location filename="../artisanlib/s7port.py" line="568" />
         <location filename="../artisanlib/s7port.py" line="497" />
         <location filename="../artisanlib/s7port.py" line="465" />
         <location filename="../artisanlib/s7port.py" line="432" />
         <location filename="../artisanlib/s7port.py" line="400" />
+        <source>S7 Error: connecting to PLC failed</source>
+        <translation>Chyba S7: pripojenie k PLC zlyhalo</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/s7port.py" line="763" />
+        <location filename="../artisanlib/s7port.py" line="670" />
+        <location filename="../artisanlib/s7port.py" line="575" />
+        <location filename="../artisanlib/s7port.py" line="503" />
+        <location filename="../artisanlib/s7port.py" line="471" />
+        <location filename="../artisanlib/s7port.py" line="438" />
+        <location filename="../artisanlib/s7port.py" line="406" />
         <source>S7 Communication Error</source>
         <translation>Chyba komunikácie S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="16679" />
-        <location filename="../artisanlib/main.py" line="16594" />
-        <location filename="../artisanlib/main.py" line="13493" />
-        <location filename="../artisanlib/main.py" line="13418" />
+        <location filename="../artisanlib/main.py" line="16684" />
+        <location filename="../artisanlib/main.py" line="16599" />
+        <location filename="../artisanlib/main.py" line="13498" />
+        <location filename="../artisanlib/main.py" line="13423" />
         <source>Error:</source>
         <translation>Chyba:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18058" />
+        <location filename="../artisanlib/main.py" line="18065" />
         <source>Exception: {} not a valid settings file</source>
         <translation>Výnimka: {} nie je platný súbor nastavení</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18081" />
+        <location filename="../artisanlib/main.py" line="18088" />
         <source>Exception: {} not a Genuine Artisan settings file</source>
         <translation>Výnimka: {} nie je pôvodný súbor nastavení Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19818" />
+        <location filename="../artisanlib/main.py" line="19833" />
         <source>Failed to load settings</source>
         <translation>Nepodarilo sa načítať nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
-        <location filename="../artisanlib/main.py" line="19819" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
+        <location filename="../artisanlib/main.py" line="19834" />
         <source>Error</source>
         <translation>Chyba</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19862" />
+        <location filename="../artisanlib/main.py" line="19877" />
         <source>Exception: WebLCDs not supported by this build</source>
         <translation>Výnimka: WebLCDs nie sú v tejto zostave podporované</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19868" />
+        <location filename="../artisanlib/main.py" line="19883" />
         <source>Could not start WebLCDs. Selected port might be busy.</source>
         <translation>WebLCDs sa nepodarilo spustiť. Zvolený port môže byť obsadený.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19913" />
+        <location filename="../artisanlib/main.py" line="19928" />
         <source>Exception: Task Green remote display not supported by this build</source>
         <translation>Výnimka: Vzdialený displej Úloha zelená káva nie je v tejto zostave podporovaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19919" />
+        <location filename="../artisanlib/main.py" line="19934" />
         <source>Could not start Task Green remote display. Selected port might be busy.</source>
         <translation>Vzdialený displej Úloha zelená káva sa nepodarilo spustiť. Zvolený port môže byť obsadený.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19964" />
+        <location filename="../artisanlib/main.py" line="19979" />
         <source>Exception: Task Roasted remote display not supported by this build</source>
         <translation>Výnimka: Vzdialený displej Úloha pražená káva nie je v tejto zostave podporovaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19970" />
+        <location filename="../artisanlib/main.py" line="19985" />
         <source>Could not start Task Roasted remote display. Selected port might be busy.</source>
         <translation>Vzdialený displej Úloha pražená káva sa nepodarilo spustiť. Zvolený port môže byť obsadený.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21408" />
-        <location filename="../artisanlib/main.py" line="21397" />
+        <location filename="../artisanlib/main.py" line="21423" />
+        <location filename="../artisanlib/main.py" line="21412" />
         <source>Failed to save settings</source>
         <translation>Nepodarilo sa uložiť nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23392" />
-        <location filename="../artisanlib/main.py" line="23004" />
+        <location filename="../artisanlib/main.py" line="23407" />
+        <location filename="../artisanlib/main.py" line="23019" />
         <source>Exception (probably due to an empty profile):</source>
         <translation>Výnimka (pravdepodobne kvôli prázdnemu profilu):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27340" />
+        <location filename="../artisanlib/main.py" line="27355" />
         <source>Analyze: CHARGE event required, none found</source>
         <translation>Analýza: vyžaduje sa udalosť NÁSYP, žiadna sa nenašla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27344" />
+        <location filename="../artisanlib/main.py" line="27359" />
         <source>Analyze: DROP event required, none found</source>
         <translation>Analýza: vyžaduje sa udalosť VÝSYP, žiadna sa nenašla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27435" />
+        <location filename="../artisanlib/main.py" line="27450" />
         <source>Analyze: no background profile data available</source>
         <translation>Analýza: nie sú k dispozícii dáta profilu na pozadí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27441" />
+        <location filename="../artisanlib/main.py" line="27456" />
         <source>Analyze: background profile requires CHARGE and DROP events</source>
         <translation>Analýza: profil na pozadí vyžaduje udalosti NÁSYP a VÝSYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11764" />
+        <location filename="../artisanlib/canvas.py" line="11770" />
         <source>Unexpected value for n, got</source>
         <translation>Neočakávaná hodnota pre n, prijaté</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12929" />
+        <location filename="../artisanlib/canvas.py" line="12941" />
         <source>Exception: phidgetServer couldn't be added. Verify that the Phidget driver is correctly installed!</source>
         <translation>Výnimka: phidgetServer sa nepodarilo pridať. Overte, či je ovládač Phidget správne nainštalovaný!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12937" />
+        <location filename="../artisanlib/canvas.py" line="12949" />
         <source>Exception: PhidgetManager couldn't be started. Verify that the Phidget driver is correctly installed!</source>
         <translation>Výnimka: PhidgetManager sa nepodarilo spustiť. Overte, či je ovládač Phidget správne nainštalovaný!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13549" />
-        <location filename="../artisanlib/canvas.py" line="13523" />
+        <location filename="../artisanlib/canvas.py" line="13561" />
+        <location filename="../artisanlib/canvas.py" line="13535" />
         <source>Unstable meter data</source>
         <translation>Nestabilné dáta z meradla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17423" />
+        <location filename="../artisanlib/canvas.py" line="17440" />
         <source>Error in lnRegression:</source>
         <translation>Chyba v lnRegression:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18233" />
-        <location filename="../artisanlib/canvas.py" line="18229" />
+        <location filename="../artisanlib/canvas.py" line="18250" />
+        <location filename="../artisanlib/canvas.py" line="18246" />
         <source>Exception: redrawdesigner() Roast events may be out of order. Resetting Designer.</source>
         <translation>Výnimka: redrawdesigner() Udalosti praženia môžu byť v nesprávnom poradí. Návrhár sa resetuje.</translation>
     </message>
 </context><context>
     <name>Form Caption</name>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="973" />
+        <location filename="../artisanlib/roast_properties.py" line="1861" />
+        <location filename="../plus/blend.py" line="140" />
+        <source>Custom Blend</source>
+        <translation>Vlastná zmes</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="81" />
         <source>Axes</source>
@@ -4701,22 +4708,22 @@ CHLADENIA</translation>
         <translation>PID regulácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1992" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1993" />
         <source>Fuji PXR PID Control</source>
         <translation>PID regulácia Fuji PXR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2845" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2846" />
         <source>Fuji PXG PID Control</source>
         <translation>PID regulácia Fuji PXG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2847" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
         <source>Fuji PXF PID Control</source>
         <translation>PID regulácia Fuji PXF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4877" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4878" />
         <source>Delta DTA PID Control</source>
         <translation>PID regulácia Delta DTA</translation>
     </message>
@@ -4746,40 +4753,40 @@ CHLADENIA</translation>
         <translation>Cesta pre „Uložiť aj“</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="161" />
+        <location filename="../artisanlib/events.py" line="166" />
         <source>Events</source>
         <translation>Udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4112" />
-        <location filename="../artisanlib/events.py" line="1024" />
-        <location filename="../artisanlib/events.py" line="1016" />
-        <location filename="../artisanlib/events.py" line="1009" />
-        <location filename="../artisanlib/events.py" line="1000" />
+        <location filename="../artisanlib/events.py" line="4123" />
+        <location filename="../artisanlib/events.py" line="1029" />
+        <location filename="../artisanlib/events.py" line="1021" />
+        <location filename="../artisanlib/events.py" line="1014" />
+        <location filename="../artisanlib/events.py" line="1005" />
         <source>Slider Calculator</source>
         <translation>Kalkulačka posuvníka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3989" />
+        <location filename="../artisanlib/events.py" line="4000" />
         <source>Event Custom Buttons Help</source>
         <translation>Pomocník k vlastným tlačidlám udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3998" />
+        <location filename="../artisanlib/events.py" line="4009" />
         <source>Event Custom Sliders Help</source>
         <translation>Pomocník k vlastným posuvníkom udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4007" />
+        <location filename="../artisanlib/events.py" line="4018" />
         <source>Event Annotations Help</source>
         <translation>Pomocník k anotáciám udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13531" />
-        <location filename="../artisanlib/main.py" line="3177" />
+        <location filename="../artisanlib/main.py" line="13536" />
+        <location filename="../artisanlib/main.py" line="3178" />
         <location filename="../artisanlib/calculator.py" line="71" />
         <location filename="../artisanlib/calculator.py" line="69" />
-        <location filename="../artisanlib/events.py" line="4171" />
+        <location filename="../artisanlib/events.py" line="4182" />
         <source>Event</source>
         <translation>Udalosť</translation>
     </message>
@@ -4827,13 +4834,6 @@ CHLADENIA</translation>
         <location filename="../artisanlib/roast_properties.py" line="521" />
         <source>Roast Properties</source>
         <translation>Vlastnosti praženia</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="140" />
-        <location filename="../artisanlib/dashboard.py" line="973" />
-        <location filename="../artisanlib/roast_properties.py" line="1861" />
-        <source>Custom Blend</source>
-        <translation>Vlastná zmes</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4401" />
@@ -4919,12 +4919,12 @@ CHLADENIA</translation>
         <translation>Alarmy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1245" />
+        <location filename="../artisanlib/alarms.py" line="1275" />
         <source>Alarms Help</source>
         <translation>Pomocník k alarmom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13503" />
+        <location filename="../artisanlib/main.py" line="13508" />
         <source>Keyboard Shortcuts Help</source>
         <translation>Pomocník ku klávesovým skratkám</translation>
     </message>
@@ -5028,28 +5028,28 @@ CHLADENIA</translation>
         <translation>Výkon</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1345" />
+        <location filename="../artisanlib/events.py" line="1350" />
         <source>Automatic Marking</source>
         <translation>Automatické označovanie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1403" />
+        <location filename="../artisanlib/events.py" line="1408" />
         <source>Event Types</source>
         <translation>Typy udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1669" />
+        <location filename="../artisanlib/events.py" line="1674" />
         <source>Default Buttons</source>
         <translation>Predvolené tlačidlá</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1683" />
+        <location filename="../artisanlib/events.py" line="1688" />
         <source>Sampling</source>
         <translation>Vzorkovanie</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="265" />
-        <location filename="../artisanlib/events.py" line="1757" />
+        <location filename="../artisanlib/events.py" line="1762" />
         <source>Management</source>
         <translation>Správa</translation>
     </message>
@@ -5136,15 +5136,15 @@ CHLADENIA</translation>
         <translation>Prehrávanie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16021" />
-        <location filename="../artisanlib/canvas.py" line="15959" />
+        <location filename="../artisanlib/canvas.py" line="16043" />
+        <location filename="../artisanlib/canvas.py" line="15977" />
         <location filename="../artisanlib/roast_properties.py" line="3016" />
         <source>Energy</source>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16022" />
-        <location filename="../artisanlib/canvas.py" line="15960" />
+        <location filename="../artisanlib/canvas.py" line="16044" />
+        <location filename="../artisanlib/canvas.py" line="15978" />
         <location filename="../artisanlib/roast_properties.py" line="3017" />
         <source>CO2</source>
         <translation>CO2</translation>
@@ -5311,12 +5311,12 @@ CHLADENIA</translation>
         <translation>Váha {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19893" />
+        <location filename="../artisanlib/main.py" line="19908" />
         <source>Task Green</source>
         <translation>Úloha zelená káva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19944" />
+        <location filename="../artisanlib/main.py" line="19959" />
         <source>Task Roasted</source>
         <translation>Úloha pražená káva</translation>
     </message>
@@ -5438,15 +5438,15 @@ CHLADENIA</translation>
 </context><context>
     <name>HTML Report Template</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11691" />
-        <location filename="../artisanlib/main.py" line="22684" />
+        <location filename="../artisanlib/canvas.py" line="11697" />
+        <location filename="../artisanlib/main.py" line="22699" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
         <translation>BBP celkový čas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11694" />
-        <location filename="../artisanlib/main.py" line="22685" />
+        <location filename="../artisanlib/canvas.py" line="11700" />
+        <location filename="../artisanlib/main.py" line="22700" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
         <translation>BBP teplota dna</translation>
@@ -5462,1468 +5462,1468 @@ CHLADENIA</translation>
         <translation>BBP súhrn kompaktne</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11736" />
-        <location filename="../artisanlib/main.py" line="22582" />
+        <location filename="../artisanlib/canvas.py" line="11742" />
+        <location filename="../artisanlib/main.py" line="22597" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
         <translation>Farba zrna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22563" />
-        <location filename="../artisanlib/main.py" line="22315" />
-        <location filename="../artisanlib/main.py" line="15051" />
+        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22330" />
+        <location filename="../artisanlib/main.py" line="15056" />
         <source>Profile</source>
         <translation>Profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22109" />
+        <location filename="../artisanlib/main.py" line="22124" />
         <source>Roast Batches</source>
         <translation>Várky praženia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22561" />
-        <location filename="../artisanlib/main.py" line="22310" />
-        <location filename="../artisanlib/main.py" line="22117" />
+        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22325" />
+        <location filename="../artisanlib/main.py" line="22132" />
         <source>Batch</source>
         <translation>Várka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23487" />
-        <location filename="../artisanlib/main.py" line="22118" />
+        <location filename="../artisanlib/main.py" line="23502" />
+        <location filename="../artisanlib/main.py" line="22133" />
         <source>Date</source>
         <translation>Dátum</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22651" />
-        <location filename="../artisanlib/main.py" line="22318" />
-        <location filename="../artisanlib/main.py" line="22120" />
+        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22333" />
+        <location filename="../artisanlib/main.py" line="22135" />
         <source>Beans</source>
         <translation>Káva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23489" />
-        <location filename="../artisanlib/main.py" line="22321" />
-        <location filename="../artisanlib/main.py" line="22121" />
+        <location filename="../artisanlib/main.py" line="23504" />
+        <location filename="../artisanlib/main.py" line="22336" />
+        <location filename="../artisanlib/main.py" line="22136" />
         <source>In</source>
         <translation>Vstup</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22323" />
-        <location filename="../artisanlib/main.py" line="22122" />
+        <location filename="../artisanlib/main.py" line="22338" />
+        <location filename="../artisanlib/main.py" line="22137" />
         <source>Out</source>
         <translation>Výstup</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23490" />
-        <location filename="../artisanlib/main.py" line="22325" />
-        <location filename="../artisanlib/main.py" line="22123" />
+        <location filename="../artisanlib/main.py" line="23505" />
+        <location filename="../artisanlib/main.py" line="22340" />
+        <location filename="../artisanlib/main.py" line="22138" />
         <source>Loss</source>
         <translation>Úbytok</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22376" />
-        <location filename="../artisanlib/main.py" line="22126" />
+        <location filename="../artisanlib/main.py" line="22391" />
+        <location filename="../artisanlib/main.py" line="22141" />
         <source>SUM</source>
         <translation>SÚČET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22304" />
-        <location filename="../artisanlib/main.py" line="22138" />
+        <location filename="../artisanlib/main.py" line="22319" />
+        <location filename="../artisanlib/main.py" line="22153" />
         <source>Production Report</source>
         <translation>Výrobný report</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22562" />
-        <location filename="../artisanlib/main.py" line="22312" />
+        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22327" />
         <source>Time</source>
         <translation>Čas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22327" />
+        <location filename="../artisanlib/main.py" line="22342" />
         <source>Defects</source>
         <translation>Defekty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22329" />
+        <location filename="../artisanlib/main.py" line="22344" />
         <source>Defects Loss</source>
         <translation>Strata defektmi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22634" />
-        <location filename="../artisanlib/main.py" line="22564" />
+        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22579" />
         <source>Weight In</source>
         <translation>Hmotnosť vstup</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22589" />
-        <location filename="../artisanlib/main.py" line="22565" />
+        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22580" />
         <source>CHARGE BT</source>
         <translation>BT pri NÁSYPE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22596" />
-        <location filename="../artisanlib/main.py" line="22566" />
+        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22581" />
         <source>FCs Time</source>
         <translation>Čas 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22598" />
-        <location filename="../artisanlib/main.py" line="22567" />
+        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22582" />
         <source>FCs BT</source>
         <translation>BT pri 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22608" />
-        <location filename="../artisanlib/main.py" line="22568" />
+        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22583" />
         <source>DROP Time</source>
         <translation>Čas VÝSYPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22610" />
-        <location filename="../artisanlib/main.py" line="22569" />
+        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22584" />
         <source>DROP BT</source>
         <translation>BT pri VÝSYPE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22570" />
+        <location filename="../artisanlib/main.py" line="22585" />
         <source>Dry Percent</source>
         <translation>Sušenie %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22571" />
+        <location filename="../artisanlib/main.py" line="22586" />
         <source>MAI Percent</source>
         <translation>Maillard %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22572" />
+        <location filename="../artisanlib/main.py" line="22587" />
         <source>Dev Percent</source>
         <translation>Vývoj %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22628" />
-        <location filename="../artisanlib/main.py" line="22573" />
+        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22588" />
         <source>AUC</source>
         <translation>AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22636" />
-        <location filename="../artisanlib/main.py" line="22574" />
+        <location filename="../artisanlib/main.py" line="22651" />
+        <location filename="../artisanlib/main.py" line="22589" />
         <source>Weight Loss</source>
         <translation>Úbytok hmotnosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23491" />
-        <location filename="../artisanlib/main.py" line="22575" />
+        <location filename="../artisanlib/main.py" line="23506" />
+        <location filename="../artisanlib/main.py" line="22590" />
         <source>Color</source>
         <translation>Farba</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22576" />
+        <location filename="../artisanlib/main.py" line="22591" />
         <source>Cupping</source>
         <translation>Cupping</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22577" />
+        <location filename="../artisanlib/main.py" line="22592" />
         <source>Roaster</source>
         <translation>Pražička</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22578" />
+        <location filename="../artisanlib/main.py" line="22593" />
         <source>Capacity</source>
         <translation>Kapacita</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22579" />
+        <location filename="../artisanlib/main.py" line="22594" />
         <source>Operator</source>
         <translation>Pražiar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22580" />
+        <location filename="../artisanlib/main.py" line="22595" />
         <source>Organization</source>
         <translation>Organizácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22581" />
+        <location filename="../artisanlib/main.py" line="22596" />
         <source>Drum Speed</source>
         <translation>Otáčky bubna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22583" />
+        <location filename="../artisanlib/main.py" line="22598" />
         <source>Ground Color</source>
         <translation>Farba mletej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22584" />
+        <location filename="../artisanlib/main.py" line="22599" />
         <source>Color System</source>
         <translation>Farebný systém</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22585" />
+        <location filename="../artisanlib/main.py" line="22600" />
         <source>Screen Min</source>
         <translation>Screen min.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22586" />
+        <location filename="../artisanlib/main.py" line="22601" />
         <source>Screen Max</source>
         <translation>Screen max.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22587" />
+        <location filename="../artisanlib/main.py" line="22602" />
         <source>Bean Temp</source>
         <translation>Teplota zrna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22588" />
+        <location filename="../artisanlib/main.py" line="22603" />
         <source>CHARGE ET</source>
         <translation>ET pri NÁSYPE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22590" />
+        <location filename="../artisanlib/main.py" line="22605" />
         <source>TP Time</source>
         <translation>Čas TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22591" />
+        <location filename="../artisanlib/main.py" line="22606" />
         <source>TP ET</source>
         <translation>ET pri TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22592" />
+        <location filename="../artisanlib/main.py" line="22607" />
         <source>TP BT</source>
         <translation>BT pri TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22593" />
+        <location filename="../artisanlib/main.py" line="22608" />
         <source>DRY Time</source>
         <translation>Čas SUŠENIA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22594" />
+        <location filename="../artisanlib/main.py" line="22609" />
         <source>DRY ET</source>
         <translation>ET pri SUŠENÍ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22595" />
+        <location filename="../artisanlib/main.py" line="22610" />
         <source>DRY BT</source>
         <translation>BT pri SUŠENÍ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22597" />
+        <location filename="../artisanlib/main.py" line="22612" />
         <source>FCs ET</source>
         <translation>ET pri 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22599" />
+        <location filename="../artisanlib/main.py" line="22614" />
         <source>FCe Time</source>
         <translation>Čas konca 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22600" />
+        <location filename="../artisanlib/main.py" line="22615" />
         <source>FCe ET</source>
         <translation>ET na konci 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22601" />
+        <location filename="../artisanlib/main.py" line="22616" />
         <source>FCe BT</source>
         <translation>BT na konci 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22602" />
+        <location filename="../artisanlib/main.py" line="22617" />
         <source>SCs Time</source>
         <translation>Čas 2. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22603" />
+        <location filename="../artisanlib/main.py" line="22618" />
         <source>SCs ET</source>
         <translation>ET pri 2. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22604" />
+        <location filename="../artisanlib/main.py" line="22619" />
         <source>SCs BT</source>
         <translation>BT pri 2. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22605" />
+        <location filename="../artisanlib/main.py" line="22620" />
         <source>SCe Time</source>
         <translation>Čas konca 2. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22606" />
+        <location filename="../artisanlib/main.py" line="22621" />
         <source>SCe ET</source>
         <translation>ET na konci 2. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22607" />
+        <location filename="../artisanlib/main.py" line="22622" />
         <source>SCe BT</source>
         <translation>BT na konci 2. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22609" />
+        <location filename="../artisanlib/main.py" line="22624" />
         <source>DROP ET</source>
         <translation>ET pri VÝSYPE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22611" />
+        <location filename="../artisanlib/main.py" line="22626" />
         <source>COOL Time</source>
         <translation>Čas CHLADENIA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22612" />
+        <location filename="../artisanlib/main.py" line="22627" />
         <source>COOL ET</source>
         <translation>ET pri CHLADENÍ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22613" />
+        <location filename="../artisanlib/main.py" line="22628" />
         <source>COOL BT</source>
         <translation>BT pri CHLADENÍ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22614" />
+        <location filename="../artisanlib/main.py" line="22629" />
         <source>Total Time</source>
         <translation>Celkový čas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22615" />
+        <location filename="../artisanlib/main.py" line="22630" />
         <source>Dry Phase Time</source>
         <translation>Čas fázy sušenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22616" />
+        <location filename="../artisanlib/main.py" line="22631" />
         <source>Mid Phase Time</source>
         <translation>Čas strednej fázy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22617" />
+        <location filename="../artisanlib/main.py" line="22632" />
         <source>Finish Phase Time</source>
         <translation>Čas fázy vývoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22618" />
+        <location filename="../artisanlib/main.py" line="22633" />
         <source>Dry Phase RoR</source>
         <translation>RoR fázy sušenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22619" />
+        <location filename="../artisanlib/main.py" line="22634" />
         <source>Mid Phase RoR</source>
         <translation>RoR strednej fázy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22620" />
+        <location filename="../artisanlib/main.py" line="22635" />
         <source>Finish Phase RoR</source>
         <translation>RoR fázy vývoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22621" />
+        <location filename="../artisanlib/main.py" line="22636" />
         <source>Dry Phase Delta BT</source>
         <translation>Delta BT fázy sušenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22622" />
+        <location filename="../artisanlib/main.py" line="22637" />
         <source>Mid Phase Delta BT</source>
         <translation>Delta BT strednej fázy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22623" />
+        <location filename="../artisanlib/main.py" line="22638" />
         <source>Finish Phase Delta BT</source>
         <translation>Delta BT fázy vývoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22624" />
+        <location filename="../artisanlib/main.py" line="22639" />
         <source>Finish Phase Rise</source>
         <translation>Nárast vo fáze vývoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22625" />
+        <location filename="../artisanlib/main.py" line="22640" />
         <source>Total RoR</source>
         <translation>Celkový RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22626" />
+        <location filename="../artisanlib/main.py" line="22641" />
         <source>FCs RoR</source>
         <translation>RoR pri 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22627" />
+        <location filename="../artisanlib/main.py" line="22642" />
         <source>MET</source>
         <translation>MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22629" />
+        <location filename="../artisanlib/main.py" line="22644" />
         <source>AUC Begin</source>
         <translation>Začiatok AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22630" />
+        <location filename="../artisanlib/main.py" line="22645" />
         <source>AUC Base</source>
         <translation>Základ AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22631" />
+        <location filename="../artisanlib/main.py" line="22646" />
         <source>Dry Phase AUC</source>
         <translation>AUC fázy sušenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22632" />
+        <location filename="../artisanlib/main.py" line="22647" />
         <source>Mid Phase AUC</source>
         <translation>AUC strednej fázy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22633" />
+        <location filename="../artisanlib/main.py" line="22648" />
         <source>Finish Phase AUC</source>
         <translation>AUC fázy vývoja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22635" />
+        <location filename="../artisanlib/main.py" line="22650" />
         <source>Weight Out</source>
         <translation>Hmotnosť výstup</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22637" />
+        <location filename="../artisanlib/main.py" line="22652" />
         <source>Defects Weight</source>
         <translation>Hmotnosť defektov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22638" />
+        <location filename="../artisanlib/main.py" line="22653" />
         <source>Defect Loss</source>
         <translation>Strata defektmi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22639" />
+        <location filename="../artisanlib/main.py" line="22654" />
         <source>Volume In</source>
         <translation>Objem vstup</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22640" />
+        <location filename="../artisanlib/main.py" line="22655" />
         <source>Volume Out</source>
         <translation>Objem výstup</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22641" />
+        <location filename="../artisanlib/main.py" line="22656" />
         <source>Volume Gain</source>
         <translation>Nárast objemu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22642" />
+        <location filename="../artisanlib/main.py" line="22657" />
         <source>Green Density</source>
         <translation>Hustota zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22643" />
+        <location filename="../artisanlib/main.py" line="22658" />
         <source>Roasted Density</source>
         <translation>Hustota praženej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22644" />
+        <location filename="../artisanlib/main.py" line="22659" />
         <source>Moisture Greens</source>
         <translation>Vlhkosť zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22645" />
+        <location filename="../artisanlib/main.py" line="22660" />
         <source>Moisture Roasted</source>
         <translation>Vlhkosť praženej kávy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22646" />
+        <location filename="../artisanlib/main.py" line="22661" />
         <source>Moisture Loss</source>
         <translation>Strata vlhkosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22647" />
+        <location filename="../artisanlib/main.py" line="22662" />
         <source>Organic Loss</source>
         <translation>Organická strata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22648" />
+        <location filename="../artisanlib/main.py" line="22663" />
         <source>Ambient Humidity</source>
         <translation>Vlhkosť okolia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22649" />
+        <location filename="../artisanlib/main.py" line="22664" />
         <source>Ambient Pressure</source>
         <translation>Tlak okolia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22650" />
+        <location filename="../artisanlib/main.py" line="22665" />
         <source>Ambient Temperature</source>
         <translation>Teplota okolia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24079" />
-        <location filename="../artisanlib/main.py" line="22652" />
+        <location filename="../artisanlib/main.py" line="24094" />
+        <location filename="../artisanlib/main.py" line="22667" />
         <source>Roasting Notes</source>
         <translation>Poznámky k praženiu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24088" />
-        <location filename="../artisanlib/main.py" line="22653" />
+        <location filename="../artisanlib/main.py" line="24103" />
+        <location filename="../artisanlib/main.py" line="22668" />
         <source>Cupping Notes</source>
         <translation>Poznámky z cuppingu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22654" />
+        <location filename="../artisanlib/main.py" line="22669" />
         <source>Heavy FC</source>
         <translation>Silný 1. crack</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22655" />
+        <location filename="../artisanlib/main.py" line="22670" />
         <source>Low FC</source>
         <translation>Slabý 1. crack</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22656" />
+        <location filename="../artisanlib/main.py" line="22671" />
         <source>Light Cut</source>
         <translation>Svetlý stred</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22657" />
+        <location filename="../artisanlib/main.py" line="22672" />
         <source>Dark Cut</source>
         <translation>Tmavý stred</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22658" />
+        <location filename="../artisanlib/main.py" line="22673" />
         <source>Drops</source>
         <translation>Kvapky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22659" />
+        <location filename="../artisanlib/main.py" line="22674" />
         <source>Oily</source>
         <translation>Mastné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22660" />
+        <location filename="../artisanlib/main.py" line="22675" />
         <source>Uneven</source>
         <translation>Nerovnomerné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22661" />
+        <location filename="../artisanlib/main.py" line="22676" />
         <source>Tipping</source>
         <translation>Pripálené špičky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22662" />
+        <location filename="../artisanlib/main.py" line="22677" />
         <source>Scorching</source>
         <translation>Pripálenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22663" />
+        <location filename="../artisanlib/main.py" line="22678" />
         <source>Divots</source>
         <translation>Krátery</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22664" />
+        <location filename="../artisanlib/main.py" line="22679" />
         <source>Mode</source>
         <translation>Režim</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22665" />
+        <location filename="../artisanlib/main.py" line="22680" />
         <source>BTU Batch</source>
         <translation>BTU várka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22666" />
+        <location filename="../artisanlib/main.py" line="22681" />
         <source>BTU Batch per green kg</source>
         <translation>BTU várka na kg zelenej</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22667" />
+        <location filename="../artisanlib/main.py" line="22682" />
         <source>CO2 Batch</source>
         <translation>CO2 várka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22668" />
+        <location filename="../artisanlib/main.py" line="22683" />
         <source>BTU Preheat</source>
         <translation>BTU predohrev</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22669" />
+        <location filename="../artisanlib/main.py" line="22684" />
         <source>CO2 Preheat</source>
         <translation>CO2 predohrev</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22670" />
+        <location filename="../artisanlib/main.py" line="22685" />
         <source>BTU BBP</source>
         <translation>BTU BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22671" />
+        <location filename="../artisanlib/main.py" line="22686" />
         <source>CO2 BBP</source>
         <translation>CO2 BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22672" />
+        <location filename="../artisanlib/main.py" line="22687" />
         <source>BTU Cooling</source>
         <translation>BTU chladenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22673" />
+        <location filename="../artisanlib/main.py" line="22688" />
         <source>CO2 Cooling</source>
         <translation>CO2 chladenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22674" />
+        <location filename="../artisanlib/main.py" line="22689" />
         <source>BTU Roast</source>
         <translation>BTU praženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22675" />
+        <location filename="../artisanlib/main.py" line="22690" />
         <source>BTU Roast per green kg</source>
         <translation>BTU praženie na kg zelenej</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22676" />
+        <location filename="../artisanlib/main.py" line="22691" />
         <source>CO2 Roast</source>
         <translation>CO2 praženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22677" />
+        <location filename="../artisanlib/main.py" line="22692" />
         <source>CO2 Batch per green kg</source>
         <translation>CO2 várka na kg zelenej</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22678" />
+        <location filename="../artisanlib/main.py" line="22693" />
         <source>BTU LPG</source>
         <translation>BTU LPG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22679" />
+        <location filename="../artisanlib/main.py" line="22694" />
         <source>BTU NG</source>
         <translation>BTU ZP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22680" />
+        <location filename="../artisanlib/main.py" line="22695" />
         <source>BTU ELEC</source>
         <translation>BTU ELEKTR.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22681" />
+        <location filename="../artisanlib/main.py" line="22696" />
         <source>Efficiency Batch</source>
         <translation>Účinnosť várky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22682" />
+        <location filename="../artisanlib/main.py" line="22697" />
         <source>Efficiency Roast</source>
         <translation>Účinnosť praženia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22683" />
+        <location filename="../artisanlib/main.py" line="22698" />
         <source>BBP Begin</source>
         <translation>Začiatok BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22686" />
+        <location filename="../artisanlib/main.py" line="22701" />
         <source>BBP Begin to Bottom Time</source>
         <translation>BBP čas od začiatku po dno</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22687" />
+        <location filename="../artisanlib/main.py" line="22702" />
         <source>BBP Bottom to CHARGE Time</source>
         <translation>BBP čas od dna po NÁSYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22688" />
+        <location filename="../artisanlib/main.py" line="22703" />
         <source>BBP Begin to Bottom RoR</source>
         <translation>BBP RoR od začiatku po dno</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22689" />
+        <location filename="../artisanlib/main.py" line="22704" />
         <source>BBP Bottom to CHARGE RoR</source>
         <translation>BBP RoR od dna po NÁSYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22691" />
+        <location filename="../artisanlib/main.py" line="22706" />
         <source>File Name</source>
         <translation>Názov súboru</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23572" />
-        <location filename="../artisanlib/main.py" line="23520" />
-        <location filename="../artisanlib/main.py" line="23203" />
+        <location filename="../artisanlib/main.py" line="23587" />
+        <location filename="../artisanlib/main.py" line="23535" />
+        <location filename="../artisanlib/main.py" line="23218" />
         <source>Ranking Report</source>
         <translation>Report poradia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23486" />
+        <location filename="../artisanlib/main.py" line="23501" />
         <source>Roast Ranking</source>
         <translation>Poradie pražení</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23740" />
+        <location filename="../artisanlib/main.py" line="23755" />
         <source>AVG</source>
         <translation>PRIEMER</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24094" />
-        <location filename="../artisanlib/main.py" line="24007" />
+        <location filename="../artisanlib/main.py" line="24109" />
+        <location filename="../artisanlib/main.py" line="24022" />
         <source>Roasting Report</source>
         <translation>Report praženia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24008" />
+        <location filename="../artisanlib/main.py" line="24023" />
         <source>Date:</source>
         <translation>Dátum:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24010" />
+        <location filename="../artisanlib/main.py" line="24025" />
         <source>Beans:</source>
         <translation>Káva:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24012" />
+        <location filename="../artisanlib/main.py" line="24027" />
         <source>Weight:</source>
         <translation>Hmotnosť:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24016" />
+        <location filename="../artisanlib/main.py" line="24031" />
         <source>Volume:</source>
         <translation>Objem:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24018" />
+        <location filename="../artisanlib/main.py" line="24033" />
         <source>Roaster:</source>
         <translation>Pražička:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24020" />
+        <location filename="../artisanlib/main.py" line="24035" />
         <source>Operator:</source>
         <translation>Pražiar:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24022" />
+        <location filename="../artisanlib/main.py" line="24037" />
         <source>Organization:</source>
         <translation>Organizácia:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11665" />
-        <location filename="../artisanlib/main.py" line="24024" />
+        <location filename="../artisanlib/canvas.py" line="11671" />
+        <location filename="../artisanlib/main.py" line="24039" />
         <source>Cupping:</source>
         <translation>Cupping:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24026" />
+        <location filename="../artisanlib/main.py" line="24041" />
         <source>Color:</source>
         <translation>Farba:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24028" />
+        <location filename="../artisanlib/main.py" line="24043" />
         <source>Energy:</source>
         <translation>Energia:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24030" />
+        <location filename="../artisanlib/main.py" line="24045" />
         <source>CO2:</source>
         <translation>CO2:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24032" />
+        <location filename="../artisanlib/main.py" line="24047" />
         <source>CHARGE:</source>
         <translation>NÁSYP:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24034" />
+        <location filename="../artisanlib/main.py" line="24049" />
         <source>Size:</source>
         <translation>Veľkosť:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24037" />
+        <location filename="../artisanlib/main.py" line="24052" />
         <source>Density:</source>
         <translation>Hustota:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24039" />
+        <location filename="../artisanlib/main.py" line="24054" />
         <source>Moisture:</source>
         <translation>Vlhkosť:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24041" />
+        <location filename="../artisanlib/main.py" line="24056" />
         <source>Ambient:</source>
         <translation>Okolie:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24043" />
+        <location filename="../artisanlib/main.py" line="24058" />
         <source>TP:</source>
         <translation>TP:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24045" />
+        <location filename="../artisanlib/main.py" line="24060" />
         <source>DRY:</source>
         <translation>SUŠENIE:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24047" />
+        <location filename="../artisanlib/main.py" line="24062" />
         <source>FCs:</source>
         <translation>1. crack:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24049" />
+        <location filename="../artisanlib/main.py" line="24064" />
         <source>FCe:</source>
         <translation>Koniec 1. cracku:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24051" />
+        <location filename="../artisanlib/main.py" line="24066" />
         <source>SCs:</source>
         <translation>2. crack:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24053" />
+        <location filename="../artisanlib/main.py" line="24068" />
         <source>SCe:</source>
         <translation>Koniec 2. cracku:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24055" />
+        <location filename="../artisanlib/main.py" line="24070" />
         <source>DROP:</source>
         <translation>VÝSYP:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24057" />
+        <location filename="../artisanlib/main.py" line="24072" />
         <source>COOL:</source>
         <translation>CHLADENIE:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24059" />
+        <location filename="../artisanlib/main.py" line="24074" />
         <source>MET:</source>
         <translation>MET:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24061" />
+        <location filename="../artisanlib/main.py" line="24076" />
         <source>CM:</source>
         <translation>CM:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24063" />
+        <location filename="../artisanlib/main.py" line="24078" />
         <source>Drying:</source>
         <translation>Sušenie:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24065" />
+        <location filename="../artisanlib/main.py" line="24080" />
         <source>Maillard:</source>
         <translation>Maillard:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24067" />
+        <location filename="../artisanlib/main.py" line="24082" />
         <source>Finishing:</source>
         <translation>Vývoj:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24069" />
+        <location filename="../artisanlib/main.py" line="24084" />
         <source>Cooling:</source>
         <translation>Chladenie:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24071" />
+        <location filename="../artisanlib/main.py" line="24086" />
         <source>Background:</source>
         <translation>Pozadie:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24073" />
+        <location filename="../artisanlib/main.py" line="24088" />
         <source>Alarms:</source>
         <translation>Alarmy:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24075" />
+        <location filename="../artisanlib/main.py" line="24090" />
         <source>RoR:</source>
         <translation>RoR:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24077" />
+        <location filename="../artisanlib/main.py" line="24092" />
         <source>AUC:</source>
         <translation>AUC:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24085" />
+        <location filename="../artisanlib/main.py" line="24100" />
         <source>Events</source>
         <translation>Udalosti</translation>
     </message>
 </context><context>
     <name>HelpDlg</name>
     <message>
-        <location filename="../help/alarms_help.py" line="14" />
+        <location filename="../help/alarms_help.py" line="32" />
         <source>ALARMS</source>
         <translation>ALARMY</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="18" />
+        <location filename="../help/alarms_help.py" line="36" />
         <source>Each alarm is only triggered once.
 Alarms are scanned in order from the top of the table to the bottom.</source>
         <translation>Každý alarm sa spustí len raz.
 Alarmy sa vyhodnocujú v poradí od začiatku tabuľky po jej koniec.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Field</source>
         <translation>Pole</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="162" />
-        <location filename="../help/symbolic_help.py" line="151" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/symbolic_help.py" line="21" />
-        <location filename="../help/energy_help.py" line="69" />
-        <location filename="../help/energy_help.py" line="43" />
-        <location filename="../help/energy_help.py" line="32" />
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="17" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="38" />
-        <location filename="../help/alarms_help.py" line="32" />
-        <location filename="../help/alarms_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="180" />
+        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/energy_help.py" line="87" />
+        <location filename="../help/energy_help.py" line="61" />
+        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="56" />
+        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="39" />
         <source>Description</source>
         <translation>Popis</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Nr</source>
         <translation>Č.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="22" />
+        <location filename="../help/alarms_help.py" line="40" />
         <source>Alarm number for reference.</source>
         <translation>Číslo alarmu pre odkazovanie.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Status</source>
         <translation>Stav</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="23" />
+        <location filename="../help/alarms_help.py" line="41" />
         <source>Activate or Deactivate the alarm.</source>
         <translation>Aktivovať alebo deaktivovať alarm.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>If Alarm</source>
         <translation>Ak alarm</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="24" />
+        <location filename="../help/alarms_help.py" line="42" />
         <source>Alarm triggered only if the alarm with the given number was triggered before. Use 0 for no guard.</source>
         <translation>Alarm sa spustí len vtedy, ak sa predtým spustil alarm so zadaným číslom. 0 = bez podmienky.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>But Not</source>
         <translation>Ale nie</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="25" />
+        <location filename="../help/alarms_help.py" line="43" />
         <source>Alarm triggered only if the alarm with the given number was not triggered before. Use 0 for no guard.</source>
         <translation>Alarm sa spustí len vtedy, ak sa predtým nespustil alarm so zadaným číslom. 0 = bez podmienky.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>From</source>
         <translation>Od</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="26" />
+        <location filename="../help/alarms_help.py" line="44" />
         <source>Alarm only triggered after the given event.</source>
         <translation>Alarm sa spustí až po zadanej udalosti.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>Time</source>
         <translation>Čas</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="27" />
+        <location filename="../help/alarms_help.py" line="45" />
         <source>If not 00:00, alarm is triggered mm:ss after the event "From" happens.</source>
         <translation>Ak nie je 00:00, alarm sa spustí mm:ss po udalosti „Od“.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>Source</source>
         <translation>Zdroj</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="28" />
+        <location filename="../help/alarms_help.py" line="46" />
         <source>The observed temperature source.</source>
         <translation>Sledovaný zdroj teploty.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Condition</source>
         <translation>Podmienka</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="29" />
+        <location filename="../help/alarms_help.py" line="47" />
         <source>Alarm is triggered if source rises above or below the specified temperature.</source>
         <translation>Alarm sa spustí, keď zdroj stúpne nad alebo klesne pod zadanú teplotu.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>Temp</source>
         <translation>Tepl.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="30" />
+        <location filename="../help/alarms_help.py" line="48" />
         <source>The specified temperature limit.</source>
         <translation>Zadaný teplotný limit.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
+        <location filename="../help/eventsliders_help.py" line="55" />
         <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="19" />
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
-        <location filename="../help/alarms_help.py" line="61" />
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>Action</source>
         <translation>Akcia</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="31" />
+        <location filename="../help/alarms_help.py" line="49" />
         <source>The action to be triggered if all conditions are fulfilled.</source>
         <translation>Akcia, ktorá sa vykoná po splnení všetkých podmienok.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="32" />
+        <location filename="../help/alarms_help.py" line="50" />
         <source>Commands for alarms with an action go here.  Anything after a &amp;#39;#&amp;#39; character is considered a comment and is ignored when processing the alarm.</source>
         <translation>Sem patria príkazy pre alarmy s akciou.  Všetko za znakom &amp;#39;#&amp;#39; sa považuje za komentár a pri spracovaní alarmu sa ignoruje.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="53" />
         <source>ALARM CONFIGURATION OPTIONS</source>
         <translation>MOŽNOSTI NASTAVENIA ALARMOV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="34" />
-        <location filename="../help/alarms_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="52" />
+        <location filename="../help/alarms_help.py" line="56" />
         <source>Option</source>
         <translation>Možnosť</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Add</source>
         <translation>Pridať</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="39" />
+        <location filename="../help/alarms_help.py" line="57" />
         <source>Adds a new alarm to the bottom of the table.</source>
         <translation>Pridá nový alarm na koniec tabuľky.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Insert</source>
         <translation>Vložiť</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="40" />
+        <location filename="../help/alarms_help.py" line="58" />
         <source>Inserts a new alarm above the selected alarm.</source>
         <translation>Vloží nový alarm nad vybraný alarm.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Delete</source>
         <translation>Odstrániť</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="41" />
+        <location filename="../help/alarms_help.py" line="59" />
         <source>Deletes the selected alarm.</source>
         <translation>Odstráni vybraný alarm.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy Table</source>
         <translation>Kopírovať tabuľku</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="42" />
+        <location filename="../help/alarms_help.py" line="60" />
         <source>Copy the alarm table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Skopíruje tabuľku alarmov do schránky vo formáte oddelenom tabulátormi.  Kliknutím s Option alebo ALT skopírujete tabuľkový formát.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>All On</source>
         <translation>Všetky zap.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="43" />
+        <location filename="../help/alarms_help.py" line="61" />
         <source>Enables all alarms.</source>
         <translation>Zapne všetky alarmy.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>All Off</source>
         <translation>Všetky vyp.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="44" />
+        <location filename="../help/alarms_help.py" line="62" />
         <source>Disables all alarms.</source>
         <translation>Vypne všetky alarmy.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load</source>
         <translation>Načítať</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="45" />
+        <location filename="../help/alarms_help.py" line="63" />
         <source>Load alarm definition from a file.</source>
         <translation>Načíta definície alarmov zo súboru.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save</source>
         <translation>Uložiť</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="46" />
+        <location filename="../help/alarms_help.py" line="64" />
         <source>Save the alarm definitions to a file.</source>
         <translation>Uloží definície alarmov do súboru.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clear</source>
         <translation>Vymazať</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="47" />
+        <location filename="../help/alarms_help.py" line="65" />
         <source>Clears all alarms from the table.</source>
         <translation>Vymaže všetky alarmy z tabuľky.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Help</source>
         <translation>Pomocník</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="44" />
-        <location filename="../help/alarms_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="66" />
         <source>Opens this window.</source>
         <translation>Otvorí toto okno.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>Load from Profile</source>
         <translation>Načítať z profilu</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="49" />
+        <location filename="../help/alarms_help.py" line="67" />
         <source>when ticked will replace the alarm table when loading a profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>ak je zaškrtnuté, pri načítaní profilu sa tabuľka alarmov nahradí alarmami uloženými v profile.  Ak profil neobsahuje žiadne alarmy, tabuľka alarmov sa vymaže.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>Load from Background</source>
         <translation>Načítať z pozadia</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="50" />
+        <location filename="../help/alarms_help.py" line="68" />
         <source>when ticked will replace the alarm table when loading a background profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
         <translation>ak je zaškrtnuté, pri načítaní profilu na pozadí sa tabuľka alarmov nahradí alarmami uloženými v profile.  Ak profil neobsahuje žiadne alarmy, tabuľka alarmov sa vymaže.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>PopUp TimeOut</source>
         <translation>Časový limit vyskakovacieho okna</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="51" />
+        <location filename="../help/alarms_help.py" line="69" />
         <source>A PopUp will automatically close after this time if the OK button has not been clicked.</source>
         <translation>Vyskakovacie okno sa po uplynutí tohto času automaticky zavrie, ak nebolo kliknuté na OK.</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="54" />
+        <location filename="../help/alarms_help.py" line="72" />
         <source>Alarm Actions</source>
         <translation>Akcie alarmov</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="58" />
+        <location filename="../help/alarms_help.py" line="76" />
         <source>Enter the Command into the Description field of the Alarm.</source>
         <translation>Príkaz zadajte do poľa Popis alarmu.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="97" />
-        <location filename="../help/eventsliders_help.py" line="37" />
-        <location filename="../help/eventsliders_help.py" line="20" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="115" />
+        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Command</source>
         <translation>Príkaz</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
-        <location filename="../help/alarms_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/alarms_help.py" line="79" />
         <source>Meaning</source>
         <translation>Význam</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>Pop Up</source>
         <translation>Vyskakovacie okno</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>&lt;text&gt;</source>
         <translation>&lt;text&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="62" />
+        <location filename="../help/alarms_help.py" line="80" />
         <source>the text to  be displayed in the pop up</source>
         <translation>text, ktorý sa zobrazí vo vyskakovacom okne</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>Call Program</source>
         <translation>Spustiť program</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/eventsliders_help.py" line="59" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>A program/script path (absolute or relative)</source>
         <translation>Cesta k programu/skriptu (absolútna alebo relatívna)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="99" />
-        <location filename="../help/alarms_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="117" />
+        <location filename="../help/alarms_help.py" line="81" />
         <source>start an external program</source>
         <translation>spustí externý program</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>Event Button</source>
         <translation>Tlačidlo udalosti</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>&lt;button number&gt;[&gt;&lt;value&gt;],..,&lt;button number&gt;[&gt;&lt;value&gt;]</source>
         <translation>&lt;button number&gt;[&gt;&lt;value&gt;],..,&lt;button number&gt;[&gt;&lt;value&gt;]</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="64" />
+        <location filename="../help/alarms_help.py" line="82" />
         <source>triggers the button optional overwriting the button value with &lt;value&gt; (eg. ‘1&gt;10,2,3&gt;100’); the button number comes from the Events Buttons configuration</source>
         <translation>stlačí tlačidlo, voliteľne s prepísaním hodnoty tlačidla na &lt;value&gt; (napr. ‘1&gt;10,2,3&gt;100’); číslo tlačidla vychádza z nastavenia tlačidiel udalostí</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>Slider &lt;1&gt;</source>
         <translation>Posuvník &lt;1&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
-        <location filename="../help/alarms_help.py" line="67" />
-        <location filename="../help/alarms_help.py" line="66" />
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="86" />
+        <location filename="../help/alarms_help.py" line="85" />
+        <location filename="../help/alarms_help.py" line="84" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>&lt;value&gt;</source>
         <translation>&lt;value&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="65" />
+        <location filename="../help/alarms_help.py" line="83" />
         <source>set the slider for special event nr. 1 to the value</source>
         <translation>nastaví posuvník špeciálnej udalosti č. 1 na danú hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>Slider &lt;2&gt;</source>
         <translation>Posuvník &lt;2&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="66" />
+        <location filename="../help/alarms_help.py" line="84" />
         <source>set the slider for special event nr. 2 to the value</source>
         <translation>nastaví posuvník špeciálnej udalosti č. 2 na danú hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>Slider &lt;3&gt;</source>
         <translation>Posuvník &lt;3&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="67" />
+        <location filename="../help/alarms_help.py" line="85" />
         <source>set the slider for special event nr. 3 to the value</source>
         <translation>nastaví posuvník špeciálnej udalosti č. 3 na danú hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>Slider &lt;4&gt;</source>
         <translation>Posuvník &lt;4&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="68" />
+        <location filename="../help/alarms_help.py" line="86" />
         <source>set the slider for special event nr. 4 to the value</source>
         <translation>nastaví posuvník špeciálnej udalosti č. 4 na danú hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>START</source>
         <translation>ŠTART</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="69" />
+        <location filename="../help/alarms_help.py" line="87" />
         <source>trigger START</source>
         <translation>spustí ŠTART</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>DRY</source>
         <translation>SUŠENIE</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="70" />
+        <location filename="../help/alarms_help.py" line="88" />
         <source>trigger the DRY event</source>
         <translation>spustí udalosť KONIEC SUŠENIA</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>FCs</source>
         <translation>1. crack</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="71" />
+        <location filename="../help/alarms_help.py" line="89" />
         <source>trigger the FCs event</source>
         <translation>spustí udalosť ZAČIATOK 1. CRACKU</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>FCe</source>
         <translation>Koniec 1. cracku</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="72" />
+        <location filename="../help/alarms_help.py" line="90" />
         <source>trigger the FCe event</source>
         <translation>spustí udalosť KONIEC 1. CRACKU</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>SCs</source>
         <translation>2. crack</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="73" />
+        <location filename="../help/alarms_help.py" line="91" />
         <source>trigger the SCs event</source>
         <translation>spustí udalosť ZAČIATOK 2. CRACKU</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>SCe</source>
         <translation>Koniec 2. cracku</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="74" />
+        <location filename="../help/alarms_help.py" line="92" />
         <source>trigger the SCe event</source>
         <translation>spustí udalosť KONIEC 2. CRACKU</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>DROP</source>
         <translation>VÝSYP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="75" />
+        <location filename="../help/alarms_help.py" line="93" />
         <source>trigger the DROP event</source>
         <translation>spustí udalosť VÝSYP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>COOL END</source>
         <translation>KONIEC CHLADENIA</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="76" />
+        <location filename="../help/alarms_help.py" line="94" />
         <source>trigger the COOL END event</source>
         <translation>spustí udalosť KONIEC CHLADENIA</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>OFF</source>
         <translation>VYP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="77" />
+        <location filename="../help/alarms_help.py" line="95" />
         <source>trigger OFF</source>
         <translation>spustí VYP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>CHARGE</source>
         <translation>NÁSYP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="78" />
+        <location filename="../help/alarms_help.py" line="96" />
         <source>trigger the CHARGE event</source>
         <translation>spustí udalosť NÁSYP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>RampSoak ON</source>
         <translation>RampSoak ZAP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="79" />
+        <location filename="../help/alarms_help.py" line="97" />
         <source>turns PID on and switches to RampSoak mode</source>
         <translation>zapne PID a prepne do režimu RampSoak</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>RampSoak OFF</source>
         <translation>RampSoak VYP</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="80" />
+        <location filename="../help/alarms_help.py" line="98" />
         <source>turns PID off and switches to manual mode</source>
         <translation>vypne PID a prepne do ručného režimu</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>Set Canvas Color</source>
         <translation>Nastaviť farbu plátna</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>&lt;color&gt;</source>
         <translation>&lt;color&gt;</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="81" />
+        <location filename="../help/alarms_help.py" line="99" />
         <source>sets the canvas to &lt;color&gt;, can be in hex format, e.g. "#ffaa55" or a color name, e.g. "blue"</source>
         <translation>nastaví farbu plátna na &lt;color&gt;, buď v hex formáte, napr. "#ffaa55", alebo názvom farby, napr. "blue"</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>Reset Canvas Color</source>
         <translation>Obnoviť farbu plátna</translation>
     </message>
     <message>
-        <location filename="../help/alarms_help.py" line="82" />
+        <location filename="../help/alarms_help.py" line="100" />
         <source>reset the canvas color to the color specified in Config&gt;&gt;Colors
 canvas color resets automatically at OFF</source>
         <translation>obnoví farbu plátna na farbu nastavenú v Nastavenia&gt;&gt;Farby
 farba plátna sa automaticky obnoví pri VYP</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="14" />
+        <location filename="../help/programs_help.py" line="32" />
         <source>EXTERNAL PROGRAMS</source>
         <translation>EXTERNÉ PROGRAMY</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Link external programs that print temperature when called.  This allows to connect meters that use any program language.
 
 Artisan will start the program each sample period.  The program output must be to stdout (like when using print statements).  The program must exit and must not be persistent.</source>
@@ -6932,137 +6932,137 @@ Artisan will start the program each sample period.  The program output must be t
 Artisan spustí program v každom intervale vzorkovania.  Program musí zapisovať výstup na stdout (napr. príkazmi print).  Program sa musí ukončiť a nesmie bežať trvalo.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>If only one temperature is provided it will be interpreted as BT.  If more than one temperature is provided the values are order dependent with ET first and BT second.</source>
         <translation>Ak je zadaná iba jedna teplota, interpretuje sa ako BT.  Ak je zadaných viac teplôt, záleží na poradí: najprv ET, potom BT.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Data may also be provided to the "Program" extra devices.  Extra device "Program" are the first two values, typically ET and BT.  "Program 34" are the third and fourth values.  Up to 10 values may be supplied.</source>
         <translation>Dáta je možné odovzdať aj ďalším zariadeniam typu „Program“.  Ďalšie zariadenie „Program“ sú prvé dve hodnoty, zvyčajne ET a BT.  „Program 34“ sú tretia a štvrtá hodnota.  Odovzdať je možné až 10 hodnôt.</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for single temperature (BT):
 "100.4" (note: "" not needed)</source>
         <translation>Príklad požadovaného výstupu programu pre jednu teplotu (BT):
 "100.4" (pozn.: "" nie sú potrebné)</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT)
 "200.4,100.4" (note: temperatures are separated by a comma "ET,BT")</source>
         <translation>Príklad požadovaného výstupu programu pre dve teploty (ET,BT)
 "200.4,100.4" (pozn.: teploty sú oddelené čiarkou "ET,BT")</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="18" />
+        <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT) and extra devices (Program and Program 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</source>
         <translation>Príklad požadovaného výstupu programu pre dve teploty (ET,BT) a ďalšie zariadenia (Program a Program 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Example of a file written in Python called test.py:</source>
         <translation>Príklad súboru v Pythone s názvom test.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: print a string with two numbers separated by a comma</source>
         <translation>#comment: vypíše reťazec s dvoma číslami oddelenými čiarkou</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#!/usr/bin/env python</source>
         <translation>#!/usr/bin/env python</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>print("237.1,100.4")</source>
         <translation>print("237.1,100.4")</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>Note: In many cases the path to the Python or other language executatable should be provided along with the external program path.  On Windows it is  advised to enclose the paths with quotation marks if there are any spaces, and use forward slashes &amp;#39;/&amp;#39; in the path.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</source>
         <translation>Pozn.: V mnohých prípadoch je potrebné spolu s cestou k externému programu zadať aj cestu k interpretu Pythonu alebo iného jazyka.  Vo Windows sa odporúča uzavrieť cesty do úvodzoviek, ak obsahujú medzery, a v ceste používať lomky &amp;#39;/&amp;#39;.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Under Output a script can be specified which is called per sample interval with 4 arguments, ET, BT, Background ET and Background BT</source>
         <translation> V časti Výstup je možné zadať skript, ktorý sa volá v každom intervale vzorkovania so 4 argumentmi: ET, BT, ET pozadia a BT pozadia</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> the output script also called if Prog is not selected as input source</source>
         <translation> výstupný skript sa volá aj vtedy, ak Prog nie je zvolený ako vstupný zdroj</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source> Example of a file written in Python called out.py:</source>
         <translation> Príklad súboru v Pythone s názvom out.py:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>#comment: adds the script arguments ET, BT, ETB, BTB to "/tmp/out.txt"</source>
         <translation>#comment: pridá argumenty skriptu ET, BT, ETB, BTB do "/tmp/out.txt"</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>import sys</source>
         <translation>import sys</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>ET, BT, ETB, BTB = sys.argv[1:]</source>
         <translation>ET, BT, ETB, BTB = sys.argv[1:]</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>with open("/tmp/out.txt", "w+") as file:</source>
         <translation>with open("/tmp/out.txt", "w+") as file:</translation>
     </message>
     <message>
-        <location filename="../help/programs_help.py" line="22" />
+        <location filename="../help/programs_help.py" line="40" />
         <source>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</source>
         <translation>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="14" />
+        <location filename="../help/keyboardshortcuts_help.py" line="32" />
         <source>KEYBOARD SHORTCUTS</source>
         <translation>KLÁVESOVÉ SKRATKY</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
-        <location filename="../help/keyboardshortcuts_help.py" line="17" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="35" />
         <source>Keys</source>
         <translation>Klávesy</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="18" />
+        <location filename="../help/keyboardshortcuts_help.py" line="36" />
         <source>Turns ON/OFF Keyboard Shortcuts</source>
         <translation>Zapne/vypne klávesové skratky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="19" />
+        <location filename="../help/keyboardshortcuts_help.py" line="37" />
         <source>Starts recording</source>
         <translation>Spustí záznam</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="20" />
+        <location filename="../help/keyboardshortcuts_help.py" line="38" />
         <source>Turns artisan OFF</source>
         <translation>Vypne Artisan (VYP)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="21" />
+        <location filename="../help/keyboardshortcuts_help.py" line="39" />
         <source>Turns artisan ON</source>
         <translation>Zapne Artisan (ZAP)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="22" />
+        <location filename="../help/keyboardshortcuts_help.py" line="40" />
         <source>When Keyboard Shortcuts are ON chooses the current button
 When Keyboard Shortcuts are OFF adds a custom event
 When Meter=NONE opens dialog to manually enter temperatures during roast
@@ -7073,1111 +7073,1111 @@ Keď je Merač=NONE, otvorí dialóg na ručné zadávanie teplôt počas praže
 Keď je ZAP, spustí záznam</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="23" />
+        <location filename="../help/keyboardshortcuts_help.py" line="41" />
         <source>Change roast event key focus (when Keyboard Shortcuts are ON)</source>
         <translation>Zmena zamerania na tlačidlo udalosti praženia (keď sú klávesové skratky ZAP)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="24" />
+        <location filename="../help/keyboardshortcuts_help.py" line="42" />
         <source>Move background (when sliders not visible or when Config&gt;&gt; Events&gt;&gt; Sliders tab&gt;&gt; Keyboard Control is not selected)</source>
         <translation>Posun pozadia (keď posuvníky nie sú viditeľné alebo keď nie je zvolené Nastavenia&gt;&gt; Udalosti&gt;&gt; karta Posuvníky&gt;&gt; Ovládanie klávesnicou)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="25" />
+        <location filename="../help/keyboardshortcuts_help.py" line="43" />
         <source>Autosave</source>
         <translation>Automatické uloženie</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="26" />
+        <location filename="../help/keyboardshortcuts_help.py" line="44" />
         <source>Autosave + RESET + START</source>
         <translation>Automatické uloženie + RESET + ŠTART</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="27" />
+        <location filename="../help/keyboardshortcuts_help.py" line="45" />
         <source>Toggle mouse cross lines</source>
         <translation>Prepnúť zameriavací kríž myši</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="28" />
+        <location filename="../help/keyboardshortcuts_help.py" line="46" />
         <source>Toggle auto axis mode between Roast, BBP+Roast and BBP</source>
         <translation>Prepnúť režim automatickej osi medzi Praženie, BBP+praženie a BBP</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="29" />
+        <location filename="../help/keyboardshortcuts_help.py" line="47" />
         <source>Toggle xy cursor mode (off/temp/delta)</source>
         <translation>Prepnúť režim kurzora xy (vyp/tepl./delta)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="30" />
+        <location filename="../help/keyboardshortcuts_help.py" line="48" />
         <source>Toggle xy cursor clamp mode (off/BT/ET/BTB/ETB)</source>
         <translation>Prepnúť prichytenie kurzora xy (vyp/BT/ET/BTB/ETB)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="31" />
+        <location filename="../help/keyboardshortcuts_help.py" line="49" />
         <source>Toggle LCD cursor (off/profile/background)</source>
         <translation>Prepnúť kurzor LCD (vyp/profil/pozadie)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="32" />
+        <location filename="../help/keyboardshortcuts_help.py" line="50" />
         <source>Shows/Hides Controls</source>
         <translation>Zobrazí/skryje ovládacie prvky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="33" />
+        <location filename="../help/keyboardshortcuts_help.py" line="51" />
         <source>Shows/Hides LCD Readings</source>
         <translation>Zobrazí/skryje údaje LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="34" />
+        <location filename="../help/keyboardshortcuts_help.py" line="52" />
         <source>Shows/Hides Mini Event editor</source>
         <translation>Zobrazí/skryje mini editor udalostí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="35" />
+        <location filename="../help/keyboardshortcuts_help.py" line="53" />
         <source>Shows/Hides Event Buttons</source>
         <translation>Zobrazí/skryje tlačidlá udalostí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="36" />
+        <location filename="../help/keyboardshortcuts_help.py" line="54" />
         <source>Shows/Hides Extra Event Buttons</source>
         <translation>Zobrazí/skryje ďalšie tlačidlá udalostí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="37" />
+        <location filename="../help/keyboardshortcuts_help.py" line="55" />
         <source>Shows/Hides Event Sliders</source>
         <translation>Zobrazí/skryje posuvníky udalostí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="38" />
+        <location filename="../help/keyboardshortcuts_help.py" line="56" />
         <source>Toggle PID mode</source>
         <translation>Prepnúť režim PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="39" />
+        <location filename="../help/keyboardshortcuts_help.py" line="57" />
         <source>Load background profile</source>
         <translation>Načítať profil na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="40" />
+        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Remove background profile</source>
         <translation>Odstrániť profil na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="41" />
+        <location filename="../help/keyboardshortcuts_help.py" line="59" />
         <source>Toggle foreground curves “show full”</source>
         <translation>Prepnúť „zobraziť celé“ pre krivky v popredí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="42" />
+        <location filename="../help/keyboardshortcuts_help.py" line="60" />
         <source>Toggle background curves “show full”</source>
         <translation>Prepnúť „zobraziť celé“ pre krivky na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="43" />
+        <location filename="../help/keyboardshortcuts_help.py" line="61" />
         <source>Load alarms
 (Expert and Standard modes)</source>
         <translation>Načítať alarmy
 (režimy Expert a Štandard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="44" />
+        <location filename="../help/keyboardshortcuts_help.py" line="62" />
         <source>Changes Event Button Palettes
 (Can be disabled or enabled in Expert mode Config&gt;&gt; Events&gt;&gt; Palettes&gt;&gt; Switch Using Number Keys and Cmd)</source>
         <translation>Mení palety tlačidiel udalostí
 (možno vypnúť alebo zapnúť v režime Expert v Nastavenia&gt;&gt; Udalosti&gt;&gt; Palety&gt;&gt; Prepínať číselnými klávesmi + Cmd)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="45" />
+        <location filename="../help/keyboardshortcuts_help.py" line="63" />
         <source>Application ScreenShot
 (Expert and Standard modes)</source>
         <translation>Snímka obrazovky aplikácie
 (režimy Expert a Štandard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="46" />
+        <location filename="../help/keyboardshortcuts_help.py" line="64" />
         <source>Desktop ScreenShot
 (Expert and Standard modes)</source>
         <translation>Snímka obrazovky plochy
 (režimy Expert a Štandard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="47" />
+        <location filename="../help/keyboardshortcuts_help.py" line="65" />
         <source>Quick Special Event Entry.  The keys q,w,e, and r correspond to special events 1,2,3 and 4. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Rýchle zadanie špeciálnej udalosti.  Klávesy q, w, e a r zodpovedajú špeciálnym udalostiam 1, 2, 3 a 4. Novú &lt;value&gt; potvrdíte klávesom ENTER/RETURN. Poslednú číslicu odstránite klávesom Backspace.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="48" />
+        <location filename="../help/keyboardshortcuts_help.py" line="66" />
         <source>Quick PID SV Entry. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
         <translation>Rýchle zadanie PID SV. Novú &lt;value&gt; potvrdíte klávesom ENTER/RETURN. Poslednú číslicu odstránite klávesom Backspace.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="49" />
+        <location filename="../help/keyboardshortcuts_help.py" line="67" />
         <source>Fire custom event button action. Value is a two digit number indicating the button number.</source>
         <translation>Vykoná akciu vlastného tlačidla udalosti. Hodnota je dvojciferné číslo tlačidla.</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="50" />
+        <location filename="../help/keyboardshortcuts_help.py" line="68" />
         <source>Full Screen Mode</source>
         <translation>Režim celej obrazovky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="53" />
+        <location filename="../help/keyboardshortcuts_help.py" line="71" />
         <source>ADDITIONAL SHORTCUTS</source>
         <translation>ĎALŠIE SKRATKY</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Key/mouse stroke(s)</source>
         <translation>Klávesy/myš</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Where</source>
         <translation>Kde</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="56" />
+        <location filename="../help/keyboardshortcuts_help.py" line="74" />
         <source>Additional Information</source>
         <translation>Ďalšie informácie</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>⌘+F [Mac]
 CTRL+F [Win]</source>
         <translation>⌘+F [Mac]
 CTRL+F [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Move cursor to the Search box</source>
         <translation>Presunie kurzor do vyhľadávacieho poľa</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="57" />
+        <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <source>Return/Enter key to execute the search</source>
         <translation>Vyhľadávanie spustíte klávesom Return/Enter</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Click on Roast Title</source>
         <translation>Kliknutie na názov praženia</translation>
     </message>
     <message>
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <location filename="../help/keyboardshortcuts_help.py" line="79" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
         <source>Graph</source>
         <translation>Graf</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="58" />
+        <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Open Roast Properties</source>
         <translation>Otvorí vlastnosti praženia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Double click on Roast Title</source>
         <translation>Dvojklik na názov praženia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Open the roast on the artisan platform</source>
         <translation>Otvorí praženie na platforme Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="59" />
+        <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Requires an account on the artisan platform</source>
         <translation>Vyžaduje účet na platforme Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Double click on Background Profile Title</source>
         <translation>Dvojklik na názov profilu na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Graph &amp; Designer</source>
         <translation>Graf a Návrhár</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Toggle Show/Hide Background Profile</source>
         <translation>Zobrazí/skryje profil na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
-        <location filename="../help/keyboardshortcuts_help.py" line="60" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="78" />
         <source>Only when a Background profile is loaded</source>
         <translation>Len ak je načítaný profil na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>OPTION click on Background Profile Title  [Mac]
 ALT click on Background Profile Title [Win]</source>
         <translation>Kliknutie s OPTION na názov profilu na pozadí [Mac]
 Kliknutie s ALT na názov profilu na pozadí [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="61" />
+        <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>Toggle Playback Events</source>
         <translation>Prepnúť prehrávanie udalostí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Double click on Graph canvas</source>
         <translation>Dvojklik na plátno grafu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="62" />
+        <location filename="../help/keyboardshortcuts_help.py" line="80" />
         <source>Auto zoom out to show min and max of temperature curves
 Double click again to zoom in to original view</source>
         <translation>Automaticky oddiali, aby bolo vidieť min. a max. teplotných kriviek
 Ďalším dvojklikom sa vrátite do pôvodného zobrazenia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Right click on BT curve</source>
         <translation>Pravý klik na krivku BT</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="63" />
+        <location filename="../help/keyboardshortcuts_help.py" line="81" />
         <source>Place or re-place events</source>
         <translation>Umiestniť alebo premiestniť udalosti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Right click on timer</source>
         <translation>Pravý klik na časovač</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="64" />
+        <location filename="../help/keyboardshortcuts_help.py" line="82" />
         <source>Toggle super mode</source>
         <translation>Prepnúť super režim</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Right click on characteristics line below graph</source>
         <translation>Pravý klik na riadok charakteristík pod grafom</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Toggle set of characteristics displayed</source>
         <translation>Prepne zobrazovanú sadu charakteristík</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="65" />
+        <location filename="../help/keyboardshortcuts_help.py" line="83" />
         <source>Characteristics must be enabled in Config&gt;&gt; Statistics</source>
         <translation>Charakteristiky musia byť zapnuté v Nastavenia&gt;&gt; Štatistiky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Click on artisan account button (when not red)</source>
         <translation>Kliknutie na tlačidlo účtu Artisan (keď nie je červené)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="66" />
+        <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Toggle connect/disconnect to the artisan platform</source>
         <translation>Pripojí/odpojí platformu Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Click on artisan account button (when it is red)</source>
         <translation>Kliknutie na tlačidlo účtu Artisan (keď je červené)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="67" />
+        <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Sync the roast with the artisan platform</source>
         <translation>Synchronizuje praženie s platformou Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>⌘ click on artisan account button [Mac]
 CTRL click on artisan account button [Win]</source>
         <translation>Kliknutie s ⌘ na tlačidlo účtu Artisan [Mac]
 Kliknutie s CTRL na tlačidlo účtu Artisan [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="68" />
+        <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>When connected to the platform, disconnect and clear credentials</source>
         <translation>Ak ste pripojení k platforme, odpojí vás a vymaže prihlasovacie údaje</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>OPTION click on artisan account button [Mac]
 ALT click on artisan account button [Win]</source>
         <translation>Kliknutie s OPTION na tlačidlo účtu Artisan [Mac]
 Kliknutie s ALT na tlačidlo účtu Artisan [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="69" />
+        <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>Generate email message with Artisan Logs</source>
         <translation>Vytvorí e-mail s logmi Artisanu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>⌘+OPTION click on artisan account button [Mac]
 CTRL+ALT click on artisan account button [Win]</source>
         <translation>Kliknutie s ⌘+OPTION na tlačidlo účtu Artisan [Mac]
 Kliknutie s CTRL+ALT na tlačidlo účtu Artisan [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="70" />
+        <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>Toggle debug logging mode</source>
         <translation>Prepnúť režim ladiaceho logovania</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>OPTION File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Win]</source>
         <translation>OPTION Súbor&gt;&gt; Nový&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT Súbor&gt;&gt; Nový&gt;&gt; &lt;recent-roast&gt; [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="71" />
+        <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>Sets roast properties to &lt;recent-roast&gt; without starting a new roast</source>
         <translation>Nastaví vlastnosti praženia podľa &lt;recent-roast&gt; bez spustenia nového praženia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Click on LCD</source>
         <translation>Kliknutie na LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>Hide or Show corresponding Curve</source>
         <translation>Skryje alebo zobrazí príslušnú krivku</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="72" />
+        <location filename="../help/keyboardshortcuts_help.py" line="90" />
         <source>In OFF state this changes the Artisan Settings, in ON/START states the change is temporary until OFF state</source>
         <translation>V stave VYP sa zmenia nastavenia Artisanu, v stavoch ZAP/ŠTART je zmena dočasná do stavu VYP</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Click on label in the Legend</source>
         <translation>Kliknutie na popisok v legende</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="73" />
+        <location filename="../help/keyboardshortcuts_help.py" line="91" />
         <source>Only in OFF state when the Legend is displayed</source>
         <translation>Len v stave VYP, keď je zobrazená legenda</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>OPTION click &amp;#39;RESET&amp;#39; Button [Mac]
 ALT click &amp;#39;RESET&amp;#39; Button [Win]</source>
         <translation>Kliknutie s OPTION na tlačidlo &amp;#39;RESET&amp;#39; [Mac]
 Kliknutie s ALT na tlačidlo &amp;#39;RESET&amp;#39; [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="74" />
+        <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>Detach IO Phidgets</source>
         <translation>Odpojí IO Phidgets</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>⌘ click &amp;#39;CONTROL&amp;#39; Button [Mac]
 CTRL click &amp;#39;CONTROL&amp;#39; Button [Win]</source>
         <translation>Kliknutie s ⌘ na tlačidlo &amp;#39;OVLÁDANIE&amp;#39; [Mac]
 Kliknutie s CTRL na tlačidlo &amp;#39;OVLÁDANIE&amp;#39; [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Toggle PID Standby on and off</source>
         <translation>Zapne/vypne pohotovostný režim PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="75" />
+        <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>Device = Fuji or Delta</source>
         <translation>Zariadenie = Fuji alebo Delta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Opens PID dialog</source>
         <translation>Otvorí dialóg PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="76" />
+        <location filename="../help/keyboardshortcuts_help.py" line="94" />
         <source>Device = Hottop</source>
         <translation>Zariadenie = Hottop</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Toggle PID</source>
         <translation>Prepnúť PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="77" />
+        <location filename="../help/keyboardshortcuts_help.py" line="95" />
         <source>Device = &lt;all others&gt;, Control enabled in Expert mode: Config&gt;&gt; Device</source>
         <translation>Zariadenie = &lt;všetky ostatné&gt;, ovládanie zapnuté v režime Expert: Nastavenia&gt;&gt; Zariadenie</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>PLUS, MINUS</source>
         <translation>PLUS, MÍNUS</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="78" />
+        <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>Increase or Decrease PID lookahead</source>
         <translation>Zvýši alebo zníži predstih (lookahead) PID</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>⌘+PLUS, ⌘+MINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Win]</source>
         <translation>⌘+PLUS, ⌘+MÍNUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MÍNUS [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Increase or Decrease Graph Resolution %</source>
         <translation>Zvýši alebo zníži rozlíšenie grafu v %</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="79" />
+        <location filename="../help/keyboardshortcuts_help.py" line="97" />
         <source>Same as Config&gt;&gt; Curves&gt;&gt; UI tab&gt;&gt; Graph % +/-</source>
         <translation>Rovnaké ako Nastavenia&gt;&gt; Krivky&gt;&gt; karta UI&gt;&gt; Graf % +/-</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Click on a custom Event</source>
         <translation>Kliknutie na vlastnú udalosť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Select a custom Event</source>
         <translation>Vyberie vlastnú udalosť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="80" />
+        <location filename="../help/keyboardshortcuts_help.py" line="98" />
         <source>Event time highlighted with vertical yellow line</source>
         <translation>Čas udalosti je zvýraznený zvislou žltou čiarou</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Graph when Event selected</source>
         <translation>Graf, keď je vybraná udalosť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="81" />
+        <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <source>Increase or Decrease Event value</source>
         <translation>Zvýši alebo zníži hodnotu udalosti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>BACKSPACE</source>
         <translation>BACKSPACE</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="82" />
+        <location filename="../help/keyboardshortcuts_help.py" line="100" />
         <source>Delete the selected Event</source>
         <translation>Odstráni vybranú udalosť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>ESC</source>
         <translation>ESC</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="83" />
+        <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>Deselect the custom Event</source>
         <translation>Zruší výber vlastnej udalosti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Any dialog</source>
         <translation>Ľubovoľný dialóg</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="84" />
+        <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <source>Closes the dialog</source>
         <translation>Zavrie dialóg</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Full-screen mode</source>
         <translation>Režim celej obrazovky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="85" />
+        <location filename="../help/keyboardshortcuts_help.py" line="103" />
         <source>Ends full-screen mode</source>
         <translation>Ukončí režim celej obrazovky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>ESC or SHIFT+SPACE</source>
         <translation>ESC alebo SHIFT+MEDZERNÍK</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Graph / dashboard</source>
         <translation>Graf / prehľad</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="86" />
+        <location filename="../help/keyboardshortcuts_help.py" line="104" />
         <source>Toggles between graph and dashboard</source>
         <translation>Prepína medzi grafom a prehľadom</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>TAB</source>
         <translation>TAB</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Graph when Sliders visible</source>
         <translation>Graf, keď sú viditeľné posuvníky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Sequence slider select</source>
         <translation>Postupný výber posuvníka</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
-        <location filename="../help/keyboardshortcuts_help.py" line="87" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="105" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be turned off (ENTER)</source>
         <translation>Vyžaduje zapnuté ovládanie klávesnicou v režime Expert: Nastavenia&gt;&gt; Udalosti&gt;&gt; Posuvníky
 Klávesové skratky musia byť vypnuté (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>UP,DOWN,RIGHT,LEFT</source>
         <translation>HORE, DOLE, VPRAVO, VĽAVO</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="88" />
+        <location filename="../help/keyboardshortcuts_help.py" line="106" />
         <source>Increment selected slider up or down by step amount</source>
         <translation>Posunie vybraný posuvník hore alebo dole o veľkosť kroku</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Win]</source>
         <translation>OPTION+HORE, OPTION+DOLE [Mac]
 PAGEUP, PAGEDOWN [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="89" />
+        <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>Increment selected slider up or down by 10</source>
         <translation>Posunie vybraný posuvník hore alebo dole o 10</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>HOME,END</source>
         <translation>HOME, END</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Set selected slider to minimum or maximum value</source>
         <translation>Nastaví vybraný posuvník na minimálnu alebo maximálnu hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="90" />
+        <location filename="../help/keyboardshortcuts_help.py" line="108" />
         <source>Requires Keyboard Control enabled in Expert mode: Config&gt;&gt; Events&gt;&gt; Sliders
 Keyboard Shortcuts must be disabled (ENTER)</source>
         <translation>Vyžaduje zapnuté ovládanie klávesnicou v režime Expert: Nastavenia&gt;&gt; Udalosti&gt;&gt; Posuvníky
 Klávesové skratky musia byť vypnuté (ENTER)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Click on timer</source>
         <translation>Kliknutie na časovač</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator
 (Expert mode)</source>
         <translation>Simulátor
 (režim Expert)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Toggle Pause/Continue Simulation</source>
         <translation>Pozastaví/obnoví simuláciu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="91" />
+        <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator speed may be changed while paused (hold shift  (1x), OPTION/ALT (2x) or COMMAND/CTRL (4x) on restart).</source>
         <translation>Rýchlosť simulátora je možné zmeniť počas pozastavenia (pri obnovení podržte Shift (1x), OPTION/ALT (2x) alebo COMMAND/CTRL (4x)).</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>OPTION Tools&gt;&gt;Simulator [Mac]
 ALT Tools&gt;&gt;Simulator [Win]</source>
         <translation>OPTION Nástroje&gt;&gt;Simulátor [Mac]
 ALT Nástroje&gt;&gt;Simulátor [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Graph/Simulator
 (Expert mode)</source>
         <translation>Graf/Simulátor
 (režim Expert)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="92" />
+        <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Start or change Simulator speed to 2x mode</source>
         <translation>Spustí simulátor alebo zmení jeho rýchlosť na 2x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>⌘ Tools&gt;&gt;Simulator [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</source>
         <translation>⌘ Nástroje&gt;&gt;Simulátor [Mac]
 CTRL Nástroje&gt;&gt;Simulátor [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="93" />
+        <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>Start or change Simulator speed to 4x mode</source>
         <translation>Spustí simulátor alebo zmení jeho rýchlosť na 4x</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>⌘+L [Mac]
 CTRL+L [Win]</source>
         <translation>⌘+L [Mac]
 CTRL+L [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Roast Properties Roast tab
 (Expert and Standard modes)</source>
         <translation>Vlastnosti praženia, karta Praženie
 (režimy Expert a Štandard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="94" />
+        <location filename="../help/keyboardshortcuts_help.py" line="112" />
         <source>Open volume calculator</source>
         <translation>Otvorí kalkulačku objemu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>OPTION click Stock [Mac]
 ALT click Stock [Win]</source>
         <translation>Kliknutie s OPTION na Zásoba [Mac]
 Kliknutie s ALT na Zásoba [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Roast Properties Roast tab</source>
         <translation>Vlastnosti praženia, karta Praženie</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Show inventory stock in alternate weight unit from artisan setting (imperial &lt;-&gt; metric)</source>
         <translation>Zobrazí zásobu skladu v alternatívnej jednotke hmotnosti voči nastaveniu Artisanu (imperiálne &lt;-&gt; metrické)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="95" />
+        <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Requires a connection to the artisan platform</source>
         <translation>Vyžaduje pripojenie k platforme Artisan</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>OPTION click  &amp;#39;+&amp;#39;  button [Mac]
 ALT click  &amp;#39;+&amp;#39;  button [Win]</source>
         <translation>Kliknutie s OPTION na tlačidlo  &amp;#39;+&amp;#39; [Mac]
 Kliknutie s ALT na tlačidlo  &amp;#39;+&amp;#39; [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="96" />
+        <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>Adds Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole, and Color Ground to the recent roast</source>
         <translation>Pridá do posledného praženia hmotnosť praženej kávy, objem praženej kávy, vlhkosť praženej kávy, farbu zrna a farbu mletej kávy</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>⌘+I [Mac]
 CTRL+I [Win]</source>
         <translation>⌘+I [Mac]
 CTRL+I [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Adds scale weight to Green Weight field (same action as &amp;#39;in&amp;#39; button)</source>
         <translation>Pridá hmotnosť z váhy do poľa Hmotnosť zelenej kávy (rovnaké ako tlačidlo &amp;#39;dnu&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
-        <location filename="../help/keyboardshortcuts_help.py" line="97" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
+        <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Requires a connected scale</source>
         <translation>Vyžaduje pripojenú váhu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>⌘+O [Mac]
 CTRL+O [Win]</source>
         <translation>⌘+O [Mac]
 CTRL+O [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="98" />
+        <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>Adds scale weight to Roasted Weight field (same action as &amp;#39;out&amp;#39; button)</source>
         <translation>Pridá hmotnosť z váhy do poľa Hmotnosť praženej kávy (rovnaké ako tlačidlo &amp;#39;von&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>⌘+P [Mac]
 CTRL+P [Win]</source>
         <translation>⌘+P [Mac]
 CTRL+P [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="99" />
+        <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>Clear accumulated scale weight preview display (same as clicking on the preview display)</source>
         <translation>Vymaže náhľad načítanej hmotnosti z váhy (rovnaké ako kliknutie na náhľad)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Enter</source>
         <translation>Enter</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Roast Properties Roast Tab
 Volume Calculator Unit, Green Unit  Weight or Roasted Unit Weight field</source>
         <translation>Vlastnosti praženia, karta Praženie
 Pole jednotky kalkulačky objemu, hmotnosti zelenej alebo praženej kávy</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="100" />
+        <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Overwrite with current scale weight (same action as &amp;#39;unit&amp;#39;, &amp;#39;in&amp;#39;, &amp;#39;out&amp;#39; buttons)</source>
         <translation>Prepíše aktuálnou hmotnosťou z váhy (rovnaké ako tlačidlá &amp;#39;jednotka&amp;#39;, &amp;#39;dnu&amp;#39;, &amp;#39;von&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Roast Properties Roast tab
 Green Weight  or Roasted Weight field</source>
         <translation>Vlastnosti praženia, karta Praženie
 Pole Hmotnosť zelenej alebo praženej kávy</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="101" />
+        <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Overwrite with current scale weight</source>
         <translation>Prepíše aktuálnou hmotnosťou z váhy</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>⌘+C [Mac]
 CTRL+C [Win]</source>
         <translation>⌘+C [Mac]
 CTRL+C [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Roast Properties Data tab</source>
         <translation>Vlastnosti praženia, karta Dáta</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="102" />
+        <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Copy table</source>
         <translation>Kopírovať tabuľku</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Click on Energy / CO2 result area</source>
         <translation>Kliknutie na oblasť výsledku Energia / CO2</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Roast Properties Energy tab</source>
         <translation>Vlastnosti praženia, karta Energia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="103" />
+        <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Toggle &amp;#39;per kg green coffee&amp;#39; result for Batch or Roast</source>
         <translation>Prepne výsledok &amp;#39;na kg zelenej kávy&amp;#39; pre várku alebo praženie</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>OPTION click &amp;#39;Copy Table&amp;#39; Button [Mac]
 ALT click &amp;#39;Copy Table&amp;#39; Button [Win]</source>
         <translation>Kliknutie s OPTION na tlačidlo &amp;#39;Kopírovať tabuľku&amp;#39; [Mac]
 Kliknutie s ALT na tlačidlo &amp;#39;Kopírovať tabuľku&amp;#39; [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>Various</source>
         <translation>Rôzne</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="104" />
+        <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>For various tables this copies the table in tabular form</source>
         <translation>Pri rôznych tabuľkách skopíruje tabuľku v tabuľkovom formáte</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Click on Home Icon
 While recording only</source>
         <translation>Kliknutie na ikonu Domov
 Len počas záznamu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Navigation Toolbar</source>
         <translation>Navigačný panel</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Toggle Zoom Follow (automatic panning)</source>
         <translation>Prepne sledovanie priblíženia (automatické posúvanie)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="105" />
+        <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Zoom action while recording sets Follow ON</source>
         <translation>Priblíženie počas záznamu zapne sledovanie</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Hold Shift+Option [Mac]
 Hold Shift+Alt [Win]</source>
         <translation>Podržte Shift+Option [Mac]
 Podržte Shift+Alt [Win]</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>When starting Artisan</source>
         <translation>Pri spúšťaní Artisanu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="106" />
+        <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Skip Settings Load</source>
         <translation>Preskočí načítanie nastavení</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>When quitting Artisan</source>
         <translation>Pri ukončovaní Artisanu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="107" />
+        <location filename="../help/keyboardshortcuts_help.py" line="125" />
         <source>Skip Settings Save</source>
         <translation>Preskočí uloženie nastavení</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>When opening a profile (.alog file)</source>
         <translation>Pri otváraní profilu (súbor .alog)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="108" />
+        <location filename="../help/keyboardshortcuts_help.py" line="126" />
         <source>Skip creating settings cache and ask user to apply existing settings or settings from profile</source>
         <translation>Preskočí vytvorenie vyrovnávacej pamäte nastavení a opýta sa, či použiť existujúce nastavenia alebo nastavenia z profilu</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="111" />
+        <location filename="../help/keyboardshortcuts_help.py" line="129" />
         <source>MENU SHORTCUTS</source>
         <translation>SKRATKY PONUKY</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="114" />
+        <location filename="../help/keyboardshortcuts_help.py" line="132" />
         <source>Menu</source>
         <translation>Ponuka</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
-        <location filename="../help/keyboardshortcuts_help.py" line="116" />
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
+        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>File</source>
         <translation>Súbor</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="115" />
+        <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>Open</source>
         <translation>Otvoriť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="117" />
+        <location filename="../help/keyboardshortcuts_help.py" line="135" />
         <source>Save As...</source>
         <translation>Uložiť ako...</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="118" />
+        <location filename="../help/keyboardshortcuts_help.py" line="136" />
         <source>Print</source>
         <translation>Tlačiť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Edit</source>
         <translation>Upraviť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="119" />
+        <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Cut</source>
         <translation>Vystrihnúť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="120" />
+        <location filename="../help/keyboardshortcuts_help.py" line="138" />
         <source>Copy</source>
         <translation>Kopírovať</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="121" />
+        <location filename="../help/keyboardshortcuts_help.py" line="139" />
         <source>Paste</source>
         <translation>Prilepiť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Roast</source>
         <translation>Praženie</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="122" />
+        <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Open Roast Properties dialog</source>
         <translation>Otvorí dialóg Vlastnosti praženia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="123" />
+        <location filename="../help/keyboardshortcuts_help.py" line="141" />
         <source>Open Profile Background dialog</source>
         <translation>Otvorí dialóg Profil na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Roast
 (Expert and Standard modes)</source>
         <translation>Praženie
 (režimy Expert a Štandard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="124" />
+        <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Switch Profiles (Foreground&lt;=&gt;Background)</source>
         <translation>Prehodí profily (popredie&lt;=&gt;pozadie)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Config
 (Expert mode)</source>
         <translation>Nastavenia
 (režim Expert)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="125" />
+        <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Open Devices dialog</source>
         <translation>Otvorí dialóg Zariadenia</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="126" />
+        <location filename="../help/keyboardshortcuts_help.py" line="144" />
         <source>Open Curves dialog</source>
         <translation>Otvorí dialóg Krivky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Config
 (Expert and Standard modes)</source>
         <translation>Nastavenia
 (režimy Expert a Štandard)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="127" />
+        <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Open Events dialog</source>
         <translation>Otvorí dialóg Udalosti</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="128" />
+        <location filename="../help/keyboardshortcuts_help.py" line="146" />
         <source>Open Alarms dialog</source>
         <translation>Otvorí dialóg Alarmy</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="129" />
+        <location filename="../help/keyboardshortcuts_help.py" line="147" />
         <source>Open Axes dialog</source>
         <translation>Otvorí dialóg Osi</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Tools
 (Expert mode)</source>
         <translation>Nástroje
 (režim Expert)</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="130" />
+        <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Analyzer Auto All</source>
         <translation>Analyzátor – automaticky všetko</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="131" />
+        <location filename="../help/keyboardshortcuts_help.py" line="149" />
         <source>Analyzer Clear Results</source>
         <translation>Analyzátor – vymazať výsledky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>View</source>
         <translation>Zobraziť</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="132" />
+        <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>Show/Hide Large Main LCDs</source>
         <translation>Zobrazí/skryje veľké hlavné LCD</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="133" />
+        <location filename="../help/keyboardshortcuts_help.py" line="151" />
         <source>Toggle Full Screen Mode</source>
         <translation>Prepne režim celej obrazovky</translation>
     </message>
     <message>
-        <location filename="../help/keyboardshortcuts_help.py" line="134" />
+        <location filename="../help/keyboardshortcuts_help.py" line="152" />
         <source>Open QuickStart Guide in the system browser</source>
         <translation>Otvorí príručku Rýchly štart v systémovom prehliadači</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="14" />
+        <location filename="../help/transposer_help.py" line="32" />
         <source>TRANSPOSER</source>
         <translation>TRANSPOZÍCIA</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="18" />
+        <location filename="../help/transposer_help.py" line="36" />
         <source>The Transposer allows to map the current profile w.r.t. the time and temperature axis by setting targets time and temperature at major events like yellow point (DRY END) or first crack (FC START) or for time transformations also by target phases duration. Temperature transformation are only applied to the bean temperature (BT) curve while time transformations are applied to the whole profile.
 
 Three different mapping methods are available to compute from the current profile and the given targets a resulting profile. The linear and quadratic mappings are continuous functions while the discrete option is defined stepwise between the given source/target pairs and extended at the borders
@@ -8190,12 +8190,12 @@ Na výpočet výsledného profilu z aktuálneho profilu a zadaných cieľov sú 
 Tlačidlo „Použiť“ aplikuje aktuálne vypočítané mapovanie na načítaný profil na kontrolu. „Resetovať“ vráti pôvodný tvar profilu. Ukončením transpozície tlačidlom „OK“ sa aktuálne mapovanie aplikuje na profil. Ukončením tlačidlom „Zrušiť“ sa vrátite k nezmenenému pôvodne načítanému profilu.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="21" />
+        <location filename="../help/transposer_help.py" line="39" />
         <source>EXAMPLE 1: ADJUST TOTAL ROAST TIME</source>
         <translation>PRÍKLAD 1: ÚPRAVA CELKOVÉHO ČASU PRAŽENIA</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="25" />
+        <location filename="../help/transposer_help.py" line="43" />
         <source>You might want to re-roast a profile, but extended/restricted to a total length of 10:00. 
 
 Load the profile and start the Transposer under Tools. Enter our target roast time of "10:00" minutes into the target DROP field under Time and select "linear" as mapping. Check the resulting times of the main events in the time tables last row, press "Apply" to view the transposed profile in the graph. If you are happy with the result, press "OK" and save the newly generated transposed profile such that you can use it as a template for future roasts.</source>
@@ -8204,12 +8204,12 @@ Load the profile and start the Transposer under Tools. Enter our target roast ti
 Načítajte profil a v ponuke Nástroje spustite Transpozíciu. Do cieľového poľa VÝSYP v časti Čas zadajte cieľový čas praženia „10:00“ minút a zvoľte mapovanie „lineárne“. Skontrolujte výsledné časy hlavných udalostí v poslednom riadku časovej tabuľky a stlačte „Použiť“, aby ste videli transponovaný profil v grafe. Ak ste s výsledkom spokojní, stlačte „OK“ a novo vytvorený transponovaný profil uložte, aby ste ho mohli použiť ako šablónu pre ďalšie praženia.</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="28" />
+        <location filename="../help/transposer_help.py" line="46" />
         <source>EXAMPLE 2: MAP BETWEEN TWO ROASTING MACHINES</source>
         <translation>PRÍKLAD 2: MAPOVANIE MEDZI DVOMA PRAŽIČKAMI</translation>
     </message>
     <message>
-        <location filename="../help/transposer_help.py" line="32" />
+        <location filename="../help/transposer_help.py" line="50" />
         <source>Transpose temperature readings from your smaller machine to your larger machine assuming on your larger machine the DRY and FC START events happen at different temperatures than on your smaller one.
 
 Load the profile recorded on the smaller machine and open the Transposer. Select the linear mapping and put the DRY and FC START target temperatures as observed on your larger machine into the into the corresponding fields under BT. Underneath the table you see the calculated symbolic formula that can be copy-pasted into the BT symbolic formula under Config &gt;&gt; Devices to adjust the computed mapping automatically while roasting on your smaller machine to see the temperature reading as you expect them on the larger machine.</source>
@@ -8218,1140 +8218,1140 @@ Load the profile recorded on the smaller machine and open the Transposer. Select
 Načítajte profil zaznamenaný na menšej pražičke a otvorte Transpozíciu. Zvoľte lineárne mapovanie a do príslušných polí v časti BT zadajte cieľové teploty SUŠENIA a ZAČIATKU 1. CRACKU, ktoré pozorujete na väčšej pražičke. Pod tabuľkou uvidíte vypočítaný symbolický vzorec, ktorý môžete skopírovať do symbolického vzorca BT v Nastavenia &gt;&gt; Zariadenia. Vypočítané mapovanie sa potom automaticky použije počas praženia na menšej pražičke a teploty uvidíte tak, ako by ste ich očakávali na väčšej pražičke.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="14" />
+        <location filename="../help/eventsliders_help.py" line="32" />
         <source>EVENT CUSTOM SLIDERS</source>
         <translation>VLASTNÉ POSUVNÍKY UDALOSTÍ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="21" />
-        <location filename="../help/eventsliders_help.py" line="17" />
+        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventsliders_help.py" line="35" />
         <source>Column</source>
         <translation>Stĺpec</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Event</source>
         <translation>Udalosť</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="18" />
+        <location filename="../help/eventsliders_help.py" line="36" />
         <source>Hide or show the corresponding slider.</source>
         <translation>Skryje alebo zobrazí príslušný posuvník.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="19" />
+        <location filename="../help/eventsliders_help.py" line="37" />
         <source>Perform an action on the slider release.</source>
         <translation>Vykoná akciu po uvoľnení posuvníka.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="20" />
+        <location filename="../help/eventsliders_help.py" line="38" />
         <source>Command to perform, depends on the Action type. (&amp;#39;{}&amp;#39; is replaced by the slider value*Factor + Offset)</source>
         <translation>Príkaz na vykonanie, závisí od typu akcie. (&amp;#39;{}&amp;#39; sa nahradí hodnotou posuvníka*Faktor + Posun)</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset</source>
         <translation>Posun</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="21" />
+        <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset to be added to the Slider value (after scaling by Factor).</source>
         <translation>Posun pripočítaný k hodnote posuvníka (po vynásobení faktorom).</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Factor</source>
         <translation>Faktor</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="22" />
+        <location filename="../help/eventsliders_help.py" line="40" />
         <source>Scale factor, Slider value is multiplied by this value.</source>
         <translation>Mierka, hodnota posuvníka sa vynásobí touto hodnotou.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Min</source>
         <translation>Min.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="23" />
+        <location filename="../help/eventsliders_help.py" line="41" />
         <source>Sets the minimum value for the range of the slider.</source>
         <translation>Nastaví minimálnu hodnotu rozsahu posuvníka.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Max</source>
         <translation>Max.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="24" />
+        <location filename="../help/eventsliders_help.py" line="42" />
         <source>Sets the maximum value for the range of the slider.</source>
         <translation>Nastaví maximálnu hodnotu rozsahu posuvníka.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>Course</source>
         <translation>Hrubý krok</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="25" />
+        <location filename="../help/eventsliders_help.py" line="43" />
         <source>When ticked the slider moves in steps of 10.</source>
         <translation>Ak je zaškrtnuté, posuvník sa posúva po krokoch 10.</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="26" />
+        <location filename="../help/eventsliders_help.py" line="44" />
         <source>Should be ticked when the slider&amp;#39;s value is a temperature to allow Artisan to properly scale the value between Centigrade and Fahrenheit.</source>
         <translation>Malo by byť zaškrtnuté, ak je hodnota posuvníka teplota, aby Artisan mohol správne prepočítať hodnotu medzi stupňami Celzia a Fahrenheita.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/energy_help.py" line="64" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Unit</source>
         <translation>Jednotka</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="27" />
+        <location filename="../help/eventsliders_help.py" line="45" />
         <source>Optional text used in annotations to the the units used for the slider value.</source>
         <translation>Voliteľný text v anotáciách, ktorý označuje jednotky hodnoty posuvníka.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="90" />
-        <location filename="../help/eventsliders_help.py" line="30" />
+        <location filename="../help/eventbuttons_help.py" line="108" />
+        <location filename="../help/eventsliders_help.py" line="48" />
         <source>COMMANDS</source>
         <translation>PRÍKAZY</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by (value*factor + offset). In all slider command actions, but for IO, VOUT, S7 and RC Commands, the bound value is converted from a float to an int.
 </source>
         <translation>Pozn.: "{}" je možné použiť ako zástupný symbol, nahradí sa hodnotou (hodnota*faktor + posun). Vo všetkých príkazoch posuvníka, okrem príkazov IO, VOUT, S7 a RC, sa dosadená hodnota prevedie z desatinného čísla na celé číslo.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: The placeholders {ET}, {BT}, {time}, {ETB}, {BTB}, and {WEIGHTin} will be substituted by the current ET, BT, time, ET background, BT background value, and batch size (in g) in Serial/Artisan/CallProgram/MODBUS/S7/WebSocket commands
 </source>
         <translation>Pozn.: Zástupné symboly {ET}, {BT}, {time}, {ETB}, {BTB} a {WEIGHTin} sa v príkazoch Serial/Artisan/CallProgram/MODBUS/S7/WebSocket nahradia aktuálnou hodnotou ET, BT, času, ET pozadia, BT pozadia a veľkosťou várky (v g)
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Pozn.: príkazy je možné reťaziť, oddelené bodkočiarkou, napr. „&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;“
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Pozn.: v príkazoch PHIDGET má voliteľný parameter &lt;sn&gt; tvar &lt;hub_serial&gt;[:&lt;hub_port&gt;] a umožňuje odkázať na konkrétny Phidget HUB podľa jeho sériového čísla a voliteľne zadať číslo portu, ku ktorému je adresovaný modul pripojený.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="34" />
+        <location filename="../help/eventsliders_help.py" line="52" />
         <source>Note: in YOCTOPUCE commands, the optional parameters &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Pozn.: v príkazoch YOCTOPUCE obsahuje voliteľný parameter &lt;sn&gt; buď sériové číslo modulu, alebo jeho názov</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>Serial Command</source>
         <translation>Sériový príkaz</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="56" />
         <source>ASCII serial command or binary a2b_uu(serial command)</source>
         <translation>ASCII sériový príkaz alebo binárny a2b_uu(sériový príkaz)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>Modbus Command</source>
         <translation>Príkaz Modbus</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="101" />
-        <location filename="../help/eventsliders_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventsliders_help.py" line="57" />
         <source>variable holding the last value read via MODBUS</source>
         <translation>premenná s poslednou hodnotou načítanou cez MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="276" />
-        <location filename="../help/eventbuttons_help.py" line="195" />
-        <location filename="../help/eventbuttons_help.py" line="175" />
-        <location filename="../help/eventbuttons_help.py" line="172" />
-        <location filename="../help/eventbuttons_help.py" line="144" />
-        <location filename="../help/eventbuttons_help.py" line="103" />
-        <location filename="../help/eventsliders_help.py" line="184" />
-        <location filename="../help/eventsliders_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="107" />
-        <location filename="../help/eventsliders_help.py" line="98" />
-        <location filename="../help/eventsliders_help.py" line="79" />
-        <location filename="../help/eventsliders_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="294" />
+        <location filename="../help/eventbuttons_help.py" line="213" />
+        <location filename="../help/eventbuttons_help.py" line="193" />
+        <location filename="../help/eventbuttons_help.py" line="190" />
+        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="121" />
+        <location filename="../help/eventsliders_help.py" line="202" />
+        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventsliders_help.py" line="58" />
         <source>sleep: add a delay of &lt;float&gt; seconds</source>
         <translation>sleep: pridá oneskorenie &lt;float&gt; sekúnd</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="177" />
-        <location filename="../help/eventbuttons_help.py" line="105" />
-        <location filename="../help/eventsliders_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="195" />
+        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventsliders_help.py" line="59" />
         <source>sets calling button to “pressed” if argument is 1 or True</source>
         <translation>nastaví volajúce tlačidlo na „stlačené“, ak je argument 1 alebo True</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="42" />
+        <location filename="../help/eventsliders_help.py" line="60" />
         <source>reads register from device deviceID using function 3 (Read Multiple Holding Registers). The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta register zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers). Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="108" />
-        <location filename="../help/eventsliders_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="126" />
+        <location filename="../help/eventsliders_help.py" line="61" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta 1 16-bitový register zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers) ako celé číslo so znamienkom. Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="109" />
-        <location filename="../help/eventsliders_help.py" line="44" />
+        <location filename="../help/eventbuttons_help.py" line="127" />
+        <location filename="../help/eventsliders_help.py" line="62" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta 1 16-bitový register zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers) ako BCD. Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="110" />
-        <location filename="../help/eventsliders_help.py" line="45" />
+        <location filename="../help/eventbuttons_help.py" line="128" />
+        <location filename="../help/eventsliders_help.py" line="63" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta 2 16-bitové registre zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers) ako celé číslo bez znamienka. Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="111" />
-        <location filename="../help/eventsliders_help.py" line="46" />
+        <location filename="../help/eventbuttons_help.py" line="129" />
+        <location filename="../help/eventsliders_help.py" line="64" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as signed integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta 2 16-bitové registre zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers) ako celé číslo so znamienkom. Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="112" />
-        <location filename="../help/eventsliders_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="130" />
+        <location filename="../help/eventsliders_help.py" line="65" />
         <source>reads 2 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as BCD. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta 2 16-bitové registre zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers) ako BCD. Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="113" />
-        <location filename="../help/eventsliders_help.py" line="48" />
+        <location filename="../help/eventbuttons_help.py" line="131" />
+        <location filename="../help/eventsliders_help.py" line="66" />
         <source>reads 2 16bit registers from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as float. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta 2 16-bitové registre zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers) ako desatinné číslo (float). Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="114" />
-        <location filename="../help/eventsliders_help.py" line="49" />
+        <location filename="../help/eventbuttons_help.py" line="132" />
+        <location filename="../help/eventsliders_help.py" line="67" />
         <source>DEPRECATED: use writeSingle for MODBUS function 6 (int) or writeWord for function 16 (float)</source>
         <translation>ZASTARANÉ: použite writeSingle pre funkciu MODBUS 6 (int) alebo writeWord pre funkciu 16 (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="50" />
+        <location filename="../help/eventbuttons_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="68" />
         <source>write coil: MODBUS function 5</source>
         <translation>zápis cievky (coil): funkcia MODBUS 5</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="69" />
         <source>write coils: MODBUS function 15</source>
         <translation>zápis cievok (coils): funkcia MODBUS 15</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source> </source>
         <translation> </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="117" />
-        <location filename="../help/eventsliders_help.py" line="52" />
+        <location filename="../help/eventbuttons_help.py" line="135" />
+        <location filename="../help/eventsliders_help.py" line="70" />
         <source>mask write register: MODBUS function 22 or simulates function 22 with function 6 and the given value value</source>
         <translation>maskovaný zápis registra: funkcia MODBUS 22 alebo simulácia funkcie 22 pomocou funkcie 6 a zadanej hodnoty</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="118" />
-        <location filename="../help/eventsliders_help.py" line="53" />
+        <location filename="../help/eventbuttons_help.py" line="136" />
+        <location filename="../help/eventsliders_help.py" line="71" />
         <source>write registers: MODBUS function 16</source>
         <translation>zápis registrov: funkcia MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="54" />
+        <location filename="../help/eventsliders_help.py" line="72" />
         <source>write 16bit BCD encoded value to register of device with deviceID </source>
         <translation>zapíše 16-bitovú hodnotu v kódovaní BCD do registra zariadenia s deviceID </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="120" />
-        <location filename="../help/eventsliders_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="138" />
+        <location filename="../help/eventsliders_help.py" line="73" />
         <source>write 32bit float to two 16bit int registers: MODBUS function 16</source>
         <translation>zapíše 32-bitové desatinné číslo do dvoch 16-bitových registrov: funkcia MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="121" />
-        <location filename="../help/eventsliders_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="139" />
+        <location filename="../help/eventsliders_help.py" line="74" />
         <source>write 32bit integer to two 16bit int registers: MODBUS function 16</source>
         <translation>zapíše 32-bitové celé číslo do dvoch 16-bitových registrov: funkcia MODBUS 16</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="122" />
-        <location filename="../help/eventsliders_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="140" />
+        <location filename="../help/eventsliders_help.py" line="75" />
         <source>write 16bit integer to a single 16bit register: MODBUS function 6 (int)</source>
         <translation>zapíše 16-bitové celé číslo do jedného 16-bitového registra: funkcia MODBUS 6 (int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>DTA Command</source>
         <translation>Príkaz DTA</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. </source>
         <translation>Zadajte adresu dát : hodnotu, napr. 4701:1000 a sv je 100. </translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="58" />
+        <location filename="../help/eventsliders_help.py" line="76" />
         <source>Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Pri jednotke hodnoty 0.1 vždy násobte 10 / napr. 4719:0 zastaví ohrev</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="59" />
+        <location filename="../help/eventsliders_help.py" line="77" />
         <source>start and external program</source>
         <translation>spustí externý program</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>Hottop Heater</source>
         <translation>Hottop ohrev</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventbuttons_help.py" line="152" />
-        <location filename="../help/eventsliders_help.py" line="115" />
-        <location filename="../help/eventsliders_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="170" />
+        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventsliders_help.py" line="78" />
         <source>sets heater to value</source>
         <translation>nastaví ohrev na hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>Hottop Fan</source>
         <translation>Hottop ventilátor</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventbuttons_help.py" line="153" />
-        <location filename="../help/eventsliders_help.py" line="116" />
-        <location filename="../help/eventsliders_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="171" />
+        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventsliders_help.py" line="79" />
         <source>sets fan to value</source>
         <translation>nastaví ventilátor na hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>Hottop Command</source>
         <translation>Príkaz Hottop</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="154" />
-        <location filename="../help/eventsliders_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="172" />
+        <location filename="../help/eventsliders_help.py" line="80" />
         <source>with n={0 ,1},h={0,..100},f={0,..10}</source>
         <translation>kde n={0 ,1},h={0,..100},f={0,..10}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="156" />
-        <location filename="../help/eventsliders_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="174" />
+        <location filename="../help/eventsliders_help.py" line="81" />
         <source>Fuji Command</source>
         <translation>Príkaz Fuji</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PWM Command</source>
         <translation>Príkaz PWM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="157" />
-        <location filename="../help/eventsliders_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="175" />
+        <location filename="../help/eventsliders_help.py" line="82" />
         <source>PHIDGET PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET PWM výstup: &lt;value&gt; v rozsahu [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="158" />
-        <location filename="../help/eventsliders_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="176" />
+        <location filename="../help/eventsliders_help.py" line="83" />
         <source>PHIDGET PWM Frequency: &lt;value&gt; in Hz</source>
         <translation>PHIDGET PWM frekvencia: &lt;value&gt; v Hz</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="159" />
-        <location filename="../help/eventsliders_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="84" />
         <source>PHIDGET PWM Output: toggles &lt;channel&gt;</source>
         <translation>PHIDGET PWM výstup: prepne &lt;channel&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="160" />
-        <location filename="../help/eventsliders_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="178" />
+        <location filename="../help/eventsliders_help.py" line="85" />
         <source>PHIDGET PWM Output: turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET PWM výstup: zapne &lt;channel&gt; na &lt;millis&gt; milisekúnd</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="68" />
+        <location filename="../help/eventsliders_help.py" line="86" />
         <source>PHIDGET HUB PWM Output: &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM výstup: &lt;value&gt; v rozsahu [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="69" />
+        <location filename="../help/eventsliders_help.py" line="87" />
         <source>PHIDGET HUB PWM Output: toggles &lt;channel&gt;</source>
         <translation>PHIDGET HUB PWM výstup: prepne &lt;channel&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="70" />
+        <location filename="../help/eventsliders_help.py" line="88" />
         <source>PHIDGET HUB PWM Output:  turn &lt;channel&gt; on for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET HUB PWM výstup: zapne &lt;channel&gt; na &lt;millis&gt; milisekúnd</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="164" />
-        <location filename="../help/eventsliders_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="182" />
+        <location filename="../help/eventsliders_help.py" line="89" />
         <source>YOCTOPUCE PWM Output: PWM running state</source>
         <translation>YOCTOPUCE PWM výstup: stav behu PWM</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="165" />
-        <location filename="../help/eventsliders_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="183" />
+        <location filename="../help/eventsliders_help.py" line="90" />
         <source>YOCTOPUCE PWM Output: set PWM frequency to f (Hz)</source>
         <translation>YOCTOPUCE PWM výstup: nastaví frekvenciu PWM na f (Hz)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="166" />
-        <location filename="../help/eventsliders_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventsliders_help.py" line="91" />
         <source>YOCTOPUCE PWM Output: set PWM period with the duty cycle in % as a float [0.0-100.0]</source>
         <translation>YOCTOPUCE PWM výstup: nastaví periódu PWM so striedou v % ako desatinné číslo [0.0-100.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="167" />
-        <location filename="../help/eventsliders_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="185" />
+        <location filename="../help/eventsliders_help.py" line="92" />
         <source>YOCTOPUCE PWM Output: changes progressively the PWM to the specified value over the given time interval</source>
         <translation>YOCTOPUCE PWM výstup: postupne zmení PWM na zadanú hodnotu počas daného časového intervalu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>VOUT Command</source>
         <translation>Príkaz VOUT</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="75" />
+        <location filename="../help/eventsliders_help.py" line="93" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for r5V and r=10 for 10V)</source>
         <translation>pre moduly PHIDGET OUTPUT: nastaví rozsah napätia (r=5 pre 5V a r=10 pre 10V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="169" />
-        <location filename="../help/eventsliders_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="187" />
+        <location filename="../help/eventsliders_help.py" line="94" />
         <source>for PHIDGET OUTPUT modules: set analog output channel n to output voltage value v in V (eg. 5.5 for 5.5V)</source>
         <translation>pre moduly PHIDGET OUTPUT: nastaví analógový výstupný kanál n na výstupné napätie v vo V (napr. 5.5 pre 5,5V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="170" />
-        <location filename="../help/eventsliders_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="188" />
+        <location filename="../help/eventsliders_help.py" line="95" />
         <source>for YOCTOPUCE VOLTAGE OUT modules with c the channel (1 or 2),v the voltage as float [0.0-10.0]</source>
         <translation>pre moduly YOCTOPUCE VOLTAGE OUT, kde c je kanál (1 alebo 2), v je napätie ako desatinné číslo [0.0-10.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="171" />
-        <location filename="../help/eventsliders_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventsliders_help.py" line="96" />
         <source>for YOCTOPUCE CURRENT OUT modules with c the current as float [3.0-21.0]</source>
         <translation>pre moduly YOCTOPUCE CURRENT OUT, kde c je prúd ako desatinné číslo [3.0-21.0]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>IO Command</source>
         <translation>Príkaz IO</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="126" />
-        <location filename="../help/eventsliders_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="144" />
+        <location filename="../help/eventsliders_help.py" line="98" />
         <source>PHIDGET Binary Output: switches channel c off (b=0) and on (b=1)</source>
         <translation>PHIDGET binárny výstup: vypne (b=0) a zapne (b=1) kanál c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="127" />
-        <location filename="../help/eventsliders_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="145" />
+        <location filename="../help/eventsliders_help.py" line="99" />
         <source>PHIDGET Binary Output: toggles channel c</source>
         <translation>PHIDGET binárny výstup: prepne kanál c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="128" />
-        <location filename="../help/eventsliders_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="146" />
+        <location filename="../help/eventsliders_help.py" line="100" />
         <source>PHIDGET Binary Output: sets the output of channel c to on for time t in milliseconds</source>
         <translation>PHIDGET binárny výstup: zapne výstup kanála c na čas t v milisekundách</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="129" />
-        <location filename="../help/eventsliders_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="147" />
+        <location filename="../help/eventsliders_help.py" line="101" />
         <source>PHIDGET Voltage Output: sets voltage output of channel c to v (float)</source>
         <translation>PHIDGET napäťový výstup: nastaví výstupné napätie kanála c na v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="130" />
-        <location filename="../help/eventsliders_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="102" />
         <source>PHIDGET DCMotor: sets acceleration of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: nastaví zrýchlenie kanála c na v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="131" />
-        <location filename="../help/eventsliders_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="149" />
+        <location filename="../help/eventsliders_help.py" line="103" />
         <source>PHIDGET DCMotor: sets target velocity of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: nastaví cieľovú rýchlosť kanála c na v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="132" />
-        <location filename="../help/eventsliders_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="150" />
+        <location filename="../help/eventsliders_help.py" line="104" />
         <source>PHIDGET DCMotor: sets current limit of channel c to v (float)</source>
         <translation>PHIDGET DCMotor: nastaví prúdový limit kanála c na v (float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="133" />
-        <location filename="../help/eventsliders_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="151" />
+        <location filename="../help/eventsliders_help.py" line="105" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module on</source>
         <translation>YOCTOPUCE reléový výstup: zapne kanál c reléového modulu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="134" />
-        <location filename="../help/eventsliders_help.py" line="88" />
+        <location filename="../help/eventbuttons_help.py" line="152" />
+        <location filename="../help/eventsliders_help.py" line="106" />
         <source>YOCTOPUCE Relay Output: turn channel c of the relay module off</source>
         <translation>YOCTOPUCE reléový výstup: vypne kanál c reléového modulu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="135" />
-        <location filename="../help/eventsliders_help.py" line="89" />
+        <location filename="../help/eventbuttons_help.py" line="153" />
+        <location filename="../help/eventsliders_help.py" line="107" />
         <source>YOCTOPUCE Relay Output: switches channel c of the relay module off (b=0) and on (b=1)</source>
         <translation>YOCTOPUCE reléový výstup: vypne (b=0) a zapne (b=1) kanál c reléového modulu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="136" />
-        <location filename="../help/eventsliders_help.py" line="90" />
+        <location filename="../help/eventbuttons_help.py" line="154" />
+        <location filename="../help/eventsliders_help.py" line="108" />
         <source>YOCTOPUCE Relay Output: toggle the state of channel c</source>
         <translation>YOCTOPUCE reléový výstup: prepne stav kanála c</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="137" />
-        <location filename="../help/eventsliders_help.py" line="91" />
+        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventsliders_help.py" line="109" />
         <source>YOCTOPUCE Relay Output: pulse the channel c on after a delay of delay milliseconds for the duration of duration milliseconds</source>
         <translation>YOCTOPUCE reléový výstup: zapne kanál c impulzom po oneskorení delay milisekúnd na dobu duration milisekúnd</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="138" />
-        <location filename="../help/eventsliders_help.py" line="92" />
+        <location filename="../help/eventbuttons_help.py" line="156" />
+        <location filename="../help/eventsliders_help.py" line="110" />
         <source>YOCTOPUCE resets the power counter of the Yocto-Watt module</source>
         <translation>YOCTOPUCE vynuluje počítadlo energie modulu Yocto-Watt</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="139" />
-        <location filename="../help/eventsliders_help.py" line="93" />
+        <location filename="../help/eventbuttons_help.py" line="157" />
+        <location filename="../help/eventsliders_help.py" line="111" />
         <source>move slider c to value v</source>
         <translation>posunie posuvník c na hodnotu v</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="140" />
-        <location filename="../help/eventsliders_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="158" />
+        <location filename="../help/eventsliders_help.py" line="112" />
         <source>switches PHIDGET Binary Output channel c off (b=0) and on (b=1) and sets button i to pressed or normal depending on the value b</source>
         <translation>vypne (b=0) a zapne (b=1) kanál c binárneho výstupu PHIDGET a nastaví tlačidlo i na stlačené alebo normálne podľa hodnoty b</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="277" />
-        <location filename="../help/eventbuttons_help.py" line="176" />
-        <location filename="../help/eventbuttons_help.py" line="141" />
-        <location filename="../help/eventbuttons_help.py" line="104" />
-        <location filename="../help/eventsliders_help.py" line="95" />
+        <location filename="../help/eventbuttons_help.py" line="295" />
+        <location filename="../help/eventbuttons_help.py" line="194" />
+        <location filename="../help/eventbuttons_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="122" />
+        <location filename="../help/eventsliders_help.py" line="113" />
         <source>sets button i to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>nastaví tlačidlo i na stlačené, ak je hodnota b yes, true, t alebo 1, inak na normálne</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="142" />
-        <location filename="../help/eventsliders_help.py" line="96" />
+        <location filename="../help/eventbuttons_help.py" line="160" />
+        <location filename="../help/eventsliders_help.py" line="114" />
         <source>sets button to pressed if value b is yes, true, t, or 1, otherwise to normal</source>
         <translation>nastaví tlačidlo na stlačené, ak je hodnota b yes, true, t alebo 1, inak na normálne</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="279" />
-        <location filename="../help/eventbuttons_help.py" line="228" />
-        <location filename="../help/eventbuttons_help.py" line="178" />
-        <location filename="../help/eventbuttons_help.py" line="143" />
-        <location filename="../help/eventbuttons_help.py" line="106" />
-        <location filename="../help/eventsliders_help.py" line="97" />
+        <location filename="../help/eventbuttons_help.py" line="297" />
+        <location filename="../help/eventbuttons_help.py" line="246" />
+        <location filename="../help/eventbuttons_help.py" line="196" />
+        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventsliders_help.py" line="115" />
         <source>toggles the state of the button</source>
         <translation>prepne stav tlačidla</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="145" />
-        <location filename="../help/eventsliders_help.py" line="99" />
+        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventsliders_help.py" line="117" />
         <source>sends integer &lt;value&gt; to &lt;target&gt; register specified by as byte in hex notation like “fa” via the Santoker Network protocol</source>
         <translation>odošle celé číslo &lt;value&gt; do registra &lt;target&gt; zadaného ako bajt v hex zápise, napr. „fa“, cez sieťový protokol Santoker</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="146" />
-        <location filename="../help/eventsliders_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="164" />
+        <location filename="../help/eventsliders_help.py" line="118" />
         <source>sends &lt;value&gt; to &lt;target&gt; via the Kaleido Serial or Network protocol</source>
         <translation>odošle &lt;value&gt; do &lt;target&gt; cez sériový alebo sieťový protokol Kaleido</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="147" />
-        <location filename="../help/eventsliders_help.py" line="101" />
+        <location filename="../help/eventbuttons_help.py" line="165" />
+        <location filename="../help/eventsliders_help.py" line="119" />
         <source>sends &lt;cmd&gt; (1byte in HEX) and optional &lt;value&gt; (0-65535) and &lt;param&gt; (0-255) to Orbiter</source>
         <translation>odošle &lt;cmd&gt; (1 bajt v HEX) a voliteľne &lt;value&gt; (0-65535) a &lt;param&gt; (0-255) do Orbiter</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="148" />
-        <location filename="../help/eventsliders_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="166" />
+        <location filename="../help/eventsliders_help.py" line="120" />
         <source>sends &lt;msg&gt; to the BLE connected RoastSeeNEXT device</source>
         <translation>odošle &lt;msg&gt; do zariadenia RoastSeeNEXT pripojeného cez BLE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="149" />
-        <location filename="../help/eventsliders_help.py" line="103" />
+        <location filename="../help/eventbuttons_help.py" line="167" />
+        <location filename="../help/eventsliders_help.py" line="121" />
         <source>sends &lt;target&gt; command like ‘heat’ and ‘fan’, with optional int &lt;value&gt;</source>
         <translation>odošle príkaz &lt;target&gt;, napr. ‘heat’ a ‘fan’, s voliteľnou celočíselnou &lt;value&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="150" />
-        <location filename="../help/eventsliders_help.py" line="104" />
+        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventsliders_help.py" line="122" />
         <source>switches Shelly plug number &lt;n&gt; ON if b is true or 1, and OFF otherwise</source>
         <translation>zapne zásuvku Shelly číslo &lt;n&gt;, ak je b true alebo 1, inak ju vypne</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="151" />
-        <location filename="../help/eventsliders_help.py" line="105" />
+        <location filename="../help/eventbuttons_help.py" line="169" />
+        <location filename="../help/eventsliders_help.py" line="123" />
         <source>converts the given data to JSON and publishes it on the MQTT server to the given topic</source>
         <translation>prevedie zadané dáta do JSON a publikuje ich na MQTT server do zadanej témy (topic)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>S7 Command</source>
         <translation>Príkaz S7</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="173" />
-        <location filename="../help/eventsliders_help.py" line="106" />
+        <location filename="../help/eventbuttons_help.py" line="191" />
+        <location filename="../help/eventsliders_help.py" line="124" />
         <source>variable holding the last value read via S7</source>
         <translation>premenná s poslednou hodnotou načítanou cez S7</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="278" />
-        <location filename="../help/eventsliders_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="108" />
+        <location filename="../help/eventbuttons_help.py" line="296" />
+        <location filename="../help/eventsliders_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="126" />
         <source>sets calling button to “pressed” if argument evaluates to 1 or True</source>
         <translation>nastaví volajúce tlačidlo na „stlačené“, ak sa argument vyhodnotí ako 1 alebo True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="179" />
-        <location filename="../help/eventsliders_help.py" line="109" />
+        <location filename="../help/eventbuttons_help.py" line="197" />
+        <location filename="../help/eventsliders_help.py" line="127" />
         <source>read bool from S7 DB</source>
         <translation>načíta bool z S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="180" />
-        <location filename="../help/eventsliders_help.py" line="110" />
+        <location filename="../help/eventbuttons_help.py" line="198" />
+        <location filename="../help/eventsliders_help.py" line="128" />
         <source>read int from S7 DB</source>
         <translation>načíta int z S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="181" />
-        <location filename="../help/eventsliders_help.py" line="111" />
+        <location filename="../help/eventbuttons_help.py" line="199" />
+        <location filename="../help/eventsliders_help.py" line="129" />
         <source>read float from S7 DB</source>
         <translation>načíta float z S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="182" />
-        <location filename="../help/eventsliders_help.py" line="112" />
+        <location filename="../help/eventbuttons_help.py" line="200" />
+        <location filename="../help/eventsliders_help.py" line="130" />
         <source>write bool to S7 DB</source>
         <translation>zapíše bool do S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="183" />
-        <location filename="../help/eventsliders_help.py" line="113" />
+        <location filename="../help/eventbuttons_help.py" line="201" />
+        <location filename="../help/eventsliders_help.py" line="131" />
         <source>write int to S7 DB</source>
         <translation>zapíše int do S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="185" />
-        <location filename="../help/eventsliders_help.py" line="114" />
+        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventsliders_help.py" line="132" />
         <source>write float to S7 DB</source>
         <translation>zapíše float do S7 DB</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="186" />
-        <location filename="../help/eventsliders_help.py" line="115" />
+        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventsliders_help.py" line="133" />
         <source>Aillio R1 Heater</source>
         <translation>Aillio R1 ohrev</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="187" />
-        <location filename="../help/eventsliders_help.py" line="116" />
+        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventsliders_help.py" line="134" />
         <source>Aillio R1 Fan</source>
         <translation>Aillio R1 ventilátor</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>Aillio R1 Drum</source>
         <translation>Aillio R1 bubon</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="188" />
-        <location filename="../help/eventsliders_help.py" line="117" />
+        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventsliders_help.py" line="135" />
         <source>sets drum speed to value</source>
         <translation>nastaví otáčky bubna na hodnotu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>Artisan Command</source>
         <translation>Príkaz Artisan</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="192" />
-        <location filename="../help/eventsliders_help.py" line="118" />
+        <location filename="../help/eventbuttons_help.py" line="210" />
+        <location filename="../help/eventsliders_help.py" line="136" />
         <source>enables/disables alarms</source>
         <translation>zapne/vypne alarmy</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="191" />
-        <location filename="../help/eventsliders_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="209" />
+        <location filename="../help/eventsliders_help.py" line="137" />
         <source>enables/disables alarm number n</source>
         <translation>zapne/vypne alarm číslo n</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="193" />
-        <location filename="../help/eventsliders_help.py" line="120" />
+        <location filename="../help/eventbuttons_help.py" line="211" />
+        <location filename="../help/eventsliders_help.py" line="138" />
         <source>enables/disables autoCHARGE</source>
         <translation>zapne/vypne autoNÁSYP</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="194" />
-        <location filename="../help/eventsliders_help.py" line="121" />
+        <location filename="../help/eventbuttons_help.py" line="212" />
+        <location filename="../help/eventsliders_help.py" line="139" />
         <source>enables/disables autoDROP</source>
         <translation>zapne/vypne autoVÝSYP</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="196" />
-        <location filename="../help/eventsliders_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="214" />
+        <location filename="../help/eventsliders_help.py" line="141" />
         <source>tare channel &lt;int&gt; with 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</source>
         <translation>tara kanála &lt;int&gt;, kde 1 =&gt; ET, 2 =&gt; BT, 3 =&gt; E1c1, 4: E1c2,..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="197" />
-        <location filename="../help/eventsliders_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="215" />
+        <location filename="../help/eventsliders_help.py" line="142" />
         <source>turns PID on</source>
         <translation>zapne PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="198" />
-        <location filename="../help/eventsliders_help.py" line="125" />
+        <location filename="../help/eventbuttons_help.py" line="216" />
+        <location filename="../help/eventsliders_help.py" line="143" />
         <source>turns PID off</source>
         <translation>vypne PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="199" />
-        <location filename="../help/eventsliders_help.py" line="126" />
+        <location filename="../help/eventbuttons_help.py" line="217" />
+        <location filename="../help/eventsliders_help.py" line="144" />
         <source>toggles the PID state</source>
         <translation>prepne stav PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="200" />
-        <location filename="../help/eventsliders_help.py" line="127" />
+        <location filename="../help/eventbuttons_help.py" line="218" />
+        <location filename="../help/eventsliders_help.py" line="145" />
         <source>sets PID mode to 0: manual, 1: RS, 2: background follow</source>
         <translation>nastaví režim PID na 0: ručný, 1: RS, 2: sledovanie pozadia</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="201" />
-        <location filename="../help/eventsliders_help.py" line="128" />
+        <location filename="../help/eventbuttons_help.py" line="219" />
+        <location filename="../help/eventsliders_help.py" line="146" />
         <source>sets the p-i-d parameters of the PID</source>
         <translation>nastaví parametre p-i-d regulátora PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="202" />
-        <location filename="../help/eventsliders_help.py" line="129" />
+        <location filename="../help/eventbuttons_help.py" line="220" />
+        <location filename="../help/eventsliders_help.py" line="147" />
         <source>sets the beta and gamma parameters of the PID</source>
         <translation>nastaví parametre beta a gama regulátora PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="208" />
-        <location filename="../help/eventsliders_help.py" line="130" />
+        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventsliders_help.py" line="148" />
         <source>increases or decreases the current target SV value by &lt;float&gt;</source>
         <translation>zvýši alebo zníži aktuálnu cieľovú hodnotu SV o &lt;float&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="209" />
-        <location filename="../help/eventsliders_help.py" line="131" />
+        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventsliders_help.py" line="149" />
         <source>sets the PID target set value SV</source>
         <translation>nastaví cieľovú požadovanú hodnotu SV pre PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="210" />
-        <location filename="../help/eventsliders_help.py" line="132" />
+        <location filename="../help/eventbuttons_help.py" line="228" />
+        <location filename="../help/eventsliders_help.py" line="150" />
         <source>sets the PID target set value SV given in C</source>
         <translation>nastaví cieľovú požadovanú hodnotu SV pre PID zadanú v °C</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="211" />
-        <location filename="../help/eventsliders_help.py" line="133" />
+        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventsliders_help.py" line="151" />
         <source>toggles the visibility of the PID SV buttons</source>
         <translation>prepne viditeľnosť tlačidiel PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="212" />
-        <location filename="../help/eventsliders_help.py" line="134" />
+        <location filename="../help/eventbuttons_help.py" line="230" />
+        <location filename="../help/eventsliders_help.py" line="152" />
         <source>activates the PID Ramp-Soak pattern number &lt;rs&gt; (1-based!) or the one labeled &lt;rs&gt;</source>
         <translation>aktivuje vzor Ramp-Soak PID číslo &lt;rs&gt; (číslované od 1!) alebo vzor s označením &lt;rs&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="213" />
-        <location filename="../help/eventsliders_help.py" line="135" />
+        <location filename="../help/eventbuttons_help.py" line="231" />
+        <location filename="../help/eventsliders_help.py" line="153" />
         <source>selects the PID input source with &lt;n&gt; 0: BT, 1: ET (Software PID); &lt;n&gt; in {0,..,3} (Arduino PID)</source>
         <translation>zvolí vstupný zdroj PID, &lt;n&gt; 0: BT, 1: ET (softvérový PID); &lt;n&gt; v {0,..,3} (Arduino PID)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="214" />
-        <location filename="../help/eventsliders_help.py" line="136" />
+        <location filename="../help/eventbuttons_help.py" line="232" />
+        <location filename="../help/eventsliders_help.py" line="154" />
         <source>sets the PID lookahead in seconds</source>
         <translation>nastaví predstih (lookahead) PID v sekundách</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="215" />
-        <location filename="../help/eventsliders_help.py" line="137" />
+        <location filename="../help/eventbuttons_help.py" line="233" />
+        <location filename="../help/eventsliders_help.py" line="155" />
         <source>sets the PID positive target range minium</source>
         <translation>nastaví minimum kladného cieľového rozsahu PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="216" />
-        <location filename="../help/eventsliders_help.py" line="138" />
+        <location filename="../help/eventbuttons_help.py" line="234" />
+        <location filename="../help/eventsliders_help.py" line="156" />
         <source>sets the PID positive target range maximum</source>
         <translation>nastaví maximum kladného cieľového rozsahu PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="217" />
-        <location filename="../help/eventsliders_help.py" line="139" />
+        <location filename="../help/eventbuttons_help.py" line="235" />
+        <location filename="../help/eventsliders_help.py" line="157" />
         <source>sets the PID negative target range minium</source>
         <translation>nastaví minimum záporného cieľového rozsahu PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="218" />
-        <location filename="../help/eventsliders_help.py" line="140" />
+        <location filename="../help/eventbuttons_help.py" line="236" />
+        <location filename="../help/eventsliders_help.py" line="158" />
         <source>sets the PID negative target range maximum</source>
         <translation>nastaví maximum záporného cieľového rozsahu PID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="219" />
-        <location filename="../help/eventsliders_help.py" line="141" />
+        <location filename="../help/eventbuttons_help.py" line="237" />
+        <location filename="../help/eventsliders_help.py" line="159" />
         <source>sets the Ramping Event Replay lookahead in seconds</source>
         <translation>nastaví predstih prehrávania postupných (ramping) udalostí v sekundách</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="220" />
-        <location filename="../help/eventsliders_help.py" line="142" />
+        <location filename="../help/eventbuttons_help.py" line="238" />
+        <location filename="../help/eventsliders_help.py" line="160" />
         <source>shows popup with message &lt;msg&gt; which optionally automatically closes after &lt;int&gt; seconds</source>
         <translation>zobrazí vyskakovacie okno so správou &lt;msg&gt;, ktoré sa voliteľne automaticky zavrie po &lt;int&gt; sekundách</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="221" />
-        <location filename="../help/eventsliders_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="239" />
+        <location filename="../help/eventsliders_help.py" line="161" />
         <source>shows message &lt;msg&gt; in the message line</source>
         <translation>zobrazí správu &lt;msg&gt; v riadku správ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="222" />
-        <location filename="../help/eventsliders_help.py" line="144" />
+        <location filename="../help/eventbuttons_help.py" line="240" />
+        <location filename="../help/eventsliders_help.py" line="162" />
         <source>enables/disables notifications; while disabled issued notifications are ignored</source>
         <translation>zapne/vypne upozornenia; keď sú vypnuté, odoslané upozornenia sa ignorujú</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="223" />
-        <location filename="../help/eventsliders_help.py" line="145" />
+        <location filename="../help/eventbuttons_help.py" line="241" />
+        <location filename="../help/eventsliders_help.py" line="163" />
         <source>sends notification with title &lt;title&gt; and optional message &lt;msg&gt;</source>
         <translation>odošle upozornenie s nadpisom &lt;title&gt; a voliteľnou správou &lt;msg&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="224" />
-        <location filename="../help/eventsliders_help.py" line="146" />
+        <location filename="../help/eventbuttons_help.py" line="242" />
+        <location filename="../help/eventsliders_help.py" line="164" />
         <source>sets canvas color to the RGB-hex &lt;color&gt; like #27f1d3</source>
         <translation>nastaví farbu plátna na RGB-hex &lt;color&gt;, napr. #27f1d3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="225" />
-        <location filename="../help/eventsliders_help.py" line="147" />
+        <location filename="../help/eventbuttons_help.py" line="243" />
+        <location filename="../help/eventsliders_help.py" line="165" />
         <source>resets canvas color</source>
         <translation>obnoví farbu plátna</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="148" />
+        <location filename="../help/eventsliders_help.py" line="166" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } </source>
         <translation>aktivuje tlačidlo &lt;name&gt; z { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="230" />
-        <location filename="../help/eventsliders_help.py" line="149" />
+        <location filename="../help/eventbuttons_help.py" line="248" />
+        <location filename="../help/eventsliders_help.py" line="167" />
         <source>activates palette &lt;p&gt; with &lt;p&gt; either a number 0-9 or a palette label</source>
         <translation>aktivuje paletu &lt;p&gt;, kde &lt;p&gt; je číslo 0-9 alebo názov palety</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="231" />
-        <location filename="../help/eventsliders_help.py" line="150" />
+        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventsliders_help.py" line="168" />
         <source>sets playback mode to 0: off, 1: time, 2: BT, 3: ET; 4: BT/time; 5: ET/time</source>
         <translation>nastaví režim prehrávania na 0: vyp, 1: čas, 2: BT, 3: ET; 4: BT/čas; 5: ET/čas</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="232" />
-        <location filename="../help/eventsliders_help.py" line="151" />
+        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventsliders_help.py" line="169" />
         <source>sets playback DROP mode to 0: off, 1: time, 2: BT, 3: ET</source>
         <translation>nastaví režim prehrávania VÝSYPU na 0: vyp, 1: čas, 2: BT, 3: ET</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="233" />
-        <location filename="../help/eventsliders_help.py" line="152" />
+        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventsliders_help.py" line="170" />
         <source>toggles playback per event type n from {1,2,3,4}</source>
         <translation>prepne prehrávanie pre typ udalosti n z {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="234" />
-        <location filename="../help/eventsliders_help.py" line="153" />
+        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventsliders_help.py" line="171" />
         <source>toggles playback ramping per event type n from {1,2,3,4}</source>
         <translation>prepne postupné (ramping) prehrávanie pre typ udalosti n z {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="235" />
-        <location filename="../help/eventsliders_help.py" line="154" />
+        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventsliders_help.py" line="172" />
         <source>show/hide slider per event type n from {1,2,3,4}; n=5 toggles the PID SV slider visibility</source>
         <translation>zobrazí/skryje posuvník pre typ udalosti n z {1,2,3,4}; n=5 prepne viditeľnosť posuvníka PID SV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="236" />
-        <location filename="../help/eventsliders_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventsliders_help.py" line="173" />
         <source>activate/deactivate quantification per event type n from {1,2,3,4}</source>
         <translation>zapne/vypne kvantifikáciu pre typ udalosti n z {1,2,3,4}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="237" />
-        <location filename="../help/eventsliders_help.py" line="156" />
+        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventsliders_help.py" line="174" />
         <source>set the batch size to the given value. If the value is negative, the batch size is taken from the background profile, if any is loaded</source>
         <translation>nastaví veľkosť várky na zadanú hodnotu. Ak je hodnota záporná, veľkosť várky sa prevezme z profilu na pozadí, ak je nejaký načítaný</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="238" />
-        <location filename="../help/eventsliders_help.py" line="157" />
+        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventsliders_help.py" line="175" />
         <source>opens the Roast Properties dialog</source>
         <translation>otvorí dialóg Vlastnosti praženia</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="239" />
-        <location filename="../help/eventsliders_help.py" line="158" />
+        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventsliders_help.py" line="176" />
         <source>loads the .alog profile at the given filepath as background profile</source>
         <translation>načíta profil .alog zo zadanej cesty ako profil na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="240" />
-        <location filename="../help/eventsliders_help.py" line="159" />
+        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventsliders_help.py" line="177" />
         <source>clears the current background profile</source>
         <translation>vymaže aktuálny profil na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="241" />
-        <location filename="../help/eventsliders_help.py" line="160" />
+        <location filename="../help/eventbuttons_help.py" line="259" />
+        <location filename="../help/eventsliders_help.py" line="178" />
         <source>activates the alarmset with the given number or label</source>
         <translation>aktivuje sadu alarmov so zadaným číslom alebo názvom</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="242" />
-        <location filename="../help/eventsliders_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="260" />
+        <location filename="../help/eventsliders_help.py" line="179" />
         <source>moves the background profile the indicated number of steps towards &lt;direction&gt;, with &lt;direction&gt; one of up, down, left, right</source>
         <translation>posunie profil na pozadí o zadaný počet krokov smerom &lt;direction&gt;, kde &lt;direction&gt; je up, down, left alebo right</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="243" />
-        <location filename="../help/eventsliders_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="261" />
+        <location filename="../help/eventsliders_help.py" line="180" />
         <source>enables/disables keyboard mode</source>
         <translation>zapne/vypne režim klávesnice</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="244" />
-        <location filename="../help/eventsliders_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="262" />
+        <location filename="../help/eventsliders_help.py" line="181" />
         <source>enables/disables the Keep ON flag</source>
         <translation>zapne/vypne príznak Ponechať ZAP</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="245" />
-        <location filename="../help/eventsliders_help.py" line="164" />
+        <location filename="../help/eventbuttons_help.py" line="263" />
+        <location filename="../help/eventsliders_help.py" line="182" />
         <source>shows/hides the curve indicated by &lt;name&gt; which is one of { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</source>
         <translation>zobrazí/skryje krivku &lt;name&gt;, ktorá je jedna z { ET, BT, DeltaET, DeltaBT, BackgroundET, BackgroundBT}</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="246" />
-        <location filename="../help/eventsliders_help.py" line="165" />
+        <location filename="../help/eventbuttons_help.py" line="264" />
+        <location filename="../help/eventsliders_help.py" line="183" />
         <source>shows/hides the &lt;curve&gt; (one of {T1,T2}) of the zero-based &lt;extra_device&gt; number</source>
         <translation>zobrazí/skryje &lt;curve&gt; (jednu z {T1,T2}) ďalšieho zariadenia s číslom &lt;extra_device&gt; (číslované od nuly)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="247" />
-        <location filename="../help/eventsliders_help.py" line="166" />
+        <location filename="../help/eventbuttons_help.py" line="265" />
+        <location filename="../help/eventsliders_help.py" line="184" />
         <source>shows/hides the events of &lt;event_type&gt; in [1,..,5]</source>
         <translation>zobrazí/skryje udalosti typu &lt;event_type&gt; z [1,..,5]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="248" />
-        <location filename="../help/eventsliders_help.py" line="167" />
+        <location filename="../help/eventbuttons_help.py" line="266" />
+        <location filename="../help/eventsliders_help.py" line="185" />
         <source>shows/hides the events of the background profile</source>
         <translation>zobrazí/skryje udalosti profilu na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>RC Command</source>
         <translation>Príkaz RC</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="259" />
-        <location filename="../help/eventsliders_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="277" />
+        <location filename="../help/eventsliders_help.py" line="186" />
         <source>for PHIDGET RC modules: sets the min/max pulse width in microseconds</source>
         <translation>pre moduly PHIDGET RC: nastaví min./max. šírku impulzu v mikrosekundách</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="260" />
-        <location filename="../help/eventsliders_help.py" line="169" />
+        <location filename="../help/eventbuttons_help.py" line="278" />
+        <location filename="../help/eventsliders_help.py" line="187" />
         <source>for PHIDGET RC modules: sets the min/max position</source>
         <translation>pre moduly PHIDGET RC: nastaví min./max. polohu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="261" />
-        <location filename="../help/eventsliders_help.py" line="170" />
+        <location filename="../help/eventbuttons_help.py" line="279" />
+        <location filename="../help/eventsliders_help.py" line="188" />
         <source>for PHIDGET RC modules: engage (b=1) or disengage (b = 0)</source>
         <translation>pre moduly PHIDGET RC: zapojiť (b=1) alebo odpojiť (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="262" />
-        <location filename="../help/eventsliders_help.py" line="171" />
+        <location filename="../help/eventbuttons_help.py" line="280" />
+        <location filename="../help/eventsliders_help.py" line="189" />
         <source>for PHIDGET RC modules: activates or deactivates the speed ramping state</source>
         <translation>pre moduly PHIDGET RC: zapne alebo vypne postupnú zmenu rýchlosti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="263" />
-        <location filename="../help/eventsliders_help.py" line="172" />
+        <location filename="../help/eventbuttons_help.py" line="281" />
+        <location filename="../help/eventsliders_help.py" line="190" />
         <source>for PHIDGET RC modules: set the voltage to one of 5, 6 or 7.4 in Volt</source>
         <translation>pre moduly PHIDGET RC: nastaví napätie na 5, 6 alebo 7.4 V</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="264" />
-        <location filename="../help/eventsliders_help.py" line="173" />
+        <location filename="../help/eventbuttons_help.py" line="282" />
+        <location filename="../help/eventsliders_help.py" line="191" />
         <source>for PHIDGET RC modules: set the acceleration</source>
         <translation>pre moduly PHIDGET RC: nastaví zrýchlenie</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="265" />
-        <location filename="../help/eventsliders_help.py" line="174" />
+        <location filename="../help/eventbuttons_help.py" line="283" />
+        <location filename="../help/eventsliders_help.py" line="192" />
         <source>for PHIDGET RC modules: set the velocity</source>
         <translation>pre moduly PHIDGET RC: nastaví rýchlosť</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="266" />
-        <location filename="../help/eventsliders_help.py" line="175" />
+        <location filename="../help/eventbuttons_help.py" line="284" />
+        <location filename="../help/eventsliders_help.py" line="193" />
         <source>for PHIDGET RC modules: set the target position</source>
         <translation>pre moduly PHIDGET RC: nastaví cieľovú polohu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="267" />
-        <location filename="../help/eventsliders_help.py" line="176" />
+        <location filename="../help/eventbuttons_help.py" line="285" />
+        <location filename="../help/eventsliders_help.py" line="194" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, b a bool (eg. enabled(0,1) or enabled(0,True))</source>
         <translation>pre moduly YOCTOPUCE RC: c:int je kanál, b je bool (napr. enabled(0,1) alebo enabled(0,True))</translation>
     </message>
     <message>
-        <location filename="../help/eventsliders_help.py" line="177" />
+        <location filename="../help/eventsliders_help.py" line="195" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms</source>
         <translation>pre moduly YOCTOPUCE RC: c:int je kanál, p:int cieľová poloha, voliteľné t je trvanie v ms</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="269" />
-        <location filename="../help/eventsliders_help.py" line="178" />
+        <location filename="../help/eventbuttons_help.py" line="287" />
+        <location filename="../help/eventsliders_help.py" line="196" />
         <source>for YOCTOPUCE RC modules: with n an int [0..65000] in us</source>
         <translation>pre moduly YOCTOPUCE RC: n je int [0..65000] v us</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="270" />
-        <location filename="../help/eventsliders_help.py" line="179" />
+        <location filename="../help/eventbuttons_help.py" line="288" />
+        <location filename="../help/eventsliders_help.py" line="197" />
         <source>for YOCTOPUCE RC modules: with r an int in %</source>
         <translation>pre moduly YOCTOPUCE RC: r je int v %</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>Stepper Command</source>
         <translation>Príkaz krokového motora</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="271" />
-        <location filename="../help/eventsliders_help.py" line="180" />
+        <location filename="../help/eventbuttons_help.py" line="289" />
+        <location filename="../help/eventsliders_help.py" line="198" />
         <source>for PHIDGET Stepper Motors: set the target position</source>
         <translation>pre krokové motory PHIDGET: nastaví cieľovú polohu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="272" />
-        <location filename="../help/eventsliders_help.py" line="181" />
+        <location filename="../help/eventbuttons_help.py" line="290" />
+        <location filename="../help/eventsliders_help.py" line="199" />
         <source>for PHIDGET Stepper Motors: set the rescale factor</source>
         <translation>pre krokové motory PHIDGET: nastaví faktor prepočtu</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="273" />
-        <location filename="../help/eventsliders_help.py" line="182" />
+        <location filename="../help/eventbuttons_help.py" line="291" />
+        <location filename="../help/eventsliders_help.py" line="200" />
         <source>for PHIDGET Stepper Motors: engage (b=1) or disengage (b = 0)</source>
         <translation>pre krokové motory PHIDGET: zapojiť (b=1) alebo odpojiť (b = 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>WebSocket Command</source>
         <translation>Príkaz WebSocket</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="275" />
-        <location filename="../help/eventsliders_help.py" line="183" />
+        <location filename="../help/eventbuttons_help.py" line="293" />
+        <location filename="../help/eventsliders_help.py" line="201" />
         <source>If {} substitutions are used, json brackets need to be duplicated to escape them like in send({{ “value”: {}}})</source>
         <translation>Ak sa používajú náhrady {}, zátvorky JSON treba zdvojiť, aby sa escapovali, napr. send({{ “value”: {}}})</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="280" />
-        <location filename="../help/eventsliders_help.py" line="186" />
+        <location filename="../help/eventbuttons_help.py" line="298" />
+        <location filename="../help/eventsliders_help.py" line="204" />
         <source>if the `&lt;json&gt;` text respects the JSON format it is send to the connected WebSocket server and the response is bound to the variable `_`</source>
         <translation>ak text `&lt;json&gt;` zodpovedá formátu JSON, odošle sa na pripojený server WebSocket a odpoveď sa priradí premennej `_`</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="14" />
-        <location filename="../help/mqtt_help.py" line="14" />
-        <location filename="../help/modbus_help.py" line="14" />
+        <location filename="../help/s7_help.py" line="32" />
+        <location filename="../help/mqtt_help.py" line="32" />
+        <location filename="../help/modbus_help.py" line="32" />
         <source>PORTS CONFIGURATION</source>
         <translation>NASTAVENIE PORTOV</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="17" />
+        <location filename="../help/modbus_help.py" line="35" />
         <source>MODBUS SETTINGS</source>
         <translation>NASTAVENIA MODBUS</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="18" />
+        <location filename="../help/modbus_help.py" line="36" />
         <source>The MODBUS serial protocols RTU, ASCII, and Binary is using the specified serial port parameters. The MODBUS IP protocol on TCP and UDP is respecting the host IP and port.</source>
         <translation>Sériové protokoly MODBUS RTU, ASCII a Binary používajú zadané parametre sériového portu. Protokol MODBUS IP cez TCP a UDP používa IP adresu hostiteľa a port.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="19" />
+        <location filename="../help/modbus_help.py" line="37" />
         <source>The inputs 1+2 configure the MODBUS device, inputs 3+4 configure the MODBUS_34 device and so on.
 Inputs with the device id set to 0 are turned off.</source>
         <translation>Vstupy 1+2 nastavujú zariadenie MODBUS, vstupy 3+4 zariadenie MODBUS_34 atď.
 Vstupy s ID zariadenia nastaveným na 0 sú vypnuté.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="20" />
+        <location filename="../help/modbus_help.py" line="38" />
         <source>Function 1 (Read Coils): registers 0 to 65535 corresponding to numbers 000001 to 065536
 Function 2 (Read Discrete Inputs): registers 0 to 65535 corresponding to numbers 100001 to 165536
 Function 3 (Read Multiple Holding Registers): registers 0 to 65535 corresponding to numbers 400001 to 465536
@@ -9362,709 +9362,709 @@ Funkcia 3 (Read Multiple Holding Registers): registre 0 až 65535 zodpovedajú �
 Funkcia 4 (Read Input Registers): registre 0 až 65535 zodpovedajú číslam 300001 až 365536</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="21" />
+        <location filename="../help/modbus_help.py" line="39" />
         <source>Dividers 1/10 and 1/100 can be set to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Delitele 1/10 a 1/100 umožňujú obnoviť desatinné miesta čísel prenášaných ako celé čísla vynásobené 10 alebo 100. Napr. hodnota 145.2 sa môže preniesť ako 1452 a delič 1/10 ju vráti na 145.2.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="21" />
-        <location filename="../help/modbus_help.py" line="22" />
+        <location filename="../help/s7_help.py" line="39" />
+        <location filename="../help/modbus_help.py" line="40" />
         <source>Temperature readings are automatically converted based on the specified unit per input channel.</source>
         <translation>Namerané teploty sa automaticky prepočítajú podľa jednotky zadanej pre každý vstupný kanál.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="23" />
+        <location filename="../help/modbus_help.py" line="41" />
         <source>If a 32bit decoder is set two succeeding 16bit registers are requested and the received 4 bytes are interpreted using the byte and word order as specified by the corresponding flag.</source>
         <translation>Ak je nastavený 32-bitový dekodér, načítajú sa dva po sebe idúce 16-bitové registre a prijaté 4 bajty sa interpretujú podľa poradia bajtov a slov nastaveného príslušným príznakom.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="24" />
+        <location filename="../help/modbus_help.py" line="42" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). MODBUS commands can be specified to turn the PID  on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available MODBUS write commands.</source>
         <translation>Dialóg PID regulácia dokáže ovládať pripojený PID regulátor pomocou zadaných registrov PID na nastavenie parametrov p-i-d a požadovanej hodnoty (SV). Na zapnutie a vypnutie PID z tohto dialógu je možné zadať príkazy MODBUS. Dostupné zapisovacie príkazy MODBUS nájdete v pomocníkovi dialógu Udalosti.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="25" />
+        <location filename="../help/modbus_help.py" line="43" />
         <source>The Scan button opens a simple MODBUS scanner to search for data holding registers in the connected device.</source>
         <translation>Tlačidlo Hľadať otvorí jednoduchý skener MODBUS na vyhľadanie registrov s dátami v pripojenom zariadení.</translation>
     </message>
     <message>
-        <location filename="../help/modbus_help.py" line="26" />
+        <location filename="../help/modbus_help.py" line="44" />
         <source>Refer to the User Manual of your MODBUS device for information specific to the setup required for your device.</source>
         <translation>Informácie o potrebnom nastavení konkrétneho zariadenia MODBUS nájdete v jeho používateľskej príručke.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="17" />
+        <location filename="../help/mqtt_help.py" line="35" />
         <source>MQTT SETTINGS</source>
         <translation>NASTAVENIA MQTT</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="18" />
+        <location filename="../help/mqtt_help.py" line="36" />
         <source>The MQTT communication is respecting the broker&amp;#39;s host IP and port for communication over TCP or WebSockets using the MQTT protocol v3.1, v3.1.1, or v5. Encryption can be enabled by ticking the TLS option. Connect timeout and keepalive periods can be configured in seconds, and access credentials can be set.</source>
         <translation>Komunikácia MQTT používa IP adresu a port brokera na komunikáciu cez TCP alebo WebSockets protokolom MQTT v3.1, v3.1.1 alebo v5. Šifrovanie zapnete zaškrtnutím možnosti TLS. Časový limit pripojenia a interval keepalive sa zadávajú v sekundách, nastaviť je možné aj prihlasovacie údaje.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="19" />
+        <location filename="../help/mqtt_help.py" line="37" />
         <source>Artisan establishes a connection with the broker and subscribes to the specified topics if the ON button is pressed. Each input extracts its data from the payloads received for the main topic or, if provided, the input-specific topics. For each input, a JMESPath (jmespath.org) expression is used to determine how to extract the data for that input is extracted from the received payload.</source>
         <translation>Po stlačení tlačidla ZAP sa Artisan pripojí k brokeru a prihlási sa na odber zadaných tém. Každý vstup získava dáta z prijatých správ hlavnej témy alebo, ak je zadaná, z témy konkrétneho vstupu. Pre každý vstup sa výrazom JMESPath (jmespath.org) určuje, ako sa jeho dáta z prijatej správy extrahujú.</translation>
     </message>
     <message>
-        <location filename="../help/mqtt_help.py" line="20" />
+        <location filename="../help/mqtt_help.py" line="38" />
         <source>For example, for the payload {"foo": {"bar": [1, 2]}}, the JMESPath expression foo.bar[0] will result in the value 1.</source>
         <translation>Napríklad pre správu {"foo": {"bar": [1, 2]}} vráti výraz JMESPath foo.bar[0] hodnotu 1.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="22" />
-        <location filename="../help/mqtt_help.py" line="21" />
+        <location filename="../help/s7_help.py" line="40" />
+        <location filename="../help/mqtt_help.py" line="39" />
         <source>If mode is set to C or F, readings are automatically converted to the temperature unit set for display.</source>
         <translation>Ak je režim nastavený na C alebo F, namerané hodnoty sa automaticky prepočítajú na jednotku teploty nastavenú na zobrazenie.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="14" />
+        <location filename="../help/eventbuttons_help.py" line="32" />
         <source>EVENT CUSTOM BUTTONS</source>
         <translation>VLASTNÉ TLAČIDLÁ UDALOSTÍ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="18" />
+        <location filename="../help/eventbuttons_help.py" line="36" />
         <source>Button numbers can be drag and dropped to a new position. While holding the ALT key (Windows) / OPTION (macOS) buttons are swapped
 </source>
         <translation>Čísla tlačidiel je možné presunúť myšou na novú pozíciu. Pri podržaní klávesu ALT (Windows) / OPTION (macOS) sa tlačidlá vymenia
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Button Label</source>
         <translation>Popis tlačidla</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="22" />
+        <location filename="../help/eventbuttons_help.py" line="40" />
         <source>Enter \n to create labels with multiple lines. \t is substituted by the event type.</source>
         <translation>Zadaním \n vytvoríte viacriadkové popisy. \t sa nahradí typom udalosti.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Event Description</source>
         <translation>Popis udalosti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="23" />
+        <location filename="../help/eventbuttons_help.py" line="41" />
         <source>Description of the Event to be recorded.</source>
         <translation>Popis zaznamenávanej udalosti.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event Type</source>
         <translation>Typ udalosti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="24" />
+        <location filename="../help/eventbuttons_help.py" line="42" />
         <source>Event type to be recorded or leave blank for no event. '±' types add a chosen offset (positive or negative) to the present value of the chosen event.</source>
         <translation>Typ zaznamenávanej udalosti, alebo nechajte prázdne pre žiadnu udalosť. Typy '±' pripočítajú zvolený posun (kladný alebo záporný) k aktuálnej hodnote zvolenej udalosti.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Event Value</source>
         <translation>Hodnota udalosti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="25" />
+        <location filename="../help/eventbuttons_help.py" line="43" />
         <source>Value of event (1-100) to be recorded.</source>
         <translation>Hodnota zaznamenávanej udalosti (1-100).</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="26" />
+        <location filename="../help/eventbuttons_help.py" line="44" />
         <source>Perform an action at the time of the event.</source>
         <translation>Vykoná akciu v čase udalosti.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>Documentation</source>
         <translation>Dokumentácia</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="27" />
+        <location filename="../help/eventbuttons_help.py" line="45" />
         <source>The action Command.  Depends on the action type, &amp;#39;{}&amp;#39; is replaced by the event value and the offset in case of a ± event type.</source>
         <translation>Príkaz akcie.  Závisí od typu akcie, &amp;#39;{}&amp;#39; sa nahradí hodnotou udalosti a pri type udalosti ± aj posunom.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Button Visibility</source>
         <translation>Viditeľnosť tlačidla</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="28" />
+        <location filename="../help/eventbuttons_help.py" line="46" />
         <source>Hides/shows individual button.</source>
         <translation>Skryje/zobrazí jednotlivé tlačidlo.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="31" />
+        <location filename="../help/eventbuttons_help.py" line="49" />
         <source>EVENT BUTTONS CONFIGURATION OPTIONS</source>
         <translation>MOŽNOSTI NASTAVENIA TLAČIDIEL UDALOSTÍ</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Max buttons per row</source>
         <translation>Max. tlačidiel v riadku</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="35" />
+        <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Sets a maximum number of buttons to display on a single row.</source>
         <translation>Nastaví maximálny počet tlačidiel zobrazených v jednom riadku.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Button size</source>
         <translation>Veľkosť tlačidiel</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="36" />
+        <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Sets a size for the buttons.  Choices are tiny, small and large.</source>
         <translation>Nastaví veľkosť tlačidiel.  Na výber je drobné, malé a veľké.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Color Pattern</source>
         <translation>Farebná schéma</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="37" />
+        <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Applies one of 99 autogenerated color patterns to the buttons.  Set to "0" to manually choose the button colors.</source>
         <translation>Použije na tlačidlá jednu z 99 automaticky generovaných farebných schém.  Nastavte „0“, ak chcete farby tlačidiel zvoliť ručne.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Mark Last Pressed</source>
         <translation>Označiť naposledy stlačené</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="38" />
+        <location filename="../help/eventbuttons_help.py" line="56" />
         <source>Invert state and color of last button pressed</source>
         <translation>Invertuje stav a farbu naposledy stlačeného tlačidla</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Tooltips</source>
         <translation>Bublinové tipy</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="39" />
+        <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Show button specification as tooltips on hovering a button</source>
         <translation>Pri prejdení myšou nad tlačidlom zobrazí jeho nastavenie ako bublinový tip</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="40" />
+        <location filename="../help/eventbuttons_help.py" line="58" />
         <source>Adds a new button to the bottom of the table.</source>
         <translation>Pridá nové tlačidlo na koniec tabuľky.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="41" />
+        <location filename="../help/eventbuttons_help.py" line="59" />
         <source>Inserts a new button above the selected button.</source>
         <translation>Vloží nové tlačidlo nad vybrané tlačidlo.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="42" />
+        <location filename="../help/eventbuttons_help.py" line="60" />
         <source>Deletes the selected button.</source>
         <translation>Odstráni vybrané tlačidlo.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="43" />
+        <location filename="../help/eventbuttons_help.py" line="61" />
         <source>Copy the button table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
         <translation>Skopíruje tabuľku tlačidiel do schránky vo formáte oddelenom tabulátormi.  Kliknutím s Option alebo ALT skopírujete tabuľkový formát.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="47" />
+        <location filename="../help/eventbuttons_help.py" line="65" />
         <source>LABELS</source>
         <translation>POPISKY</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="51" />
+        <location filename="../help/eventbuttons_help.py" line="69" />
         <source>The following substitutions are applied to button labels
 </source>
         <translation>Na popisky tlačidiel sa aplikujú tieto náhrady
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>String</source>
         <translation>Reťazec</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="54" />
+        <location filename="../help/eventbuttons_help.py" line="72" />
         <source>Substitution</source>
         <translation>Náhrada</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="55" />
+        <location filename="../help/eventbuttons_help.py" line="73" />
         <source>New line character</source>
         <translation>Znak nového riadku</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="56" />
+        <location filename="../help/eventbuttons_help.py" line="74" />
         <source>Event name (translated if using default event names)</source>
         <translation>Názov udalosti (preložený, ak sa používajú predvolené názvy udalostí)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="57" />
+        <location filename="../help/eventbuttons_help.py" line="75" />
         <source>Event type 1</source>
         <translation>Typ udalosti 1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="58" />
+        <location filename="../help/eventbuttons_help.py" line="76" />
         <source>Event type 2</source>
         <translation>Typ udalosti 2</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="59" />
+        <location filename="../help/eventbuttons_help.py" line="77" />
         <source>Event type 3</source>
         <translation>Typ udalosti 3</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="60" />
+        <location filename="../help/eventbuttons_help.py" line="78" />
         <source>Event type 4</source>
         <translation>Typ udalosti 4</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="61" />
+        <location filename="../help/eventbuttons_help.py" line="79" />
         <source>OFF (translated)</source>
         <translation>VYP (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="62" />
+        <location filename="../help/eventbuttons_help.py" line="80" />
         <source>ON (translated)</source>
         <translation>ZAP (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="63" />
+        <location filename="../help/eventbuttons_help.py" line="81" />
         <source>OFF (translated, respecting button state)</source>
         <translation>VYP (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="64" />
+        <location filename="../help/eventbuttons_help.py" line="82" />
         <source>ON (translated, respecting button state)</source>
         <translation>ZAP (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="65" />
+        <location filename="../help/eventbuttons_help.py" line="83" />
         <source>STOP (translated)</source>
         <translation>STOP (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="66" />
+        <location filename="../help/eventbuttons_help.py" line="84" />
         <source>START (translated)</source>
         <translation>ŠTART (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="67" />
+        <location filename="../help/eventbuttons_help.py" line="85" />
         <source>STOP (translated, respecting button state)</source>
         <translation>STOP (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="68" />
+        <location filename="../help/eventbuttons_help.py" line="86" />
         <source>START (translated, respecting button state)</source>
         <translation>ŠTART (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="69" />
+        <location filename="../help/eventbuttons_help.py" line="87" />
         <source>CLOSE (translated)</source>
         <translation>ZAVRIEŤ (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="70" />
+        <location filename="../help/eventbuttons_help.py" line="88" />
         <source>OPEN (translated)</source>
         <translation>OTVORIŤ (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="71" />
+        <location filename="../help/eventbuttons_help.py" line="89" />
         <source>CLOSE (translated, respecting button state)</source>
         <translation>ZAVRIEŤ (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="72" />
+        <location filename="../help/eventbuttons_help.py" line="90" />
         <source>OPEN (translated, respecting button state)</source>
         <translation>OTVORIŤ (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="73" />
+        <location filename="../help/eventbuttons_help.py" line="91" />
         <source>AUTO (translated)</source>
         <translation>AUTO (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="74" />
+        <location filename="../help/eventbuttons_help.py" line="92" />
         <source>MANUAL (translated)</source>
         <translation>RUČNE (preložené)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="75" />
+        <location filename="../help/eventbuttons_help.py" line="93" />
         <source>AUTO (translated, respecting button state)</source>
         <translation>AUTO (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="76" />
+        <location filename="../help/eventbuttons_help.py" line="94" />
         <source>MANUAL (translated, respecting button state)</source>
         <translation>RUČNE (preložené, podľa stavu tlačidla)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="77" />
+        <location filename="../help/eventbuttons_help.py" line="95" />
         <source>STIRRER</source>
         <translation>MIEŠADLO</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="78" />
+        <location filename="../help/eventbuttons_help.py" line="96" />
         <source>FILL</source>
         <translation>PLNENIE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="79" />
+        <location filename="../help/eventbuttons_help.py" line="97" />
         <source>DISCHARGE</source>
         <translation>VYPRÁZDNENIE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="80" />
+        <location filename="../help/eventbuttons_help.py" line="98" />
         <source>RELEASE</source>
         <translation>UVOĽNENIE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="81" />
+        <location filename="../help/eventbuttons_help.py" line="99" />
         <source>HEATING</source>
         <translation>OHREV</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="82" />
+        <location filename="../help/eventbuttons_help.py" line="100" />
         <source>COOLING</source>
         <translation>CHLADENIE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="83" />
+        <location filename="../help/eventbuttons_help.py" line="101" />
         <source>FLAP</source>
         <translation>KLAPKA</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="84" />
+        <location filename="../help/eventbuttons_help.py" line="102" />
         <source>CONTROL</source>
         <translation>OVLÁDANIE</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="85" />
+        <location filename="../help/eventbuttons_help.py" line="103" />
         <source>event value</source>
         <translation>hodnota udalosti</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="86" />
+        <location filename="../help/eventbuttons_help.py" line="104" />
         <source>event value interpreted as temperature in Fahrenheit converted to the current temperature mode</source>
         <translation>hodnota udalosti chápaná ako teplota vo °F, prepočítaná na aktuálny teplotný režim</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="87" />
+        <location filename="../help/eventbuttons_help.py" line="105" />
         <source>event value interpreted as temperature in Celsius converted to the current temperature mode</source>
         <translation>hodnota udalosti chápaná ako teplota v °C, prepočítaná na aktuálny teplotný režim</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: "{}" can be used as a placeholder, it will be substituted by the current button value plus the offset for ± event types.  If a placeholder occurs several times in a description/command, all those occurrences are replaced by the value.
 </source>
         <translation>Pozn.: "{}" je možné použiť ako zástupný symbol, nahradí sa aktuálnou hodnotou tlačidla plus posunom pri typoch udalostí ±.  Ak sa zástupný symbol v popise/príkaze vyskytuje viackrát, nahradia sa všetky jeho výskyty.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: Commands can be sequenced, separated by semicolons like in “&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;”
 </source>
         <translation>Pozn.: Príkazy je možné reťaziť, oddelené bodkočiarkou, napr. „&lt;cmd1&gt;;&lt;cmd2&gt;;&lt;cmd3&gt;“
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: All characters given as documentation to a Serial Command action are sent as one string to the connected device. If the device can interpret this string as separate commands separated by semicolon this is fine. Otherwise you can use a Multiple Event referencing a number of event buttons (using a comma separated list of event button numbers as documentation string) where each of the referenced event buttons issues one of the commands via a corresponding Serial Command action. Those event buttons can be hidden thus having the same effect as if the Serial Command allowed a sequence of commands.
 </source>
         <translation>Pozn.: Všetky znaky zadané ako dokumentácia akcie Sériový príkaz sa odošlú pripojenému zariadeniu ako jeden reťazec. Ak zariadenie dokáže tento reťazec interpretovať ako samostatné príkazy oddelené bodkočiarkou, je to v poriadku. Inak môžete použiť Viacnásobnú udalosť odkazujúcu na niekoľko tlačidiel udalostí (zoznam čísel tlačidiel oddelených čiarkou ako reťazec dokumentácie), kde každé z odkazovaných tlačidiel odošle jeden z príkazov cez vlastnú akciu Sériový príkaz. Tieto tlačidlá udalostí môžu byť skryté, takže výsledok je rovnaký, ako keby Sériový príkaz umožňoval postupnosť príkazov.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In PHIDGET commands, the optional parameter &lt;sn&gt; has the form &lt;hub_serial&gt;[:&lt;hub_port&gt;] allows to refer to a specific Phidget HUB by given its serial number, and optionally specifying the port number the addressed module is connected to.
 </source>
         <translation>Pozn.: V príkazoch PHIDGET má voliteľný parameter &lt;sn&gt; tvar &lt;hub_serial&gt;[:&lt;hub_port&gt;] a umožňuje odkázať na konkrétny Phidget HUB podľa jeho sériového čísla a voliteľne zadať číslo portu, ku ktorému je adresovaný modul pripojený.
 </translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="94" />
+        <location filename="../help/eventbuttons_help.py" line="112" />
         <source>Note: In YOCTOPUCE commands, the optional parameter &lt;sn&gt; holds either the modules serial number or its name</source>
         <translation>Pozn.: V príkazoch YOCTOPUCE obsahuje voliteľný parameter &lt;sn&gt; buď sériové číslo modulu, alebo jeho názov</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>Multiple Event</source>
         <translation>Viacnásobná udalosť</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>button numbers or sleep(&lt;float&gt;) separated by a comma: 1,2,sleep(2.5), 3..</source>
         <translation>čísla tlačidiel alebo sleep(&lt;float&gt;) oddelené čiarkou: 1,2,sleep(2.5), 3..</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="100" />
+        <location filename="../help/eventbuttons_help.py" line="118" />
         <source>triggers other buttons</source>
         <translation>stlačí iné tlačidlá</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="274" />
-        <location filename="../help/eventbuttons_help.py" line="190" />
-        <location filename="../help/eventbuttons_help.py" line="174" />
-        <location filename="../help/eventbuttons_help.py" line="125" />
-        <location filename="../help/eventbuttons_help.py" line="102" />
+        <location filename="../help/eventbuttons_help.py" line="292" />
+        <location filename="../help/eventbuttons_help.py" line="208" />
+        <location filename="../help/eventbuttons_help.py" line="192" />
+        <location filename="../help/eventbuttons_help.py" line="143" />
+        <location filename="../help/eventbuttons_help.py" line="120" />
         <source>variable holding the last state of the button pressed (1 or 0)</source>
         <translation>premenná s posledným stavom stlačeného tlačidla (1 alebo 0)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="107" />
+        <location filename="../help/eventbuttons_help.py" line="125" />
         <source>reads 1 16bit register from device deviceID using function 3 (Read Multiple Holding Registers) interpreted as unsigned integer. The result is bound to the placeholder `_` and thus can be accessed in later commands.</source>
         <translation>načíta 1 16-bitový register zo zariadenia deviceID funkciou 3 (Read Multiple Holding Registers) ako celé číslo bez znamienka. Výsledok sa priradí zástupnému symbolu `_` a je dostupný v ďalších príkazoch.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="119" />
+        <location filename="../help/eventbuttons_help.py" line="137" />
         <source>write 16bit BCD encoded value to register of device with DeviceID</source>
         <translation>zapíše 16-bitovú hodnotu v kódovaní BCD do registra zariadenia s DeviceID</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="123" />
+        <location filename="../help/eventbuttons_help.py" line="141" />
         <source>Insert Data address : value, ex. 4701:1000 and sv is 100. 
 Always multiply with 10 if value Unit: 0.1 / ex. 4719:0 stops heating</source>
         <translation>Zadajte adresu dát : hodnotu, napr. 4701:1000 a sv je 100. 
 Pri jednotke hodnoty 0.1 vždy násobte 10 / napr. 4719:0 zastaví ohrev</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="124" />
+        <location filename="../help/eventbuttons_help.py" line="142" />
         <source>variable holding the last result value</source>
         <translation>premenná s poslednou výslednou hodnotou</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>p-i-d</source>
         <translation>p-i-d</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="155" />
+        <location filename="../help/eventbuttons_help.py" line="173" />
         <source>configures PID to the values &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</source>
         <translation>nastaví PID na hodnoty &lt;p&gt;;&lt;i&gt;;&lt;d&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="161" />
+        <location filename="../help/eventbuttons_help.py" line="179" />
         <source>PHIDGET HUB PWM Output ON port &lt;port&gt; to  &lt;value&gt; in [0-100]</source>
         <translation>PHIDGET HUB PWM výstup na porte &lt;port&gt; na &lt;value&gt; v rozsahu [0-100]</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="162" />
+        <location filename="../help/eventbuttons_help.py" line="180" />
         <source>PHIDGET HUB PWM Output: toggles &lt;port&gt;</source>
         <translation>PHIDGET HUB PWM výstup: prepne &lt;port&gt;</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="163" />
+        <location filename="../help/eventbuttons_help.py" line="181" />
         <source>PHIDGET HUB PWM Output:  turn &lt;port&gt; ON for &lt;millis&gt; milliseconds</source>
         <translation>PHIDGET HUB PWM výstup: zapne &lt;port&gt; na &lt;millis&gt; milisekúnd</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="168" />
+        <location filename="../help/eventbuttons_help.py" line="186" />
         <source>for PHIDGET OUTPUT modules: sets voltage voltage range (r=5 for 5V and r=10 for 10V)</source>
         <translation>pre moduly PHIDGET OUTPUT: nastaví rozsah napätia (r=5 pre 5V a r=10 pre 10V)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="184" />
+        <location filename="../help/eventbuttons_help.py" line="202" />
         <source>write value where bits are replaced by those from orMask at positions where andMask bits are not set</source>
         <translation>zapíše hodnotu, v ktorej sa bity nahradia bitmi z orMask na pozíciách, kde bity andMask nie sú nastavené</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Aillio R1 Command</source>
         <translation>Príkaz Aillio R1</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="189" />
+        <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Sends PRS command</source>
         <translation>Odošle príkaz PRS</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="203" />
+        <location filename="../help/eventbuttons_help.py" line="221" />
         <source>sets derivative filter size;  0 &lt;= n &lt; 6 (n:int)</source>
         <translation>nastaví veľkosť filtra derivačnej zložky;  0 &lt;= n &lt; 6 (n:int)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="204" />
+        <location filename="../help/eventbuttons_help.py" line="222" />
         <source>sets derivative limit (Dlimit); n &gt;= 0</source>
         <translation>nastaví limit derivačnej zložky (Dlimit); n &gt;= 0</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="205" />
+        <location filename="../help/eventbuttons_help.py" line="223" />
         <source>sets integral limit factor; 0&lt;=n&lt;=1 (n:float)</source>
         <translation>nastaví faktor limitu integračnej zložky; 0&lt;=n&lt;=1 (n:float)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="206" />
+        <location filename="../help/eventbuttons_help.py" line="224" />
         <source>toggles integral windup prevention</source>
         <translation>prepne ochranu proti nasýteniu integrátora (windup)</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="207" />
+        <location filename="../help/eventbuttons_help.py" line="225" />
         <source>toggles integral reset on target</source>
         <translation>prepne nulovanie integračnej zložky pri dosiahnutí cieľa</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="226" />
+        <location filename="../help/eventbuttons_help.py" line="244" />
         <source>sets button i to pressed if value of b is yes, true, t, or 1, otherwise to normal</source>
         <translation>nastaví tlačidlo i na stlačené, ak je hodnota b yes, true, t alebo 1, inak na normálne</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="227" />
+        <location filename="../help/eventbuttons_help.py" line="245" />
         <source>activates button &lt;name&gt; from { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; sets calling button to “pressed” if argument is 1 or True</source>
         <translation>aktivuje tlačidlo &lt;name&gt; z { START, CHARGE, DRY, FCs, FCe, SCs, SCe, DROP, COOL, OFF } ; nastaví volajúce tlačidlo na „stlačené“, ak je argument 1 alebo True</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="229" />
+        <location filename="../help/eventbuttons_help.py" line="247" />
         <source>sets button i to visible if value of b is yes, true, t, or 1, otherwise to hidden</source>
         <translation>nastaví tlačidlo i ako viditeľné, ak je hodnota b yes, true, t alebo 1, inak ako skryté</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="249" />
+        <location filename="../help/eventbuttons_help.py" line="267" />
         <source>zooms the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>priblíži plátno faktorom &lt;x&gt; vodorovne a voliteľným &lt;y&gt; zvisle. Predvolene &lt;y&gt; = &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="250" />
+        <location filename="../help/eventbuttons_help.py" line="268" />
         <source>pans the canvas by factor &lt;x&gt; horizontally and the optional &lt;y&gt; vertically. A factor 0 does not apply any panning, a factor 1 moves by one full screen to the left/bottom, a factor -1 by one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>posunie plátno faktorom &lt;x&gt; vodorovne a voliteľným &lt;y&gt; zvisle. Faktor 0 neposúva, faktor 1 posunie o celú obrazovku doľava/dole, faktor -1 o celú obrazovku doprava/hore. Predvolene &lt;y&gt; = &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="251" />
+        <location filename="../help/eventbuttons_help.py" line="269" />
         <source>centers canvas and then applies panning according to the given x/y parameters in horizontal and vertical direction. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. If &lt;clamp&gt; is 0 the canvas is centered w.r.t. both axis limits. If not recording, and &lt;clamp&gt; i -1 the canvas is centered only horizontally wr.t. its x-axis limits and with clamp in {1,..,4} w.r.t. to both axis limits. While recording if &lt;clamp&gt; is -1 the canvas is centered horizontally to the current time, if 1 also centered to current BT, 2 current ET, 3 current BT RoR, 4 current ET RoR. &lt;clamp&gt; defaults to -1 if xy-cursor widget is clamped to any temp or RoR curve (z-key), 0 if zoom follow is OFF and xy-cursor not clamped, 1-4 if zoom follow is ON and xy-cursor not clamped, centering on the value zoom followed.</source>
         <translation>vycentruje plátno a potom ho posunie podľa zadaných parametrov x/y vo vodorovnom a zvislom smere. 0: bez posunu, 1: posun o celú obrazovku doľava/dole, -1: posun o celú obrazovku doprava/hore. Ak je &lt;clamp&gt; 0, plátno sa vycentruje vzhľadom na limity oboch osí. Ak neprebieha záznam a &lt;clamp&gt; je -1, plátno sa vycentruje len vodorovne vzhľadom na limity osi x, a pri clamp z {1,..,4} vzhľadom na limity oboch osí. Počas záznamu sa pri &lt;clamp&gt; -1 plátno vycentruje vodorovne na aktuálny čas, pri 1 aj na aktuálnu BT, 2 aktuálnu ET, 3 aktuálny RoR BT, 4 aktuálny RoR ET. Predvolene je &lt;clamp&gt; -1, ak je kurzor xy prichytený ku krivke teploty alebo RoR (kláves z), 0, ak je sledovanie priblíženia VYP a kurzor xy nie je prichytený, 1-4, ak je sledovanie priblíženia ZAP a kurzor xy nie je prichytený, s centrovaním na sledovanú hodnotu.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="252" />
+        <location filename="../help/eventbuttons_help.py" line="270" />
         <source>set xy cursor clamp mode (shortcut key z) to 0: off, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</source>
         <translation>nastaví prichytenie kurzora xy (kláves z) na 0: vyp, 1: BT@x, 2: ET@x, 3: BTB@x, 4: ETB@x</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="253" />
+        <location filename="../help/eventbuttons_help.py" line="271" />
         <source>enables/disables follow mode</source>
         <translation>zapne/vypne režim sledovania</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="254" />
+        <location filename="../help/eventbuttons_help.py" line="272" />
         <source>sets additional panning in horizontal and vertical direction, applied in follow mode after the centering. 0: no panning, 1: pan canvas one full screen to the left/bottom, -1: pan canvas one full screen to the right/top. &lt;y&gt; defaults to &lt;x&gt;.</source>
         <translation>nastaví dodatočný posun vo vodorovnom a zvislom smere, ktorý sa v režime sledovania aplikuje po vycentrovaní. 0: bez posunu, 1: posun o celú obrazovku doľava/dole, -1: posun o celú obrazovku doprava/hore. Predvolene &lt;y&gt; = &lt;x&gt;.</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="255" />
+        <location filename="../help/eventbuttons_help.py" line="273" />
         <source>toolbar home action</source>
         <translation>akcia Domov na paneli nástrojov</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="256" />
+        <location filename="../help/eventbuttons_help.py" line="274" />
         <source>toolbar back action</source>
         <translation>akcia Späť na paneli nástrojov</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="257" />
+        <location filename="../help/eventbuttons_help.py" line="275" />
         <source>toolbar forward action</source>
         <translation>akcia Dopredu na paneli nástrojov</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="258" />
+        <location filename="../help/eventbuttons_help.py" line="276" />
         <source>show/hides dashboard; without argument visibility is toggled</source>
         <translation>zobrazí/skryje prehľad; bez argumentu sa viditeľnosť prepne</translation>
     </message>
     <message>
-        <location filename="../help/eventbuttons_help.py" line="268" />
+        <location filename="../help/eventbuttons_help.py" line="286" />
         <source>for YOCTOPUCE RC modules: with c:int the channel, p:int the target position, the optional t the duration in ms, sn the optional modules serial number or logical name</source>
         <translation>pre moduly YOCTOPUCE RC: c:int je kanál, p:int cieľová poloha, voliteľné t je trvanie v ms, sn je voliteľné sériové číslo alebo logický názov modulu</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="17" />
+        <location filename="../help/s7_help.py" line="35" />
         <source>S7 SETTINGS</source>
         <translation>NASTAVENIA S7</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="18" />
+        <location filename="../help/s7_help.py" line="36" />
         <source>The Siemens S7 is respecting the host IP and port.</source>
         <translation>Siemens S7 používa IP adresu hostiteľa a port.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="19" />
+        <location filename="../help/s7_help.py" line="37" />
         <source>The inputs 1+2 configure the S7 device, inputs 3+4 configure the S7_34 device and so on.
 Inputs with the area set to the empty input are turned off.</source>
         <translation>Vstupy 1+2 nastavujú zariadenie S7, vstupy 3+4 zariadenie S7_34 atď.
 Vstupy s oblasťou nastavenou na prázdnu hodnotu sú vypnuté.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="20" />
+        <location filename="../help/s7_help.py" line="38" />
         <source>Factors 1/10 and 1/100 can be set as dividers to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
         <translation>Faktory 1/10 a 1/100 je možné nastaviť ako delitele na obnovenie desatinných miest čísel prenášaných ako celé čísla vynásobené 10 alebo 100. Napr. hodnota 145.2 sa môže preniesť ako 1452 a delič 1/10 ju vráti na 145.2.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="23" />
+        <location filename="../help/s7_help.py" line="41" />
         <source>The PID Control dialog can operate a connected PID using the given PID registers to set the p-i-d parameters and the set value (SV). S7 commands can be specified to turn the PID on and off from that PID Control dialog. See the help page in the Events Dialog for documentation of available S7 write commands.</source>
         <translation>Dialóg PID regulácia dokáže ovládať pripojený PID regulátor pomocou zadaných registrov PID na nastavenie parametrov p-i-d a požadovanej hodnoty (SV). Na zapnutie a vypnutie PID z tohto dialógu je možné zadať príkazy S7. Dostupné zapisovacie príkazy S7 nájdete v pomocníkovi dialógu Udalosti.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="24" />
+        <location filename="../help/s7_help.py" line="42" />
         <source>The Scan button opens a simple S7 scanner to search for data holding registers in the connected device.</source>
         <translation>Tlačidlo Hľadať otvorí jednoduchý skener S7 na vyhľadanie registrov s dátami v pripojenom zariadení.</translation>
     </message>
     <message>
-        <location filename="../help/s7_help.py" line="25" />
+        <location filename="../help/s7_help.py" line="43" />
         <source>Refer to the User Manual of your S7 device for information specific to the setup required for your device.</source>
         <translation>Informácie o potrebnom nastavení konkrétneho zariadenia S7 nájdete v jeho používateľskej príručke.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="14" />
+        <location filename="../help/eventannotations_help.py" line="32" />
         <source>EVENT ANNOTATIONS</source>
         <translation>ANOTÁCIE UDALOSTÍ</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Prefix Field</source>
         <translation>Pole s predponou</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="66" />
-        <location filename="../help/autosave_help.py" line="30" />
-        <location filename="../help/eventannotations_help.py" line="17" />
+        <location filename="../help/symbolic_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/eventannotations_help.py" line="35" />
         <source>Example</source>
         <translation>Príklad</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="18" />
+        <location filename="../help/eventannotations_help.py" line="36" />
         <source>The value of Event</source>
         <translation>Hodnota udalosti</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/eventannotations_help.py" line="19" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/eventannotations_help.py" line="37" />
         <source>ET value</source>
         <translation>Hodnota ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/eventannotations_help.py" line="20" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/eventannotations_help.py" line="38" />
         <source>BT value</source>
         <translation>Hodnota BT</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="21" />
+        <location filename="../help/eventannotations_help.py" line="39" />
         <source>The Description field of the Event</source>
         <translation>Pole Popis udalosti</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="22" />
+        <location filename="../help/eventannotations_help.py" line="40" />
         <source>The Type field of the Event</source>
         <translation>Pole Typ udalosti</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="23" />
+        <location filename="../help/eventannotations_help.py" line="41" />
         <source>The value of the Slider Unit for this Event</source>
         <translation>Jednotka posuvníka pre túto udalosť</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="24" />
+        <location filename="../help/eventannotations_help.py" line="42" />
         <source>Number of seconds before or after CHARGE 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10073,7 +10073,7 @@ Pred NÁSYPOM je záporný
 Zobrazí &amp;#39;*&amp;#39;, ak udalosť NÁSYP neexistuje</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="25" />
+        <location filename="../help/eventannotations_help.py" line="43" />
         <source>Time before or after CHARGE in min:sec 
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
@@ -10082,7 +10082,7 @@ Pred NÁSYPOM je záporný
 Zobrazí &amp;#39;*&amp;#39;, ak udalosť NÁSYP neexistuje</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="26" />
+        <location filename="../help/eventannotations_help.py" line="44" />
         <source>Number of seconds before or after FCs 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10093,7 +10093,7 @@ Pred 1. crackom záporná hodnota
 Zobrazí &amp;#39;*&amp;#39;, ak udalosť 1. crack neexistuje</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="27" />
+        <location filename="../help/eventannotations_help.py" line="45" />
         <source>Time after FCs in min:sec 
 Best used inside double quotes (see notes below) 
 Negative value before FCs 
@@ -10104,7 +10104,7 @@ Pred 1. crackom záporná hodnota
 Zobrazí &amp;#39;*&amp;#39;, ak udalosť 1. crack neexistuje</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="28" />
+        <location filename="../help/eventannotations_help.py" line="46" />
         <source>Number of seconds before FCs 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10115,7 +10115,7 @@ Len kladná hodnota
 Po 1. cracku alebo ak udalosť 1. crack neexistuje, zobrazí &amp;#39;*&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="29" />
+        <location filename="../help/eventannotations_help.py" line="47" />
         <source>Time before FCs  in min:sec 
 Best used inside single quotes or back ticks (see notes below) 
 Positive value only 
@@ -10126,142 +10126,142 @@ Len kladná hodnota
 Po 1. cracku alebo ak udalosť 1. crack neexistuje, zobrazí &amp;#39;*&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="30" />
+        <location filename="../help/eventannotations_help.py" line="48" />
         <source>Development time ratio (percent). Note: DTR=0 before FCs 
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</source>
         <translation>Podiel času vývoja (DTR, v percentách). Pozn.: pred 1. crackom je DTR=0 
 100*(t{Event}-t{FCs})/(t{FCs}-t{CHARGE})</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="31" />
+        <location filename="../help/eventannotations_help.py" line="49" />
         <source>The degree symbol</source>
         <translation>Symbol stupňa</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="32" />
+        <location filename="../help/eventannotations_help.py" line="50" />
         <source>Temperature mode (&amp;#39;C&amp;#39; or &amp;#39;F&amp;#39;)</source>
         <translation>Teplotný režim (&amp;#39;C&amp;#39; alebo &amp;#39;F&amp;#39;)</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="33" />
+        <location filename="../help/eventannotations_help.py" line="51" />
         <source>Degree symbol with Temperature mode</source>
         <translation>Symbol stupňa s teplotným režimom</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="34" />
+        <location filename="../help/eventannotations_help.py" line="52" />
         <source>ET RoR value
 Displays &amp;#39;--&amp;#39; when the RoR value is not available.</source>
         <translation>Hodnota RoR ET
 Zobrazí &amp;#39;--&amp;#39;, ak hodnota RoR nie je k dispozícii.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="35" />
+        <location filename="../help/eventannotations_help.py" line="53" />
         <source>BT RoR value
 Shows &amp;#39;--&amp;#39; when the RoR value Is not available.</source>
         <translation>Hodnota RoR BT
 Zobrazí &amp;#39;--&amp;#39;, ak hodnota RoR nie je k dispozícii.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="36" />
+        <location filename="../help/eventannotations_help.py" line="54" />
         <source>RoR units
 Shorthand for &amp;#39;~deg~mode/min&amp;#39;</source>
         <translation>Jednotky RoR
 Skratka pre &amp;#39;~deg~mode/min&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="37" />
+        <location filename="../help/eventannotations_help.py" line="55" />
         <source>ET RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>RoR ET s jednotkami
 Ak hodnota RoR nie je k dispozícii, pole sa skryje.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="38" />
+        <location filename="../help/eventannotations_help.py" line="56" />
         <source>BT RoR with units
 Field is hidden when the RoR value is not available.</source>
         <translation>RoR BT s jednotkami
 Ak hodnota RoR nie je k dispozícii, pole sa skryje.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="39" />
+        <location filename="../help/eventannotations_help.py" line="57" />
         <source>Quote symbol</source>
         <translation>Symbol úvodzoviek</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="40" />
+        <location filename="../help/eventannotations_help.py" line="58" />
         <source>Single quote symbol</source>
         <translation>Symbol jednoduchej úvodzovky</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="123" />
-        <location filename="../help/eventannotations_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="141" />
+        <location filename="../help/eventannotations_help.py" line="61" />
         <source>EXAMPLES</source>
         <translation>PRÍKLADY</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="47" />
+        <location filename="../help/eventannotations_help.py" line="65" />
         <source>Assumptions:  The event value is 50.  In the case of Gas the value 50 corresponds to either 5.0kPh or 50%.  
 For a sensory milestone (see notes above) the value 50 corresponds to the "Hay" aroma.</source>
         <translation>Predpoklady:  Hodnota udalosti je 50.  Pri plyne hodnota 50 zodpovedá buď 5.0kPh, alebo 50%.  
 Pri senzorickom míľniku (pozri poznámky vyššie) hodnota 50 zodpovedá aróme „Seno“.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Annotation Field</source>
         <translation>Pole anotácie</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="50" />
+        <location filename="../help/eventannotations_help.py" line="68" />
         <source>Displays</source>
         <translation>Zobrazí</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas ~E @~Y2~degmode</source>
         <translation>Plyn ~E @~Y2~degmode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="51" />
+        <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas 50 @340°F</source>
         <translation>Plyn 50 @340°F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas ~E% @~Y2~mode</source>
         <translation>Plyn ~E% @~Y2~mode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="52" />
+        <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas 50% @340F</source>
         <translation>Plyn 50% @340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas ~E/10kPh @~Y2~mode</source>
         <translation>Plyn ~E/10kPh @~Y2~mode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="53" />
+        <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas 5.0kPh @340F</source>
         <translation>Plyn 5.0kPh @340F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas ~E/10kPh @~Y2~mode and ~R2~degmin</source>
         <translation>Plyn ~E/10kPh @~Y2~mode a ~R2~degmin</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="54" />
+        <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas 5.0kPh @340F and 32.8°F/min</source>
         <translation>Plyn 5.0kPh @340F a 32.8°F/min</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</source>
         <translation>Plyn ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="55" />
+        <location filename="../help/eventannotations_help.py" line="73" />
         <source>Before FCs:
 Gas 50% @340 °F
 
@@ -10274,12 +10274,12 @@ Po 1. cracku:
 Plyn 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs sec before FCs`&amp;#39;"@~DTR% DTR"</source>
         <translation>Plyn ~E% &amp;#39;@~Y2 ~degmode`, ~preFCs s pred 1. crackom`&amp;#39;"@~DTR% DTR"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="56" />
+        <location filename="../help/eventannotations_help.py" line="74" />
         <source>More than 90 seconds before FCs:
 Gas 50% @340 °F
 
@@ -10298,52 +10298,52 @@ Po 1. cracku:
 Plyn 50% @12% DTR</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>{20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} @~Y2~degmode</source>
         <translation>{20Čerstvo pokosená tráva|50Seno|80Pečený chlieb|100Bod A} @~Y2~degmode</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="57" />
+        <location filename="../help/eventannotations_help.py" line="75" />
         <source>Hay @340 °F</source>
         <translation>Seno @340 °F</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="60" />
+        <location filename="../help/eventannotations_help.py" line="78" />
         <source>NOTES:</source>
         <translation>POZNÁMKY:</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="64" />
+        <location filename="../help/eventannotations_help.py" line="82" />
         <source>Event annotations apply only for &amp;#39;Step&amp;#39; and &amp;#39;Step+&amp;#39; Events settings</source>
         <translation>Anotácie udalostí platia len pre nastavenia udalostí &amp;#39;Krok&amp;#39; a &amp;#39;Krok+&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="65" />
+        <location filename="../help/eventannotations_help.py" line="83" />
         <source>Anything between double quotes " will show only after FCs. Example: "~E1 @~DTR%"</source>
         <translation>Všetko medzi dvojitými úvodzovkami " sa zobrazí až po 1. cracku. Príklad: "~E1 @~DTR%"</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="66" />
+        <location filename="../help/eventannotations_help.py" line="84" />
         <source>Anything between single quotes &amp;#39; will show only before FCs. Example: &amp;#39;~E1 @~degmode&amp;#39;</source>
         <translation>Všetko medzi jednoduchými úvodzovkami &amp;#39; sa zobrazí len pred 1. crackom. Príklad: &amp;#39;~E1 @~degmode&amp;#39;</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="67" />
+        <location filename="../help/eventannotations_help.py" line="85" />
         <source>Anything between back ticks ` will show only within 90 seconds before FCs. Example: `~E1 `FCs~dFCs sec`</source>
         <translation>Všetko medzi obrátenými apostrofmi ` sa zobrazí len v posledných 90 sekundách pred 1. crackom. Príklad: `~E1 `FCs~dFCs s`</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="68" />
+        <location filename="../help/eventannotations_help.py" line="86" />
         <source>When combining back ticks with single or double quotes the back ticks should be inside the quotes.</source>
         <translation>Pri kombinovaní obrátených apostrofov s jednoduchými alebo dvojitými úvodzovkami musia byť obrátené apostrofy vo vnútri úvodzoviek.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="69" />
+        <location filename="../help/eventannotations_help.py" line="87" />
         <source>Background event annotations can be seen during a roast when &amp;#39;Annotations&amp;#39; is checked in the Profile Background window.</source>
         <translation>Anotácie udalostí pozadia sú počas praženia viditeľné, ak je v okne Profil na pozadí zaškrtnuté &amp;#39;Anotácie&amp;#39;.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="70" />
+        <location filename="../help/eventannotations_help.py" line="88" />
         <source>Simple scaling of the event value is possible. Use a single math operator (&amp;#39;*&amp;#39;, &amp;#39;/&amp;#39;, &amp;#39;+&amp;#39; or &amp;#39;-&amp;#39;) immediately following the field name "E". For example: 
 &amp;#39;~E/10&amp;#39; will divide the E value by 10. 
 &amp;#39;~E+5&amp;#39; adds 5 to the the value of E.</source>
@@ -10352,7 +10352,7 @@ Plyn 50% @12% DTR</translation>
 &amp;#39;~E+5&amp;#39; pripočíta k hodnote E číslo 5.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="71" />
+        <location filename="../help/eventannotations_help.py" line="89" />
         <source>Another style of annotations allows to replace an event&amp;#39;s numeric value with a text string, known as a nominal value. One example where this can be useful is when an event is used to record sensory milestones. The value 20 might be used for &amp;#39;Fresh Cut Grass&amp;#39; aroma, 50 for &amp;#39;Hay&amp;#39;, 80 for &amp;#39;Baking Bread&amp;#39;, and 100 to represent the &amp;#39;A Point&amp;#39;.  
 
 This form of annotation must be enclosed in curly brackets &amp;#39;{}&amp;#39;. Entries are numeric values immediately followed by their nominal representation text.  Entries are separated by the vertical bar &amp;#39;|&amp;#39;. The following Annotation string implements this example.   
@@ -10367,17 +10367,17 @@ Takáto anotácia musí byť uzavretá v zložených zátvorkách &amp;#39;{}&am
 Ak sa hodnota udalosti nezhoduje so žiadnou hodnotou v definícii anotácie, vráti sa prázdny reťazec.  V príklade vyššie vráti hodnota udalosti 30 prázdny reťazec.  Najjednoduchšie zabezpečíte zhodu hodnôt použitím vlastných tlačidiel pre danú udalosť.</translation>
     </message>
     <message>
-        <location filename="../help/eventannotations_help.py" line="72" />
+        <location filename="../help/eventannotations_help.py" line="90" />
         <source>When annotations overlap to the point they can not be read, try reducing the value of the &amp;#39;Allowed Annotation Overlap&amp;#39; found on the Annotations configuration page.  The default value for this setting is 100%.</source>
         <translation>Ak sa anotácie prekrývajú natoľko, že sa nedajú prečítať, skúste znížiť hodnotu &amp;#39;Povolené prekrytie anotácií&amp;#39; na stránke nastavení anotácií.  Predvolená hodnota je 100%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="14" />
+        <location filename="../help/energy_help.py" line="32" />
         <source>Energy and CO2 Calculator</source>
         <translation>Kalkulačka energie a CO2</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>The Energy tab displays a roast&amp;#39;s energy consumption.   CO2 emissions are also calculated to monitor the impact of the roasting operation.  Settings must be made for each energy load.  Loads are the main burners, motors and blowers, and an afterburner if one is used.  The energy used for pre-heating, between batch, and roaster cooling protocols are included in the calculations, and settings are available for them as well.
 
 Note that pre-heating and roaster cooling energy values are applied to the first roast of a roasting session.  Between batch energies are applied to every roast except the first.  Tick the "Between batches after Pre-Heating box to apply the between batch value to the first roast.
@@ -10390,112 +10390,112 @@ Energia na predohrev a chladenie pražičky sa započíta do prvého praženia v
 Podľa krokov nižšie nastavte energetické vstupy pražičky a dopaľovača.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="18" />
+        <location filename="../help/energy_help.py" line="36" />
         <source>Blank entries  are the same as a zero entry.  Negative values are not allowed.</source>
         <translation>Prázdne položky sa rovnajú nule.  Záporné hodnoty nie sú povolené.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="22" />
+        <location filename="../help/energy_help.py" line="40" />
         <source>Once you set up the Loads sub-tab and the Protocols sub-tab, it is a good idea to click "Save Defaults" on both  sub-tabs (they are saved separately).  When loading a profile with existing energy values, the profile settings will be read and will overwrite the values on the Loads and Profiles sub-tabs.  Having them saved as defaults allow for them to be quickly restored by clicking "Restore Defaults" on each sub-tab.</source>
         <translation>Po nastavení podkarty Spotrebiče a podkarty Protokoly je vhodné kliknúť na oboch podkartách na „Uložiť predvolené“ (ukladajú sa samostatne).  Pri načítaní profilu s existujúcimi hodnotami energie sa načítajú nastavenia z profilu a prepíšu hodnoty na podkartách Spotrebiče a Protokoly.  Ak ich máte uložené ako predvolené, rýchlo ich obnovíte kliknutím na „Obnoviť predvolené“ na každej podkarte.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="25" />
+        <location filename="../help/energy_help.py" line="43" />
         <source>1. Details Sub-Tab</source>
         <translation>1. Podkarta Podrobnosti</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="29" />
+        <location filename="../help/energy_help.py" line="47" />
         <source>This sub-tab shows a detailed table of the energy consumption and CO2 production data for the roast.  The values in this table are based on current Profile and the settings made on the Loads and Protocols sub-tabs.  Columns may be sorted by clicking on the column title.  To return to original sort click on the &amp;#39;Kind&amp;#39; column title.</source>
         <translation>Táto podkarta zobrazuje podrobnú tabuľku spotreby energie a produkcie CO2 pre praženie.  Hodnoty v tabuľke vychádzajú z aktuálneho profilu a z nastavení na podkartách Spotrebiče a Protokoly.  Stĺpce je možné zoradiť kliknutím na nadpis stĺpca.  Pôvodné zoradenie obnovíte kliknutím na nadpis stĺpca &amp;#39;Druh&amp;#39;.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Results in</source>
         <translation>Výsledky v</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="33" />
+        <location filename="../help/energy_help.py" line="51" />
         <source>Choose the energy units for the summary displays and the Details sub-tab.</source>
         <translation>Zvoľte energetické jednotky pre súhrnné zobrazenie a podkartu Podrobnosti.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="36" />
+        <location filename="../help/energy_help.py" line="54" />
         <source>2. Loads Sub-Tab</source>
         <translation>2. Podkarta Spotrebiče</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Begin by making entries on the Loads sub-tab  to define the sources of energy used by this roast. It might be a good idea to save those settings as defaults to be used to calculate the energy consumption of future roasts</source>
         <translation>Začnite zadaním údajov na podkarte Spotrebiče, ktoré definujú zdroje energie použité pri tomto pražení. Je vhodné uložiť tieto nastavenia ako predvolené, aby sa použili na výpočet spotreby energie budúcich pražení</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Power ratings for up to four energy loads may be entered.  Loads will be the main burners or heaters, motors and blowers, and the afterburner if one is used.  Enter one load per line.  Motors and blowers that run continuously may be aggregated and entered as one load.</source>
         <translation>Zadať je možné menovitý výkon až štyroch spotrebičov.  Spotrebiče sú hlavné horáky alebo ohrievače, motory a ventilátory a prípadne dopaľovač.  Zadajte jeden spotrebič na riadok.  Motory a ventilátory, ktoré bežia nepretržite, je možné zlúčiť a zadať ako jeden spotrebič.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Loads are assumed to run continuously. Variable loads, such as the main burner setting, can be recorded in Artisan using one of the four special events.  The settings can be captured from a button, slider or in some cases read directly from the roaster.  The load setup allows linking a load to one of these events.  The energy calculator will then determine the setting percentage and the duration of the setting to calculate the energy consumed.</source>
         <translation>Predpokladá sa, že spotrebiče bežia nepretržite. Premenlivé zaťaženie, napríklad nastavenie hlavného horáka, je možné v Artisane zaznamenávať pomocou jednej zo štyroch špeciálnych udalostí.  Nastavenie sa dá zachytiť tlačidlom, posuvníkom alebo v niektorých prípadoch čítať priamo z pražičky.  Nastavenie spotrebiča umožňuje prepojiť spotrebič s jednou z týchto udalostí.  Kalkulačka energie potom z percenta nastavenia a jeho trvania vypočíta spotrebovanú energiu.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Burner entries require knowing the power rating of the burner.  Roasting machine manufacturer&amp;#39;s typically provide this information.  If this information can not be found for your machine this table provides approximate values based on roaster capacities.  https://docs.artisan.tools/desktop/resources/ratings/</source>
         <translation>Zadávanie údajov o horákoch vyžaduje znalosť menovitého výkonu horáka. Tieto informácie zvyčajne poskytujú výrobcovia pražiacich strojov. Ak tieto informácie pre váš stroj nie je možné nájsť, táto tabuľka obsahuje približné hodnoty na základe kapacít pražiacich strojov. https://docs.artisan.tools/desktop/resources/ratings/</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy Meters</source>
         <translation>Elektromery a plynomery</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Artisan allows the direct reading of 2 energy meters to support the use of measured energy consumption values in place of estimated values defined by the Loads. These energy meters could measure gas or electricity. As an energy meter the instantaneous power reading must be accumulated over a period of time.  Energy readings are typically in kWh or BTU, though other units are supported.  Artisan will use the Meter reading at the start of recording and end of recording to calculate energy consumption for the roast batch.  Intermediate reads at major roast events are also used in presenting phase energy consumption.</source>
         <translation>Artisan umožňuje priamo čítať 2 merače energie, takže namiesto odhadovaných hodnôt zo Spotrebičov môžete použiť skutočne nameranú spotrebu. Merače môžu merať plyn alebo elektrinu. Merač energie musí okamžitý výkon akumulovať za určité obdobie.  Hodnoty energie sú zvyčajne v kWh alebo BTU, podporované sú však aj iné jednotky.  Artisan použije stav merača na začiatku a na konci záznamu na výpočet spotreby energie várky.  Priebežné odčítania pri hlavných udalostiach praženia sa používajú na zobrazenie spotreby energie v jednotlivých fázach.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="40" />
+        <location filename="../help/energy_help.py" line="58" />
         <source>Energy meter data must be recorded in an Extra Device (Config&gt;&gt; Devices&gt;&gt; Extra devices tab).  The Extra Device is then used as the Source for the meter in the Energy tab.  Connectivity to the meter is typically via MODBUS. Some devices, like the YoctoWatt, have direct connection support in Artisan.  The data recorded in the Extra Device must be scaled to one of the units supported in the Energy tab such as kWh, BTU, kJ, kCal or therms (thm).  For instance, an electricity meter that returns energy readings in Wh that must be scaled to kWh buy using the symbolic equation "x/1000".</source>
         <translation>Dáta merača energie sa musia zaznamenávať do ďalšieho zariadenia (Nastavenia&gt;&gt; Zariadenia&gt;&gt; karta Ďalšie zariadenia).  Toto ďalšie zariadenie sa potom použije ako zdroj merača na karte Energia.  Pripojenie k meraču je zvyčajne cez MODBUS. Niektoré zariadenia, napr. YoctoWatt, majú v Artisane podporu priameho pripojenia.  Dáta zaznamenané v ďalšom zariadení musia byť prepočítané na niektorú z jednotiek podporovaných na karte Energia, napr. kWh, BTU, kJ, kCal alebo therm (thm).  Napríklad elektromer, ktorý vracia hodnoty v Wh, treba prepočítať na kWh symbolickým vzorcom "x/1000".</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Label</source>
         <translation>Popis</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="44" />
+        <location filename="../help/energy_help.py" line="62" />
         <source>Enter your personal description for this burner.  Examples are &amp;#39;Main&amp;#39; and &amp;#39;Afterburner&amp;#39;.</source>
         <translation>Zadajte vlastný popis tohto horáka.  Napríklad &amp;#39;Hlavný&amp;#39; alebo &amp;#39;Dopaľovač&amp;#39;.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>Rating</source>
         <translation>Výkon</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="45" />
+        <location filename="../help/energy_help.py" line="63" />
         <source>This is the power rating of the load.  Choose the units in the next column.</source>
         <translation>Menovitý výkon spotrebiča.  Jednotky zvoľte v ďalšom stĺpci.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="46" />
+        <location filename="../help/energy_help.py" line="64" />
         <source>Select the appropriate power unit. Some manufacturers incorrectly use BTU.  In that case use BTU/h for the unit.</source>
         <translation>Zvoľte vhodnú jednotku výkonu. Niektorí výrobcovia nesprávne uvádzajú BTU.  V takom prípade zvoľte jednotku BTU/h.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Fuel</source>
         <translation>Palivo</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="47" />
+        <location filename="../help/energy_help.py" line="65" />
         <source>Select the type of fuel used by this load  &amp;#39;Elec&amp;#39; is assumed to be electricity generated from dirty coal.  There is a setting below to adjust for renewable clean energy sources.</source>
         <translation>Zvoľte typ paliva tohto spotrebiča.  Pri &amp;#39;Elektr.&amp;#39; sa predpokladá elektrina vyrobená z uhlia.  Nižšie je nastavenie na zohľadnenie obnoviteľných čistých zdrojov energie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="48" />
+        <location filename="../help/energy_help.py" line="66" />
         <source>Special Events are often used to record load settings, such as a burner setting, in the roast profile.  Select the Event that corresponds to the load setting here.  
 
 When blank the load is assumed to be at a constant setting, which is the percent &amp;#39;Value 100%&amp;#39; multiplied by the rating.  A 10 kW load at &amp;#39;100% Value&amp;#39;= 60 would thus be 10 kW * 60% = 6 kW. Continuous loads are typically motors and blowers and the afterburner.</source>
@@ -10504,150 +10504,150 @@ When blank the load is assumed to be at a constant setting, which is the percent
 Ak je prázdne, predpokladá sa konštantné nastavenie spotrebiča, ktoré sa rovná percentu &amp;#39;Hodnota 100%&amp;#39; vynásobenému výkonom.  Spotrebič 10 kW pri &amp;#39;Hodnota 100%&amp;#39;= 60 má teda 10 kW * 60% = 6 kW. Konštantné spotrebiče sú zvyčajne motory, ventilátory a dopaľovač.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>Pressure %</source>
         <translation>Tlak %</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="49" />
+        <location filename="../help/energy_help.py" line="67" />
         <source>For gas loads tick this box when  the readings are made in units of pressure.  Some roasters and some controllers provide readings in heat energy.  When the readings are made in heat energy leave this box unticked.</source>
         <translation>Pri plynových spotrebičoch zaškrtnite, ak sú hodnoty v jednotkách tlaku.  Niektoré pražičky a regulátory poskytujú hodnoty v tepelnej energii.  Ak sú hodnoty v tepelnej energii, nechajte nezaškrtnuté.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>Value 0%</source>
         <translation>Hodnota 0%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="50" />
+        <location filename="../help/energy_help.py" line="68" />
         <source>When an Event is selected in the previous column this value can be set to match the 0% burner setting to the event setting.  In most cases a 0 Event value will correspond to the 0% load setting.</source>
         <translation>Ak je v predchádzajúcom stĺpci zvolená udalosť, touto hodnotou môžete priradiť nastavenie horáka 0% k hodnote udalosti.  Vo väčšine prípadov hodnota udalosti 0 zodpovedá nastaveniu spotrebiča 0%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>Value 100%</source>
         <translation>Hodnota 100%</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="51" />
+        <location filename="../help/energy_help.py" line="69" />
         <source>When an Event is selected this value can be set to match the 100% load setting to the event setting.  This is useful when the 100% load setting is recorded as a different number in the Event.  For instance, maybe the burner event is recorded as 10x the kPa reading on the gas manometer.  An event value of 35 is recoded to signify 3.5 kPa, which is 50% pressure.  If the 100% burner setting corresponds to 7 kPa then the &amp;#39;Value 100%&amp;#39; should be set to 70, which is 7 * 10  = 70.  Thus 3.5 kPa will be seen by he energy calculator as 50%.  For pressure readings be sure to tick the Pressure box.  Heat energy readings are normally 0%-100% and do not require any adjustment to this  setting.</source>
         <translation>Ak je zvolená udalosť, touto hodnotou môžete priradiť nastavenie spotrebiča 100% k hodnote udalosti.  Hodí sa to vtedy, keď sa nastavenie 100% zaznamenáva v udalosti ako iné číslo.  Napríklad udalosť horáka sa môže zaznamenávať ako 10-násobok hodnoty v kPa na plynovom manometri.  Hodnota udalosti 35 teda znamená 3.5 kPa, čo je 50% tlaku.  Ak nastavenie horáka 100% zodpovedá 7 kPa, &amp;#39;Hodnota 100%&amp;#39; by mala byť 70, teda 7 * 10  = 70.  Kalkulačka energie potom chápe 3.5 kPa ako 50%.  Pri hodnotách tlaku nezabudnite zaškrtnúť políčko Tlak.  Hodnoty tepelnej energie sú zvyčajne 0%-100% a toto nastavenie nevyžadujú upravovať.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>Meter Label</source>
         <translation>Popis merača</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="52" />
+        <location filename="../help/energy_help.py" line="70" />
         <source>A user defined label for the meter.</source>
         <translation>Vlastný popis merača.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>Meter Unit</source>
         <translation>Jednotka merača</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="53" />
+        <location filename="../help/energy_help.py" line="71" />
         <source>The energy unit for the data read from the Extra Device.</source>
         <translation>Energetická jednotka dát načítaných z ďalšieho zariadenia.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>Meter Type</source>
         <translation>Typ merača</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="54" />
+        <location filename="../help/energy_help.py" line="72" />
         <source>The type of fuel measured by this meter.</source>
         <translation>Typ paliva meraného týmto meračom.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>Meter Source</source>
         <translation>Zdroj merača</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="55" />
+        <location filename="../help/energy_help.py" line="73" />
         <source>The Extra Device holding the scaled energy data.</source>
         <translation>Ďalšie zariadenie s prepočítanými dátami energie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>Electric Energy Mix</source>
         <translation>Energetický mix elektriny</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="56" />
+        <location filename="../help/energy_help.py" line="74" />
         <source>This setting allows to set a mix of renewable energy that sources the electric loads.  0% assumes all the energy comes from burning dirty coal and maximizes the CO2 in the calculations.  100% assumes the energy comes only from renewable sources with no CO2 produced.</source>
         <translation>Toto nastavenie určuje podiel obnoviteľnej energie, z ktorej pochádza elektrina pre elektrické spotrebiče.  0% predpokladá, že všetka energia pochádza zo spaľovania uhlia, čo maximalizuje CO2 vo výpočtoch.  100% predpokladá, že energia pochádza výlučne z obnoviteľných zdrojov bez produkcie CO2.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>Gas Energy Mix</source>
         <translation>Energetický mix plynu</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="57" />
+        <location filename="../help/energy_help.py" line="75" />
         <source>This setting allows to set a mix of bio gas in the NG source.  0% thus means no bio gas.  100% bio gas is estimated to reduce GHG emissions by approximately 24%.</source>
         <translation>Toto nastavenie určuje podiel bioplynu v zemnom plyne.  0% teda znamená žiadny bioplyn.  100% bioplyn podľa odhadov znižuje emisie skleníkových plynov približne o 24%.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="95" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Save Defaults</source>
         <translation>Uložiť predvolené</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="58" />
+        <location filename="../help/energy_help.py" line="76" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later. The default values will be stored when saving settings (Help&gt;Save Settings) to a file.</source>
         <translation>Uloží aktuálne nastavenia tejto podkarty ako predvolené na neskoršie použitie. Predvolené hodnoty sa uložia pri ukladaní nastavení do súboru (Pomocník&gt;Uložiť nastavenia).</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Restore Defaults</source>
         <translation>Obnoviť predvolené</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="78" />
-        <location filename="../help/energy_help.py" line="59" />
+        <location filename="../help/energy_help.py" line="96" />
+        <location filename="../help/energy_help.py" line="77" />
         <source>Overwrites the values on this sub-tab with those stored as the defaults.  When a profile with energy settings is opened, the values on this tab will be read from the profile.   They will be overwritten when clicking Restore Defaults.</source>
         <translation>Prepíše hodnoty na tejto podkarte hodnotami uloženými ako predvolené.  Pri otvorení profilu s nastaveniami energie sa hodnoty na tejto karte načítajú z profilu.   Kliknutím na Obnoviť predvolené sa prepíšu.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="62" />
+        <location filename="../help/energy_help.py" line="80" />
         <source>3. Protocol Sub-Tab</source>
         <translation>3. Podkarta Protokol</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Protocol settings allow including Pre-Heating, Between Batch (BBP) and Cooling protocol energy consumption.  There are two ways to specify these values.  The first assumes a constant load setting for a defined period of time.  An example for pre-heating is to set a Duration of 45:00 (45 minutes) at 30% Burner setting.  Percentages must be entered with the percent sign (30%).  When a percentage is entered  a corresponding Duration must be entered.</source>
         <translation>Nastavenia protokolov umožňujú započítať spotrebu energie na predohrev, medzi várkami (BBP) a na chladenie.  Hodnoty je možné zadať dvoma spôsobmi.  Prvý predpokladá konštantné nastavenie spotrebiča počas určeného času.  Príklad pre predohrev: Trvanie 45:00 (45 minút) pri nastavení horáka 30%.  Percentá je potrebné zadať so znakom percent (30%).  Pri zadaní percent je potrebné zadať aj príslušné Trvanie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The second type of entry is a "measured" energy value.  This can be any value greater than 1.0.  Artisan can inspect the open profile to determine energy values for each Load that is associated with an Event on the Loads sub-tab.  Click the [...] button for each Protocol to auto fill the Measured Energy fields.   The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Druhým typom je „nameraná“ hodnota energie.  Môže to byť ľubovoľná hodnota väčšia ako 1.0.  Artisan dokáže z otvoreného profilu zistiť hodnoty energie pre každý spotrebič, ktorý je na podkarte Spotrebiče priradený k udalosti.  Kliknutím na tlačidlo [...] pri každom protokole sa polia Nameraná energia vyplnia automaticky.   Artisan meria predohrev a energiu medzi várkami od začiatku profilu po NÁSYP.  Ak udalosť NÁSYP neexistuje, meria sa od začiatku po koniec profilu.  Hodnoty namerané pre predohrev a medzi várkami sú teda rovnaké.  Dbajte na to, aby ste na zadanie oboch hodnôt nepoužili ten istý profil.  Energia na chladenie sa meria od VÝSYPU po koniec profilu.  Ak udalosť VÝSYP neexistuje, meranie začína pri NÁSYPE.  Ak neexistuje ani udalosť NÁSYP, meria sa od začiatku po koniec profilu.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>To use the Artisan energy measurement feature you will need to record one or more profiles that include the protocol of interest.  For example, to measure the Pre-Heating energy, START recording when the roaster is turned on.  Let Artisan record the entire pre-heating procedure.  At the end of the pre-heating you can either STOP recording the profile or go forward with the roast.  The CHARGE event will mark the end of pre-heating when Artisan measures the pre-heat energy.  Similarly a Between Batches protocol can be recorded with START followed by a normal roast.  A Cooling protocol would be captured by not turning the Artisan recording OFF until the roaster is fully cooled.</source>
         <translation>Ak chcete použiť meranie energie v Artisane, musíte zaznamenať jeden alebo viac profilov, ktoré obsahujú príslušný protokol.  Napríklad na meranie energie predohrevu spustite záznam (ŠTART) pri zapnutí pražičky.  Nechajte Artisan zaznamenať celý predohrev.  Na konci predohrevu môžete záznam profilu zastaviť alebo pokračovať v pražení.  Udalosť NÁSYP označí koniec predohrevu, keď Artisan meria energiu predohrevu.  Podobne je možné zaznamenať protokol medzi várkami: ŠTART a po ňom bežné praženie.  Protokol chladenia zachytíte tak, že záznam v Artisane nevypnete (VYP), kým pražička úplne nevychladne.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="66" />
+        <location filename="../help/energy_help.py" line="84" />
         <source>The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
         <translation>Artisan meria predohrev a energiu medzi várkami od začiatku profilu po NÁSYP.  Ak udalosť NÁSYP neexistuje, meria sa od začiatku po koniec profilu.  Hodnoty namerané pre predohrev a medzi várkami sú teda rovnaké.  Dbajte na to, aby ste na zadanie oboch hodnôt nepoužili ten istý profil.  Energia na chladenie sa meria od VÝSYPU po koniec profilu.  Ak udalosť VÝSYP neexistuje, meranie začína pri NÁSYPE.  Ak neexistuje ani udalosť NÁSYP, meria sa od začiatku po koniec profilu.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>Pre-Heating</source>
         <translation>Predohrev</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="70" />
+        <location filename="../help/energy_help.py" line="88" />
         <source>This row sets the values for pre-heating energy.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10656,12 +10656,12 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Energia na predohrev sa započíta len do prvej várky pražiacej relácie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>Between Batches</source>
         <translation>Medzi várkami</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="71" />
+        <location filename="../help/energy_help.py" line="89" />
         <source>This row sets the values for between batches protocol for the roasting session.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Between Batches energy is applied to each batch of the roasting session, except the first batch.  Tick the &amp;#39;Between Batches after Pre-Heating&amp;#39; box to apply Between Batches energies to the first batch of the session too.</source>
@@ -10670,12 +10670,12 @@ Between Batches energy is applied to each batch of the roasting session, except 
 Energia medzi várkami sa započíta do každej várky pražiacej relácie okrem prvej.  Zaškrtnutím políčka &amp;#39;Medzi várkami po predohreve&amp;#39; sa energia medzi várkami započíta aj do prvej várky relácie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>Cooling</source>
         <translation>Chladenie</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="72" />
+        <location filename="../help/energy_help.py" line="90" />
         <source>This row sets the values for the energy used for cooling.  Most common loads are motors and blowers that consume energy during the roaster cool down period.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Pre-Heating energy is applied only to the first batch of a roasting session.</source>
@@ -10684,1143 +10684,1143 @@ Pre-Heating energy is applied only to the first batch of a roasting session.</so
 Energia na predohrev sa započíta len do prvej várky pražiacej relácie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>Duration</source>
         <translation>Trvanie</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="73" />
+        <location filename="../help/energy_help.py" line="91" />
         <source>The length (mm:ss) of protocol.  It is used with a burner&amp;#39;s percentage setting to calculate the energy consumed  by that burner.  When a percentage entry is made for the burner, the Duration field must be set.</source>
         <translation>Dĺžka (mm:ss) protokolu.  Spolu s percentuálnym nastavením horáka sa používa na výpočet energie spotrebovanej horákom.  Ak je pre horák zadané percento, musí byť vyplnené pole Trvanie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>Measured Energy or Output %</source>
         <translation>Nameraná energia alebo výkon %</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="74" />
+        <location filename="../help/energy_help.py" line="92" />
         <source>The value is either the measured energy for the protocol or the burner constant percentage setting for the length of the Duration field.</source>
         <translation>Hodnota je buď nameraná energia protokolu, alebo konštantné percentuálne nastavenie horáka počas doby v poli Trvanie.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Measure Profile [...]</source>
         <translation>Merať profil [...]</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="75" />
+        <location filename="../help/energy_help.py" line="93" />
         <source>Energy is measured from the open profile for each load where an event is specified on the Loads tab.  Click OK to auto fill in the associated Measured Energy field.</source>
         <translation>Energia sa meria z otvoreného profilu pre každý spotrebič, ktorý má na karte Spotrebiče zadanú udalosť.  Kliknutím na OK sa príslušné pole Nameraná energia vyplní automaticky.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>Between Batches after Pre-Heating</source>
         <translation>Medzi várkami po predohreve</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="76" />
+        <location filename="../help/energy_help.py" line="94" />
         <source>This box should be ticked when a Between Batches protocol run is done after the Pre-heating and before the roast.</source>
         <translation>Zaškrtnite, ak sa protokol medzi várkami vykonáva po predohreve a pred pražením.</translation>
     </message>
     <message>
-        <location filename="../help/energy_help.py" line="77" />
+        <location filename="../help/energy_help.py" line="95" />
         <source>Stores the current settings on this sub-tab as defaults to be recalled later.  The default values will be stored when saving settings (Help&gt;Save Settings) to a file.  </source>
         <translation>Uloží aktuálne nastavenia tejto podkarty ako predvolené na neskoršie použitie.  Predvolené hodnoty sa uložia pri ukladaní nastavení do súboru (Pomocník&gt;Uložiť nastavenia).  </translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="14" />
+        <location filename="../help/autosave_help.py" line="32" />
         <source>AUTOSAVE DIALOG</source>
         <translation>DIALÓG AUTOMATICKÉHO UKLADANIA</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="17" />
+        <location filename="../help/autosave_help.py" line="35" />
         <source>Dialog Field</source>
         <translation>Pole dialógu</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Autosave [a]</source>
         <translation>Automatické ukladanie [a]</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="18" />
+        <location filename="../help/autosave_help.py" line="36" />
         <source>Turn Autosave ON or OFF.  When sampling, the keyboard &amp;#39;a&amp;#39; will save the profile at that moment.
 NOTE: Files with the same file name will be silently overwritten.  Use ~currdatetime in the file name prefix to get unique file names.</source>
         <translation>Zapne alebo vypne automatické ukladanie.  Počas vzorkovania sa stlačením klávesu &amp;#39;a&amp;#39; profil v tej chvíli uloží.
 POZN.: Súbory s rovnakým názvom sa bez upozornenia prepíšu.  Na jedinečné názvy súborov použite v predpone názvu ~currdatetime.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>Add to recent file list</source>
         <translation>Pridať do zoznamu posledných súborov</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="19" />
+        <location filename="../help/autosave_help.py" line="37" />
         <source>When checked, Autosaved files will be added to the Files&gt;&gt; Open Recent files list.</source>
         <translation>Ak je zaškrtnuté, automaticky uložené súbory sa pridajú do zoznamu Súbor&gt;&gt; Otvoriť nedávne.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>File Name Prefix</source>
         <translation>Predpona názvu súboru</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="20" />
+        <location filename="../help/autosave_help.py" line="38" />
         <source>Defines the file name to use for Autosave.  See the Autosave Fields section below.</source>
         <translation>Určuje názov súboru pre automatické ukladanie.  Pozri časť Polia automatického ukladania nižšie.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Preview:</source>
         <translation>Náhľad:</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="21" />
+        <location filename="../help/autosave_help.py" line="39" />
         <source>Shows an example of the file name based on the File Name Prefix field.
 A &amp;#39;While Recording:&amp;#39; example will also be shown if the file name will be different when the scope is sampling.</source>
         <translation>Zobrazí príklad názvu súboru podľa poľa Predpona názvu súboru.
 Ak sa názov súboru počas vzorkovania líši, zobrazí sa aj príklad &amp;#39;Počas záznamu:&amp;#39;.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Path</source>
         <translation>Cesta</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="22" />
+        <location filename="../help/autosave_help.py" line="40" />
         <source>Where to store the Autosaved files.</source>
         <translation>Kam ukladať automaticky uložené súbory.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Save Also</source>
         <translation>Uložiť aj</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="23" />
+        <location filename="../help/autosave_help.py" line="41" />
         <source>Allows to save an additional file.  Choose the file type from the pull-down menu.</source>
         <translation>Umožňuje uložiť ďalší súbor.  Typ súboru zvoľte z rozbaľovacej ponuky.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="24" />
+        <location filename="../help/autosave_help.py" line="42" />
         <source>Where to store the additional files.</source>
         <translation>Kam ukladať ďalšie súbory.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="27" />
+        <location filename="../help/autosave_help.py" line="45" />
         <source>AUTOSAVE FIELDS</source>
         <translation>POLIA AUTOMATICKÉHO UKLADANIA</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="31" />
+        <location filename="../help/autosave_help.py" line="49" />
         <source>The batch prefix set in Config&gt;Batch&gt;Prefix</source>
         <translation>Predpona várky nastavená v Nastavenia&gt;Várka&gt;Predpona</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="32" />
+        <location filename="../help/autosave_help.py" line="50" />
         <source>The current batch number</source>
         <translation>Aktuálne číslo várky</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="33" />
+        <location filename="../help/autosave_help.py" line="51" />
         <source>Same as "~batchprefix~batchnum"</source>
         <translation>Rovnaké ako "~batchprefix~batchnum"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="34" />
+        <location filename="../help/autosave_help.py" line="52" />
         <source>The current batch position, or "Roast of the Day"</source>
         <translation>Aktuálne poradie várky alebo „Praženie dňa“</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="35" />
+        <location filename="../help/autosave_help.py" line="53" />
         <source>Same as Batch field in Roast Properties
 "~batchprefix~batchnum (~batchposition)"</source>
         <translation>Rovnaké ako pole Várka vo Vlastnostiach praženia
 "~batchprefix~batchnum (~batchposition)"</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="36" />
+        <location filename="../help/autosave_help.py" line="54" />
         <source>From Roast&gt;Properties&gt;Title</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Názov</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="37" />
+        <location filename="../help/autosave_help.py" line="55" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Beans field.
 From Roast&gt;Properties&gt;Beans</source>
         <translation>Nahraďte „nn“ číslom 10, 15, 20, 25 alebo 30, aby sa zobrazilo prvých „nn“ znakov poľa Káva.
 Z Praženie&gt;Vlastnosti&gt;Káva</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="38" />
+        <location filename="../help/autosave_help.py" line="56" />
         <source>The entire first line From Roast&gt;Properties&gt;Beans</source>
         <translation>Celý prvý riadok z Praženie&gt;Vlastnosti&gt;Káva</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="39" />
+        <location filename="../help/autosave_help.py" line="57" />
         <source>Roast date in format yy-MM-dd</source>
         <translation>Dátum praženia vo formáte yy-MM-dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="40" />
+        <location filename="../help/autosave_help.py" line="58" />
         <source>Roast date in format yyyy-MM-dd</source>
         <translation>Dátum praženia vo formáte yyyy-MM-dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="41" />
+        <location filename="../help/autosave_help.py" line="59" />
         <source>Roast time in format hhmm</source>
         <translation>Čas praženia vo formáte hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="42" />
+        <location filename="../help/autosave_help.py" line="60" />
         <source>Roast date and time in format yy-MM-dd_hhmm</source>
         <translation>Dátum a čas praženia vo formáte yy-MM-dd_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="43" />
+        <location filename="../help/autosave_help.py" line="61" />
         <source>Roast date and time in format yyyy-MM-dd_hhmm</source>
         <translation>Dátum a čas praženia vo formáte yyyy-MM-dd_hhmm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="44" />
+        <location filename="../help/autosave_help.py" line="62" />
         <source>Roast year in format yyyy</source>
         <translation>Rok praženia vo formáte yyyy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="45" />
+        <location filename="../help/autosave_help.py" line="63" />
         <source>Roast year in format yy</source>
         <translation>Rok praženia vo formáte yy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="46" />
+        <location filename="../help/autosave_help.py" line="64" />
         <source>Roast month in format MMM (localized)</source>
         <translation>Mesiac praženia vo formáte MMM (lokalizovaný)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="47" />
+        <location filename="../help/autosave_help.py" line="65" />
         <source>Roast month in format MM</source>
         <translation>Mesiac praženia vo formáte MM</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="48" />
+        <location filename="../help/autosave_help.py" line="66" />
         <source>Roast day in format ddd (localized)</source>
         <translation>Deň praženia vo formáte ddd (lokalizovaný)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="49" />
+        <location filename="../help/autosave_help.py" line="67" />
         <source>Roast day in format dd</source>
         <translation>Deň praženia vo formáte dd</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="50" />
+        <location filename="../help/autosave_help.py" line="68" />
         <source>Roast hour in format hh</source>
         <translation>Hodina praženia vo formáte hh</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="51" />
+        <location filename="../help/autosave_help.py" line="69" />
         <source>Roast minute in format mm</source>
         <translation>Minúta praženia vo formáte mm</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="52" />
+        <location filename="../help/autosave_help.py" line="70" />
         <source>Current date and time with seconds in format yy-MM-dd_hhmmss. Not the same as roast time.</source>
         <translation>Aktuálny dátum a čas so sekundami vo formáte yy-MM-dd_hhmmss. Nie je to isté ako čas praženia.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="53" />
+        <location filename="../help/autosave_help.py" line="71" />
         <source>From Roast&gt;Properties&gt;Operator</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Pražiar</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="54" />
+        <location filename="../help/autosave_help.py" line="72" />
         <source>From Roast&gt;Properties&gt;Organization</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Organizácia</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="55" />
+        <location filename="../help/autosave_help.py" line="73" />
         <source>From Roast&gt;Properties&gt;Machine</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Stroj</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="56" />
+        <location filename="../help/autosave_help.py" line="74" />
         <source>From Roast&gt;Properties&gt;Weight Green</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Hmotnosť zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="57" />
+        <location filename="../help/autosave_help.py" line="75" />
         <source>From Roast&gt;Properties&gt;Weight Roasted</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Hmotnosť praženej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="58" />
+        <location filename="../help/autosave_help.py" line="76" />
         <source>From Roast&gt;Properties&gt;Weight</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Hmotnosť</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="59" />
+        <location filename="../help/autosave_help.py" line="77" />
         <source>Calculated weight loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Vypočítaný úbytok hmotnosti v percentách (znamienko „-“ sa nezobrazuje, v prípade potreby ho môžete pridať ručne pred pole)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="60" />
+        <location filename="../help/autosave_help.py" line="78" />
         <source>From Roast&gt;Properties&gt;Volume Green</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Objem zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="61" />
+        <location filename="../help/autosave_help.py" line="79" />
         <source>From Roast&gt;Properties&gt;Volume Roasted</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Objem praženej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="62" />
+        <location filename="../help/autosave_help.py" line="80" />
         <source>From Roast&gt;Properties&gt;Volume</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Objem</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="63" />
+        <location filename="../help/autosave_help.py" line="81" />
         <source>Calculated volume gain in percent</source>
         <translation>Vypočítaný nárast objemu v percentách</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="64" />
+        <location filename="../help/autosave_help.py" line="82" />
         <source>From Roast&gt;Properties&gt;Density Green</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Hustota zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="65" />
+        <location filename="../help/autosave_help.py" line="83" />
         <source>From Roast&gt;Properties&gt;Density Roasted</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Hustota praženej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="66" />
+        <location filename="../help/autosave_help.py" line="84" />
         <source>From Roast&gt;Properties&gt;Density</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Hustota</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="67" />
+        <location filename="../help/autosave_help.py" line="85" />
         <source>Calculated density loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Vypočítaný pokles hustoty v percentách (znamienko „-“ sa nezobrazuje, v prípade potreby ho môžete pridať ručne pred pole)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="68" />
+        <location filename="../help/autosave_help.py" line="86" />
         <source>From Roast&gt;Properties&gt;Moisture Green</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Vlhkosť zelenej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="69" />
+        <location filename="../help/autosave_help.py" line="87" />
         <source>From Roast&gt;Properties&gt;Defects</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Defekty</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="70" />
+        <location filename="../help/autosave_help.py" line="88" />
         <source>From Roast&gt;Properties&gt;Yield</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Výťažnosť</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="71" />
+        <location filename="../help/autosave_help.py" line="89" />
         <source>Calculated defects loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Vypočítaná strata defektmi v percentách (znamienko „-“ sa nezobrazuje, v prípade potreby ho môžete pridať ručne pred pole)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="72" />
+        <location filename="../help/autosave_help.py" line="90" />
         <source>Calculated total loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Vypočítaná celková strata v percentách (znamienko „-“ sa nezobrazuje, v prípade potreby ho môžete pridať ručne pred pole)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="73" />
+        <location filename="../help/autosave_help.py" line="91" />
         <source>From Roast&gt;Properties&gt;Moisture Roasted</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Vlhkosť praženej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="74" />
+        <location filename="../help/autosave_help.py" line="92" />
         <source>Calculated moisture loss in percent (the  “-” sign is not shown, it can be added manually in front of the field if desired)</source>
         <translation>Vypočítaná strata vlhkosti v percentách (znamienko „-“ sa nezobrazuje, v prípade potreby ho môžete pridať ručne pred pole)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="75" />
+        <location filename="../help/autosave_help.py" line="93" />
         <source>From Roast&gt;Properties&gt;Drum Speed</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Otáčky bubna</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="76" />
+        <location filename="../help/autosave_help.py" line="94" />
         <source>From Roast&gt;Properties&gt;Color Whole</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Farba zrna</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="77" />
+        <location filename="../help/autosave_help.py" line="95" />
         <source>From Roast&gt;Properties&gt;Color Ground</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Farba mletej kávy</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="78" />
+        <location filename="../help/autosave_help.py" line="96" />
         <source>From Roast&gt;Properties&gt;Color System</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Farebný systém</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="79" />
+        <location filename="../help/autosave_help.py" line="97" />
         <source>From Roast&gt;Properties&gt;Screen Min</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Screen min.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="80" />
+        <location filename="../help/autosave_help.py" line="98" />
         <source>From Roast&gt;Properties&gt;Screen Max</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Screen max.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="81" />
+        <location filename="../help/autosave_help.py" line="99" />
         <source>From Roast&gt;Properties&gt;(Green) Beans Temperature</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Teplota (zelených) zŕn</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="82" />
+        <location filename="../help/autosave_help.py" line="100" />
         <source>From Roast&gt;Properties&gt;Ambient Temperature</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Teplota okolia</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="83" />
+        <location filename="../help/autosave_help.py" line="101" />
         <source>From Roast&gt;Properties&gt;Ambient Humidity</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Vlhkosť okolia</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="84" />
+        <location filename="../help/autosave_help.py" line="102" />
         <source>From Roast&gt;Properties&gt;Ambient Pressure</source>
         <translation>Z Praženie&gt;Vlastnosti&gt;Tlak okolia</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="85" />
+        <location filename="../help/autosave_help.py" line="103" />
         <source>Calculated time from FCs to DROP in seconds</source>
         <translation>Vypočítaný čas od začiatku 1. cracku po VÝSYP v sekundách</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="86" />
+        <location filename="../help/autosave_help.py" line="104" />
         <source>Calculated time from FCs to DROP in min_secs</source>
         <translation>Vypočítaný čas od začiatku 1. cracku po VÝSYP v min_s</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="87" />
+        <location filename="../help/autosave_help.py" line="105" />
         <source>From Profile Statistics - DTR (in percent)</source>
         <translation>Zo štatistík profilu – DTR (v percentách)</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="88" />
+        <location filename="../help/autosave_help.py" line="106" />
         <source>From the Profile Statistics - AUC</source>
         <translation>Zo štatistík profilu – AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="89" />
+        <location filename="../help/autosave_help.py" line="107" />
         <source>From the Profile Statistics - AUC Base</source>
         <translation>Zo štatistík profilu – základ AUC</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="90" />
+        <location filename="../help/autosave_help.py" line="108" />
         <source>From Config&gt;Temperature - the current temperature mode C or F</source>
         <translation>Z Nastavenia&gt;Teplota – aktuálny teplotný režim C alebo F</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="91" />
+        <location filename="../help/autosave_help.py" line="109" />
         <source>From the Profile - ET at CHARGE</source>
         <translation>Z profilu – ET pri NÁSYPE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="92" />
+        <location filename="../help/autosave_help.py" line="110" />
         <source>From the Profile - BT at CHARGE</source>
         <translation>Z profilu – BT pri NÁSYPE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="93" />
+        <location filename="../help/autosave_help.py" line="111" />
         <source>From the Profile - ET at FCs</source>
         <translation>Z profilu – ET pri 1. cracku</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="94" />
+        <location filename="../help/autosave_help.py" line="112" />
         <source>From the Profile -BT at FCs</source>
         <translation>Z profilu – BT pri 1. cracku</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="95" />
+        <location filename="../help/autosave_help.py" line="113" />
         <source>From the Profile - FCs time in seconds</source>
         <translation>Z profilu – čas 1. cracku v sekundách</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="96" />
+        <location filename="../help/autosave_help.py" line="114" />
         <source>From the Profile - FCs time in min_secs</source>
         <translation>Z profilu – čas 1. cracku v min_s</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="97" />
+        <location filename="../help/autosave_help.py" line="115" />
         <source>From the Profile - ET at DROP</source>
         <translation>Z profilu – ET pri VÝSYPE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="98" />
+        <location filename="../help/autosave_help.py" line="116" />
         <source>From the Profile - BT at DROP</source>
         <translation>Z profilu – BT pri VÝSYPE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="99" />
+        <location filename="../help/autosave_help.py" line="117" />
         <source>From the Profile - DROP time in seconds</source>
         <translation>Z profilu – čas VÝSYPU v sekundách</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="100" />
+        <location filename="../help/autosave_help.py" line="118" />
         <source>From the Profile - DROP time in min_secs</source>
         <translation>Z profilu – čas VÝSYPU v min_s</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="101" />
+        <location filename="../help/autosave_help.py" line="119" />
         <source>From the Profile - BT temperature change from TP to DRY</source>
         <translation>Z profilu – zmena teploty BT od TP po SUŠENIE</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="102" />
+        <location filename="../help/autosave_help.py" line="120" />
         <source>From the Profile - BT temperature change from DRY to FCs</source>
         <translation>Z profilu – zmena teploty BT od SUŠENIA po 1. crack</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="103" />
+        <location filename="../help/autosave_help.py" line="121" />
         <source>From the Profile - BT temperature change from FCs to DROP</source>
         <translation>Z profilu – zmena teploty BT od 1. cracku po VÝSYP</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="104" />
+        <location filename="../help/autosave_help.py" line="122" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Roasting Notes field.
 From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Nahraďte „nn“ číslom 10, 15, 20, 25 alebo 30, aby sa zobrazilo prvých „nn“ znakov poľa Poznámky k praženiu.
 Z Praženie&gt;Vlastnosti&gt;Poznámky k praženiu</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="105" />
+        <location filename="../help/autosave_help.py" line="123" />
         <source>The entire first line From Roast&gt;Properties&gt;Roasting Notes</source>
         <translation>Celý prvý riadok z Praženie&gt;Vlastnosti&gt;Poznámky k praženiu</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="106" />
+        <location filename="../help/autosave_help.py" line="124" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Cupping Notes field.
 From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Nahraďte „nn“ číslom 10, 15, 20, 25 alebo 30, aby sa zobrazilo prvých „nn“ znakov poľa Poznámky z cuppingu.
 Z Praženie&gt;Vlastnosti&gt;Poznámky z cuppingu</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="107" />
+        <location filename="../help/autosave_help.py" line="125" />
         <source>The entire first line From Roast&gt;Properties&gt;Cupping Notes</source>
         <translation>Celý prvý riadok z Praženie&gt;Vlastnosti&gt;Poznámky z cuppingu</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="108" />
+        <location filename="../help/autosave_help.py" line="126" />
         <source>From the Profile Energy Use - Total energy used by the batch in BTU</source>
         <translation>Zo spotreby energie profilu – celková energia spotrebovaná várkou v BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="109" />
+        <location filename="../help/autosave_help.py" line="127" />
         <source>From the Profile Energy Use - CO2 produced by the batch in g</source>
         <translation>Zo spotreby energie profilu – CO2 vyprodukované várkou v g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="110" />
+        <location filename="../help/autosave_help.py" line="128" />
         <source>From the Profile Energy Use - Energy used during preheat in BTU</source>
         <translation>Zo spotreby energie profilu – energia spotrebovaná počas predohrevu v BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="111" />
+        <location filename="../help/autosave_help.py" line="129" />
         <source>From the Profile Energy Use - CO2 produced during preheat in g</source>
         <translation>Zo spotreby energie profilu – CO2 vyprodukované počas predohrevu v g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="112" />
+        <location filename="../help/autosave_help.py" line="130" />
         <source>From the Profile Energy Use - Energy used during Between Batch Protocol in BTU</source>
         <translation>Zo spotreby energie profilu – energia spotrebovaná počas protokolu medzi várkami v BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="113" />
+        <location filename="../help/autosave_help.py" line="131" />
         <source>From the Profile Energy Use - CO2 produced during Between Batch Protocol in g</source>
         <translation>Zo spotreby energie profilu – CO2 vyprodukované počas protokolu medzi várkami v g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="114" />
+        <location filename="../help/autosave_help.py" line="132" />
         <source>From the Profile Energy Use - Energy used from CHARGE to DROP in BTU</source>
         <translation>Zo spotreby energie profilu – energia spotrebovaná od NÁSYPU po VÝSYP v BTU</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="115" />
+        <location filename="../help/autosave_help.py" line="133" />
         <source>From the Profile Energy Use - CO2 produced from CHARGE to DROP in g</source>
         <translation>Zo spotreby energie profilu – CO2 vyprodukované od NÁSYPU po VÝSYP v g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="116" />
+        <location filename="../help/autosave_help.py" line="134" />
         <source>From the Profile Energy Use - CO2 produced per kg of green beans in g</source>
         <translation>Zo spotreby energie profilu – CO2 vyprodukované na kg zelenej kávy v g</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="127" />
+        <location filename="../help/autosave_help.py" line="145" />
         <source>Data used to replace the fields in the Autosave File Name Prefix are pulled from the current Roast Properties.</source>
         <translation>Údaje, ktorými sa nahrádzajú polia v predpone názvu súboru automatického ukladania, sa berú z aktuálnych Vlastností praženia.</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Autosave Field</source>
         <translation>Pole automatického ukladania</translation>
     </message>
     <message>
-        <location filename="../help/autosave_help.py" line="130" />
+        <location filename="../help/autosave_help.py" line="148" />
         <source>Example File Name</source>
         <translation>Príklad názvu súboru</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="14" />
+        <location filename="../help/symbolic_help.py" line="32" />
         <source>SYMBOLIC VARIABLES</source>
         <translation>SYMBOLICKÉ PREMENNÉ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="18" />
+        <location filename="../help/symbolic_help.py" line="36" />
         <source>Note: All symbolic variables are case sensitive!</source>
         <translation>Pozn.: Pri všetkých symbolických premenných sa rozlišujú veľké a malé písmená!</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="197" />
-        <location filename="../help/symbolic_help.py" line="185" />
-        <location filename="../help/symbolic_help.py" line="142" />
-        <location filename="../help/symbolic_help.py" line="129" />
-        <location filename="../help/symbolic_help.py" line="117" />
-        <location filename="../help/symbolic_help.py" line="108" />
-        <location filename="../help/symbolic_help.py" line="98" />
-        <location filename="../help/symbolic_help.py" line="86" />
-        <location filename="../help/symbolic_help.py" line="79" />
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="215" />
+        <location filename="../help/symbolic_help.py" line="203" />
+        <location filename="../help/symbolic_help.py" line="160" />
+        <location filename="../help/symbolic_help.py" line="147" />
+        <location filename="../help/symbolic_help.py" line="135" />
+        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="116" />
+        <location filename="../help/symbolic_help.py" line="104" />
+        <location filename="../help/symbolic_help.py" line="97" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Symbol</source>
         <translation>Symbol</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="21" />
+        <location filename="../help/symbolic_help.py" line="39" />
         <source>Can  shift?
 (see below)</source>
         <translation>Možno posunúť?
 (pozri nižšie)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Absolute time (seconds) from begin of recording (not only the time after CHARGE!)</source>
         <translation>Absolútny čas (v sekundách) od začiatku záznamu (nielen čas po NÁSYPE!)</translation>
     </message>
     <message>
+        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="54" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <location filename="../help/symbolic_help.py" line="52" />
         <location filename="../help/symbolic_help.py" line="51" />
         <location filename="../help/symbolic_help.py" line="50" />
         <location filename="../help/symbolic_help.py" line="49" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="36" />
-        <location filename="../help/symbolic_help.py" line="35" />
-        <location filename="../help/symbolic_help.py" line="34" />
-        <location filename="../help/symbolic_help.py" line="33" />
-        <location filename="../help/symbolic_help.py" line="32" />
-        <location filename="../help/symbolic_help.py" line="31" />
-        <location filename="../help/symbolic_help.py" line="30" />
-        <location filename="../help/symbolic_help.py" line="29" />
-        <location filename="../help/symbolic_help.py" line="28" />
-        <location filename="../help/symbolic_help.py" line="27" />
-        <location filename="../help/symbolic_help.py" line="26" />
-        <location filename="../help/symbolic_help.py" line="25" />
-        <location filename="../help/symbolic_help.py" line="23" />
-        <location filename="../help/symbolic_help.py" line="22" />
+        <location filename="../help/symbolic_help.py" line="48" />
+        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="43" />
+        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="40" />
         <source>Yes</source>
         <translation>Áno</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="23" />
+        <location filename="../help/symbolic_help.py" line="41" />
         <source>Absolute time (seconds) from begin of recording of the background profile</source>
         <translation>Absolútny čas (v sekundách) od začiatku záznamu profilu na pozadí</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="24" />
+        <location filename="../help/symbolic_help.py" line="42" />
         <source>Current channel reading (not available in the Plotter)</source>
         <translation>Aktuálna hodnota kanála (nie je k dispozícii v Plotteri)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="27" />
+        <location filename="../help/symbolic_help.py" line="45" />
         <source>Extra #1 T1 value</source>
         <translation>Hodnota Extra #1 T1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="28" />
+        <location filename="../help/symbolic_help.py" line="46" />
         <source>Extra #1 T2 value</source>
         <translation>Hodnota Extra #1 T2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="29" />
+        <location filename="../help/symbolic_help.py" line="47" />
         <source>Extra #2 T1 value</source>
         <translation>Hodnota Extra #2 T1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="30" />
+        <location filename="../help/symbolic_help.py" line="48" />
         <source>Extra #2 T2 value</source>
         <translation>Hodnota Extra #2 T2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="43" />
-        <location filename="../help/symbolic_help.py" line="37" />
-        <location filename="../help/symbolic_help.py" line="31" />
+        <location filename="../help/symbolic_help.py" line="61" />
+        <location filename="../help/symbolic_help.py" line="55" />
+        <location filename="../help/symbolic_help.py" line="49" />
         <source>...and so forth</source>
         <translation>...a tak ďalej</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="32" />
+        <location filename="../help/symbolic_help.py" line="50" />
         <source>ET background</source>
         <translation>ET pozadia</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="33" />
+        <location filename="../help/symbolic_help.py" line="51" />
         <source>BT background</source>
         <translation>BT pozadia</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="34" />
+        <location filename="../help/symbolic_help.py" line="52" />
         <source>ExtraBackground #1-A</source>
         <translation>ExtraBackground #1-A</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="35" />
+        <location filename="../help/symbolic_help.py" line="53" />
         <source>ExtraBackground #1-B</source>
         <translation>ExtraBackground #1-B</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="36" />
+        <location filename="../help/symbolic_help.py" line="54" />
         <source>ExtraBackground #2-A</source>
         <translation>ExtraBackground #2-A</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="38" />
+        <location filename="../help/symbolic_help.py" line="56" />
         <source>ET tare value</source>
         <translation>Hodnota tary ET</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="39" />
+        <location filename="../help/symbolic_help.py" line="57" />
         <source>BT tare value</source>
         <translation>Hodnota tary BT</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="40" />
+        <location filename="../help/symbolic_help.py" line="58" />
         <source>Extra Device #1 channel 1 tare value</source>
         <translation>Hodnota tary ďalšieho zariadenia #1, kanál 1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="41" />
+        <location filename="../help/symbolic_help.py" line="59" />
         <source>Extra Device #1 channel 2 tare value</source>
         <translation>Hodnota tary ďalšieho zariadenia #1, kanál 2</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="42" />
+        <location filename="../help/symbolic_help.py" line="60" />
         <source>Extra Device #2 channel 1 tare value</source>
         <translation>Hodnota tary ďalšieho zariadenia #2, kanál 1</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="44" />
+        <location filename="../help/symbolic_help.py" line="62" />
         <source>Last event value of the first event type</source>
         <translation>Posledná hodnota udalosti prvého typu</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="45" />
+        <location filename="../help/symbolic_help.py" line="63" />
         <source>Last event value of the second event type</source>
         <translation>Posledná hodnota udalosti druhého typu</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="46" />
+        <location filename="../help/symbolic_help.py" line="64" />
         <source>Last event value of the third event type</source>
         <translation>Posledná hodnota udalosti tretieho typu</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="47" />
+        <location filename="../help/symbolic_help.py" line="65" />
         <source>Last event value of the fourth event type</source>
         <translation>Posledná hodnota udalosti štvrtého typu</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="49" />
+        <location filename="../help/symbolic_help.py" line="67" />
         <source>ET rate of rise (smoothed)</source>
         <translation>RoR ET (vyhladený)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="50" />
+        <location filename="../help/symbolic_help.py" line="68" />
         <source>BT rate of rise  (smoothed)</source>
         <translation>RoR BT (vyhladený)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="51" />
+        <location filename="../help/symbolic_help.py" line="69" />
         <source>Background ET rate of rise  (smoothed)</source>
         <translation>RoR ET pozadia (vyhladený)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="52" />
+        <location filename="../help/symbolic_help.py" line="70" />
         <source>Background BT rate of rise  (smoothed)</source>
         <translation>RoR BT pozadia (vyhladený)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="56" />
+        <location filename="../help/symbolic_help.py" line="74" />
         <source>Note: Smoothing is normally applied to all Extra Devices.  Smoothing is not applied when an Extra Device symbolic equation includes a rate of rise variable (R1, R2, RB1 or RB2).  Rate of rise variables already have smoothing applied.</source>
         <translation>Pozn.: Vyhladzovanie sa bežne aplikuje na všetky ďalšie zariadenia.  Neaplikuje sa, ak symbolický vzorec ďalšieho zariadenia obsahuje premennú RoR (R1, R2, RB1 alebo RB2).  Premenné RoR sú už vyhladené.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="59" />
+        <location filename="../help/symbolic_help.py" line="77" />
         <source>SHIFTED SYMBOLIC VARIABLES</source>
         <translation>POSUNUTÉ SYMBOLICKÉ PREMENNÉ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>The symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; evaluate to the current value of a sequence of values that define a roast profile. To access earlier or later values one can apply a shift value.</source>
         <translation>Symbolické premenné t, b, Y&lt;n&gt;, B&lt;n&gt; a R&lt;n&gt; vracajú aktuálnu hodnotu z postupnosti hodnôt, ktoré tvoria profil praženia. K skorším alebo neskorším hodnotám sa dostanete pomocou posunu.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="63" />
+        <location filename="../help/symbolic_help.py" line="81" />
         <source>
 For example, while "Y2" returns the current bean temperature (BT), "Y2[-1]" returns the previous BT temperature and "Y2[-2]" the one before that. Formulas used in the Plotter are applied in sequence to all values, thus there "Y2" points to the current BT temperature processed, "Y2[-1]" the previous BT temperature processed and "Y2[+1]" the next BT temperature to be processed. A positive shift is only available in the Plotter, obviously not during recording.</source>
         <translation>
 Napríklad "Y2" vracia aktuálnu teplotu zrna (BT), "Y2[-1]" predchádzajúcu teplotu BT a "Y2[-2]" tú pred ňou. Vzorce v Plotteri sa aplikujú postupne na všetky hodnoty, takže tam "Y2" ukazuje na práve spracovávanú teplotu BT, "Y2[-1]" na predchádzajúcu spracovanú teplotu BT a "Y2[+1]" na nasledujúcu teplotu BT na spracovanie. Kladný posun je k dispozícii len v Plotteri, pochopiteľne nie počas záznamu.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="67" />
+        <location filename="../help/symbolic_help.py" line="85" />
         <source>Time one index ahead (plotter only)</source>
         <translation>Čas o jeden index dopredu (len plotter)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="68" />
+        <location filename="../help/symbolic_help.py" line="86" />
         <source>Time three indexes delayed</source>
         <translation>Čas oneskorený o tri indexy</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="69" />
+        <location filename="../help/symbolic_help.py" line="87" />
         <source>ET value delayed by 2 indexes</source>
         <translation>Hodnota ET oneskorená o 2 indexy</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="70" />
+        <location filename="../help/symbolic_help.py" line="88" />
         <source>BT value index advanced by one index (plotter only)</source>
         <translation>Hodnota BT posunutá o jeden index dopredu (len plotter)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="71" />
+        <location filename="../help/symbolic_help.py" line="89" />
         <source>ExtraBackground #1-B delayed 6 indexes</source>
         <translation>ExtraBackground #1-B oneskorené o 6 indexov</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="72" />
+        <location filename="../help/symbolic_help.py" line="90" />
         <source>ExtraBackground #2-A advanced 2 indexes (plotter only)</source>
         <translation>ExtraBackground #2-A posunuté o 2 indexy dopredu (len plotter)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="73" />
+        <location filename="../help/symbolic_help.py" line="91" />
         <source>ET rate of rise delayed two indexes</source>
         <translation>RoR ET oneskorený o dva indexy</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="76" />
+        <location filename="../help/symbolic_help.py" line="94" />
         <source>INDEXED SYMBOLIC VARIABLES</source>
         <translation>INDEXOVANÉ SYMBOLICKÉ PREMENNÉ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt;</source>
         <translation>t, b, Y&lt;n&gt;, B&lt;n&gt; a R&lt;n&gt;</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="80" />
+        <location filename="../help/symbolic_help.py" line="98" />
         <source>Previously recorded data assigned to the symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; can also directly accessed by index. "Y2{0}" evaluates to the first recorded bean temperature (BT) and "Y2{CHARGE}" to the bean temperature at CHARGE. Additionally, the symbolic variable b can be used to access the recording time at a certain index of the background profile. Thus "b{CHARGE}" returns the recording time at CHARGE of the background profile.</source>
         <translation>K predtým zaznamenaným dátam priradeným symbolickým premenným t, b, Y&lt;n&gt;, B&lt;n&gt; a R&lt;n&gt; je možné pristupovať aj priamo cez index. "Y2{0}" vráti prvú zaznamenanú teplotu zrna (BT) a "Y2{CHARGE}" teplotu zrna pri NÁSYPE. Symbolickou premennou b je navyše možné získať čas záznamu na určitom indexe profilu na pozadí. "b{CHARGE}" teda vráti čas záznamu pri NÁSYPE profilu na pozadí.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="83" />
+        <location filename="../help/symbolic_help.py" line="101" />
         <source>AXIS MAPPING</source>
         <translation>MAPOVANIE OSÍ</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="87" />
+        <location filename="../help/symbolic_help.py" line="105" />
         <source>Scaling factor from RoR to Temp axis. The range of the temperature scale divided by the range of the delta scale.</source>
         <translation>Mierka prepočtu z osi RoR na teplotnú os. Rozsah teplotnej stupnice vydelený rozsahom delta stupnice.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="88" />
+        <location filename="../help/symbolic_help.py" line="106" />
         <source>Offset from RoR to Temp axis.</source>
         <translation>Posun z osi RoR na teplotnú os.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="92" />
+        <location filename="../help/symbolic_help.py" line="110" />
         <source>Note: RoR values r can be scaled to the temperature axis using a linear approximation of the form "r*k + o". As the variables k and o depend on the actual axis settings which can be changed by the user without triggering a recomputation, those variable are less useful for use in a recording, but useful in the Plotter to plot w.r.t. the RoR y-axis instead of the temperature y-axis.</source>
         <translation>Pozn.: Hodnoty RoR r je možné prepočítať na teplotnú os lineárnou aproximáciou v tvare "r*k + o". Keďže premenné k a o závisia od aktuálneho nastavenia osí, ktoré môže používateľ zmeniť bez nového prepočtu, sú tieto premenné menej užitočné počas záznamu, ale hodia sa v Plotteri na vykresľovanie voči osi y RoR namiesto teplotnej osi y.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="95" />
+        <location filename="../help/symbolic_help.py" line="113" />
         <source>EVENT INDEX and TIME DELTA</source>
         <translation>INDEX UDALOSTI a ČASOVÝ ROZDIEL</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="99" />
+        <location filename="../help/symbolic_help.py" line="117" />
         <source>Index of the corresponding event of the profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Index príslušnej udalosti profilu na získanie času a hodnôt z príslušných dátových štruktúr. Ak nie je nastavená, vráti -1.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="100" />
+        <location filename="../help/symbolic_help.py" line="118" />
         <source>Index of the corresponding event of the background profile to retrieve time and values from the corresponding data structures. Evaluates to -1 if not set.</source>
         <translation>Index príslušnej udalosti profilu na pozadí na získanie času a hodnôt z príslušných dátových štruktúr. Ak nie je nastavená, vráti -1.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="102" />
+        <location filename="../help/symbolic_help.py" line="120" />
         <source>Time distance in seconds after the corresponding event. Thus dCHARGE is bound to the current roast time (after CHARGE) in seconds while t is bound to the time in seconds from the start of the recording.</source>
         <translation>Časový odstup v sekundách od príslušnej udalosti. dCHARGE teda zodpovedá aktuálnemu času praženia (po NÁSYPE) v sekundách, kým t zodpovedá času v sekundách od začiatku záznamu.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="105" />
+        <location filename="../help/symbolic_help.py" line="123" />
         <source>AREA UNDER THE CURVE (AUC)</source>
         <translation>PLOCHA POD KRIVKOU (AUC)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="109" />
+        <location filename="../help/symbolic_help.py" line="127" />
         <source>AUC base temperature (could be from the selected event, if set)</source>
         <translation>Základná teplota AUC (ak je nastavená, môže pochádzať zo zvolenej udalosti)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="110" />
+        <location filename="../help/symbolic_help.py" line="128" />
         <source>AUC target value (could be from the background profile, if set)</source>
         <translation>Cieľová hodnota AUC (ak je nastavená, môže pochádzať z profilu na pozadí)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="111" />
+        <location filename="../help/symbolic_help.py" line="129" />
         <source>the current AUC value. -1 if none available.</source>
         <translation>aktuálna hodnota AUC. -1, ak nie je k dispozícii.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="114" />
+        <location filename="../help/symbolic_help.py" line="132" />
         <source>PREDICTIONS</source>
         <translation>PREDIKCIE</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="118" />
+        <location filename="../help/symbolic_help.py" line="136" />
         <source>Prediction of the time distance to the DRY event based on the current RoR. Evaluates to -1 on negative RoR and to 0 if the DRY event is already set.</source>
         <translation>Predikcia času do udalosti KONIEC SUŠENIA podľa aktuálneho RoR. Pri zápornom RoR vráti -1 a ak už udalosť SUŠENIE nastala, vráti 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="119" />
+        <location filename="../help/symbolic_help.py" line="137" />
         <source>Same as pDRY, just for the FCs event.</source>
         <translation>Rovnaké ako pDRY, len pre udalosť začiatku 1. cracku.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>Note: The same rules as for the corresponding PhasesLCDs apply to pDRY and pFCs:</source>
         <translation>Pozn.: Pre pDRY a pFCs platia rovnaké pravidlá ako pre príslušné LCD fáz:</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is no background profile the DRY or FCs bean temperature used for the prediction is taken from the Config&gt;Phases setup.</source>
         <translation>
 Ak nie je načítaný profil na pozadí, teplota zrna pre SUŠENIE alebo 1. crack použitá na predikciu sa vezme z nastavenia Nastavenia&gt;Fázy.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 If there is a background profile and there is DRY or FCs event in the background profile, the DRY or FCs bean temperature used for the prediction is taken from the background profile.</source>
         <translation>
 Ak je načítaný profil na pozadí a obsahuje udalosť SUŠENIE alebo 1. crack, teplota zrna použitá na predikciu sa vezme z profilu na pozadí.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 Exception to the above for DRY only: if AutoDRY is checked the DRY temperature used for the prediction is taken from the Config&gt;Phases setup.  This does not apply to FCs and AutoFCs.</source>
         <translation>
 Výnimka len pre SUŠENIE: ak je zaškrtnuté AutoDRY, teplota SUŠENIA použitá na predikciu sa vezme z nastavenia Nastavenia&gt;Fázy.  Netýka sa to 1. cracku a AutoFCs.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="123" />
+        <location filename="../help/symbolic_help.py" line="141" />
         <source>
 The prediction value is the calculated time in seconds to reach the DRY or FCs temperature.</source>
         <translation>
 Hodnota predikcie je vypočítaný čas v sekundách do dosiahnutia teploty SUŠENIA alebo 1. cracku.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="126" />
+        <location filename="../help/symbolic_help.py" line="144" />
         <source>AMBIENT</source>
         <translation>OKOLIE</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="130" />
+        <location filename="../help/symbolic_help.py" line="148" />
         <source>ambient temperature (default 0)</source>
         <translation>teplota okolia (predvolene 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="131" />
+        <location filename="../help/symbolic_help.py" line="149" />
         <source>ambient humidity (default 0)</source>
         <translation>vlhkosť okolia (predvolene 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="132" />
+        <location filename="../help/symbolic_help.py" line="150" />
         <source>ambient pressure (default 0)</source>
         <translation>tlak okolia (predvolene 0)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="136" />
+        <location filename="../help/symbolic_help.py" line="154" />
         <source>Note: The data is (re-)sampled some seconds after the start of recording</source>
         <translation>Pozn.: Dáta sa (znovu) načítajú niekoľko sekúnd po začiatku záznamu</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="139" />
+        <location filename="../help/symbolic_help.py" line="157" />
         <source>ROAST PROPERTIES</source>
         <translation>VLASTNOSTI PRAŽENIA</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="143" />
+        <location filename="../help/symbolic_help.py" line="161" />
         <source>batch size (g)</source>
         <translation>veľkosť várky (g)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="144" />
+        <location filename="../help/symbolic_help.py" line="162" />
         <source>green moisture (%)</source>
         <translation>vlhkosť zelenej kávy (%)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="145" />
+        <location filename="../help/symbolic_help.py" line="163" />
         <source>temperature unit (Celsius: 0, Fahrenheit: 1)</source>
         <translation>jednotka teploty (Celzius: 0, Fahrenheit: 1)</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="148" />
+        <location filename="../help/symbolic_help.py" line="166" />
         <source>EXPRESSIONS</source>
         <translation>VÝRAZY</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="151" />
+        <location filename="../help/symbolic_help.py" line="169" />
         <source>Expression</source>
         <translation>Výraz</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="152" />
+        <location filename="../help/symbolic_help.py" line="170" />
         <source>Conditional. Evaluates to the value of the expression &lt;true-expr&gt; if the condition &lt;cond&gt; holds, otherwise to the value of the expression &lt;false-expr&gt;. The rules of Python are applied to decide if a value holds or not. Thus the boolean values "True" and "False" have the obvious semantic. Any number unequal to 0 evaluates to True and 0 evaluates to False. The value "None" is also evaluated to False.</source>
         <translation>Podmienka. Vráti hodnotu výrazu &lt;true-expr&gt;, ak platí podmienka &lt;cond&gt;, inak hodnotu výrazu &lt;false-expr&gt;. O tom, či hodnota platí, sa rozhoduje podľa pravidiel Pythonu. Logické hodnoty "True" a "False" majú zrejmý význam. Každé číslo rôzne od 0 sa vyhodnotí ako True a 0 ako False. Hodnota "None" sa tiež vyhodnotí ako False.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="156" />
+        <location filename="../help/symbolic_help.py" line="174" />
         <source>Note: If any of the referenced symbolic variables contained in a symbolic expression evaluates to the error value -1, the whole expression evaluates to -1. This can be prevented by surrounding the whole expression by regular brackets. Thus, with Y1 evaluating to -1, the expression "Y1 + 1" evaluates to -1, but "(Y1 + 1)" evaluates to 0.</source>
         <translation>Pozn.: Ak sa ktorákoľvek symbolická premenná v symbolickom výraze vyhodnotí na chybovú hodnotu -1, celý výraz sa vyhodnotí na -1. Tomu zabránite uzavretím celého výrazu do okrúhlych zátvoriek. Ak sa teda Y1 vyhodnotí na -1, výraz "Y1 + 1" vráti -1, ale "(Y1 + 1)" vráti 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="159" />
+        <location filename="../help/symbolic_help.py" line="177" />
         <source>MATHEMATICAL FORMULAS</source>
         <translation>MATEMATICKÉ VZORCE</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="162" />
+        <location filename="../help/symbolic_help.py" line="180" />
         <source>Formula</source>
         <translation>Vzorec</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="163" />
+        <location filename="../help/symbolic_help.py" line="181" />
         <source>Return the absolute value of x.</source>
         <translation>Vráti absolútnu hodnotu x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="164" />
+        <location filename="../help/symbolic_help.py" line="182" />
         <source>Return the arc cosine (measured in radians) of x.</source>
         <translation>Vráti arkuskosínus x (v radiánoch).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="165" />
+        <location filename="../help/symbolic_help.py" line="183" />
         <source>Return the arc sine (measured in radians) of x.</source>
         <translation>Vráti arkussínus x (v radiánoch).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="166" />
+        <location filename="../help/symbolic_help.py" line="184" />
         <source>Return the arc tangent (measured in radians) of x.</source>
         <translation>Vráti arkustangens x (v radiánoch).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="167" />
+        <location filename="../help/symbolic_help.py" line="185" />
         <source>Return the cosine of x (measured in radians).</source>
         <translation>Vráti kosínus x (x v radiánoch).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="168" />
+        <location filename="../help/symbolic_help.py" line="186" />
         <source>Convert angle x from radians to degrees.</source>
         <translation>Prevedie uhol x z radiánov na stupne.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="169" />
+        <location filename="../help/symbolic_help.py" line="187" />
         <source>Return e raised to the power of x.</source>
         <translation>Vráti e umocnené na x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="170" />
+        <location filename="../help/symbolic_help.py" line="188" />
         <source>Return the logarithm of x to the given base.</source>
         <translation>Vráti logaritmus x pri zadanom základe.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="171" />
+        <location filename="../help/symbolic_help.py" line="189" />
         <source>Return the minimum of the given values.</source>
         <translation>Vráti minimum zo zadaných hodnôt.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="172" />
+        <location filename="../help/symbolic_help.py" line="190" />
         <source>Return the maximum of the given values.</source>
         <translation>Vráti maximum zo zadaných hodnôt.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="173" />
+        <location filename="../help/symbolic_help.py" line="191" />
         <source>Return x**y (x to the power of y).</source>
         <translation>Vráti x**y (x na y-tú).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="174" />
+        <location filename="../help/symbolic_help.py" line="192" />
         <source>Convert angle x from degrees to radians.</source>
         <translation>Prevedie uhol x zo stupňov na radiány.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="175" />
+        <location filename="../help/symbolic_help.py" line="193" />
         <source>Return the sine of x (measured in radians).</source>
         <translation>Vráti sínus x (x v radiánoch).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="176" />
+        <location filename="../help/symbolic_help.py" line="194" />
         <source>Return the square root of x.</source>
         <translation>Vráti druhú odmocninu x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="177" />
+        <location filename="../help/symbolic_help.py" line="195" />
         <source>Return the tangent of x (measured in radians).</source>
         <translation>Vráti tangens x (x v radiánoch).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="178" />
+        <location filename="../help/symbolic_help.py" line="196" />
         <source>Return 1 if the bit n of value x (interpreted as integer) is set, otherwise 0.</source>
         <translation>Vráti 1, ak je bit n hodnoty x (chápanej ako celé číslo) nastavený, inak 0.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="179" />
+        <location filename="../help/symbolic_help.py" line="197" />
         <source>Return the rounded value of x.</source>
         <translation>Vráti zaokrúhlenú hodnotu x.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="182" />
+        <location filename="../help/symbolic_help.py" line="200" />
         <source>MATHEMATICAL CONSTANTS</source>
         <translation>MATEMATICKÉ KONŠTANTY</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="185" />
+        <location filename="../help/symbolic_help.py" line="203" />
         <source>Value</source>
         <translation>Hodnota</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="190" />
+        <location filename="../help/symbolic_help.py" line="208" />
         <source>PLOTTER EXTENSIONS</source>
         <translation>ROZŠÍRENIA PLOTTERA</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="194" />
+        <location filename="../help/symbolic_help.py" line="212" />
         <source>Note:  This section applies only to the Plotter
 Using math formulas in the plotter also allows to use the symbolic variables P and F (see Signals, Symbolic Assignments and the Plotter).</source>
         <translation>Pozn.:  Táto časť platí len pre Plotter
 Pri matematických vzorcoch v plotteri je možné používať aj symbolické premenné P a F (pozri Signály, Symbolické priradenia a Plotter).</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="198" />
+        <location filename="../help/symbolic_help.py" line="216" />
         <source>The variables P1,..,P9 represent the results from plot #1,..,#9. You can perform calculations in a later plot on variables of an earlier plot. That way, the plot variables P1,..,P9 allow the cascading or intermediate results. For example, plot #3 can refer to the results of plot 1 using the variable P1.</source>
         <translation>Premenné P1,..,P9 predstavujú výsledky grafov #1,..,#9. V neskoršom grafe môžete počítať s premennými skoršieho grafu. Premenné P1,..,P9 tak umožňujú reťazenie alebo medzivýsledky. Napríklad graf #3 môže odkazovať na výsledky grafu 1 premennou P1.</translation>
     </message>
     <message>
-        <location filename="../help/symbolic_help.py" line="199" />
+        <location filename="../help/symbolic_help.py" line="217" />
         <source>F1 refers to the previous result of the actual formula to realize a feedback loop. This is useful in filter designs. Similarly, F2 refers to the second previous result etc.</source>
         <translation>F1 odkazuje na predchádzajúci výsledok aktuálneho vzorca, čím umožňuje spätnú väzbu. Hodí sa to pri návrhu filtrov. Podobne F2 odkazuje na výsledok pred ním atď.</translation>
     </message>
@@ -12077,9 +12077,110 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
 </context><context>
     <name>Label</name>
     <message>
-        <location filename="../artisanlib/events.py" line="4076" />
-        <location filename="../artisanlib/events.py" line="1148" />
-        <location filename="../artisanlib/events.py" line="829" />
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/roast_properties.py" line="894" />
+        <location filename="../artisanlib/roast_properties.py" line="244" />
+        <location filename="../artisanlib/roast_properties.py" line="164" />
+        <location filename="../plus/schedule.py" line="2096" />
+        <location filename="../plus/blend.py" line="210" />
+        <source>Weight</source>
+        <translation>Hmotnosť</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="217" />
+        <location filename="../artisanlib/dashboard.py" line="322" />
+        <location filename="../artisanlib/roast_properties.py" line="1129" />
+        <location filename="../artisanlib/roast_properties.py" line="883" />
+        <location filename="../plus/blend.py" line="401" />
+        <source>Beans</source>
+        <translation>Káva</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="246" />
+        <location filename="../artisanlib/roast_properties.py" line="1817" />
+        <location filename="../plus/schedule.py" line="2120" />
+        <source>Yield</source>
+        <translation>Výťažnosť</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="24029" />
+        <location filename="../artisanlib/roast_properties.py" line="1816" />
+        <location filename="../plus/schedule.py" line="2131" />
+        <source>Defects</source>
+        <translation>Defekty</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/roast_properties.py" line="1008" />
+        <location filename="../plus/schedule.py" line="2142" />
+        <source>Density</source>
+        <translation>Hustota</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/roast_properties.py" line="1102" />
+        <location filename="../artisanlib/events.py" line="481" />
+        <location filename="../plus/schedule.py" line="2153" />
+        <source>Color</source>
+        <translation>Farba</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/roast_properties.py" line="1142" />
+        <location filename="../plus/schedule.py" line="2164" />
+        <source>Moisture</source>
+        <translation>Vlhkosť</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="228" />
+        <location filename="../artisanlib/roast_properties.py" line="1221" />
+        <location filename="../plus/schedule.py" line="2175" />
+        <location filename="../plus/schedule.py" line="2174" />
+        <source>Roasting Notes</source>
+        <translation>Poznámky k praženiu</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2180" />
+        <source>Score</source>
+        <translation>Skóre</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="229" />
+        <location filename="../plus/schedule.py" line="2181" />
+        <source>Cupping Score</source>
+        <translation>Cupping skóre</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/statistics.py" line="230" />
+        <location filename="../artisanlib/roast_properties.py" line="1228" />
+        <location filename="../plus/schedule.py" line="2188" />
+        <location filename="../plus/schedule.py" line="2187" />
+        <source>Cupping Notes</source>
+        <translation>Poznámky z cuppingu</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/devices.py" line="2122" />
+        <location filename="../artisanlib/roast_properties.py" line="893" />
+        <location filename="../artisanlib/roast_properties.py" line="308" />
+        <location filename="../plus/schedule.py" line="4279" />
+        <location filename="../plus/schedule.py" line="2277" />
+        <source>Roasted</source>
+        <translation>Pražená</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/devices.py" line="2111" />
+        <location filename="../artisanlib/roast_properties.py" line="892" />
+        <location filename="../artisanlib/roast_properties.py" line="228" />
+        <location filename="../plus/schedule.py" line="4277" />
+        <source>Green</source>
+        <translation>Zelená</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="4087" />
+        <location filename="../artisanlib/events.py" line="1153" />
+        <location filename="../artisanlib/events.py" line="834" />
         <location filename="../artisanlib/pid_dialogs.py" line="590" />
         <location filename="../artisanlib/pid_dialogs.py" line="527" />
         <location filename="../artisanlib/pid_dialogs.py" line="367" />
@@ -12091,9 +12192,9 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Max.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4075" />
-        <location filename="../artisanlib/events.py" line="1146" />
-        <location filename="../artisanlib/events.py" line="827" />
+        <location filename="../artisanlib/events.py" line="4086" />
+        <location filename="../artisanlib/events.py" line="1151" />
+        <location filename="../artisanlib/events.py" line="832" />
         <location filename="../artisanlib/pid_dialogs.py" line="581" />
         <location filename="../artisanlib/pid_dialogs.py" line="517" />
         <location filename="../artisanlib/pid_dialogs.py" line="366" />
@@ -12115,8 +12216,8 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>ZÁZNAM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1150" />
-        <location filename="../artisanlib/events.py" line="833" />
+        <location filename="../artisanlib/events.py" line="1155" />
+        <location filename="../artisanlib/events.py" line="838" />
         <location filename="../artisanlib/axis.py" line="275" />
         <location filename="../artisanlib/axis.py" line="264" />
         <location filename="../artisanlib/axis.py" line="224" />
@@ -12130,7 +12231,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Štýl</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="846" />
+        <location filename="../artisanlib/main.py" line="847" />
         <location filename="../artisanlib/axis.py" line="315" />
         <source>Width</source>
         <translation>Šírka</translation>
@@ -12153,7 +12254,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Okraj</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="843" />
+        <location filename="../artisanlib/main.py" line="844" />
         <location filename="../artisanlib/wheels.py" line="133" />
         <source>Line</source>
         <translation>Čiara</translation>
@@ -12169,19 +12270,19 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation> dg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18155" />
-        <location filename="../artisanlib/canvas.py" line="18145" />
-        <location filename="../artisanlib/canvas.py" line="8857" />
-        <location filename="../artisanlib/canvas.py" line="8801" />
-        <location filename="../artisanlib/main.py" line="19016" />
-        <location filename="../artisanlib/main.py" line="6062" />
-        <location filename="../artisanlib/main.py" line="6056" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6008" />
-        <location filename="../artisanlib/main.py" line="6002" />
-        <location filename="../artisanlib/main.py" line="3346" />
-        <location filename="../artisanlib/main.py" line="3100" />
-        <location filename="../artisanlib/main.py" line="3090" />
+        <location filename="../artisanlib/canvas.py" line="18172" />
+        <location filename="../artisanlib/canvas.py" line="18162" />
+        <location filename="../artisanlib/canvas.py" line="8863" />
+        <location filename="../artisanlib/canvas.py" line="8807" />
+        <location filename="../artisanlib/main.py" line="19031" />
+        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6060" />
+        <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6012" />
+        <location filename="../artisanlib/main.py" line="6006" />
+        <location filename="../artisanlib/main.py" line="3347" />
+        <location filename="../artisanlib/main.py" line="3101" />
+        <location filename="../artisanlib/main.py" line="3091" />
         <location filename="../artisanlib/curves.py" line="2373" />
         <location filename="../artisanlib/curves.py" line="1700" />
         <location filename="../artisanlib/curves.py" line="1454" />
@@ -12192,29 +12293,29 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/curves.py" line="365" />
         <location filename="../artisanlib/designer.py" line="273" />
         <location filename="../artisanlib/designer.py" line="89" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="317" />
         <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="315" />
-        <location filename="../artisanlib/events.py" line="312" />
-        <location filename="../artisanlib/events.py" line="310" />
         <location filename="../artisanlib/comm.py" line="211" />
         <location filename="../artisanlib/comparator.py" line="862" />
         <source>BT</source>
         <translation>BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18152" />
-        <location filename="../artisanlib/canvas.py" line="18141" />
-        <location filename="../artisanlib/canvas.py" line="8830" />
-        <location filename="../artisanlib/canvas.py" line="8779" />
-        <location filename="../artisanlib/main.py" line="19009" />
-        <location filename="../artisanlib/main.py" line="6059" />
-        <location filename="../artisanlib/main.py" line="6053" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6011" />
-        <location filename="../artisanlib/main.py" line="6005" />
-        <location filename="../artisanlib/main.py" line="3345" />
-        <location filename="../artisanlib/main.py" line="3095" />
-        <location filename="../artisanlib/main.py" line="3085" />
+        <location filename="../artisanlib/canvas.py" line="18169" />
+        <location filename="../artisanlib/canvas.py" line="18158" />
+        <location filename="../artisanlib/canvas.py" line="8836" />
+        <location filename="../artisanlib/canvas.py" line="8785" />
+        <location filename="../artisanlib/main.py" line="19024" />
+        <location filename="../artisanlib/main.py" line="6063" />
+        <location filename="../artisanlib/main.py" line="6057" />
+        <location filename="../artisanlib/main.py" line="6033" />
+        <location filename="../artisanlib/main.py" line="6015" />
+        <location filename="../artisanlib/main.py" line="6009" />
+        <location filename="../artisanlib/main.py" line="3346" />
+        <location filename="../artisanlib/main.py" line="3096" />
+        <location filename="../artisanlib/main.py" line="3086" />
         <location filename="../artisanlib/curves.py" line="2368" />
         <location filename="../artisanlib/curves.py" line="1709" />
         <location filename="../artisanlib/curves.py" line="1450" />
@@ -12225,8 +12326,8 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/curves.py" line="360" />
         <location filename="../artisanlib/designer.py" line="272" />
         <location filename="../artisanlib/designer.py" line="91" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="315" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="320" />
         <location filename="../artisanlib/comparator.py" line="878" />
         <source>ET</source>
         <translation>ET</translation>
@@ -12243,19 +12344,19 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Zarovnať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18514" />
-        <location filename="../artisanlib/canvas.py" line="14291" />
-        <location filename="../artisanlib/canvas.py" line="14224" />
-        <location filename="../artisanlib/canvas.py" line="11890" />
-        <location filename="../artisanlib/canvas.py" line="11569" />
-        <location filename="../artisanlib/canvas.py" line="8306" />
-        <location filename="../artisanlib/canvas.py" line="8301" />
+        <location filename="../artisanlib/canvas.py" line="18531" />
+        <location filename="../artisanlib/canvas.py" line="14305" />
+        <location filename="../artisanlib/canvas.py" line="14236" />
+        <location filename="../artisanlib/canvas.py" line="11896" />
+        <location filename="../artisanlib/canvas.py" line="11575" />
+        <location filename="../artisanlib/canvas.py" line="8312" />
+        <location filename="../artisanlib/canvas.py" line="8307" />
         <location filename="../artisanlib/canvas.py" line="3967" />
         <location filename="../artisanlib/canvas.py" line="952" />
         <location filename="../artisanlib/transposer.py" line="1254" />
         <location filename="../artisanlib/devices.py" line="1226" />
-        <location filename="../artisanlib/alarms.py" line="992" />
-        <location filename="../artisanlib/alarms.py" line="922" />
+        <location filename="../artisanlib/alarms.py" line="1022" />
+        <location filename="../artisanlib/alarms.py" line="952" />
         <location filename="../artisanlib/statistics.py" line="110" />
         <location filename="../artisanlib/curves.py" line="2254" />
         <location filename="../artisanlib/designer.py" line="713" />
@@ -12266,26 +12367,26 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/background.py" line="1099" />
         <location filename="../artisanlib/background.py" line="117" />
         <location filename="../artisanlib/ports.py" line="1460" />
-        <location filename="../artisanlib/events.py" line="1428" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
-        <location filename="../artisanlib/events.py" line="597" />
-        <location filename="../artisanlib/events.py" line="594" />
-        <location filename="../artisanlib/events.py" line="591" />
+        <location filename="../artisanlib/events.py" line="1433" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
+        <location filename="../artisanlib/events.py" line="602" />
+        <location filename="../artisanlib/events.py" line="599" />
+        <location filename="../artisanlib/events.py" line="596" />
         <location filename="../artisanlib/pid_dialogs.py" line="899" />
         <location filename="../artisanlib/comparator.py" line="1037" />
         <source>CHARGE</source>
         <translation>NÁSYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8147" />
-        <location filename="../artisanlib/main.py" line="8141" />
-        <location filename="../artisanlib/main.py" line="7974" />
-        <location filename="../artisanlib/main.py" line="7942" />
-        <location filename="../artisanlib/main.py" line="3473" />
+        <location filename="../artisanlib/main.py" line="8146" />
+        <location filename="../artisanlib/main.py" line="8140" />
+        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="3474" />
         <location filename="../artisanlib/statistics.py" line="111" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="642" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="647" />
         <location filename="../artisanlib/comparator.py" line="1038" />
         <source>TP</source>
         <translation>TP</translation>
@@ -12293,12 +12394,12 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="953" />
         <location filename="../artisanlib/devices.py" line="1227" />
-        <location filename="../artisanlib/main.py" line="8148" />
-        <location filename="../artisanlib/main.py" line="8034" />
-        <location filename="../artisanlib/main.py" line="8032" />
-        <location filename="../artisanlib/main.py" line="8020" />
-        <location filename="../artisanlib/main.py" line="7999" />
-        <location filename="../artisanlib/main.py" line="3491" />
+        <location filename="../artisanlib/main.py" line="8147" />
+        <location filename="../artisanlib/main.py" line="8033" />
+        <location filename="../artisanlib/main.py" line="8031" />
+        <location filename="../artisanlib/main.py" line="8019" />
+        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="3492" />
         <location filename="../artisanlib/background.py" line="118" />
         <location filename="../artisanlib/ports.py" line="1532" />
         <location filename="../artisanlib/comparator.py" line="1039" />
@@ -12308,15 +12409,15 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="954" />
         <location filename="../artisanlib/devices.py" line="1228" />
-        <location filename="../artisanlib/main.py" line="8149" />
-        <location filename="../artisanlib/main.py" line="8112" />
-        <location filename="../artisanlib/main.py" line="8108" />
-        <location filename="../artisanlib/main.py" line="8104" />
-        <location filename="../artisanlib/main.py" line="8085" />
-        <location filename="../artisanlib/main.py" line="8069" />
-        <location filename="../artisanlib/main.py" line="7919" />
-        <location filename="../artisanlib/main.py" line="7910" />
-        <location filename="../artisanlib/main.py" line="3509" />
+        <location filename="../artisanlib/main.py" line="8148" />
+        <location filename="../artisanlib/main.py" line="8111" />
+        <location filename="../artisanlib/main.py" line="8107" />
+        <location filename="../artisanlib/main.py" line="8103" />
+        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="7918" />
+        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="3510" />
         <location filename="../artisanlib/background.py" line="119" />
         <location filename="../artisanlib/ports.py" line="1534" />
         <location filename="../artisanlib/comparator.py" line="1040" />
@@ -12351,15 +12452,15 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>2C kon.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18532" />
-        <location filename="../artisanlib/canvas.py" line="11570" />
+        <location filename="../artisanlib/canvas.py" line="18549" />
+        <location filename="../artisanlib/canvas.py" line="11576" />
         <location filename="../artisanlib/canvas.py" line="3973" />
         <location filename="../artisanlib/canvas.py" line="958" />
         <location filename="../artisanlib/transposer.py" line="1258" />
         <location filename="../artisanlib/transposer.py" line="1183" />
         <location filename="../artisanlib/devices.py" line="1232" />
-        <location filename="../artisanlib/alarms.py" line="989" />
-        <location filename="../artisanlib/alarms.py" line="929" />
+        <location filename="../artisanlib/alarms.py" line="1019" />
+        <location filename="../artisanlib/alarms.py" line="959" />
         <location filename="../artisanlib/curves.py" line="2261" />
         <location filename="../artisanlib/designer.py" line="719" />
         <location filename="../artisanlib/designer.py" line="426" />
@@ -12369,10 +12470,10 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/background.py" line="1117" />
         <location filename="../artisanlib/background.py" line="123" />
         <location filename="../artisanlib/ports.py" line="1462" />
-        <location filename="../artisanlib/events.py" line="1512" />
-        <location filename="../artisanlib/events.py" line="651" />
-        <location filename="../artisanlib/events.py" line="623" />
-        <location filename="../artisanlib/events.py" line="620" />
+        <location filename="../artisanlib/events.py" line="1517" />
+        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="628" />
+        <location filename="../artisanlib/events.py" line="625" />
         <location filename="../artisanlib/pid_dialogs.py" line="896" />
         <location filename="../artisanlib/comparator.py" line="1044" />
         <source>DROP</source>
@@ -12385,20 +12486,20 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>/min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26817" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26832" />
         <location filename="../artisanlib/ports.py" line="1228" />
         <location filename="../artisanlib/ports.py" line="735" />
-        <location filename="../artisanlib/events.py" line="1540" />
+        <location filename="../artisanlib/events.py" line="1545" />
         <location filename="../artisanlib/comparator.py" line="1600" />
         <source>ON</source>
         <translation>ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23488" />
-        <location filename="../artisanlib/main.py" line="22119" />
-        <location filename="../artisanlib/main.py" line="6044" />
+        <location filename="../artisanlib/main.py" line="23503" />
+        <location filename="../artisanlib/main.py" line="22134" />
+        <location filename="../artisanlib/main.py" line="6048" />
         <location filename="../artisanlib/statistics.py" line="211" />
         <location filename="../artisanlib/dashboard.py" line="315" />
         <location filename="../artisanlib/roast_properties.py" line="836" />
@@ -12417,12 +12518,12 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>PV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8373" />
-        <location filename="../artisanlib/main.py" line="3789" />
+        <location filename="../artisanlib/main.py" line="8372" />
+        <location filename="../artisanlib/main.py" line="3790" />
         <location filename="../artisanlib/ports.py" line="1137" />
         <location filename="../artisanlib/ports.py" line="645" />
-        <location filename="../artisanlib/events.py" line="838" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
+        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4882" />
         <location filename="../artisanlib/pid_dialogs.py" line="471" />
         <location filename="../artisanlib/pid_dialogs.py" line="191" />
         <source>SV</source>
@@ -12456,7 +12557,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Záporný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6117" />
+        <location filename="../artisanlib/main.py" line="6121" />
         <location filename="../artisanlib/pid_dialogs.py" line="505" />
         <location filename="../artisanlib/pid_dialogs.py" line="364" />
         <source>Slider</source>
@@ -12474,8 +12575,8 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="486" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2985" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2161" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2986" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2162" />
         <location filename="../artisanlib/pid_dialogs.py" line="481" />
         <source>Lookahead</source>
         <translation>Predstih</translation>
@@ -12582,7 +12683,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>IRoC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="842" />
+        <location filename="../artisanlib/main.py" line="843" />
         <location filename="../artisanlib/alarms.py" line="183" />
         <location filename="../artisanlib/roast_properties.py" line="3085" />
         <location filename="../artisanlib/roast_properties.py" line="3084" />
@@ -12593,12 +12694,12 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Popis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18517" />
+        <location filename="../artisanlib/canvas.py" line="18534" />
         <location filename="../artisanlib/canvas.py" line="3968" />
         <location filename="../artisanlib/transposer.py" line="1255" />
         <location filename="../artisanlib/transposer.py" line="1180" />
-        <location filename="../artisanlib/alarms.py" line="984" />
-        <location filename="../artisanlib/alarms.py" line="924" />
+        <location filename="../artisanlib/alarms.py" line="1014" />
+        <location filename="../artisanlib/alarms.py" line="954" />
         <location filename="../artisanlib/statistics.py" line="112" />
         <location filename="../artisanlib/curves.py" line="2256" />
         <location filename="../artisanlib/curves.py" line="1087" />
@@ -12609,18 +12710,18 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4661" />
         <location filename="../artisanlib/roast_properties.py" line="629" />
         <location filename="../artisanlib/background.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="1442" />
+        <location filename="../artisanlib/events.py" line="1447" />
         <location filename="../artisanlib/pid_dialogs.py" line="891" />
         <source>DRY END</source>
         <translation>KONIEC SUŠENIA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18520" />
+        <location filename="../artisanlib/canvas.py" line="18537" />
         <location filename="../artisanlib/canvas.py" line="3969" />
         <location filename="../artisanlib/transposer.py" line="1256" />
         <location filename="../artisanlib/transposer.py" line="1181" />
-        <location filename="../artisanlib/alarms.py" line="985" />
-        <location filename="../artisanlib/alarms.py" line="925" />
+        <location filename="../artisanlib/alarms.py" line="1015" />
+        <location filename="../artisanlib/alarms.py" line="955" />
         <location filename="../artisanlib/statistics.py" line="113" />
         <location filename="../artisanlib/curves.py" line="2257" />
         <location filename="../artisanlib/designer.py" line="715" />
@@ -12629,16 +12730,16 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4664" />
         <location filename="../artisanlib/roast_properties.py" line="645" />
         <location filename="../artisanlib/background.py" line="1105" />
-        <location filename="../artisanlib/events.py" line="1456" />
+        <location filename="../artisanlib/events.py" line="1461" />
         <location filename="../artisanlib/pid_dialogs.py" line="892" />
         <source>FC START</source>
         <translation>ZAČ. 1. CRACKU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18523" />
+        <location filename="../artisanlib/canvas.py" line="18540" />
         <location filename="../artisanlib/canvas.py" line="3970" />
-        <location filename="../artisanlib/alarms.py" line="986" />
-        <location filename="../artisanlib/alarms.py" line="926" />
+        <location filename="../artisanlib/alarms.py" line="1016" />
+        <location filename="../artisanlib/alarms.py" line="956" />
         <location filename="../artisanlib/curves.py" line="2258" />
         <location filename="../artisanlib/designer.py" line="716" />
         <location filename="../artisanlib/designer.py" line="423" />
@@ -12646,18 +12747,18 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4667" />
         <location filename="../artisanlib/roast_properties.py" line="662" />
         <location filename="../artisanlib/background.py" line="1108" />
-        <location filename="../artisanlib/events.py" line="1470" />
+        <location filename="../artisanlib/events.py" line="1475" />
         <location filename="../artisanlib/pid_dialogs.py" line="893" />
         <source>FC END</source>
         <translation>KON. 1. CRACKU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18526" />
+        <location filename="../artisanlib/canvas.py" line="18543" />
         <location filename="../artisanlib/canvas.py" line="3971" />
         <location filename="../artisanlib/transposer.py" line="1257" />
         <location filename="../artisanlib/transposer.py" line="1182" />
-        <location filename="../artisanlib/alarms.py" line="987" />
-        <location filename="../artisanlib/alarms.py" line="927" />
+        <location filename="../artisanlib/alarms.py" line="1017" />
+        <location filename="../artisanlib/alarms.py" line="957" />
         <location filename="../artisanlib/curves.py" line="2259" />
         <location filename="../artisanlib/designer.py" line="717" />
         <location filename="../artisanlib/designer.py" line="424" />
@@ -12665,16 +12766,16 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4670" />
         <location filename="../artisanlib/roast_properties.py" line="678" />
         <location filename="../artisanlib/background.py" line="1111" />
-        <location filename="../artisanlib/events.py" line="1484" />
+        <location filename="../artisanlib/events.py" line="1489" />
         <location filename="../artisanlib/pid_dialogs.py" line="894" />
         <source>SC START</source>
         <translation>ZAČ. 2. CRACKU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18529" />
+        <location filename="../artisanlib/canvas.py" line="18546" />
         <location filename="../artisanlib/canvas.py" line="3972" />
-        <location filename="../artisanlib/alarms.py" line="988" />
-        <location filename="../artisanlib/alarms.py" line="928" />
+        <location filename="../artisanlib/alarms.py" line="1018" />
+        <location filename="../artisanlib/alarms.py" line="958" />
         <location filename="../artisanlib/curves.py" line="2260" />
         <location filename="../artisanlib/designer.py" line="718" />
         <location filename="../artisanlib/designer.py" line="425" />
@@ -12682,157 +12783,157 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="4673" />
         <location filename="../artisanlib/roast_properties.py" line="694" />
         <location filename="../artisanlib/background.py" line="1114" />
-        <location filename="../artisanlib/events.py" line="1498" />
+        <location filename="../artisanlib/events.py" line="1503" />
         <location filename="../artisanlib/pid_dialogs.py" line="895" />
         <source>SC END</source>
         <translation>KON. 2. CRACKU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1998" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(1-4)</source>
         <translation>Ramp Soak HH:MM&lt;BR&gt;(1-4)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2001" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(5-8)</source>
         <translation>Ramp Soak HH:MM&lt;BR&gt;(5-8)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2002" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2003" />
         <source>Ramp/Soak Pattern</source>
         <translation>Vzor Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3054" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2042" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3055" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2043" />
         <source>SV Buttons</source>
         <translation>Tlačidlá SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3057" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2045" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2046" />
         <source>SV Slider</source>
         <translation>Posuvník SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2056" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
         <source>WARNING</source>
         <translation>VAROVANIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2057" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
         <source>Writing eeprom memory</source>
         <translation>Zápis do pamäte EEPROM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2058" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
         <source>&lt;u&gt;Max life&lt;/u&gt; 10,000 writes</source>
         <translation>&lt;u&gt;Max. životnosť&lt;/u&gt; 10 000 zápisov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2059" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2060" />
         <source>Infinite read life.</source>
         <translation>Neobmedzený počet čítaní.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2061" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
         <source>After &lt;u&gt;writing&lt;/u&gt; an adjustment,&lt;br&gt;never power down the pid&lt;br&gt;for the next 5 seconds &lt;br&gt;or the pid may never recover.</source>
         <translation>Po &lt;u&gt;zapísaní&lt;/u&gt; úpravy&lt;br&gt;nevypínajte PID regulátor&lt;br&gt;nasledujúcich 5 sekúnd, &lt;br&gt;inak sa už nemusí obnoviť.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2062" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2063" />
         <source>Read operations manual</source>
         <translation>Prečítajte si návod na obsluhu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3215" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3216" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2107" />
         <source>NOTE: BT Thermocouple type is not stored in the Artisan settings</source>
         <translation>POZN.: Typ termočlánku BT sa v nastaveniach Artisanu neukladá</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3264" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2141" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3265" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2142" />
         <source>Artisan uses 1 decimal point</source>
         <translation>Artisan používa 1 desatinné miesto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3380" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2239" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3381" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2240" />
         <source>ET Thermocouple type</source>
         <translation>Typ termočlánku ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3387" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2246" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2247" />
         <source>BT Thermocouple type</source>
         <translation>Typ termočlánku BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2853" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2854" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(1-7)</source>
         <translation>Ramp Soak (MM:SS)&lt;br&gt;(1-7)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2859" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2860" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(8-16)</source>
         <translation>Ramp Soak (MM:SS)&lt;br&gt;(8-16)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2919" />
         <source>Pattern</source>
         <translation>Vzor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2991" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2992" />
         <source>SV (7-0)</source>
         <translation>SV (7-0)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3118" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3119" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2998" />
         <source>Write</source>
         <translation>Zapísať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3067" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3068" />
         <source>SV min</source>
         <translation>SV min.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3075" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3076" />
         <source>SV max</source>
         <translation>SV max.</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1169" />
         <location filename="../artisanlib/ports.py" line="677" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3100" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3101" />
         <source>P</source>
         <translation>P</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1176" />
         <location filename="../artisanlib/ports.py" line="684" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3106" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3107" />
         <source>I</source>
         <translation>I</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1183" />
         <location filename="../artisanlib/ports.py" line="691" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3112" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3113" />
         <source>D</source>
         <translation>D</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3266" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3267" />
         <source>Artisan Fuji PXG uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Artisan Fuji PXG používa v Ramp/Soak jednotky MINÚTY:SEKUNDY</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3268" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3269" />
         <source>Artisan Fuji PXF uses MINUTES:SECONDS units in Ramp/Soaks</source>
         <translation>Artisan Fuji PXF používa v Ramp/Soak jednotky MINÚTY:SEKUNDY</translation>
     </message>
@@ -12852,152 +12953,145 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Počas záznamu:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="173" />
+        <location filename="../artisanlib/events.py" line="178" />
         <source>Show</source>
         <translation>Zobraziť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="177" />
+        <location filename="../artisanlib/events.py" line="182" />
         <source>Annotation</source>
         <translation>Anotácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="182" />
+        <location filename="../artisanlib/events.py" line="187" />
         <source>Example before FCs</source>
         <translation>Príklad pred 1. crackom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="186" />
+        <location filename="../artisanlib/events.py" line="191" />
         <source>Example after FCs</source>
         <translation>Príklad po 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="264" />
+        <location filename="../artisanlib/events.py" line="269" />
         <source>Allowed Annotation Overlap</source>
         <translation>Povolené prekrytie anotácií</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6014" />
-        <location filename="../artisanlib/events.py" line="340" />
+        <location filename="../artisanlib/main.py" line="6018" />
+        <location filename="../artisanlib/events.py" line="345" />
         <source>Markers</source>
         <translation>Značky</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2153" />
-        <location filename="../artisanlib/roast_properties.py" line="1102" />
-        <location filename="../artisanlib/events.py" line="476" />
-        <source>Color</source>
-        <translation>Farba</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="478" />
+        <location filename="../artisanlib/events.py" line="483" />
         <source>Text Color</source>
         <translation>Farba textu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="848" />
+        <location filename="../artisanlib/main.py" line="849" />
         <location filename="../artisanlib/designer.py" line="85" />
-        <location filename="../artisanlib/events.py" line="480" />
+        <location filename="../artisanlib/events.py" line="485" />
         <source>Marker</source>
         <translation>Značka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="482" />
+        <location filename="../artisanlib/events.py" line="487" />
         <source>Thickness</source>
         <translation>Hrúbka</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1471" />
-        <location filename="../artisanlib/events.py" line="484" />
+        <location filename="../artisanlib/events.py" line="489" />
         <source>Opacity</source>
         <translation>Nepriehľadnosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="850" />
-        <location filename="../artisanlib/events.py" line="486" />
+        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/events.py" line="491" />
         <source>Size</source>
         <translation>Veľkosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26842" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/events.py" line="1602" />
-        <location filename="../artisanlib/events.py" line="613" />
-        <location filename="../artisanlib/events.py" line="601" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26857" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/events.py" line="1607" />
+        <location filename="../artisanlib/events.py" line="618" />
+        <location filename="../artisanlib/events.py" line="606" />
         <source>START</source>
         <translation>ŠTART</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15903" />
-        <location filename="../artisanlib/canvas.py" line="15894" />
-        <location filename="../artisanlib/events.py" line="647" />
+        <location filename="../artisanlib/canvas.py" line="15921" />
+        <location filename="../artisanlib/canvas.py" line="15912" />
+        <location filename="../artisanlib/events.py" line="652" />
         <source>MET</source>
         <translation>MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="675" />
+        <location filename="../artisanlib/events.py" line="680" />
         <source>Max Buttons Per Row</source>
         <translation>Max. tlačidiel v riadku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="683" />
+        <location filename="../artisanlib/events.py" line="688" />
         <source>Button Size</source>
         <translation>Veľkosť tlačidiel</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="762" />
+        <location filename="../artisanlib/events.py" line="767" />
         <source>Color Pattern</source>
         <translation>Farebná schéma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="781" />
+        <location filename="../artisanlib/events.py" line="786" />
         <source>current:</source>
         <translation>aktuálne:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6111" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6115" />
         <location filename="../artisanlib/roast_properties.py" line="3071" />
         <location filename="../artisanlib/ports.py" line="1527" />
-        <location filename="../artisanlib/events.py" line="1142" />
-        <location filename="../artisanlib/events.py" line="816" />
+        <location filename="../artisanlib/events.py" line="1147" />
+        <location filename="../artisanlib/events.py" line="821" />
         <source>Event</source>
         <translation>Udalosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="835" />
-        <location filename="../artisanlib/events.py" line="818" />
+        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="823" />
         <source>Action</source>
         <translation>Akcia</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1425" />
-        <location filename="../artisanlib/events.py" line="820" />
+        <location filename="../artisanlib/events.py" line="825" />
         <source>Command</source>
         <translation>Príkaz</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4080" />
-        <location filename="../artisanlib/events.py" line="823" />
+        <location filename="../artisanlib/events.py" line="4091" />
+        <location filename="../artisanlib/events.py" line="828" />
         <source>Offset</source>
         <translation>Posun</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1049" />
-        <location filename="../artisanlib/events.py" line="4079" />
-        <location filename="../artisanlib/events.py" line="825" />
+        <location filename="../artisanlib/events.py" line="4090" />
+        <location filename="../artisanlib/events.py" line="830" />
         <source>Factor</source>
         <translation>Faktor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="831" />
+        <location filename="../artisanlib/events.py" line="836" />
         <source>Bernoulli</source>
         <translation>Bernoulli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="841" />
+        <location filename="../artisanlib/events.py" line="846" />
         <source>Temp</source>
         <translation>Tepl.</translation>
     </message>
@@ -13006,60 +13100,60 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="3086" />
         <location filename="../artisanlib/roast_properties.py" line="3067" />
         <location filename="../artisanlib/roast_properties.py" line="128" />
-        <location filename="../artisanlib/events.py" line="843" />
+        <location filename="../artisanlib/events.py" line="848" />
         <source>Unit</source>
         <translation>Jednotka</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3091" />
         <location filename="../artisanlib/roast_properties.py" line="3090" />
-        <location filename="../artisanlib/events.py" line="1144" />
+        <location filename="../artisanlib/events.py" line="1149" />
         <source>Source</source>
         <translation>Zdroj</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1318" />
+        <location filename="../artisanlib/events.py" line="1323" />
         <source>Cluster</source>
         <translation>Zoskupiť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26819" />
-        <location filename="../artisanlib/main.py" line="26818" />
-        <location filename="../artisanlib/main.py" line="26816" />
+        <location filename="../artisanlib/main.py" line="26834" />
+        <location filename="../artisanlib/main.py" line="26833" />
+        <location filename="../artisanlib/main.py" line="26831" />
         <location filename="../artisanlib/ports.py" line="1224" />
         <location filename="../artisanlib/ports.py" line="731" />
-        <location filename="../artisanlib/events.py" line="1563" />
+        <location filename="../artisanlib/events.py" line="1568" />
         <source>OFF</source>
         <translation>VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1590" />
+        <location filename="../artisanlib/events.py" line="1595" />
         <source>RESET</source>
         <translation>RESET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12954" />
-        <location filename="../artisanlib/main.py" line="12511" />
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="12949" />
+        <location filename="../artisanlib/main.py" line="12512" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>Event button</source>
         <translation>Tlačidlo udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6126" />
-        <location filename="../artisanlib/events.py" line="3369" />
-        <location filename="../artisanlib/events.py" line="3350" />
+        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/events.py" line="3374" />
+        <location filename="../artisanlib/events.py" line="3355" />
         <source>its text</source>
         <translation>jeho text</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4077" />
+        <location filename="../artisanlib/events.py" line="4088" />
         <source>Slider Value</source>
         <translation>Hodnota posuvníka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="4078" />
+        <location filename="../artisanlib/events.py" line="4089" />
         <source>Target Value</source>
         <translation>Cieľová hodnota</translation>
     </message>
@@ -13091,7 +13185,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>DB#</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7332" />
         <location filename="../artisanlib/curves.py" line="1134" />
         <location filename="../artisanlib/ports.py" line="1046" />
         <location filename="../artisanlib/ports.py" line="271" />
@@ -13406,41 +13500,11 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>g</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2096" />
-        <location filename="../plus/blend.py" line="210" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/roast_properties.py" line="894" />
-        <location filename="../artisanlib/roast_properties.py" line="244" />
-        <location filename="../artisanlib/roast_properties.py" line="164" />
-        <source>Weight</source>
-        <translation>Hmotnosť</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="969" />
         <location filename="../artisanlib/roast_properties.py" line="261" />
         <location filename="../artisanlib/roast_properties.py" line="181" />
         <source>Volume</source>
         <translation>Objem</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4277" />
-        <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/devices.py" line="2111" />
-        <location filename="../artisanlib/roast_properties.py" line="892" />
-        <location filename="../artisanlib/roast_properties.py" line="228" />
-        <source>Green</source>
-        <translation>Zelená</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="4279" />
-        <location filename="../plus/schedule.py" line="2277" />
-        <location filename="../artisanlib/devices.py" line="2122" />
-        <location filename="../artisanlib/roast_properties.py" line="893" />
-        <location filename="../artisanlib/roast_properties.py" line="308" />
-        <source>Roasted</source>
-        <translation>Pražená</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="852" />
@@ -13452,22 +13516,6 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="857" />
         <source>Batch</source>
         <translation>Várka</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="401" />
-        <location filename="../artisanlib/statistics.py" line="217" />
-        <location filename="../artisanlib/dashboard.py" line="322" />
-        <location filename="../artisanlib/roast_properties.py" line="1129" />
-        <location filename="../artisanlib/roast_properties.py" line="883" />
-        <source>Beans</source>
-        <translation>Káva</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2142" />
-        <location filename="../artisanlib/canvas.py" line="11617" />
-        <location filename="../artisanlib/roast_properties.py" line="1008" />
-        <source>Density</source>
-        <translation>Hustota</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1082" />
@@ -13485,13 +13533,6 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Mletá</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2164" />
-        <location filename="../artisanlib/canvas.py" line="11622" />
-        <location filename="../artisanlib/roast_properties.py" line="1142" />
-        <source>Moisture</source>
-        <translation>Vlhkosť</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/roast_properties.py" line="1172" />
         <location filename="../artisanlib/roast_properties.py" line="1143" />
         <source>%</source>
@@ -13501,22 +13542,6 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1170" />
         <source>Ambient Conditions</source>
         <translation>Okolité podmienky</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2175" />
-        <location filename="../plus/schedule.py" line="2174" />
-        <location filename="../artisanlib/statistics.py" line="228" />
-        <location filename="../artisanlib/roast_properties.py" line="1221" />
-        <source>Roasting Notes</source>
-        <translation>Poznámky k praženiu</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2188" />
-        <location filename="../plus/schedule.py" line="2187" />
-        <location filename="../artisanlib/statistics.py" line="230" />
-        <location filename="../artisanlib/roast_properties.py" line="1228" />
-        <source>Cupping Notes</source>
-        <translation>Poznámky z cuppingu</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1429" />
@@ -13534,20 +13559,6 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1433" />
         <source>Blend</source>
         <translation>Zmes</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2131" />
-        <location filename="../artisanlib/main.py" line="24014" />
-        <location filename="../artisanlib/roast_properties.py" line="1816" />
-        <source>Defects</source>
-        <translation>Defekty</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2120" />
-        <location filename="../artisanlib/statistics.py" line="246" />
-        <location filename="../artisanlib/roast_properties.py" line="1817" />
-        <source>Yield</source>
-        <translation>Výťažnosť</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="2053" />
@@ -13632,7 +13643,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>(mm:ss)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7328" />
+        <location filename="../artisanlib/main.py" line="7333" />
         <location filename="../artisanlib/roast_properties.py" line="3114" />
         <source>Duration</source>
         <translation>Trvanie</translation>
@@ -13655,7 +13666,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16027" />
+        <location filename="../artisanlib/canvas.py" line="16049" />
         <location filename="../artisanlib/roast_properties.py" line="3766" />
         <location filename="../artisanlib/roast_properties.py" line="3761" />
         <location filename="../artisanlib/roast_properties.py" line="3737" />
@@ -13697,7 +13708,7 @@ Klávesové skratky musia byť zakázané (ENTER)</translation>
         <translation>Model</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5852" />
+        <location filename="../artisanlib/main.py" line="5856" />
         <location filename="../artisanlib/roast_properties.py" line="4339" />
         <source>Heating</source>
         <translation>Ohrev</translation>
@@ -13815,7 +13826,7 @@ všetky</translation>
         <translation>Počet nájdených chýb: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="1253" />
+        <location filename="../artisanlib/main.py" line="1254" />
         <location filename="../artisanlib/designer.py" line="87" />
         <source>Time</source>
         <translation>Čas</translation>
@@ -14091,12 +14102,6 @@ všetky</translation>
         <translation>Pražička</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2181" />
-        <location filename="../artisanlib/statistics.py" line="229" />
-        <source>Cupping Score</source>
-        <translation>Cupping skóre</translation>
-    </message>
-    <message>
         <location filename="../artisanlib/statistics.py" line="243" />
         <source>Cupping Correction</source>
         <translation>Korekcia cuppingu</translation>
@@ -14169,60 +14174,60 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
         <translation>Aktuálna sada alarmov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1022" />
-        <location filename="../artisanlib/alarms.py" line="542" />
+        <location filename="../artisanlib/alarms.py" line="1052" />
+        <location filename="../artisanlib/alarms.py" line="544" />
         <source>Enter description</source>
         <translation>Zadajte popis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3105" />
+        <location filename="../artisanlib/main.py" line="3106" />
         <location filename="../artisanlib/large_lcds.py" line="621" />
         <source>PID SV</source>
         <translation>PID SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3109" />
+        <location filename="../artisanlib/main.py" line="3110" />
         <location filename="../artisanlib/large_lcds.py" line="629" />
         <source>PID %</source>
         <translation>PID %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="844" />
+        <location filename="../artisanlib/main.py" line="845" />
         <source>Line style</source>
         <translation>Štýl čiary</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="845" />
+        <location filename="../artisanlib/main.py" line="846" />
         <source>Draw style</source>
         <translation>Štýl kreslenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="847" />
+        <location filename="../artisanlib/main.py" line="848" />
         <source>Color (RGBA)</source>
         <translation>Farba (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="849" />
+        <location filename="../artisanlib/main.py" line="850" />
         <source>Symbol</source>
         <translation>Symbol</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="851" />
+        <location filename="../artisanlib/main.py" line="852" />
         <source>Face color (RGBA)</source>
         <translation>Farba výplne (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="852" />
+        <location filename="../artisanlib/main.py" line="853" />
         <source>Edge color (RGBA)</source>
         <translation>Farba okraja (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15891" />
-        <location filename="../artisanlib/main.py" line="7824" />
-        <location filename="../artisanlib/main.py" line="6936" />
-        <location filename="../artisanlib/main.py" line="6934" />
-        <location filename="../artisanlib/main.py" line="3518" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15909" />
+        <location filename="../artisanlib/main.py" line="7823" />
+        <location filename="../artisanlib/main.py" line="6942" />
+        <location filename="../artisanlib/main.py" line="6940" />
+        <location filename="../artisanlib/main.py" line="3519" />
         <source>AUC</source>
         <translation>AUC</translation>
     </message>
@@ -14231,444 +14236,444 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
         <location filename="../artisanlib/canvas.py" line="2421" />
         <location filename="../artisanlib/devices.py" line="3659" />
         <location filename="../artisanlib/devices.py" line="3645" />
-        <location filename="../artisanlib/main.py" line="6117" />
-        <location filename="../artisanlib/main.py" line="6111" />
-        <location filename="../artisanlib/main.py" line="6102" />
-        <location filename="../artisanlib/main.py" line="6095" />
-        <location filename="../artisanlib/main.py" line="6069" />
+        <location filename="../artisanlib/main.py" line="6121" />
+        <location filename="../artisanlib/main.py" line="6115" />
+        <location filename="../artisanlib/main.py" line="6106" />
+        <location filename="../artisanlib/main.py" line="6099" />
+        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6040" />
+        <location filename="../artisanlib/main.py" line="6037" />
         <location filename="../artisanlib/main.py" line="6036" />
+        <location filename="../artisanlib/main.py" line="6034" />
         <location filename="../artisanlib/main.py" line="6033" />
-        <location filename="../artisanlib/main.py" line="6032" />
-        <location filename="../artisanlib/main.py" line="6030" />
-        <location filename="../artisanlib/main.py" line="6029" />
-        <location filename="../artisanlib/main.py" line="6027" />
-        <location filename="../artisanlib/main.py" line="6024" />
-        <location filename="../artisanlib/main.py" line="6021" />
-        <location filename="../artisanlib/main.py" line="6018" />
-        <location filename="../artisanlib/main.py" line="6015" />
-        <location filename="../artisanlib/main.py" line="6012" />
-        <location filename="../artisanlib/main.py" line="6009" />
-        <location filename="../artisanlib/main.py" line="6006" />
-        <location filename="../artisanlib/main.py" line="6003" />
+        <location filename="../artisanlib/main.py" line="6031" />
+        <location filename="../artisanlib/main.py" line="6028" />
+        <location filename="../artisanlib/main.py" line="6025" />
+        <location filename="../artisanlib/main.py" line="6022" />
+        <location filename="../artisanlib/main.py" line="6019" />
+        <location filename="../artisanlib/main.py" line="6016" />
+        <location filename="../artisanlib/main.py" line="6013" />
+        <location filename="../artisanlib/main.py" line="6010" />
+        <location filename="../artisanlib/main.py" line="6007" />
         <source>Background</source>
         <translation>Pozadie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6120" />
-        <location filename="../artisanlib/main.py" line="6017" />
+        <location filename="../artisanlib/main.py" line="6124" />
+        <location filename="../artisanlib/main.py" line="6021" />
         <source>Text</source>
         <translation>Text</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6020" />
+        <location filename="../artisanlib/main.py" line="6024" />
         <source>Time Guide</source>
         <translation>Časový sprievodca</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6023" />
+        <location filename="../artisanlib/main.py" line="6027" />
         <source>Background ET</source>
         <translation>ET pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6026" />
+        <location filename="../artisanlib/main.py" line="6030" />
         <source>Background BT</source>
         <translation>BT pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6035" />
+        <location filename="../artisanlib/main.py" line="6039" />
         <source>Background Extra</source>
         <translation>Extra pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6038" />
+        <location filename="../artisanlib/main.py" line="6042" />
         <source>X Label</source>
         <translation>Popis osi X</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6045" />
-        <location filename="../artisanlib/main.py" line="6042" />
-        <location filename="../artisanlib/main.py" line="6039" />
+        <location filename="../artisanlib/main.py" line="6049" />
+        <location filename="../artisanlib/main.py" line="6046" />
+        <location filename="../artisanlib/main.py" line="6043" />
         <source>Canvas</source>
         <translation>Plátno</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6041" />
+        <location filename="../artisanlib/main.py" line="6045" />
         <source>Y Label</source>
         <translation>Popis osi Y</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6047" />
+        <location filename="../artisanlib/main.py" line="6051" />
         <source>SpecialEventText</source>
         <translation>Text špec. udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6048" />
+        <location filename="../artisanlib/main.py" line="6052" />
         <source>SpecialEventBox</source>
         <translation>Rámček špec. udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6050" />
+        <location filename="../artisanlib/main.py" line="6054" />
         <source>Bg SpecialEventText</source>
         <translation>Text špec. udalosti pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6051" />
+        <location filename="../artisanlib/main.py" line="6055" />
         <source>Bg SpecialEventBox</source>
         <translation>Rámček špec. udalosti pozadia</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3660" />
         <location filename="../artisanlib/devices.py" line="3646" />
-        <location filename="../artisanlib/main.py" line="6114" />
-        <location filename="../artisanlib/main.py" line="6105" />
-        <location filename="../artisanlib/main.py" line="6098" />
-        <location filename="../artisanlib/main.py" line="6063" />
-        <location filename="../artisanlib/main.py" line="6060" />
-        <location filename="../artisanlib/main.py" line="6057" />
-        <location filename="../artisanlib/main.py" line="6054" />
+        <location filename="../artisanlib/main.py" line="6118" />
+        <location filename="../artisanlib/main.py" line="6109" />
+        <location filename="../artisanlib/main.py" line="6102" />
+        <location filename="../artisanlib/main.py" line="6067" />
+        <location filename="../artisanlib/main.py" line="6064" />
+        <location filename="../artisanlib/main.py" line="6061" />
+        <location filename="../artisanlib/main.py" line="6058" />
         <source>Legend bkgnd</source>
         <translation>Pozadie legendy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6065" />
+        <location filename="../artisanlib/main.py" line="6069" />
         <source>MET Text</source>
         <translation>Text MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6068" />
-        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6070" />
         <source>MET Box</source>
         <translation>Rámček MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6072" />
+        <location filename="../artisanlib/main.py" line="6076" />
         <source>Timer LCD Digits</source>
         <translation>Číslice LCD časovača</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6073" />
+        <location filename="../artisanlib/main.py" line="6077" />
         <source>Timer LCD Background</source>
         <translation>Pozadie LCD časovača</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6081" />
-        <location filename="../artisanlib/main.py" line="6075" />
+        <location filename="../artisanlib/main.py" line="6085" />
+        <location filename="../artisanlib/main.py" line="6079" />
         <source>ET LCD Digits</source>
         <translation>Číslice LCD ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6082" />
-        <location filename="../artisanlib/main.py" line="6076" />
+        <location filename="../artisanlib/main.py" line="6086" />
+        <location filename="../artisanlib/main.py" line="6080" />
         <source>ET LCD Background</source>
         <translation>Pozadie LCD ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6084" />
-        <location filename="../artisanlib/main.py" line="6078" />
+        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6082" />
         <source>BT LCD Digits</source>
         <translation>Číslice LCD BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6085" />
-        <location filename="../artisanlib/main.py" line="6079" />
+        <location filename="../artisanlib/main.py" line="6089" />
+        <location filename="../artisanlib/main.py" line="6083" />
         <source>BT LCD Background</source>
         <translation>Pozadie LCD BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6087" />
+        <location filename="../artisanlib/main.py" line="6091" />
         <source>Extra/PID LCD Digits</source>
         <translation>Číslice LCD Extra/PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6092" />
         <source>Extra/PID LCD Background</source>
         <translation>Pozadie LCD Extra/PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6938" />
+        <location filename="../artisanlib/main.py" line="6944" />
         <source>AUC FCs</source>
         <translation>AUC 1C</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17429" />
-        <location filename="../artisanlib/main.py" line="27521" />
-        <location filename="../artisanlib/main.py" line="7305" />
+        <location filename="../artisanlib/canvas.py" line="17446" />
+        <location filename="../artisanlib/main.py" line="27536" />
+        <location filename="../artisanlib/main.py" line="7310" />
         <source>ln()</source>
         <translation>ln()</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27519" />
-        <location filename="../artisanlib/main.py" line="27517" />
-        <location filename="../artisanlib/main.py" line="7308" />
-        <location filename="../artisanlib/main.py" line="7307" />
+        <location filename="../artisanlib/main.py" line="27534" />
+        <location filename="../artisanlib/main.py" line="27532" />
+        <location filename="../artisanlib/main.py" line="7313" />
+        <location filename="../artisanlib/main.py" line="7312" />
         <source>x</source>
         <translation>x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27515" />
-        <location filename="../artisanlib/main.py" line="27466" />
-        <location filename="../artisanlib/main.py" line="7309" />
+        <location filename="../artisanlib/main.py" line="27530" />
+        <location filename="../artisanlib/main.py" line="27481" />
+        <location filename="../artisanlib/main.py" line="7314" />
         <source>Bkgnd</source>
         <translation>Pozadie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7320" />
-        <location filename="../artisanlib/main.py" line="7316" />
-        <location filename="../artisanlib/main.py" line="7312" />
+        <location filename="../artisanlib/main.py" line="7325" />
+        <location filename="../artisanlib/main.py" line="7321" />
+        <location filename="../artisanlib/main.py" line="7317" />
         <source>On</source>
         <translation>Zap.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7322" />
-        <location filename="../artisanlib/main.py" line="7318" />
-        <location filename="../artisanlib/main.py" line="7314" />
+        <location filename="../artisanlib/main.py" line="7327" />
+        <location filename="../artisanlib/main.py" line="7323" />
+        <location filename="../artisanlib/main.py" line="7319" />
         <source>Off</source>
         <translation>Vyp.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7329" />
+        <location filename="../artisanlib/main.py" line="7334" />
         <source>Max Delta</source>
         <translation>Max. delta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7330" />
+        <location filename="../artisanlib/main.py" line="7335" />
         <source>Swing</source>
         <translation>Výkyv</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7331" />
+        <location filename="../artisanlib/main.py" line="7336" />
         <source>ABC/secs</source>
         <translation>ABC/s</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7342" />
+        <location filename="../artisanlib/main.py" line="7347" />
         <source>Segment Analysis (rise, crash and flick)</source>
         <translation>Analýza segmentov (rise, crash a flick)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7347" />
+        <location filename="../artisanlib/main.py" line="7352" />
         <source>Background Align</source>
         <translation>Zarovnanie pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7361" />
+        <location filename="../artisanlib/main.py" line="7366" />
         <source>Curve Fit</source>
         <translation>Aproximácia krivky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Samples Threshold</source>
         <translation>Prah vzoriek</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7362" />
+        <location filename="../artisanlib/main.py" line="7367" />
         <source>Delta Threshold</source>
         <translation>Prah delty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Sample rate (secs)</source>
         <translation>Vzorkovacia frekvencia (s)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7363" />
+        <location filename="../artisanlib/main.py" line="7368" />
         <source>Smooth Curves/Spikes</source>
         <translation>Vyhladiť krivky/špičky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Delta Span/Smoothing</source>
         <translation>Delta rozpätie/vyhladzovanie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7364" />
+        <location filename="../artisanlib/main.py" line="7369" />
         <source>Polyfit/Optimal Smoothing</source>
         <translation>Polyfit/optimálne vyhladenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Fit RoRoR (C/min/min)</source>
         <translation>Aproximácia RoRoR (C/min/min)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7365" />
+        <location filename="../artisanlib/main.py" line="7370" />
         <source>Actual RoR at FCs</source>
         <translation>Skutočný RoR pri 1. cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="7908" />
         <source>ALL FINISHING MODE</source>
         <translation>REŽIM CELÝ VÝVOJ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8074" />
-        <location filename="../artisanlib/main.py" line="7928" />
+        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="7927" />
         <source>DEV%</source>
         <translation>VÝVOJ%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8144" />
-        <location filename="../artisanlib/main.py" line="7960" />
+        <location filename="../artisanlib/main.py" line="8143" />
+        <location filename="../artisanlib/main.py" line="7959" />
         <source>DRY%</source>
         <translation>SUŠ%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8103" />
         <location filename="../artisanlib/main.py" line="8102" />
-        <location filename="../artisanlib/main.py" line="8068" />
+        <location filename="../artisanlib/main.py" line="8101" />
         <location filename="../artisanlib/main.py" line="8067" />
-        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="8066" />
+        <location filename="../artisanlib/main.py" line="7997" />
         <source>TIME MODE</source>
         <translation>ČASOVÝ REŽIM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8107" />
         <location filename="../artisanlib/main.py" line="8106" />
-        <location filename="../artisanlib/main.py" line="8073" />
+        <location filename="../artisanlib/main.py" line="8105" />
         <location filename="../artisanlib/main.py" line="8072" />
-        <location filename="../artisanlib/main.py" line="8002" />
+        <location filename="../artisanlib/main.py" line="8071" />
+        <location filename="../artisanlib/main.py" line="8001" />
         <source>PERCENTAGE MODE</source>
         <translation>PERCENTUÁLNY REŽIM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8011" />
+        <location filename="../artisanlib/main.py" line="8010" />
         <source>RAMP%</source>
         <translation>RAMPA%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8111" />
         <location filename="../artisanlib/main.py" line="8110" />
-        <location filename="../artisanlib/main.py" line="8084" />
+        <location filename="../artisanlib/main.py" line="8109" />
         <location filename="../artisanlib/main.py" line="8083" />
-        <location filename="../artisanlib/main.py" line="8014" />
+        <location filename="../artisanlib/main.py" line="8082" />
+        <location filename="../artisanlib/main.py" line="8013" />
         <source>TEMP MODE</source>
         <translation>TEPLOTNÝ REŽIM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23906" />
+        <location filename="../artisanlib/main.py" line="23921" />
         <source>/m</source>
         <translation>/m</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23922" />
+        <location filename="../artisanlib/main.py" line="23937" />
         <source>greens</source>
         <translation>zelená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23926" />
+        <location filename="../artisanlib/main.py" line="23941" />
         <source>roasted</source>
         <translation>pražená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26821" />
-        <location filename="../artisanlib/main.py" line="26820" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26836" />
+        <location filename="../artisanlib/main.py" line="26835" />
         <source>AUTO</source>
         <translation>AUTO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26833" />
-        <location filename="../artisanlib/main.py" line="26821" />
+        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26848" />
+        <location filename="../artisanlib/main.py" line="26836" />
         <source>MANUAL</source>
         <translation>RUČNE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26822" />
+        <location filename="../artisanlib/main.py" line="26837" />
         <source>FLAP</source>
         <translation>KLAPKA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26824" />
-        <location filename="../artisanlib/main.py" line="26823" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26839" />
+        <location filename="../artisanlib/main.py" line="26838" />
         <source>CLOSE</source>
         <translation>ZAVRIEŤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26835" />
-        <location filename="../artisanlib/main.py" line="26824" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26850" />
+        <location filename="../artisanlib/main.py" line="26839" />
         <source>OPEN</source>
         <translation>OTVORIŤ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26825" />
+        <location filename="../artisanlib/main.py" line="26840" />
         <source>CONTROL</source>
         <translation>OVLÁDANIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26826" />
+        <location filename="../artisanlib/main.py" line="26841" />
         <source>DISCHARGE</source>
         <translation>VYPRÁZDNENIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26828" />
+        <location filename="../artisanlib/main.py" line="26843" />
         <source>HEATING</source>
         <translation>OHREV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26829" />
+        <location filename="../artisanlib/main.py" line="26844" />
         <source>STIRRER</source>
         <translation>MIEŠADLO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26830" />
+        <location filename="../artisanlib/main.py" line="26845" />
         <source>FILL</source>
         <translation>PLNENIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26832" />
+        <location filename="../artisanlib/main.py" line="26847" />
         <source>COOLING</source>
         <translation>CHLADENIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/main.py" line="26852" />
         <source>STOP</source>
         <translation>STOP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26841" />
+        <location filename="../artisanlib/main.py" line="26856" />
         <source>RELEASE</source>
         <translation>UVOĽNENIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27508" />
+        <location filename="../artisanlib/main.py" line="27523" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
         <translation>Aproximácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27509" />
+        <location filename="../artisanlib/main.py" line="27524" />
         <source>RMSE BT</source>
         <translation>RMSE BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27510" />
+        <location filename="../artisanlib/main.py" line="27525" />
         <source>MSE BT</source>
         <translation>MSE BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15904" />
-        <location filename="../artisanlib/canvas.py" line="15893" />
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/canvas.py" line="15922" />
+        <location filename="../artisanlib/canvas.py" line="15911" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>RoR</source>
         <translation>RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27511" />
+        <location filename="../artisanlib/main.py" line="27526" />
         <source>@FCs</source>
         <translation>@1C</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27512" />
+        <location filename="../artisanlib/main.py" line="27527" />
         <source>Max+/Max- RoR</source>
         <translation>Max+/Max- RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27522" />
+        <location filename="../artisanlib/main.py" line="27537" />
         <source>Curve Fit Analysis</source>
         <translation>Analýza aproximácie krivky</translation>
     </message>
@@ -15032,104 +15037,104 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
         <translation>CHLADENIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9490" />
+        <location filename="../artisanlib/canvas.py" line="9496" />
         <source>BackgroundXT</source>
         <translation>BackgroundXT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9549" />
+        <location filename="../artisanlib/canvas.py" line="9555" />
         <source>BackgroundYT</source>
         <translation>BackgroundYT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18120" />
-        <location filename="../artisanlib/canvas.py" line="9583" />
+        <location filename="../artisanlib/canvas.py" line="18137" />
+        <location filename="../artisanlib/canvas.py" line="9589" />
         <source>BackgroundET</source>
         <translation>BackgroundET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18124" />
-        <location filename="../artisanlib/canvas.py" line="9614" />
+        <location filename="../artisanlib/canvas.py" line="18141" />
+        <location filename="../artisanlib/canvas.py" line="9620" />
         <source>BackgroundBT</source>
         <translation>BackgroundBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9640" />
+        <location filename="../artisanlib/canvas.py" line="9646" />
         <source>BackgroundDeltaET</source>
         <translation>BackgroundDeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9659" />
+        <location filename="../artisanlib/canvas.py" line="9665" />
         <source>BackgroundDeltaBT</source>
         <translation>BackgroundDeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11075" />
+        <location filename="../artisanlib/canvas.py" line="11081" />
         <source>ETprojection</source>
         <translation>ETprojection</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11082" />
+        <location filename="../artisanlib/canvas.py" line="11088" />
         <source>DeltaETprojection</source>
         <translation>DeltaETprojection</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11088" />
+        <location filename="../artisanlib/canvas.py" line="11094" />
         <source>BTprojection</source>
         <translation>BTprojection</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11095" />
+        <location filename="../artisanlib/canvas.py" line="11101" />
         <source>DeltaBTprojection</source>
         <translation>DeltaBTprojection</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11099" />
+        <location filename="../artisanlib/canvas.py" line="11105" />
         <source>TIMEguide</source>
         <translation>TIMEguide</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11104" />
+        <location filename="../artisanlib/canvas.py" line="11110" />
         <source>AUCguide</source>
         <translation>AUCguide</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="103" />
-        <location filename="../artisanlib/canvas.py" line="12680" />
-        <location filename="../artisanlib/canvas.py" line="12515" />
-        <location filename="../artisanlib/canvas.py" line="11740" />
+        <location filename="../artisanlib/canvas.py" line="12689" />
+        <location filename="../artisanlib/canvas.py" line="12521" />
+        <location filename="../artisanlib/canvas.py" line="11746" />
         <source>Correction</source>
         <translation>Korekcia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15685" />
+        <location filename="../artisanlib/canvas.py" line="15699" />
         <source>Event #&lt;b&gt;{0} &lt;/b&gt;</source>
         <translation>Udalosť #&lt;b&gt;{0} &lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15906" />
-        <location filename="../artisanlib/canvas.py" line="15897" />
+        <location filename="../artisanlib/canvas.py" line="15924" />
+        <location filename="../artisanlib/canvas.py" line="15915" />
         <source>CM</source>
         <translation>CM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15908" />
-        <location filename="../artisanlib/canvas.py" line="15899" />
+        <location filename="../artisanlib/canvas.py" line="15926" />
+        <location filename="../artisanlib/canvas.py" line="15917" />
         <source>FC</source>
         <translation>1C</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18091" />
+        <location filename="../artisanlib/canvas.py" line="18108" />
         <source>Designer</source>
         <translation>Návrhár</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18925" />
+        <location filename="../artisanlib/canvas.py" line="18942" />
         <source>BT {0} {1}/min for {2}</source>
         <translation>BT {0} {1}/min počas {2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18938" />
+        <location filename="../artisanlib/canvas.py" line="18955" />
         <source>ET {0} {1}/min for {2}</source>
         <translation>ET {0} {1}/min počas {2}</translation>
     </message>
@@ -15152,11 +15157,6 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
         <location filename="../artisanlib/cup_profile.py" line="160" />
         <source>Aspect Ratio</source>
         <translation>Pomer strán</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2180" />
-        <source>Score</source>
-        <translation>Skóre</translation>
     </message>
     <message>
         <source>Open Completed Roast in Viewer</source>
@@ -15205,662 +15205,662 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
 </context><context>
     <name>MAC_APPLICATION_MENU</name>
     <message>
-        <location filename="../artisanlib/main.py" line="2017" />
+        <location filename="../artisanlib/main.py" line="2018" />
         <source>Services</source>
         <translation>Služby</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2018" />
+        <location filename="../artisanlib/main.py" line="2019" />
         <source>Hide {0}</source>
         <translation>Skryť {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2019" />
+        <location filename="../artisanlib/main.py" line="2020" />
         <source>Hide Others</source>
         <translation>Skryť ostatné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2020" />
+        <location filename="../artisanlib/main.py" line="2021" />
         <source>Show All</source>
         <translation>Zobraziť všetko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2021" />
+        <location filename="../artisanlib/main.py" line="2022" />
         <source>Preferences...</source>
         <translation>Nastavenia...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2387" />
-        <location filename="../artisanlib/main.py" line="2022" />
+        <location filename="../artisanlib/main.py" line="2388" />
+        <location filename="../artisanlib/main.py" line="2023" />
         <source>Quit {0}</source>
         <translation>Ukončiť {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2710" />
-        <location filename="../artisanlib/main.py" line="2708" />
-        <location filename="../artisanlib/main.py" line="2023" />
+        <location filename="../artisanlib/main.py" line="2711" />
+        <location filename="../artisanlib/main.py" line="2709" />
+        <location filename="../artisanlib/main.py" line="2024" />
         <source>About {0}</source>
         <translation>O aplikácii {0}</translation>
     </message>
 </context><context>
     <name>Marker</name>
     <message>
-        <location filename="../artisanlib/events.py" line="431" />
+        <location filename="../artisanlib/events.py" line="436" />
         <source>Circle</source>
         <translation>Kruh</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="432" />
+        <location filename="../artisanlib/events.py" line="437" />
         <source>Square</source>
         <translation>Štvorec</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="433" />
+        <location filename="../artisanlib/events.py" line="438" />
         <source>Pentagon</source>
         <translation>Päťuholník</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="434" />
+        <location filename="../artisanlib/events.py" line="439" />
         <source>Diamond</source>
         <translation>Kosoštvorec</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="435" />
+        <location filename="../artisanlib/events.py" line="440" />
         <source>Star</source>
         <translation>Hviezda</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="436" />
+        <location filename="../artisanlib/events.py" line="441" />
         <source>Hexagon 1</source>
         <translation>Šesťuholník 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="437" />
+        <location filename="../artisanlib/events.py" line="442" />
         <source>Hexagon 2</source>
         <translation>Šesťuholník 2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="438" />
+        <location filename="../artisanlib/events.py" line="443" />
         <source>+</source>
         <translation>+</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="439" />
+        <location filename="../artisanlib/events.py" line="444" />
         <source>x</source>
         <translation>x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="440" />
+        <location filename="../artisanlib/events.py" line="445" />
         <source>None</source>
         <translation>Žiadna</translation>
     </message>
 </context><context>
     <name>Menu</name>
     <message>
-        <location filename="../artisanlib/main.py" line="4081" />
+        <location filename="../artisanlib/main.py" line="2660" />
+        <location filename="../plus/schedule.py" line="2530" />
+        <source>Schedule</source>
+        <translation>Plán</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="4082" />
         <location filename="../artisanlib/pid_dialogs.py" line="807" />
         <source>Config</source>
         <translation>Nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4069" />
-        <location filename="../artisanlib/main.py" line="2328" />
+        <location filename="../artisanlib/main.py" line="4070" />
+        <location filename="../artisanlib/main.py" line="2329" />
         <location filename="../artisanlib/dashboard.py" line="314" />
         <source>Roast</source>
         <translation>Praženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2586" />
+        <location filename="../artisanlib/main.py" line="2587" />
         <location filename="../artisanlib/dashboard.py" line="350" />
         <source>Comparator</source>
         <translation>Porovnávač</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2591" />
+        <location filename="../artisanlib/main.py" line="2592" />
         <location filename="../artisanlib/dashboard.py" line="364" />
         <source>Designer</source>
         <translation>Návrhár</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2666" />
+        <location filename="../artisanlib/main.py" line="2667" />
         <location filename="../artisanlib/large_lcds.py" line="393" />
         <source>Main LCDs</source>
         <translation>Hlavné LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2672" />
+        <location filename="../artisanlib/main.py" line="2673" />
         <location filename="../artisanlib/large_lcds.py" line="560" />
         <source>Delta LCDs</source>
         <translation>Delta LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2677" />
+        <location filename="../artisanlib/main.py" line="2678" />
         <location filename="../artisanlib/large_lcds.py" line="614" />
         <source>PID LCDs</source>
         <translation>PID LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2682" />
+        <location filename="../artisanlib/main.py" line="2683" />
         <location filename="../artisanlib/large_lcds.py" line="662" />
         <source>Extra LCDs</source>
         <translation>Extra LCD</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2687" />
+        <location filename="../artisanlib/main.py" line="2688" />
         <location filename="../artisanlib/large_lcds.py" line="784" />
         <source>Phases LCDs</source>
         <translation>LCD fáz</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2692" />
+        <location filename="../artisanlib/main.py" line="2693" />
         <location filename="../artisanlib/large_lcds.py" line="890" />
         <source>Scale LCDs</source>
         <translation>LCD váhy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5449" />
-        <location filename="../artisanlib/main.py" line="2039" />
+        <location filename="../artisanlib/main.py" line="5451" />
+        <location filename="../artisanlib/main.py" line="2040" />
         <source>New</source>
         <translation>Nový</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2043" />
+        <location filename="../artisanlib/main.py" line="2044" />
         <source>Open...</source>
         <translation>Otvoriť...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2050" />
+        <location filename="../artisanlib/main.py" line="2051" />
         <source>Open Recent</source>
         <translation>Otvoriť nedávne</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2060" />
+        <location filename="../artisanlib/main.py" line="2061" />
         <source>Import</source>
         <translation>Importovať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2147" />
+        <location filename="../artisanlib/main.py" line="2148" />
         <source>Convert From</source>
         <translation>Previesť z</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2201" />
+        <location filename="../artisanlib/main.py" line="2202" />
         <source>Save</source>
         <translation>Uložiť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2207" />
+        <location filename="../artisanlib/main.py" line="2208" />
         <source>Save As...</source>
         <translation>Uložiť ako...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2214" />
+        <location filename="../artisanlib/main.py" line="2215" />
         <source>Save a Copy As...</source>
         <translation>Uložiť kópiu ako...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2217" />
+        <location filename="../artisanlib/main.py" line="2218" />
         <source>Export</source>
         <translation>Exportovať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2260" />
-        <location filename="../artisanlib/main.py" line="2220" />
+        <location filename="../artisanlib/main.py" line="2261" />
+        <location filename="../artisanlib/main.py" line="2221" />
         <source>artisan CSV...</source>
         <translation>artisan CSV...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2264" />
-        <location filename="../artisanlib/main.py" line="2224" />
+        <location filename="../artisanlib/main.py" line="2265" />
+        <location filename="../artisanlib/main.py" line="2225" />
         <source>artisan JSON...</source>
         <translation>artisan JSON...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2365" />
-        <location filename="../artisanlib/main.py" line="2350" />
-        <location filename="../artisanlib/main.py" line="2284" />
-        <location filename="../artisanlib/main.py" line="2230" />
+        <location filename="../artisanlib/main.py" line="2366" />
+        <location filename="../artisanlib/main.py" line="2351" />
+        <location filename="../artisanlib/main.py" line="2285" />
+        <location filename="../artisanlib/main.py" line="2231" />
         <source>Excel...</source>
         <translation>Excel...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2248" />
+        <location filename="../artisanlib/main.py" line="2249" />
         <source>Convert To</source>
         <translation>Previesť do</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2250" />
+        <location filename="../artisanlib/main.py" line="2251" />
         <source>Fahrenheit...</source>
         <translation>Fahrenheit...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2254" />
+        <location filename="../artisanlib/main.py" line="2255" />
         <source>Celsius...</source>
         <translation>Celzius...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2319" />
-        <location filename="../artisanlib/main.py" line="2290" />
+        <location filename="../artisanlib/main.py" line="2320" />
+        <location filename="../artisanlib/main.py" line="2291" />
         <source>PNG...</source>
         <translation>PNG...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2294" />
+        <location filename="../artisanlib/main.py" line="2295" />
         <source>JPEG...</source>
         <translation>JPEG...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2298" />
+        <location filename="../artisanlib/main.py" line="2299" />
         <source>SVG...</source>
         <translation>SVG...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2370" />
-        <location filename="../artisanlib/main.py" line="2356" />
-        <location filename="../artisanlib/main.py" line="2341" />
-        <location filename="../artisanlib/main.py" line="2330" />
-        <location filename="../artisanlib/main.py" line="2302" />
+        <location filename="../artisanlib/main.py" line="2371" />
+        <location filename="../artisanlib/main.py" line="2357" />
+        <location filename="../artisanlib/main.py" line="2342" />
+        <location filename="../artisanlib/main.py" line="2331" />
+        <location filename="../artisanlib/main.py" line="2303" />
         <source>PDF...</source>
         <translation>PDF...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2306" />
+        <location filename="../artisanlib/main.py" line="2307" />
         <source>Roast Report PDF...</source>
         <translation>Report praženia PDF...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2310" />
+        <location filename="../artisanlib/main.py" line="2311" />
         <source>Save Graph</source>
         <translation>Uložiť graf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2327" />
+        <location filename="../artisanlib/main.py" line="2328" />
         <source>Report</source>
         <translation>Report</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2359" />
-        <location filename="../artisanlib/main.py" line="2344" />
-        <location filename="../artisanlib/main.py" line="2334" />
+        <location filename="../artisanlib/main.py" line="2360" />
+        <location filename="../artisanlib/main.py" line="2345" />
+        <location filename="../artisanlib/main.py" line="2335" />
         <source>Web...</source>
         <translation>Web...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2339" />
+        <location filename="../artisanlib/main.py" line="2340" />
         <source>Batches</source>
         <translation>Várky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2362" />
-        <location filename="../artisanlib/main.py" line="2347" />
+        <location filename="../artisanlib/main.py" line="2363" />
+        <location filename="../artisanlib/main.py" line="2348" />
         <source>CSV...</source>
         <translation>CSV...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2354" />
+        <location filename="../artisanlib/main.py" line="2355" />
         <source>Ranking</source>
         <translation>Poradie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2377" />
+        <location filename="../artisanlib/main.py" line="2378" />
         <source>Print...</source>
         <translation>Tlačiť...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2393" />
+        <location filename="../artisanlib/main.py" line="2394" />
         <source>Cut</source>
         <translation>Vystrihnúť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2396" />
+        <location filename="../artisanlib/main.py" line="2397" />
         <source>Copy</source>
         <translation>Kopírovať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2399" />
+        <location filename="../artisanlib/main.py" line="2400" />
         <source>Paste</source>
         <translation>Prilepiť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2404" />
+        <location filename="../artisanlib/main.py" line="2405" />
         <source>Properties...</source>
         <translation>Vlastnosti...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2409" />
+        <location filename="../artisanlib/main.py" line="2410" />
         <source>Template...</source>
         <translation>Šablóna...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2413" />
+        <location filename="../artisanlib/main.py" line="2414" />
         <source>Cup Profile...</source>
         <translation>Chuťový profil...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2416" />
+        <location filename="../artisanlib/main.py" line="2417" />
         <source>Switch Profiles</source>
         <translation>Prehodiť profily</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2420" />
+        <location filename="../artisanlib/main.py" line="2421" />
         <source>Switch ET&lt;-&gt;BT</source>
         <translation>Prehodiť ET&lt;-&gt;BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2426" />
+        <location filename="../artisanlib/main.py" line="2427" />
         <source>Machine</source>
         <translation>Stroj</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2431" />
+        <location filename="../artisanlib/main.py" line="2432" />
         <source>Machine Display Name</source>
         <translation>Zobrazovaný názov stroja</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2434" />
+        <location filename="../artisanlib/main.py" line="2435" />
         <source>Device...</source>
         <translation>Zariadenie...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2438" />
+        <location filename="../artisanlib/main.py" line="2439" />
         <source>Port...</source>
         <translation>Port...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2441" />
+        <location filename="../artisanlib/main.py" line="2442" />
         <source>Sampling...</source>
         <translation>Vzorkovanie...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2444" />
+        <location filename="../artisanlib/main.py" line="2445" />
         <source>Curves...</source>
         <translation>Krivky...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2448" />
+        <location filename="../artisanlib/main.py" line="2449" />
         <source>Events...</source>
         <translation>Udalosti...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2452" />
+        <location filename="../artisanlib/main.py" line="2453" />
         <source>Alarms...</source>
         <translation>Alarmy...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2460" />
+        <location filename="../artisanlib/main.py" line="2461" />
         <source>Phases...</source>
         <translation>Fázy...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2463" />
+        <location filename="../artisanlib/main.py" line="2464" />
         <source>Statistics...</source>
         <translation>Štatistiky...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2466" />
+        <location filename="../artisanlib/main.py" line="2467" />
         <source>Axes...</source>
         <translation>Osi...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2470" />
+        <location filename="../artisanlib/main.py" line="2471" />
         <source>Colors...</source>
         <translation>Farby...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2473" />
+        <location filename="../artisanlib/main.py" line="2474" />
         <source>Themes</source>
         <translation>Témy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2479" />
+        <location filename="../artisanlib/main.py" line="2480" />
         <source>Autosave...</source>
         <translation>Automatické ukladanie...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2482" />
+        <location filename="../artisanlib/main.py" line="2483" />
         <source>Batch...</source>
         <translation>Várka...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2485" />
+        <location filename="../artisanlib/main.py" line="2486" />
         <source>Temperature</source>
         <translation>Teplota</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2489" />
+        <location filename="../artisanlib/main.py" line="2490" />
         <source>Fahrenheit Mode</source>
         <translation>Režim Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2492" />
+        <location filename="../artisanlib/main.py" line="2493" />
         <source>Celsius Mode</source>
         <translation>Režim Celzius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2496" />
+        <location filename="../artisanlib/main.py" line="2497" />
         <source>Language</source>
         <translation>Jazyk</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4271" />
-        <location filename="../artisanlib/main.py" line="2539" />
+        <location filename="../artisanlib/main.py" line="4272" />
+        <location filename="../artisanlib/main.py" line="2540" />
         <source>Mode</source>
         <translation>Režim</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4265" />
-        <location filename="../artisanlib/main.py" line="2540" />
+        <location filename="../artisanlib/main.py" line="4266" />
+        <location filename="../artisanlib/main.py" line="2541" />
         <source>Production</source>
         <translation>Výroba</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4269" />
-        <location filename="../artisanlib/main.py" line="2546" />
+        <location filename="../artisanlib/main.py" line="4270" />
+        <location filename="../artisanlib/main.py" line="2547" />
         <source>Standard</source>
         <translation>Štandard</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4267" />
-        <location filename="../artisanlib/main.py" line="2552" />
+        <location filename="../artisanlib/main.py" line="4268" />
+        <location filename="../artisanlib/main.py" line="2553" />
         <source>Expert</source>
         <translation>Expert</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2561" />
+        <location filename="../artisanlib/main.py" line="2562" />
         <source>Analyzer</source>
         <translation>Analyzátor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2562" />
+        <location filename="../artisanlib/main.py" line="2563" />
         <source>Auto All</source>
         <translation>Automaticky všetko</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2573" />
-        <location filename="../artisanlib/main.py" line="2570" />
-        <location filename="../artisanlib/main.py" line="2567" />
+        <location filename="../artisanlib/main.py" line="2574" />
+        <location filename="../artisanlib/main.py" line="2571" />
+        <location filename="../artisanlib/main.py" line="2568" />
         <source>Fit BT to</source>
         <translation>Aproximovať BT na</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2577" />
+        <location filename="../artisanlib/main.py" line="2578" />
         <source>Fit BT to Bkgnd</source>
         <translation>Aproximovať BT na pozadie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2581" />
+        <location filename="../artisanlib/main.py" line="2582" />
         <source>Clear results</source>
         <translation>Vymazať výsledky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2596" />
+        <location filename="../artisanlib/main.py" line="2597" />
         <source>Simulator</source>
         <translation>Simulátor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2601" />
+        <location filename="../artisanlib/main.py" line="2602" />
         <source>Wheel Graph</source>
         <translation>Kolesový graf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2606" />
+        <location filename="../artisanlib/main.py" line="2607" />
         <source>Transposer</source>
         <translation>Transpozícia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2609" />
+        <location filename="../artisanlib/main.py" line="2610" />
         <source>Convert Profile Temperature</source>
         <translation>Previesť teplotu profilu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2610" />
+        <location filename="../artisanlib/main.py" line="2611" />
         <source>Convert to Fahrenheit</source>
         <translation>Previesť na Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2613" />
+        <location filename="../artisanlib/main.py" line="2614" />
         <source>Convert to Celsius</source>
         <translation>Previesť na Celzius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2624" />
+        <location filename="../artisanlib/main.py" line="2625" />
         <source>Calculator</source>
         <translation>Kalkulačka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2629" />
+        <location filename="../artisanlib/main.py" line="2630" />
         <source>Controls</source>
         <translation>Ovládacie prvky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2635" />
+        <location filename="../artisanlib/main.py" line="2636" />
         <source>Readings</source>
         <translation>Namerané hodnoty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2641" />
+        <location filename="../artisanlib/main.py" line="2642" />
         <source>Events Editor</source>
         <translation>Editor udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2647" />
+        <location filename="../artisanlib/main.py" line="2648" />
         <source>Buttons</source>
         <translation>Tlačidlá</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2653" />
+        <location filename="../artisanlib/main.py" line="2654" />
         <source>Sliders</source>
         <translation>Posuvníky</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2530" />
-        <location filename="../artisanlib/main.py" line="2659" />
-        <source>Schedule</source>
-        <translation>Plán</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="2697" />
+        <location filename="../artisanlib/main.py" line="2698" />
         <source>Full Screen</source>
         <translation>Celá obrazovka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2716" />
+        <location filename="../artisanlib/main.py" line="2717" />
         <source>About Qt</source>
         <translation>O Qt</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2720" />
+        <location filename="../artisanlib/main.py" line="2721" />
         <source>Documentation</source>
         <translation>Dokumentácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2726" />
+        <location filename="../artisanlib/main.py" line="2727" />
         <source>Keyboard Shortcuts</source>
         <translation>Klávesové skratky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2729" />
+        <location filename="../artisanlib/main.py" line="2730" />
         <source>Check for Updates</source>
         <translation>Skontrolovať aktualizácie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2733" />
+        <location filename="../artisanlib/main.py" line="2734" />
         <source>Errors</source>
         <translation>Chyby</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2736" />
+        <location filename="../artisanlib/main.py" line="2737" />
         <source>Messages</source>
         <translation>Správy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2739" />
+        <location filename="../artisanlib/main.py" line="2740" />
         <source>Serial</source>
         <translation>Sériový port</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2743" />
+        <location filename="../artisanlib/main.py" line="2744" />
         <source>Platform</source>
         <translation>Platforma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2749" />
+        <location filename="../artisanlib/main.py" line="2750" />
         <source>Load Settings...</source>
         <translation>Načítať nastavenia...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2753" />
+        <location filename="../artisanlib/main.py" line="2754" />
         <source>Load Recent Settings</source>
         <translation>Načítať nedávne nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2758" />
+        <location filename="../artisanlib/main.py" line="2759" />
         <source>Save Settings...</source>
         <translation>Uložiť nastavenia...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2762" />
+        <location filename="../artisanlib/main.py" line="2763" />
         <source>Factory Reset</source>
         <translation>Obnoviť výrobné nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4033" />
+        <location filename="../artisanlib/main.py" line="4034" />
         <source>File</source>
         <translation>Súbor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4062" />
+        <location filename="../artisanlib/main.py" line="4063" />
         <source>Edit</source>
         <translation>Upraviť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4119" />
+        <location filename="../artisanlib/main.py" line="4120" />
         <source>Tools</source>
         <translation>Nástroje</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4138" />
+        <location filename="../artisanlib/main.py" line="4139" />
         <source>View</source>
         <translation>Zobraziť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4173" />
+        <location filename="../artisanlib/main.py" line="4174" />
         <source>Help</source>
         <translation>Pomocník</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5952" />
+        <location filename="../artisanlib/main.py" line="5956" />
         <source>Load Theme...</source>
         <translation>Načítať tému...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5956" />
+        <location filename="../artisanlib/main.py" line="5960" />
         <source>Save Theme...</source>
         <translation>Uložiť tému...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24792" />
-        <location filename="../artisanlib/main.py" line="24791" />
+        <location filename="../artisanlib/main.py" line="24807" />
+        <location filename="../artisanlib/main.py" line="24806" />
         <source>Machine Name</source>
         <translation>Názov stroja</translation>
     </message>
@@ -15907,6 +15907,63 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
 </context><context>
     <name>Message</name>
     <message>
+        <location filename="../plus/schedule.py" line="1563" />
+        <source>Register the currently loaded roast profile in the selected entry.
+This will overwrite some roast properties.</source>
+        <translation>Zaregistrovať aktuálne načítaný profil praženia do zvolenej položky.
+Tým sa prepíšu niektoré vlastnosti praženia.</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="1564" />
+        <source>Register Roast</source>
+        <translation>Zaregistrovať praženie</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2587" />
+        <source>Scheduler started</source>
+        <translation>Plánovač spustený</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2957" />
+        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
+        <translation>Kým je okno plánu zatvorené, praženia nebudú upravovať plán</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2958" />
+        <source>Close Scheduler</source>
+        <translation>Zavrieť plánovač</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3016" />
+        <source>Scheduler stopped</source>
+        <translation>Plánovač zastavený</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3748" />
+        <location filename="../plus/schedule.py" line="3327" />
+        <source>Updating completed roast properties failed</source>
+        <translation>Aktualizácia vlastností dokončeného praženia zlyhala</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3920" />
+        <location filename="../plus/schedule.py" line="3446" />
+        <source>1 batch</source>
+        <translation>1 várka</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3935" />
+        <location filename="../plus/schedule.py" line="3926" />
+        <location filename="../plus/schedule.py" line="3454" />
+        <location filename="../plus/schedule.py" line="3448" />
+        <source>{} batches</source>
+        <translation>počet várok: {}</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="3814" />
+        <source>Fetching completed roast properties failed</source>
+        <translation>Načítanie vlastností dokončeného praženia zlyhalo</translation>
+    </message>
+    <message>
         <location filename="../artisanlib/axis.py" line="924" />
         <source>xlimit = ({2},{3}) ylimit = ({0},{1}) zlimit = ({4},{5})</source>
         <translation>xlimit = ({2},{3}) ylimit = ({0},{1}) zlimit = ({4},{5})</translation>
@@ -15922,56 +15979,56 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
         <translation>Kolesový graf uložený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19067" />
+        <location filename="../artisanlib/canvas.py" line="19084" />
         <location filename="../artisanlib/wheels.py" line="830" />
         <source>Open Wheel Graph</source>
         <translation>Otvoriť kolesový graf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13131" />
-        <location filename="../artisanlib/canvas.py" line="13114" />
-        <location filename="../artisanlib/canvas.py" line="13101" />
-        <location filename="../artisanlib/canvas.py" line="13088" />
-        <location filename="../artisanlib/canvas.py" line="13082" />
-        <location filename="../artisanlib/canvas.py" line="13061" />
-        <location filename="../artisanlib/canvas.py" line="13053" />
-        <location filename="../artisanlib/canvas.py" line="13038" />
-        <location filename="../artisanlib/canvas.py" line="13019" />
-        <location filename="../artisanlib/main.py" line="4301" />
+        <location filename="../artisanlib/canvas.py" line="13143" />
+        <location filename="../artisanlib/canvas.py" line="13126" />
+        <location filename="../artisanlib/canvas.py" line="13113" />
+        <location filename="../artisanlib/canvas.py" line="13100" />
+        <location filename="../artisanlib/canvas.py" line="13094" />
+        <location filename="../artisanlib/canvas.py" line="13073" />
+        <location filename="../artisanlib/canvas.py" line="13065" />
+        <location filename="../artisanlib/canvas.py" line="13050" />
+        <location filename="../artisanlib/canvas.py" line="13031" />
+        <location filename="../artisanlib/main.py" line="4302" />
         <location filename="../artisanlib/mqttport.py" line="101" />
-        <location filename="../artisanlib/comm.py" line="1867" />
-        <location filename="../artisanlib/comm.py" line="1122" />
-        <location filename="../artisanlib/wsport.py" line="293" />
+        <location filename="../artisanlib/comm.py" line="1871" />
+        <location filename="../artisanlib/comm.py" line="1126" />
+        <location filename="../artisanlib/wsport.py" line="296" />
         <source>{} connected</source>
         <translation>{} pripojené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13132" />
-        <location filename="../artisanlib/canvas.py" line="13115" />
-        <location filename="../artisanlib/canvas.py" line="13102" />
-        <location filename="../artisanlib/canvas.py" line="13089" />
-        <location filename="../artisanlib/canvas.py" line="13083" />
-        <location filename="../artisanlib/canvas.py" line="13062" />
-        <location filename="../artisanlib/canvas.py" line="13054" />
-        <location filename="../artisanlib/canvas.py" line="13039" />
-        <location filename="../artisanlib/canvas.py" line="13020" />
-        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/canvas.py" line="13144" />
+        <location filename="../artisanlib/canvas.py" line="13127" />
+        <location filename="../artisanlib/canvas.py" line="13114" />
+        <location filename="../artisanlib/canvas.py" line="13101" />
+        <location filename="../artisanlib/canvas.py" line="13095" />
+        <location filename="../artisanlib/canvas.py" line="13074" />
+        <location filename="../artisanlib/canvas.py" line="13066" />
+        <location filename="../artisanlib/canvas.py" line="13051" />
+        <location filename="../artisanlib/canvas.py" line="13032" />
+        <location filename="../artisanlib/main.py" line="4309" />
         <location filename="../artisanlib/mqttport.py" line="129" />
-        <location filename="../artisanlib/comm.py" line="1868" />
-        <location filename="../artisanlib/comm.py" line="1123" />
-        <location filename="../artisanlib/wsport.py" line="344" />
-        <location filename="../artisanlib/wsport.py" line="329" />
-        <location filename="../artisanlib/wsport.py" line="322" />
+        <location filename="../artisanlib/comm.py" line="1872" />
+        <location filename="../artisanlib/comm.py" line="1127" />
+        <location filename="../artisanlib/wsport.py" line="347" />
+        <location filename="../artisanlib/wsport.py" line="332" />
+        <location filename="../artisanlib/wsport.py" line="325" />
         <source>{} disconnected</source>
         <translation>{} odpojené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27949" />
-        <location filename="../artisanlib/main.py" line="15667" />
-        <location filename="../artisanlib/main.py" line="14738" />
-        <location filename="../artisanlib/main.py" line="14714" />
-        <location filename="../artisanlib/main.py" line="13845" />
-        <location filename="../artisanlib/comparator.py" line="2073" />
+        <location filename="../artisanlib/main.py" line="27964" />
+        <location filename="../artisanlib/main.py" line="15672" />
+        <location filename="../artisanlib/main.py" line="14743" />
+        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="13850" />
+        <location filename="../artisanlib/comparator.py" line="2074" />
         <source>Invalid artisan format</source>
         <translation>Neplatný formát artisan</translation>
     </message>
@@ -15981,203 +16038,203 @@ Menej uzlov: jednoduchšia krivka, ale môžu sa stratiť detaily</translation>
         <translation>Načítať tabuľku Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1546" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1547" />
         <source>Save Ramp/Soak Table</source>
         <translation>Uložiť tabuľku Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4452" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4446" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4416" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4410" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2517" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2511" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2505" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2499" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2493" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2487" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2481" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2475" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4498" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4486" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4474" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4462" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4450" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4438" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4414" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2563" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2539" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2515" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2503" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>OFF</source>
         <translation>VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4485" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
         <location filename="../artisanlib/pid_dialogs.py" line="4466" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4461" />
         <location filename="../artisanlib/pid_dialogs.py" line="4460" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4429" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4437" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
         <location filename="../artisanlib/pid_dialogs.py" line="4418" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4417" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4413" />
         <location filename="../artisanlib/pid_dialogs.py" line="4412" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4411" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
         <location filename="../artisanlib/pid_dialogs.py" line="2531" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2526" />
         <location filename="../artisanlib/pid_dialogs.py" line="2525" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2488" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2502" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
         <location filename="../artisanlib/pid_dialogs.py" line="2483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2482" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2478" />
         <location filename="../artisanlib/pid_dialogs.py" line="2477" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2476" />
         <source>CONTINUOUS CONTROL</source>
         <translation>PLYNULÁ REGULÁCIA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4494" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4491" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4488" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4482" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4476" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4470" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4467" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4464" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4458" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4443" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4419" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2565" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2559" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2556" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2553" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2547" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2541" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2535" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2532" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2529" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2523" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2508" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4504" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4492" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4480" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4477" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4471" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4468" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4465" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4459" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4456" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4444" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4420" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2557" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2545" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2542" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2536" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2533" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2530" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2524" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2521" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2509" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2497" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2485" />
         <source>ON</source>
         <translation>ZAP</translation>
     </message>
     <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="4503" />
         <location filename="../artisanlib/pid_dialogs.py" line="4502" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4497" />
         <location filename="../artisanlib/pid_dialogs.py" line="4496" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4489" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4483" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4478" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4472" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4490" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4484" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4479" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4473" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4455" />
         <location filename="../artisanlib/pid_dialogs.py" line="4454" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4453" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4449" />
         <location filename="../artisanlib/pid_dialogs.py" line="4448" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4447" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4441" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4435" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4430" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4424" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4442" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4436" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4431" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4425" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2568" />
         <location filename="../artisanlib/pid_dialogs.py" line="2567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2566" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2562" />
         <location filename="../artisanlib/pid_dialogs.py" line="2561" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2554" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2548" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2543" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2537" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2555" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2549" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2544" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2538" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2520" />
         <location filename="../artisanlib/pid_dialogs.py" line="2519" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2518" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2514" />
         <location filename="../artisanlib/pid_dialogs.py" line="2513" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2512" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2506" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2500" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2495" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2489" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2507" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2501" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2496" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2490" />
         <source>STANDBY MODE</source>
         <translation>POHOTOVOSTNÝ REŽIM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2571" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
         <source>The rampsoak-mode tells how to start and end the ramp/soak</source>
         <translation>Režim rampsoak určuje, ako sa ramp/soak začne a skončí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2572" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
         <source>Your rampsoak mode in this pid is:</source>
         <translation>Váš režim rampsoak v tomto PID je:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2573" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2574" />
         <source>Mode = {0}</source>
         <translation>Režim = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2575" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
         <source>Start to run from PV value: {0}</source>
         <translation>Začať od hodnoty PV: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2576" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
         <source>End output status at the end of ramp/soak: {0}</source>
         <translation>Stav výstupu na konci ramp/soak: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2577" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
         <source>Output status while ramp/soak operation set to OFF: {0}</source>
         <translation>Stav výstupu, keď je ramp/soak nastavený na VYP: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2578" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2579" />
         <source>
 Repeat Operation at the end: {0}</source>
         <translation>
 Zopakovať na konci: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2580" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
         <source>Recommended Mode = 0</source>
         <translation>Odporúčaný režim = 0</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2581" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
         <source>If you need to change it, change it now and come back later</source>
         <translation>Ak ho potrebujete zmeniť, urobte to teraz a vráťte sa neskôr</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2582" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
         <source>Use the Parameter Loader Software by Fuji if you need to
 
 </source>
@@ -16186,281 +16243,281 @@ Zopakovať na konci: {0}</translation>
 </translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2583" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2584" />
         <source>Continue?</source>
         <translation>Pokračovať?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4696" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4526" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2591" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4697" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4527" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2592" />
         <source>Ramp Soak start-end mode</source>
         <translation>Režim začiatku a konca Ramp Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3478" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3479" />
         <source>Load PID Settings</source>
         <translation>Načítať nastavenia PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3560" />
         <source>Error writing PID RS value {0}</source>
         <translation>Chyba pri zápise hodnoty PID RS {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3569" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3570" />
         <source>Save PID Settings</source>
         <translation>Uložiť nastavenia PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3782" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
         <source>Current sv = {0}. Change now to sv = {1}?</source>
         <translation>Aktuálne sv = {0}. Zmeniť teraz na sv = {1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3783" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3870" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3784" />
         <source>Change svN</source>
         <translation>Zmeniť svN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3868" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3869" />
         <source>Current pid = {0}. Change now to pid ={1}?</source>
         <translation>Aktuálny pid = {0}. Zmeniť teraz na pid ={1}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4019" />
+        <location filename="../artisanlib/comm.py" line="4023" />
         <source>Phidget Temperature Sensor IR attached</source>
         <translation>Phidget IR teplotný senzor pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4022" />
+        <location filename="../artisanlib/comm.py" line="4026" />
         <source>Phidget Temperature Sensor 1-input attached</source>
         <translation>Phidget teplotný senzor s 1 vstupom pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4025" />
+        <location filename="../artisanlib/comm.py" line="4029" />
         <source>Phidget Isolated Thermocouple 1-input attached</source>
         <translation>Phidget izolovaný termočlánok s 1 vstupom pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4031" />
+        <location filename="../artisanlib/comm.py" line="4035" />
         <source>Phidget VINT RTD 1-input attached</source>
         <translation>Phidget VINT RTD s 1 vstupom pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4043" />
+        <location filename="../artisanlib/comm.py" line="4047" />
         <source>Phidget Temperature Sensor IR detached</source>
         <translation>Phidget IR teplotný senzor odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4045" />
+        <location filename="../artisanlib/comm.py" line="4049" />
         <source>Phidget Temperature Sensor 1-input detached</source>
         <translation>Phidget teplotný senzor s 1 vstupom odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4047" />
+        <location filename="../artisanlib/comm.py" line="4051" />
         <source>Phidget Isolated Thermocouple 1-input detached</source>
         <translation>Phidget izolovaný termočlánok s 1 vstupom odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4049" />
+        <location filename="../artisanlib/comm.py" line="4053" />
         <source>Phidget VINT RTD 1-input detached</source>
         <translation>Phidget VINT RTD s 1 vstupom odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4337" />
+        <location filename="../artisanlib/comm.py" line="4341" />
         <source>Phidget Temperature Sensor 4-input attached</source>
         <translation>Phidget teplotný senzor so 4 vstupmi pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4348" />
+        <location filename="../artisanlib/comm.py" line="4352" />
         <source>Phidget Temperature Sensor 4-input detached</source>
         <translation>Phidget teplotný senzor so 4 vstupmi odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4648" />
+        <location filename="../artisanlib/comm.py" line="4652" />
         <source>Phidget 1046 attached</source>
         <translation>Phidget 1046 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4650" />
+        <location filename="../artisanlib/comm.py" line="4654" />
         <source>Phidget DAQ1500 attached</source>
         <translation>Phidget DAQ1500 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4662" />
+        <location filename="../artisanlib/comm.py" line="4666" />
         <source>Phidget 1046 detached</source>
         <translation>Phidget 1046 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="4664" />
+        <location filename="../artisanlib/comm.py" line="4668" />
         <source>Phidget DAQ1500 detached</source>
         <translation>Phidget DAQ1500 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6347" />
+        <location filename="../artisanlib/comm.py" line="6351" />
         <source>Phidget IO 2/2/2 attached</source>
         <translation>Phidget IO 2/2/2 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6349" />
+        <location filename="../artisanlib/comm.py" line="6353" />
         <source>Phidget IO 6/6/6 attached</source>
         <translation>Phidget IO 6/6/6 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6351" />
+        <location filename="../artisanlib/comm.py" line="6355" />
         <source>Phidget IO 8/8/8 attached</source>
         <translation>Phidget IO 8/8/8 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6353" />
+        <location filename="../artisanlib/comm.py" line="6357" />
         <source>Phidget DAQ1000 attached</source>
         <translation>Phidget DAQ1000 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6355" />
+        <location filename="../artisanlib/comm.py" line="6359" />
         <source>Phidget DAQ1200 attached</source>
         <translation>Phidget DAQ1200 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6357" />
+        <location filename="../artisanlib/comm.py" line="6361" />
         <source>Phidget DAQ1300 attached</source>
         <translation>Phidget DAQ1300 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6359" />
+        <location filename="../artisanlib/comm.py" line="6363" />
         <source>Phidget DAQ1301 attached</source>
         <translation>Phidget DAQ1301 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6361" />
+        <location filename="../artisanlib/comm.py" line="6365" />
         <source>Phidget DAQ1400 attached</source>
         <translation>Phidget DAQ1400 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6363" />
+        <location filename="../artisanlib/comm.py" line="6367" />
         <source>Phidget VCP1000 attached</source>
         <translation>Phidget VCP1000 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6365" />
+        <location filename="../artisanlib/comm.py" line="6369" />
         <source>Phidget VCP1001 attached</source>
         <translation>Phidget VCP1001 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6367" />
+        <location filename="../artisanlib/comm.py" line="6371" />
         <source>Phidget VCP1002 attached</source>
         <translation>Phidget VCP1002 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6369" />
+        <location filename="../artisanlib/comm.py" line="6373" />
         <source>Phidget IO attached</source>
         <translation>Phidget IO pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6381" />
+        <location filename="../artisanlib/comm.py" line="6385" />
         <source>Phidget IO 2/2/2 detached</source>
         <translation>Phidget IO 2/2/2 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6383" />
+        <location filename="../artisanlib/comm.py" line="6387" />
         <source>Phidget IO 6/6/6 detached</source>
         <translation>Phidget IO 6/6/6 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6385" />
+        <location filename="../artisanlib/comm.py" line="6389" />
         <source>Phidget IO 8/8/8 detached</source>
         <translation>Phidget IO 8/8/8 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6387" />
+        <location filename="../artisanlib/comm.py" line="6391" />
         <source>Phidget DAQ1000 detached</source>
         <translation>Phidget DAQ1000 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6389" />
+        <location filename="../artisanlib/comm.py" line="6393" />
         <source>Phidget DAQ1200 detached</source>
         <translation>Phidget DAQ1200 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6391" />
+        <location filename="../artisanlib/comm.py" line="6395" />
         <source>Phidget DAQ1300 detached</source>
         <translation>Phidget DAQ1300 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6393" />
+        <location filename="../artisanlib/comm.py" line="6397" />
         <source>Phidget DAQ1301 detached</source>
         <translation>Phidget DAQ1301 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6395" />
+        <location filename="../artisanlib/comm.py" line="6399" />
         <source>Phidget DAQ1400 detached</source>
         <translation>Phidget DAQ1400 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6397" />
+        <location filename="../artisanlib/comm.py" line="6401" />
         <source>Phidget VCP1000 detached</source>
         <translation>Phidget VCP1000 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6399" />
+        <location filename="../artisanlib/comm.py" line="6403" />
         <source>Phidget VCP1001 detached</source>
         <translation>Phidget VCP1001 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6401" />
+        <location filename="../artisanlib/comm.py" line="6405" />
         <source>Phidget VCP1002 detached</source>
         <translation>Phidget VCP1002 odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6403" />
+        <location filename="../artisanlib/comm.py" line="6407" />
         <source>Phidget IO detached</source>
         <translation>Phidget IO odpojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6708" />
+        <location filename="../artisanlib/comm.py" line="6712" />
         <source>Yocto Thermocouple attached</source>
         <translation>Yocto Thermocouple pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6710" />
+        <location filename="../artisanlib/comm.py" line="6714" />
         <source>Yocto IR attached</source>
         <translation>Yocto IR pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6767" />
+        <location filename="../artisanlib/comm.py" line="6771" />
         <source>Yocto PT100 attached</source>
         <translation>Yocto PT100 pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6868" />
-        <location filename="../artisanlib/comm.py" line="6806" />
+        <location filename="../artisanlib/comm.py" line="6872" />
+        <location filename="../artisanlib/comm.py" line="6810" />
         <source>Yocto Sensor attached</source>
         <translation>Yocto Sensor pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6812" />
+        <location filename="../artisanlib/comm.py" line="6816" />
         <source>Yocto Watt Power attached</source>
         <translation>Yocto Watt Power pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6818" />
+        <location filename="../artisanlib/comm.py" line="6822" />
         <source>Yocto Watt Energy attached</source>
         <translation>Yocto Watt Energy pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6835" />
+        <location filename="../artisanlib/comm.py" line="6839" />
         <source>Yocto Watt Voltage attached</source>
         <translation>Yocto Watt Voltage pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="6852" />
+        <location filename="../artisanlib/comm.py" line="6856" />
         <source>Yocto Watt Current attached</source>
         <translation>Yocto Watt Current pripojený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/comm.py" line="7137" />
+        <location filename="../artisanlib/comm.py" line="7141" />
         <source>TC4 initialized</source>
         <translation>TC4 inicializovaný</translation>
     </message>
@@ -16484,23 +16541,23 @@ ATTENTION: Recorded data will get cleared without confirmation</source>
 POZOR: Zaznamenané dáta sa vymažú bez potvrdenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2164" />
+        <location filename="../artisanlib/events.py" line="2169" />
         <source>Load Palettes</source>
         <translation>Načítať palety</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="699" />
-        <location filename="../artisanlib/events.py" line="3184" />
+        <location filename="../artisanlib/events.py" line="3189" />
         <source>Event Button table copied to clipboard</source>
         <translation>Tabuľka tlačidiel udalostí skopírovaná do schránky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3954" />
+        <location filename="../artisanlib/events.py" line="3965" />
         <source>Event configuration saved</source>
         <translation>Nastavenie udalostí uložené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="3968" />
+        <location filename="../artisanlib/events.py" line="3979" />
         <source>Found empty event type box</source>
         <translation>Nájdené prázdne pole typu udalosti</translation>
     </message>
@@ -16535,7 +16592,7 @@ POZOR: Zaznamenané dáta sa vymažú bez potvrdenia</translation>
         <translation>Pomoc pri prehrávaní ZAP, {0} s</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12615" />
+        <location filename="../artisanlib/main.py" line="12616" />
         <location filename="../artisanlib/background.py" line="899" />
         <source>Load Background Roast Template</source>
         <translation>Načítať šablónu praženia na pozadí</translation>
@@ -16762,13 +16819,13 @@ POZOR: Zaznamenané dáta sa vymažú bez potvrdenia</translation>
         <translation>Príliš krátky interval vzorkovania môže na niektorých strojoch spôsobiť nestabilitu. Odporúčame minimálne 1 s.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27755" />
+        <location filename="../artisanlib/main.py" line="27770" />
         <location filename="../artisanlib/curves.py" line="1888" />
         <source>Incompatible variables found in {}</source>
         <translation>V {} sa našli nekompatibilné premenné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27756" />
+        <location filename="../artisanlib/main.py" line="27771" />
         <location filename="../artisanlib/curves.py" line="1889" />
         <source>Assignment problem</source>
         <translation>Problém s priradením</translation>
@@ -16814,8 +16871,8 @@ POZOR: Zaznamenané dáta sa vymažú bez potvrdenia</translation>
         <translation>Pripojenie S7 zlyhalo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5823" />
-        <location filename="../artisanlib/main.py" line="5630" />
+        <location filename="../artisanlib/main.py" line="5827" />
+        <location filename="../artisanlib/main.py" line="5632" />
         <location filename="../artisanlib/dialogs.py" line="671" />
         <source>Warning</source>
         <translation>Varovanie</translation>
@@ -16826,7 +16883,7 @@ POZOR: Zaznamenané dáta sa vymažú bez potvrdenia</translation>
         <translation>Informácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5800" />
+        <location filename="../artisanlib/main.py" line="5804" />
         <location filename="../artisanlib/dialogs.py" line="1136" />
         <source>Port Configuration</source>
         <translation>Nastavenie portu</translation>
@@ -16837,648 +16894,648 @@ POZOR: Zaznamenané dáta sa vymažú bez potvrdenia</translation>
         <translation>Komunikačný port</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12620" />
-        <location filename="../artisanlib/alarms.py" line="693" />
+        <location filename="../artisanlib/main.py" line="12621" />
+        <location filename="../artisanlib/alarms.py" line="699" />
         <source>Load Alarms</source>
         <translation>Načítať alarmy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="737" />
+        <location filename="../artisanlib/alarms.py" line="767" />
         <source>Error loading alarm file</source>
         <translation>Chyba pri načítaní súboru alarmov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="743" />
+        <location filename="../artisanlib/alarms.py" line="773" />
         <source>Save Alarms</source>
         <translation>Uložiť alarmy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1237" />
+        <location filename="../artisanlib/alarms.py" line="1267" />
         <source>Alarm table copied to clipboard</source>
         <translation>Tabuľka alarmov skopírovaná do schránky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="378" />
-        <location filename="../artisanlib/main.py" line="360" />
+        <location filename="../artisanlib/main.py" line="376" />
+        <location filename="../artisanlib/main.py" line="358" />
         <source>URL open profile: {0}</source>
         <translation>URL otvoreného profilu: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26439" />
-        <location filename="../artisanlib/main.py" line="26432" />
-        <location filename="../artisanlib/main.py" line="26426" />
-        <location filename="../artisanlib/main.py" line="26420" />
-        <location filename="../artisanlib/main.py" line="26414" />
-        <location filename="../artisanlib/main.py" line="26408" />
-        <location filename="../artisanlib/main.py" line="26402" />
-        <location filename="../artisanlib/main.py" line="26396" />
-        <location filename="../artisanlib/main.py" line="26390" />
-        <location filename="../artisanlib/main.py" line="26384" />
-        <location filename="../artisanlib/main.py" line="26378" />
-        <location filename="../artisanlib/main.py" line="26372" />
-        <location filename="../artisanlib/main.py" line="26366" />
-        <location filename="../artisanlib/main.py" line="26360" />
-        <location filename="../artisanlib/main.py" line="26354" />
-        <location filename="../artisanlib/main.py" line="26348" />
-        <location filename="../artisanlib/main.py" line="26140" />
-        <location filename="../artisanlib/main.py" line="26074" />
-        <location filename="../artisanlib/main.py" line="17908" />
+        <location filename="../artisanlib/main.py" line="26454" />
+        <location filename="../artisanlib/main.py" line="26447" />
+        <location filename="../artisanlib/main.py" line="26441" />
+        <location filename="../artisanlib/main.py" line="26435" />
+        <location filename="../artisanlib/main.py" line="26429" />
+        <location filename="../artisanlib/main.py" line="26423" />
+        <location filename="../artisanlib/main.py" line="26417" />
+        <location filename="../artisanlib/main.py" line="26411" />
+        <location filename="../artisanlib/main.py" line="26405" />
+        <location filename="../artisanlib/main.py" line="26399" />
+        <location filename="../artisanlib/main.py" line="26393" />
+        <location filename="../artisanlib/main.py" line="26387" />
+        <location filename="../artisanlib/main.py" line="26381" />
+        <location filename="../artisanlib/main.py" line="26375" />
+        <location filename="../artisanlib/main.py" line="26369" />
+        <location filename="../artisanlib/main.py" line="26363" />
+        <location filename="../artisanlib/main.py" line="26155" />
+        <location filename="../artisanlib/main.py" line="26089" />
+        <location filename="../artisanlib/main.py" line="17915" />
+        <location filename="../artisanlib/main.py" line="17910" />
         <location filename="../artisanlib/main.py" line="17903" />
-        <location filename="../artisanlib/main.py" line="17896" />
-        <location filename="../artisanlib/main.py" line="431" />
-        <location filename="../artisanlib/main.py" line="426" />
-        <location filename="../artisanlib/main.py" line="421" />
-        <location filename="../artisanlib/main.py" line="416" />
+        <location filename="../artisanlib/main.py" line="432" />
+        <location filename="../artisanlib/main.py" line="427" />
+        <location filename="../artisanlib/main.py" line="422" />
+        <location filename="../artisanlib/main.py" line="417" />
         <source>Import {}</source>
         <translation>Importovať {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11037" />
-        <location filename="../artisanlib/main.py" line="1005" />
+        <location filename="../artisanlib/main.py" line="11038" />
+        <location filename="../artisanlib/main.py" line="1006" />
         <source>follow on</source>
         <translation>sledovanie zap</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11040" />
-        <location filename="../artisanlib/main.py" line="1007" />
+        <location filename="../artisanlib/main.py" line="11041" />
+        <location filename="../artisanlib/main.py" line="1008" />
         <source>follow off</source>
         <translation>sledovanie vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22212" />
-        <location filename="../artisanlib/main.py" line="22173" />
-        <location filename="../artisanlib/main.py" line="2369" />
+        <location filename="../artisanlib/main.py" line="22227" />
+        <location filename="../artisanlib/main.py" line="22188" />
+        <location filename="../artisanlib/main.py" line="2370" />
         <source>Save Statistics</source>
         <translation>Uložiť štatistiky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3904" />
+        <location filename="../artisanlib/main.py" line="3905" />
         <source>Welcome to the artisanViewer!</source>
         <translation>Vitajte v artisanViewer!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3905" />
+        <location filename="../artisanlib/main.py" line="3906" />
         <source>This is a one time message to introduce you to the artisanViewer.</source>
         <translation>Toto je jednorazová správa, ktorá vám predstaví artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3906" />
+        <location filename="../artisanlib/main.py" line="3907" />
         <source>The artisanViewer opens whenever a copy of artisan is already running.</source>
         <translation>artisanViewer sa otvorí vždy, keď už je spustená iná inštancia Artisanu.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3907" />
+        <location filename="../artisanlib/main.py" line="3908" />
         <source>artisanViewer will preserve all your configuration settings when you exit so they will automatically be available the next time you start artisanViewer.</source>
         <translation>artisanViewer pri ukončení zachová všetky vaše nastavenia, takže budú automaticky k dispozícii pri ďalšom spustení artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3908" />
+        <location filename="../artisanlib/main.py" line="3909" />
         <source>Caution, the only way to share settings between artisan and artisanViewer is to explicitly save and load them using 'Help&gt;Save Settings' and 'Help&gt;Load Settings'.</source>
         <translation>Pozor, nastavenia medzi Artisanom a artisanViewer je možné zdieľať jedine tak, že ich výslovne uložíte a načítate cez 'Pomocník&gt;Uložiť nastavenia' a 'Pomocník&gt;Načítať nastavenia'.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3909" />
+        <location filename="../artisanlib/main.py" line="3910" />
         <source>Enjoy using artisanViewer,</source>
         <translation>Príjemné používanie artisanViewer,</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3910" />
+        <location filename="../artisanlib/main.py" line="3911" />
         <source>The artisan team</source>
         <translation>tím Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3912" />
+        <location filename="../artisanlib/main.py" line="3913" />
         <source>One time message about artisanViewer</source>
         <translation>Jednorazová správa o artisanViewer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4009" />
+        <location filename="../artisanlib/main.py" line="4010" />
         <source>Load background image</source>
         <translation>Načítať obrázok pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5562" />
+        <location filename="../artisanlib/main.py" line="5564" />
         <source>Configure for {0}?</source>
         <translation>Nastaviť pre {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5563" />
+        <location filename="../artisanlib/main.py" line="5565" />
         <source>Adjust Settings</source>
         <translation>Upraviť nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5602" />
+        <location filename="../artisanlib/main.py" line="5604" />
         <source>Ambient</source>
         <translation>Okolie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5603" />
+        <location filename="../artisanlib/main.py" line="5605" />
         <source>Elevation (MASL)</source>
         <translation>Nadmorská výška (m n. m.)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7671" />
-        <location filename="../artisanlib/main.py" line="5933" />
-        <location filename="../artisanlib/main.py" line="5665" />
-        <location filename="../artisanlib/main.py" line="5617" />
+        <location filename="../artisanlib/canvas.py" line="7674" />
+        <location filename="../artisanlib/main.py" line="5937" />
+        <location filename="../artisanlib/main.py" line="5669" />
+        <location filename="../artisanlib/main.py" line="5619" />
         <source>Action canceled</source>
         <translation>Akcia zrušená</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="4812" />
         <location filename="../artisanlib/devices.py" line="4549" />
-        <location filename="../artisanlib/main.py" line="5820" />
-        <location filename="../artisanlib/main.py" line="5627" />
+        <location filename="../artisanlib/main.py" line="5824" />
+        <location filename="../artisanlib/main.py" line="5629" />
         <source>Bluetootooth access denied</source>
         <translation>Prístup k Bluetooth zamietnutý</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5851" />
-        <location filename="../artisanlib/main.py" line="5828" />
-        <location filename="../artisanlib/main.py" line="5782" />
-        <location filename="../artisanlib/main.py" line="5758" />
-        <location filename="../artisanlib/main.py" line="5734" />
-        <location filename="../artisanlib/main.py" line="5709" />
-        <location filename="../artisanlib/main.py" line="5684" />
+        <location filename="../artisanlib/main.py" line="5855" />
+        <location filename="../artisanlib/main.py" line="5832" />
+        <location filename="../artisanlib/main.py" line="5786" />
+        <location filename="../artisanlib/main.py" line="5762" />
+        <location filename="../artisanlib/main.py" line="5738" />
+        <location filename="../artisanlib/main.py" line="5713" />
+        <location filename="../artisanlib/main.py" line="5688" />
         <source>Machine</source>
         <translation>Stroj</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5783" />
-        <location filename="../artisanlib/main.py" line="5759" />
-        <location filename="../artisanlib/main.py" line="5735" />
-        <location filename="../artisanlib/main.py" line="5710" />
-        <location filename="../artisanlib/main.py" line="5685" />
+        <location filename="../artisanlib/main.py" line="5787" />
+        <location filename="../artisanlib/main.py" line="5763" />
+        <location filename="../artisanlib/main.py" line="5739" />
+        <location filename="../artisanlib/main.py" line="5714" />
+        <location filename="../artisanlib/main.py" line="5689" />
         <source>Network name or IP address</source>
         <translation>Názov v sieti alebo IP adresa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5829" />
+        <location filename="../artisanlib/main.py" line="5833" />
         <source>Machine Capacity (kg)</source>
         <translation>Kapacita stroja (kg)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5907" />
+        <location filename="../artisanlib/main.py" line="5911" />
         <source>Energy loads configured for {0} {1}kg</source>
         <translation>Energetické spotrebiče nastavené pre {0} {1}kg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5908" />
+        <location filename="../artisanlib/main.py" line="5912" />
         <source>artisan configured for {0}</source>
         <translation>Artisan nastavený pre {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5913" />
+        <location filename="../artisanlib/main.py" line="5917" />
         <source>Configured</source>
         <translation>Nastavené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25440" />
-        <location filename="../artisanlib/main.py" line="5984" />
+        <location filename="../artisanlib/main.py" line="25455" />
+        <location filename="../artisanlib/main.py" line="5988" />
         <source>Load theme {0}?</source>
         <translation>Načítať tému {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25447" />
-        <location filename="../artisanlib/main.py" line="5995" />
+        <location filename="../artisanlib/main.py" line="25462" />
+        <location filename="../artisanlib/main.py" line="5999" />
         <source>Loaded theme {0}</source>
         <translation>Téma {0} načítaná</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6195" />
+        <location filename="../artisanlib/main.py" line="6199" />
         <source>Detected a color pair that may be hard to see: </source>
         <translation>Zistil sa farebný pár, ktorý môže byť zle viditeľný: </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27946" />
-        <location filename="../artisanlib/main.py" line="27886" />
-        <location filename="../artisanlib/main.py" line="6908" />
+        <location filename="../artisanlib/main.py" line="27961" />
+        <location filename="../artisanlib/main.py" line="27901" />
+        <location filename="../artisanlib/main.py" line="6914" />
         <source>Simulator started @{}x</source>
         <translation>Simulátor spustený @{}x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6919" />
+        <location filename="../artisanlib/main.py" line="6925" />
         <source>super on</source>
         <translation>super zap</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6922" />
+        <location filename="../artisanlib/main.py" line="6928" />
         <source>super off</source>
         <translation>super vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9305" />
+        <location filename="../artisanlib/main.py" line="9306" />
         <source>Failed to toggle ({})</source>
         <translation>Prepnutie zlyhalo ({})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9326" />
+        <location filename="../artisanlib/main.py" line="9327" />
         <source>Pulse out of range (%d)</source>
         <translation>Impulz mimo rozsahu (%d)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9619" />
+        <location filename="../artisanlib/main.py" line="9620" />
         <source>IO Command {}] unknown</source>
         <translation>IO príkaz {}] neznámy</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10140" />
+        <location filename="../artisanlib/main.py" line="10141" />
         <source>Alarms on</source>
         <translation>Alarmy zap</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10143" />
+        <location filename="../artisanlib/main.py" line="10144" />
         <source>Alarms off</source>
         <translation>Alarmy vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10152" />
+        <location filename="../artisanlib/main.py" line="10153" />
         <source>autoCHARGE on</source>
         <translation>autoNÁSYP zap</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10155" />
+        <location filename="../artisanlib/main.py" line="10156" />
         <source>autoCHARGE off</source>
         <translation>autoNÁSYP vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10164" />
+        <location filename="../artisanlib/main.py" line="10165" />
         <source>autoDROP on</source>
         <translation>autoVÝSYP zap</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10167" />
+        <location filename="../artisanlib/main.py" line="10168" />
         <source>autoDROP off</source>
         <translation>autoVÝSYP vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25128" />
-        <location filename="../artisanlib/main.py" line="10215" />
-        <location filename="../artisanlib/main.py" line="10193" />
+        <location filename="../artisanlib/main.py" line="25143" />
+        <location filename="../artisanlib/main.py" line="10216" />
+        <location filename="../artisanlib/main.py" line="10194" />
         <source>PID set to OFF</source>
         <translation>PID nastavený na VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25132" />
-        <location filename="../artisanlib/main.py" line="10212" />
-        <location filename="../artisanlib/main.py" line="10202" />
+        <location filename="../artisanlib/main.py" line="25147" />
+        <location filename="../artisanlib/main.py" line="10213" />
+        <location filename="../artisanlib/main.py" line="10203" />
         <source>PID set to ON</source>
         <translation>PID nastavený na ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10240" />
-        <location filename="../artisanlib/main.py" line="10228" />
+        <location filename="../artisanlib/main.py" line="10241" />
+        <location filename="../artisanlib/main.py" line="10229" />
         <source>PID mode manual</source>
         <translation>Režim PID ručný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10243" />
-        <location filename="../artisanlib/main.py" line="10232" />
+        <location filename="../artisanlib/main.py" line="10244" />
+        <location filename="../artisanlib/main.py" line="10233" />
         <source>PID mode Ramp/Soak</source>
         <translation>Režim PID Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10246" />
-        <location filename="../artisanlib/main.py" line="10236" />
+        <location filename="../artisanlib/main.py" line="10247" />
+        <location filename="../artisanlib/main.py" line="10237" />
         <source>PID mode background</source>
         <translation>Režim PID pozadie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10256" />
+        <location filename="../artisanlib/main.py" line="10257" />
         <source>playback off</source>
         <translation>prehrávanie vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10260" />
+        <location filename="../artisanlib/main.py" line="10261" />
         <source>playback by time</source>
         <translation>prehrávanie podľa času</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10264" />
+        <location filename="../artisanlib/main.py" line="10265" />
         <source>playback by BT</source>
         <translation>prehrávanie podľa BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10268" />
+        <location filename="../artisanlib/main.py" line="10269" />
         <source>playback by ET</source>
         <translation>prehrávanie podľa ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10272" />
+        <location filename="../artisanlib/main.py" line="10273" />
         <source>playback by time/BT</source>
         <translation>prehrávanie podľa času/BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10276" />
+        <location filename="../artisanlib/main.py" line="10277" />
         <source>playback by time/ET</source>
         <translation>prehrávanie podľa času/ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10287" />
+        <location filename="../artisanlib/main.py" line="10288" />
         <source>playback DROP off</source>
         <translation>prehrávanie VÝSYPU vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10291" />
+        <location filename="../artisanlib/main.py" line="10292" />
         <source>playback DROP by time</source>
         <translation>prehrávanie VÝSYPU podľa času</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10295" />
+        <location filename="../artisanlib/main.py" line="10296" />
         <source>playback DROP by BT</source>
         <translation>prehrávanie VÝSYPU podľa BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10299" />
+        <location filename="../artisanlib/main.py" line="10300" />
         <source>playback DROP by ET</source>
         <translation>prehrávanie VÝSYPU podľa ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10408" />
+        <location filename="../artisanlib/main.py" line="10409" />
         <source>Notifications on</source>
         <translation>Upozornenia zap</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10411" />
+        <location filename="../artisanlib/main.py" line="10412" />
         <source>Notifications off</source>
         <translation>Upozornenia vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10511" />
+        <location filename="../artisanlib/main.py" line="10512" />
         <source>PID SV buttons on</source>
         <translation>Tlačidlá PID SV zap</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10515" />
+        <location filename="../artisanlib/main.py" line="10516" />
         <source>PID SV buttons off</source>
         <translation>Tlačidlá PID SV vyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12687" />
-        <location filename="../artisanlib/main.py" line="12684" />
-        <location filename="../artisanlib/main.py" line="12670" />
-        <location filename="../artisanlib/main.py" line="12667" />
-        <location filename="../artisanlib/main.py" line="10849" />
-        <location filename="../artisanlib/main.py" line="10846" />
+        <location filename="../artisanlib/main.py" line="12688" />
+        <location filename="../artisanlib/main.py" line="12685" />
+        <location filename="../artisanlib/main.py" line="12671" />
+        <location filename="../artisanlib/main.py" line="12668" />
+        <location filename="../artisanlib/main.py" line="10850" />
+        <location filename="../artisanlib/main.py" line="10847" />
         <source>PID Lookahead: {0}</source>
         <translation>Predstih PID: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10857" />
+        <location filename="../artisanlib/main.py" line="10858" />
         <source>Replay Lookahead: {0}</source>
         <translation>Predstih prehrávania: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10905" />
+        <location filename="../artisanlib/main.py" line="10906" />
         <source>Keep ON enabled</source>
         <translation>Ponechať ZAP zapnuté</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10908" />
+        <location filename="../artisanlib/main.py" line="10909" />
         <source>Keep ON disable</source>
         <translation>Ponechať ZAP vypnuté</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11736" />
+        <location filename="../artisanlib/main.py" line="11737" />
         <source>Do you want to reset all settings?
 ArtisanViewer has to be restarted!</source>
         <translation>Chcete obnoviť všetky nastavenia?
 ArtisanViewer bude potrebné reštartovať!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11738" />
+        <location filename="../artisanlib/main.py" line="11739" />
         <source>Do you want to reset all settings?
 Artisan has to be restarted!</source>
         <translation>Chcete obnoviť všetky nastavenia?
 Artisan bude potrebné reštartovať!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11757" />
+        <location filename="../artisanlib/main.py" line="11758" />
         <source>Factory Reset</source>
         <translation>Obnoviť výrobné nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12444" />
+        <location filename="../artisanlib/main.py" line="12445" />
         <source>Show full foreground curve ON</source>
         <translation>Zobraziť celú krivku v popredí ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12446" />
+        <location filename="../artisanlib/main.py" line="12447" />
         <source>Show full foreground curve OFF</source>
         <translation>Zobraziť celú krivku v popredí VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12458" />
+        <location filename="../artisanlib/main.py" line="12459" />
         <source>Show full background curve ON</source>
         <translation>Zobraziť celú krivku na pozadí ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12460" />
+        <location filename="../artisanlib/main.py" line="12461" />
         <source>Show full background curve OFF</source>
         <translation>Zobraziť celú krivku na pozadí VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12581" />
+        <location filename="../artisanlib/main.py" line="12582" />
         <source>Auto Axis Graph Mode: Roast</source>
         <translation>Režim automatickej osi grafu: Praženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12583" />
+        <location filename="../artisanlib/main.py" line="12584" />
         <source>Auto Axis Graph Mode: BBP+Roast</source>
         <translation>Režim automatickej osi grafu: BBP+praženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12585" />
+        <location filename="../artisanlib/main.py" line="12586" />
         <source>Auto Axis Graph Mode: BBP</source>
         <translation>Režim automatickej osi grafu: BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12591" />
+        <location filename="../artisanlib/main.py" line="12592" />
         <source>Auto Axis Graph Mode is off</source>
         <translation>Režim automatickej osi grafu je vypnutý</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12651" />
-        <location filename="../artisanlib/main.py" line="12635" />
+        <location filename="../artisanlib/main.py" line="12652" />
+        <location filename="../artisanlib/main.py" line="12636" />
         <source>PID Mode: Ramp/Soak</source>
         <translation>Režim PID: Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12653" />
-        <location filename="../artisanlib/main.py" line="12640" />
+        <location filename="../artisanlib/main.py" line="12654" />
+        <location filename="../artisanlib/main.py" line="12641" />
         <source>PID Mode: Background</source>
         <translation>Režim PID: Pozadie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12649" />
-        <location filename="../artisanlib/main.py" line="12644" />
+        <location filename="../artisanlib/main.py" line="12650" />
+        <location filename="../artisanlib/main.py" line="12645" />
         <source>PID Mode: Manual</source>
         <translation>Režim PID: Ručný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25916" />
-        <location filename="../artisanlib/main.py" line="12807" />
+        <location filename="../artisanlib/main.py" line="25931" />
+        <location filename="../artisanlib/main.py" line="12808" />
         <source>Exit Designer?</source>
         <translation>Ukončiť Návrhár?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12897" />
+        <location filename="../artisanlib/main.py" line="12892" />
         <source>LCD cursor on profile data</source>
         <translation>Kurzor LCD na dátach profilu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12900" />
+        <location filename="../artisanlib/main.py" line="12895" />
         <source>LCD cursor on template data</source>
         <translation>Kurzor LCD na dátach šablóny</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12903" />
+        <location filename="../artisanlib/main.py" line="12898" />
         <source>LCD cursor OFF</source>
         <translation>Kurzor LCD VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13125" />
+        <location filename="../artisanlib/main.py" line="13120" />
         <source>Keyboard moves turned ON</source>
         <translation>Posun klávesnicou ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13133" />
+        <location filename="../artisanlib/main.py" line="13128" />
         <source>Keyboard moves turned OFF</source>
         <translation>Posun klávesnicou VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13467" />
+        <location filename="../artisanlib/main.py" line="13472" />
         <source>Profile {0} saved in: {1}</source>
         <translation>Profil {0} uložený do: {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13471" />
+        <location filename="../artisanlib/main.py" line="13476" />
         <source>Autosave path does not exist. Autosave failed.</source>
         <translation>Cesta automatického ukladania neexistuje. Automatické uloženie zlyhalo.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13608" />
+        <location filename="../artisanlib/main.py" line="13613" />
         <source>Event #{0}:  {1} has been updated</source>
         <translation>Udalosť #{0}:  {1} bola aktualizovaná</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13686" />
+        <location filename="../artisanlib/main.py" line="13691" />
         <source>Select</source>
         <translation>Vybrať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13713" />
-        <location filename="../artisanlib/main.py" line="13701" />
+        <location filename="../artisanlib/main.py" line="13718" />
+        <location filename="../artisanlib/main.py" line="13706" />
         <source>Open</source>
         <translation>Otvoriť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13715" />
+        <location filename="../artisanlib/main.py" line="13720" />
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13734" />
+        <location filename="../artisanlib/main.py" line="13739" />
         <source>Save</source>
         <translation>Uložiť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13751" />
+        <location filename="../artisanlib/main.py" line="13756" />
         <source>Select Directory</source>
         <translation>Vybrať priečinok</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13789" />
+        <location filename="../artisanlib/main.py" line="13794" />
         <source>NEW ROAST canceled: incomplete profile lacking CHARGE and DROP found</source>
         <translation>NOVÉ PRAŽENIE zrušené: nájdený neúplný profil bez NÁSYPU a VÝSYPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13794" />
+        <location filename="../artisanlib/main.py" line="13799" />
         <source>NEW ROAST canceled: incomplete profile lacking DROP found</source>
         <translation>NOVÉ PRAŽENIE zrušené: nájdený neúplný profil bez VÝSYPU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13810" />
+        <location filename="../artisanlib/main.py" line="13815" />
         <source>New roast has started</source>
         <translation>Začalo nové praženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13956" />
+        <location filename="../artisanlib/main.py" line="13961" />
         <source>{0}  loaded </source>
         <translation>{0}  načítaný </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14222" />
+        <location filename="../artisanlib/main.py" line="14227" />
         <source>No profile data.  ET/BT not recalculated</source>
         <translation>Žiadne dáta profilu.  ET/BT neboli prepočítané</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14225" />
+        <location filename="../artisanlib/main.py" line="14230" />
         <source>Problem with the profile data.  ET/BT not recalculated</source>
         <translation>Problém s dátami profilu.  ET/BT neboli prepočítané</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14351" />
-        <location filename="../artisanlib/main.py" line="14347" />
+        <location filename="../artisanlib/main.py" line="14356" />
+        <location filename="../artisanlib/main.py" line="14352" />
         <source>Loading background template failed</source>
         <translation>Načítanie šablóny na pozadí zlyhalo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14374" />
+        <location filename="../artisanlib/main.py" line="14379" />
         <source>Reading background profile...</source>
         <translation>Načítava sa profil na pozadí...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14699" />
+        <location filename="../artisanlib/main.py" line="14704" />
         <source>Background {0} loaded successfully {1}</source>
         <translation>Pozadie {0} úspešne načítané {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14719" />
+        <location filename="../artisanlib/main.py" line="14724" />
         <source>Not a genuine artisan profile</source>
         <translation>Nie je to pôvodný profil Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14724" />
+        <location filename="../artisanlib/main.py" line="14729" />
         <source>Modified artisan profile</source>
         <translation>Upravený profil Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14980" />
-        <location filename="../artisanlib/main.py" line="14870" />
-        <location filename="../artisanlib/main.py" line="14857" />
+        <location filename="../artisanlib/main.py" line="14985" />
+        <location filename="../artisanlib/main.py" line="14875" />
+        <location filename="../artisanlib/main.py" line="14862" />
         <source>{} file saved successfully</source>
         <translation>Súbor {} úspešne uložený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14929" />
-        <location filename="../artisanlib/main.py" line="14907" />
+        <location filename="../artisanlib/main.py" line="14934" />
+        <location filename="../artisanlib/main.py" line="14912" />
         <source>artisan JSON file loaded successfully</source>
         <translation>Súbor artisan JSON úspešne načítaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14982" />
+        <location filename="../artisanlib/main.py" line="14987" />
         <source>Empty {} file not saved</source>
         <translation>Prázdny súbor {} nebol uložený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15633" />
+        <location filename="../artisanlib/main.py" line="15638" />
         <source>Not a genuine Artisan profile. Load it anyway?</source>
         <translation>Nie je to pôvodný profil Artisan. Napriek tomu načítať?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15654" />
-        <location filename="../artisanlib/main.py" line="15634" />
+        <location filename="../artisanlib/main.py" line="15659" />
+        <location filename="../artisanlib/main.py" line="15639" />
         <source>Load Profile</source>
         <translation>Načítať profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15653" />
+        <location filename="../artisanlib/main.py" line="15658" />
         <source>Modified Artisan profile. Load it anyway?</source>
         <translation>Upravený profil Artisan. Napriek tomu načítať?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15713" />
+        <location filename="../artisanlib/main.py" line="15718" />
         <source>To fully load this profile the extra device configuration needs to be modified.
 
 Overwrite your extra device definitions using the values from the profile?
@@ -17491,375 +17548,375 @@ Prepísať definície vašich ďalších zariadení hodnotami z profilu?
 Odporúčame predtým uložiť aktuálne nastavenia cez ponuku Pomocník &gt;&gt; Uložiť nastavenia.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15719" />
+        <location filename="../artisanlib/main.py" line="15724" />
         <source>Found a different set of extra devices</source>
         <translation>Nájdená iná sada ďalších zariadení</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17337" />
+        <location filename="../artisanlib/main.py" line="17344" />
         <source>Save Profile</source>
         <translation>Uložiť profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17347" />
+        <location filename="../artisanlib/main.py" line="17354" />
         <source>Profile saved</source>
         <translation>Profil uložený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25498" />
-        <location filename="../artisanlib/main.py" line="25421" />
-        <location filename="../artisanlib/main.py" line="25353" />
-        <location filename="../artisanlib/main.py" line="25279" />
-        <location filename="../artisanlib/main.py" line="17868" />
-        <location filename="../artisanlib/main.py" line="17391" />
-        <location filename="../artisanlib/main.py" line="17375" />
-        <location filename="../artisanlib/main.py" line="17373" />
+        <location filename="../artisanlib/main.py" line="25513" />
+        <location filename="../artisanlib/main.py" line="25436" />
+        <location filename="../artisanlib/main.py" line="25368" />
+        <location filename="../artisanlib/main.py" line="25294" />
+        <location filename="../artisanlib/main.py" line="17875" />
+        <location filename="../artisanlib/main.py" line="17398" />
+        <location filename="../artisanlib/main.py" line="17382" />
+        <location filename="../artisanlib/main.py" line="17380" />
         <source>Cancelled</source>
         <translation>Zrušené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17389" />
+        <location filename="../artisanlib/main.py" line="17396" />
         <source>Readings exported</source>
         <translation>Namerané hodnoty exportované</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23808" />
-        <location filename="../artisanlib/main.py" line="23559" />
-        <location filename="../artisanlib/main.py" line="23548" />
-        <location filename="../artisanlib/main.py" line="23517" />
-        <location filename="../artisanlib/main.py" line="22293" />
-        <location filename="../artisanlib/main.py" line="22232" />
-        <location filename="../artisanlib/main.py" line="22135" />
-        <location filename="../artisanlib/main.py" line="17414" />
-        <location filename="../artisanlib/main.py" line="17409" />
-        <location filename="../artisanlib/main.py" line="17404" />
-        <location filename="../artisanlib/main.py" line="17399" />
+        <location filename="../artisanlib/main.py" line="23823" />
+        <location filename="../artisanlib/main.py" line="23574" />
+        <location filename="../artisanlib/main.py" line="23563" />
+        <location filename="../artisanlib/main.py" line="23532" />
+        <location filename="../artisanlib/main.py" line="22308" />
+        <location filename="../artisanlib/main.py" line="22247" />
+        <location filename="../artisanlib/main.py" line="22150" />
+        <location filename="../artisanlib/main.py" line="17421" />
+        <location filename="../artisanlib/main.py" line="17416" />
+        <location filename="../artisanlib/main.py" line="17411" />
+        <location filename="../artisanlib/main.py" line="17406" />
         <source>Export {}</source>
         <translation>Exportovať {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17821" />
-        <location filename="../artisanlib/main.py" line="17768" />
-        <location filename="../artisanlib/main.py" line="17727" />
-        <location filename="../artisanlib/main.py" line="17664" />
-        <location filename="../artisanlib/main.py" line="17579" />
-        <location filename="../artisanlib/main.py" line="17522" />
+        <location filename="../artisanlib/main.py" line="17828" />
+        <location filename="../artisanlib/main.py" line="17775" />
+        <location filename="../artisanlib/main.py" line="17734" />
+        <location filename="../artisanlib/main.py" line="17671" />
+        <location filename="../artisanlib/main.py" line="17586" />
+        <location filename="../artisanlib/main.py" line="17529" />
         <source>Converting...</source>
         <translation>Prevádza sa...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17843" />
-        <location filename="../artisanlib/main.py" line="17790" />
-        <location filename="../artisanlib/main.py" line="17749" />
-        <location filename="../artisanlib/main.py" line="17696" />
-        <location filename="../artisanlib/main.py" line="17601" />
-        <location filename="../artisanlib/main.py" line="17558" />
-        <location filename="../artisanlib/main.py" line="17556" />
+        <location filename="../artisanlib/main.py" line="17850" />
+        <location filename="../artisanlib/main.py" line="17797" />
+        <location filename="../artisanlib/main.py" line="17756" />
+        <location filename="../artisanlib/main.py" line="17703" />
+        <location filename="../artisanlib/main.py" line="17608" />
+        <location filename="../artisanlib/main.py" line="17565" />
+        <location filename="../artisanlib/main.py" line="17563" />
         <source>Target file {0} exists. {1} not converted.</source>
         <translation>Cieľový súbor {0} existuje. {1} nebol prevedený.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17864" />
+        <location filename="../artisanlib/main.py" line="17871" />
         <source>Readings imported</source>
         <translation>Namerané hodnoty importované</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17866" />
+        <location filename="../artisanlib/main.py" line="17873" />
         <source>Import failed</source>
         <translation>Import zlyhal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18097" />
+        <location filename="../artisanlib/main.py" line="18104" />
         <source>Your batch counter is currently turned off. Turn it on and set it to {} from the settings file to be imported?</source>
         <translation>Počítadlo várok je momentálne vypnuté. Zapnúť ho a nastaviť na {} podľa importovaného súboru nastavení?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18099" />
+        <location filename="../artisanlib/main.py" line="18106" />
         <source>Your batch counter is set to {}. Turn it off as in the settings file to be imported?</source>
         <translation>Počítadlo várok je nastavené na {}. Vypnúť ho podľa importovaného súboru nastavení?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18101" />
+        <location filename="../artisanlib/main.py" line="18108" />
         <source>Overwrite your current batch counter {} by {} from the settings file to be imported?</source>
         <translation>Prepísať aktuálne počítadlo várok {} hodnotou {} z importovaného súboru nastavení?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18105" />
+        <location filename="../artisanlib/main.py" line="18112" />
         <source>Batch Counter</source>
         <translation>Počítadlo várok</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18107" />
+        <location filename="../artisanlib/main.py" line="18114" />
         <source>Load Settings canceled</source>
         <translation>Načítanie nastavení zrušené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22217" />
-        <location filename="../artisanlib/main.py" line="22178" />
+        <location filename="../artisanlib/main.py" line="22232" />
+        <location filename="../artisanlib/main.py" line="22193" />
         <source>Statistics Saved</source>
         <translation>Štatistiky uložené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22200" />
+        <location filename="../artisanlib/main.py" line="22215" />
         <source>No statistics found</source>
         <translation>Nenašli sa žiadne štatistiky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22396" />
+        <location filename="../artisanlib/main.py" line="22411" />
         <source>Excel Production Report exported to {0}</source>
         <translation>Výrobný report Excel exportovaný do {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23202" />
+        <location filename="../artisanlib/main.py" line="23217" />
         <source>Ranking graphs are only generated up to {0} profiles</source>
         <translation>Grafy poradia sa generujú najviac pre {0} profilov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23419" />
+        <location filename="../artisanlib/main.py" line="23434" />
         <source>Profile missing DRY event</source>
         <translation>V profile chýba udalosť SUŠENIE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23434" />
+        <location filename="../artisanlib/main.py" line="23449" />
         <source>Profile missing phase events</source>
         <translation>V profile chýbajú udalosti fáz</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23726" />
+        <location filename="../artisanlib/main.py" line="23741" />
         <source>CSV Ranking Report exported to {0}</source>
         <translation>Report poradia CSV exportovaný do {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23794" />
+        <location filename="../artisanlib/main.py" line="23809" />
         <source>Excel Ranking Report exported to {0}</source>
         <translation>Report poradia Excel exportovaný do {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25079" />
+        <location filename="../artisanlib/main.py" line="25094" />
         <source>Hottop control turned off</source>
         <translation>Ovládanie Hottop vypnuté</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25106" />
+        <location filename="../artisanlib/main.py" line="25121" />
         <source>Hottop control turned on</source>
         <translation>Ovládanie Hottop zapnuté</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25113" />
+        <location filename="../artisanlib/main.py" line="25128" />
         <source>To control a Hottop you need to activate the super user mode via a right click on the timer LCD first!</source>
         <translation>Na ovládanie pražičky Hottop musíte najprv aktivovať režim superpoužívateľa pravým kliknutím na LCD časovača!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25393" />
-        <location filename="../artisanlib/main.py" line="25323" />
+        <location filename="../artisanlib/main.py" line="25408" />
+        <location filename="../artisanlib/main.py" line="25338" />
         <source>Settings not found</source>
         <translation>Nastavenia sa nenašli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25333" />
+        <location filename="../artisanlib/main.py" line="25348" />
         <source>artisan-settings</source>
         <translation>artisan-nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25334" />
+        <location filename="../artisanlib/main.py" line="25349" />
         <source>Save Settings</source>
         <translation>Uložiť nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25338" />
+        <location filename="../artisanlib/main.py" line="25353" />
         <source>Settings saved</source>
         <translation>Nastavenia uložené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25400" />
+        <location filename="../artisanlib/main.py" line="25415" />
         <source>artisan-theme</source>
         <translation>artisan-tema</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25401" />
+        <location filename="../artisanlib/main.py" line="25416" />
         <source>Save Theme</source>
         <translation>Uložiť tému</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25404" />
+        <location filename="../artisanlib/main.py" line="25419" />
         <source>Theme saved</source>
         <translation>Téma uložená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25432" />
+        <location filename="../artisanlib/main.py" line="25447" />
         <source>Load Theme</source>
         <translation>Načítať tému</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25464" />
+        <location filename="../artisanlib/main.py" line="25479" />
         <source>Theme loaded</source>
         <translation>Téma načítaná</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25834" />
+        <location filename="../artisanlib/main.py" line="25849" />
         <source>Background profile removed</source>
         <translation>Profil na pozadí odstránený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25918" />
+        <location filename="../artisanlib/main.py" line="25933" />
         <source>Exit Wheel Graph?</source>
         <translation>Ukončiť kolesový graf?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25947" />
+        <location filename="../artisanlib/main.py" line="25962" />
         <source>Save as background roast template?</source>
         <translation>Uložiť ako šablónu praženia na pozadí?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25956" />
+        <location filename="../artisanlib/main.py" line="25971" />
         <source>Save Background Roast Template</source>
         <translation>Uložiť šablónu praženia na pozadí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarm Config</source>
         <translation>Nastavenie alarmov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26005" />
+        <location filename="../artisanlib/main.py" line="26020" />
         <source>Alarms are not available for device None</source>
         <translation>Alarmy nie sú k dispozícii pre zariadenie None</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26029" />
+        <location filename="../artisanlib/main.py" line="26044" />
         <source>Switching the language needs a restart. Restart now?</source>
         <translation>Zmena jazyka vyžaduje reštart. Reštartovať teraz?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26030" />
+        <location filename="../artisanlib/main.py" line="26045" />
         <source>Restart</source>
         <translation>Reštartovať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26124" />
+        <location filename="../artisanlib/main.py" line="26139" />
         <source>K202 file loaded successfully</source>
         <translation>Súbor K202 úspešne načítaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26204" />
+        <location filename="../artisanlib/main.py" line="26219" />
         <source>K204 file loaded successfully</source>
         <translation>Súbor K204 úspešne načítaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26331" />
-        <location filename="../artisanlib/main.py" line="26285" />
+        <location filename="../artisanlib/main.py" line="26346" />
+        <location filename="../artisanlib/main.py" line="26300" />
         <source>{0} imported</source>
         <translation>{0} importovaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26288" />
+        <location filename="../artisanlib/main.py" line="26303" />
         <source>an error occurred on importing {0}</source>
         <translation>pri importe {0} nastala chyba</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26488" />
+        <location filename="../artisanlib/main.py" line="26503" />
         <source>HH506RA file loaded successfully</source>
         <translation>Súbor HH506RA úspešne načítaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26568" />
+        <location filename="../artisanlib/main.py" line="26583" />
         <source>Save Graph as</source>
         <translation>Uložiť graf ako</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26629" />
+        <location filename="../artisanlib/main.py" line="26644" />
         <source>{0}  size({1},{2}) saved</source>
         <translation>{0}  veľkosť({1},{2}) uložený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26640" />
+        <location filename="../artisanlib/main.py" line="26655" />
         <source>Save Graph as PDF</source>
         <translation>Uložiť graf ako PDF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26642" />
+        <location filename="../artisanlib/main.py" line="26657" />
         <source>Save Graph as SVG</source>
         <translation>Uložiť graf ako SVG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26681" />
+        <location filename="../artisanlib/main.py" line="26696" />
         <source>{0} saved</source>
         <translation>{0} uložený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26742" />
+        <location filename="../artisanlib/main.py" line="26757" />
         <source>Wheel {0} loaded</source>
         <translation>Koleso {0} načítané</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26745" />
+        <location filename="../artisanlib/main.py" line="26760" />
         <source>Invalid Wheel graph format</source>
         <translation>Neplatný formát kolesového grafu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27004" />
+        <location filename="../artisanlib/main.py" line="27019" />
         <source>Buttons copied to Palette #</source>
         <translation>Tlačidlá skopírované do palety #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27069" />
+        <location filename="../artisanlib/main.py" line="27084" />
         <source>Palette #%i restored</source>
         <translation>Paleta #%i obnovená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27074" />
+        <location filename="../artisanlib/main.py" line="27089" />
         <source>Palette #%i empty</source>
         <translation>Paleta #%i je prázdna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27099" />
+        <location filename="../artisanlib/main.py" line="27114" />
         <source>Save Palettes</source>
         <translation>Uložiť palety</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27103" />
+        <location filename="../artisanlib/main.py" line="27118" />
         <source>Palettes saved</source>
         <translation>Palety uložené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27240" />
+        <location filename="../artisanlib/main.py" line="27255" />
         <source>Palettes loaded</source>
         <translation>Palety načítané</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27243" />
+        <location filename="../artisanlib/main.py" line="27258" />
         <source>Invalid palettes file format</source>
         <translation>Neplatný formát súboru paliet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27281" />
+        <location filename="../artisanlib/main.py" line="27296" />
         <source>Alarms loaded</source>
         <translation>Alarmy načítané</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27359" />
+        <location filename="../artisanlib/main.py" line="27374" />
         <source>Fitting curves...</source>
         <translation>Aproximujú sa krivky...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27622" />
+        <location filename="../artisanlib/main.py" line="27637" />
         <source>Warning: The start of the analysis interval of interest is earlier than the start of curve fitting.
 Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Varovanie: Začiatok sledovaného intervalu analýzy je skôr ako začiatok aproximácie krivky.
 Opravte to na karte Nastavenia&gt;Krivky&gt;Analýza.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27623" />
+        <location filename="../artisanlib/main.py" line="27638" />
         <source>Analysis earlier than Curve fit</source>
         <translation>Analýza skôr ako aproximácia krivky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27904" />
+        <location filename="../artisanlib/main.py" line="27919" />
         <source>Simulator stopped</source>
         <translation>Simulátor zastavený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="28237" />
+        <location filename="../artisanlib/main.py" line="28252" />
         <source>debug logging ON</source>
         <translation>ladiace logovanie ZAP</translation>
     </message>
@@ -18076,392 +18133,392 @@ Opravte to na karte Nastavenia&gt;Krivky&gt;Analýza.</translation>
         <translation>Upozornenie alarmu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5986" />
+        <location filename="../artisanlib/canvas.py" line="5989" />
         <source>Alarm is calling: {0}</source>
         <translation>Alarm volá: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="5988" />
+        <location filename="../artisanlib/canvas.py" line="5991" />
         <source>Calling alarm failed on {0}</source>
         <translation>Volanie alarmu zlyhalo pri {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6003" />
+        <location filename="../artisanlib/canvas.py" line="6006" />
         <source>Alarm trigger button error, description '{0}' not a number</source>
         <translation>Chyba tlačidla spúšťaného alarmom, popis '{0}' nie je číslo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6031" />
+        <location filename="../artisanlib/canvas.py" line="6034" />
         <source>Alarm trigger slider error, description '{0}' not a valid number [0-100]</source>
         <translation>Chyba posuvníka spúšťaného alarmom, popis '{0}' nie je platné číslo [0-100]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6113" />
+        <location filename="../artisanlib/canvas.py" line="6116" />
         <source>Alarm trigger SV slider error, description '{0}' not a valid number</source>
         <translation>Chyba posuvníka SV spúšťaného alarmom, popis '{0}' nie je platné číslo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="6133" />
+        <location filename="../artisanlib/canvas.py" line="6136" />
         <source>Alarm {0} triggered</source>
         <translation>Alarm {0} spustený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7650" />
+        <location filename="../artisanlib/canvas.py" line="7653" />
         <source>Save profile?</source>
         <translation>Uložiť profil?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="7663" />
+        <location filename="../artisanlib/canvas.py" line="7666" />
         <source>Profile unsaved</source>
         <translation>Profil neuložený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="8145" />
+        <location filename="../artisanlib/canvas.py" line="8151" />
         <source>Scope has been reset</source>
         <translation>Zariadenie bolo resetované</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11493" />
+        <location filename="../artisanlib/canvas.py" line="11499" />
         <source>Load Image File</source>
         <translation>Načítať súbor obrázka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11500" />
+        <location filename="../artisanlib/canvas.py" line="11506" />
         <source>Loaded watermark image {0}</source>
         <translation>Načítaný obrázok vodoznaku {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11511" />
+        <location filename="../artisanlib/canvas.py" line="11517" />
         <source>Unable to load watermark image {0}</source>
         <translation>Obrázok vodoznaku {0} sa nepodarilo načítať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12216" />
+        <location filename="../artisanlib/canvas.py" line="12222" />
         <source>Convert profile data to Fahrenheit?</source>
         <translation>Previesť dáta profilu na Fahrenheit?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12321" />
-        <location filename="../artisanlib/canvas.py" line="12271" />
-        <location filename="../artisanlib/canvas.py" line="12264" />
-        <location filename="../artisanlib/canvas.py" line="12217" />
+        <location filename="../artisanlib/canvas.py" line="12327" />
+        <location filename="../artisanlib/canvas.py" line="12277" />
+        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12223" />
         <source>Convert Profile Temperature</source>
         <translation>Previesť teplotu profilu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12259" />
+        <location filename="../artisanlib/canvas.py" line="12265" />
         <source>Profile changed to Fahrenheit</source>
         <translation>Profil zmenený na Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12263" />
+        <location filename="../artisanlib/canvas.py" line="12269" />
         <source>Unable to comply. You already are in Fahrenheit</source>
         <translation>Nedá sa vykonať. Už ste v režime Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12322" />
-        <location filename="../artisanlib/canvas.py" line="12265" />
+        <location filename="../artisanlib/canvas.py" line="12328" />
+        <location filename="../artisanlib/canvas.py" line="12271" />
         <source>Profile not changed</source>
         <translation>Profil nezmenený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12270" />
+        <location filename="../artisanlib/canvas.py" line="12276" />
         <source>Convert profile data to Celsius?</source>
         <translation>Previesť dáta profilu na Celzius?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12316" />
+        <location filename="../artisanlib/canvas.py" line="12322" />
         <source>Profile changed to Celsius</source>
         <translation>Profil zmenený na Celzius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12320" />
+        <location filename="../artisanlib/canvas.py" line="12326" />
         <source>Unable to comply. You already are in Celsius</source>
         <translation>Nedá sa vykonať. Už ste v režime Celzius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12332" />
+        <location filename="../artisanlib/canvas.py" line="12338" />
         <source>No profile data found</source>
         <translation>Nenašli sa žiadne dáta profilu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12333" />
+        <location filename="../artisanlib/canvas.py" line="12339" />
         <source>Convert Profile Scale</source>
         <translation>Previesť stupnicu profilu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12360" />
-        <location filename="../artisanlib/canvas.py" line="12344" />
+        <location filename="../artisanlib/canvas.py" line="12366" />
+        <location filename="../artisanlib/canvas.py" line="12350" />
         <source>Colors set to defaults</source>
         <translation>Farby nastavené na predvolené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12348" />
+        <location filename="../artisanlib/canvas.py" line="12354" />
         <source>Colors set to Default Theme</source>
         <translation>Farby nastavené na predvolenú tému</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12363" />
+        <location filename="../artisanlib/canvas.py" line="12369" />
         <source>Colors set to grey</source>
         <translation>Farby nastavené na sivú</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="316" />
-        <location filename="../artisanlib/canvas.py" line="12571" />
+        <location filename="../artisanlib/canvas.py" line="12580" />
         <source>Background does not match number of labels</source>
         <translation>Pozadie nezodpovedá počtu popiskov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12834" />
+        <location filename="../artisanlib/canvas.py" line="12846" />
         <source>Phidget service discovery started...</source>
         <translation>Spustené vyhľadávanie služieb Phidget...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13105" />
-        <location filename="../artisanlib/canvas.py" line="13092" />
+        <location filename="../artisanlib/canvas.py" line="13117" />
+        <location filename="../artisanlib/canvas.py" line="13104" />
         <source>scanning for device</source>
         <translation>hľadá sa zariadenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13160" />
+        <location filename="../artisanlib/canvas.py" line="13172" />
         <source>Scope monitoring...</source>
         <translation>Monitorovanie...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13367" />
+        <location filename="../artisanlib/canvas.py" line="13379" />
         <source>Scope stopped</source>
         <translation>Monitorovanie zastavené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13675" />
+        <location filename="../artisanlib/canvas.py" line="13687" />
         <source>Humidity: {}%</source>
         <translation>Vlhkosť: {}%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13683" />
+        <location filename="../artisanlib/canvas.py" line="13695" />
         <source>Temperature: {}{}</source>
         <translation>Teplota: {}{}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13689" />
+        <location filename="../artisanlib/canvas.py" line="13701" />
         <source>Pressure: {}hPa</source>
         <translation>Tlak: {}hPa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14008" />
+        <location filename="../artisanlib/canvas.py" line="14020" />
         <source>Scope recording...</source>
         <translation>Prebieha záznam...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14117" />
+        <location filename="../artisanlib/canvas.py" line="14129" />
         <source>Scope recording stopped</source>
         <translation>Záznam zastavený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14161" />
+        <location filename="../artisanlib/canvas.py" line="14173" />
         <source>artisan platform needs to know the beans you are roasting</source>
         <translation>Platforma Artisan potrebuje vedieť, akú kávu pražíte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14263" />
+        <location filename="../artisanlib/canvas.py" line="14277" />
         <source>Not enough data collected yet. Try again in a few seconds</source>
         <translation>Zatiaľ nie je dosť dát. Skúste to znova o niekoľko sekúnd</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14323" />
+        <location filename="../artisanlib/canvas.py" line="14337" />
         <source>CHARGE: Scope is not recording</source>
         <translation>NÁSYP: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14348" />
+        <location filename="../artisanlib/canvas.py" line="14362" />
         <source>Roast time starts now 00:00 BT = {0}</source>
         <translation>Čas praženia začína teraz 00:00 BT = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14382" />
+        <location filename="../artisanlib/canvas.py" line="14396" />
         <source>[TP] recorded at {0} BT = {1}</source>
         <translation>[TP] zaznamenaný v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14468" />
+        <location filename="../artisanlib/canvas.py" line="14482" />
         <source>DRY END: Scope is not recording</source>
         <translation>KONIEC SUŠENIA: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14504" />
+        <location filename="../artisanlib/canvas.py" line="14518" />
         <source>[DRY END] recorded at {0} BT = {1}</source>
         <translation>[KONIEC SUŠENIA] zaznamenaný v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14597" />
         <source>FC START: Scope is not recording</source>
         <translation>ZAČIATOK 1. CRACKU: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14621" />
+        <location filename="../artisanlib/canvas.py" line="14635" />
         <source>[FC START] recorded at {0} BT = {1}</source>
         <translation>[ZAČIATOK 1. CRACKU] zaznamenaný v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14691" />
+        <location filename="../artisanlib/canvas.py" line="14705" />
         <source>FC END: Scope is not recording</source>
         <translation>KONIEC 1. CRACKU: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14733" />
+        <location filename="../artisanlib/canvas.py" line="14747" />
         <source>[FC END] recorded at {0} BT = {1}</source>
         <translation>[KONIEC 1. CRACKU] zaznamenaný v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14803" />
+        <location filename="../artisanlib/canvas.py" line="14817" />
         <source>SC START: Scope is not recording</source>
         <translation>ZAČIATOK 2. CRACKU: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14851" />
+        <location filename="../artisanlib/canvas.py" line="14865" />
         <source>[SC START] recorded at {0} BT = {1}</source>
         <translation>[ZAČIATOK 2. CRACKU] zaznamenaný v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14921" />
+        <location filename="../artisanlib/canvas.py" line="14935" />
         <source>SC END: Scope is not recording</source>
         <translation>KONIEC 2. CRACKU: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14968" />
+        <location filename="../artisanlib/canvas.py" line="14982" />
         <source>[SC END] recorded at {0} BT = {1}</source>
         <translation>[KONIEC 2. CRACKU] zaznamenaný v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14977" />
+        <location filename="../artisanlib/canvas.py" line="14991" />
         <source>Uploaded to {} platform</source>
         <translation>Nahrané na platformu {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14979" />
+        <location filename="../artisanlib/canvas.py" line="14993" />
         <source>Upload to {} platform failed</source>
         <translation>Nahranie na platformu {} zlyhalo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15148" />
+        <location filename="../artisanlib/canvas.py" line="15162" />
         <source>DROP: Scope is not recording</source>
         <translation>VÝSYP: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15201" />
+        <location filename="../artisanlib/canvas.py" line="15215" />
         <source>Roast ended at {0} BT = {1}</source>
         <translation>Praženie skončilo v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15283" />
+        <location filename="../artisanlib/canvas.py" line="15297" />
         <source>COOL: Scope is not recording</source>
         <translation>CHLADENIE: záznam nebeží</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15332" />
+        <location filename="../artisanlib/canvas.py" line="15346" />
         <source>[COOL END] recorded at {0} BT = {1}</source>
         <translation>[KONIEC CHLADENIA] zaznamenaný v {0} BT = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15732" />
-        <location filename="../artisanlib/canvas.py" line="15682" />
+        <location filename="../artisanlib/canvas.py" line="15746" />
+        <location filename="../artisanlib/canvas.py" line="15696" />
         <source>Event # {0} recorded at BT = {1}{2} Time = {3}</source>
         <translation>Udalosť # {0} zaznamenaná pri BT = {1}{2} Čas = {3}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15702" />
+        <location filename="../artisanlib/canvas.py" line="15716" />
         <source>Timer is OFF</source>
         <translation>Časovač je VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17187" />
+        <location filename="../artisanlib/canvas.py" line="17204" />
         <source>Unable to move background</source>
         <translation>Pozadie sa nedá posunúť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17239" />
+        <location filename="../artisanlib/canvas.py" line="17256" />
         <source>No finished profile found</source>
         <translation>Nenašiel sa žiadny dokončený profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17256" />
+        <location filename="../artisanlib/canvas.py" line="17273" />
         <source>Polynomial coefficients (Horner form):</source>
         <translation>Koeficienty polynómu (Hornerov tvar):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17258" />
+        <location filename="../artisanlib/canvas.py" line="17275" />
         <source>Knots:</source>
         <translation>Uzly:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17260" />
+        <location filename="../artisanlib/canvas.py" line="17277" />
         <source>Residual:</source>
         <translation>Rezíduum:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17262" />
+        <location filename="../artisanlib/canvas.py" line="17279" />
         <source>Roots:</source>
         <translation>Korene:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17266" />
+        <location filename="../artisanlib/canvas.py" line="17283" />
         <source>Profile information</source>
         <translation>Informácie o profile</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17763" />
+        <location filename="../artisanlib/canvas.py" line="17780" />
         <source>Save Points</source>
         <translation>Uložiť body</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17772" />
+        <location filename="../artisanlib/canvas.py" line="17789" />
         <source>Points saved</source>
         <translation>Body uložené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17782" />
+        <location filename="../artisanlib/canvas.py" line="17799" />
         <source>Load Points</source>
         <translation>Načítať body</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17795" />
+        <location filename="../artisanlib/canvas.py" line="17812" />
         <source>Points loaded</source>
         <translation>Body načítané</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17878" />
+        <location filename="../artisanlib/canvas.py" line="17895" />
         <source>Unable to start designer.
 Profile missing [CHARGE] or [DROP]</source>
         <translation>Návrhár sa nedá spustiť.
 V profile chýba [NÁSYP] alebo [VÝSYP]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17879" />
+        <location filename="../artisanlib/canvas.py" line="17896" />
         <source>Designer Init</source>
         <translation>Inicializácia Návrhára</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18857" />
+        <location filename="../artisanlib/canvas.py" line="18874" />
         <source>New profile created</source>
         <translation>Vytvorený nový profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19081" />
+        <location filename="../artisanlib/canvas.py" line="19098" />
         <source> added to cupping notes</source>
         <translation> pridané do poznámok z cuppingu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19092" />
+        <location filename="../artisanlib/canvas.py" line="19109" />
         <source> added to roasting notes</source>
         <translation> pridané do poznámok k praženiu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19364" />
+        <location filename="../artisanlib/canvas.py" line="19381" />
         <source>Mouse Cross ON: move mouse around</source>
         <translation>Zameriavací kríž ZAP: pohybujte myšou</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19409" />
+        <location filename="../artisanlib/canvas.py" line="19426" />
         <source>Mouse cross OFF</source>
         <translation>Zameriavací kríž VYP</translation>
     </message>
@@ -18485,63 +18542,6 @@ V profile chýba [NÁSYP] alebo [VÝSYP]</translation>
         <location filename="../artisanlib/cup_profile.py" line="312" />
         <source>Background profile not found</source>
         <translation>Profil na pozadí sa nenašiel</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1563" />
-        <source>Register the currently loaded roast profile in the selected entry.
-This will overwrite some roast properties.</source>
-        <translation>Zaregistrovať aktuálne načítaný profil praženia do zvolenej položky.
-Tým sa prepíšu niektoré vlastnosti praženia.</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="1564" />
-        <source>Register Roast</source>
-        <translation>Zaregistrovať praženie</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2587" />
-        <source>Scheduler started</source>
-        <translation>Plánovač spustený</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2957" />
-        <source>Roasts will not adjust the schedule while the schedule window is closed</source>
-        <translation>Kým je okno plánu zatvorené, praženia nebudú upravovať plán</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2958" />
-        <source>Close Scheduler</source>
-        <translation>Zavrieť plánovač</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3016" />
-        <source>Scheduler stopped</source>
-        <translation>Plánovač zastavený</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3748" />
-        <location filename="../plus/schedule.py" line="3327" />
-        <source>Updating completed roast properties failed</source>
-        <translation>Aktualizácia vlastností dokončeného praženia zlyhala</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3920" />
-        <location filename="../plus/schedule.py" line="3446" />
-        <source>1 batch</source>
-        <translation>1 várka</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3935" />
-        <location filename="../plus/schedule.py" line="3926" />
-        <location filename="../plus/schedule.py" line="3454" />
-        <location filename="../plus/schedule.py" line="3448" />
-        <source>{} batches</source>
-        <translation>počet várok: {}</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="3814" />
-        <source>Fetching completed roast properties failed</source>
-        <translation>Načítanie vlastností dokončeného praženia zlyhalo</translation>
     </message>
     <message>
         <source>Uploaded to {}</source>
@@ -18940,69 +18940,6 @@ Continue?</source>
 </context><context>
     <name>Plus</name>
     <message>
-        <location filename="../artisanlib/mqttport.py" line="221" />
-        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
-        <translation>Chyba kľúčenky: Skontrolujte, či je nainštalovaný gnome-keyring.</translation>
-    </message>
-    <message>
-        <location filename="../plus/login.py" line="94" />
-        <location filename="../plus/schedule.py" line="2484" />
-        <location filename="../artisanlib/main.py" line="5117" />
-        <location filename="../artisanlib/dashboard.py" line="336" />
-        <source>Sign in to your artisan account</source>
-        <translation>Prihláste sa do svojho účtu Artisan</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/dashboard.py" line="337" />
-        <source>Links to selected beans, blend and space on the platform</source>
-        <translation>Odkazy na zvolenú kávu, zmes a priestor na platforme</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1156" />
-        <source>debug logging ON</source>
-        <translation>ladiace logovanie ZAP</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1157" />
-        <source>debug logging OFF</source>
-        <translation>ladiace logovanie VYP</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1171" />
-        <source>1 day left</source>
-        <translation>Zostáva 1 deň</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1173" />
-        <source>{} days left</source>
-        <translation>Zostáva dní: {}</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1175" />
-        <source>Paid until</source>
-        <translation>Zaplatené do</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1203" />
-        <source>Please visit our {0}shop{1} to extend your subscription</source>
-        <translation>Na predĺženie predplatného navštívte náš {0}obchod{1}</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1220" />
-        <source>Do you want to extend your subscription?</source>
-        <translation>Chcete predĺžiť predplatné?</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ends on</source>
-        <translation>Vaše predplatné končí</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="1221" />
-        <source>Your subscription ended on</source>
-        <translation>Vaše predplatné skončilo</translation>
-    </message>
-    <message>
         <location filename="../plus/queue.py" line="148" />
         <source>Roast successfully uploaded to the artisan platform</source>
         <translation>Praženie bolo úspešne nahrané na platformu Artisan</translation>
@@ -19178,6 +19115,14 @@ Continue?</source>
         <translation>Plán aktualizovaný!</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="5119" />
+        <location filename="../artisanlib/dashboard.py" line="336" />
+        <location filename="../plus/login.py" line="94" />
+        <location filename="../plus/schedule.py" line="2484" />
+        <source>Sign in to your artisan account</source>
+        <translation>Prihláste sa do svojho účtu Artisan</translation>
+    </message>
+    <message>
         <location filename="../plus/schedule.py" line="3506" />
         <source>List only items scheduled for the current user {}</source>
         <translation>Zobraziť len položky naplánované pre aktuálneho používateľa {}</translation>
@@ -19221,6 +19166,61 @@ Continue?</source>
         <location filename="../plus/login.py" line="137" />
         <source>Email</source>
         <translation>E-mail</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/mqttport.py" line="221" />
+        <source>Keyring Error: Ensure that gnome-keyring is installed.</source>
+        <translation>Chyba kľúčenky: Skontrolujte, či je nainštalovaný gnome-keyring.</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/dashboard.py" line="337" />
+        <source>Links to selected beans, blend and space on the platform</source>
+        <translation>Odkazy na zvolenú kávu, zmes a priestor na platforme</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1157" />
+        <source>debug logging ON</source>
+        <translation>ladiace logovanie ZAP</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1158" />
+        <source>debug logging OFF</source>
+        <translation>ladiace logovanie VYP</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1172" />
+        <source>1 day left</source>
+        <translation>Zostáva 1 deň</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1174" />
+        <source>{} days left</source>
+        <translation>Zostáva dní: {}</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1176" />
+        <source>Paid until</source>
+        <translation>Zaplatené do</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1204" />
+        <source>Please visit our {0}shop{1} to extend your subscription</source>
+        <translation>Na predĺženie predplatného navštívte náš {0}obchod{1}</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1221" />
+        <source>Do you want to extend your subscription?</source>
+        <translation>Chcete predĺžiť predplatné?</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ends on</source>
+        <translation>Vaše predplatné končí</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="1222" />
+        <source>Your subscription ended on</source>
+        <translation>Vaše predplatné skončilo</translation>
     </message>
     <message>
         <source>Register</source>
@@ -19315,58 +19315,58 @@ Continue?</source>
 </context><context>
     <name>Scope Annotation</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14373" />
-        <location filename="../artisanlib/canvas.py" line="8330" />
-        <location filename="../artisanlib/canvas.py" line="8318" />
+        <location filename="../artisanlib/canvas.py" line="14387" />
+        <location filename="../artisanlib/canvas.py" line="8336" />
+        <location filename="../artisanlib/canvas.py" line="8324" />
         <source>TP {0}</source>
         <translation>TP {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14452" />
-        <location filename="../artisanlib/canvas.py" line="14418" />
-        <location filename="../artisanlib/canvas.py" line="8344" />
+        <location filename="../artisanlib/canvas.py" line="14466" />
+        <location filename="../artisanlib/canvas.py" line="14432" />
+        <location filename="../artisanlib/canvas.py" line="8350" />
         <source>DE {0}</source>
         <translation>KS {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14569" />
-        <location filename="../artisanlib/canvas.py" line="14535" />
-        <location filename="../artisanlib/canvas.py" line="8359" />
+        <location filename="../artisanlib/canvas.py" line="14583" />
+        <location filename="../artisanlib/canvas.py" line="14549" />
+        <location filename="../artisanlib/canvas.py" line="8365" />
         <source>FCs {0}</source>
         <translation>1C {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14679" />
-        <location filename="../artisanlib/canvas.py" line="14648" />
-        <location filename="../artisanlib/canvas.py" line="8373" />
+        <location filename="../artisanlib/canvas.py" line="14693" />
+        <location filename="../artisanlib/canvas.py" line="14662" />
+        <location filename="../artisanlib/canvas.py" line="8379" />
         <source>FCe {0}</source>
         <translation>1Ck {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14791" />
-        <location filename="../artisanlib/canvas.py" line="14761" />
-        <location filename="../artisanlib/canvas.py" line="8395" />
+        <location filename="../artisanlib/canvas.py" line="14805" />
+        <location filename="../artisanlib/canvas.py" line="14775" />
+        <location filename="../artisanlib/canvas.py" line="8401" />
         <source>SCs {0}</source>
         <translation>2C {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14909" />
-        <location filename="../artisanlib/canvas.py" line="14879" />
-        <location filename="../artisanlib/canvas.py" line="8409" />
+        <location filename="../artisanlib/canvas.py" line="14923" />
+        <location filename="../artisanlib/canvas.py" line="14893" />
+        <location filename="../artisanlib/canvas.py" line="8415" />
         <source>SCe {0}</source>
         <translation>2Ck {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15088" />
-        <location filename="../artisanlib/canvas.py" line="15044" />
-        <location filename="../artisanlib/canvas.py" line="11888" />
-        <location filename="../artisanlib/canvas.py" line="8443" />
+        <location filename="../artisanlib/canvas.py" line="15102" />
+        <location filename="../artisanlib/canvas.py" line="15058" />
+        <location filename="../artisanlib/canvas.py" line="11894" />
+        <location filename="../artisanlib/canvas.py" line="8449" />
         <source>DROP {0}</source>
         <translation>VÝSYP {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15271" />
-        <location filename="../artisanlib/canvas.py" line="15239" />
+        <location filename="../artisanlib/canvas.py" line="15285" />
+        <location filename="../artisanlib/canvas.py" line="15253" />
         <source>CE {0}</source>
         <translation>KCH {0}</translation>
     </message>
@@ -19377,13 +19377,12 @@ Continue?</source>
 </context><context>
     <name>Scope Title</name>
     <message>
-        <location filename="../plus/schedule.py" line="3125" />
-        <location filename="../artisanlib/canvas.py" line="8690" />
-        <location filename="../artisanlib/canvas.py" line="7878" />
+        <location filename="../artisanlib/canvas.py" line="8696" />
+        <location filename="../artisanlib/canvas.py" line="7884" />
         <location filename="../artisanlib/canvas.py" line="989" />
-        <location filename="../artisanlib/main.py" line="15924" />
-        <location filename="../artisanlib/main.py" line="14610" />
-        <location filename="../artisanlib/main.py" line="13178" />
+        <location filename="../artisanlib/main.py" line="15929" />
+        <location filename="../artisanlib/main.py" line="14615" />
+        <location filename="../artisanlib/main.py" line="13176" />
         <location filename="../artisanlib/dashboard.py" line="1391" />
         <location filename="../artisanlib/dashboard.py" line="1303" />
         <location filename="../artisanlib/dashboard.py" line="798" />
@@ -19392,343 +19391,344 @@ Continue?</source>
         <location filename="../artisanlib/roast_properties.py" line="2618" />
         <location filename="../artisanlib/roast_properties.py" line="2273" />
         <location filename="../artisanlib/roast_properties.py" line="2260" />
-        <location filename="../artisanlib/orbiter.py" line="599" />
+        <location filename="../artisanlib/orbiter.py" line="674" />
         <location filename="../artisanlib/hibean.py" line="75" />
         <location filename="../artisanlib/roastpath.py" line="58" />
+        <location filename="../plus/schedule.py" line="3125" />
         <source>Roaster Scope</source>
         <translation>Záznam praženia</translation>
     </message>
 </context><context>
     <name>StatusBar</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1850" />
         <source>Decimal position successfully set to 1</source>
         <translation>Desatinné miesto úspešne nastavené na 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1852" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1853" />
         <source>Problem setting decimal position</source>
         <translation>Problém s nastavením desatinného miesta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1906" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1907" />
         <source>Thermocouple type successfully set</source>
         <translation>Typ termočlánku úspešne nastavený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="1909" />
+        <location filename="../artisanlib/pid_dialogs.py" line="1910" />
         <source>Problem setting thermocouple type</source>
         <translation>Problém s nastavením typu termočlánku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2848" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2006" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2849" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2007" />
         <source>Ready</source>
         <translation>Pripravené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4675" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2373" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4676" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2374" />
         <source>setting autotune...</source>
         <translation>nastavuje sa autotuning...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4708" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2385" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4709" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2386" />
         <source>Autotune successfully turned OFF</source>
         <translation>Autotuning úspešne VYPNUTÝ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4711" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2388" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4712" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2389" />
         <source>Autotune successfully turned ON</source>
         <translation>Autotuning úspešne ZAPNUTÝ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4632" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2406" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4633" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2407" />
         <source>wait...</source>
         <translation>čakajte...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2410" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2411" />
         <source>PID OFF</source>
         <translation>PID VYP</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1528" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2412" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2413" />
         <source>PID ON</source>
         <translation>PID ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2440" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2430" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2441" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2431" />
         <source>SV successfully set to {0}</source>
         <translation>SV úspešne nastavené na {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2451" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2452" />
         <source>Empty SV box</source>
         <translation>Prázdne pole SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2461" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2462" />
         <source>Unable to read SV</source>
         <translation>SV sa nepodarilo načítať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4546" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2609" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4547" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2610" />
         <source>Ramp/Soak operation cancelled</source>
         <translation>Ramp/Soak zrušený</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4549" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2612" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
         <source>No RX data</source>
         <translation>Žiadne dáta RX</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4567" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4550" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2635" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2613" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4568" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4551" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2614" />
         <source>RS ON</source>
         <translation>RS ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4555" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2623" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4556" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2624" />
         <source>Need to change pattern mode...</source>
         <translation>Je potrebné zmeniť režim vzoru...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4558" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4559" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2627" />
         <source>Pattern has been changed. Wait 5 secs.</source>
         <translation>Vzor bol zmenený. Počkajte 5 s.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4560" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2628" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4561" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2629" />
         <source>Pattern could not be changed</source>
         <translation>Vzor sa nepodarilo zmeniť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4589" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4590" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2653" />
         <source>RampSoak could not be changed</source>
         <translation>RampSoak sa nepodarilo zmeniť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4592" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2659" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4593" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2660" />
         <source>RS OFF</source>
         <translation>RS VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4651" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2666" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4652" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2667" />
         <source>Reading Ramp/Soak {0} ...</source>
         <translation>Načítava sa Ramp/Soak {0} ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4656" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2671" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4657" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2672" />
         <source>problem reading Ramp/Soak</source>
         <translation>problém pri načítaní Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4659" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2674" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4660" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2675" />
         <source>Finished reading Ramp/Soak val.</source>
         <translation>Načítanie hodnôt Ramp/Soak dokončené.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2723" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2724" />
         <source>Finished reading pid values</source>
         <translation>Načítanie hodnôt PID dokončené</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4863" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2830" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4864" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2831" />
         <source>Ramp/Soak successfully written</source>
         <translation>Ramp/Soak úspešne zapísaný</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3626" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3627" />
         <source>Time Units successfully set to MM:SS</source>
         <translation>Časové jednotky úspešne nastavené na MM:SS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3629" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3630" />
         <source>Problem setting time units</source>
         <translation>Problém s nastavením časových jednotiek</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3797" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3798" />
         <source>SV{0} set to {1}</source>
         <translation>SV{0} nastavené na {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3801" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3802" />
         <source>Problem setting SV</source>
         <translation>Problém s nastavením SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3804" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3805" />
         <source>Cancelled svN change</source>
         <translation>Zmena svN zrušená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3822" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3823" />
         <source>PID already using sv{0}</source>
         <translation>PID už používa sv{0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3825" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3826" />
         <source>setNsv(): bad response</source>
         <translation>setNsv(): chybná odpoveď</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3882" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3883" />
         <source>pid changed to {0}</source>
         <translation>pid zmenený na {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3885" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3886" />
         <source>setNpid(): bad confirmation</source>
         <translation>setNpid(): chybné potvrdenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3890" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3891" />
         <source>Cancelled pid change</source>
         <translation>Zmena pid zrušená</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3915" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3916" />
         <source>PID was already using pid {0}</source>
         <translation>PID už používal pid {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3918" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3919" />
         <source>setNpid(): Unable to set pid {0} </source>
         <translation>setNpid(): pid {0} sa nepodarilo nastaviť </translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4039" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4032" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4025" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4018" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4011" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4004" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3997" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4040" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4033" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4026" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4019" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4012" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4005" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3998" />
         <source>SV{0} successfully set to {1}</source>
         <translation>SV{0} úspešne nastavené na {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4048" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4049" />
         <source>setsv(): Unable to set SV</source>
         <translation>setsv(): SV sa nepodarilo nastaviť</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="374" />
         <location filename="../artisanlib/pid_control.py" line="329" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4183" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4175" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4167" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4159" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4151" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4143" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4135" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4184" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4176" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4168" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4160" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4152" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4144" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4136" />
         <source>pid #{0} successfully set to ({1},{2},{3})</source>
         <translation>pid #{0} úspešne nastavený na ({1},{2},{3})</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="381" />
         <location filename="../artisanlib/pid_control.py" line="336" />
-        <location filename="../artisanlib/pid_dialogs.py" line="4191" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4192" />
         <source>pid command failed. Bad data at pid{0} (8,8,8): ({1},{2},{3}) </source>
         <translation>Príkaz pid zlyhal. Chybné dáta v pid{0} (8,8,8): ({1},{2},{3}) </translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4206" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4207" />
         <source>sending commands for p{0} i{1} d{2}</source>
         <translation>odosielajú sa príkazy pre p{0} i{1} d{2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4294" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4295" />
         <source>getallpid(): Unable to read pid values</source>
         <translation>getallpid(): hodnoty pid sa nepodarilo načítať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4322" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4323" />
         <source>PID is using pid = {0}</source>
         <translation>PID používa pid = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4325" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4326" />
         <source>getallpid(): Unable to read current sv</source>
         <translation>getallpid(): aktuálne sv sa nepodarilo načítať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4403" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4404" />
         <source>PID is using SV = {0}</source>
         <translation>PID používa SV = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4636" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4637" />
         <source>PID set to OFF</source>
         <translation>PID nastavený na VYP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4638" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4639" />
         <source>PID set to ON</source>
         <translation>PID nastavený na ZAP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4641" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
         <source>Unable</source>
         <translation>Nedá sa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4642" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4643" />
         <source>No data received</source>
         <translation>Neprijaté žiadne dáta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4686" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4687" />
         <source>Current pid = {0}. Proceed with autotune command?</source>
         <translation>Aktuálny pid = {0}. Pokračovať s príkazom autotuning?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4713" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4714" />
         <source>UNABLE to set Autotune</source>
         <translation>Autotuning sa NEPODARILO nastaviť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4776" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
         <source>SV</source>
         <translation>SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4777" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
         <source>Ramp (MM:SS)</source>
         <translation>Rampa (MM:SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4778" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4779" />
         <source>Soak (MM:SS)</source>
         <translation>Výdrž (MM:SS)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4880" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4881" />
         <source>Work in Progress</source>
         <translation>Rozpracované</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4917" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4918" />
         <source>SV =</source>
         <translation>SV =</translation>
     </message>
@@ -19768,8 +19768,18 @@ Continue?</source>
 </context><context>
     <name>Tab</name>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3428" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2275" />
+        <location filename="../plus/schedule.py" line="2423" />
+        <source>To-Do</source>
+        <translation>Na pražení</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2424" />
+        <source>Completed</source>
+        <translation>Dokončené</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/pid_dialogs.py" line="3429" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2276" />
         <location filename="../artisanlib/pid_dialogs.py" line="1023" />
         <source>PID</source>
         <translation>PID</translation>
@@ -19780,69 +19790,69 @@ Continue?</source>
         <translation>Ramp/Soak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3422" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2261" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3423" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2262" />
         <location filename="../artisanlib/pid_dialogs.py" line="1141" />
         <source>RS</source>
         <translation>RS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3425" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2264" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3426" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2265" />
         <source>SV</source>
         <translation>SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="3431" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2278" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3432" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2279" />
         <source>Set RS</source>
         <translation>Nastaviť RS</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1842" />
-        <location filename="../artisanlib/pid_dialogs.py" line="3434" />
-        <location filename="../artisanlib/pid_dialogs.py" line="2281" />
+        <location filename="../artisanlib/pid_dialogs.py" line="3435" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2282" />
         <source>Extra</source>
         <translation>Extra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="4898" />
+        <location filename="../artisanlib/pid_dialogs.py" line="4899" />
         <source>General</source>
         <translation>Všeobecné</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="593" />
-        <location filename="../artisanlib/events.py" line="1939" />
+        <location filename="../artisanlib/events.py" line="1944" />
         <source>Config</source>
         <translation>Nastavenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1946" />
+        <location filename="../artisanlib/events.py" line="1951" />
         <source>Buttons</source>
         <translation>Tlačidlá</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1952" />
+        <location filename="../artisanlib/events.py" line="1957" />
         <source>Sliders</source>
         <translation>Posuvníky</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1958" />
+        <location filename="../artisanlib/events.py" line="1963" />
         <source>Quantifiers</source>
         <translation>Kvantifikátory</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1965" />
+        <location filename="../artisanlib/events.py" line="1970" />
         <source>Palettes</source>
         <translation>Palety</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1973" />
+        <location filename="../artisanlib/events.py" line="1978" />
         <source>Style</source>
         <translation>Štýl</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1977" />
+        <location filename="../artisanlib/events.py" line="1982" />
         <source>Annotations</source>
         <translation>Anotácie</translation>
     </message>
@@ -19951,8 +19961,8 @@ Continue?</source>
         <translation>Sady alarmov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4307" />
-        <location filename="../artisanlib/main.py" line="4300" />
+        <location filename="../artisanlib/main.py" line="4308" />
+        <location filename="../artisanlib/main.py" line="4301" />
         <source>Scale</source>
         <translation>Váha</translation>
     </message>
@@ -19992,16 +20002,6 @@ Continue?</source>
         <translation>LCD</translation>
     </message>
     <message>
-        <location filename="../plus/schedule.py" line="2423" />
-        <source>To-Do</source>
-        <translation>Na pražení</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2424" />
-        <source>Completed</source>
-        <translation>Dokončené</translation>
-    </message>
-    <message>
         <source>Color</source>
         <translation type="vanished">Farba</translation>
     </message>
@@ -20009,7 +20009,7 @@ Continue?</source>
     <name>Table</name>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="276" />
-        <location filename="../artisanlib/events.py" line="2952" />
+        <location filename="../artisanlib/events.py" line="2957" />
         <location filename="../artisanlib/wheels.py" line="336" />
         <source>Label</source>
         <translation>Popis</translation>
@@ -20025,7 +20025,7 @@ Continue?</source>
         <translation>Šírka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2959" />
+        <location filename="../artisanlib/events.py" line="2964" />
         <location filename="../artisanlib/wheels.py" line="575" />
         <location filename="../artisanlib/wheels.py" line="339" />
         <source>Color</source>
@@ -20073,7 +20073,7 @@ Continue?</source>
         <translation>Farebná schéma</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2746" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
         <location filename="../artisanlib/pid_dialogs.py" line="1047" />
         <location filename="../artisanlib/pid_dialogs.py" line="876" />
         <source>SV</source>
@@ -20092,71 +20092,71 @@ Continue?</source>
         <translation>Výdrž</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1085" />
-        <location filename="../artisanlib/events.py" line="2956" />
+        <location filename="../artisanlib/alarms.py" line="1115" />
+        <location filename="../artisanlib/events.py" line="2961" />
         <location filename="../artisanlib/pid_dialogs.py" line="1050" />
         <location filename="../artisanlib/pid_dialogs.py" line="879" />
         <source>Action</source>
         <translation>Akcia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1086" />
+        <location filename="../artisanlib/alarms.py" line="1116" />
         <location filename="../artisanlib/pid_dialogs.py" line="1051" />
         <location filename="../artisanlib/pid_dialogs.py" line="880" />
         <source>Beep</source>
         <translation>Pípnutie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1087" />
+        <location filename="../artisanlib/alarms.py" line="1117" />
         <location filename="../artisanlib/roast_properties.py" line="4732" />
         <location filename="../artisanlib/background.py" line="944" />
-        <location filename="../artisanlib/events.py" line="4180" />
-        <location filename="../artisanlib/events.py" line="2953" />
+        <location filename="../artisanlib/events.py" line="4191" />
+        <location filename="../artisanlib/events.py" line="2958" />
         <location filename="../artisanlib/pid_dialogs.py" line="1052" />
         <location filename="../artisanlib/pid_dialogs.py" line="881" />
         <source>Description</source>
         <translation>Popis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2747" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
         <source>Ramp HH:MM</source>
         <translation>Rampa HH:MM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/pid_dialogs.py" line="2748" />
+        <location filename="../artisanlib/pid_dialogs.py" line="2749" />
         <source>Soak HH:MM</source>
         <translation>Výdrž HH:MM</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4733" />
         <location filename="../artisanlib/background.py" line="945" />
-        <location filename="../artisanlib/events.py" line="4183" />
-        <location filename="../artisanlib/events.py" line="2954" />
+        <location filename="../artisanlib/events.py" line="4194" />
+        <location filename="../artisanlib/events.py" line="2959" />
         <source>Type</source>
         <translation>Typ</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="277" />
-        <location filename="../artisanlib/alarms.py" line="1084" />
+        <location filename="../artisanlib/alarms.py" line="1114" />
         <location filename="../artisanlib/roast_properties.py" line="4734" />
         <location filename="../artisanlib/background.py" line="946" />
-        <location filename="../artisanlib/events.py" line="4189" />
-        <location filename="../artisanlib/events.py" line="2955" />
+        <location filename="../artisanlib/events.py" line="4200" />
+        <location filename="../artisanlib/events.py" line="2960" />
         <source>Value</source>
         <translation>Hodnota</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2957" />
+        <location filename="../artisanlib/events.py" line="2962" />
         <source>Documentation</source>
         <translation>Dokumentácia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2958" />
+        <location filename="../artisanlib/events.py" line="2963" />
         <source>Visibility</source>
         <translation>Viditeľnosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="2960" />
+        <location filename="../artisanlib/events.py" line="2965" />
         <source>Text Color</source>
         <translation>Farba textu</translation>
     </message>
@@ -20198,7 +20198,7 @@ Continue?</source>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="223" />
-        <location filename="../artisanlib/alarms.py" line="1081" />
+        <location filename="../artisanlib/alarms.py" line="1111" />
         <location filename="../artisanlib/curves.py" line="150" />
         <location filename="../artisanlib/roast_properties.py" line="4729" />
         <location filename="../artisanlib/roast_properties.py" line="4570" />
@@ -20234,7 +20234,7 @@ Continue?</source>
         <translation>Spotrebič</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1082" />
+        <location filename="../artisanlib/alarms.py" line="1112" />
         <location filename="../artisanlib/roast_properties.py" line="3042" />
         <source>Source</source>
         <translation>Zdroj</translation>
@@ -20313,32 +20313,32 @@ Continue?</source>
         <translation>Hmotnosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1076" />
+        <location filename="../artisanlib/alarms.py" line="1106" />
         <source>Nr</source>
         <translation>Č.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1077" />
+        <location filename="../artisanlib/alarms.py" line="1107" />
         <source>Status</source>
         <translation>Stav</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1078" />
+        <location filename="../artisanlib/alarms.py" line="1108" />
         <source>If Alarm</source>
         <translation>Ak alarm</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1079" />
+        <location filename="../artisanlib/alarms.py" line="1109" />
         <source>But Not</source>
         <translation>Ale nie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1080" />
+        <location filename="../artisanlib/alarms.py" line="1110" />
         <source>From</source>
         <translation>Od</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1083" />
+        <location filename="../artisanlib/alarms.py" line="1113" />
         <source>Condition</source>
         <translation>Podmienka</translation>
     </message>
@@ -20687,43 +20687,63 @@ Continue?</source>
 </context><context>
     <name>Toolbar</name>
     <message>
-        <location filename="../artisanlib/main.py" line="755" />
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="756" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Home</source>
         <translation>Domov</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="756" />
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="757" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back</source>
         <translation>Späť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="757" />
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="758" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward</source>
         <translation>Dopredu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="758" />
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="759" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan</source>
         <translation>Posun</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="759" />
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="760" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom</source>
         <translation>Priblíženie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="907" />
-        <location filename="../artisanlib/main.py" line="793" />
+        <location filename="../artisanlib/main.py" line="908" />
+        <location filename="../artisanlib/main.py" line="794" />
         <source>Lines</source>
         <translation>Čiary</translation>
     </message>
 </context><context>
     <name>Tooltip</name>
+    <message>
+        <location filename="../plus/blend.py" line="204" />
+        <source>add a component</source>
+        <translation>pridať zložku</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2320" />
+        <source>Update schedule</source>
+        <translation>Aktualizovať plán</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2323" />
+        <source>Open scale task display green</source>
+        <translation>Otvoriť displej úlohy váhy – zelená káva</translation>
+    </message>
+    <message>
+        <location filename="../plus/schedule.py" line="2326" />
+        <source>Open scale task display roasted</source>
+        <translation>Otvoriť displej úlohy váhy – pražená káva</translation>
+    </message>
     <message>
         <location filename="../artisanlib/axis.py" line="95" />
         <source>100% event values in step mode are aligned with the given y-axis value or the lowest phases limit if left empty</source>
@@ -21144,122 +21164,122 @@ vytvoriť značku udalosti</translation>
         <translation>Nastaví priečinok na ukladanie súborov „Uložiť aj“</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="230" />
-        <location filename="../artisanlib/events.py" line="222" />
-        <location filename="../artisanlib/events.py" line="214" />
-        <location filename="../artisanlib/events.py" line="206" />
+        <location filename="../artisanlib/events.py" line="235" />
+        <location filename="../artisanlib/events.py" line="227" />
+        <location filename="../artisanlib/events.py" line="219" />
+        <location filename="../artisanlib/events.py" line="211" />
         <source>Definition string for special event annotation</source>
         <translation>Definičný reťazec pre anotáciu špeciálnej udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="303" />
+        <location filename="../artisanlib/events.py" line="308" />
         <source>Display a button that registers events during the roast</source>
         <translation>Zobraziť tlačidlo, ktoré počas praženia zaznamenáva udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="308" />
+        <location filename="../artisanlib/events.py" line="313" />
         <source>Display roast events time and temperature on {} curve</source>
         <comment>Display roast events time and temperature on BT curve</comment>
         <translation>Zobraziť čas a teplotu udalostí praženia na krivke {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="313" />
+        <location filename="../artisanlib/events.py" line="318" />
         <source>Show event type 5 flags anchored on {}, when un-ticked they anchor to the greater of {} or {}</source>
         <comment>Show event type 5 flags anchored on BT, when un-ticked they anchor to the greater of ET or BT</comment>
         <translation>Zobraziť príznaky udalosti typu 5 ukotvené na {}, ak nie je zaškrtnuté, ukotvia sa k väčšej z hodnôt {} alebo {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="320" />
+        <location filename="../artisanlib/events.py" line="325" />
         <source>Custom events are drawn using the temperature scale</source>
         <translation>Vlastné udalosti sa vykresľujú podľa teplotnej stupnice</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="324" />
+        <location filename="../artisanlib/events.py" line="329" />
         <source>Custom event descriptions are shown instead of type/value tags</source>
         <translation>Namiesto značiek typ/hodnota sa zobrazujú popisy vlastných udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="334" />
+        <location filename="../artisanlib/events.py" line="339" />
         <source>Length of text in event marks</source>
         <translation>Dĺžka textu v značkách udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="349" />
+        <location filename="../artisanlib/events.py" line="354" />
         <source>Choose display style of custom events</source>
         <translation>Zvoľte štýl zobrazenia vlastných udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="372" />
-        <location filename="../artisanlib/events.py" line="371" />
-        <location filename="../artisanlib/events.py" line="370" />
-        <location filename="../artisanlib/events.py" line="369" />
-        <location filename="../artisanlib/events.py" line="368" />
+        <location filename="../artisanlib/events.py" line="377" />
+        <location filename="../artisanlib/events.py" line="376" />
+        <location filename="../artisanlib/events.py" line="375" />
+        <location filename="../artisanlib/events.py" line="374" />
+        <location filename="../artisanlib/events.py" line="373" />
         <source>Tick to display events of type {}</source>
         <comment>Tick to display events of type 1</comment>
         <translation>Zaškrtnite na zobrazenie udalostí typu {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="400" />
-        <location filename="../artisanlib/events.py" line="399" />
-        <location filename="../artisanlib/events.py" line="398" />
-        <location filename="../artisanlib/events.py" line="397" />
-        <location filename="../artisanlib/events.py" line="396" />
+        <location filename="../artisanlib/events.py" line="405" />
+        <location filename="../artisanlib/events.py" line="404" />
+        <location filename="../artisanlib/events.py" line="403" />
+        <location filename="../artisanlib/events.py" line="402" />
+        <location filename="../artisanlib/events.py" line="401" />
         <source>Event type label</source>
         <translation>Popis typu udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="592" />
+        <location filename="../artisanlib/events.py" line="597" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of CHARGE</comment>
         <translation>Automatická detekcia {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="598" />
+        <location filename="../artisanlib/events.py" line="603" />
         <source>Countdown timer that sets {} after {}</source>
         <comment>Countdown timer that sets CHARGE after START</comment>
         <translation>Odpočítavanie, ktoré nastaví {} po {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="610" />
+        <location filename="../artisanlib/events.py" line="615" />
         <source>Countdown seconds from {} to {}</source>
         <comment>Countdown seconds from START to CHARGE</comment>
         <translation>Odpočítavanie sekúnd od {} do {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="621" />
+        <location filename="../artisanlib/events.py" line="626" />
         <source>Auto detection of {}</source>
         <comment>Auto detection of DROP</comment>
         <translation>Automatická detekcia {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="640" />
-        <location filename="../artisanlib/events.py" line="630" />
+        <location filename="../artisanlib/events.py" line="645" />
+        <location filename="../artisanlib/events.py" line="635" />
         <source>Detection sensitivity</source>
         <translation>Citlivosť detekcie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="643" />
+        <location filename="../artisanlib/events.py" line="648" />
         <source>Show marker at the turning point</source>
         <translation>Zobraziť značku v bode obratu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="648" />
+        <location filename="../artisanlib/events.py" line="653" />
         <source>Show marker at Maximum {} between {} and {}</source>
         <comment>Show marker at Maximum ET between TP and DROP</comment>
         <translation>Zobraziť značku pri maxime {} medzi {} a {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="656" />
+        <location filename="../artisanlib/events.py" line="661" />
         <source>During roast display a vertical line at the current time</source>
         <translation>Počas praženia zobraziť zvislú čiaru v aktuálnom čase</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="693" />
+        <location filename="../artisanlib/events.py" line="698" />
         <source>Invert color of last button pressed</source>
         <translation>Invertovať farbu naposledy stlačeného tlačidla</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="697" />
+        <location filename="../artisanlib/events.py" line="702" />
         <source>Show custom event button specification as button tooltip</source>
         <translation>Zobraziť nastavenie vlastného tlačidla udalosti ako bublinový tip tlačidla</translation>
     </message>
@@ -21273,57 +21293,57 @@ vytvoriť značku udalosti</translation>
         <location filename="../artisanlib/roast_properties.py" line="810" />
         <location filename="../artisanlib/background.py" line="252" />
         <location filename="../artisanlib/background.py" line="233" />
-        <location filename="../artisanlib/events.py" line="720" />
+        <location filename="../artisanlib/events.py" line="725" />
         <source>Copy table to clipboard, OPTION or ALT click for tabular text</source>
         <translation>Kopírovať tabuľku do schránky, kliknutím s OPTION alebo ALT ako tabuľkový text</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="727" />
+        <location filename="../artisanlib/events.py" line="732" />
         <source>Add new extra Event button</source>
         <translation>Pridať nové ďalšie tlačidlo udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="735" />
+        <location filename="../artisanlib/events.py" line="740" />
         <source>Delete the last extra Event button</source>
         <translation>Odstrániť posledné ďalšie tlačidlo udalosti</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="152" />
         <location filename="../artisanlib/ports.py" line="853" />
-        <location filename="../artisanlib/events.py" line="751" />
+        <location filename="../artisanlib/events.py" line="756" />
         <source>Show help</source>
         <translation>Zobraziť pomocníka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="809" />
+        <location filename="../artisanlib/events.py" line="814" />
         <source>Backup all palettes to a text file</source>
         <translation>Zálohovať všetky palety do textového súboru</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="810" />
+        <location filename="../artisanlib/events.py" line="815" />
         <source>Restore all palettes from a text file</source>
         <translation>Obnoviť všetky palety z textového súboru</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="837" />
+        <location filename="../artisanlib/events.py" line="842" />
         <source>Triggered quantifier fires slider action</source>
         <translation>Spustený kvantifikátor vykoná akciu posuvníka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="840" />
+        <location filename="../artisanlib/events.py" line="845" />
         <source>No processing delay if source delivers the set value (SV) instead of the process value (PV)</source>
         <translation>Bez oneskorenia spracovania, ak zdroj poskytuje požadovanú hodnotu (SV) namiesto procesnej hodnoty (PV)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="891" />
-        <location filename="../artisanlib/events.py" line="883" />
-        <location filename="../artisanlib/events.py" line="875" />
-        <location filename="../artisanlib/events.py" line="867" />
+        <location filename="../artisanlib/events.py" line="896" />
+        <location filename="../artisanlib/events.py" line="888" />
+        <location filename="../artisanlib/events.py" line="880" />
+        <location filename="../artisanlib/events.py" line="872" />
         <source>Action Type</source>
         <translation>Typ akcie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1030" />
+        <location filename="../artisanlib/events.py" line="1035" />
         <source>Applies the Bernoulli's gas law to the values computed
 by applying the given factor and offset to the slider value
 assuming that the gas pressure and not the gas flow is controlled.
@@ -21336,70 +21356,87 @@ Na zníženie výkonu (alebo prietoku plynu) o 50% je potrebné
 tlak plynu znížiť 4-násobne.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1188" />
-        <location filename="../artisanlib/events.py" line="1182" />
-        <location filename="../artisanlib/events.py" line="1176" />
-        <location filename="../artisanlib/events.py" line="1170" />
+        <location filename="../artisanlib/events.py" line="1193" />
+        <location filename="../artisanlib/events.py" line="1187" />
+        <location filename="../artisanlib/events.py" line="1181" />
+        <location filename="../artisanlib/events.py" line="1175" />
+        <location filename="../artisanlib/events.py" line="1070" />
         <location filename="../artisanlib/events.py" line="1065" />
         <location filename="../artisanlib/events.py" line="1060" />
         <location filename="../artisanlib/events.py" line="1055" />
-        <location filename="../artisanlib/events.py" line="1050" />
         <source>Step Size</source>
         <translation>Veľkosť kroku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1070" />
+        <location filename="../artisanlib/events.py" line="1075" />
         <source>Slider values interpreted as temperatures</source>
         <translation>Hodnoty posuvníka chápať ako teploty</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1088" />
+        <location filename="../artisanlib/events.py" line="1093" />
         <source>Unit to be added to generated event descriptions</source>
         <translation>Jednotka pridávaná k vytvoreným popisom udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1116" />
+        <location filename="../artisanlib/events.py" line="1121" />
         <source>Move slider under focus using the up/down cursor keys</source>
         <translation>Posúvať aktívny posuvník klávesmi šípka hore/dole</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1119" />
+        <location filename="../artisanlib/events.py" line="1124" />
         <source>Group Slider 1 with Slider 4 and Slider 2 with Slider 3</source>
         <translation>Zoskupiť posuvník 1 s posuvníkom 4 a posuvník 2 s posuvníkom 3</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1216" />
         <location filename="../artisanlib/events.py" line="1211" />
         <location filename="../artisanlib/events.py" line="1206" />
         <location filename="../artisanlib/events.py" line="1201" />
-        <location filename="../artisanlib/events.py" line="1196" />
         <source>fire slider action</source>
         <translation>vykonať akciu posuvníka</translation>
     </message>
     <message>
+        <location filename="../artisanlib/events.py" line="1236" />
         <location filename="../artisanlib/events.py" line="1231" />
         <location filename="../artisanlib/events.py" line="1226" />
         <location filename="../artisanlib/events.py" line="1221" />
-        <location filename="../artisanlib/events.py" line="1216" />
         <source>If source is a Set Value quantification gets never blocked</source>
         <translation>Ak je zdrojom požadovaná hodnota, kvantifikácia sa nikdy neblokuje</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1528" />
-        <location filename="../artisanlib/events.py" line="1514" />
-        <location filename="../artisanlib/events.py" line="1500" />
-        <location filename="../artisanlib/events.py" line="1486" />
-        <location filename="../artisanlib/events.py" line="1472" />
-        <location filename="../artisanlib/events.py" line="1458" />
-        <location filename="../artisanlib/events.py" line="1443" />
-        <location filename="../artisanlib/events.py" line="1430" />
+        <location filename="../artisanlib/events.py" line="1533" />
+        <location filename="../artisanlib/events.py" line="1519" />
+        <location filename="../artisanlib/events.py" line="1505" />
+        <location filename="../artisanlib/events.py" line="1491" />
+        <location filename="../artisanlib/events.py" line="1477" />
+        <location filename="../artisanlib/events.py" line="1463" />
+        <location filename="../artisanlib/events.py" line="1448" />
+        <location filename="../artisanlib/events.py" line="1435" />
         <source>Display the button during roast</source>
         <translation>Zobraziť tlačidlo počas praženia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1604" />
-        <location filename="../artisanlib/events.py" line="1592" />
-        <location filename="../artisanlib/events.py" line="1553" />
-        <location filename="../artisanlib/events.py" line="1542" />
+        <location filename="../artisanlib/events.py" line="1609" />
+        <location filename="../artisanlib/events.py" line="1597" />
+        <location filename="../artisanlib/events.py" line="1558" />
+        <location filename="../artisanlib/events.py" line="1547" />
+        <location filename="../artisanlib/events.py" line="1535" />
+        <location filename="../artisanlib/events.py" line="1521" />
+        <location filename="../artisanlib/events.py" line="1507" />
+        <location filename="../artisanlib/events.py" line="1493" />
+        <location filename="../artisanlib/events.py" line="1479" />
+        <location filename="../artisanlib/events.py" line="1465" />
+        <location filename="../artisanlib/events.py" line="1451" />
+        <location filename="../artisanlib/events.py" line="1437" />
+        <source>Action type to fire when the button is clicked</source>
+        <translation>Typ akcie vykonanej po kliknutí na tlačidlo</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/events.py" line="1618" />
+        <location filename="../artisanlib/events.py" line="1606" />
+        <location filename="../artisanlib/events.py" line="1567" />
+        <location filename="../artisanlib/events.py" line="1556" />
+        <location filename="../artisanlib/events.py" line="1544" />
         <location filename="../artisanlib/events.py" line="1530" />
         <location filename="../artisanlib/events.py" line="1516" />
         <location filename="../artisanlib/events.py" line="1502" />
@@ -21407,43 +21444,26 @@ tlak plynu znížiť 4-násobne.</translation>
         <location filename="../artisanlib/events.py" line="1474" />
         <location filename="../artisanlib/events.py" line="1460" />
         <location filename="../artisanlib/events.py" line="1446" />
-        <location filename="../artisanlib/events.py" line="1432" />
-        <source>Action type to fire when the button is clicked</source>
-        <translation>Typ akcie vykonanej po kliknutí na tlačidlo</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/events.py" line="1613" />
-        <location filename="../artisanlib/events.py" line="1601" />
-        <location filename="../artisanlib/events.py" line="1562" />
-        <location filename="../artisanlib/events.py" line="1551" />
-        <location filename="../artisanlib/events.py" line="1539" />
-        <location filename="../artisanlib/events.py" line="1525" />
-        <location filename="../artisanlib/events.py" line="1511" />
-        <location filename="../artisanlib/events.py" line="1497" />
-        <location filename="../artisanlib/events.py" line="1483" />
-        <location filename="../artisanlib/events.py" line="1469" />
-        <location filename="../artisanlib/events.py" line="1455" />
-        <location filename="../artisanlib/events.py" line="1441" />
         <source>Event action command</source>
         <translation>Príkaz akcie udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1565" />
+        <location filename="../artisanlib/events.py" line="1570" />
         <source>Sampling action type</source>
         <translation>Typ akcie vzorkovania</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1577" />
+        <location filename="../artisanlib/events.py" line="1582" />
         <source>Sampling action command</source>
         <translation>Príkaz akcie vzorkovania</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1579" />
+        <location filename="../artisanlib/events.py" line="1584" />
         <source>Run the sampling action synchronously ({}) every sampling interval or select a repating time interval to run it asynchronously while sampling</source>
         <translation>Spúšťať akciu vzorkovania synchrónne ({}) v každom intervale vzorkovania, alebo zvoľte opakovací interval na asynchrónne spúšťanie počas vzorkovania</translation>
     </message>
     <message>
-        <location filename="../artisanlib/events.py" line="1657" />
+        <location filename="../artisanlib/events.py" line="1662" />
         <source>Undoing of event markers by pressing the corresponding main event button again</source>
         <translation>Zrušenie značiek udalostí opätovným stlačením príslušného hlavného tlačidla udalosti</translation>
     </message>
@@ -21559,7 +21579,7 @@ specified by the lookahead</source>
 určeným predstihom</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roest.py" line="488" />
+        <location filename="../artisanlib/roest.py" line="486" />
         <source>Update machines</source>
         <translation>Aktualizovať stroje</translation>
     </message>
@@ -22297,292 +22317,292 @@ Nezaškrtnuté: aproximuje hladkou spline krivkou so zachovaním tvaru.</transla
         <translation>Počet riadiacich bodov spline aproximácie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="709" />
+        <location filename="../artisanlib/main.py" line="710" />
         <source>Connect to plus service</source>
         <translation>Pripojiť sa k službe plus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="710" />
+        <location filename="../artisanlib/main.py" line="711" />
         <source>Subscription</source>
         <translation>Predplatné</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="712" />
+        <location filename="../artisanlib/main.py" line="713" />
         <source>View Dashboard</source>
         <translation>Zobraziť prehľad</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="714" />
+        <location filename="../artisanlib/main.py" line="715" />
         <source>Reset original view / activate follow mode</source>
         <translation>Obnoviť pôvodné zobrazenie / zapnúť režim sledovania</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="715" />
+        <location filename="../artisanlib/main.py" line="716" />
         <source>Back to  previous view</source>
         <translation>Späť na predchádzajúce zobrazenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="716" />
+        <location filename="../artisanlib/main.py" line="717" />
         <source>Forward to next view</source>
         <translation>Dopredu na nasledujúce zobrazenie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="718" />
+        <location filename="../artisanlib/main.py" line="719" />
         <source>Pan axes with left mouse, zoom with right</source>
         <translation>Posúvať osi ľavým tlačidlom myši, približovať pravým</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="719" />
+        <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom to rectangle</source>
         <translation>Priblížiť na obdĺžnik</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="795" />
+        <location filename="../artisanlib/main.py" line="796" />
         <source>Line styles</source>
         <translation>Štýly čiar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="806" />
+        <location filename="../artisanlib/main.py" line="807" />
         <source>View graph</source>
         <translation>Zobraziť graf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="809" />
+        <location filename="../artisanlib/main.py" line="810" />
         <source>View dashboard</source>
         <translation>Zobraziť prehľad</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13366" />
-        <location filename="../artisanlib/main.py" line="2869" />
+        <location filename="../artisanlib/canvas.py" line="13378" />
+        <location filename="../artisanlib/main.py" line="2870" />
         <source>Start monitoring</source>
         <translation>Spustiť monitorovanie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2881" />
+        <location filename="../artisanlib/main.py" line="2882" />
         <source>Start recording</source>
         <translation>Spustiť záznam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2893" />
+        <location filename="../artisanlib/main.py" line="2894" />
         <source>Reset</source>
         <translation>Resetovať</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2930" />
+        <location filename="../artisanlib/main.py" line="2931" />
         <source>Charge</source>
         <translation>Násyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2935" />
+        <location filename="../artisanlib/main.py" line="2936" />
         <source>First Crack Start</source>
         <translation>Začiatok prvého cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2939" />
+        <location filename="../artisanlib/main.py" line="2940" />
         <source>First Crack End</source>
         <translation>Koniec prvého cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2943" />
+        <location filename="../artisanlib/main.py" line="2944" />
         <source>Second Crack Start</source>
         <translation>Začiatok druhého cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2947" />
+        <location filename="../artisanlib/main.py" line="2948" />
         <source>Second Crack End</source>
         <translation>Koniec druhého cracku</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2952" />
+        <location filename="../artisanlib/main.py" line="2953" />
         <source>Drop</source>
         <translation>Výsyp</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2957" />
+        <location filename="../artisanlib/main.py" line="2958" />
         <source>Event</source>
         <translation>Udalosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2964" />
+        <location filename="../artisanlib/main.py" line="2965" />
         <source>Increases the current SV value by 5</source>
         <translation>Zvýši aktuálnu hodnotu SV o 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2968" />
+        <location filename="../artisanlib/main.py" line="2969" />
         <source>Increases the current SV value by 10</source>
         <translation>Zvýši aktuálnu hodnotu SV o 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2972" />
+        <location filename="../artisanlib/main.py" line="2973" />
         <source>Increases the current SV value by 20</source>
         <translation>Zvýši aktuálnu hodnotu SV o 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2976" />
+        <location filename="../artisanlib/main.py" line="2977" />
         <source>Decreases the current SV value by 20</source>
         <translation>Zníži aktuálnu hodnotu SV o 20</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2980" />
+        <location filename="../artisanlib/main.py" line="2981" />
         <source>Decreases the current SV value by 10</source>
         <translation>Zníži aktuálnu hodnotu SV o 10</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="2984" />
+        <location filename="../artisanlib/main.py" line="2985" />
         <source>Decreases the current SV value by 5</source>
         <translation>Zníži aktuálnu hodnotu SV o 5</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3014" />
+        <location filename="../artisanlib/main.py" line="3015" />
         <source>Dry End</source>
         <translation>Koniec sušenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3019" />
+        <location filename="../artisanlib/main.py" line="3020" />
         <source>Cool End</source>
         <translation>Koniec chladenia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3070" />
+        <location filename="../artisanlib/main.py" line="3071" />
         <source>Timer</source>
         <translation>Časovač</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3071" />
+        <location filename="../artisanlib/main.py" line="3072" />
         <source>ET Temperature</source>
         <translation>Teplota ET (prostredie)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3072" />
+        <location filename="../artisanlib/main.py" line="3073" />
         <source>BT Temperature</source>
         <translation>Teplota BT (zrno)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3073" />
+        <location filename="../artisanlib/main.py" line="3074" />
         <source>ET/time (degrees/min)</source>
         <translation>ET/čas (stupne/min)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3074" />
+        <location filename="../artisanlib/main.py" line="3075" />
         <source>BT/time (degrees/min)</source>
         <translation>BT/čas (stupne/min)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3075" />
+        <location filename="../artisanlib/main.py" line="3076" />
         <source>Value of SV in PID</source>
         <translation>Hodnota SV v PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3076" />
+        <location filename="../artisanlib/main.py" line="3077" />
         <source>PID power %</source>
         <translation>Výkon PID %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3184" />
+        <location filename="../artisanlib/main.py" line="3185" />
         <source>Number of events found</source>
         <translation>Počet nájdených udalostí</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3199" />
+        <location filename="../artisanlib/main.py" line="3200" />
         <source>Type of event</source>
         <translation>Typ udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3207" />
+        <location filename="../artisanlib/main.py" line="3208" />
         <source>Value of event</source>
         <translation>Hodnota udalosti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3220" />
+        <location filename="../artisanlib/main.py" line="3221" />
         <source>Updates the event</source>
         <translation>Aktualizuje udalosť</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3555" />
+        <location filename="../artisanlib/main.py" line="3556" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE</source>
         <translation>LCD fáz: pravým kliknutím prepínate ČASOVÝ, PERCENTUÁLNY a TEPLOTNÝ REŽIM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5105" />
+        <location filename="../artisanlib/main.py" line="5107" />
         <source>Syncing with the artisan platform</source>
         <translation>Synchronizácia s platformou Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5114" />
-        <location filename="../artisanlib/main.py" line="5108" />
+        <location filename="../artisanlib/main.py" line="5116" />
+        <location filename="../artisanlib/main.py" line="5110" />
         <source>Disconnect from the artisan platform</source>
         <translation>Odpojiť sa od platformy Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5111" />
+        <location filename="../artisanlib/main.py" line="5113" />
         <source>Upload to the artisan platform</source>
         <translation>Nahrať na platformu Artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7904" />
+        <location filename="../artisanlib/main.py" line="7903" />
         <source>Phase LCDs
 Currently in ALL FINISHING MODE</source>
         <translation>LCD fáz
 Aktuálne v REŽIME CELÝ VÝVOJ</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="7940" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TIME MODE</source>
         <translation>LCD fáz: pravým kliknutím prepínate ČASOVÝ, PERCENTUÁLNY a TEPLOTNÝ REŽIM
 Aktuálne v ČASOVOM REŽIME</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7959" />
+        <location filename="../artisanlib/main.py" line="7958" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in PERCENTAGE MODE</source>
         <translation>LCD fáz: pravým kliknutím prepínate ČASOVÝ, PERCENTUÁLNY a TEPLOTNÝ REŽIM
 Aktuálne v PERCENTUÁLNOM REŽIME</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7973" />
+        <location filename="../artisanlib/main.py" line="7972" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TEMP MODE</source>
         <translation>LCD fáz: pravým kliknutím prepínate ČASOVÝ, PERCENTUÁLNY a TEPLOTNÝ REŽIM
 Aktuálne v TEPLOTNOM REŽIME</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25747" />
+        <location filename="../artisanlib/main.py" line="25762" />
         <source>Set background image</source>
         <translation>Nastaviť obrázok pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25748" />
+        <location filename="../artisanlib/main.py" line="25763" />
         <source>Remove background image</source>
         <translation>Odstrániť obrázok pozadia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26963" />
+        <location filename="../artisanlib/main.py" line="26978" />
         <source>&lt;b&gt;Label&lt;/b&gt;= </source>
         <translation>&lt;b&gt;Popis tlačidla&lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26964" />
+        <location filename="../artisanlib/main.py" line="26979" />
         <source>&lt;b&gt;Description &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Popis &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26965" />
+        <location filename="../artisanlib/main.py" line="26980" />
         <source>&lt;b&gt;Type &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Typ &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26967" />
+        <location filename="../artisanlib/main.py" line="26982" />
         <source>&lt;b&gt;Value &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Hodnota &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26969" />
+        <location filename="../artisanlib/main.py" line="26984" />
         <source>&lt;b&gt;Documentation &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Dokumentácia &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26970" />
+        <location filename="../artisanlib/main.py" line="26985" />
         <source>&lt;b&gt;Button# &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Tlačidlo č. &lt;/b&gt;= </translation>
     </message>
@@ -22765,12 +22785,12 @@ bez odobratia naplnenej nádoby,
         <translation>Príklad: 100 + x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13178" />
+        <location filename="../artisanlib/canvas.py" line="13190" />
         <source>Stop monitoring</source>
         <translation>Zastaviť monitorovanie</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14015" />
+        <location filename="../artisanlib/canvas.py" line="14027" />
         <source>Stop recording</source>
         <translation>Zastaviť záznam</translation>
     </message>
@@ -22843,26 +22863,6 @@ bez odobratia naplnenej nádoby,
         <location filename="../artisanlib/cup_profile.py" line="163" />
         <source>Graph aspect ratio</source>
         <translation>Pomer strán grafu</translation>
-    </message>
-    <message>
-        <location filename="../plus/blend.py" line="204" />
-        <source>add a component</source>
-        <translation>pridať zložku</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2320" />
-        <source>Update schedule</source>
-        <translation>Aktualizovať plán</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2323" />
-        <source>Open scale task display green</source>
-        <translation>Otvoriť displej úlohy váhy – zelená káva</translation>
-    </message>
-    <message>
-        <location filename="../plus/schedule.py" line="2326" />
-        <source>Open scale task display roasted</source>
-        <translation>Otvoriť displej úlohy váhy – pražená káva</translation>
     </message>
     <message>
         <source>ON/OFF logs serial communication</source>
