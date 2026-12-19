@@ -18220,7 +18220,7 @@ class ApplicationWindow(QMainWindow):
             self.plus_language = settings.value('plus_language',self.plus_language)
             self.plus_user_id = settings.value('plus_user_id',self.plus_user_id)
             self.plus_account_id = settings.value('plus_account_id',self.plus_account_id)
-            plus.stock.coffee_label_normal_order = settings.value('standard_bean_labels',plus.stock.coffee_label_normal_order)
+            plus.stock.coffee_label_normal_order = toBool(settings.value('standard_bean_labels',plus.stock.coffee_label_normal_order))
             #restore mode
             old_mode = self.qmc.mode
             self.qmc.mode = ('F' if str(settings.value('Mode',self.qmc.mode)) == 'F' else 'C')

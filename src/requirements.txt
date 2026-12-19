@@ -59,7 +59,7 @@ portalocker==4.5.0
 xlrd==2.0.2
 websockets==17.4
 psutil==7.2.2
-protobuf==7.37.0
+protobuf==7.37.1
 numpy==2.5.5
 scipy==1.18.1
 wquantiles==0.6

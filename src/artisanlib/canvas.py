@@ -7764,11 +7764,12 @@ class tgraphcanvas(QObject):
     #Resets graph. Called from reset button. Deletes all data. Calls redraw() at the end
     # returns False if action was canceled, True otherwise
     # if keepProperties=True (a call from OnMonitor()), we keep all the pre-set roast properties
+    #   if however, KeepON is set and there are readings the roastpropertiesflag ("Delete Properties on Reset") is respected
     # if showDashboard=True the (default) the dashboard is displayed after reset
     # onMonitor is set if called from onMonitor
     def reset(self,redraw:bool = True, soundOn:bool = True, keepProperties:bool = False, fireResetAction:bool = True,
         onMonitor:bool = False, showDashboard:bool = False) -> bool:
-#        _log.debug('PRINT reset(keepProperties=%s,onMonitor=%s)',keepProperties,onMonitor)
+        _log.debug('PRINT reset(keepProperties=%s,onMonitor=%s)',keepProperties,onMonitor)
         try:
             focused_widget = QApplication.focusWidget()
             if focused_widget and focused_widget != self.aw.centralWidget():
@@ -7880,7 +7881,8 @@ class tgraphcanvas(QObject):
             self.end_weight_est = 0
 
             # if we are in KeepON mode, the reset triggered by ON should respect the roastpropertiesflag ("Delete Properties on Reset")
-            if self.roastpropertiesflag and (self.flagKeepON or not keepProperties):
+            # but for the first ON after a manual reset when there are no readings available yet
+            if self.roastpropertiesflag and ((self.flagKeepON and len(self.timex)>0) or not keepProperties):
                 self.title = QApplication.translate('Scope Title', 'Roaster Scope')
                 self.beans = ''
                 self.plus_store = None

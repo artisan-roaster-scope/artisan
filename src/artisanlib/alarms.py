@@ -866,7 +866,7 @@ class AlarmDlg(ArtisanResizeablDialog):
                 else:
                     self.aw.qmc.alarmnegguard[i] = -1
                 timez = cast(MyQComboBox, self.alarmtable.cellWidget(i,4))
-                self.aw.qmc.alarmtime[i] = self.aw.qmc.menuidx2alarmtime[max(0,min(11,timez.currentIndex()))]
+                self.aw.qmc.alarmtime[i] = self.aw.qmc.menuidx2alarmtime[max(-1,min(11,timez.currentIndex()))]
                 offset = cast(QTimeEdit, self.alarmtable.cellWidget(i,5))
                 tx = self.aw.QTime2time(offset.time())
                 self.aw.qmc.alarmoffset[i] = max(0,round(tx))
@@ -959,7 +959,7 @@ class AlarmDlg(ArtisanResizeablDialog):
                                QApplication.translate('Label','DROP'), # qmc.alarmtime 6
                                QApplication.translate('ComboBox','COOL END'), # qmc.alarmtime 7
                                QApplication.translate('ComboBox','If Alarm')]) # qmc.alarmtime 10
-        timeComboBox.setCurrentIndex(self.aw.qmc.alarmtime2menuidx[max(0,min(11,self.aw.qmc.alarmtime[i]))])
+        timeComboBox.setCurrentIndex(self.aw.qmc.alarmtime2menuidx[max(-1,min(11,self.aw.qmc.alarmtime[i]))])
         #5: time after selected event
         timeoffsetedit = QTimeEdit()
         timeoffsetedit.setStyleSheet(spin_box_style(self.aw.app.darkmode))
