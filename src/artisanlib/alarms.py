@@ -169,8 +169,10 @@ class AlarmDlg(ArtisanResizeablDialog):
 
         self.loadAlarmsFromProfile = QCheckBox(QApplication.translate('CheckBox', 'Load from profile'))
         self.loadAlarmsFromProfile.setChecked(self.aw.qmc.loadalarmsfromprofile)
+        self.loadAlarmsFromProfile.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         self.loadAlarmsFromBackground = QCheckBox(QApplication.translate('CheckBox', 'Load from background'))
         self.loadAlarmsFromBackground.setChecked(self.aw.qmc.loadalarmsfrombackground)
+        self.loadAlarmsFromBackground.setFocusPolicy(Qt.FocusPolicy.NoFocus)
 
         self.popupTimoutSpinBox = QSpinBox()
         self.popupTimoutSpinBox.setStyleSheet(spin_box_style(self.aw.app.darkmode))
