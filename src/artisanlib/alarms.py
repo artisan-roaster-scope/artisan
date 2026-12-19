@@ -162,6 +162,7 @@ class AlarmDlg(ArtisanResizeablDialog):
         if clearButton is not None:
             clearButton.clicked.connect(self.clearalarms)
             self.setButtonTranslations(clearButton,'Reset',QApplication.translate('Button','Reset'))
+            clearButton.setFocusPolicy(Qt.FocusPolicy.NoFocus)
             clearButton.setIconSize(QSize(14,14))
             clearButton.setStyleSheet(artisan_minor_push_button_style(self.aw.app.darkmode))
             clearButton.setIcon(QIcon(getStyleIconPath('undo-03-stroke-rounded-dark.svg' if self.aw.app.darkmode else 'undo-03-stroke-rounded-white.svg')))
