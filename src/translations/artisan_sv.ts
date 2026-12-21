@@ -16,7 +16,7 @@
     <message>
         <location filename="../artisanlib/main.py" line="24740" />
         <source>There was a problem retrieving the latest version information.  Please check your Internet connection, try again later, or check manually.</source>
-        <translation>Det gick inte att hämta den senaste versionen. Kontrollera din internetanslutning, försök igen senare eller kontrollera manuellt.</translation>
+        <translation>Det gick inte att hämta aktuell versionsinformation. Kontrollera din internetanslutning, försök igen senare eller sök efter uppdateringar manuellt.</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24752" />
@@ -71,23 +71,23 @@
         <location filename="../artisanlib/canvas.py" line="11537" />
         <location filename="../artisanlib/statistics.py" line="213" />
         <source>Roast of the Day</source>
-        <translation>Dagens stek</translation>
+        <translation>Dagens rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11614" />
         <location filename="../artisanlib/statistics.py" line="218" />
         <source>Screen Size</source>
-        <translation>Skärmstorlek</translation>
+        <translation>Siktstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="219" />
         <source>Density Green</source>
-        <translation>Densitet grön</translation>
+        <translation>Råkaffets densitet</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="220" />
         <source>Moisture Green</source>
-        <translation>Fuktgrön</translation>
+        <translation>Råkaffets fukthalt</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11632" />
@@ -99,19 +99,19 @@
         <location filename="../artisanlib/canvas.py" line="11640" />
         <location filename="../artisanlib/statistics.py" line="222" />
         <source>Density Roasted</source>
-        <translation>Densitet rostad</translation>
+        <translation>Densitet efter rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11644" />
         <location filename="../artisanlib/statistics.py" line="223" />
         <source>Moisture Roasted</source>
-        <translation>Rostad fukt</translation>
+        <translation>Fukthalt efter rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11648" />
         <location filename="../artisanlib/statistics.py" line="224" />
         <source>Ground Color</source>
-        <translation>Grundfärg</translation>
+        <translation>Färg på malet kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11652" />
@@ -123,19 +123,19 @@
         <location filename="../artisanlib/canvas.py" line="11658" />
         <location filename="../artisanlib/statistics.py" line="226" />
         <source>CO2</source>
-        <translation type="unfinished" />
+        <translation>CO2</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11690" />
         <location filename="../artisanlib/statistics.py" line="232" />
         <source>Weight Roasted</source>
-        <translation>Vikt Rostad</translation>
+        <translation>Vikt efter rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11694" />
         <location filename="../artisanlib/statistics.py" line="233" />
         <source>Weight Loss</source>
-        <translation type="unfinished">Viktminskning</translation>
+        <translation>Viktminskning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11577" />
@@ -150,22 +150,22 @@
     <message>
         <location filename="../artisanlib/canvas.py" line="11663" />
         <source>AUC</source>
-        <translation type="unfinished" />
+        <translation>AUC</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11751" />
         <source>Defects Weight</source>
-        <translation>Defekter Vikt</translation>
+        <translation>Defekta bönors vikt</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11756" />
         <source>Defects Loss</source>
-        <translation>Defekter Förlust</translation>
+        <translation>Förlust på grund av defekter</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11761" />
         <source>Yield</source>
-        <translation>Avkastning</translation>
+        <translation>Utbyte</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11767" />
@@ -217,7 +217,7 @@
         <location filename="../artisanlib/pid_dialogs.py" line="991" />
         <location filename="../plus/schedule.py" line="2390" />
         <source>OK</source>
-        <translation />
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="321" />
@@ -236,14 +236,14 @@
         <location filename="../artisanlib/wheels.py" line="75" />
         <location filename="../artisanlib/axis.py" line="341" />
         <source>Restore Defaults</source>
-        <translation type="unfinished">Återgå till grundinställningarna</translation>
+        <translation>Återställ standardinställningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/designer.py" line="293" />
         <location filename="../artisanlib/wheels.py" line="229" />
         <location filename="../artisanlib/wheels.py" line="84" />
         <source>Close</source>
-        <translation>Stänga</translation>
+        <translation>Stäng</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="141" />
@@ -253,7 +253,7 @@
     <message>
         <location filename="../artisanlib/wheels.py" line="147" />
         <source>Text Color</source>
-        <translation type="unfinished">Text färg</translation>
+        <translation>Textfärg</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="129" />
@@ -266,7 +266,7 @@
         <location filename="../artisanlib/comparator.py" line="1006" />
         <location filename="../artisanlib/wheels.py" line="162" />
         <source>Add</source>
-        <translation type="unfinished">Lägg till</translation>
+        <translation>Lägg till</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="136" />
@@ -279,7 +279,7 @@
         <location filename="../artisanlib/comparator.py" line="1012" />
         <location filename="../artisanlib/wheels.py" line="169" />
         <source>Delete</source>
-        <translation type="unfinished">Radera</translation>
+        <translation>Radera</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="198" />
@@ -295,13 +295,13 @@
     <message>
         <location filename="../artisanlib/wheels.py" line="220" />
         <source>Open</source>
-        <translation type="unfinished">Öppen</translation>
+        <translation>Öppna</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="319" />
         <location filename="../artisanlib/wheels.py" line="598" />
         <source>Properties</source>
-        <translation type="unfinished">Egenskaper</translation>
+        <translation>Egenskaper</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="634" />
@@ -319,7 +319,7 @@
         <location filename="../artisanlib/pid_dialogs.py" line="483" />
         <location filename="../artisanlib/pid_dialogs.py" line="323" />
         <source>Set</source>
-        <translation>Uppsättning</translation>
+        <translation>Ställ in</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="131" />
@@ -330,7 +330,7 @@
         <location filename="../artisanlib/pid_dialogs.py" line="2904" />
         <location filename="../artisanlib/pid_dialogs.py" line="961" />
         <source>Load</source>
-        <translation type="unfinished">Ladda</translation>
+        <translation>Läs in</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="137" />
@@ -340,22 +340,22 @@
         <location filename="../artisanlib/pid_dialogs.py" line="2909" />
         <location filename="../artisanlib/pid_dialogs.py" line="968" />
         <source>Save</source>
-        <translation type="unfinished">Spara</translation>
+        <translation>Spara</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="993" />
         <source>On</source>
-        <translation type="unfinished">På</translation>
+        <translation>På</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1000" />
         <source>Off</source>
-        <translation type="unfinished">Av</translation>
+        <translation>Av</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1143" />
         <source>RS</source>
-        <translation type="unfinished" />
+        <translation>RS</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2018" />
@@ -366,25 +366,25 @@
         <location filename="../artisanlib/pid_dialogs.py" line="2925" />
         <location filename="../artisanlib/pid_dialogs.py" line="2020" />
         <source>RampSoak ON</source>
-        <translation type="unfinished">RampSoak PÅ</translation>
+        <translation>Ramp/hålltid PÅ</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2927" />
         <location filename="../artisanlib/pid_dialogs.py" line="2022" />
         <source>RampSoak OFF</source>
-        <translation type="unfinished">RampSoak AV</translation>
+        <translation>Ramp/hålltid AV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2930" />
         <location filename="../artisanlib/pid_dialogs.py" line="2024" />
         <source>PID OFF</source>
-        <translation type="unfinished">PID AV</translation>
+        <translation>PID AV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2932" />
         <location filename="../artisanlib/pid_dialogs.py" line="2026" />
         <source>PID ON</source>
-        <translation type="unfinished">PID PÅ</translation>
+        <translation>PID PÅ</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2040" />
@@ -399,12 +399,12 @@
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2068" />
         <source>Set p</source>
-        <translation>Ställ sid</translation>
+        <translation>Ställ in p</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2070" />
         <source>Set i</source>
-        <translation>Ställ i</translation>
+        <translation>Ställ in i</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2072" />
@@ -435,19 +435,19 @@
         <location filename="../artisanlib/pid_dialogs.py" line="2126" />
         <location filename="../artisanlib/pid_dialogs.py" line="2124" />
         <source>Read</source>
-        <translation>Läsa</translation>
+        <translation>Läs</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3259" />
         <location filename="../artisanlib/pid_dialogs.py" line="2136" />
         <source>Set ET PID to 1 decimal point</source>
-        <translation>Ställ in ET PID till 1 decimalkomma</translation>
+        <translation>Ange en decimal för ET-PID</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3261" />
         <location filename="../artisanlib/pid_dialogs.py" line="2138" />
         <source>Set BT PID to 1 decimal point</source>
-        <translation>Ställ in BT PID till 1 decimalkomma</translation>
+        <translation>Ange en decimal för BT-PID</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2914" />
@@ -512,37 +512,37 @@
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3159" />
         <source>pid 1</source>
-        <translation type="unfinished" />
+        <translation>pid 1</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3161" />
         <source>pid 2</source>
-        <translation type="unfinished" />
+        <translation>pid 2</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3163" />
         <source>pid 3</source>
-        <translation type="unfinished" />
+        <translation>pid 3</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3165" />
         <source>pid 4</source>
-        <translation type="unfinished" />
+        <translation>pid 4</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3167" />
         <source>pid 5</source>
-        <translation type="unfinished" />
+        <translation>pid 5</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3169" />
         <source>pid 6</source>
-        <translation type="unfinished" />
+        <translation>pid 6</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3171" />
         <source>pid 7</source>
-        <translation type="unfinished" />
+        <translation>pid 7</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3173" />
@@ -557,12 +557,12 @@
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3263" />
         <source>Set ET PID to MM:SS time units</source>
-        <translation>Ställ in ET PID till MM:SS tidsenheter</translation>
+        <translation>Ställ in tidsformatet MM:SS för ET-PID</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4887" />
         <source>Write</source>
-        <translation>Skriva</translation>
+        <translation>Skriv</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="162" />
@@ -583,7 +583,7 @@
         <location filename="../artisanlib/autosave.py" line="112" />
         <location filename="../artisanlib/autosave.py" line="102" />
         <source>Path</source>
-        <translation type="unfinished">Väg</translation>
+        <translation>Sökväg</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="307" />
@@ -597,19 +597,19 @@
         <location filename="../artisanlib/background.py" line="229" />
         <location filename="../artisanlib/events.py" line="721" />
         <source>Copy table</source>
-        <translation type="unfinished">Kopiera tabell</translation>
+        <translation>Kopiera tabell</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="108" />
         <location filename="../artisanlib/statistics.py" line="320" />
         <location filename="../artisanlib/events.py" line="744" />
         <source>Insert</source>
-        <translation type="unfinished">Föra in</translation>
+        <translation>Infoga</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="776" />
         <source>Store Palette</source>
-        <translation>Butikspalett</translation>
+        <translation>Spara palett</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="781" />
@@ -624,13 +624,13 @@
         <location filename="../artisanlib/ports.py" line="158" />
         <location filename="../artisanlib/ports.py" line="115" />
         <source>Start</source>
-        <translation type="unfinished" />
+        <translation>Starta</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="346" />
         <location filename="../artisanlib/ports.py" line="173" />
         <source>Stop</source>
-        <translation>Stopp</translation>
+        <translation>Stoppa</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1763" />
@@ -646,12 +646,12 @@
         <location filename="../artisanlib/roast_properties.py" line="776" />
         <location filename="../artisanlib/background.py" line="100" />
         <source>Clear</source>
-        <translation type="unfinished">Klar</translation>
+        <translation>Rensa</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="110" />
         <source>Align</source>
-        <translation type="unfinished">Justera</translation>
+        <translation>Justera</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="139" />
@@ -662,7 +662,7 @@
         <location filename="../artisanlib/roast_properties.py" line="1283" />
         <location filename="../artisanlib/roast_properties.py" line="197" />
         <source>in</source>
-        <translation>i</translation>
+        <translation>in</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1297" />
@@ -673,7 +673,7 @@
     <message>
         <location filename="../artisanlib/roast_properties.py" line="770" />
         <source>Cluster</source>
-        <translation type="unfinished">Klunga</translation>
+        <translation>Gruppera</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="782" />
@@ -690,7 +690,7 @@
         <location filename="../artisanlib/devices.py" line="1694" />
         <location filename="../artisanlib/roast_properties.py" line="1275" />
         <source>Tare</source>
-        <translation>Tara</translation>
+        <translation>Tarera</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1818" />
@@ -702,25 +702,25 @@
         <location filename="../artisanlib/roast_properties.py" line="1818" />
         <location filename="../artisanlib/roast_properties.py" line="1312" />
         <source>yield</source>
-        <translation>avkastning</translation>
+        <translation>utbyte</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3218" />
         <location filename="../artisanlib/roast_properties.py" line="1328" />
         <source>Update</source>
-        <translation>Uppdatering</translation>
+        <translation>Uppdatera</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4345" />
         <location filename="../artisanlib/roast_properties.py" line="3093" />
         <location filename="../artisanlib/roast_properties.py" line="3050" />
         <source>Save Defaults</source>
-        <translation type="unfinished">Spara standardinställningar</translation>
+        <translation>Spara som standard</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="318" />
         <source>Compare</source>
-        <translation>Jämföra</translation>
+        <translation>Jämför</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="356" />
@@ -730,7 +730,7 @@
     <message>
         <location filename="../artisanlib/dashboard.py" line="368" />
         <source>Documentation</source>
-        <translation type="unfinished">Dokumentation</translation>
+        <translation>Dokumentation</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="369" />
@@ -763,17 +763,17 @@
         <location filename="../artisanlib/curves.py" line="835" />
         <location filename="../artisanlib/curves.py" line="829" />
         <source>Color</source>
-        <translation type="unfinished">Färg</translation>
+        <translation>Färg</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="903" />
         <source>Plot</source>
-        <translation>Komplott</translation>
+        <translation>Rita</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="909" />
         <source>Data</source>
-        <translation type="unfinished" />
+        <translation>Data</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="357" />
@@ -789,12 +789,12 @@
         <location filename="../artisanlib/colors.py" line="137" />
         <location filename="../artisanlib/curves.py" line="916" />
         <source>Background</source>
-        <translation type="unfinished">Bakgrund</translation>
+        <translation>Bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1020" />
         <source>Info</source>
-        <translation type="unfinished" />
+        <translation>Info</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1107" />
@@ -804,14 +804,14 @@
     <message>
         <location filename="../artisanlib/curves.py" line="1846" />
         <source>ET/BT</source>
-        <translation type="unfinished">ET / BT</translation>
+        <translation>ET/BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1849" />
         <source>Create Virtual
 Extra Device</source>
-        <translation>Skapa virtuella
-Extra enhet</translation>
+        <translation>Skapa virtuell
+extraenhet</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="155" />
@@ -820,7 +820,7 @@ Extra enhet</translation>
         <location filename="../artisanlib/alarms.py" line="164" />
         <location filename="../artisanlib/statistics.py" line="341" />
         <source>Reset</source>
-        <translation type="unfinished">Återställa</translation>
+        <translation>Återställ</translation>
     </message>
     <message>
         <location filename="../artisanlib/dialogs.py" line="825" />
@@ -832,39 +832,39 @@ Extra enhet</translation>
         <location filename="../artisanlib/dialogs.py" line="979" />
         <location filename="../artisanlib/dialogs.py" line="908" />
         <source>Yes</source>
-        <translation type="unfinished">Ja</translation>
+        <translation>Ja</translation>
     </message>
     <message>
         <location filename="../artisanlib/dialogs.py" line="980" />
         <location filename="../artisanlib/dialogs.py" line="912" />
         <source>No</source>
-        <translation>Inga</translation>
+        <translation>Nej</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="89" />
         <source>All On</source>
-        <translation type="unfinished">Allt på</translation>
+        <translation>Aktivera alla</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="95" />
         <source>All Off</source>
-        <translation type="unfinished">Alla</translation>
+        <translation>Inaktivera alla</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="228" />
         <source>Store Alarm Set</source>
-        <translation>Butikslarm inställt</translation>
+        <translation>Spara larmuppsättning</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="233" />
         <source>Activate Alarm Set</source>
-        <translation>Aktivera larminställningar</translation>
+        <translation>Aktivera larmuppsättning</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="192" />
         <location filename="../artisanlib/main.py" line="2374" />
         <source>Text</source>
-        <translation type="unfinished" />
+        <translation>Text</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="13380" />
@@ -879,51 +879,55 @@ Extra enhet</translation>
         <location filename="../artisanlib/canvas.py" line="7857" />
         <location filename="../artisanlib/main.py" line="2881" />
         <source>START</source>
-        <translation />
+        <translation>START</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2893" />
         <source>RESET</source>
-        <translation>ÅTERSTÄLLA</translation>
+        <translation>ÅTERSTÄLL</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2903" />
         <source>CONTROL</source>
-        <translation>KONTROLLERA</translation>
+        <translation>STYRNING</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2930" />
         <source>CHARGE</source>
-        <translation>AVGIFT</translation>
+        <translation>CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2935" />
         <source>FC
 START</source>
-        <translation />
+        <translation>FC
+START</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2939" />
         <source>FC
 END</source>
-        <translation />
+        <translation>FC
+SLUT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2943" />
         <source>SC
 START</source>
-        <translation />
+        <translation>SC
+START</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2947" />
         <source>SC
 END</source>
-        <translation />
+        <translation>SC
+SLUT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2952" />
         <source>DROP</source>
-        <translation>SLÄPPA</translation>
+        <translation>DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2957" />
@@ -933,52 +937,52 @@ END</source>
     <message>
         <location filename="../artisanlib/main.py" line="2964" />
         <source>SV +5</source>
-        <translation />
+        <translation>SV +5</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2968" />
         <source>SV +10</source>
-        <translation />
+        <translation>SV +10</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2972" />
         <source>SV +20</source>
-        <translation />
+        <translation>SV +20</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2976" />
         <source>SV -20</source>
-        <translation />
+        <translation>SV -20</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2980" />
         <source>SV -10</source>
-        <translation />
+        <translation>SV -10</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2984" />
         <source>SV -5</source>
-        <translation />
+        <translation>SV -5</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3014" />
         <source>DRY
 END</source>
-        <translation>TORR
-SLUTET</translation>
+        <translation>TORKNING
+KLAR</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3019" />
         <source>COOL
 END</source>
-        <translation>HÄFTIGT
-SLUTET</translation>
+        <translation>KYLNING
+KLAR</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="180" />
         <location filename="../artisanlib/devices.py" line="159" />
         <source>Select</source>
-        <translation type="unfinished">Välj</translation>
+        <translation>Välj</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1524" />
@@ -1016,7 +1020,7 @@ SLUTET</translation>
         <location filename="../artisanlib/colors.py" line="78" />
         <location filename="../artisanlib/colors.py" line="68" />
         <source>ET</source>
-        <translation type="unfinished" />
+        <translation>ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="104" />
@@ -1024,37 +1028,37 @@ SLUTET</translation>
         <location filename="../artisanlib/colors.py" line="83" />
         <location filename="../artisanlib/colors.py" line="73" />
         <source>BT</source>
-        <translation type="unfinished" />
+        <translation>BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="110" />
         <source>Extra 1</source>
-        <translation type="unfinished" />
+        <translation>Extra 1</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="112" />
         <source>Extra 2</source>
-        <translation type="unfinished" />
+        <translation>Extra 2</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="142" />
         <source>Grid</source>
-        <translation type="unfinished">Rutnät</translation>
+        <translation>Rutnät</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="147" />
         <source>Title</source>
-        <translation type="unfinished">Titel</translation>
+        <translation>Titel</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="152" />
         <source>Y Label</source>
-        <translation type="unfinished">Y-etikett</translation>
+        <translation>Y-axelns etikett</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="157" />
         <source>X Label</source>
-        <translation type="unfinished">X-etikett</translation>
+        <translation>X-axelns etikett</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="177" />
@@ -1064,22 +1068,22 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/colors.py" line="182" />
         <source>Bars Bkgnd</source>
-        <translation>Barer Bkgnd</translation>
+        <translation>Stapelbakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="187" />
         <source>Markers</source>
-        <translation type="unfinished">Markörer</translation>
+        <translation>Markörer</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="197" />
         <source>Watermarks</source>
-        <translation type="unfinished">Vattenstämplar</translation>
+        <translation>Vattenstämplar</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="202" />
         <source>Time Guide</source>
-        <translation type="unfinished">Tidsguide</translation>
+        <translation>Tidsguide</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="207" />
@@ -1094,17 +1098,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/colors.py" line="217" />
         <source>Legend bkgnd</source>
-        <translation>Legend bakgrund</translation>
+        <translation>Teckenförklaringens bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="235" />
         <source>Legend border</source>
-        <translation>Legend gräns</translation>
+        <translation>Teckenförklaringens ram</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="240" />
         <source>Canvas</source>
-        <translation type="unfinished">Duk</translation>
+        <translation>Rityta</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="250" />
@@ -1119,12 +1123,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/colors.py" line="260" />
         <source>Bkgd Event Marker</source>
-        <translation>Bkgd händelsemarkör</translation>
+        <translation>Händelsemarkör i bakgrunden</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="265" />
         <source>Bkgd Event Text</source>
-        <translation>Bkgd händelsetext</translation>
+        <translation>Händelsetext i bakgrunden</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="270" />
@@ -1134,7 +1138,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/colors.py" line="275" />
         <source>MET Box</source>
-        <translation>MET-låda</translation>
+        <translation>MET-ruta</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="280" />
@@ -1144,7 +1148,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/colors.py" line="298" />
         <source>Stats&amp;Analysis Bkgnd</source>
-        <translation>Statistik &amp; Analys Bkgnd</translation>
+        <translation>Bakgrund för statistik &amp; analys</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="336" />
@@ -1255,29 +1259,29 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="187" />
         <source>Expand</source>
-        <translation>Bygga ut</translation>
+        <translation>Expandera</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="191" />
         <source>Lock</source>
-        <translation>Låsa</translation>
+        <translation>Lås</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="287" />
         <location filename="../artisanlib/axis.py" line="196" />
         <source>Auto</source>
-        <translation>Bil</translation>
+        <translation>Automatiskt</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="66" />
         <location filename="../artisanlib/axis.py" line="254" />
         <source>Time</source>
-        <translation type="unfinished">Tid</translation>
+        <translation>Tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="259" />
         <source>Temp</source>
-        <translation type="unfinished" />
+        <translation>Temp</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="97" />
@@ -1285,32 +1289,32 @@ SLUTET</translation>
         <location filename="../artisanlib/comm.py" line="217" />
         <location filename="../artisanlib/axis.py" line="288" />
         <source>ET</source>
-        <translation type="unfinished" />
+        <translation>ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="100" />
         <location filename="../artisanlib/devices.py" line="94" />
         <location filename="../artisanlib/axis.py" line="290" />
         <source>BT</source>
-        <translation type="unfinished" />
+        <translation>BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="169" />
         <location filename="../artisanlib/pid_dialogs.py" line="975" />
         <location filename="../artisanlib/axis.py" line="347" />
         <source>Load from profile</source>
-        <translation>Ladda från profil</translation>
+        <translation>Läs in från profil</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="76" />
         <location filename="../artisanlib/comparator.py" line="1876" />
         <source>Events</source>
-        <translation type="unfinished">evenemang</translation>
+        <translation>Händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="815" />
         <source>Start PID on CHARGE</source>
-        <translation>Starta PID på CHARGE</translation>
+        <translation>Starta PID vid CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="819" />
@@ -1320,12 +1324,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="823" />
         <source>Create Events</source>
-        <translation>Skapa evenemang</translation>
+        <translation>Skapa händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="829" />
         <source>Load p-i-d from template</source>
-        <translation>Ladda p-i-d från mall</translation>
+        <translation>Läs in p-i-d från mall</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="978" />
@@ -1346,7 +1350,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/autosave.py" line="75" />
         <source>Add to recent file list</source>
-        <translation>Lägg till i den senaste fillistan</translation>
+        <translation>Lägg till i listan över senaste filer</translation>
     </message>
     <message>
         <location filename="../artisanlib/autosave.py" line="79" />
@@ -1368,7 +1372,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/events.py" line="324" />
         <source>Snap</source>
-        <translation>Knäppa</translation>
+        <translation>Fäst</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="328" />
@@ -1379,7 +1383,7 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="602" />
         <source>{} Timer</source>
         <comment>CHARGE Timer</comment>
-        <translation type="unfinished" />
+        <translation>{}-timer</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="660" />
@@ -1420,32 +1424,32 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="107" />
         <source>Fct. 3</source>
-        <translation>Faktor 3</translation>
+        <translation>Funktion 3</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="110" />
         <source>Fct. 4</source>
-        <translation>Faktor 4</translation>
+        <translation>Funktion 4</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="286" />
         <source>Int</source>
-        <translation type="unfinished" />
+        <translation>Heltal</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="289" />
         <source>Float</source>
-        <translation>Flyta</translation>
+        <translation>Flyttal</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1470" />
         <source>START on CHARGE</source>
-        <translation>Börja med CHARGE</translation>
+        <translation>START vid CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1472" />
         <source>OFF on DROP</source>
-        <translation>AV på DROP</translation>
+        <translation>AV vid DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="431" />
@@ -1467,12 +1471,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/background.py" line="292" />
         <source>Playback Events</source>
-        <translation>Uppspelningshändelser</translation>
+        <translation>Spela upp händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="297" />
         <source>Playback DROP</source>
-        <translation>Uppspelning DROP</translation>
+        <translation>Spela upp DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="313" />
@@ -1482,7 +1486,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/background.py" line="318" />
         <source>Set batch size</source>
-        <translation>Ställ in batchstorlek</translation>
+        <translation>Ange satsstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="323" />
@@ -1497,12 +1501,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="746" />
         <source>Open on CHARGE</source>
-        <translation>Öppna på CHARGE</translation>
+        <translation>Öppna vid CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="751" />
         <source>Open on DROP</source>
-        <translation>Öppna på DROP</translation>
+        <translation>Öppna vid DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="847" />
@@ -1513,61 +1517,61 @@ SLUTET</translation>
         <location filename="../artisanlib/main.py" line="24145" />
         <location filename="../artisanlib/roast_properties.py" line="1235" />
         <source>Heavy FC</source>
-        <translation>Tungt FC</translation>
+        <translation>Kraftig första knäppning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24147" />
         <location filename="../artisanlib/roast_properties.py" line="1238" />
         <source>Low FC</source>
-        <translation>Låg FC</translation>
+        <translation>Svag första knäppning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24149" />
         <location filename="../artisanlib/roast_properties.py" line="1241" />
         <source>Light Cut</source>
-        <translation>Lätt klippt</translation>
+        <translation>Ljus mittfåra</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24151" />
         <location filename="../artisanlib/roast_properties.py" line="1244" />
         <source>Dark Cut</source>
-        <translation>Mörk klippning</translation>
+        <translation>Mörk mittfåra</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24153" />
         <location filename="../artisanlib/roast_properties.py" line="1247" />
         <source>Drops</source>
-        <translation>Droppar</translation>
+        <translation>Oljedroppar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24155" />
         <location filename="../artisanlib/roast_properties.py" line="1250" />
         <source>Oily</source>
-        <translation>Oljig</translation>
+        <translation>Oljiga bönor</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24157" />
         <location filename="../artisanlib/roast_properties.py" line="1253" />
         <source>Uneven</source>
-        <translation>Ojämn</translation>
+        <translation>Ojämn rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24159" />
         <location filename="../artisanlib/roast_properties.py" line="1255" />
         <source>Tipping</source>
-        <translation>Tippning</translation>
+        <translation>Brända spetsar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24161" />
         <location filename="../artisanlib/roast_properties.py" line="1257" />
         <source>Scorching</source>
-        <translation>Brännhet</translation>
+        <translation>Brännmärken</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24163" />
         <location filename="../artisanlib/roast_properties.py" line="1259" />
         <source>Divots</source>
-        <translation type="unfinished" />
+        <translation>Kratrar</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1489" />
@@ -1592,17 +1596,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/phases.py" line="120" />
         <source>Phases LCDs</source>
-        <translation>Faser LCD-skärmar</translation>
+        <translation>Fasdisplayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/phases.py" line="122" />
         <source>Auto DRY</source>
-        <translation>Auto TORR</translation>
+        <translation>Automatisk DRY</translation>
     </message>
     <message>
         <location filename="../artisanlib/phases.py" line="124" />
         <source>Auto FCs</source>
-        <translation>Auto FC</translation>
+        <translation>Automatisk FCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="384" />
@@ -1617,7 +1621,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="406" />
         <source>Smooth Spikes</source>
-        <translation>Släta spikar</translation>
+        <translation>Jämna ut spikar</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="412" />
@@ -1632,7 +1636,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="445" />
         <source>Drop Spikes</source>
-        <translation>Släpp spikar</translation>
+        <translation>Ta bort spikar</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="678" />
@@ -1646,13 +1650,13 @@ SLUTET</translation>
         <location filename="../artisanlib/curves.py" line="478" />
         <location filename="../artisanlib/curves.py" line="477" />
         <source>Projection</source>
-        <translation>Utsprång</translation>
+        <translation>Projektion</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="103" />
         <location filename="../artisanlib/curves.py" line="540" />
         <source>Swap</source>
-        <translation>Byta</translation>
+        <translation>Byt plats</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1329" />
@@ -1677,12 +1681,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="1481" />
         <source>Hide Image During Roast</source>
-        <translation>Dölj bild under stek</translation>
+        <translation>Dölj bilden under rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="72" />
         <source>Bar</source>
-        <translation type="unfinished" />
+        <translation>Fasstapel</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="80" />
@@ -1692,23 +1696,23 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/statistics.py" line="86" />
         <source>/min</source>
-        <translation type="unfinished">/ min</translation>
+        <translation>/min</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="134" />
         <source>From Event</source>
-        <translation>Från evenemanget</translation>
+        <translation>Från händelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="155" />
         <location filename="../artisanlib/statistics.py" line="146" />
         <source>Background</source>
-        <translation type="unfinished">Bakgrund</translation>
+        <translation>Bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="151" />
         <source>Guide</source>
-        <translation type="unfinished" />
+        <translation>Guide</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="154" />
@@ -1728,17 +1732,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/dialogs.py" line="1428" />
         <source>Use landmarks only</source>
-        <translation>Använd endast landmärken</translation>
+        <translation>Använd endast nyckelpunkter</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="171" />
         <source>Load from background</source>
-        <translation>Ladda från bakgrunden</translation>
+        <translation>Läs in från bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/batches.py" line="56" />
         <source>Batch Counter</source>
-        <translation>Batchräknare</translation>
+        <translation>Satsräknare</translation>
     </message>
     <message>
         <location filename="../artisanlib/batches.py" line="71" />
@@ -1748,12 +1752,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="156" />
         <source>Output</source>
-        <translation>Produktion</translation>
+        <translation>Utgång</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="212" />
         <source>PID Duty/Power LCDs</source>
-        <translation>PID Duty / Power LCD-skärmar</translation>
+        <translation>Displayer för PID-styrsignal och effekt</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="215" />
@@ -1826,17 +1830,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="153" />
         <source>upper right</source>
-        <translation>upp till höger</translation>
+        <translation>uppe till höger</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="154" />
         <source>upper left</source>
-        <translation>övre vänster</translation>
+        <translation>uppe till vänster</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="155" />
         <source>lower left</source>
-        <translation>nedre vänstra</translation>
+        <translation>nere till vänster</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="156" />
@@ -1846,7 +1850,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="157" />
         <source>right</source>
-        <translation>rätt</translation>
+        <translation>höger</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="158" />
@@ -1861,23 +1865,23 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="160" />
         <source>lower center</source>
-        <translation>nedre mitten</translation>
+        <translation>nere i mitten</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="161" />
         <source>upper center</source>
-        <translation>övre centrum</translation>
+        <translation>uppe i mitten</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="162" />
         <source>center</source>
-        <translation>Centrum</translation>
+        <translation>i mitten</translation>
     </message>
     <message>
         <location filename="../artisanlib/comparator.py" line="1020" />
         <location filename="../artisanlib/axis.py" line="213" />
         <source>Roast</source>
-        <translation type="unfinished">Rosta</translation>
+        <translation>Rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/comparator.py" line="1021" />
@@ -1889,7 +1893,7 @@ SLUTET</translation>
         <location filename="../artisanlib/comparator.py" line="1022" />
         <location filename="../artisanlib/axis.py" line="215" />
         <source>BBP</source>
-        <translation type="unfinished" />
+        <translation>BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="230" />
@@ -1939,7 +1943,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="304" />
         <source>solid</source>
-        <translation>fast</translation>
+        <translation>heldragen</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="305" />
@@ -1949,7 +1953,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="306" />
         <source>dashed-dot</source>
-        <translation>streckad punkt</translation>
+        <translation>streckprickad</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="307" />
@@ -1975,7 +1979,7 @@ SLUTET</translation>
         <location filename="../artisanlib/alarms.py" line="1006" />
         <location filename="../artisanlib/pid_dialogs.py" line="883" />
         <source>Pop Up</source>
-        <translation>Dyka upp</translation>
+        <translation>Popupfönster</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1007" />
@@ -1984,7 +1988,7 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="141" />
         <location filename="../artisanlib/pid_dialogs.py" line="884" />
         <source>Call Program</source>
-        <translation>Samtalsprogram</translation>
+        <translation>Kör program</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1008" />
@@ -2003,14 +2007,14 @@ SLUTET</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="887" />
         <location filename="../artisanlib/pid_dialogs.py" line="886" />
         <source>Slider</source>
-        <translation type="unfinished">Skjutreglage</translation>
+        <translation>Skjutreglage</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1013" />
         <location filename="../artisanlib/alarms.py" line="951" />
         <location filename="../artisanlib/pid_dialogs.py" line="890" />
         <source>START</source>
-        <translation type="unfinished" />
+        <translation>START</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18552" />
@@ -2023,26 +2027,26 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="1531" />
         <location filename="../artisanlib/pid_dialogs.py" line="897" />
         <source>COOL END</source>
-        <translation>KYLA SLUT</translation>
+        <translation>KYLNING KLAR</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1021" />
         <location filename="../artisanlib/events.py" line="2985" />
         <location filename="../artisanlib/pid_dialogs.py" line="898" />
         <source>OFF</source>
-        <translation type="unfinished">AV</translation>
+        <translation>AV</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1023" />
         <location filename="../artisanlib/pid_dialogs.py" line="900" />
         <source>RampSoak ON</source>
-        <translation>RampSoak PÅ</translation>
+        <translation>Ramp/hålltid PÅ</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1024" />
         <location filename="../artisanlib/pid_dialogs.py" line="901" />
         <source>RampSoak OFF</source>
-        <translation>RampSoak AV</translation>
+        <translation>Ramp/hålltid AV</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1025" />
@@ -2060,7 +2064,7 @@ SLUTET</translation>
         <location filename="../artisanlib/alarms.py" line="1027" />
         <location filename="../artisanlib/pid_dialogs.py" line="904" />
         <source>SV</source>
-        <translation type="unfinished" />
+        <translation>SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12483" />
@@ -2080,33 +2084,33 @@ SLUTET</translation>
         <location filename="../artisanlib/alarms.py" line="1030" />
         <location filename="../artisanlib/pid_dialogs.py" line="907" />
         <source>Set Canvas Color</source>
-        <translation>Ställ in canvasfärg</translation>
+        <translation>Ange ritytans färg</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="908" />
         <source>Reset Canvas Color</source>
-        <translation>Återställ kanfasfärg</translation>
+        <translation>Återställ ritytans färg</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1411" />
         <location filename="../artisanlib/events.py" line="851" />
         <location filename="../artisanlib/events.py" line="140" />
         <source>Serial Command</source>
-        <translation>Seriekommandot</translation>
+        <translation>Seriekommando</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1430" />
         <location filename="../artisanlib/events.py" line="142" />
         <source>Multiple Event</source>
-        <translation>Flera evenemang</translation>
+        <translation>Flera händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1413" />
         <location filename="../artisanlib/events.py" line="852" />
         <location filename="../artisanlib/events.py" line="143" />
         <source>Modbus Command</source>
-        <translation type="unfinished">Modbus kommando</translation>
+        <translation>Modbus-kommando</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1414" />
@@ -2147,14 +2151,14 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="1419" />
         <location filename="../artisanlib/events.py" line="149" />
         <source>p-i-d</source>
-        <translation type="unfinished" />
+        <translation>p-i-d</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1420" />
         <location filename="../artisanlib/events.py" line="858" />
         <location filename="../artisanlib/events.py" line="150" />
         <source>Fuji Command</source>
-        <translation type="unfinished">Fuji kommando</translation>
+        <translation>Fuji-kommando</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1421" />
@@ -2196,7 +2200,7 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="865" />
         <location filename="../artisanlib/events.py" line="156" />
         <source>Aillio R1 Drum</source>
-        <translation>Aillio R1 trumma</translation>
+        <translation>Aillio R1-trumma</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1427" />
@@ -2209,7 +2213,7 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="866" />
         <location filename="../artisanlib/events.py" line="158" />
         <source>Artisan Command</source>
-        <translation>Hantverkare</translation>
+        <translation>Artisan-kommando</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1429" />
@@ -2229,7 +2233,7 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="869" />
         <location filename="../artisanlib/events.py" line="161" />
         <source>Stepper Command</source>
-        <translation>Stepper kommando</translation>
+        <translation>Stegmotorkommando</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="347" />
@@ -2239,12 +2243,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/events.py" line="348" />
         <source>Bar</source>
-        <translation type="unfinished" />
+        <translation>Stapel</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="349" />
         <source>Step</source>
-        <translation type="unfinished">Steg</translation>
+        <translation>Steg</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="350" />
@@ -2259,7 +2263,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/events.py" line="633" />
         <source>Standard</source>
-        <translation type="unfinished" />
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="633" />
@@ -2274,7 +2278,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/events.py" line="692" />
         <source>small</source>
-        <translation>små</translation>
+        <translation>liten</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="693" />
@@ -2285,20 +2289,20 @@ SLUTET</translation>
         <location filename="../artisanlib/curves.py" line="2377" />
         <location filename="../artisanlib/events.py" line="1240" />
         <source>ET</source>
-        <translation type="unfinished" />
+        <translation>ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="2378" />
         <location filename="../artisanlib/events.py" line="1241" />
         <source>BT</source>
-        <translation type="unfinished" />
+        <translation>BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="950" />
         <location filename="../artisanlib/alarms.py" line="919" />
         <location filename="../artisanlib/events.py" line="2986" />
         <source>ON</source>
-        <translation type="unfinished">PÅ</translation>
+        <translation>PÅ</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="607" />
@@ -2325,7 +2329,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/phases.py" line="156" />
         <source>Time</source>
-        <translation type="unfinished">Tid</translation>
+        <translation>Tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/phases.py" line="157" />
@@ -2335,27 +2339,27 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/phases.py" line="158" />
         <source>Temp</source>
-        <translation type="unfinished" />
+        <translation>Temp</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="113" />
         <source>liter</source>
-        <translation type="unfinished" />
+        <translation>liter</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="114" />
         <source>gallon</source>
-        <translation type="unfinished" />
+        <translation>gallon</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="115" />
         <source>quart</source>
-        <translation type="unfinished" />
+        <translation>quart</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="116" />
         <source>pint</source>
-        <translation>halvliter</translation>
+        <translation>pint</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="117" />
@@ -2365,7 +2369,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="118" />
         <source>cm^3</source>
-        <translation>cm ^ 3</translation>
+        <translation>cm^3</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="180" />
@@ -2388,12 +2392,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="748" />
         <source>xkcd</source>
-        <translation type="unfinished" />
+        <translation>xkcd</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="755" />
         <source>Default</source>
-        <translation type="unfinished">Standard</translation>
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1007" />
@@ -2409,38 +2413,38 @@ SLUTET</translation>
         <location filename="../artisanlib/curves.py" line="1088" />
         <location filename="../artisanlib/curves.py" line="1053" />
         <source>120 secs before FCs</source>
-        <translation>120 sekunder före FC</translation>
+        <translation>120 sekunder före FCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1089" />
         <location filename="../artisanlib/curves.py" line="1054" />
         <source>Custom</source>
-        <translation>Beställnings</translation>
+        <translation>Anpassad</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="210" />
         <source>Blank Line</source>
-        <translation>Blank linje</translation>
+        <translation>Tom rad</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="212" />
         <source>Roast Date, Time</source>
-        <translation>Grilldatum, tid</translation>
+        <translation>Rostningsdatum och tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="214" />
         <source>Ambient Conditions</source>
-        <translation type="unfinished">Omgivande förhållanden</translation>
+        <translation>Omgivningsförhållanden</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="231" />
         <source>Weight Green</source>
-        <translation>Vikt Grön</translation>
+        <translation>Råkaffets vikt</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="953" />
         <source>TP</source>
-        <translation type="unfinished" />
+        <translation>TP</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="961" />
@@ -2504,7 +2508,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="1440" />
         <source>Cooling</source>
-        <translation type="unfinished">Kyl</translation>
+        <translation>Kylning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="1441" />
@@ -2565,7 +2569,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/schedule.py" line="1579" />
         <source>All batches prepared</source>
-        <translation>Alla partier förberedda</translation>
+        <translation>Alla satser förberedda</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="1582" />
@@ -2575,7 +2579,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/schedule.py" line="1586" />
         <source>One less batch prepared</source>
-        <translation>En mindre sats förberedd</translation>
+        <translation>En sats färre förberedd</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="1589" />
@@ -2585,12 +2589,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/schedule.py" line="1601" />
         <source>Register roast</source>
-        <translation>Registrera stek</translation>
+        <translation>Registrera rostning</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="1609" />
         <source>Hide</source>
-        <translation>Dölja</translation>
+        <translation>Dölj</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18321" />
@@ -2605,17 +2609,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="18331" />
         <source>Load points</source>
-        <translation>Lastpunkter</translation>
+        <translation>Läs in punkter</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18335" />
         <source>Save points</source>
-        <translation>Spara poäng</translation>
+        <translation>Spara punkter</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18341" />
         <source>Reset</source>
-        <translation type="unfinished">Återställa</translation>
+        <translation>Återställ</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18345" />
@@ -2626,7 +2630,7 @@ SLUTET</translation>
         <location filename="../artisanlib/canvas.py" line="19159" />
         <location filename="../artisanlib/canvas.py" line="18351" />
         <source>Exit</source>
-        <translation>Utgång</translation>
+        <translation>Avsluta</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="19143" />
@@ -2636,7 +2640,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="19147" />
         <source>Add to roasting notes</source>
-        <translation>Lägg till i steknoteringar</translation>
+        <translation>Lägg till i rostningsanteckningarna</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="19153" />
@@ -2660,7 +2664,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="32" />
         <source>Afghanistan</source>
-        <translation />
+        <translation>Afghanistan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="33" />
@@ -2685,22 +2689,22 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="37" />
         <source>Andorra</source>
-        <translation />
+        <translation>Andorra</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="38" />
         <source>Angola</source>
-        <translation />
+        <translation>Angola</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="39" />
         <source>Anguilla</source>
-        <translation />
+        <translation>Anguilla</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="40" />
         <source>ANI</source>
-        <translation />
+        <translation>ANI</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="41" />
@@ -2715,7 +2719,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="43" />
         <source>Argentina</source>
-        <translation />
+        <translation>Argentina</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="44" />
@@ -2725,7 +2729,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="45" />
         <source>Aruba</source>
-        <translation />
+        <translation>Aruba</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="46" />
@@ -2745,32 +2749,32 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="49" />
         <source>Bahamas</source>
-        <translation />
+        <translation>Bahamas</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="50" />
         <source>Bahrain</source>
-        <translation />
+        <translation>Bahrain</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="51" />
         <source>Bali</source>
-        <translation />
+        <translation>Bali</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="52" />
         <source>Bangladesh</source>
-        <translation />
+        <translation>Bangladesh</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="53" />
         <source>Barbados</source>
-        <translation />
+        <translation>Barbados</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="54" />
         <source>Belarus</source>
-        <translation>Vitryssland</translation>
+        <translation>Belarus</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="55" />
@@ -2780,27 +2784,27 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="56" />
         <source>Belize</source>
-        <translation />
+        <translation>Belize</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="57" />
         <source>Benin</source>
-        <translation />
+        <translation>Benin</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="58" />
         <source>Bermuda</source>
-        <translation />
+        <translation>Bermuda</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="59" />
         <source>Bhutan</source>
-        <translation />
+        <translation>Bhutan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="60" />
         <source>Bolivia</source>
-        <translation />
+        <translation>Bolivia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="61" />
@@ -2810,7 +2814,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="62" />
         <source>Borneo</source>
-        <translation />
+        <translation>Borneo</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="63" />
@@ -2820,12 +2824,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="64" />
         <source>Botswana</source>
-        <translation />
+        <translation>Botswana</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="65" />
         <source>Bouvet Island</source>
-        <translation />
+        <translation>Bouvetön</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="66" />
@@ -2840,7 +2844,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="68" />
         <source>Brunei Darussalam</source>
-        <translation />
+        <translation>Brunei</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="69" />
@@ -2850,17 +2854,17 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="70" />
         <source>Burkina Faso</source>
-        <translation />
+        <translation>Burkina Faso</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="71" />
         <source>Burundi</source>
-        <translation />
+        <translation>Burundi</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="72" />
         <source>Cape Verde</source>
-        <translation>Cap Verde</translation>
+        <translation>Kap Verde</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="73" />
@@ -2900,7 +2904,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="80" />
         <source>Chile</source>
-        <translation />
+        <translation>Chile</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="81" />
@@ -2915,12 +2919,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="83" />
         <source>Cocos (Keeling) Islands</source>
-        <translation>Cocos (Keeling) öarna</translation>
+        <translation>Kokosöarna (Keelingöarna)</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="84" />
         <source>Colombia</source>
-        <translation />
+        <translation>Colombia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="85" />
@@ -2930,12 +2934,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="86" />
         <source>Congo, DR</source>
-        <translation>Kongo, DR</translation>
+        <translation>Demokratiska republiken Kongo</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="87" />
         <source>Congo, Republic</source>
-        <translation>Kongo, Republiken</translation>
+        <translation>Republiken Kongo</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="88" />
@@ -2945,7 +2949,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="89" />
         <source>Costa Rica</source>
-        <translation />
+        <translation>Costa Rica</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="90" />
@@ -2975,12 +2979,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="95" />
         <source>Djibouti</source>
-        <translation />
+        <translation>Djibouti</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="96" />
         <source>Dominica</source>
-        <translation />
+        <translation>Dominica</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="97" />
@@ -2990,7 +2994,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="98" />
         <source>Ecuador</source>
-        <translation />
+        <translation>Ecuador</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="99" />
@@ -3000,7 +3004,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="100" />
         <source>El Salvador</source>
-        <translation />
+        <translation>El Salvador</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="101" />
@@ -3010,7 +3014,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="102" />
         <source>Eritrea</source>
-        <translation />
+        <translation>Eritrea</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="103" />
@@ -3020,7 +3024,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="104" />
         <source>Eswatini</source>
-        <translation />
+        <translation>Eswatini</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="105" />
@@ -3040,17 +3044,17 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="108" />
         <source>Fiji</source>
-        <translation />
+        <translation>Fiji</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="109" />
         <source>Flores</source>
-        <translation />
+        <translation>Flores</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="110" />
         <source>Finland</source>
-        <translation />
+        <translation>Finland</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="111" />
@@ -3075,12 +3079,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="115" />
         <source>Gabon</source>
-        <translation />
+        <translation>Gabon</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="116" />
         <source>Gambia</source>
-        <translation />
+        <translation>Gambia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="117" />
@@ -3095,12 +3099,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="119" />
         <source>Ghana</source>
-        <translation />
+        <translation>Ghana</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="120" />
         <source>Gibraltar</source>
-        <translation />
+        <translation>Gibraltar</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="121" />
@@ -3115,67 +3119,67 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="123" />
         <source>Grenada</source>
-        <translation />
+        <translation>Grenada</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="124" />
         <source>Guadeloupe</source>
-        <translation />
+        <translation>Guadeloupe</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="125" />
         <source>Guam</source>
-        <translation />
+        <translation>Guam</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="126" />
         <source>Guatemala</source>
-        <translation />
+        <translation>Guatemala</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="127" />
         <source>Guernsey</source>
-        <translation />
+        <translation>Guernsey</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="128" />
         <source>Guinea</source>
-        <translation />
+        <translation>Guinea</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="129" />
         <source>Guinea-Bissau</source>
-        <translation />
+        <translation>Guinea-Bissau</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="130" />
         <source>Guyana</source>
-        <translation />
+        <translation>Guyana</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="131" />
         <source>Haiti</source>
-        <translation />
+        <translation>Haiti</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="132" />
         <source>Hawaii</source>
-        <translation />
+        <translation>Hawaii</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="133" />
         <source>Heard Island and McDonald Islands</source>
-        <translation>Heard Island och McDonald Islands</translation>
+        <translation>Heardön och McDonaldöarna</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="134" />
         <source>Honduras</source>
-        <translation />
+        <translation>Honduras</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="135" />
         <source>Hong Kong</source>
-        <translation />
+        <translation>Hongkong</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="136" />
@@ -3200,7 +3204,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="140" />
         <source>Iran</source>
-        <translation />
+        <translation>Iran</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="141" />
@@ -3215,12 +3219,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="143" />
         <source>Isle of Man</source>
-        <translation>ö av man</translation>
+        <translation>Isle of Man</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="144" />
         <source>Israel</source>
-        <translation />
+        <translation>Israel</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="145" />
@@ -3235,22 +3239,22 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="147" />
         <source>Jamaica</source>
-        <translation />
+        <translation>Jamaica</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="148" />
         <source>Japan</source>
-        <translation />
+        <translation>Japan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="149" />
         <source>Java</source>
-        <translation />
+        <translation>Java</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="150" />
         <source>Jersey</source>
-        <translation />
+        <translation>Jersey</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="151" />
@@ -3265,12 +3269,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="153" />
         <source>Kenya</source>
-        <translation />
+        <translation>Kenya</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="154" />
         <source>Kiribati</source>
-        <translation />
+        <translation>Kiribati</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="155" />
@@ -3285,7 +3289,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="157" />
         <source>Kuwait</source>
-        <translation />
+        <translation>Kuwait</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="158" />
@@ -3295,7 +3299,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="159" />
         <source>Laos</source>
-        <translation />
+        <translation>Laos</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="160" />
@@ -3310,12 +3314,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="162" />
         <source>Lesotho</source>
-        <translation />
+        <translation>Lesotho</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="163" />
         <source>Liberia</source>
-        <translation />
+        <translation>Liberia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="164" />
@@ -3325,7 +3329,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="165" />
         <source>Liechtenstein</source>
-        <translation />
+        <translation>Liechtenstein</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="166" />
@@ -3340,7 +3344,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="168" />
         <source>Macao</source>
-        <translation />
+        <translation>Macao</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="169" />
@@ -3355,12 +3359,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="173" />
         <source>Malawi</source>
-        <translation />
+        <translation>Malawi</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="174" />
         <source>Malaysia</source>
-        <translation />
+        <translation>Malaysia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="175" />
@@ -3370,12 +3374,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="176" />
         <source>Mali</source>
-        <translation />
+        <translation>Mali</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="177" />
         <source>Malta</source>
-        <translation />
+        <translation>Malta</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="178" />
@@ -3385,7 +3389,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="179" />
         <source>Martinique</source>
-        <translation />
+        <translation>Martinique</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="180" />
@@ -3395,12 +3399,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="181" />
         <source>Mauritius</source>
-        <translation />
+        <translation>Mauritius</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="182" />
         <source>Mayotte</source>
-        <translation />
+        <translation>Mayotte</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="183" />
@@ -3430,22 +3434,22 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="188" />
         <source>Monaco</source>
-        <translation />
+        <translation>Monaco</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="189" />
         <source>Mongolia</source>
-        <translation>mongoliet</translation>
+        <translation>Mongoliet</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="190" />
         <source>Montenegro</source>
-        <translation />
+        <translation>Montenegro</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="191" />
         <source>Montserrat</source>
-        <translation />
+        <translation>Montserrat</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="192" />
@@ -3465,22 +3469,22 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="195" />
         <source>Myanmar</source>
-        <translation />
+        <translation>Myanmar</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="196" />
         <source>Namibia</source>
-        <translation />
+        <translation>Namibia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="197" />
         <source>Nauru</source>
-        <translation />
+        <translation>Nauru</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="198" />
         <source>Nepal</source>
-        <translation />
+        <translation>Nepal</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="199" />
@@ -3500,27 +3504,27 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="202" />
         <source>Nicaragua</source>
-        <translation />
+        <translation>Nicaragua</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="203" />
         <source>Niger</source>
-        <translation />
+        <translation>Niger</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="204" />
         <source>Nigeria</source>
-        <translation />
+        <translation>Nigeria</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="205" />
         <source>Niue</source>
-        <translation />
+        <translation>Niue</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="206" />
         <source>Norfolk Island</source>
-        <translation />
+        <translation>Norfolkön</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="207" />
@@ -3535,17 +3539,17 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="209" />
         <source>Oman</source>
-        <translation>oman</translation>
+        <translation>Oman</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="210" />
         <source>Pakistan</source>
-        <translation />
+        <translation>Pakistan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="211" />
         <source>Palau</source>
-        <translation />
+        <translation>Palau</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="212" />
@@ -3560,27 +3564,27 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="214" />
         <source>Panama</source>
-        <translation />
+        <translation>Panama</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="215" />
         <source>Papua</source>
-        <translation />
+        <translation>Papua</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="216" />
         <source>PNG</source>
-        <translation />
+        <translation>PNG</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="217" />
         <source>Paraguay</source>
-        <translation />
+        <translation>Paraguay</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="218" />
         <source>Peru</source>
-        <translation />
+        <translation>Peru</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="219" />
@@ -3590,7 +3594,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="220" />
         <source>Pitcairn</source>
-        <translation />
+        <translation>Pitcairn</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="221" />
@@ -3600,17 +3604,17 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="222" />
         <source>Portugal</source>
-        <translation />
+        <translation>Portugal</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="223" />
         <source>Puerto Rico</source>
-        <translation />
+        <translation>Puerto Rico</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="224" />
         <source>Qatar</source>
-        <translation />
+        <translation>Qatar</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="225" />
@@ -3620,17 +3624,17 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="226" />
         <source>Russian Federation</source>
-        <translation>Ryska Federationen</translation>
+        <translation>Ryska federationen</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="227" />
         <source>Rwanda</source>
-        <translation />
+        <translation>Rwanda</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="228" />
         <source>St. Helena</source>
-        <translation />
+        <translation>Sankt Helena</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="229" />
@@ -3640,12 +3644,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="230" />
         <source>St. Lucia</source>
-        <translation>Sankta Lucia</translation>
+        <translation>Saint Lucia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="231" />
         <source>Saint Lucia</source>
-        <translation />
+        <translation>Saint Lucia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="232" />
@@ -3660,17 +3664,17 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="234" />
         <source>St. Vincent</source>
-        <translation />
+        <translation>St. Vincent</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="235" />
         <source>Samoa</source>
-        <translation />
+        <translation>Samoa</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="236" />
         <source>San Marino</source>
-        <translation />
+        <translation>San Marino</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="237" />
@@ -3680,7 +3684,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="238" />
         <source>Senegal</source>
-        <translation />
+        <translation>Senegal</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="239" />
@@ -3695,12 +3699,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="241" />
         <source>Sierra Leone</source>
-        <translation />
+        <translation>Sierra Leone</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="242" />
         <source>Singapore</source>
-        <translation />
+        <translation>Singapore</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="243" />
@@ -3725,7 +3729,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="247" />
         <source>Somalia</source>
-        <translation />
+        <translation>Somalia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="248" />
@@ -3735,12 +3739,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="249" />
         <source>South Georgia and the South Sandwich Islands</source>
-        <translation>Södra Georgien och södra Sandwichöarna</translation>
+        <translation>Sydgeorgien och Sydsandwichöarna</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="252" />
         <source>South Sudan</source>
-        <translation>södra Sudan</translation>
+        <translation>Sydsudan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="253" />
@@ -3750,27 +3754,27 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="254" />
         <source>Sri Lanka</source>
-        <translation />
+        <translation>Sri Lanka</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="255" />
         <source>Sudan</source>
-        <translation />
+        <translation>Sudan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="256" />
         <source>Sulawesi</source>
-        <translation />
+        <translation>Sulawesi</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="257" />
         <source>Sumatra</source>
-        <translation />
+        <translation>Sumatra</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="258" />
         <source>Sumbawa</source>
-        <translation />
+        <translation>Sumbawa</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="259" />
@@ -3800,7 +3804,7 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="264" />
         <source>Taiwan</source>
-        <translation />
+        <translation>Taiwan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="265" />
@@ -3815,32 +3819,32 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="267" />
         <source>Tanzania</source>
-        <translation />
+        <translation>Tanzania</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="268" />
         <source>Thailand</source>
-        <translation />
+        <translation>Thailand</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="269" />
         <source>Timor, East</source>
-        <translation>Timor, öst</translation>
+        <translation>Östtimor</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="270" />
         <source>Togo</source>
-        <translation />
+        <translation>Togo</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="271" />
         <source>Tokelau</source>
-        <translation />
+        <translation>Tokelau</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="272" />
         <source>Tonga</source>
-        <translation />
+        <translation>Tonga</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="273" />
@@ -3860,12 +3864,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="276" />
         <source>Turkey</source>
-        <translation>Kalkon</translation>
+        <translation>Turkiet</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="277" />
         <source>Turkmenistan</source>
-        <translation />
+        <translation>Turkmenistan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="278" />
@@ -3875,12 +3879,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="279" />
         <source>Tuvalu</source>
-        <translation />
+        <translation>Tuvalu</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="280" />
         <source>Uganda</source>
-        <translation />
+        <translation>Uganda</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="281" />
@@ -3905,12 +3909,12 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="287" />
         <source>United States Minor Outlying Islands</source>
-        <translation>USA: s mindre avlägsna öar</translation>
+        <translation>USA:s mindre öar i Oceanien och Västindien</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="290" />
         <source>USA</source>
-        <translation />
+        <translation>USA</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="291" />
@@ -3920,27 +3924,27 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="292" />
         <source>Uruguay</source>
-        <translation />
+        <translation>Uruguay</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="293" />
         <source>Uzbekistan</source>
-        <translation />
+        <translation>Uzbekistan</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="294" />
         <source>Vanuatu</source>
-        <translation />
+        <translation>Vanuatu</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="295" />
         <source>Venezuela</source>
-        <translation />
+        <translation>Venezuela</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="296" />
         <source>Vietnam</source>
-        <translation />
+        <translation>Vietnam</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="297" />
@@ -3970,19 +3974,19 @@ SLUTET</translation>
     <message>
         <location filename="../plus/countries.py" line="302" />
         <source>Zambia</source>
-        <translation />
+        <translation>Zambia</translation>
     </message>
     <message>
         <location filename="../plus/countries.py" line="303" />
         <source>Zimbabwe</source>
-        <translation />
+        <translation>Zimbabwe</translation>
     </message>
 </context><context>
     <name>Dialog</name>
     <message>
         <location filename="../artisanlib/dialogs.py" line="1412" />
         <source>Designer Spline Fit</source>
-        <translation type="unfinished" />
+        <translation>Splineanpassning i profildesignern</translation>
     </message>
 </context><context>
     <name>Error Message</name>
@@ -4311,12 +4315,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/comm.py" line="3021" />
         <source>DT301temperature(): {0} bytes received but 11 needed</source>
-        <translation>DT301temperatur(): {0} byte mottagna men 11 behövs</translation>
+        <translation>DT301temperature(): {0} byte mottagna men 11 behövs</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="3139" />
         <source>HH806AUtemperature(): {0} bytes received</source>
-        <translation>HH806AUtemperatur(): {0} byte mottagna</translation>
+        <translation>HH806AUtemperature(): {0} byte mottagna</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="3185" />
@@ -4346,32 +4350,32 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/comm.py" line="3568" />
         <source>CENTER302temperature(): {0} bytes received but 7 needed</source>
-        <translation>CENTER302temperatur(): {0} byte mottagna men 7 behövs</translation>
+        <translation>CENTER302temperature(): {0} byte mottagna men 7 behövs</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="3628" />
         <source>CENTER303temperature(): {0} bytes received but 8 needed</source>
-        <translation>CENTER303temperatur(): {0} byte mottagna men 8 behövs</translation>
+        <translation>CENTER303temperature(): {0} byte mottagna men 8 behövs</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="3672" />
         <source>VOLTCRAFTPL125T2temperature(): {0} bytes received but 26 needed</source>
-        <translation>VOLTCRAFTPL125T2temperatur(): {0} byte mottagna men 26 behövs</translation>
+        <translation>VOLTCRAFTPL125T2temperature(): {0} byte mottagna men 26 behövs</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="3721" />
         <source>VOLTCRAFTPL125T4temperature(): {0} bytes received but 26 needed</source>
-        <translation>VOLTCRAFTPL125T4temperatur(): {0} byte mottagna men 26 behövs</translation>
+        <translation>VOLTCRAFTPL125T4temperature(): {0} byte mottagna men 26 behövs</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="3784" />
         <source>CENTER306temperature(): {0} bytes received but 10 needed</source>
-        <translation>CENTER306temperatur(): {0} byte mottagna men 10 behövs</translation>
+        <translation>CENTER306temperature(): {0} byte mottagna men 10 behövs</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="3871" />
         <source>CENTER309temperature(): {0} bytes received but 45 needed</source>
-        <translation>CENTER309temperatur(): {0} byte mottagna men 45 behövs</translation>
+        <translation>CENTER309temperature(): {0} byte mottagna men 45 behövs</translation>
     </message>
     <message>
         <location filename="../artisanlib/comm.py" line="7112" />
@@ -4472,7 +4476,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/pid_control.py" line="689" />
         <source>RampSoak could not be changed</source>
-        <translation type="unfinished">RampSoak kunde inte ändras</translation>
+        <translation>Det gick inte att ändra ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1119" />
@@ -4651,13 +4655,13 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="17440" />
         <source>Error in lnRegression:</source>
-        <translation>Fel i lnregression:</translation>
+        <translation>Fel i lnRegression:</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18250" />
         <location filename="../artisanlib/canvas.py" line="18246" />
         <source>Exception: redrawdesigner() Roast events may be out of order. Resetting Designer.</source>
-        <translation>Undantag: redrawdesigner() Roast-händelser kan vara ur funktion. Återställ designer.</translation>
+        <translation>Undantag: redrawdesigner() Händelserna i rostningen kan ligga i fel ordning. Profildesignern återställs.</translation>
     </message>
 </context><context>
     <name>Form Caption</name>
@@ -4736,22 +4740,22 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/autosave.py" line="174" />
         <source>Autosave Fields Help</source>
-        <translation>Autosave Fields Hjälp</translation>
+        <translation>Hjälp för fält vid automatiskt sparande</translation>
     </message>
     <message>
         <location filename="../artisanlib/autosave.py" line="202" />
         <source>AutoSave Path</source>
-        <translation>Autospara sökväg</translation>
+        <translation>Sökväg för automatiskt sparande</translation>
     </message>
     <message>
         <location filename="../artisanlib/autosave.py" line="207" />
         <source>AutoSave Save Also Path</source>
-        <translation>AutoSave Spara även sökväg</translation>
+        <translation>Extra sökväg för automatiskt sparande</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="166" />
         <source>Events</source>
-        <translation type="unfinished">evenemang</translation>
+        <translation>Händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="4123" />
@@ -4760,7 +4764,7 @@ SLUTET</translation>
         <location filename="../artisanlib/events.py" line="1014" />
         <location filename="../artisanlib/events.py" line="1005" />
         <source>Slider Calculator</source>
-        <translation>Reglage kalkylator</translation>
+        <translation>Reglagekalkylator</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="4000" />
@@ -4770,12 +4774,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/events.py" line="4009" />
         <source>Event Custom Sliders Help</source>
-        <translation>Event Custom Sliders Hjälp</translation>
+        <translation>Hjälp för anpassade händelsereglage</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="4018" />
         <source>Event Annotations Help</source>
-        <translation>Händelsekommentarer Hjälp</translation>
+        <translation>Hjälp för händelsekommentarer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13536" />
@@ -4784,7 +4788,7 @@ SLUTET</translation>
         <location filename="../artisanlib/calculator.py" line="69" />
         <location filename="../artisanlib/events.py" line="4182" />
         <source>Event</source>
-        <translation type="unfinished">Händelse</translation>
+        <translation>Händelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="83" />
@@ -4804,12 +4808,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="2060" />
         <source>MODBUS Help</source>
-        <translation>MODBUS Hjälp</translation>
+        <translation>MODBUS-hjälp</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="2067" />
         <source>S7 Help</source>
-        <translation>S7 Hjälp</translation>
+        <translation>S7-hjälp</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="2074" />
@@ -4819,7 +4823,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/background.py" line="61" />
         <source>Background Roast Template</source>
-        <translation>Bakgrundsstekmall</translation>
+        <translation>Bakgrundsmall för rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="93" />
@@ -4829,7 +4833,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="521" />
         <source>Roast Properties</source>
-        <translation>Stekt egenskaper</translation>
+        <translation>Rostningsegenskaper</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4401" />
@@ -4844,17 +4848,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/platformdlg.py" line="59" />
         <source>Artisan Platform</source>
-        <translation>Hantverksplattform</translation>
+        <translation>Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../artisanlib/phases.py" line="46" />
         <source>Roast Phases</source>
-        <translation>Stekt faser</translation>
+        <translation>Rostningsfaser</translation>
     </message>
     <message>
         <location filename="../artisanlib/logs.py" line="53" />
         <source>Serial Log</source>
-        <translation>Seriellogg</translation>
+        <translation>Serieportslogg</translation>
     </message>
     <message>
         <location filename="../artisanlib/logs.py" line="102" />
@@ -4869,7 +4873,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/designer.py" line="53" />
         <source>Designer Config</source>
-        <translation>Designerkonfiguration</translation>
+        <translation>Inställningar för profildesignern</translation>
     </message>
     <message>
         <location filename="../artisanlib/designer.py" line="801" />
@@ -4879,7 +4883,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="47" />
         <source>Roast Calculator</source>
-        <translation>Stekt miniräknare</translation>
+        <translation>Rostningskalkylator</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="69" />
@@ -4896,7 +4900,7 @@ SLUTET</translation>
         <location filename="../artisanlib/devices.py" line="5244" />
         <location filename="../artisanlib/curves.py" line="2675" />
         <source>Symbolic Formulas Help</source>
-        <translation>Symbolisk formelhjälp</translation>
+        <translation>Hjälp för symboliska formler</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="389" />
@@ -4917,17 +4921,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/alarms.py" line="1275" />
         <source>Alarms Help</source>
-        <translation>Larm Hjälp</translation>
+        <translation>Hjälp för larm</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13508" />
         <source>Keyboard Shortcuts Help</source>
-        <translation>Tangentbordsgenvägar Hjälp</translation>
+        <translation>Hjälp för kortkommandon</translation>
     </message>
     <message>
         <location filename="../artisanlib/batches.py" line="47" />
         <source>Batch</source>
-        <translation type="unfinished">Omgång</translation>
+        <translation>Sats</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="65" />
@@ -4942,12 +4946,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/transposer.py" line="75" />
         <source>Profile Transposer</source>
-        <translation>Profil Transposer</translation>
+        <translation>Profiltransponerare</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="660" />
         <source>Profile Transposer Help</source>
-        <translation>Profil Transposer Hjälp</translation>
+        <translation>Hjälp för profiltransponeraren</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="52" />
@@ -4957,7 +4961,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="64" />
         <source>Cup Profile</source>
-        <translation>Cup-profil</translation>
+        <translation>Koppningsprofil</translation>
     </message>
     <message>
         <source>Profile Background</source>
@@ -4986,7 +4990,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="459" />
         <source>Legend Location</source>
-        <translation>Legend Plats</translation>
+        <translation>Teckenförklaringens placering</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="461" />
@@ -5001,27 +5005,27 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="77" />
         <source>p-i-d</source>
-        <translation type="unfinished" />
+        <translation>p-i-d</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="451" />
         <source>Output</source>
-        <translation type="unfinished">Produktion</translation>
+        <translation>Utgång</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="608" />
         <source>Set Value</source>
-        <translation>Satt värde</translation>
+        <translation>Börvärde</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="646" />
         <source>Clamp</source>
-        <translation>Klämma</translation>
+        <translation>Begränsning</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="661" />
         <source>Duty</source>
-        <translation>Plikt</translation>
+        <translation>Styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1350" />
@@ -5041,7 +5045,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/events.py" line="1688" />
         <source>Sampling</source>
-        <translation>Provtagning</translation>
+        <translation>Sampling</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="265" />
@@ -5067,39 +5071,39 @@ SLUTET</translation>
         <location filename="../artisanlib/ports.py" line="1262" />
         <location filename="../artisanlib/ports.py" line="759" />
         <source>PID</source>
-        <translation type="unfinished" />
+        <translation>PID</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="914" />
         <location filename="../artisanlib/ports.py" line="790" />
         <source>Serial</source>
-        <translation type="unfinished">Serie</translation>
+        <translation>Serieport</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="819" />
         <source>UDP/TCP</source>
-        <translation type="unfinished" />
+        <translation>UDP/TCP</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1797" />
         <location filename="../artisanlib/ports.py" line="934" />
         <source>Input</source>
-        <translation type="unfinished">Inmatning</translation>
+        <translation>Ingång</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1350" />
         <source>Machine</source>
-        <translation type="unfinished">Maskin</translation>
+        <translation>Maskin</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1392" />
         <source>Timeout</source>
-        <translation type="unfinished">Paus</translation>
+        <translation>Tidsgräns</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1434" />
         <source>Nodes</source>
-        <translation>Knutpunkter</translation>
+        <translation>Noder</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1467" />
@@ -5114,17 +5118,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="1546" />
         <source>Events</source>
-        <translation type="unfinished">evenemang</translation>
+        <translation>Händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1765" />
         <source>Credentials</source>
-        <translation>Referenser</translation>
+        <translation>Inloggningsuppgifter</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1776" />
         <source>Connection</source>
-        <translation>Förbindelse</translation>
+        <translation>Anslutning</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="555" />
@@ -5143,7 +5147,7 @@ SLUTET</translation>
         <location filename="../artisanlib/canvas.py" line="15978" />
         <location filename="../artisanlib/roast_properties.py" line="3017" />
         <source>CO2</source>
-        <translation type="unfinished" />
+        <translation>CO2</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="320" />
@@ -5183,17 +5187,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="601" />
         <source>Rate of Rise Curves</source>
-        <translation>Rise Curve</translation>
+        <translation>RoR-kurvor</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="603" />
         <source>Rate of Rise LCDs</source>
-        <translation>Rise LCD-skärmar</translation>
+        <translation>RoR-displayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="624" />
         <source>Rate of Rise Symbolic Assignments</source>
-        <translation>Stigningshastighet Symboliska uppdrag</translation>
+        <translation>Symboliska tilldelningar för RoR</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="650" />
@@ -5213,7 +5217,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="724" />
         <source>Rate of Rise Filter</source>
-        <translation>Stigningshastighetsfilter</translation>
+        <translation>RoR-filter</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1172" />
@@ -5228,32 +5232,32 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="1186" />
         <source>ln()</source>
-        <translation type="unfinished">ln ()</translation>
+        <translation>ln()</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1201" />
         <source>Exponent</source>
-        <translation type="unfinished" />
+        <translation>Exponent</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1233" />
         <source>Polyfit</source>
-        <translation type="unfinished" />
+        <translation>Polyfit</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1257" />
         <source>Curve Fit Options</source>
-        <translation>Alternativ för kurvpassning</translation>
+        <translation>Alternativ för kurvanpassning</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1270" />
         <source>Interval of Interest Options</source>
-        <translation>Intervall för intresse alternativ</translation>
+        <translation>Alternativ för analysintervall</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1284" />
         <source>Analyze Options</source>
-        <translation>Analysera alternativ</translation>
+        <translation>Analysalternativ</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1359" />
@@ -5284,7 +5288,7 @@ SLUTET</translation>
         <location filename="../artisanlib/statistics.py" line="227" />
         <location filename="../artisanlib/statistics.py" line="187" />
         <source>AUC</source>
-        <translation type="unfinished" />
+        <translation>AUC</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="189" />
@@ -5304,17 +5308,17 @@ SLUTET</translation>
         <location filename="../artisanlib/large_lcds.py" line="884" />
         <location filename="../artisanlib/large_lcds.py" line="883" />
         <source>Scale {0}</source>
-        <translation>Skala {0}</translation>
+        <translation>Våg {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="19908" />
         <source>Task Green</source>
-        <translation>Uppgift Grön</translation>
+        <translation>Uppgift för råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="19959" />
         <source>Task Roasted</source>
-        <translation>Uppgift Rostad</translation>
+        <translation>Uppgift för rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="112" />
@@ -5335,17 +5339,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1112" />
         <source>Async</source>
-        <translation type="unfinished">Asynkron</translation>
+        <translation>Asynkron</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1114" />
         <source>IR</source>
-        <translation>IR-effekt</translation>
+        <translation>IR</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1507" />
         <source>Arduino TC4</source>
-        <translation type="unfinished" />
+        <translation>Arduino TC4</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1519" />
@@ -5355,27 +5359,27 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1543" />
         <source>Symbolic Assignments</source>
-        <translation>Symboliska uppdrag</translation>
+        <translation>Symboliska tilldelningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2092" />
         <source>Container Green</source>
-        <translation>Behållare Grön</translation>
+        <translation>Behållare för råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2095" />
         <source>Container Roasted</source>
-        <translation>Behållare rostad</translation>
+        <translation>Behållare för rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2098" />
         <source>Task Display Green</source>
-        <translation>Uppgiftsdisplay Grön</translation>
+        <translation>Uppgiftsvisning för råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2100" />
         <source>Task Display Roasted</source>
-        <translation>Uppgiftsvisning Rostad</translation>
+        <translation>Uppgiftsvisning för rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="514" />
@@ -5386,13 +5390,13 @@ SLUTET</translation>
         <location filename="../artisanlib/colors.py" line="523" />
         <location filename="../artisanlib/colors.py" line="517" />
         <source>ET LCD</source>
-        <translation type="unfinished" />
+        <translation>ET-display</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="526" />
         <location filename="../artisanlib/colors.py" line="520" />
         <source>BT LCD</source>
-        <translation>BT LCD-skärm</translation>
+        <translation>BT-display</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="529" />
@@ -5412,7 +5416,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/colors.py" line="539" />
         <source>Scale LCD</source>
-        <translation>Skala LCD</translation>
+        <translation>Vågdisplay</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="542" />
@@ -5438,31 +5442,31 @@ SLUTET</translation>
         <location filename="../artisanlib/main.py" line="22699" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
-        <translation>BBP total tid</translation>
+        <translation>Total BBP-tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11700" />
         <location filename="../artisanlib/main.py" line="22700" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
-        <translation>BBP Bottentemp</translation>
+        <translation>Lägsta BBP-temperatur</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="236" />
         <source>BBP Summary</source>
-        <translation>BBP Sammanfattning</translation>
+        <translation>BBP-sammanfattning</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="238" />
         <source>BBP Summary compact</source>
-        <translation>BBP Sammanfattning kompakt</translation>
+        <translation>Kompakt BBP-sammanfattning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11742" />
         <location filename="../artisanlib/main.py" line="22597" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
-        <translation>Hel färg</translation>
+        <translation>Färg på hela bönor</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22578" />
@@ -5474,34 +5478,34 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22124" />
         <source>Roast Batches</source>
-        <translation>Stekt partier</translation>
+        <translation>Rostningssatser</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22576" />
         <location filename="../artisanlib/main.py" line="22325" />
         <location filename="../artisanlib/main.py" line="22132" />
         <source>Batch</source>
-        <translation type="unfinished">Omgång</translation>
+        <translation>Sats</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23502" />
         <location filename="../artisanlib/main.py" line="22133" />
         <source>Date</source>
-        <translation type="unfinished">Datum</translation>
+        <translation>Datum</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22666" />
         <location filename="../artisanlib/main.py" line="22333" />
         <location filename="../artisanlib/main.py" line="22135" />
         <source>Beans</source>
-        <translation type="unfinished">Bönor</translation>
+        <translation>Bönor</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23504" />
         <location filename="../artisanlib/main.py" line="22336" />
         <location filename="../artisanlib/main.py" line="22136" />
         <source>In</source>
-        <translation>I</translation>
+        <translation>In</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22338" />
@@ -5520,7 +5524,7 @@ SLUTET</translation>
         <location filename="../artisanlib/main.py" line="22391" />
         <location filename="../artisanlib/main.py" line="22141" />
         <source>SUM</source>
-        <translation>BELOPP</translation>
+        <translation>SUMMA</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22319" />
@@ -5532,41 +5536,41 @@ SLUTET</translation>
         <location filename="../artisanlib/main.py" line="22577" />
         <location filename="../artisanlib/main.py" line="22327" />
         <source>Time</source>
-        <translation type="unfinished">Tid</translation>
+        <translation>Tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22342" />
         <source>Defects</source>
-        <translation type="unfinished">Fel</translation>
+        <translation>Defekter</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22344" />
         <source>Defects Loss</source>
-        <translation>Defekter Förlust</translation>
+        <translation>Förlust på grund av defekter</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22649" />
         <location filename="../artisanlib/main.py" line="22579" />
         <source>Weight In</source>
-        <translation>Vikt i</translation>
+        <translation>Vikt in</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22604" />
         <location filename="../artisanlib/main.py" line="22580" />
         <source>CHARGE BT</source>
-        <translation>LADDA BT</translation>
+        <translation>CHARGE BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22611" />
         <location filename="../artisanlib/main.py" line="22581" />
         <source>FCs Time</source>
-        <translation>FCs tid</translation>
+        <translation>FCs-tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22613" />
         <location filename="../artisanlib/main.py" line="22582" />
         <source>FCs BT</source>
-        <translation type="unfinished" />
+        <translation>FCs BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22623" />
@@ -5578,28 +5582,28 @@ SLUTET</translation>
         <location filename="../artisanlib/main.py" line="22625" />
         <location filename="../artisanlib/main.py" line="22584" />
         <source>DROP BT</source>
-        <translation>SLIPP BT</translation>
+        <translation>DROP BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22585" />
         <source>Dry Percent</source>
-        <translation>Torr procent</translation>
+        <translation>Torkning (%)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22586" />
         <source>MAI Percent</source>
-        <translation>MAI Procent</translation>
+        <translation>Maillard (%)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22587" />
         <source>Dev Percent</source>
-        <translation>Dev Procent</translation>
+        <translation>Utveckling (%)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22643" />
         <location filename="../artisanlib/main.py" line="22588" />
         <source>AUC</source>
-        <translation type="unfinished" />
+        <translation>AUC</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22651" />
@@ -5611,7 +5615,7 @@ SLUTET</translation>
         <location filename="../artisanlib/main.py" line="23506" />
         <location filename="../artisanlib/main.py" line="22590" />
         <source>Color</source>
-        <translation type="unfinished">Färg</translation>
+        <translation>Färg</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22591" />
@@ -5621,7 +5625,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22592" />
         <source>Roaster</source>
-        <translation type="unfinished" />
+        <translation>Rostmaskin</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22593" />
@@ -5631,22 +5635,22 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22594" />
         <source>Operator</source>
-        <translation type="unfinished">Operatör</translation>
+        <translation>Operatör</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22595" />
         <source>Organization</source>
-        <translation type="unfinished">Organisation</translation>
+        <translation>Organisation</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22596" />
         <source>Drum Speed</source>
-        <translation type="unfinished">Trumhastighet</translation>
+        <translation>Trumhastighet</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22598" />
         <source>Ground Color</source>
-        <translation>Grundfärg</translation>
+        <translation>Färg på malet kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22599" />
@@ -5656,22 +5660,22 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22600" />
         <source>Screen Min</source>
-        <translation>Skärm Min</translation>
+        <translation>Minsta siktstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22601" />
         <source>Screen Max</source>
-        <translation>Skärm Max</translation>
+        <translation>Största siktstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22602" />
         <source>Bean Temp</source>
-        <translation>Böntemp</translation>
+        <translation>Böntemperatur</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22603" />
         <source>CHARGE ET</source>
-        <translation type="unfinished" />
+        <translation>CHARGE ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22605" />
@@ -5681,32 +5685,32 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22606" />
         <source>TP ET</source>
-        <translation type="unfinished" />
+        <translation>TP ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22607" />
         <source>TP BT</source>
-        <translation type="unfinished" />
+        <translation>TP BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22608" />
         <source>DRY Time</source>
-        <translation>TORRTID</translation>
+        <translation>DRY-tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22609" />
         <source>DRY ET</source>
-        <translation>TORR ET</translation>
+        <translation>DRY ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22610" />
         <source>DRY BT</source>
-        <translation>TORR BT</translation>
+        <translation>DRY BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22612" />
         <source>FCs ET</source>
-        <translation type="unfinished" />
+        <translation>FCs ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22614" />
@@ -5716,62 +5720,62 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22615" />
         <source>FCe ET</source>
-        <translation type="unfinished" />
+        <translation>FCe ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22616" />
         <source>FCe BT</source>
-        <translation type="unfinished" />
+        <translation>FCe BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22617" />
         <source>SCs Time</source>
-        <translation>SCs tid</translation>
+        <translation>SCs-tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22618" />
         <source>SCs ET</source>
-        <translation type="unfinished" />
+        <translation>SCs ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22619" />
         <source>SCs BT</source>
-        <translation type="unfinished" />
+        <translation>SCs BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22620" />
         <source>SCe Time</source>
-        <translation>SCe tid</translation>
+        <translation>SCe-tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22621" />
         <source>SCe ET</source>
-        <translation type="unfinished" />
+        <translation>SCe ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22622" />
         <source>SCe BT</source>
-        <translation type="unfinished" />
+        <translation>SCe BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22624" />
         <source>DROP ET</source>
-        <translation>DROPPA ET</translation>
+        <translation>DROP ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22626" />
         <source>COOL Time</source>
-        <translation>KYLTID</translation>
+        <translation>COOL-tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22627" />
         <source>COOL ET</source>
-        <translation type="unfinished" />
+        <translation>COOL ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22628" />
         <source>COOL BT</source>
-        <translation>KYLA BT</translation>
+        <translation>COOL BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22629" />
@@ -5781,52 +5785,52 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22630" />
         <source>Dry Phase Time</source>
-        <translation>Torr fas tid</translation>
+        <translation>Torkfasens längd</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22631" />
         <source>Mid Phase Time</source>
-        <translation>Midfas tid</translation>
+        <translation>Mellanfasens längd</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22632" />
         <source>Finish Phase Time</source>
-        <translation>Avsluta fas tid</translation>
+        <translation>Slutfasens längd</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22633" />
         <source>Dry Phase RoR</source>
-        <translation>Torr fas RoR</translation>
+        <translation>RoR under torkfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22634" />
         <source>Mid Phase RoR</source>
-        <translation>Mittfas RoR</translation>
+        <translation>RoR under mellanfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22635" />
         <source>Finish Phase RoR</source>
-        <translation>Avsluta fas RoR</translation>
+        <translation>RoR under slutfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22636" />
         <source>Dry Phase Delta BT</source>
-        <translation>Torrfas Delta BT</translation>
+        <translation>ΔBT under torkfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22637" />
         <source>Mid Phase Delta BT</source>
-        <translation>Mellanfas Delta BT</translation>
+        <translation>ΔBT under mellanfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22638" />
         <source>Finish Phase Delta BT</source>
-        <translation>Avsluta fas Delta BT</translation>
+        <translation>ΔBT under slutfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22639" />
         <source>Finish Phase Rise</source>
-        <translation>Avsluta fassteg</translation>
+        <translation>Temperaturökning under slutfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22640" />
@@ -5836,17 +5840,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22641" />
         <source>FCs RoR</source>
-        <translation type="unfinished" />
+        <translation>FCs RoR</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22642" />
         <source>MET</source>
-        <translation type="unfinished">TRÄFFADE</translation>
+        <translation>MET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22644" />
         <source>AUC Begin</source>
-        <translation>AUC Börja</translation>
+        <translation>AUC-start</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22645" />
@@ -5856,17 +5860,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22646" />
         <source>Dry Phase AUC</source>
-        <translation>AUC för torr fas</translation>
+        <translation>AUC under torkfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22647" />
         <source>Mid Phase AUC</source>
-        <translation>Midfas AUC</translation>
+        <translation>AUC under mellanfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22648" />
         <source>Finish Phase AUC</source>
-        <translation>Avsluta fas AUC</translation>
+        <translation>AUC under slutfasen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22650" />
@@ -5876,12 +5880,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22652" />
         <source>Defects Weight</source>
-        <translation>Defekter Vikt</translation>
+        <translation>Defekta bönors vikt</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22653" />
         <source>Defect Loss</source>
-        <translation>Defektförlust</translation>
+        <translation>Förlust på grund av defekter</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22654" />
@@ -5901,22 +5905,22 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22657" />
         <source>Green Density</source>
-        <translation>Grön densitet</translation>
+        <translation>Råkaffets densitet</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22658" />
         <source>Roasted Density</source>
-        <translation>Rostad densitet</translation>
+        <translation>Densitet efter rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22659" />
         <source>Moisture Greens</source>
-        <translation>Fuktgrönsaker</translation>
+        <translation>Råkaffets fukthalt</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22660" />
         <source>Moisture Roasted</source>
-        <translation>Rostad fukt</translation>
+        <translation>Fukthalt efter rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22661" />
@@ -5926,7 +5930,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22662" />
         <source>Organic Loss</source>
-        <translation>Organiskt förlust</translation>
+        <translation>Förlust av organiskt material</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22663" />
@@ -5947,7 +5951,7 @@ SLUTET</translation>
         <location filename="../artisanlib/main.py" line="24094" />
         <location filename="../artisanlib/main.py" line="22667" />
         <source>Roasting Notes</source>
-        <translation type="unfinished">Rostade anteckningar</translation>
+        <translation>Rostningsanteckningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24103" />
@@ -5958,122 +5962,122 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22669" />
         <source>Heavy FC</source>
-        <translation>Tungt FC</translation>
+        <translation>Kraftig första knäppning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22670" />
         <source>Low FC</source>
-        <translation>Låg FC</translation>
+        <translation>Svag första knäppning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22671" />
         <source>Light Cut</source>
-        <translation>Lätt klippt</translation>
+        <translation>Ljus mittfåra</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22672" />
         <source>Dark Cut</source>
-        <translation type="unfinished" />
+        <translation>Mörk mittfåra</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22673" />
         <source>Drops</source>
-        <translation>Droppar</translation>
+        <translation>Oljedroppar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22674" />
         <source>Oily</source>
-        <translation>Oljig</translation>
+        <translation>Oljiga bönor</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22675" />
         <source>Uneven</source>
-        <translation>Ojämn</translation>
+        <translation>Ojämn rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22676" />
         <source>Tipping</source>
-        <translation>Tippning</translation>
+        <translation>Brända spetsar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22677" />
         <source>Scorching</source>
-        <translation>Brännhet</translation>
+        <translation>Brännmärken</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22678" />
         <source>Divots</source>
-        <translation type="unfinished" />
+        <translation>Kratrar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22679" />
         <source>Mode</source>
-        <translation type="unfinished">Läge</translation>
+        <translation>Läge</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22680" />
         <source>BTU Batch</source>
-        <translation>BTU-batch</translation>
+        <translation>BTU för satsen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22681" />
         <source>BTU Batch per green kg</source>
-        <translation>BTU Batch per grönt kg</translation>
+        <translation>BTU för satsen per kg råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22682" />
         <source>CO2 Batch</source>
-        <translation>CO2-batch</translation>
+        <translation>CO2 för satsen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22683" />
         <source>BTU Preheat</source>
-        <translation>BTU-förvärmning</translation>
+        <translation>BTU vid förvärmning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22684" />
         <source>CO2 Preheat</source>
-        <translation>CO2 Förvärm</translation>
+        <translation>CO2 vid förvärmning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22685" />
         <source>BTU BBP</source>
-        <translation type="unfinished" />
+        <translation>BTU under BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22686" />
         <source>CO2 BBP</source>
-        <translation type="unfinished" />
+        <translation>CO2 under BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22687" />
         <source>BTU Cooling</source>
-        <translation>BTU-kylning</translation>
+        <translation>BTU vid kylning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22688" />
         <source>CO2 Cooling</source>
-        <translation>CO2-kylning</translation>
+        <translation>CO2 vid kylning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22689" />
         <source>BTU Roast</source>
-        <translation type="unfinished" />
+        <translation>BTU vid rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22690" />
         <source>BTU Roast per green kg</source>
-        <translation>BTU Stekt per grönt kg</translation>
+        <translation>BTU vid rostning per kg råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22691" />
         <source>CO2 Roast</source>
-        <translation>CO2-rostning</translation>
+        <translation>CO2 vid rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22692" />
         <source>CO2 Batch per green kg</source>
-        <translation>CO2 Batch per grön kg</translation>
+        <translation>CO2 för satsen per kg råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22693" />
@@ -6083,47 +6087,47 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="22694" />
         <source>BTU NG</source>
-        <translation type="unfinished" />
+        <translation>BTU naturgas</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22695" />
         <source>BTU ELEC</source>
-        <translation type="unfinished" />
+        <translation>BTU el</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22696" />
         <source>Efficiency Batch</source>
-        <translation>Effektivitetsbatch</translation>
+        <translation>Satsens energieffektivitet</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22697" />
         <source>Efficiency Roast</source>
-        <translation>Effektivitet Roast</translation>
+        <translation>Rostningens energieffektivitet</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22698" />
         <source>BBP Begin</source>
-        <translation>BBP Börja</translation>
+        <translation>BBP-start</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22701" />
         <source>BBP Begin to Bottom Time</source>
-        <translation>BBP början till botten tid</translation>
+        <translation>Tid från BBP-start till lägsta temperatur</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22702" />
         <source>BBP Bottom to CHARGE Time</source>
-        <translation>BBP Botten till CHARGE Time</translation>
+        <translation>Tid från lägsta BBP-temperatur till CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22703" />
         <source>BBP Begin to Bottom RoR</source>
-        <translation>BBP Börja till Botten RoR</translation>
+        <translation>RoR från BBP-start till lägsta temperatur</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22704" />
         <source>BBP Bottom to CHARGE RoR</source>
-        <translation>BBP Botten till CHARGE RoR</translation>
+        <translation>RoR från lägsta BBP-temperatur till CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22706" />
@@ -6140,12 +6144,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="23501" />
         <source>Roast Ranking</source>
-        <translation>Stek Ranking</translation>
+        <translation>Rankning av rostningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23755" />
         <source>AVG</source>
-        <translation type="unfinished" />
+        <translation>MEDEL</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24109" />
@@ -6176,7 +6180,7 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="24033" />
         <source>Roaster:</source>
-        <translation type="unfinished" />
+        <translation>Rostmaskin:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24035" />
@@ -6207,12 +6211,12 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="24045" />
         <source>CO2:</source>
-        <translation type="unfinished" />
+        <translation>CO2:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24047" />
         <source>CHARGE:</source>
-        <translation>AVGIFT:</translation>
+        <translation>CHARGE:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24049" />
@@ -6227,62 +6231,62 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="24054" />
         <source>Moisture:</source>
-        <translation>Fukt:</translation>
+        <translation>Fukthalt:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24056" />
         <source>Ambient:</source>
-        <translation>Omgivande:</translation>
+        <translation>Omgivning:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24058" />
         <source>TP:</source>
-        <translation type="unfinished" />
+        <translation>TP:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24060" />
         <source>DRY:</source>
-        <translation>TORR:</translation>
+        <translation>DRY:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24062" />
         <source>FCs:</source>
-        <translation>FC:</translation>
+        <translation>FCs:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24064" />
         <source>FCe:</source>
-        <translation type="unfinished" />
+        <translation>FCe:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24066" />
         <source>SCs:</source>
-        <translation>SC: er:</translation>
+        <translation>SCs:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24068" />
         <source>SCe:</source>
-        <translation type="unfinished" />
+        <translation>SCe:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24070" />
         <source>DROP:</source>
-        <translation>SLÄPPA:</translation>
+        <translation>DROP:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24072" />
         <source>COOL:</source>
-        <translation>HÄFTIGT:</translation>
+        <translation>COOL:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24074" />
         <source>MET:</source>
-        <translation>TRÄFFADE:</translation>
+        <translation>MET:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24076" />
         <source>CM:</source>
-        <translation>CENTIMETER:</translation>
+        <translation>CM:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24078" />
@@ -6292,17 +6296,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="24080" />
         <source>Maillard:</source>
-        <translation type="unfinished" />
+        <translation>Maillard:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24082" />
         <source>Finishing:</source>
-        <translation>Efterbehandling:</translation>
+        <translation>Slutfas:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24084" />
         <source>Cooling:</source>
-        <translation>Kyl:</translation>
+        <translation>Kylning:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24086" />
@@ -6317,17 +6321,17 @@ SLUTET</translation>
     <message>
         <location filename="../artisanlib/main.py" line="24090" />
         <source>RoR:</source>
-        <translation type="unfinished" />
+        <translation>RoR:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24092" />
         <source>AUC:</source>
-        <translation type="unfinished" />
+        <translation>AUC:</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24100" />
         <source>Events</source>
-        <translation type="unfinished">evenemang</translation>
+        <translation>Händelser</translation>
     </message>
 </context><context>
     <name>HelpDlg</name>
@@ -6377,12 +6381,12 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
         <location filename="../help/alarms_help.py" line="50" />
         <location filename="../help/alarms_help.py" line="39" />
         <source>Description</source>
-        <translation type="unfinished">Beskrivning</translation>
+        <translation>Beskrivning</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="40" />
         <source>Nr</source>
-        <translation type="unfinished" />
+        <translation>Nr</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="40" />
@@ -6392,7 +6396,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="41" />
         <source>Status</source>
-        <translation type="unfinished" />
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="41" />
@@ -6402,27 +6406,27 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="42" />
         <source>If Alarm</source>
-        <translation type="unfinished">Om larm</translation>
+        <translation>Om larm</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="42" />
         <source>Alarm triggered only if the alarm with the given number was triggered before. Use 0 for no guard.</source>
-        <translation>Larmet utlöstes endast om larmet med angivet nummer utlöstes tidigare. Använd 0 för ingen vakt.</translation>
+        <translation>Larmet utlöses endast om larmet med angivet nummer redan har utlösts. Ange 0 om villkoret inte ska användas.</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="43" />
         <source>But Not</source>
-        <translation type="unfinished">Men inte</translation>
+        <translation>Men inte</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="43" />
         <source>Alarm triggered only if the alarm with the given number was not triggered before. Use 0 for no guard.</source>
-        <translation>Larmet utlöstes endast om larmet med det angivna numret inte har utlösts tidigare. Använd 0 för ingen vakt.</translation>
+        <translation>Larmet utlöses endast om larmet med angivet nummer inte har utlösts tidigare. Ange 0 om villkoret inte ska användas.</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="44" />
         <source>From</source>
-        <translation type="unfinished">Från</translation>
+        <translation>Från</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="44" />
@@ -6432,19 +6436,19 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="45" />
         <source>Time</source>
-        <translation type="unfinished">Tid</translation>
+        <translation>Tid</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="45" />
         <source>If not 00:00, alarm is triggered mm:ss after the event "From" happens.</source>
-        <translation>Om inte 00:00, utlöses larmet mm:ss efter händelsen "Från" inträffar.</translation>
+        <translation>Om tiden är en annan än 00:00 utlöses larmet mm:ss efter den händelse du har valt under ”Från”.</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="48" />
         <location filename="../help/eventannotations_help.py" line="35" />
         <location filename="../help/alarms_help.py" line="46" />
         <source>Source</source>
-        <translation type="unfinished">Källa</translation>
+        <translation>Källa</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="46" />
@@ -6454,18 +6458,18 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="47" />
         <source>Condition</source>
-        <translation type="unfinished">Tillstånd</translation>
+        <translation>Villkor</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="47" />
         <source>Alarm is triggered if source rises above or below the specified temperature.</source>
-        <translation>Larm utlöses om källan stiger över eller under den angivna temperaturen.</translation>
+        <translation>Larmet utlöses när temperaturen från källan överstiger eller understiger den angivna gränsen.</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="44" />
         <location filename="../help/alarms_help.py" line="48" />
         <source>Temp</source>
-        <translation type="unfinished" />
+        <translation>Temp</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="48" />
@@ -6482,7 +6486,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
         <location filename="../help/alarms_help.py" line="79" />
         <location filename="../help/alarms_help.py" line="49" />
         <source>Action</source>
-        <translation type="unfinished">Handling</translation>
+        <translation>Åtgärd</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="49" />
@@ -6492,7 +6496,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="50" />
         <source>Commands for alarms with an action go here.  Anything after a &amp;#39;#&amp;#39; character is considered a comment and is ignored when processing the alarm.</source>
-        <translation>Kommandon för larm med en åtgärd placeras här. Allt som skrivs efter tecknet '#' betraktas som en kommentar och ignoreras när larmet bearbetas.</translation>
+        <translation>Ange kommandon för larm med en åtgärd här. Allt efter tecknet &amp;#39;#&amp;#39; räknas som en kommentar och ignoreras när larmet behandlas.</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="53" />
@@ -6520,7 +6524,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
         <location filename="../help/eventbuttons_help.py" line="59" />
         <location filename="../help/alarms_help.py" line="58" />
         <source>Insert</source>
-        <translation>Föra in</translation>
+        <translation>Infoga</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="58" />
@@ -6547,12 +6551,12 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="60" />
         <source>Copy the alarm table in tab separated format to the clipboard.  Option or ALT click to copy a tabular format to the clipboard.</source>
-        <translation>Kopiera larmtabellen i flikseparerat format till urklipp. Alternativ eller ALT-klicka för att kopiera ett tabellformat till urklipp.</translation>
+        <translation>Kopiera larmtabellen till urklipp som tabbavgränsad text. Håll ned Option eller ALT och klicka om du vill kopiera den i tabellformat.</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="61" />
         <source>All On</source>
-        <translation>Allt på</translation>
+        <translation>Aktivera alla</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="61" />
@@ -6562,7 +6566,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="62" />
         <source>All Off</source>
-        <translation>Alla</translation>
+        <translation>Inaktivera alla</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="62" />
@@ -6572,7 +6576,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="63" />
         <source>Load</source>
-        <translation type="unfinished">Ladda</translation>
+        <translation>Läs in</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="63" />
@@ -6583,7 +6587,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="134" />
         <location filename="../help/alarms_help.py" line="64" />
         <source>Save</source>
-        <translation type="unfinished">Spara</translation>
+        <translation>Spara</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="64" />
@@ -6593,12 +6597,12 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="65" />
         <source>Clear</source>
-        <translation>Klar</translation>
+        <translation>Rensa</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="65" />
         <source>Clears all alarms from the table.</source>
-        <translation>Rensar alla larm från bordet.</translation>
+        <translation>Tar bort alla larm från tabellen.</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="62" />
@@ -6606,7 +6610,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="75" />
         <location filename="../help/alarms_help.py" line="66" />
         <source>Help</source>
-        <translation type="unfinished">Hjälp</translation>
+        <translation>Hjälp</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="62" />
@@ -6617,22 +6621,22 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="67" />
         <source>Load from Profile</source>
-        <translation>Ladda från profil</translation>
+        <translation>Läs in från profil</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="67" />
         <source>when ticked will replace the alarm table when loading a profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
-        <translation>när markerad kommer att ersätta larmtabellen när en profil laddas med de larm som finns lagrade i profilen. Om det inte finns några larm i profilen rensas larmtabellen.</translation>
+        <translation>När du läser in en profil ersätts larmtabellen med larmen i profilen om rutan är markerad. Om profilen saknar larm töms tabellen.</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="68" />
         <source>Load from Background</source>
-        <translation>Ladda från bakgrunden</translation>
+        <translation>Läs in från bakgrund</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="68" />
         <source>when ticked will replace the alarm table when loading a background profile with the alarms stored in the profile.  If there are no alarms in the profile the alarm table will be cleared.</source>
-        <translation>när markerad kommer att ersätta larmtabellen när en bakgrundsprofil laddas med de larm som är lagrade i profilen. Om det inte finns några larm i profilen rensas larmtabellen.</translation>
+        <translation>När du läser in en bakgrundsprofil ersätts larmtabellen med larmen i profilen om rutan är markerad. Om profilen saknar larm töms tabellen.</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="69" />
@@ -6660,23 +6664,23 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
         <location filename="../help/eventsliders_help.py" line="38" />
         <location filename="../help/alarms_help.py" line="79" />
         <source>Command</source>
-        <translation type="unfinished">Kommando</translation>
+        <translation>Kommando</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="35" />
         <location filename="../help/alarms_help.py" line="79" />
         <source>Meaning</source>
-        <translation>Menande</translation>
+        <translation>Betydelse</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="80" />
         <source>Pop Up</source>
-        <translation type="unfinished">Dyka upp</translation>
+        <translation>Popupfönster</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="80" />
         <source>&lt;text&gt;</source>
-        <translation type="unfinished" />
+        <translation>&lt;text&gt;</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="80" />
@@ -6688,7 +6692,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
         <location filename="../help/eventsliders_help.py" line="77" />
         <location filename="../help/alarms_help.py" line="81" />
         <source>Call Program</source>
-        <translation type="unfinished">Samtalsprogram</translation>
+        <translation>Kör program</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="117" />
@@ -6706,7 +6710,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="82" />
         <source>Event Button</source>
-        <translation type="unfinished">Händelseknapp</translation>
+        <translation>Händelseknapp</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="82" />
@@ -6769,117 +6773,117 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="87" />
         <source>START</source>
-        <translation type="unfinished" />
+        <translation>START</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="87" />
         <source>trigger START</source>
-        <translation>utlösa START</translation>
+        <translation>aktiverar START</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="88" />
         <source>DRY</source>
-        <translation type="unfinished">TORR</translation>
+        <translation>DRY</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="88" />
         <source>trigger the DRY event</source>
-        <translation>utlösa DRY-händelsen</translation>
+        <translation>markerar att torkningen är klar (DRY)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="89" />
         <source>FCs</source>
-        <translation>FC:er</translation>
+        <translation>FCs</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="89" />
         <source>trigger the FCs event</source>
-        <translation>utlösa FCs-händelsen</translation>
+        <translation>markerar början på första knäppningen (FCs)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="90" />
         <source>FCe</source>
-        <translation type="unfinished" />
+        <translation>FCe</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="90" />
         <source>trigger the FCe event</source>
-        <translation>utlösa FCe-händelsen</translation>
+        <translation>markerar slutet på första knäppningen (FCe)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="91" />
         <source>SCs</source>
-        <translation>SC:er</translation>
+        <translation>SCs</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="91" />
         <source>trigger the SCs event</source>
-        <translation>utlösa SCs-händelsen</translation>
+        <translation>markerar början på andra knäppningen (SCs)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="92" />
         <source>SCe</source>
-        <translation type="unfinished" />
+        <translation>SCe</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="92" />
         <source>trigger the SCe event</source>
-        <translation>utlösa SCe-händelsen</translation>
+        <translation>markerar slutet på andra knäppningen (SCe)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="93" />
         <source>DROP</source>
-        <translation type="unfinished">SLÄPPA</translation>
+        <translation>DROP</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="93" />
         <source>trigger the DROP event</source>
-        <translation>utlösa DROP-händelsen</translation>
+        <translation>markerar att bönorna töms ur rosten (DROP)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="94" />
         <source>COOL END</source>
-        <translation type="unfinished">KYLA SLUT</translation>
+        <translation>KYLNING KLAR</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="94" />
         <source>trigger the COOL END event</source>
-        <translation>utlösa händelsen COOL END</translation>
+        <translation>markerar att kylningen är klar (COOL END)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="95" />
         <source>OFF</source>
-        <translation type="unfinished">AV</translation>
+        <translation>AV</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="95" />
         <source>trigger OFF</source>
-        <translation>avtryckaren AV</translation>
+        <translation>aktiverar AV</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="96" />
         <source>CHARGE</source>
-        <translation type="unfinished">AVGIFT</translation>
+        <translation>CHARGE</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="96" />
         <source>trigger the CHARGE event</source>
-        <translation>utlösa CHARGE-händelsen</translation>
+        <translation>markerar att bönorna fylls på i rosten (CHARGE)</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="97" />
         <source>RampSoak ON</source>
-        <translation type="unfinished">RampSoak PÅ</translation>
+        <translation>Ramp/hålltid PÅ</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="97" />
         <source>turns PID on and switches to RampSoak mode</source>
-        <translation>slår på PID och växlar till RampSoak-läge</translation>
+        <translation>slår på PID och växlar till läget för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="98" />
         <source>RampSoak OFF</source>
-        <translation type="unfinished">RampSoak AV</translation>
+        <translation>Ramp/hålltid AV</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="98" />
@@ -6889,7 +6893,7 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="99" />
         <source>Set Canvas Color</source>
-        <translation type="unfinished">Ställ in canvasfärg</translation>
+        <translation>Ange ritytans färg</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="99" />
@@ -6899,19 +6903,19 @@ Larm skannas i ordning från toppen av tabellen till botten.</translation>
     <message>
         <location filename="../help/alarms_help.py" line="99" />
         <source>sets the canvas to &lt;color&gt;, can be in hex format, e.g. "#ffaa55" or a color name, e.g. "blue"</source>
-        <translation>ställer in duken till &lt;färg&gt;, kan vara i hexformat, t.ex. "#ffaa55" eller ett färgnamn, t.ex. "blå"</translation>
+        <translation>anger ritytans &lt;färg&gt; som ett hexvärde, t.ex. "#ffaa55", eller ett färgnamn, t.ex. "blue"</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="100" />
         <source>Reset Canvas Color</source>
-        <translation type="unfinished">Återställ kanfasfärg</translation>
+        <translation>Återställ ritytans färg</translation>
     </message>
     <message>
         <location filename="../help/alarms_help.py" line="100" />
         <source>reset the canvas color to the color specified in Config&gt;&gt;Colors
 canvas color resets automatically at OFF</source>
-        <translation>återställ canvasfärgen till den färg som anges i Config&gt;&gt;Colors
-canvas färg återställs automatiskt vid AV</translation>
+        <translation>återställer ritytans färg till den som anges under Konfigurera &gt;&gt; Färger
+färgen återställs automatiskt vid AV</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="32" />
@@ -6923,19 +6927,19 @@ canvas färg återställs automatiskt vid AV</translation>
         <source>Link external programs that print temperature when called.  This allows to connect meters that use any program language.
 
 Artisan will start the program each sample period.  The program output must be to stdout (like when using print statements).  The program must exit and must not be persistent.</source>
-        <translation>Länka externa program som skriver ut temperatur när de anropas. Detta gör det möjligt att ansluta mätare som använder valfritt programspråk.
+        <translation>Anslut externa program som skriver ut temperaturen när de anropas. Det gör att du kan ansluta mätare oavsett vilket programmeringsspråk de använder.
 
-Artisan kommer att starta programmet varje provperiod. Programutgången måste vara till stdout (som när du använder utskriftssatser). Programmet måste avslutas och får inte vara beständigt.</translation>
+Artisan startar programmet vid varje mätning. Programmet måste skriva till standardutmatningen (stdout), exempelvis med print, och sedan avslutas.</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="36" />
         <source>If only one temperature is provided it will be interpreted as BT.  If more than one temperature is provided the values are order dependent with ET first and BT second.</source>
-        <translation>Om endast en temperatur anges kommer den att tolkas som BT. Om mer än en temperatur tillhandahålls är värdena ordningsberoende med ET först och BT andra.</translation>
+        <translation>Ett enda temperaturvärde tolkas som BT. Om programmet anger flera temperaturer ska ET komma först och BT därefter.</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="36" />
         <source>Data may also be provided to the "Program" extra devices.  Extra device "Program" are the first two values, typically ET and BT.  "Program 34" are the third and fourth values.  Up to 10 values may be supplied.</source>
-        <translation>Data kan också tillhandahållas till "Program" extra enheter. Extra enhet "Program" är de två första värdena, vanligtvis ET och BT. "Program 34" är de tredje och fjärde värdena. Upp till 10 värden kan levereras.</translation>
+        <translation>Du kan även skicka data till extraenheter av typen "Program". "Program" tar emot de två första värdena, vanligtvis ET och BT. "Program 34" tar emot det tredje och fjärde värdet. Du kan ange upp till 10 värden.</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="36" />
@@ -6955,8 +6959,8 @@ Artisan kommer att starta programmet varje provperiod. Programutgången måste v
         <location filename="../help/programs_help.py" line="36" />
         <source>Example of output needed from program for double temperature (ET,BT) and extra devices (Program and Program 34)
 "200.4,100.4,312.4,345.6,299.0,275.5"</source>
-        <translation>Exempel på utgång som behövs från program för dubbel temperatur (ET,BT) och extra enheter (program och program 34)
-"200.4,100.4.312.4.345.6.299.0.275.5"</translation>
+        <translation>Exempel på utdata för två temperaturer (ET,BT) och extraenheter (Program och Program 34)
+"200.4,100.4,312.4,345.6,299.0,275.5"</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
@@ -6966,35 +6970,35 @@ Artisan kommer att starta programmet varje provperiod. Programutgången måste v
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source>#comment: print a string with two numbers separated by a comma</source>
-        <translation>#kommentar: skriv ut en sträng med två siffror åtskilda av ett kommatecken</translation>
+        <translation>#kommentar: skriv ut en sträng med två tal åtskilda av ett kommatecken</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <location filename="../help/programs_help.py" line="40" />
         <source>#!/usr/bin/env python</source>
-        <translation type="unfinished" />
+        <translation>#!/usr/bin/env python</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source>print("237.1,100.4")</source>
-        <translation>skriv ut("237,1,100,4")</translation>
+        <translation>print("237.1,100.4")</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source>Note: In many cases the path to the Python or other language executatable should be provided along with the external program path.  On Windows it is  advised to enclose the paths with quotation marks if there are any spaces, and use forward slashes &amp;#39;/&amp;#39; in the path.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</source>
-        <translation>Obs: I många fall bör sökvägen till Python eller andra körbara språk tillhandahållas tillsammans med den externa programsökvägen. På Windows rekommenderas det att omge sökvägarna med citattecken om det finns mellanslag och använda snedstreck &amp;#39;/&amp;#39; i stigen.
+        <translation>Ofta behöver du ange sökvägen till Python eller en annan tolk utöver sökvägen till det externa programmet. I Windows bör du omge sökvägar som innehåller blanksteg med citattecken och använda snedstreck &amp;#39;/&amp;#39; i sökvägen.
 "C:/Python38-64/python.exe" "c:/scripts/test.py"</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source> Under Output a script can be specified which is called per sample interval with 4 arguments, ET, BT, Background ET and Background BT</source>
-        <translation> Under Output kan ett skript anges som anropas per provintervall med 4 argument, ET, BT, Background ET och Background BT</translation>
+        <translation> Under Utgång kan du ange ett skript som anropas vid varje mätning med fyra argument, ET, BT, bakgrundens ET och bakgrundens BT</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source> the output script also called if Prog is not selected as input source</source>
-        <translation> utgångsskriptet kallas även om Prog inte är vald som ingångskälla</translation>
+        <translation> skriptet anropas även om Prog inte har valts som ingångskälla</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
@@ -7009,33 +7013,33 @@ Artisan kommer att starta programmet varje provperiod. Programutgången måste v
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source>import sys</source>
-        <translation>importera system</translation>
+        <translation>import sys</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source>ET, BT, ETB, BTB = sys.argv[1:]</source>
-        <translation type="unfinished" />
+        <translation>ET, BT, ETB, BTB = sys.argv[1:]</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source>with open("/tmp/out.txt", "w+") as file:</source>
-        <translation>med open("/tmp/out.txt", "w+") som fil:</translation>
+        <translation>with open("/tmp/out.txt", "w+") as file:</translation>
     </message>
     <message>
         <location filename="../help/programs_help.py" line="40" />
         <source>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</source>
-        <translation>file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</translation>
+        <translation>    file.write(f&amp;#39;ET: {ET}, BT: {ET}, ETB: {ETB}, BTB: {BTB};&amp;#39;)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="32" />
         <source>KEYBOARD SHORTCUTS</source>
-        <translation>TANGENTBORDSGENVÄGAR</translation>
+        <translation>KORTKOMMANDON</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="132" />
         <location filename="../help/keyboardshortcuts_help.py" line="35" />
         <source>Keys</source>
-        <translation>Nycklar</translation>
+        <translation>Tangenter</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="36" />
@@ -7045,17 +7049,17 @@ Artisan kommer att starta programmet varje provperiod. Programutgången måste v
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="37" />
         <source>Starts recording</source>
-        <translation>Börjar spela in</translation>
+        <translation>Startar loggningen</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="38" />
         <source>Turns artisan OFF</source>
-        <translation>Stänger AV hantverkaren</translation>
+        <translation>Stänger av Artisan</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="39" />
         <source>Turns artisan ON</source>
-        <translation>Slår PÅ hantverkaren</translation>
+        <translation>Slår på Artisan</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="40" />
@@ -7071,7 +7075,7 @@ När PÅ startar inspelningen</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="41" />
         <source>Change roast event key focus (when Keyboard Shortcuts are ON)</source>
-        <translation>Ändra fokus för tangentbordsgenvägar för roasthändelse (när kortkommandon är PÅ)</translation>
+        <translation>Byt aktiv rostningshändelse (när kortkommandon är på)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="42" />
@@ -7081,7 +7085,7 @@ När PÅ startar inspelningen</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="43" />
         <source>Autosave</source>
-        <translation type="unfinished">Automatisk sparning</translation>
+        <translation>Automatisk sparning</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="44" />
@@ -7091,12 +7095,12 @@ När PÅ startar inspelningen</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="45" />
         <source>Toggle mouse cross lines</source>
-        <translation>Växla musen över linjer</translation>
+        <translation>Visa eller dölj hårkorset</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="46" />
         <source>Toggle auto axis mode between Roast, BBP+Roast and BBP</source>
-        <translation>Växla automatiskt axelläge mellan Roast, BBP+Roast och BBP</translation>
+        <translation>Växla automatiskt axelläge mellan Rostning, BBP+Rostning och BBP</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="47" />
@@ -7172,7 +7176,8 @@ När PÅ startar inspelningen</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="61" />
         <source>Load alarms
 (Expert and Standard modes)</source>
-        <translation>Ladda larm (Expert- och standardlägen)</translation>
+        <translation>Läs in larm
+(expert- och standardläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="62" />
@@ -7185,18 +7190,20 @@ När PÅ startar inspelningen</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="63" />
         <source>Application ScreenShot
 (Expert and Standard modes)</source>
-        <translation>Skärmdump av applikationen (Expert- och standardlägen)</translation>
+        <translation>Skärmbild av programmet
+(expert- och standardläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="64" />
         <source>Desktop ScreenShot
 (Expert and Standard modes)</source>
-        <translation>Skärmdump av skrivbordet (Expert- och standardlägen)</translation>
+        <translation>Skärmbild av skrivbordet
+(expert- och standardläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="65" />
         <source>Quick Special Event Entry.  The keys q,w,e, and r correspond to special events 1,2,3 and 4. The new &lt;value&gt; is established using the ENTER/RETURN key. The last digit can be removed by using the backspace key.</source>
-        <translation>Snabbt inträde till specialevenemang.  Knapparna q,w,e och r motsvarar specialhändelser 1,2,3 och 4. Det nya &lt;värdet&gt; upprättas med ENTER/RETURN-tangenten. Den sista siffran kan tas bort genom att använda backstegstangenten.</translation>
+        <translation>Snabbinmatning av specialhändelser. Tangenterna q, w, e och r motsvarar specialhändelserna 1, 2, 3 och 4. Bekräfta det nya värdet &lt;value&gt; med ENTER/RETURN. Ta bort den sista siffran med backstegstangenten.</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="66" />
@@ -7238,7 +7245,7 @@ När PÅ startar inspelningen</translation>
         <source>⌘+F [Mac]
 CTRL+F [Win]</source>
         <translation>⌘+F [Mac]
-CTRL+F [Vinn]</translation>
+CTRL+F [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="75" />
@@ -7253,7 +7260,7 @@ CTRL+F [Vinn]</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Click on Roast Title</source>
-        <translation>Klicka på Roast-titel</translation>
+        <translation>Klicka på rostningens rubrik</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="98" />
@@ -7279,7 +7286,7 @@ CTRL+F [Vinn]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
         <source>Graph</source>
-        <translation type="unfinished">Graf</translation>
+        <translation>Graf</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="76" />
@@ -7289,17 +7296,17 @@ CTRL+F [Vinn]</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Double click on Roast Title</source>
-        <translation>Dubbelklicka på Roast Title</translation>
+        <translation>Dubbelklicka på rostningens rubrik</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Open the roast on the artisan platform</source>
-        <translation>Öppna steken på hantverksplattformen</translation>
+        <translation>Öppna rostningen på Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="77" />
         <source>Requires an account on the artisan platform</source>
-        <translation>Kräver ett konto på hantverksplattformen</translation>
+        <translation>Kräver ett konto på Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="78" />
@@ -7326,8 +7333,8 @@ CTRL+F [Vinn]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="79" />
         <source>OPTION click on Background Profile Title  [Mac]
 ALT click on Background Profile Title [Win]</source>
-        <translation>ALTERNATIV klicka på Bakgrundsprofiltitel [Mac]
-ALT klicka på Bakgrundsprofiltitel [Win]</translation>
+        <translation>OPTION-klicka på bakgrundsprofilens rubrik [Mac]
+ALT-klicka på bakgrundsprofilens rubrik [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="79" />
@@ -7384,29 +7391,29 @@ Dubbelklicka igen för att zooma in till originalvyn</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Click on artisan account button (when not red)</source>
-        <translation>Klicka på knappen för hantverkarkonto (när den inte är röd)</translation>
+        <translation>Klicka på knappen för Artisan-kontot (när den inte är röd)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="84" />
         <source>Toggle connect/disconnect to the artisan platform</source>
-        <translation>Växla anslutning/koppling till Artisan-plattformen</translation>
+        <translation>Anslut till eller koppla från Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Click on artisan account button (when it is red)</source>
-        <translation>Klicka på knappen för hantverkarkonto (när den är röd)</translation>
+        <translation>Klicka på knappen för Artisan-kontot (när den är röd)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="85" />
         <source>Sync the roast with the artisan platform</source>
-        <translation>Synkronisera stekningen med hantverksplattformen</translation>
+        <translation>Synkronisera rostningen med Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="86" />
         <source>⌘ click on artisan account button [Mac]
 CTRL click on artisan account button [Win]</source>
-        <translation>⌘ klicka på knappen för hantverkskonto [Mac]
-CTRL klicka på knappen för hantverkskonto [Win]</translation>
+        <translation>⌘-klicka på knappen för Artisan-kontot [Mac]
+CTRL-klicka på knappen för Artisan-kontot [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="86" />
@@ -7417,8 +7424,8 @@ CTRL klicka på knappen för hantverkskonto [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="87" />
         <source>OPTION click on artisan account button [Mac]
 ALT click on artisan account button [Win]</source>
-        <translation>ALTERNATIV klicka på knappen för hantverkskonto [Mac]
-ALT klicka på knappen för hantverkskonto [Win]</translation>
+        <translation>OPTION-klicka på knappen för Artisan-kontot [Mac]
+ALT-klicka på knappen för Artisan-kontot [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="87" />
@@ -7429,8 +7436,8 @@ ALT klicka på knappen för hantverkskonto [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="88" />
         <source>⌘+OPTION click on artisan account button [Mac]
 CTRL+ALT click on artisan account button [Win]</source>
-        <translation>⌘+ALTERNATIV klicka på knappen för hantverkskonto [Mac]
-CTRL+ALT klicka på knappen för hantverkskonto [Win]</translation>
+        <translation>⌘+OPTION-klicka på knappen för Artisan-kontot [Mac]
+CTRL+ALT-klicka på knappen för Artisan-kontot [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="88" />
@@ -7441,13 +7448,13 @@ CTRL+ALT klicka på knappen för hantverkskonto [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>OPTION File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Mac]
 ALT File&gt;&gt; New&gt;&gt; &lt;recent-roast&gt; [Win]</source>
-        <translation>ALTERNATIV Arkiv&gt;&gt; Ny&gt;&gt; &lt;recent-roast&gt; [Mac]
-ALT-fil&gt;&gt; Ny&gt;&gt; &lt;recent-roast&gt; [Win]</translation>
+        <translation>OPTION och Arkiv &gt;&gt; Ny &gt;&gt; &lt;recent-roast&gt; [Mac]
+ALT och Arkiv &gt;&gt; Ny &gt;&gt; &lt;recent-roast&gt; [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="89" />
         <source>Sets roast properties to &lt;recent-roast&gt; without starting a new roast</source>
-        <translation>Ställer in rostegenskaper på &lt;recent-roast&gt; utan att starta en ny rost</translation>
+        <translation>Hämtar rostningsegenskaper från &lt;recent-roast&gt; utan att starta en ny rostning</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="90" />
@@ -7479,8 +7486,8 @@ ALT-fil&gt;&gt; Ny&gt;&gt; &lt;recent-roast&gt; [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="92" />
         <source>OPTION click &amp;#39;RESET&amp;#39; Button [Mac]
 ALT click &amp;#39;RESET&amp;#39; Button [Win]</source>
-        <translation>ALTERNATIV klicka på &amp;#39;ÅTERSTÄLL&amp;#39; Knapp [Mac]
-ALT klicka på &amp;#39;RESET&amp;#39; Knapp [Vin]</translation>
+        <translation>OPTION-klicka på &amp;#39;ÅTERSTÄLL&amp;#39; [Mac]
+ALT-klicka på &amp;#39;ÅTERSTÄLL&amp;#39; [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="92" />
@@ -7493,8 +7500,8 @@ ALT klicka på &amp;#39;RESET&amp;#39; Knapp [Vin]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="93" />
         <source>⌘ click &amp;#39;CONTROL&amp;#39; Button [Mac]
 CTRL click &amp;#39;CONTROL&amp;#39; Button [Win]</source>
-        <translation>⌘ klicka på &amp;#39;KONTROLL&amp;#39; Knapp [Mac]
-CTRL klicka på &amp;#39;CONTROL&amp;#39; Knapp [Vin]</translation>
+        <translation>⌘-klicka på &amp;#39;STYRNING&amp;#39; [Mac]
+CTRL-klicka på &amp;#39;STYRNING&amp;#39; [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="93" />
@@ -7530,7 +7537,7 @@ CTRL klicka på &amp;#39;CONTROL&amp;#39; Knapp [Vin]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="99" />
         <location filename="../help/keyboardshortcuts_help.py" line="96" />
         <source>PLUS, MINUS</source>
-        <translation type="unfinished" />
+        <translation>PLUS, MINUS</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="96" />
@@ -7542,7 +7549,7 @@ CTRL klicka på &amp;#39;CONTROL&amp;#39; Knapp [Vin]</translation>
         <source>⌘+PLUS, ⌘+MINUS [Mac]
 CTRL+SHIFT+PLUS, CTRL+MINUS [Win]</source>
         <translation>⌘+PLUS, ⌘+MINUS [Mac]
-CTRL+SHIFT+PLUS, CTRL+MINUS [Vinn]</translation>
+CTRL+SHIFT+PLUS, CTRL+MINUS [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="97" />
@@ -7596,7 +7603,7 @@ CTRL+SHIFT+PLUS, CTRL+MINUS [Vinn]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="102" />
         <location filename="../help/keyboardshortcuts_help.py" line="101" />
         <source>ESC</source>
-        <translation type="unfinished" />
+        <translation>ESC</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="101" />
@@ -7679,8 +7686,8 @@ Tangentbordsgenvägar måste vara avstängda (ENTER)</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="107" />
         <source>OPTION+UP, OPTION+DOWN [Mac]
 PAGEUP,PAGEDOWN [Win]</source>
-        <translation>ALTERNATIV+UPP, ALTERNATIV+NER [Mac]
-PAGEUP,PAGEDOWN [Vinn]</translation>
+        <translation>OPTION+UPP, OPTION+NED [Mac]
+PAGEUP,PAGEDOWN [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="107" />
@@ -7713,7 +7720,8 @@ Tangentbordsgenvägar måste vara inaktiverade (ENTER)</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="109" />
         <source>Simulator
 (Expert mode)</source>
-        <translation>Simulator (Expertläge)</translation>
+        <translation>Simulator
+(expertläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="109" />
@@ -7729,15 +7737,16 @@ Tangentbordsgenvägar måste vara inaktiverade (ENTER)</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>OPTION Tools&gt;&gt;Simulator [Mac]
 ALT Tools&gt;&gt;Simulator [Win]</source>
-        <translation>ALTERNATIV Verktyg &gt;&gt; Simulator [Mac]
-ALT-verktyg &gt;&gt; Simulator [Win]</translation>
+        <translation>OPTION och Verktyg &gt;&gt; Simulator [Mac]
+ALT och Verktyg &gt;&gt; Simulator [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <location filename="../help/keyboardshortcuts_help.py" line="110" />
         <source>Graph/Simulator
 (Expert mode)</source>
-        <translation>Graf/Simulator (Expertläge)</translation>
+        <translation>Graf/simulator
+(expertläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="110" />
@@ -7748,8 +7757,8 @@ ALT-verktyg &gt;&gt; Simulator [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="111" />
         <source>⌘ Tools&gt;&gt;Simulator [Mac]
 CTRL Tools&gt;&gt;Simulator [Win]</source>
-        <translation>⌘ Verktyg &gt;&gt; Simulator [Mac]
-CTRL-verktyg &gt;&gt; Simulator [Win]</translation>
+        <translation>⌘ och Verktyg &gt;&gt; Simulator [Mac]
+CTRL och Verktyg &gt;&gt; Simulator [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="111" />
@@ -7761,7 +7770,7 @@ CTRL-verktyg &gt;&gt; Simulator [Win]</translation>
         <source>⌘+L [Mac]
 CTRL+L [Win]</source>
         <translation>⌘+L [Mac]
-CTRL+L [Vinn]</translation>
+CTRL+L [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="112" />
@@ -7779,8 +7788,8 @@ CTRL+L [Vinn]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>OPTION click Stock [Mac]
 ALT click Stock [Win]</source>
-        <translation>OPTION klicka på Lager [Mac]
-ALT klicka på aktie [Vinn]</translation>
+        <translation>OPTION-klicka på Lager [Mac]
+ALT-klicka på Lager [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="117" />
@@ -7789,12 +7798,12 @@ ALT klicka på aktie [Vinn]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Roast Properties Roast tab</source>
-        <translation>Grillegenskaper Fliken Rost</translation>
+        <translation>Fliken Rostning i Rostningsegenskaper</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="113" />
         <source>Show inventory stock in alternate weight unit from artisan setting (imperial &lt;-&gt; metric)</source>
-        <translation>Visa lager i alternativ viktenhet från hantverksinställning (imperial &lt;-&gt; metrisk)</translation>
+        <translation>Visa lagerbehållningen med omvänd enhetsinställning (brittiskt &lt;-&gt; metriskt) jämfört med inställningen i Artisan</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="113" />
@@ -7805,25 +7814,25 @@ ALT klicka på aktie [Vinn]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>OPTION click  &amp;#39;+&amp;#39;  button [Mac]
 ALT click  &amp;#39;+&amp;#39;  button [Win]</source>
-        <translation>ALTERNATIV klicka på &amp;#39;+&amp;#39; knapp [Mac]
-ALT klicka på &amp;#39;+&amp;#39; knapp [Vinn]</translation>
+        <translation>OPTION-klicka på knappen &amp;#39;+&amp;#39; [Mac]
+ALT-klicka på knappen &amp;#39;+&amp;#39; [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="114" />
         <source>Adds Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole, and Color Ground to the recent roast</source>
-        <translation>Lägger till Weight Roasted, Volume Roasted, Moisture Roasted, ColorWhole och Color Ground till den senaste rosten</translation>
+        <translation>Lägger till vikt, volym och fukthalt efter rostning samt färg på hela bönor och malet kaffe i den senaste rostningen</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>⌘+I [Mac]
 CTRL+I [Win]</source>
         <translation>⌘+I [Mac]
-CTRL+I [Vinn]</translation>
+CTRL+I [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="115" />
         <source>Adds scale weight to Green Weight field (same action as &amp;#39;in&amp;#39; button)</source>
-        <translation>Lägger till vågvikt i fältet grön vikt (samma åtgärd som knappen &amp;#39;in&amp;#39;)</translation>
+        <translation>Lägger till vikten från vågen i fältet för råkaffets vikt (samma funktion som knappen &amp;#39;in&amp;#39;)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="119" />
@@ -7839,19 +7848,19 @@ CTRL+I [Vinn]</translation>
         <source>⌘+O [Mac]
 CTRL+O [Win]</source>
         <translation>⌘+O [Mac]
-CTRL+O [Vinn]</translation>
+CTRL+O [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="116" />
         <source>Adds scale weight to Roasted Weight field (same action as &amp;#39;out&amp;#39; button)</source>
-        <translation>Lägger till vågvikt till fältet Rostad vikt (samma åtgärd som knappen &amp;#39;ut&amp;#39;)</translation>
+        <translation>Lägger till vikten från vågen i fältet för det rostade kaffets vikt (samma funktion som knappen &amp;#39;ut&amp;#39;)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="117" />
         <source>⌘+P [Mac]
 CTRL+P [Win]</source>
         <translation>⌘+P [Mac]
-CTRL+P [Vinn]</translation>
+CTRL+P [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="117" />
@@ -7868,8 +7877,8 @@ CTRL+P [Vinn]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="118" />
         <source>Roast Properties Roast Tab
 Volume Calculator Unit, Green Unit  Weight or Roasted Unit Weight field</source>
-        <translation>Rostegenskaper Roast Tab
-Fältet Volymberäknarenhet, grön enhetsvikt eller rostad enhetsvikt</translation>
+        <translation>Fliken Rostning i Rostningsegenskaper
+Volymräknarens fält för enhet eller enhetsvikt för råkaffe eller rostat kaffe</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="118" />
@@ -7880,8 +7889,8 @@ Fältet Volymberäknarenhet, grön enhetsvikt eller rostad enhetsvikt</translati
         <location filename="../help/keyboardshortcuts_help.py" line="119" />
         <source>Roast Properties Roast tab
 Green Weight  or Roasted Weight field</source>
-        <translation>Grillegenskaper Fliken Rost
-Grön vikt eller rostad vikt fält</translation>
+        <translation>Fliken Rostning i Rostningsegenskaper
+Fältet för råkaffets eller det rostade kaffets vikt</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="119" />
@@ -7893,12 +7902,12 @@ Grön vikt eller rostad vikt fält</translation>
         <source>⌘+C [Mac]
 CTRL+C [Win]</source>
         <translation>⌘+C [Mac]
-CTRL+C [Vinn]</translation>
+CTRL+C [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="120" />
         <source>Roast Properties Data tab</source>
-        <translation>Fliken Data för stekegenskaper</translation>
+        <translation>Fliken Data i Rostningsegenskaper</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="120" />
@@ -7913,19 +7922,19 @@ CTRL+C [Vinn]</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Roast Properties Energy tab</source>
-        <translation>Grillegenskaper Fliken Energi</translation>
+        <translation>Fliken Energi i Rostningsegenskaper</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="121" />
         <source>Toggle &amp;#39;per kg green coffee&amp;#39; result for Batch or Roast</source>
-        <translation>Växla &amp;#39;per kg råkaffe&amp;#39; resultat för Batch eller Roast</translation>
+        <translation>Växla mellan sats och rostning för resultatet &amp;#39;per kg råkaffe&amp;#39;</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="122" />
         <source>OPTION click &amp;#39;Copy Table&amp;#39; Button [Mac]
 ALT click &amp;#39;Copy Table&amp;#39; Button [Win]</source>
-        <translation>ALTERNATIV klicka på &amp;#39;Kopiera tabell&amp;#39; Knapp [Mac]
-ALT klicka på &amp;#39;Kopiera tabell&amp;#39; Knapp [Vin]</translation>
+        <translation>OPTION-klicka på &amp;#39;Kopiera tabell&amp;#39; [Mac]
+ALT-klicka på &amp;#39;Kopiera tabell&amp;#39; [Win]</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="122" />
@@ -7952,12 +7961,12 @@ Endast under inspelning</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Toggle Zoom Follow (automatic panning)</source>
-        <translation>Växla Zoom Följ (automatisk panorering)</translation>
+        <translation>Växla följläge vid zoomning (automatisk panorering)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="123" />
         <source>Zoom action while recording sets Follow ON</source>
-        <translation>Zoomfunktion medan inspelning ställer in Följ PÅ</translation>
+        <translation>När du zoomar under loggningen aktiveras följläget</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="126" />
@@ -7976,7 +7985,7 @@ Håll ned Skift+Alt [Win]</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="124" />
         <source>Skip Settings Load</source>
-        <translation>Hoppa över inställningar Ladda</translation>
+        <translation>Hoppa över inläsningen av inställningar</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="125" />
@@ -8014,7 +8023,7 @@ Håll ned Skift+Alt [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="134" />
         <location filename="../help/keyboardshortcuts_help.py" line="133" />
         <source>File</source>
-        <translation type="unfinished">Arkiv</translation>
+        <translation>Arkiv</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="133" />
@@ -8024,7 +8033,7 @@ Håll ned Skift+Alt [Win]</translation>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="135" />
         <source>Save As...</source>
-        <translation type="unfinished">Spara som...</translation>
+        <translation>Spara som...</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="136" />
@@ -8036,33 +8045,33 @@ Håll ned Skift+Alt [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="138" />
         <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Edit</source>
-        <translation type="unfinished">Redigera</translation>
+        <translation>Redigera</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="137" />
         <source>Cut</source>
-        <translation type="unfinished">Skära</translation>
+        <translation>Klipp ut</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="138" />
         <source>Copy</source>
-        <translation type="unfinished">Kopiera</translation>
+        <translation>Kopiera</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="139" />
         <source>Paste</source>
-        <translation type="unfinished">Klistra</translation>
+        <translation>Klistra in</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="141" />
         <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Roast</source>
-        <translation type="unfinished">Rosta</translation>
+        <translation>Rostning</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="140" />
         <source>Open Roast Properties dialog</source>
-        <translation>Öppna dialogrutan Grillegenskaper</translation>
+        <translation>Öppna dialogrutan Rostningsegenskaper</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="141" />
@@ -8073,7 +8082,8 @@ Håll ned Skift+Alt [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="142" />
         <source>Roast
 (Expert and Standard modes)</source>
-        <translation>Rosta (Expert- och Standardlägen)</translation>
+        <translation>Rostning
+(expert- och standardläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="142" />
@@ -8085,7 +8095,8 @@ Håll ned Skift+Alt [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="143" />
         <source>Config
 (Expert mode)</source>
-        <translation>Konfiguration (Expertläge)</translation>
+        <translation>Konfigurera
+(expertläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="143" />
@@ -8103,7 +8114,8 @@ Håll ned Skift+Alt [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="145" />
         <source>Config
 (Expert and Standard modes)</source>
-        <translation>Konfiguration (Expert- och standardlägen)</translation>
+        <translation>Konfigurera
+(expert- och standardläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="145" />
@@ -8125,7 +8137,8 @@ Håll ned Skift+Alt [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="148" />
         <source>Tools
 (Expert mode)</source>
-        <translation>Verktyg (Expertläge)</translation>
+        <translation>Verktyg
+(expertläge)</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="148" />
@@ -8141,7 +8154,7 @@ Håll ned Skift+Alt [Win]</translation>
         <location filename="../help/keyboardshortcuts_help.py" line="151" />
         <location filename="../help/keyboardshortcuts_help.py" line="150" />
         <source>View</source>
-        <translation type="unfinished">Se</translation>
+        <translation>Visa</translation>
     </message>
     <message>
         <location filename="../help/keyboardshortcuts_help.py" line="150" />
@@ -8161,7 +8174,7 @@ Håll ned Skift+Alt [Win]</translation>
     <message>
         <location filename="../help/transposer_help.py" line="32" />
         <source>TRANSPOSER</source>
-        <translation>TRANSPONERA</translation>
+        <translation>TRANSPONERARE</translation>
     </message>
     <message>
         <location filename="../help/transposer_help.py" line="36" />
@@ -8170,44 +8183,44 @@ Håll ned Skift+Alt [Win]</translation>
 Three different mapping methods are available to compute from the current profile and the given targets a resulting profile. The linear and quadratic mappings are continuous functions while the discrete option is defined stepwise between the given source/target pairs and extended at the borders
 
 Pressing the "Apply" button applies the current computed mapping to the loaded profile for inspection. "Reset" returns to the original profile shape. Leaving the Transposer with "OK" applies the current mapping to the profile. Leaving the Transposer with "Cancel" returns to the unchanged initially loaded profile.</source>
-        <translation>Transposern gör det möjligt att kartlägga den aktuella profilen w.r.t. tids- och temperaturaxeln genom att ställa in måltid och temperatur vid större händelser som gul punkt (DRY END) eller första sprickan (FC START) eller för tidstransformationer även efter målfasernas varaktighet. Temperaturomvandling tillämpas endast på böntemperaturkurvan (BT) medan tidstransformationer tillämpas på hela profilen.
+        <translation>Med transponeraren kan du anpassa profilen i tid och temperatur. Ange tid och temperatur för viktiga händelser, till exempel när bönorna gulnar (DRY END) eller vid första knäppningen (FC START). Du kan också anpassa tiden genom att ange önskad längd på faserna. Temperaturändringar påverkar endast kurvan för böntemperatur (BT). Tidsändringar påverkar hela profilen.
 
-Tre olika kartläggningsmetoder är tillgängliga för att beräkna från den aktuella profilen och de givna målen en resulterande profil. De linjära och kvadratiska mappningarna är kontinuerliga funktioner medan det diskreta alternativet definieras stegvis mellan de givna käll-/målparen och utökas vid gränserna
+Det finns tre metoder för att beräkna den nya profilen utifrån den aktuella profilen och målvärdena. De linjära och kvadratiska avbildningarna är kontinuerliga. Den diskreta avbildningen beräknas stegvis mellan angivna par av ursprungsvärden och målvärden och förlängs vid gränserna.
 
-Genom att trycka på knappen "Apply" appliceras den aktuella beräknade mappningen på den laddade profilen för inspektion. "Återställ" återgår till den ursprungliga profilformen. Om du lämnar Transposern med "OK" tillämpas den aktuella mappningen på profilen. Om du lämnar Transposern med "Cancel" återgår du till den oförändrade initialt laddade profilen.</translation>
+Klicka på ”Tillämpa” för att se hur den beräknade avbildningen påverkar den inlästa profilen. ”Återställ” ger profilen dess ursprungliga form. Välj ”OK” för att avsluta transponeraren och tillämpa ändringarna. Välj ”Avbryt” för att återgå till den ursprungliga profilen utan ändringar.</translation>
     </message>
     <message>
         <location filename="../help/transposer_help.py" line="39" />
         <source>EXAMPLE 1: ADJUST TOTAL ROAST TIME</source>
-        <translation>EXEMPEL 1: JUSTERA TOTAL STEKTID</translation>
+        <translation>EXEMPEL 1: JUSTERA TOTAL ROSTNINGSTID</translation>
     </message>
     <message>
         <location filename="../help/transposer_help.py" line="43" />
         <source>You might want to re-roast a profile, but extended/restricted to a total length of 10:00. 
 
 Load the profile and start the Transposer under Tools. Enter our target roast time of "10:00" minutes into the target DROP field under Time and select "linear" as mapping. Check the resulting times of the main events in the time tables last row, press "Apply" to view the transposed profile in the graph. If you are happy with the result, press "OK" and save the newly generated transposed profile such that you can use it as a template for future roasts.</source>
-        <translation>Du kanske vill rosta en profil igen, men utökas/begränsas till en total längd av 10:00.
+        <translation>Du kanske vill upprepa en rostning men förlänga eller förkorta den till totalt 10:00.
 
-Ladda profilen och starta Transposer under Verktyg. Ange vår målstektid på "10:00" minuter i målet DROP-fältet under Tid och välj "linjär" som mappning. Kontrollera de resulterande tiderna för huvudhändelserna i tidtabellerna sista raden, tryck på "Apply" för att se den transponerade profilen i grafen. Om du är nöjd med resultatet, tryck "OK" och spara den nyligen genererade transponerade profilen så att du kan använda den som mall för framtida stekar.</translation>
+Läs in profilen och välj Transponerare under Verktyg. Ange ”10:00” som måltid för DROP under Tid och välj ”linjär” som avbildning. Kontrollera de nya tiderna för huvudhändelserna på den sista raden i tidtabellen. Klicka på ”Tillämpa” för att visa den transponerade profilen i grafen. Om du är nöjd klickar du på ”OK” och sparar den nya profilen som mall för kommande rostningar.</translation>
     </message>
     <message>
         <location filename="../help/transposer_help.py" line="46" />
         <source>EXAMPLE 2: MAP BETWEEN TWO ROASTING MACHINES</source>
-        <translation>EXEMPEL 2: KARTA MELLAN TVÅ ROSTAMASKINER</translation>
+        <translation>EXEMPEL 2: ANPASSA EN PROFIL TILL EN ANNAN ROSTMASKIN</translation>
     </message>
     <message>
         <location filename="../help/transposer_help.py" line="50" />
         <source>Transpose temperature readings from your smaller machine to your larger machine assuming on your larger machine the DRY and FC START events happen at different temperatures than on your smaller one.
 
 Load the profile recorded on the smaller machine and open the Transposer. Select the linear mapping and put the DRY and FC START target temperatures as observed on your larger machine into the into the corresponding fields under BT. Underneath the table you see the calculated symbolic formula that can be copy-pasted into the BT symbolic formula under Config &gt;&gt; Devices to adjust the computed mapping automatically while roasting on your smaller machine to see the temperature reading as you expect them on the larger machine.</source>
-        <translation>Transponera temperaturavläsningar från din mindre maskin till din större maskin, förutsatt att DRY- och FC START-händelserna på din större maskin inträffar vid andra temperaturer än på din mindre.
+        <translation>Du kan räkna om temperaturvärden från en mindre rostmaskin till en större om DRY och FC START inträffar vid olika temperaturer på maskinerna.
 
-Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj den linjära kartläggningen och lägg in måltemperaturerna för DRY och FC START som observerats på din större maskin i motsvarande fält under BT. Under tabellen ser du den beräknade symboliska formeln som kan kopieras in i BT symboliska formeln under Config &gt;&gt; Enheter för att justera den beräknade kartläggningen automatiskt medan du steker på din mindre maskin för att se temperaturavläsningen som du förväntar dig på den större maskinen .</translation>
+Läs in profilen från den mindre maskinen och öppna transponeraren. Välj linjär avbildning och ange temperaturerna för DRY och FC START på den större maskinen som målvärden i motsvarande fält under BT. Under tabellen visas den beräknade formeln. Kopiera den till fältet för symbolisk BT-formel under Konfigurera &gt;&gt; Enhet för att automatiskt visa de temperaturer du skulle förvänta dig på den större maskinen när du rostar på den mindre.</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="32" />
         <source>EVENT CUSTOM SLIDERS</source>
-        <translation>EVENTS ANPASSADE SLIDER</translation>
+        <translation>ANPASSADE SKJUTREGLAGE FÖR HÄNDELSER</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="39" />
@@ -8219,7 +8232,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/energy_help.py" line="66" />
         <location filename="../help/eventsliders_help.py" line="36" />
         <source>Event</source>
-        <translation type="unfinished">Händelse</translation>
+        <translation>Händelse</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="36" />
@@ -8229,27 +8242,27 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
     <message>
         <location filename="../help/eventsliders_help.py" line="37" />
         <source>Perform an action on the slider release.</source>
-        <translation>Utför en åtgärd på skjutreglagets frigöring.</translation>
+        <translation>Utför en åtgärd när du släpper skjutreglaget.</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="38" />
         <source>Command to perform, depends on the Action type. (&amp;#39;{}&amp;#39; is replaced by the slider value*Factor + Offset)</source>
-        <translation>Kommando att utföra, beror på åtgärdstypen. (&amp;#39;{}&amp;#39; ersätts av skjutreglagets värde*Factor + Offset)</translation>
+        <translation>Kommandot som ska köras beror på åtgärden. &amp;#39;{}&amp;#39; ersätts med reglagets värde multiplicerat med faktorn plus förskjutningen.</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset</source>
-        <translation type="unfinished" />
+        <translation>Förskjutning</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="39" />
         <source>Offset to be added to the Slider value (after scaling by Factor).</source>
-        <translation>Offset som ska läggas till skjutreglagets värde (efter skalning med faktor).</translation>
+        <translation>Värde som läggs till efter att reglagets värde multiplicerats med faktorn.</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="40" />
         <source>Factor</source>
-        <translation type="unfinished">Faktor</translation>
+        <translation>Faktor</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="40" />
@@ -8259,7 +8272,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
     <message>
         <location filename="../help/eventsliders_help.py" line="41" />
         <source>Min</source>
-        <translation type="unfinished" />
+        <translation>Min</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="41" />
@@ -8269,7 +8282,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
     <message>
         <location filename="../help/eventsliders_help.py" line="42" />
         <source>Max</source>
-        <translation type="unfinished" />
+        <translation>Max</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="42" />
@@ -8279,7 +8292,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
     <message>
         <location filename="../help/eventsliders_help.py" line="43" />
         <source>Course</source>
-        <translation>Kurs</translation>
+        <translation>Grovsteg</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="43" />
@@ -8289,13 +8302,13 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
     <message>
         <location filename="../help/eventsliders_help.py" line="44" />
         <source>Should be ticked when the slider&amp;#39;s value is a temperature to allow Artisan to properly scale the value between Centigrade and Fahrenheit.</source>
-        <translation>Bör bockas för när skjutreglagets värde är en temperatur för att Artisan ska kunna skala värdet mellan Celsius och Fahrenheit.</translation>
+        <translation>Markera rutan om reglagets värde är en temperatur så att Artisan kan omvandla värdet mellan Celsius och Fahrenheit.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="64" />
         <location filename="../help/eventsliders_help.py" line="45" />
         <source>Unit</source>
-        <translation type="unfinished">Enhet</translation>
+        <translation>Enhet</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="45" />
@@ -8306,7 +8319,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="108" />
         <location filename="../help/eventsliders_help.py" line="48" />
         <source>COMMANDS</source>
-        <translation>KOMMANDO</translation>
+        <translation>KOMMANDON</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="52" />
@@ -8346,7 +8359,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="116" />
         <location filename="../help/eventsliders_help.py" line="56" />
         <source>Serial Command</source>
-        <translation type="unfinished">Seriekommandot</translation>
+        <translation>Seriekommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="116" />
@@ -8451,7 +8464,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
     <message>
         <location filename="../help/eventsliders_help.py" line="70" />
         <source> </source>
-        <translation type="unfinished" />
+        <translation> </translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="135" />
@@ -8474,7 +8487,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="138" />
         <location filename="../help/eventsliders_help.py" line="73" />
         <source>write 32bit float to two 16bit int registers: MODBUS function 16</source>
-        <translation>skriv 32-bitars flytande till två 16-bitars int-register: MODBUS-funktion 16</translation>
+        <translation>skriv ett 32-bitars flyttal till två 16-bitars heltalsregister med MODBUS-funktion 16</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="139" />
@@ -8492,7 +8505,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="141" />
         <location filename="../help/eventsliders_help.py" line="76" />
         <source>DTA Command</source>
-        <translation type="unfinished">DTA-kommando</translation>
+        <translation>DTA-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="76" />
@@ -8513,7 +8526,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="170" />
         <location filename="../help/eventsliders_help.py" line="78" />
         <source>Hottop Heater</source>
-        <translation type="unfinished">Hottop-värmare</translation>
+        <translation>Hottop-värmare</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="204" />
@@ -8527,7 +8540,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="171" />
         <location filename="../help/eventsliders_help.py" line="79" />
         <source>Hottop Fan</source>
-        <translation type="unfinished">Hottop-fläkt</translation>
+        <translation>Hottop-fläkt</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="205" />
@@ -8541,7 +8554,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="172" />
         <location filename="../help/eventsliders_help.py" line="80" />
         <source>Hottop Command</source>
-        <translation type="unfinished">Hottop-kommando</translation>
+        <translation>Hottop-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="172" />
@@ -8559,7 +8572,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="175" />
         <location filename="../help/eventsliders_help.py" line="82" />
         <source>PWM Command</source>
-        <translation type="unfinished">PWM-kommando</translation>
+        <translation>PWM-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="175" />
@@ -8628,7 +8641,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="186" />
         <location filename="../help/eventsliders_help.py" line="93" />
         <source>VOUT Command</source>
-        <translation type="unfinished">VOUT-kommando</translation>
+        <translation>VOUT-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="93" />
@@ -8657,7 +8670,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="142" />
         <location filename="../help/eventsliders_help.py" line="98" />
         <source>IO Command</source>
-        <translation type="unfinished">IO-kommando</translation>
+        <translation>IO-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="144" />
@@ -8820,7 +8833,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="191" />
         <location filename="../help/eventsliders_help.py" line="124" />
         <source>S7 Command</source>
-        <translation type="unfinished">S7-kommando</translation>
+        <translation>S7-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="191" />
@@ -8869,25 +8882,25 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="203" />
         <location filename="../help/eventsliders_help.py" line="132" />
         <source>write float to S7 DB</source>
-        <translation>skriv flytande till S7 DB</translation>
+        <translation>skriv ett flyttal till ett S7-datablock</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="204" />
         <location filename="../help/eventsliders_help.py" line="133" />
         <source>Aillio R1 Heater</source>
-        <translation type="unfinished">Aillio R1-värmare</translation>
+        <translation>Aillio R1-värmare</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="205" />
         <location filename="../help/eventsliders_help.py" line="134" />
         <source>Aillio R1 Fan</source>
-        <translation type="unfinished">Aillio R1-fläkt</translation>
+        <translation>Aillio R1-fläkt</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="206" />
         <location filename="../help/eventsliders_help.py" line="135" />
         <source>Aillio R1 Drum</source>
-        <translation type="unfinished">Aillio R1 trumma</translation>
+        <translation>Aillio R1-trumma</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="206" />
@@ -8899,7 +8912,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="208" />
         <location filename="../help/eventsliders_help.py" line="136" />
         <source>Artisan Command</source>
-        <translation type="unfinished">Hantverkare</translation>
+        <translation>Artisan-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="210" />
@@ -9007,7 +9020,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="232" />
         <location filename="../help/eventsliders_help.py" line="154" />
         <source>sets the PID lookahead in seconds</source>
-        <translation>ställer in PID-framtidsutsikten på sekunder</translation>
+        <translation>anger PID-regulatorns framförhållning i sekunder</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="233" />
@@ -9037,7 +9050,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="237" />
         <location filename="../help/eventsliders_help.py" line="159" />
         <source>sets the Ramping Event Replay lookahead in seconds</source>
-        <translation>ställer in rampningshändelseåteruppspelningens framtidsutsikter på sekunder</translation>
+        <translation>anger framförhållningen i sekunder vid uppspelning av händelser med ramp</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="238" />
@@ -9067,13 +9080,13 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="242" />
         <location filename="../help/eventsliders_help.py" line="164" />
         <source>sets canvas color to the RGB-hex &lt;color&gt; like #27f1d3</source>
-        <translation>ställer in canvasfärg till RGB-hex &lt;färg&gt; som #27f1d3</translation>
+        <translation>anger ritytans färg med ett hexadecimalt RGB-värde &lt;color&gt;, t.ex. #27f1d3</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="243" />
         <location filename="../help/eventsliders_help.py" line="165" />
         <source>resets canvas color</source>
-        <translation>återställer canvas färg</translation>
+        <translation>återställer ritytans färg</translation>
     </message>
     <message>
         <location filename="../help/eventsliders_help.py" line="166" />
@@ -9132,7 +9145,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="256" />
         <location filename="../help/eventsliders_help.py" line="175" />
         <source>opens the Roast Properties dialog</source>
-        <translation>öppnar dialogrutan Grillegenskaper</translation>
+        <translation>öppnar dialogrutan Rostningsegenskaper</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="257" />
@@ -9156,7 +9169,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="260" />
         <location filename="../help/eventsliders_help.py" line="179" />
         <source>moves the background profile the indicated number of steps towards &lt;direction&gt;, with &lt;direction&gt; one of up, down, left, right</source>
-        <translation>flyttar bakgrundsprofilen det angivna antalet steg mot &lt;riktning&gt;, med &lt;riktning&gt; ett av upp, ner, vänster, höger</translation>
+        <translation>flyttar bakgrundsprofilen det angivna antalet steg i riktningen &lt;direction&gt;. Ange up, down, left eller right för &lt;direction&gt;</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="261" />
@@ -9198,7 +9211,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="277" />
         <location filename="../help/eventsliders_help.py" line="186" />
         <source>RC Command</source>
-        <translation type="unfinished">RC-kommando</translation>
+        <translation>RC-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="277" />
@@ -9263,7 +9276,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="287" />
         <location filename="../help/eventsliders_help.py" line="196" />
         <source>for YOCTOPUCE RC modules: with n an int [0..65000] in us</source>
-        <translation>för YOCTOPUCE RC-moduler: med n an int [0..65000] i oss</translation>
+        <translation>för YOCTOPUCE RC-moduler där n är ett heltal [0..65000] i µs</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="288" />
@@ -9275,7 +9288,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="289" />
         <location filename="../help/eventsliders_help.py" line="198" />
         <source>Stepper Command</source>
-        <translation type="unfinished">Stepper kommando</translation>
+        <translation>Stegmotorkommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="289" />
@@ -9299,7 +9312,7 @@ Ladda profilen inspelad på den mindre maskinen och öppna Transposern. Välj de
         <location filename="../help/eventbuttons_help.py" line="292" />
         <location filename="../help/eventsliders_help.py" line="201" />
         <source>WebSocket Command</source>
-        <translation type="unfinished">WebSocket-kommando</translation>
+        <translation>WebSocket-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="293" />
@@ -9351,7 +9364,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/modbus_help.py" line="39" />
         <source>Dividers 1/10 and 1/100 can be set to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
-        <translation>Dividers 1/10 och 1/100 kan ställas in för att återskapa decimaler av flottörer som transporteras som heltal multiplicerat med 10 eller 100. T.ex. ett värde på 145,2 kan sändas som 1452, vilket omvandlas tillbaka till 145,2 av 1/10-delaren.</translation>
+        <translation>Använd faktorn 1/10 eller 1/100 för att återställa decimalerna i flyttal som överförs som heltal efter multiplikation med 10 eller 100. Värdet 145,2 kan till exempel överföras som 1452. Faktorn 1/10 ger då tillbaka 145,2.</translation>
     </message>
     <message>
         <location filename="../help/s7_help.py" line="39" />
@@ -9465,7 +9478,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="45" />
         <source>Documentation</source>
-        <translation type="unfinished">Dokumentation</translation>
+        <translation>Dokumentation</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="45" />
@@ -9490,7 +9503,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="53" />
         <source>Max buttons per row</source>
-        <translation type="unfinished">Maxknappar per rad</translation>
+        <translation>Max antal knappar per rad</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="53" />
@@ -9500,7 +9513,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="54" />
         <source>Button size</source>
-        <translation type="unfinished">Knappstorlek</translation>
+        <translation>Knappstorlek</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="54" />
@@ -9510,7 +9523,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="55" />
         <source>Color Pattern</source>
-        <translation type="unfinished">Färgmönster</translation>
+        <translation>Färgmönster</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="55" />
@@ -9530,7 +9543,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="57" />
         <source>Tooltips</source>
-        <translation type="unfinished">Verktygstips</translation>
+        <translation>Verktygstips</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="57" />
@@ -9582,7 +9595,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="73" />
         <source>New line character</source>
-        <translation>Ny rad tecken</translation>
+        <translation>Radbrytning</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="74" />
@@ -9642,7 +9655,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="85" />
         <source>STOP (translated, respecting button state)</source>
-        <translation>STOP (översatt, med respekt för knappstatus)</translation>
+        <translation>STOPP (översatt utifrån knappens tillstånd)</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="86" />
@@ -9657,7 +9670,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="88" />
         <source>OPEN (translated)</source>
-        <translation>ÖPPEN (översatt)</translation>
+        <translation>ÖPPNA (översatt)</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="89" />
@@ -9667,7 +9680,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="90" />
         <source>OPEN (translated, respecting button state)</source>
-        <translation>ÖPPEN (översatt, med respekt för knappstatus)</translation>
+        <translation>ÖPPNA (översatt utifrån knappens tillstånd)</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="91" />
@@ -9677,7 +9690,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="92" />
         <source>MANUAL (translated)</source>
-        <translation>MANUAL (översatt)</translation>
+        <translation>MANUELL (översatt)</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="93" />
@@ -9687,22 +9700,22 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="94" />
         <source>MANUAL (translated, respecting button state)</source>
-        <translation>MANUAL (översatt, med respekt för knappstatus)</translation>
+        <translation>MANUELL (översatt utifrån knappens tillstånd)</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="95" />
         <source>STIRRER</source>
-        <translation>RÖRARE</translation>
+        <translation>OMRÖRARE</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="96" />
         <source>FILL</source>
-        <translation>FYLLA</translation>
+        <translation>FYLL</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="97" />
         <source>DISCHARGE</source>
-        <translation>ANSVARSFRIHET</translation>
+        <translation>TÖM</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="98" />
@@ -9712,22 +9725,22 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="99" />
         <source>HEATING</source>
-        <translation type="unfinished">UPPVÄRMNING</translation>
+        <translation>UPPVÄRMNING</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="100" />
         <source>COOLING</source>
-        <translation type="unfinished">KYL</translation>
+        <translation>KYLNING</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="101" />
         <source>FLAP</source>
-        <translation>FLAXA</translation>
+        <translation>LUCKA</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="102" />
         <source>CONTROL</source>
-        <translation type="unfinished">KONTROLLERA</translation>
+        <translation>STYRNING</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="103" />
@@ -9780,7 +9793,7 @@ Funktion 4 (läs indataregister): register 0 till 65535 motsvarande nummer 30000
     <message>
         <location filename="../help/eventbuttons_help.py" line="118" />
         <source>Multiple Event</source>
-        <translation type="unfinished">Flera evenemang</translation>
+        <translation>Flera händelser</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="118" />
@@ -9826,7 +9839,7 @@ Multiplicera alltid med 10 om värde Enhet: 0,1 / ex. 4719:0 slutar värma</tran
     <message>
         <location filename="../help/eventbuttons_help.py" line="173" />
         <source>p-i-d</source>
-        <translation type="unfinished" />
+        <translation>p-i-d</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="173" />
@@ -9861,7 +9874,7 @@ Multiplicera alltid med 10 om värde Enhet: 0,1 / ex. 4719:0 slutar värma</tran
     <message>
         <location filename="../help/eventbuttons_help.py" line="207" />
         <source>Aillio R1 Command</source>
-        <translation type="unfinished">Aillio R1-kommando</translation>
+        <translation>Aillio R1-kommando</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="207" />
@@ -9886,7 +9899,7 @@ Multiplicera alltid med 10 om värde Enhet: 0,1 / ex. 4719:0 slutar värma</tran
     <message>
         <location filename="../help/eventbuttons_help.py" line="224" />
         <source>toggles integral windup prevention</source>
-        <translation>växlar integrerad uppvindningsförebyggande</translation>
+        <translation>slår på eller av skyddet mot integratoruppvridning</translation>
     </message>
     <message>
         <location filename="../help/eventbuttons_help.py" line="225" />
@@ -9983,7 +9996,7 @@ Ingångar med området inställt på den tomma ingången stängs av.</translatio
     <message>
         <location filename="../help/s7_help.py" line="38" />
         <source>Factors 1/10 and 1/100 can be set as dividers to recreate decimals of floats transported as integers multiplied by 10 or 100. Eg. a value of 145.2 might be transmitted as 1452, which is turned back into 145.2 by the 1/10 divider.</source>
-        <translation>Faktorerna 1/10 och 1/100 kan ställas in som dividerare för att återskapa decimaler av flottörer som transporteras som heltal multiplicerade med 10 eller 100. T.ex. ett värde på 145,2 kan sändas som 1452, vilket omvandlas tillbaka till 145,2 av 1/10-delaren.</translation>
+        <translation>Använd faktorn 1/10 eller 1/100 för att återställa decimalerna i flyttal som överförs som heltal efter multiplikation med 10 eller 100. Värdet 145,2 kan till exempel överföras som 1452. Faktorn 1/10 ger då tillbaka 145,2.</translation>
     </message>
     <message>
         <location filename="../help/s7_help.py" line="41" />
@@ -10021,7 +10034,7 @@ Ingångar med området inställt på den tomma ingången stängs av.</translatio
     <message>
         <location filename="../help/eventannotations_help.py" line="36" />
         <source>The value of Event</source>
-        <translation>Värdet av Event</translation>
+        <translation>Händelsens värde</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="43" />
@@ -10048,7 +10061,7 @@ Ingångar med området inställt på den tomma ingången stängs av.</translatio
     <message>
         <location filename="../help/eventannotations_help.py" line="41" />
         <source>The value of the Slider Unit for this Event</source>
-        <translation>Värdet på Slider Unit för denna händelse</translation>
+        <translation>Enheten för händelsens skjutreglage</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="42" />
@@ -10056,8 +10069,8 @@ Ingångar med området inställt på den tomma ingången stängs av.</translatio
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
         <translation>Antal sekunder före eller efter CHARGE
-Innan CHARGE visar negativt
-Visar &amp;#39;*&amp;#39; när ingen CHARGE-händelse existerar</translation>
+Negativt värde före CHARGE
+Visar &amp;#39;*&amp;#39; om CHARGE saknas</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="43" />
@@ -10065,8 +10078,8 @@ Visar &amp;#39;*&amp;#39; när ingen CHARGE-händelse existerar</translation>
 Before CHARGE shows negative 
 Displays &amp;#39;*&amp;#39; when no CHARGE event exists</source>
         <translation>Tid före eller efter CHARGE i min:sek
-Innan CHARGE visar negativt
-Visar &amp;#39;*&amp;#39; när ingen CHARGE-händelse existerar</translation>
+Negativt värde före CHARGE
+Visar &amp;#39;*&amp;#39; om CHARGE saknas</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="44" />
@@ -10097,9 +10110,9 @@ Best used inside single quotes or back ticks (see notes below)
 Positive value only 
 Displays &amp;#39;*&amp;#39; after FCs or when no FCs event exists</source>
         <translation>Antal sekunder före FCs
-Bäst att användas inom enstaka citattecken eller baksteg (se anteckningar nedan)
-Endast positivt värde
-Visar &amp;#39;*&amp;#39; efter FCs eller när ingen FCs-händelse existerar</translation>
+Använd helst inom enkla citattecken eller grava accenter (se nedan)
+Endast positiva värden
+Visar &amp;#39;*&amp;#39; efter FCs eller om FCs saknas</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="47" />
@@ -10108,9 +10121,9 @@ Best used inside single quotes or back ticks (see notes below)
 Positive value only 
 Displays &amp;#39;*&amp;#39; after FCs or when no FCs event exists</source>
         <translation>Tid före FCs i min:sek
-Bäst att användas inom enstaka citattecken eller baksteg (se anteckningar nedan)
-Endast positivt värde
-Visar &amp;#39;*&amp;#39; efter FCs eller när ingen FCs-händelse existerar</translation>
+Använd helst inom enkla citattecken eller grava accenter (se nedan)
+Endast positiva värden
+Visar &amp;#39;*&amp;#39; efter FCs eller om FCs saknas</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="48" />
@@ -10153,7 +10166,7 @@ Visar &amp;#39;--&amp;#39; när RoR-värdet inte är tillgängligt.</translation
         <source>RoR units
 Shorthand for &amp;#39;~deg~mode/min&amp;#39;</source>
         <translation>RoR-enheter
-Stenografi för &amp;#39;~deg~läge/min&amp;#39;</translation>
+Kortform för &amp;#39;~deg~mode/min&amp;#39;</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="55" />
@@ -10172,12 +10185,12 @@ Fältet är dolt när RoR-värdet inte är tillgängligt.</translation>
     <message>
         <location filename="../help/eventannotations_help.py" line="57" />
         <source>Quote symbol</source>
-        <translation>Citat symbol</translation>
+        <translation>Dubbelt citattecken</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="58" />
         <source>Single quote symbol</source>
-        <translation>Enstaka citat symbol</translation>
+        <translation>Enkelt citattecken</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="141" />
@@ -10200,52 +10213,52 @@ För en sensorisk milstolpe (se anmärkningar ovan) motsvarar värdet 50 aromen 
     <message>
         <location filename="../help/eventannotations_help.py" line="68" />
         <source>Displays</source>
-        <translation>Displayer</translation>
+        <translation>Visar</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas ~E @~Y2~degmode</source>
-        <translation>Gas ~E @~Y2~gradersläge</translation>
+        <translation>Gas ~E @~Y2~degmode</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="69" />
         <source>Gas 50 @340°F</source>
-        <translation>Gas 50 @ 175°C</translation>
+        <translation>Gas 50 @340°F</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas ~E% @~Y2~mode</source>
-        <translation>Gas ~E% @~Y2~läge</translation>
+        <translation>Gas ~E% @~Y2~mode</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="70" />
         <source>Gas 50% @340F</source>
-        <translation>Gas 50 % @340F</translation>
+        <translation>Gas 50% @340F</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas ~E/10kPh @~Y2~mode</source>
-        <translation>Gas ~E/10kPh @~Y2~läge</translation>
+        <translation>Gas ~E/10kPh @~Y2~mode</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="71" />
         <source>Gas 5.0kPh @340F</source>
-        <translation>Gas 5,0 kPh @ 340F</translation>
+        <translation>Gas 5.0kPh @340F</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas ~E/10kPh @~Y2~mode and ~R2~degmin</source>
-        <translation>Gas ~E/10kPh @~Y2~läge och ~R2~degmin</translation>
+        <translation>Gas ~E/10kPh @~Y2~mode och ~R2~degmin</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="72" />
         <source>Gas 5.0kPh @340F and 32.8°F/min</source>
-        <translation>Gas 5,0 kPh @340F och 32,8°F/min</translation>
+        <translation>Gas 5.0kPh @340F och 32.8°F/min</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="73" />
         <source>Gas ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</source>
-        <translation>Gas ~E% '@~Y2 ~degmode'"@~DTR% DTR"</translation>
+        <translation>Gas ~E% &amp;#39;@~Y2 ~degmode&amp;#39;"@~DTR% DTR"</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="73" />
@@ -10254,10 +10267,10 @@ Gas 50% @340 °F
 
 After FCs:
 Gas 50% @12% DTR</source>
-        <translation>Före FC:er:
-Gas 50 % @340 °F
+        <translation>Före FCs:
+Gas 50% @340 °F
 
-Efter FC:er:
+Efter FCs:
 Gas 50% @12% DTR</translation>
     </message>
     <message>
@@ -10276,23 +10289,23 @@ Gas 50% @340 °F, 50 sec before FCs
 After FCs:
 Gas 50% @12% DTR</source>
         <translation>Mer än 90 sekunder före FCs:
-Gas 50 % @340 °F
+Gas 50% @340 °F
 
 Mindre än 90 sekunder före FCs:
-Gas 50 % @340 °F, 50 sekunder före FCs
+Gas 50% @340 °F, 50 sek före FCs
 
-Efter FC:er:
+Efter FCs:
 Gas 50% @12% DTR</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="75" />
         <source>{20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} @~Y2~degmode</source>
-        <translation>{20Färskklippt gräs|50Hö|80Bakning Bröd|100A Point} @~Y2~degmode</translation>
+        <translation>{20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} @~Y2~degmode</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="75" />
         <source>Hay @340 °F</source>
-        <translation>Hö vid 340 °F</translation>
+        <translation>Hay @340 °F</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="78" />
@@ -10317,17 +10330,17 @@ Gas 50% @12% DTR</translation>
     <message>
         <location filename="../help/eventannotations_help.py" line="85" />
         <source>Anything between back ticks ` will show only within 90 seconds before FCs. Example: `~E1 `FCs~dFCs sec`</source>
-        <translation>Allt mellan bakre markeringar visas endast inom 90 sekunder före FCs. Exempel: `~E1 `FCs~dFCs sec`</translation>
+        <translation>Text mellan grava accenter ` visas endast under de sista 90 sekunderna före FCs. Exempel: `~E1 `FCs~dFCs sec`</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="86" />
         <source>When combining back ticks with single or double quotes the back ticks should be inside the quotes.</source>
-        <translation>När du kombinerar bakre tick med enkla eller dubbla citattecken ska de bakre tickarna vara innanför citattecken.</translation>
+        <translation>Om du kombinerar grava accenter med enkla eller dubbla citattecken ska accenterna stå innanför citattecknen.</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="87" />
         <source>Background event annotations can be seen during a roast when &amp;#39;Annotations&amp;#39; is checked in the Profile Background window.</source>
-        <translation>Bakgrundshändelsekommentarer kan ses under en stekning när &amp;#39;Annotationer&amp;#39; är markerat i fönstret Profilbakgrund.</translation>
+        <translation>Markera &amp;#39;Kommentarer&amp;#39; i fönstret för bakgrundsprofilen om du vill se kommentarer för bakgrundshändelser under rostningen.</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="88" />
@@ -10346,12 +10359,12 @@ This form of annotation must be enclosed in curly brackets &amp;#39;{}&amp;#39;.
 {~E|20Fresh Cut Grass|50Hay|80Baking Bread|100A Point} 
 
 Note that if the event value  does not match any value in the Annotation definition a blank string will be returned.  In the example above an event value of 30 will return a blank string.  The easiest way to ensure these values match is to use Custom Buttons to for the Event.</source>
-        <translation>En annan typ av anteckningar gör det möjligt att ersätta en händelses numeriska värde med en textsträng, känd som ett nominellt värde. Ett exempel där detta kan vara användbart är när en händelse används för att registrera sensoriska milstolpar. Värdet 20 kan användas för &amp;#39;Färskklippt gräs&amp;#39; arom, 50 för &amp;#39;Hay&amp;#39;, 80 för &amp;#39;Baking Bread&amp;#39; och 100 för att representera &amp;#39;A Point&amp;#39;.
+        <translation>Du kan ersätta en händelses numeriska värde med text i en kommentar. Det är användbart när du registrerar hur doften förändras under rostningen. I exemplet står 20 för nyklippt gräs (&amp;#39;Fresh Cut Grass&amp;#39;), 50 för hö (&amp;#39;Hay&amp;#39;), 80 för nybakat bröd (&amp;#39;Baking Bread&amp;#39;) och 100 för &amp;#39;A Point&amp;#39;.
 
-Denna form av anteckning måste omges av parenteser &amp;#39;{}&amp;#39;. Poster är numeriska värden omedelbart följt av deras nominella representationstext. Poster separeras av den vertikala stapeln &amp;#39;|&amp;#39;. Följande anteckningssträng implementerar detta exempel.
-{~E|20Färskklippt gräs|50Hö|80Bakning av bröd|100A Point}
+Omge kommentaren med klammerparenteser &amp;#39;{}&amp;#39;. Skriv varje tal direkt följt av den text som ska visas. Skilj posterna åt med lodstreck &amp;#39;|&amp;#39;. Så här ser det ut i exemplet.
+{~E|20Fresh Cut Grass|50Hay|80Baking Bread|100A Point}
 
-Observera att om händelsevärdet inte matchar något värde i anteckningsdefinitionen kommer en tom sträng att returneras. I exemplet ovan kommer ett händelsevärde på 30 att returnera en tom sträng. Det enklaste sättet att säkerställa att dessa värden matchar är att använda anpassade knappar till för evenemanget.</translation>
+Om händelsens värde saknas i kommentaren returneras en tom sträng. I exemplet ovan ger värdet 30 en tom sträng. Använd gärna anpassade knappar för händelsen så att värdena stämmer överens.</translation>
     </message>
     <message>
         <location filename="../help/eventannotations_help.py" line="90" />
@@ -10370,11 +10383,11 @@ Observera att om händelsevärdet inte matchar något värde i anteckningsdefini
 Note that pre-heating and roaster cooling energy values are applied to the first roast of a roasting session.  Between batch energies are applied to every roast except the first.  Tick the "Between batches after Pre-Heating box to apply the between batch value to the first roast.
 
 Follow the steps below to set the energy inputs for the roast machine and afterburner.</source>
-        <translation>Fliken Energi visar en steks energiförbrukning. CO2-utsläpp beräknas också för att övervaka effekten av rostningen. Inställningar måste göras för varje energibelastning. Laster är huvudbrännare, motorer och fläktar, och en efterbrännare om en sådan används. Energin som används för förvärmning, mellan batch- och rosterkylningsprotokollen ingår i beräkningarna, och inställningar är tillgängliga för dem också.
+        <translation>Fliken Energi visar energiförbrukningen vid en rostning. Artisan beräknar även CO2-utsläppen. Ange inställningar för varje last, till exempel huvudbrännare, motorer, fläktar och eventuell efterbrännare. I beräkningarna ingår också energi för förvärmning, tiden mellan satser och kylning av rosten. Även dessa värden kan ställas in.
 
-Observera att energivärdena för förvärmning och rostningskylning tillämpas på den första stekningen av en stekning. Mellan batch-energier appliceras på varje stekning utom den första. Markera rutan "Mellan satser efter förvärmning" för att tillämpa värdet mellan satser på den första stekningen.
+Energin för förvärmning och kylning av rosten räknas till den första satsen vid varje rostningstillfälle. Energin mellan satser räknas till varje sats utom den första. Markera ”Mellan satser efter förvärmning” om du vill räkna med värdet även för den första satsen.
 
-Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och efterbrännaren.</translation>
+Följ stegen nedan för att ange hur mycket energi som tillförs rosten och efterbrännaren.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="36" />
@@ -10384,7 +10397,7 @@ Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och 
     <message>
         <location filename="../help/energy_help.py" line="40" />
         <source>Once you set up the Loads sub-tab and the Protocols sub-tab, it is a good idea to click "Save Defaults" on both  sub-tabs (they are saved separately).  When loading a profile with existing energy values, the profile settings will be read and will overwrite the values on the Loads and Profiles sub-tabs.  Having them saved as defaults allow for them to be quickly restored by clicking "Restore Defaults" on each sub-tab.</source>
-        <translation>När du väl har ställt in underfliken Laddar och underfliken Protokoll är det en bra idé att klicka på "Spara standardinställningar" på båda underflikarna (de sparas separat). När du laddar en profil med befintliga energivärden kommer profilinställningarna att läsas och kommer att skriva över värdena på underflikarna Laster och Profiler. Att ha dem sparade som standard gör att de snabbt kan återställas genom att klicka på "Återställ standardvärden" på varje underflik.</translation>
+        <translation>Klicka gärna på ”Spara som standard” på båda underflikarna Laster och Protokoll när du är klar med inställningarna. De sparas var för sig. Om du läser in en profil som redan innehåller energivärden skrivs inställningarna på dessa underflikar över. Du kan då snabbt återställa dina sparade värden med ”Återställ standardinställningar” på respektive underflik.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="43" />
@@ -10394,12 +10407,12 @@ Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och 
     <message>
         <location filename="../help/energy_help.py" line="47" />
         <source>This sub-tab shows a detailed table of the energy consumption and CO2 production data for the roast.  The values in this table are based on current Profile and the settings made on the Loads and Protocols sub-tabs.  Columns may be sorted by clicking on the column title.  To return to original sort click on the &amp;#39;Kind&amp;#39; column title.</source>
-        <translation>Den här underfliken visar en detaljerad tabell över energiförbrukningen och CO2-produktionsdata för steken. Värdena i den här tabellen är baserade på aktuell profil och inställningarna som gjorts på underflikarna Laster och Protokoll. Kolumner kan sorteras genom att klicka på kolumnrubriken. För att återgå till ursprunglig sortering klicka på &amp;#39;Snäll&amp;#39; kolumntitel.</translation>
+        <translation>Här visas en detaljerad tabell över rostningens energiförbrukning och CO2-utsläpp. Värdena bygger på den aktuella profilen och inställningarna på underflikarna Laster och Protokoll. Klicka på en kolumnrubrik för att sortera tabellen. Klicka på rubriken &amp;#39;Slag&amp;#39; för att återgå till den ursprungliga ordningen.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="51" />
         <source>Results in</source>
-        <translation type="unfinished">Resulterar i</translation>
+        <translation>Resulterar i</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="51" />
@@ -10409,12 +10422,12 @@ Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och 
     <message>
         <location filename="../help/energy_help.py" line="54" />
         <source>2. Loads Sub-Tab</source>
-        <translation>2. Laddar underfliken</translation>
+        <translation>2. Underfliken Laster</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="58" />
         <source>Begin by making entries on the Loads sub-tab  to define the sources of energy used by this roast. It might be a good idea to save those settings as defaults to be used to calculate the energy consumption of future roasts</source>
-        <translation>Börja med att ange på underfliken Laster för att definiera energikällorna som används av denna stek. Det kan vara en bra idé att spara dessa inställningar som standard för att användas för att beräkna energiförbrukningen för framtida stekar</translation>
+        <translation>Ange de energikällor som används för rostningen på underfliken Laster. Spara gärna inställningarna som standard för att kunna beräkna energiförbrukningen vid kommande rostningar.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="58" />
@@ -10424,7 +10437,7 @@ Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och 
     <message>
         <location filename="../help/energy_help.py" line="58" />
         <source>Loads are assumed to run continuously. Variable loads, such as the main burner setting, can be recorded in Artisan using one of the four special events.  The settings can be captured from a button, slider or in some cases read directly from the roaster.  The load setup allows linking a load to one of these events.  The energy calculator will then determine the setting percentage and the duration of the setting to calculate the energy consumed.</source>
-        <translation>Laster antas löpa kontinuerligt. Variabel belastning, såsom huvudbrännarens inställning, kan spelas in i Artisan med hjälp av en av de fyra speciella händelserna. Inställningarna kan hämtas från en knapp, skjutreglage eller i vissa fall läsas direkt från stekaren. Laddningsinställningen tillåter länkning av en last till en av dessa händelser. Energiberäknaren bestämmer sedan inställningsprocenten och varaktigheten för inställningen för att beräkna den förbrukade energin.</translation>
+        <translation>Lasterna antas vara i kontinuerlig drift. För varierande laster, till exempel huvudbrännaren, kan du registrera inställningen i Artisan med någon av de fyra specialhändelserna. Värdet kan komma från en knapp, ett skjutreglage eller i vissa fall direkt från rosten. Koppla lasten till en sådan händelse i inställningarna. Energikalkylatorn beräknar då förbrukningen utifrån varje inställnings procentvärde och varaktighet.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="58" />
@@ -10449,7 +10462,7 @@ Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och 
     <message>
         <location filename="../help/energy_help.py" line="62" />
         <source>Label</source>
-        <translation type="unfinished">Märka</translation>
+        <translation>Etikett</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="62" />
@@ -10459,12 +10472,12 @@ Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och 
     <message>
         <location filename="../help/energy_help.py" line="63" />
         <source>Rating</source>
-        <translation type="unfinished">Betyg</translation>
+        <translation>Märkeffekt</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="63" />
         <source>This is the power rating of the load.  Choose the units in the next column.</source>
-        <translation>Detta är lastens effektklassificering. Välj enheterna i nästa kolumn.</translation>
+        <translation>Lastens märkeffekt. Välj enhet i nästa kolumn.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="64" />
@@ -10486,14 +10499,14 @@ Följ stegen nedan för att ställa in energitillförseln för stekmaskinen och 
         <source>Special Events are often used to record load settings, such as a burner setting, in the roast profile.  Select the Event that corresponds to the load setting here.  
 
 When blank the load is assumed to be at a constant setting, which is the percent &amp;#39;Value 100%&amp;#39; multiplied by the rating.  A 10 kW load at &amp;#39;100% Value&amp;#39;= 60 would thus be 10 kW * 60% = 6 kW. Continuous loads are typically motors and blowers and the afterburner.</source>
-        <translation>Särskilda händelser används ofta för att registrera belastningsinställningar, såsom en brännarinställning, i stekprofilen. Välj den händelse som motsvarar belastningsinställningen här.
+        <translation>Specialhändelser används ofta för att registrera en lasts inställning i rostningsprofilen, till exempel brännarens effektläge. Välj den händelse som motsvarar lastens inställning.
 
-När tom antas lasten vara på en konstant inställning, vilket är procenten &amp;#39;Värde 100%&amp;#39; multiplicerat med betyget. En 10 kW belastning vid &amp;#39;100 % Value&amp;#39;= 60 skulle alltså vara 10 kW * 60 % = 6 kW. Kontinuerliga belastningar är vanligtvis motorer och fläktar och efterbrännaren.</translation>
+Om fältet är tomt antas lasten vara konstant. Effekten beräknas då som märkeffekten multiplicerad med procentvärdet i &amp;#39;Värde 100 %&amp;#39;. En last på 10 kW med &amp;#39;Värde 100 %&amp;#39; satt till 60 ger alltså 10 kW × 60 % = 6 kW. Motorer, fläktar och efterbrännare är typiska exempel på kontinuerliga laster.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="67" />
         <source>Pressure %</source>
-        <translation type="unfinished">Tryck%</translation>
+        <translation>Tryck %</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="67" />
@@ -10538,7 +10551,7 @@ När tom antas lasten vara på en konstant inställning, vilket är procenten &a
     <message>
         <location filename="../help/energy_help.py" line="71" />
         <source>The energy unit for the data read from the Extra Device.</source>
-        <translation>Energienheten för data som läses från Extra Device.</translation>
+        <translation>Energienheten för data som läses från extraenheten.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="72" />
@@ -10621,17 +10634,17 @@ När tom antas lasten vara på en konstant inställning, vilket är procenten &a
     <message>
         <location filename="../help/energy_help.py" line="84" />
         <source>To use the Artisan energy measurement feature you will need to record one or more profiles that include the protocol of interest.  For example, to measure the Pre-Heating energy, START recording when the roaster is turned on.  Let Artisan record the entire pre-heating procedure.  At the end of the pre-heating you can either STOP recording the profile or go forward with the roast.  The CHARGE event will mark the end of pre-heating when Artisan measures the pre-heat energy.  Similarly a Between Batches protocol can be recorded with START followed by a normal roast.  A Cooling protocol would be captured by not turning the Artisan recording OFF until the roaster is fully cooled.</source>
-        <translation>För att använda Artisans energimätningsfunktion måste du spela in en eller flera profiler som inkluderar protokollet av intresse. För att till exempel mäta förvärmningsenergin, STARTA inspelningen när grillen är påslagen. Låt Artisan spela in hela förvärmningsproceduren. I slutet av förvärmningen kan du antingen STOPPA registreringen av profilen eller gå vidare med stekningen. CHARGE-händelsen kommer att markera slutet på förvärmningen när Artisan mäter förvärmningsenergin. På liknande sätt kan ett Between Batches-protokoll spelas in med START följt av en normal stekning. Ett kylningsprotokoll skulle fångas genom att inte stänga av Artisan-inspelningen förrän grillen är helt kyld.</translation>
+        <translation>För att mäta energi i Artisan behöver du logga en eller flera profiler där det aktuella protokollet ingår. Om du till exempel vill mäta energiförbrukningen vid förvärmning trycker du på START när du slår på rosten. Låt Artisan logga hela förvärmningen. Därefter kan du stoppa loggningen eller fortsätta med rostningen. Händelsen CHARGE markerar slutet på förvärmningen vid energimätningen. På motsvarande sätt kan du logga tiden mellan satser genom att trycka på START och sedan rosta som vanligt. För att logga kylningen låter du loggningen i Artisan vara på tills rosten har svalnat helt.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="84" />
         <source>The Artisan measurements for Pre-Heating and Between Batches are made from the start of the profile until CHARGE.  If there is no CHARGE event the measurement is from the start to the end of profile.  The values measured for Pre-Heating and Between Batches are the same.  Be sure you do not use the same profile to enter both values.  The Cooling energy is measured from DROP to the end of the profile.  If there is no DROP event the measurement begins at CHARGE.  If there is no CHARGE event the measurement is from the start to the end of the profile.</source>
-        <translation>Artisan-mätningarna för förvärmning och mellan partier görs från början av profilen tills CHARGE. Om det inte finns någon CHARGE-händelse är mätningen från början till slutet av profilen. Värdena som mäts för förvärmning och mellan batcher är desamma. Se till att du inte använder samma profil för att ange båda värdena. Kylenergin mäts från DROP till slutet av profilen. Om det inte finns någon DROP-händelse börjar mätningen vid CHARGE. Om det inte finns någon CHARGE-händelse är mätningen från början till slutet av profilen.</translation>
+        <translation>Artisan mäter energin för förvärmning och tiden mellan satser från profilens början fram till CHARGE. Saknas CHARGE omfattar mätningen hela profilen. Mätvärdena för förvärmning och tiden mellan satser blir alltså desamma för en och samma profil. Använd därför olika profiler för de två värdena. Kylenergin mäts från DROP till profilens slut. Saknas DROP börjar mätningen vid CHARGE. Saknas även CHARGE omfattar mätningen hela profilen.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="88" />
         <source>Pre-Heating</source>
-        <translation type="unfinished">Förvärmning</translation>
+        <translation>Förvärmning</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="88" />
@@ -10645,21 +10658,21 @@ Förvärmningsenergi appliceras endast på den första satsen av en rostning.</t
     <message>
         <location filename="../help/energy_help.py" line="89" />
         <source>Between Batches</source>
-        <translation type="unfinished">Mellan partier</translation>
+        <translation>Mellan satser</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="89" />
         <source>This row sets the values for between batches protocol for the roasting session.  Percentage or measured values may be entered for each burner.  When a percentage is used the Duration field must be set.
 
 Between Batches energy is applied to each batch of the roasting session, except the first batch.  Tick the &amp;#39;Between Batches after Pre-Heating&amp;#39; box to apply Between Batches energies to the first batch of the session too.</source>
-        <translation>Den här raden ställer in värdena för protokollet mellan satser för steksessionen. Procentuella eller uppmätta värden kan anges för varje brännare. När en procentsats används måste fältet Varaktighet ställas in.
+        <translation>På den här raden anger du värden för protokollet mellan satser. För varje brännare kan du ange ett procentvärde eller ett uppmätt värde. Om du anger ett procentvärde måste du också fylla i fältet Varaktighet.
 
-Between Batches energi appliceras på varje sats av rostningssessionen, förutom den första satsen. Kryssa för &amp;#39;Mellan batcher efter förvärmning&amp;#39; box för att applicera Between Batches-energier på den första omgången av sessionen.</translation>
+Energin mellan satser räknas till varje sats utom den första vid ett rostningstillfälle. Markera &amp;#39;Mellan satser efter förvärmning&amp;#39; om den ska räknas med även för den första satsen.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="90" />
         <source>Cooling</source>
-        <translation type="unfinished">Kyl</translation>
+        <translation>Kylning</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="90" />
@@ -10673,7 +10686,7 @@ Förvärmningsenergi appliceras endast på den första satsen av en rostning.</t
     <message>
         <location filename="../help/energy_help.py" line="91" />
         <source>Duration</source>
-        <translation type="unfinished">Varaktighet</translation>
+        <translation>Varaktighet</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="91" />
@@ -10683,7 +10696,7 @@ Förvärmningsenergi appliceras endast på den första satsen av en rostning.</t
     <message>
         <location filename="../help/energy_help.py" line="92" />
         <source>Measured Energy or Output %</source>
-        <translation type="unfinished">Uppmätt energi eller effekt%</translation>
+        <translation>Uppmätt energi eller effekt i %</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="92" />
@@ -10703,12 +10716,12 @@ Förvärmningsenergi appliceras endast på den första satsen av en rostning.</t
     <message>
         <location filename="../help/energy_help.py" line="94" />
         <source>Between Batches after Pre-Heating</source>
-        <translation type="unfinished">Mellan partier efter förvärmning</translation>
+        <translation>Mellan satser efter förvärmning</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="94" />
         <source>This box should be ticked when a Between Batches protocol run is done after the Pre-heating and before the roast.</source>
-        <translation>Denna ruta ska vara kryssad när en protokollkörning mellan batches görs efter förvärmningen och före stekningen.</translation>
+        <translation>Markera rutan om du kör protokollet för tiden mellan satser efter förvärmningen och före rostningen.</translation>
     </message>
     <message>
         <location filename="../help/energy_help.py" line="95" />
@@ -10718,7 +10731,7 @@ Förvärmningsenergi appliceras endast på den första satsen av en rostning.</t
     <message>
         <location filename="../help/autosave_help.py" line="32" />
         <source>AUTOSAVE DIALOG</source>
-        <translation>AUTOSPARA DIALOG</translation>
+        <translation>DIALOGRUTA FÖR AUTOMATISKT SPARANDE</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="35" />
@@ -10728,29 +10741,29 @@ Förvärmningsenergi appliceras endast på den första satsen av en rostning.</t
     <message>
         <location filename="../help/autosave_help.py" line="36" />
         <source>Autosave [a]</source>
-        <translation type="unfinished">Spara automatiskt [a]</translation>
+        <translation>Spara automatiskt [a]</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="36" />
         <source>Turn Autosave ON or OFF.  When sampling, the keyboard &amp;#39;a&amp;#39; will save the profile at that moment.
 NOTE: Files with the same file name will be silently overwritten.  Use ~currdatetime in the file name prefix to get unique file names.</source>
-        <translation>Slå PÅ eller AV Autospara. Vid sampling är tangentbordet &amp;#39;a&amp;#39; kommer att spara profilen i det ögonblicket.
-OBS! Filer med samma filnamn skrivs över tyst. Använd ~currdatetime i filnamnsprefixet för att få unika filnamn.</translation>
+        <translation>Slå på eller av automatiskt sparande. Tryck på &amp;#39;a&amp;#39; under mätningen för att spara profilen direkt.
+OBS! Filer med samma namn skrivs över utan förvarning. Använd ~currdatetime i filnamnets prefix för att få unika filnamn.</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="37" />
         <source>Add to recent file list</source>
-        <translation type="unfinished">Lägg till i den senaste fillistan</translation>
+        <translation>Lägg till i listan över senaste filer</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="37" />
         <source>When checked, Autosaved files will be added to the Files&gt;&gt; Open Recent files list.</source>
-        <translation>När det är markerat läggs automatiskt sparade filer till i listan Filer&gt;&gt; Öppna senaste filer.</translation>
+        <translation>Om rutan är markerad visas automatiskt sparade filer under Arkiv &gt;&gt; Öppna senaste.</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="38" />
         <source>File Name Prefix</source>
-        <translation type="unfinished">Prefix för filnamn</translation>
+        <translation>Prefix för filnamn</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="38" />
@@ -10760,20 +10773,20 @@ OBS! Filer med samma filnamn skrivs över tyst. Använd ~currdatetime i filnamns
     <message>
         <location filename="../help/autosave_help.py" line="39" />
         <source>Preview:</source>
-        <translation type="unfinished">Förhandsvisning:</translation>
+        <translation>Förhandsvisning:</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="39" />
         <source>Shows an example of the file name based on the File Name Prefix field.
 A &amp;#39;While Recording:&amp;#39; example will also be shown if the file name will be different when the scope is sampling.</source>
-        <translation>Visar ett exempel på filnamnet baserat på fältet Filnamnsprefix.
-A &amp;#39;Medan inspelning:&amp;#39; exemplet kommer också att visas om filnamnet kommer att vara annorlunda när omfattningen sampling.</translation>
+        <translation>Visar ett exempel på filnamn utifrån fältet Prefix för filnamn.
+Om filnamnet ändras vid loggning visas även ett exempel under &amp;#39;Under loggning:&amp;#39;.</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="42" />
         <location filename="../help/autosave_help.py" line="40" />
         <source>Path</source>
-        <translation type="unfinished">Väg</translation>
+        <translation>Sökväg</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="40" />
@@ -10798,17 +10811,17 @@ A &amp;#39;Medan inspelning:&amp;#39; exemplet kommer också att visas om filnam
     <message>
         <location filename="../help/autosave_help.py" line="45" />
         <source>AUTOSAVE FIELDS</source>
-        <translation>AUTOSPAR FÄLT</translation>
+        <translation>FÄLT FÖR AUTOMATISKT SPARANDE</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="49" />
         <source>The batch prefix set in Config&gt;Batch&gt;Prefix</source>
-        <translation>Batchprefixet som ställts in i Config&gt;Batch&gt;Prefix</translation>
+        <translation>Satsprefixet som anges under Konfigurera &gt; Sats &gt; Prefix</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="50" />
         <source>The current batch number</source>
-        <translation>Aktuellt batchnummer</translation>
+        <translation>Aktuellt satsnummer</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="51" />
@@ -10818,131 +10831,131 @@ A &amp;#39;Medan inspelning:&amp;#39; exemplet kommer också att visas om filnam
     <message>
         <location filename="../help/autosave_help.py" line="52" />
         <source>The current batch position, or "Roast of the Day"</source>
-        <translation>Den aktuella batchpositionen, eller "Dagens stek"</translation>
+        <translation>Satsens ordningsnummer för dagen, dvs. ”Dagens rostning”</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="53" />
         <source>Same as Batch field in Roast Properties
 "~batchprefix~batchnum (~batchposition)"</source>
-        <translation>Samma som Batch-fält i Roast Properties
+        <translation>Samma som fältet Sats i Rostningsegenskaper
 "~batchprefix~batchnum (~batchposition)"</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="54" />
         <source>From Roast&gt;Properties&gt;Title</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Titel</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Titel</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="55" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Beans field.
 From Roast&gt;Properties&gt;Beans</source>
-        <translation>Byt ut "nn" med 10, 15, 20, 25 eller 30 för att visa de första "nn"-tecknen i bönorfältet.
-Från Rost&gt;Egenskaper&gt;Bönor</translation>
+        <translation>Ersätt ”nn” med 10, 15, 20, 25 eller 30 för att visa de första ”nn” tecknen i fältet Bönor.
+Från Rostning &gt; Egenskaper &gt; Bönor</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="56" />
         <source>The entire first line From Roast&gt;Properties&gt;Beans</source>
-        <translation>Hela första raden Från Roast&gt;Properties&gt;Beans</translation>
+        <translation>Hela första raden från Rostning &gt; Egenskaper &gt; Bönor</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="57" />
         <source>Roast date in format yy-MM-dd</source>
-        <translation>Grilldatum i formatet åå-MM-dd</translation>
+        <translation>Rostningsdatum i formatet yy-MM-dd</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="58" />
         <source>Roast date in format yyyy-MM-dd</source>
-        <translation>Grilldatum i formatet åååå-MM-dd</translation>
+        <translation>Rostningsdatum i formatet yyyy-MM-dd</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="59" />
         <source>Roast time in format hhmm</source>
-        <translation>Stektid i format hhmm</translation>
+        <translation>Klockslag för rostningen i formatet hhmm</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="60" />
         <source>Roast date and time in format yy-MM-dd_hhmm</source>
-        <translation>Grilldatum och tid i formatet åå-MM-dd_hhmm</translation>
+        <translation>Datum och tid för rostningen i formatet yy-MM-dd_hhmm</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="61" />
         <source>Roast date and time in format yyyy-MM-dd_hhmm</source>
-        <translation>Grilldatum och tid i formatet åååå-MM-dd_hhmm</translation>
+        <translation>Datum och tid för rostningen i formatet yyyy-MM-dd_hhmm</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="62" />
         <source>Roast year in format yyyy</source>
-        <translation>Stekår i format åååå</translation>
+        <translation>Rostningsår i formatet yyyy</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="63" />
         <source>Roast year in format yy</source>
-        <translation>Stekår i format åå</translation>
+        <translation>Rostningsår i formatet yy</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="64" />
         <source>Roast month in format MMM (localized)</source>
-        <translation>Grillmånad i formatet MMM (lokaliserad)</translation>
+        <translation>Rostningsmånad i formatet MMM (på valt språk)</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="65" />
         <source>Roast month in format MM</source>
-        <translation>Stekmånad i format MM</translation>
+        <translation>Rostningsmånad i formatet MM</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="66" />
         <source>Roast day in format ddd (localized)</source>
-        <translation>Stekdag i format ddd (lokaliserad)</translation>
+        <translation>Veckodag för rostningen i formatet ddd (på valt språk)</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="67" />
         <source>Roast day in format dd</source>
-        <translation>Stekdag i format dd</translation>
+        <translation>Dag i månaden för rostningen i formatet dd</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="68" />
         <source>Roast hour in format hh</source>
-        <translation>Stektimme i format hh</translation>
+        <translation>Timme för rostningen i formatet hh</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="69" />
         <source>Roast minute in format mm</source>
-        <translation>Stek minut i format mm</translation>
+        <translation>Minut för rostningen i formatet mm</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="70" />
         <source>Current date and time with seconds in format yy-MM-dd_hhmmss. Not the same as roast time.</source>
-        <translation>Aktuellt datum och tid med sekunder i formatet åå-MM-dd_hhmmss. Inte samma sak som rostningstid.</translation>
+        <translation>Aktuellt datum och klockslag med sekunder i formatet yy-MM-dd_hhmmss. Detta kan skilja sig från rostningstidpunkten.</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="71" />
         <source>From Roast&gt;Properties&gt;Operator</source>
-        <translation>Från Roast&gt;Egenskaper&gt;Operator</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Operatör</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="72" />
         <source>From Roast&gt;Properties&gt;Organization</source>
-        <translation>Från Roast&gt;Egenskaper&gt;Organisation</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Organisation</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="73" />
         <source>From Roast&gt;Properties&gt;Machine</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Maskin</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Maskin</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="74" />
         <source>From Roast&gt;Properties&gt;Weight Green</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Viktgrönt</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Råkaffets vikt</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="75" />
         <source>From Roast&gt;Properties&gt;Weight Roasted</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Vikt Rostad</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Vikt efter rostning</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="76" />
         <source>From Roast&gt;Properties&gt;Weight</source>
-        <translation>Från Stekt&gt;Egenskaper&gt;Vikt</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Vikt</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="77" />
@@ -10952,17 +10965,17 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
     <message>
         <location filename="../help/autosave_help.py" line="78" />
         <source>From Roast&gt;Properties&gt;Volume Green</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Volym Grön</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Råkaffets volym</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="79" />
         <source>From Roast&gt;Properties&gt;Volume Roasted</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Volym Roasted</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Volym efter rostning</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="80" />
         <source>From Roast&gt;Properties&gt;Volume</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Volym</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Volym</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="81" />
@@ -10972,17 +10985,17 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
     <message>
         <location filename="../help/autosave_help.py" line="82" />
         <source>From Roast&gt;Properties&gt;Density Green</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Densitetsgrön</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Råkaffets densitet</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="83" />
         <source>From Roast&gt;Properties&gt;Density Roasted</source>
-        <translation>Från Rost&gt;Egenskaper&gt; Densitet Roast</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Densitet efter rostning</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="84" />
         <source>From Roast&gt;Properties&gt;Density</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Täthet</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Densitet</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="85" />
@@ -10992,17 +11005,17 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
     <message>
         <location filename="../help/autosave_help.py" line="86" />
         <source>From Roast&gt;Properties&gt;Moisture Green</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Fuktgrönt</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Råkaffets fukthalt</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="87" />
         <source>From Roast&gt;Properties&gt;Defects</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Defekter</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Defekter</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="88" />
         <source>From Roast&gt;Properties&gt;Yield</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Utbyte</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Utbyte</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="89" />
@@ -11017,7 +11030,7 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
     <message>
         <location filename="../help/autosave_help.py" line="91" />
         <source>From Roast&gt;Properties&gt;Moisture Roasted</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Fukt Rostad</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Fukthalt efter rostning</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="92" />
@@ -11027,52 +11040,52 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
     <message>
         <location filename="../help/autosave_help.py" line="93" />
         <source>From Roast&gt;Properties&gt;Drum Speed</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Trumhastighet</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Trumhastighet</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="94" />
         <source>From Roast&gt;Properties&gt;Color Whole</source>
-        <translation>Från Stekt&gt;Egenskaper&gt;Färg Hel</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Färg på hela bönor</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="95" />
         <source>From Roast&gt;Properties&gt;Color Ground</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Color Ground</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Färg på malet kaffe</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="96" />
         <source>From Roast&gt;Properties&gt;Color System</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Färgsystem</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Färgsystem</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="97" />
         <source>From Roast&gt;Properties&gt;Screen Min</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Skärm Min</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Minsta siktstorlek</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="98" />
         <source>From Roast&gt;Properties&gt;Screen Max</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Skärm Max</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Största siktstorlek</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="99" />
         <source>From Roast&gt;Properties&gt;(Green) Beans Temperature</source>
-        <translation>Från Rost&gt;Egenskaper&gt;(gröna) bönor temperatur</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Råkaffets temperatur</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="100" />
         <source>From Roast&gt;Properties&gt;Ambient Temperature</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Omgivningstemperatur</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Omgivningstemperatur</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="101" />
         <source>From Roast&gt;Properties&gt;Ambient Humidity</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Omgivande luftfuktighet</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Luftfuktighet</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="102" />
         <source>From Roast&gt;Properties&gt;Ambient Pressure</source>
-        <translation>Från Rost&gt;Egenskaper&gt;Omgivningstryck</translation>
+        <translation>Från Rostning &gt; Egenskaper &gt; Lufttryck</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="103" />
@@ -11082,7 +11095,7 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
     <message>
         <location filename="../help/autosave_help.py" line="104" />
         <source>Calculated time from FCs to DROP in min_secs</source>
-        <translation>Beräknad tid från FC till DROP i min_sek</translation>
+        <translation>Beräknad tid från FCs till DROP i formatet min_secs</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="105" />
@@ -11102,7 +11115,7 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
     <message>
         <location filename="../help/autosave_help.py" line="108" />
         <source>From Config&gt;Temperature - the current temperature mode C or F</source>
-        <translation>Från Konfig&gt;Temperatur - aktuell temperaturläge C eller F</translation>
+        <translation>Från Konfigurera &gt; Temperatur, aktuellt temperaturläge C eller F</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="109" />
@@ -11173,25 +11186,25 @@ Från Rost&gt;Egenskaper&gt;Bönor</translation>
         <location filename="../help/autosave_help.py" line="122" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Roasting Notes field.
 From Roast&gt;Properties&gt;Roasting Notes</source>
-        <translation>Byt ut "nn" med 10, 15, 20, 25 eller 30 för att visa de första "nn"-tecknen i fältet Roasting Notes.
-Från Rost&gt;Egenskaper&gt;Roasting Notes</translation>
+        <translation>Ersätt ”nn” med 10, 15, 20, 25 eller 30 för att visa de första ”nn” tecknen i fältet Rostningsanteckningar.
+Från Rostning &gt; Egenskaper &gt; Rostningsanteckningar</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="123" />
         <source>The entire first line From Roast&gt;Properties&gt;Roasting Notes</source>
-        <translation>Hela första raden Från Rost&gt;Egenskaper&gt;Roasting Notes</translation>
+        <translation>Hela första raden från Rostning &gt; Egenskaper &gt; Rostningsanteckningar</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="124" />
         <source>Replace “nn” with 10, 15, 20, 25, or 30 to show the first “nn” characters of the Cupping Notes field.
 From Roast&gt;Properties&gt;Cupping Notes</source>
-        <translation>Ersätt "nn" med 10, 15, 20, 25 eller 30 för att visa de första "nn"-tecknen i fältet Cupping Notes.
-Från Rost&gt;Egenskaper&gt;Cupping Notes</translation>
+        <translation>Ersätt ”nn” med 10, 15, 20, 25 eller 30 för att visa de första ”nn” tecknen i fältet Koppningsanteckningar.
+Från Rostning &gt; Egenskaper &gt; Koppningsanteckningar</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="125" />
         <source>The entire first line From Roast&gt;Properties&gt;Cupping Notes</source>
-        <translation>Hela första raden Från Roast&gt;Egenskaper&gt;Cupping Notes</translation>
+        <translation>Hela första raden från Rostning &gt; Egenskaper &gt; Koppningsanteckningar</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="126" />
@@ -11241,7 +11254,7 @@ Från Rost&gt;Egenskaper&gt;Cupping Notes</translation>
     <message>
         <location filename="../help/autosave_help.py" line="145" />
         <source>Data used to replace the fields in the Autosave File Name Prefix are pulled from the current Roast Properties.</source>
-        <translation>Data som används för att ersätta fälten i prefixet för automatiskt sparade filnamn hämtas från de aktuella Roast-egenskaperna.</translation>
+        <translation>Värdena för fälten i filnamnsprefixet vid automatiskt sparande hämtas från de aktuella rostningsegenskaperna.</translation>
     </message>
     <message>
         <location filename="../help/autosave_help.py" line="148" />
@@ -11275,7 +11288,7 @@ Från Rost&gt;Egenskaper&gt;Cupping Notes</translation>
         <location filename="../help/symbolic_help.py" line="97" />
         <location filename="../help/symbolic_help.py" line="39" />
         <source>Symbol</source>
-        <translation type="unfinished" />
+        <translation>Symbol</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="39" />
@@ -11452,7 +11465,7 @@ Från Rost&gt;Egenskaper&gt;Cupping Notes</translation>
     <message>
         <location filename="../help/symbolic_help.py" line="81" />
         <source>The symbolic variables t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt; evaluate to the current value of a sequence of values that define a roast profile. To access earlier or later values one can apply a shift value.</source>
-        <translation>De symboliska variablerna t, b, Y&lt;n&gt;, B&lt;n&gt; och R&lt;n&gt; utvärderas till det aktuella värdet av en sekvens av värden som definierar en stekprofil. För att komma åt tidigare eller senare värden kan man använda ett skiftvärde.</translation>
+        <translation>De symboliska variablerna t, b, Y&lt;n&gt;, B&lt;n&gt; och R&lt;n&gt; ger det aktuella värdet i var sin serie av värden i en rostningsprofil. Med en förskjutning kan du komma åt tidigare eller senare värden.</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="81" />
@@ -11504,7 +11517,7 @@ Till exempel, medan "Y2" returnerar den aktuella böntemperaturen (BT), returner
     <message>
         <location filename="../help/symbolic_help.py" line="98" />
         <source>t, b, Y&lt;n&gt;, B&lt;n&gt; and R&lt;n&gt;</source>
-        <translation>t, b, Y&lt;n, B&lt;n och R&lt;n&gt;</translation>
+        <translation>t, b, Y&lt;n&gt;, B&lt;n&gt; och R&lt;n&gt;</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="98" />
@@ -11549,12 +11562,12 @@ Till exempel, medan "Y2" returnerar den aktuella böntemperaturen (BT), returner
     <message>
         <location filename="../help/symbolic_help.py" line="120" />
         <source>Time distance in seconds after the corresponding event. Thus dCHARGE is bound to the current roast time (after CHARGE) in seconds while t is bound to the time in seconds from the start of the recording.</source>
-        <translation>Tidsavstånd i sekunder efter motsvarande händelse. Således är dCHARGE bunden till den aktuella stektiden (efter CHARGE) i sekunder medan t är bunden till tiden i sekunder från början av inspelningen.</translation>
+        <translation>Tid i sekunder efter motsvarande händelse. Variabeln dCHARGE anger den aktuella rostningstiden i sekunder efter CHARGE medan t anger tiden i sekunder från loggningens början.</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="123" />
         <source>AREA UNDER THE CURVE (AUC)</source>
-        <translation>OMRÅDE UNDER KURVAN (AUC)</translation>
+        <translation>AREAN UNDER KURVAN (AUC)</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="127" />
@@ -11574,7 +11587,7 @@ Till exempel, medan "Y2" returnerar den aktuella böntemperaturen (BT), returner
     <message>
         <location filename="../help/symbolic_help.py" line="132" />
         <source>PREDICTIONS</source>
-        <translation>FÖRUTSÄTTNINGAR</translation>
+        <translation>PROGNOSER</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="136" />
@@ -11584,7 +11597,7 @@ Till exempel, medan "Y2" returnerar den aktuella böntemperaturen (BT), returner
     <message>
         <location filename="../help/symbolic_help.py" line="137" />
         <source>Same as pDRY, just for the FCs event.</source>
-        <translation>Samma som pDRY, bara för FCs-evenemanget.</translation>
+        <translation>Samma som pDRY men för händelsen FCs.</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="141" />
@@ -11647,17 +11660,17 @@ Förutsägelsevärdet är den beräknade tiden i sekunder för att nå DRY eller
     <message>
         <location filename="../help/symbolic_help.py" line="157" />
         <source>ROAST PROPERTIES</source>
-        <translation>ROSTA EGENSKAPER</translation>
+        <translation>ROSTNINGSEGENSKAPER</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="161" />
         <source>batch size (g)</source>
-        <translation>batchstorlek (g)</translation>
+        <translation>satsstorlek (g)</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="162" />
         <source>green moisture (%)</source>
-        <translation>grön fukt (%)</translation>
+        <translation>råkaffets fukthalt (%)</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="163" />
@@ -11677,7 +11690,7 @@ Förutsägelsevärdet är den beräknade tiden i sekunder för att nå DRY eller
     <message>
         <location filename="../help/symbolic_help.py" line="170" />
         <source>Conditional. Evaluates to the value of the expression &lt;true-expr&gt; if the condition &lt;cond&gt; holds, otherwise to the value of the expression &lt;false-expr&gt;. The rules of Python are applied to decide if a value holds or not. Thus the boolean values "True" and "False" have the obvious semantic. Any number unequal to 0 evaluates to True and 0 evaluates to False. The value "None" is also evaluated to False.</source>
-        <translation>Villkorlig. Utvärderas till värdet av uttrycket &lt;true-expr&gt; om villkoret &lt;cond&gt; gäller, annars till värdet för uttrycket &lt;false-expr&gt;. Reglerna för Python tillämpas för att avgöra om ett värde håller eller inte. Således har de booleska värdena "True" och "False" den uppenbara semantiken. Alla tal som inte är lika med 0 evalueras till Sant och 0 evalueras till False. Värdet "Ingen" utvärderas också till Falskt.</translation>
+        <translation>Villkorsuttryck. Om villkoret &lt;cond&gt; är sant returneras värdet av &lt;true-expr&gt;. Annars returneras värdet av &lt;false-expr&gt;. Python avgör sanningsvärdet enligt sina vanliga regler. De booleska värdena True och False betyder sant respektive falskt. Alla tal utom 0 tolkas som True. Både 0 och None tolkas som False.</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="174" />
@@ -11792,7 +11805,7 @@ Förutsägelsevärdet är den beräknade tiden i sekunder för att nå DRY eller
     <message>
         <location filename="../help/symbolic_help.py" line="208" />
         <source>PLOTTER EXTENSIONS</source>
-        <translation>PLOTTERUTLÄNGNINGAR</translation>
+        <translation>TILLÄGG FÖR PLOTTERN</translation>
     </message>
     <message>
         <location filename="../help/symbolic_help.py" line="212" />
@@ -12082,14 +12095,14 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1817" />
         <location filename="../plus/schedule.py" line="2120" />
         <source>Yield</source>
-        <translation>Avkastning</translation>
+        <translation>Utbyte</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="24029" />
         <location filename="../artisanlib/roast_properties.py" line="1816" />
         <location filename="../plus/schedule.py" line="2131" />
         <source>Defects</source>
-        <translation type="unfinished">Fel</translation>
+        <translation>Defekter</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11623" />
@@ -12110,7 +12123,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="1142" />
         <location filename="../plus/schedule.py" line="2164" />
         <source>Moisture</source>
-        <translation>Fukt</translation>
+        <translation>Fukthalt</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="228" />
@@ -12118,18 +12131,18 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../plus/schedule.py" line="2175" />
         <location filename="../plus/schedule.py" line="2174" />
         <source>Roasting Notes</source>
-        <translation>Rostade anteckningar</translation>
+        <translation>Rostningsanteckningar</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="2180" />
         <source>Score</source>
-        <translation>Göra</translation>
+        <translation>Poäng</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="229" />
         <location filename="../plus/schedule.py" line="2181" />
         <source>Cupping Score</source>
-        <translation>Cupning poäng</translation>
+        <translation>Koppningspoäng</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="230" />
@@ -12146,7 +12159,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../plus/schedule.py" line="4279" />
         <location filename="../plus/schedule.py" line="2277" />
         <source>Roasted</source>
-        <translation>Rostad</translation>
+        <translation>Rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11679" />
@@ -12157,7 +12170,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="228" />
         <location filename="../plus/schedule.py" line="4277" />
         <source>Green</source>
-        <translation>Grön</translation>
+        <translation>Råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="4087" />
@@ -12171,7 +12184,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/axis.py" line="85" />
         <location filename="../artisanlib/axis.py" line="83" />
         <source>Max</source>
-        <translation type="unfinished" />
+        <translation>Max</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="4086" />
@@ -12185,7 +12198,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/axis.py" line="86" />
         <location filename="../artisanlib/axis.py" line="84" />
         <source>Min</source>
-        <translation type="unfinished" />
+        <translation>Min</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="89" />
@@ -12195,7 +12208,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="176" />
         <source>RECORD</source>
-        <translation>SPELA IN</translation>
+        <translation>LOGGA</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1155" />
@@ -12249,7 +12262,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/wheels.py" line="617" />
         <source> dg</source>
-        <translation>dg</translation>
+        <translation> dg</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18172" />
@@ -12282,7 +12295,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/comm.py" line="211" />
         <location filename="../artisanlib/comparator.py" line="862" />
         <source>BT</source>
-        <translation type="unfinished" />
+        <translation>BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18169" />
@@ -12312,13 +12325,13 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="320" />
         <location filename="../artisanlib/comparator.py" line="878" />
         <source>ET</source>
-        <translation type="unfinished" />
+        <translation>ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/comparator.py" line="910" />
         <location filename="../artisanlib/comparator.py" line="893" />
         <source>Events</source>
-        <translation>evenemang</translation>
+        <translation>Händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/comparator.py" line="1035" />
@@ -12358,7 +12371,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="899" />
         <location filename="../artisanlib/comparator.py" line="1037" />
         <source>CHARGE</source>
-        <translation>AVGIFT</translation>
+        <translation>CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="8146" />
@@ -12371,7 +12384,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="647" />
         <location filename="../artisanlib/comparator.py" line="1038" />
         <source>TP</source>
-        <translation type="unfinished" />
+        <translation>TP</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="953" />
@@ -12386,7 +12399,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1532" />
         <location filename="../artisanlib/comparator.py" line="1039" />
         <source>DRY</source>
-        <translation>TORR</translation>
+        <translation>DRY</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="954" />
@@ -12404,7 +12417,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1534" />
         <location filename="../artisanlib/comparator.py" line="1040" />
         <source>FCs</source>
-        <translation>FC:er</translation>
+        <translation>FCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="955" />
@@ -12413,7 +12426,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1536" />
         <location filename="../artisanlib/comparator.py" line="1041" />
         <source>FCe</source>
-        <translation type="unfinished" />
+        <translation>FCe</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="956" />
@@ -12422,7 +12435,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1538" />
         <location filename="../artisanlib/comparator.py" line="1042" />
         <source>SCs</source>
-        <translation>SC:er</translation>
+        <translation>SCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="957" />
@@ -12431,7 +12444,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1540" />
         <location filename="../artisanlib/comparator.py" line="1043" />
         <source>SCe</source>
-        <translation type="unfinished" />
+        <translation>SCe</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18549" />
@@ -12459,13 +12472,13 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="896" />
         <location filename="../artisanlib/comparator.py" line="1044" />
         <source>DROP</source>
-        <translation>SLÄPPA</translation>
+        <translation>DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/comparator.py" line="1352" />
         <location filename="../artisanlib/comparator.py" line="1234" />
         <source>/min</source>
-        <translation>/ min</translation>
+        <translation>/min</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26834" />
@@ -12497,7 +12510,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="188" />
         <source>PV</source>
-        <translation type="unfinished" />
+        <translation>PV</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="8372" />
@@ -12509,7 +12522,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="471" />
         <location filename="../artisanlib/pid_dialogs.py" line="191" />
         <source>SV</source>
-        <translation type="unfinished" />
+        <translation>SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="257" />
@@ -12526,7 +12539,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1072" />
         <location filename="../artisanlib/pid_dialogs.py" line="311" />
         <source>Input</source>
-        <translation>Inmatning</translation>
+        <translation>Ingång</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="348" />
@@ -12553,7 +12566,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="435" />
         <source>Invert Control</source>
-        <translation>Invertera kontroll</translation>
+        <translation>Invertera styrning</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="486" />
@@ -12561,7 +12574,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="2162" />
         <location filename="../artisanlib/pid_dialogs.py" line="481" />
         <source>Lookahead</source>
-        <translation>Se framåt</translation>
+        <translation>Framförhållning</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="834" />
@@ -12581,7 +12594,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="493" />
         <source>Ramp/Soak</source>
-        <translation>Rampa / blötlägg</translation>
+        <translation>Ramp/hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="2026" />
@@ -12602,7 +12615,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="621" />
         <source>Duty Filter</source>
-        <translation type="unfinished" />
+        <translation>Filter för styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="638" />
@@ -12612,12 +12625,12 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="665" />
         <source>β</source>
-        <translation type="unfinished" />
+        <translation>β</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="676" />
         <source>γ</source>
-        <translation type="unfinished" />
+        <translation>γ</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="691" />
@@ -12627,42 +12640,42 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="707" />
         <source>PoE</source>
-        <translation type="unfinished" />
+        <translation>PoE</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="709" />
         <source>PoM</source>
-        <translation type="unfinished" />
+        <translation>PoM</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="712" />
         <source>DoE</source>
-        <translation>Hind</translation>
+        <translation>DoE</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="714" />
         <source>DoM</source>
-        <translation type="unfinished" />
+        <translation>DoM</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="747" />
         <source>ILF</source>
-        <translation type="unfinished" />
+        <translation>ILF</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="757" />
         <source>Dlimit</source>
-        <translation>Dgräns</translation>
+        <translation>D-gräns</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="783" />
         <source>IWP</source>
-        <translation type="unfinished" />
+        <translation>IWP</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="786" />
         <source>IRoC</source>
-        <translation type="unfinished" />
+        <translation>IRoC</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="843" />
@@ -12673,7 +12686,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="1059" />
         <location filename="../artisanlib/pid_dialogs.py" line="852" />
         <source>Label</source>
-        <translation>Märka</translation>
+        <translation>Etikett</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18534" />
@@ -12695,7 +12708,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="1447" />
         <location filename="../artisanlib/pid_dialogs.py" line="891" />
         <source>DRY END</source>
-        <translation>TORR SLUT</translation>
+        <translation>TORKNING KLAR</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18537" />
@@ -12715,7 +12728,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="1461" />
         <location filename="../artisanlib/pid_dialogs.py" line="892" />
         <source>FC START</source>
-        <translation>FC-START</translation>
+        <translation>FC START</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18540" />
@@ -12751,7 +12764,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="1489" />
         <location filename="../artisanlib/pid_dialogs.py" line="894" />
         <source>SC START</source>
-        <translation>SC-START</translation>
+        <translation>SC START</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18546" />
@@ -12773,17 +12786,17 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1998" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(1-4)</source>
-        <translation>Ramp Soak HH: MM &lt;BR&gt; (1-4)</translation>
+        <translation>Ramp/hålltid HH:MM&lt;BR&gt;(1-4)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2002" />
         <source>Ramp Soak HH:MM&lt;BR&gt;(5-8)</source>
-        <translation>Ramp Blöt HH: MM &lt;BR&gt; (5-8)</translation>
+        <translation>Ramp/hålltid HH:MM&lt;BR&gt;(5-8)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2003" />
         <source>Ramp/Soak Pattern</source>
-        <translation>Rampa / blötlägg mönster</translation>
+        <translation>Mönster för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3055" />
@@ -12806,22 +12819,22 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2058" />
         <source>Writing eeprom memory</source>
-        <translation>Skriva eeprom-minne</translation>
+        <translation>Skrivning till EEPROM</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2059" />
         <source>&lt;u&gt;Max life&lt;/u&gt; 10,000 writes</source>
-        <translation>&lt;u&gt; Max livslängd &lt;/u&gt; 10.000 skrivningar</translation>
+        <translation>&lt;u&gt;Maximal livslängd&lt;/u&gt; 10 000 skrivningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2060" />
         <source>Infinite read life.</source>
-        <translation>Oändligt läs liv.</translation>
+        <translation>Obegränsat antal läsningar.</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2062" />
         <source>After &lt;u&gt;writing&lt;/u&gt; an adjustment,&lt;br&gt;never power down the pid&lt;br&gt;for the next 5 seconds &lt;br&gt;or the pid may never recover.</source>
-        <translation>Efter att ha &lt;u&gt; skrivit &lt;/u&gt; en justering, kan du aldrig stänga av pid &lt;br&gt; för de närmaste 5 sekunderna, annars kan pid aldrig återhämta sig.</translation>
+        <translation>Efter &lt;u&gt;skrivning&lt;/u&gt; av en ändring&lt;br&gt;får strömmen till PID-regulatorn inte brytas&lt;br&gt;under de följande 5 sekunderna.&lt;br&gt;Annars kan regulatorn skadas permanent.</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2063" />
@@ -12838,29 +12851,29 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="3265" />
         <location filename="../artisanlib/pid_dialogs.py" line="2142" />
         <source>Artisan uses 1 decimal point</source>
-        <translation>Hantverkare använder 1 decimal</translation>
+        <translation>Artisan använder en decimal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3381" />
         <location filename="../artisanlib/pid_dialogs.py" line="2240" />
         <source>ET Thermocouple type</source>
-        <translation>ET termoelement typ</translation>
+        <translation>Termoelementtyp för ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3388" />
         <location filename="../artisanlib/pid_dialogs.py" line="2247" />
         <source>BT Thermocouple type</source>
-        <translation>BT termoelement typ</translation>
+        <translation>Termoelementtyp för BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2854" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(1-7)</source>
-        <translation>Ramp Soak (MM: SS) &lt;br&gt; (1-7)</translation>
+        <translation>Ramp/hålltid (MM:SS)&lt;br&gt;(1-7)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2860" />
         <source>Ramp Soak (MM:SS)&lt;br&gt;(8-16)</source>
-        <translation>Ramp Soak (MM: SS) &lt;br&gt; (8-16)</translation>
+        <translation>Ramp/hålltid (MM:SS)&lt;br&gt;(8-16)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2919" />
@@ -12870,54 +12883,54 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2992" />
         <source>SV (7-0)</source>
-        <translation type="unfinished" />
+        <translation>SV (7-0)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3119" />
         <location filename="../artisanlib/pid_dialogs.py" line="2998" />
         <source>Write</source>
-        <translation>Skriva</translation>
+        <translation>Skriv</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3068" />
         <source>SV min</source>
-        <translation type="unfinished" />
+        <translation>SV min</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3076" />
         <source>SV max</source>
-        <translation type="unfinished" />
+        <translation>SV max</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1169" />
         <location filename="../artisanlib/ports.py" line="677" />
         <location filename="../artisanlib/pid_dialogs.py" line="3101" />
         <source>P</source>
-        <translation type="unfinished" />
+        <translation>P</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1176" />
         <location filename="../artisanlib/ports.py" line="684" />
         <location filename="../artisanlib/pid_dialogs.py" line="3107" />
         <source>I</source>
-        <translation>Jag</translation>
+        <translation>I</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1183" />
         <location filename="../artisanlib/ports.py" line="691" />
         <location filename="../artisanlib/pid_dialogs.py" line="3113" />
         <source>D</source>
-        <translation type="unfinished" />
+        <translation>D</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3267" />
         <source>Artisan Fuji PXG uses MINUTES:SECONDS units in Ramp/Soaks</source>
-        <translation>Artisan Fuji PXG använder MINUTES: SECONDS-enheter i Ramp / Soaks</translation>
+        <translation>För Fuji PXG använder Artisan MINUTER:SEKUNDER för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3269" />
         <source>Artisan Fuji PXF uses MINUTES:SECONDS units in Ramp/Soaks</source>
-        <translation>Artisan Fuji PXF använder MINUTES: SECONDS-enheter i Ramp / Soaks</translation>
+        <translation>För Fuji PXF använder Artisan MINUTER:SEKUNDER för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/autosave.py" line="64" />
@@ -12932,7 +12945,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/autosave.py" line="197" />
         <source>While recording:</source>
-        <translation>Under inspelning:</translation>
+        <translation>Under loggning:</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="178" />
@@ -12947,12 +12960,12 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/events.py" line="187" />
         <source>Example before FCs</source>
-        <translation>Exempel före FC</translation>
+        <translation>Exempel före FCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="191" />
         <source>Example after FCs</source>
-        <translation>Exempel efter FC</translation>
+        <translation>Exempel efter FCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="269" />
@@ -12968,7 +12981,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/events.py" line="483" />
         <source>Text Color</source>
-        <translation>Text färg</translation>
+        <translation>Textfärg</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="849" />
@@ -13002,19 +13015,19 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="618" />
         <location filename="../artisanlib/events.py" line="606" />
         <source>START</source>
-        <translation type="unfinished" />
+        <translation>START</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15921" />
         <location filename="../artisanlib/canvas.py" line="15912" />
         <location filename="../artisanlib/events.py" line="652" />
         <source>MET</source>
-        <translation>TRÄFFADE</translation>
+        <translation>MET</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="680" />
         <source>Max Buttons Per Row</source>
-        <translation>Max knappar per rad</translation>
+        <translation>Max antal knappar per rad</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="688" />
@@ -13046,7 +13059,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="840" />
         <location filename="../artisanlib/events.py" line="823" />
         <source>Action</source>
-        <translation>Handling</translation>
+        <translation>Åtgärd</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1425" />
@@ -13058,7 +13071,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/events.py" line="4091" />
         <location filename="../artisanlib/events.py" line="828" />
         <source>Offset</source>
-        <translation type="unfinished" />
+        <translation>Förskjutning</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1049" />
@@ -13070,12 +13083,12 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/events.py" line="836" />
         <source>Bernoulli</source>
-        <translation type="unfinished" />
+        <translation>Bernoulli</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="846" />
         <source>Temp</source>
-        <translation type="unfinished" />
+        <translation>Temp</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3087" />
@@ -13096,7 +13109,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/events.py" line="1323" />
         <source>Cluster</source>
-        <translation>Klunga</translation>
+        <translation>Gruppera</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26834" />
@@ -13111,7 +13124,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/events.py" line="1595" />
         <source>RESET</source>
-        <translation>ÅTERSTÄLLA</translation>
+        <translation>ÅTERSTÄLL</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12949" />
@@ -13132,7 +13145,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/events.py" line="4088" />
         <source>Slider Value</source>
-        <translation>Skjutreglage värde</translation>
+        <translation>Reglagevärde</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="4089" />
@@ -13150,7 +13163,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="536" />
         <location filename="../artisanlib/ports.py" line="92" />
         <source>Register</source>
-        <translation>Registrera</translation>
+        <translation>Register</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1125" />
@@ -13164,7 +13177,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1045" />
         <location filename="../artisanlib/ports.py" line="263" />
         <source>DB#</source>
-        <translation>DB #</translation>
+        <translation>DB#</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7332" />
@@ -13172,7 +13185,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1046" />
         <location filename="../artisanlib/ports.py" line="271" />
         <source>Start</source>
-        <translation type="unfinished" />
+        <translation>Start</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="491" />
@@ -13190,7 +13203,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="506" />
         <location filename="../artisanlib/ports.py" line="448" />
         <source>Byte Size</source>
-        <translation>Byte storlek</translation>
+        <translation>Bytestorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="512" />
@@ -13210,7 +13223,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="525" />
         <location filename="../artisanlib/ports.py" line="467" />
         <source>Timeout</source>
-        <translation>Paus</translation>
+        <translation>Tidsgräns</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="471" />
@@ -13225,7 +13238,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="538" />
         <source>Function</source>
-        <translation>Fungera</translation>
+        <translation>Funktion</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="539" />
@@ -13235,7 +13248,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="607" />
         <source>little-endian</source>
-        <translation>liten endian</translation>
+        <translation>little-endian</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="766" />
@@ -13263,7 +13276,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="999" />
         <location filename="../artisanlib/ports.py" line="625" />
         <source>Host</source>
-        <translation type="unfinished">Nätverk</translation>
+        <translation>Värd</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2452" />
@@ -13280,7 +13293,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1005" />
         <location filename="../artisanlib/ports.py" line="631" />
         <source>Port</source>
-        <translation>Hamn</translation>
+        <translation>Port</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1155" />
@@ -13292,43 +13305,43 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/ports.py" line="1162" />
         <location filename="../artisanlib/ports.py" line="670" />
         <source>pid Factor</source>
-        <translation>pid faktor</translation>
+        <translation>PID-faktor</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="765" />
         <source>Delay</source>
-        <translation>Dröjsmål</translation>
+        <translation>Fördröjning</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="802" />
         <location filename="../artisanlib/ports.py" line="773" />
         <source>Retries</source>
-        <translation>Försöker igen</translation>
+        <translation>Antal nya försök</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1012" />
         <source>Rack</source>
-        <translation>Kuggstång</translation>
+        <translation>Rack</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1019" />
         <source>Slot</source>
-        <translation>Spår</translation>
+        <translation>Kortplats</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1321" />
         <source>Path</source>
-        <translation>Väg</translation>
+        <translation>Sökväg</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1328" />
         <source>ID</source>
-        <translation type="unfinished" />
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1381" />
         <source>Connect</source>
-        <translation>Ansluta</translation>
+        <translation>Anslut</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1384" />
@@ -13354,7 +13367,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="1427" />
         <source>Data</source>
-        <translation type="unfinished" />
+        <translation>Data</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1429" />
@@ -13376,12 +13389,12 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="1645" />
         <source>Transport</source>
-        <translation type="unfinished" />
+        <translation>Transport</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1652" />
         <source>Protocol</source>
-        <translation type="unfinished">Protokoll</translation>
+        <translation>Protokoll</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1659" />
@@ -13397,7 +13410,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="1684" />
         <source>Keepalive</source>
-        <translation>Håll vid liv</translation>
+        <translation>Keepalive</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1762" />
@@ -13414,12 +13427,12 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/background.py" line="158" />
         <source>Extra 1</source>
-        <translation type="unfinished" />
+        <translation>Extra 1</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="167" />
         <source>Extra 2</source>
-        <translation type="unfinished" />
+        <translation>Extra 2</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="273" />
@@ -13431,13 +13444,13 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/background.py" line="274" />
         <location filename="../artisanlib/background.py" line="261" />
         <source>by BT</source>
-        <translation>av BT</translation>
+        <translation>efter BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="275" />
         <location filename="../artisanlib/background.py" line="262" />
         <source>by ET</source>
-        <translation>av ET</translation>
+        <translation>efter ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="263" />
@@ -13462,12 +13475,12 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/background.py" line="484" />
         <source>Ramp</source>
-        <translation type="unfinished" />
+        <translation>Ramp</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="136" />
         <source>ml</source>
-        <translation type="unfinished" />
+        <translation>ml</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="236" />
@@ -13479,7 +13492,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="242" />
         <location filename="../artisanlib/roast_properties.py" line="162" />
         <source>g</source>
-        <translation type="unfinished" />
+        <translation>g</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="969" />
@@ -13497,44 +13510,44 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="3341" />
         <location filename="../artisanlib/roast_properties.py" line="857" />
         <source>Batch</source>
-        <translation>Omgång</translation>
+        <translation>Sats</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1082" />
         <source>Screen</source>
-        <translation>Skärm</translation>
+        <translation>Siktstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1103" />
         <source>Whole</source>
-        <translation>Hela</translation>
+        <translation>Hela bönor</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1111" />
         <source>Ground</source>
-        <translation>Jord</translation>
+        <translation>Malet kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1172" />
         <location filename="../artisanlib/roast_properties.py" line="1143" />
         <source>%</source>
-        <translation type="unfinished" />
+        <translation>%</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1170" />
         <source>Ambient Conditions</source>
-        <translation>Omgivande förhållanden</translation>
+        <translation>Omgivningsförhållanden</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1429" />
         <source>Stock</source>
-        <translation type="unfinished" />
+        <translation>Lager</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="324" />
         <location filename="../artisanlib/roast_properties.py" line="1431" />
         <source>Space</source>
-        <translation>Lagra</translation>
+        <translation>Lagerplats</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="323" />
@@ -13562,12 +13575,12 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3065" />
         <source>Rating</source>
-        <translation>Betyg</translation>
+        <translation>Märkeffekt</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3073" />
         <source>Pressure %</source>
-        <translation>Tryck%</translation>
+        <translation>Tryck %</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3075" />
@@ -13606,23 +13619,23 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="5993" />
         <location filename="../artisanlib/roast_properties.py" line="3102" />
         <source>Between Batches</source>
-        <translation>Mellan partier</translation>
+        <translation>Mellan satser</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="6003" />
         <location filename="../artisanlib/roast_properties.py" line="3103" />
         <source>Cooling</source>
-        <translation>Kyl</translation>
+        <translation>Kylning</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3104" />
         <source>Between Batches after Pre-Heating</source>
-        <translation>Mellan partier efter förvärmning</translation>
+        <translation>Mellan satser efter förvärmning</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3109" />
         <source>(mm:ss)</source>
-        <translation>(mm: ss)</translation>
+        <translation>(mm:ss)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7333" />
@@ -13633,19 +13646,19 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3115" />
         <source>Measured Energy or Output %</source>
-        <translation>Uppmätt energi eller effekt%</translation>
+        <translation>Uppmätt energi eller effekt i %</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3757" />
         <location filename="../artisanlib/roast_properties.py" line="3728" />
         <source>Preheat</source>
-        <translation>Förvärma</translation>
+        <translation>Förvärmning</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3759" />
         <location filename="../artisanlib/roast_properties.py" line="3730" />
         <source>BBP</source>
-        <translation type="unfinished" />
+        <translation>BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="16049" />
@@ -13654,18 +13667,18 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/roast_properties.py" line="3737" />
         <location filename="../artisanlib/roast_properties.py" line="3732" />
         <source>Roast</source>
-        <translation>Rosta</translation>
+        <translation>Rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3775" />
         <location filename="../artisanlib/roast_properties.py" line="3746" />
         <source>per kg green coffee</source>
-        <translation>per kg grönt kaffe</translation>
+        <translation>per kg råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3806" />
         <source>Load</source>
-        <translation>Ladda</translation>
+        <translation>Last</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4335" />
@@ -13680,7 +13693,7 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4337" />
         <source>Machine</source>
-        <translation type="unfinished">Maskin</translation>
+        <translation>Maskin</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1751" />
@@ -13718,14 +13731,14 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/statistics.py" line="240" />
         <location filename="../artisanlib/phases.py" line="60" />
         <source>Maillard</source>
-        <translation type="unfinished" />
+        <translation>Maillard</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="1074" />
         <location filename="../artisanlib/statistics.py" line="239" />
         <location filename="../artisanlib/phases.py" line="61" />
         <source>Finishing</source>
-        <translation>Efterbehandling</translation>
+        <translation>Slutfas</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="682" />
@@ -13733,33 +13746,33 @@ Kortkommandon måste vara inaktiverade (ENTER)</translation>
         <location filename="../artisanlib/phases.py" line="62" />
         <source>min</source>
         <comment>abbrev of minimum</comment>
-        <translation type="unfinished" />
+        <translation>min</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="683" />
         <location filename="../artisanlib/curves.py" line="463" />
         <location filename="../artisanlib/phases.py" line="63" />
         <source>max</source>
-        <translation type="unfinished" />
+        <translation>max</translation>
     </message>
     <message>
         <location filename="../artisanlib/phases.py" line="160" />
         <source>Phases
 LCDs Mode</source>
-        <translation>Faser
-LCD-lägen</translation>
+        <translation>Fasdisplayer
+Läge</translation>
     </message>
     <message>
         <location filename="../artisanlib/phases.py" line="162" />
         <source>Phases
 LCDs All</source>
-        <translation>Faser
-LCD-skärmar Alla</translation>
+        <translation>Fasdisplayer
+Alla</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="316" />
         <source>Batch size</source>
-        <translation>Batchstorlek</translation>
+        <translation>Satsstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="317" />
@@ -13789,7 +13802,7 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/dashboard.py" line="532" />
         <source>You've roasted {} batches</source>
-        <translation>Du har rostat {} omgångar</translation>
+        <translation>Du har rostat {} satser</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="657" />
@@ -13800,12 +13813,12 @@ LCD-skärmar Alla</translation>
         <location filename="../artisanlib/devices.py" line="125" />
         <location filename="../artisanlib/logs.py" line="54" />
         <source>Logging</source>
-        <translation>Skogsavverkning</translation>
+        <translation>Loggning</translation>
     </message>
     <message>
         <location filename="../artisanlib/logs.py" line="119" />
         <source>Number of errors found {0}</source>
-        <translation>Antal fel hittades {0}</translation>
+        <translation>Antal hittade fel: {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="1254" />
@@ -13831,12 +13844,12 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="54" />
         <source>Enter two times along profile</source>
-        <translation>Ange två gånger längs profilen</translation>
+        <translation>Ange två tidpunkter längs profilen</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="57" />
         <source>Start (00:00)</source>
-        <translation type="unfinished" />
+        <translation>Start (00:00)</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="58" />
@@ -13846,12 +13859,12 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="79" />
         <source>Fahrenheit</source>
-        <translation type="unfinished" />
+        <translation>Fahrenheit</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="80" />
         <source>Celsius</source>
-        <translation type="unfinished" />
+        <translation>Celsius</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="140" />
@@ -13861,12 +13874,12 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="141" />
         <source>Grounds (g)</source>
-        <translation>Grunder (g)</translation>
+        <translation>Malet kaffe (g)</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="142" />
         <source>TDS (%)</source>
-        <translation>Totaldagspris (%)</translation>
+        <translation>TDS (%)</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="143" />
@@ -13876,7 +13889,7 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="256" />
         <source>Error: End time smaller than Start time</source>
-        <translation>Fel: Sluttiden är mindre än starttiden</translation>
+        <translation>Fel: Sluttiden är tidigare än starttiden</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="271" />
@@ -13886,7 +13899,7 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/calculator.py" line="272" />
         <source>&lt;b&gt;{0}&lt;/b&gt; {1}/sec, &lt;b&gt;{2}&lt;/b&gt; {3}/min</source>
-        <translation>&lt;b&gt; {0} &lt;/b&gt; {1} / sek, &lt;b&gt; {2} &lt;/b&gt; {3} / min</translation>
+        <translation>&lt;b&gt;{0}&lt;/b&gt; {1}/s, &lt;b&gt;{2}&lt;/b&gt; {3}/min</translation>
     </message>
     <message>
         <location filename="../artisanlib/calculator.py" line="276" />
@@ -13901,17 +13914,17 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/sampling.py" line="52" />
         <source>Keep ON</source>
-        <translation>Fortsätt</translation>
+        <translation>Låt vara PÅ</translation>
     </message>
     <message>
         <location filename="../artisanlib/sampling.py" line="58" />
         <source>Open completed roasts in viewer</source>
-        <translation>Öppna färdiga stekar i visningsprogrammet</translation>
+        <translation>Öppna avslutade rostningar i visningsprogrammet</translation>
     </message>
     <message>
         <location filename="../artisanlib/sampling.py" line="64" />
         <source>Upload completed roasts</source>
-        <translation>Ladda upp färdiga stekar</translation>
+        <translation>Ladda upp avslutade rostningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="73" />
@@ -13926,12 +13939,12 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="366" />
         <source>Smoothing</source>
-        <translation>Glättning</translation>
+        <translation>Utjämning</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="395" />
         <source>Smooth Curves</source>
-        <translation>Släta kurvor</translation>
+        <translation>Jämna ut kurvor</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="499" />
@@ -13942,13 +13955,13 @@ LCD-skärmar Alla</translation>
         <location filename="../artisanlib/devices.py" line="275" />
         <location filename="../artisanlib/curves.py" line="607" />
         <source>ET Y(x)</source>
-        <translation>ET Y (x)</translation>
+        <translation>ET Y(x)</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="276" />
         <location filename="../artisanlib/curves.py" line="608" />
         <source>BT Y(x)</source>
-        <translation>BT Y (x)</translation>
+        <translation>BT Y(x)</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="732" />
@@ -13958,68 +13971,68 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="752" />
         <source>Font</source>
-        <translation type="unfinished" />
+        <translation>Teckensnitt</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="798" />
         <source>P1</source>
-        <translation type="unfinished" />
+        <translation>P1</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="799" />
         <source>P2</source>
-        <translation type="unfinished" />
+        <translation>P2</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="800" />
         <source>P3</source>
-        <translation type="unfinished" />
+        <translation>P3</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="801" />
         <source>P4</source>
-        <translation type="unfinished" />
+        <translation>P4</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="802" />
         <source>P5</source>
-        <translation type="unfinished" />
+        <translation>P5</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="803" />
         <source>P6</source>
-        <translation type="unfinished" />
+        <translation>P6</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="804" />
         <source>P7</source>
-        <translation type="unfinished" />
+        <translation>P7</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="805" />
         <source>P8</source>
-        <translation type="unfinished" />
+        <translation>P8</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="806" />
         <source>P9</source>
-        <translation type="unfinished" />
+        <translation>P9</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1045" />
         <source>Offset seconds from CHARGE</source>
-        <translation>Förskjutna sekunder från CHARGE</translation>
+        <translation>Förskjutning i sekunder från CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1051" />
         <source>Start of Analyze interval of interest</source>
-        <translation>Start av analysintervall av intresse</translation>
+        <translation>Analysintervallets början</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1096" />
         <location filename="../artisanlib/curves.py" line="1061" />
         <source>Custom offset seconds from CHARGE</source>
-        <translation>Anpassade offset sekunder från CHARGE</translation>
+        <translation>Egen förskjutning i sekunder från CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1071" />
@@ -14029,12 +14042,12 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="1078" />
         <source>Delta RoR Actual-to-Fit considered significant</source>
-        <translation>Delta RoR Actual-to-Fit anses vara betydande</translation>
+        <translation>Signifikant skillnad mellan uppmätt och anpassad RoR</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1086" />
         <source>Start of Curve Fit window</source>
-        <translation>Start av Curve Fit-fönstret</translation>
+        <translation>Början på intervallet för kurvanpassning</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1113" />
@@ -14044,7 +14057,7 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="1135" />
         <source>End</source>
-        <translation>Slutet</translation>
+        <translation>Slut</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1319" />
@@ -14081,7 +14094,7 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/statistics.py" line="215" />
         <source>Roaster</source>
-        <translation>Rostare</translation>
+        <translation>Rostmaskin</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="243" />
@@ -14091,12 +14104,12 @@ LCD-skärmar Alla</translation>
     <message>
         <location filename="../artisanlib/statistics.py" line="244" />
         <source>Defects Weight</source>
-        <translation>Defekter Vikt</translation>
+        <translation>Defekta bönors vikt</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="245" />
         <source>Defects Loss</source>
-        <translation>Defekter Förlust</translation>
+        <translation>Förlust på grund av defekter</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="247" />
@@ -14165,7 +14178,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="3106" />
         <location filename="../artisanlib/large_lcds.py" line="621" />
         <source>PID SV</source>
-        <translation type="unfinished" />
+        <translation>PID SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3110" />
@@ -14181,7 +14194,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="846" />
         <source>Draw style</source>
-        <translation>Rita stil</translation>
+        <translation>Ritstil</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="848" />
@@ -14191,12 +14204,12 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="850" />
         <source>Symbol</source>
-        <translation type="unfinished" />
+        <translation>Symbol</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="852" />
         <source>Face color (RGBA)</source>
-        <translation>Ansiktsfärg (RGBA)</translation>
+        <translation>Fyllningsfärg (RGBA)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="853" />
@@ -14211,7 +14224,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="6940" />
         <location filename="../artisanlib/main.py" line="3519" />
         <source>AUC</source>
-        <translation type="unfinished" />
+        <translation>AUC</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2423" />
@@ -14244,7 +14257,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="6124" />
         <location filename="../artisanlib/main.py" line="6021" />
         <source>Text</source>
-        <translation type="unfinished" />
+        <translation>Text</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6024" />
@@ -14269,39 +14282,39 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="6042" />
         <source>X Label</source>
-        <translation>X-etikett</translation>
+        <translation>X-axelns etikett</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6049" />
         <location filename="../artisanlib/main.py" line="6046" />
         <location filename="../artisanlib/main.py" line="6043" />
         <source>Canvas</source>
-        <translation>Duk</translation>
+        <translation>Rityta</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6045" />
         <source>Y Label</source>
-        <translation>Y-etikett</translation>
+        <translation>Y-axelns etikett</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6051" />
         <source>SpecialEventText</source>
-        <translation>Specialhändelsetext</translation>
+        <translation>Text för specialhändelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6052" />
         <source>SpecialEventBox</source>
-        <translation type="unfinished" />
+        <translation>Ruta för specialhändelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6054" />
         <source>Bg SpecialEventText</source>
-        <translation>Bg Specialhändelsetext</translation>
+        <translation>Text för specialhändelse i bakgrunden</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6055" />
         <source>Bg SpecialEventBox</source>
-        <translation type="unfinished" />
+        <translation>Ruta för specialhändelse i bakgrunden</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3660" />
@@ -14314,7 +14327,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="6061" />
         <location filename="../artisanlib/main.py" line="6058" />
         <source>Legend bkgnd</source>
-        <translation>Legend bakgrund</translation>
+        <translation>Teckenförklaringens bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6069" />
@@ -14325,63 +14338,63 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="6072" />
         <location filename="../artisanlib/main.py" line="6070" />
         <source>MET Box</source>
-        <translation>MET-låda</translation>
+        <translation>MET-ruta</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6076" />
         <source>Timer LCD Digits</source>
-        <translation>Timer LCD siffror</translation>
+        <translation>Siffror på timerdisplayen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6077" />
         <source>Timer LCD Background</source>
-        <translation>Timer LCD bakgrund</translation>
+        <translation>Timerdisplayens bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6085" />
         <location filename="../artisanlib/main.py" line="6079" />
         <source>ET LCD Digits</source>
-        <translation>ET LCD siffror</translation>
+        <translation>Siffror på ET-displayen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6086" />
         <location filename="../artisanlib/main.py" line="6080" />
         <source>ET LCD Background</source>
-        <translation>ET LCD-bakgrund</translation>
+        <translation>ET-displayens bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6088" />
         <location filename="../artisanlib/main.py" line="6082" />
         <source>BT LCD Digits</source>
-        <translation>BT LCD-siffror</translation>
+        <translation>Siffror på BT-displayen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6089" />
         <location filename="../artisanlib/main.py" line="6083" />
         <source>BT LCD Background</source>
-        <translation>BT LCD-bakgrund</translation>
+        <translation>BT-displayens bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6091" />
         <source>Extra/PID LCD Digits</source>
-        <translation>Extra / PID LCD-siffror</translation>
+        <translation>Siffror på extra-/PID-displayen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6092" />
         <source>Extra/PID LCD Background</source>
-        <translation>Extra / PID LCD-bakgrund</translation>
+        <translation>Extra-/PID-displayens bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="6944" />
         <source>AUC FCs</source>
-        <translation>AUC FC</translation>
+        <translation>AUC FCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17446" />
         <location filename="../artisanlib/main.py" line="27536" />
         <location filename="../artisanlib/main.py" line="7310" />
         <source>ln()</source>
-        <translation>ln ()</translation>
+        <translation>ln()</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="27534" />
@@ -14389,7 +14402,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="7313" />
         <location filename="../artisanlib/main.py" line="7312" />
         <source>x</source>
-        <translation type="unfinished" />
+        <translation>x</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="27530" />
@@ -14415,12 +14428,12 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="7334" />
         <source>Max Delta</source>
-        <translation type="unfinished" />
+        <translation>Maximal differens</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7335" />
         <source>Swing</source>
-        <translation>Gunga</translation>
+        <translation>Svängning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7336" />
@@ -14430,7 +14443,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="7347" />
         <source>Segment Analysis (rise, crash and flick)</source>
-        <translation>Segmentanalys (stiga, krascha och snurra)</translation>
+        <translation>Segmentanalys (stigning, fall och uppgång)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7352" />
@@ -14440,32 +14453,32 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="7366" />
         <source>Curve Fit</source>
-        <translation>Kurvpassform</translation>
+        <translation>Kurvanpassning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7367" />
         <source>Samples Threshold</source>
-        <translation>Provtröskel</translation>
+        <translation>Tröskel för antal mätvärden</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7367" />
         <source>Delta Threshold</source>
-        <translation>Delta tröskel</translation>
+        <translation>Deltatröskel</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7368" />
         <source>Sample rate (secs)</source>
-        <translation>Samplingsfrekvens (sek)</translation>
+        <translation>Samplingsintervall (s)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7368" />
         <source>Smooth Curves/Spikes</source>
-        <translation>Släta kurvor / spikar</translation>
+        <translation>Utjämning av kurvor/spikar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7369" />
         <source>Delta Span/Smoothing</source>
-        <translation>Delta Span/Utjämning</translation>
+        <translation>Deltaspann/utjämning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7369" />
@@ -14475,7 +14488,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="7370" />
         <source>Fit RoRoR (C/min/min)</source>
-        <translation>Fit RoRoR (C / min / min)</translation>
+        <translation>Anpassad RoRoR (C/min/min)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7370" />
@@ -14485,19 +14498,19 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="7908" />
         <source>ALL FINISHING MODE</source>
-        <translation>ALLA FÄRDLÄGEN</translation>
+        <translation>LÄGE FÖR ALLA SLUTFASVÄRDEN</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="8073" />
         <location filename="../artisanlib/main.py" line="7927" />
         <source>DEV%</source>
-        <translation type="unfinished" />
+        <translation>DEV%</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="8143" />
         <location filename="../artisanlib/main.py" line="7959" />
         <source>DRY%</source>
-        <translation>TORR%</translation>
+        <translation>DRY%</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="8102" />
@@ -14520,7 +14533,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="8010" />
         <source>RAMP%</source>
-        <translation type="unfinished" />
+        <translation>RAMP%</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="8110" />
@@ -14529,22 +14542,22 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="8082" />
         <location filename="../artisanlib/main.py" line="8013" />
         <source>TEMP MODE</source>
-        <translation>TEMPLÄGE</translation>
+        <translation>TEMPERATURLÄGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23921" />
         <source>/m</source>
-        <translation>/ m</translation>
+        <translation>/m</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23937" />
         <source>greens</source>
-        <translation>gröna</translation>
+        <translation>råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23941" />
         <source>roasted</source>
-        <translation>rostad</translation>
+        <translation>rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26849" />
@@ -14563,31 +14576,31 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="26837" />
         <source>FLAP</source>
-        <translation>FLAXA</translation>
+        <translation>LUCKA</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26851" />
         <location filename="../artisanlib/main.py" line="26839" />
         <location filename="../artisanlib/main.py" line="26838" />
         <source>CLOSE</source>
-        <translation>STÄNGA</translation>
+        <translation>STÄNG</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26851" />
         <location filename="../artisanlib/main.py" line="26850" />
         <location filename="../artisanlib/main.py" line="26839" />
         <source>OPEN</source>
-        <translation>ÖPPEN</translation>
+        <translation>ÖPPNA</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26840" />
         <source>CONTROL</source>
-        <translation type="unfinished">KONTROLLERA</translation>
+        <translation>STYRNING</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26841" />
         <source>DISCHARGE</source>
-        <translation>ANSVARSFRIHET</translation>
+        <translation>TÖM</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26843" />
@@ -14597,24 +14610,24 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="26844" />
         <source>STIRRER</source>
-        <translation>RÖRARE</translation>
+        <translation>OMRÖRARE</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26845" />
         <source>FILL</source>
-        <translation>FYLLA</translation>
+        <translation>FYLL</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26847" />
         <source>COOLING</source>
-        <translation>KYL</translation>
+        <translation>KYLNING</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26858" />
         <location filename="../artisanlib/main.py" line="26853" />
         <location filename="../artisanlib/main.py" line="26852" />
         <source>STOP</source>
-        <translation>SLUTA</translation>
+        <translation>STOPP</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26856" />
@@ -14625,29 +14638,29 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="27523" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
-        <translation>Färdig</translation>
+        <translation>Anpassning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="27524" />
         <source>RMSE BT</source>
-        <translation type="unfinished" />
+        <translation>RMSE BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="27525" />
         <source>MSE BT</source>
-        <translation type="unfinished" />
+        <translation>MSE BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15922" />
         <location filename="../artisanlib/canvas.py" line="15911" />
         <location filename="../artisanlib/main.py" line="27526" />
         <source>RoR</source>
-        <translation type="unfinished" />
+        <translation>RoR</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="27526" />
         <source>@FCs</source>
-        <translation type="unfinished" />
+        <translation>@FCs</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="27527" />
@@ -14662,22 +14675,22 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/batches.py" line="65" />
         <source>Prefix</source>
-        <translation type="unfinished" />
+        <translation>Prefix</translation>
     </message>
     <message>
         <location filename="../artisanlib/batches.py" line="68" />
         <source>Counter</source>
-        <translation>Disken</translation>
+        <translation>Räknare</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="128" />
         <source>Control</source>
-        <translation>Kontrollera</translation>
+        <translation>Styrning</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="188" />
         <source>Control ET</source>
-        <translation>Kontrollera ET</translation>
+        <translation>Styr ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="195" />
@@ -14687,7 +14700,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="201" />
         <source>RS485 Unit ID</source>
-        <translation>RS485 enhets-ID</translation>
+        <translation>Enhets-ID för RS485</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="220" />
@@ -14707,7 +14720,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="258" />
         <source>Filter</source>
-        <translation>Filtrera</translation>
+        <translation>Filter</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="971" />
@@ -14726,7 +14739,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/devices.py" line="484" />
         <location filename="../artisanlib/devices.py" line="437" />
         <source>Change</source>
-        <translation>Förändra</translation>
+        <translation>Ändring</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="972" />
@@ -14736,7 +14749,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/devices.py" line="485" />
         <location filename="../artisanlib/devices.py" line="438" />
         <source>Rate</source>
-        <translation>Betygsätta</translation>
+        <translation>Frekvens</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1065" />
@@ -14747,7 +14760,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="608" />
         <source>Gain</source>
-        <translation>Få</translation>
+        <translation>Förstärkning</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="767" />
@@ -14759,12 +14772,12 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="833" />
         <source>Power</source>
-        <translation>Kraft</translation>
+        <translation>Effekt</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="975" />
         <source>Range</source>
-        <translation>Räckvidd</translation>
+        <translation>Mätområde</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1009" />
@@ -14774,7 +14787,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1054" />
         <source>VirtualHub</source>
-        <translation>Virtuell Hub</translation>
+        <translation>VirtualHub</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1126" />
@@ -14784,17 +14797,17 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1177" />
         <source>MASL</source>
-        <translation type="unfinished" />
+        <translation>m ö.h.</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1178" />
         <source>Temperature</source>
-        <translation type="unfinished">Temperatur</translation>
+        <translation>Temperatur</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1179" />
         <source>Humidity</source>
-        <translation>Fuktighet</translation>
+        <translation>Luftfuktighet</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1180" />
@@ -14804,28 +14817,28 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1181" />
         <source>Elevation</source>
-        <translation type="unfinished" />
+        <translation>Höjd över havet</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1243" />
         <source>Serial</source>
-        <translation type="unfinished">Serie</translation>
+        <translation>Serieport</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1275" />
         <location filename="../artisanlib/devices.py" line="1247" />
         <source>WiFi</source>
-        <translation type="unfinished" />
+        <translation>Wi-Fi</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1251" />
         <source>Bluetooth</source>
-        <translation type="unfinished" />
+        <translation>Bluetooth</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1315" />
         <source>Mean Filter</source>
-        <translation>Genomsnittligt filter</translation>
+        <translation>Medelvärdesfilter</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1321" />
@@ -14835,7 +14848,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1671" />
         <source>Greens only</source>
-        <translation>Endast gröna</translation>
+        <translation>Endast råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2453" />
@@ -14843,12 +14856,12 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/devices.py" line="1759" />
         <location filename="../artisanlib/devices.py" line="1674" />
         <source>Name</source>
-        <translation type="unfinished">namn</translation>
+        <translation>Namn</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1756" />
         <source>Roasted only</source>
-        <translation>Endast rostad</translation>
+        <translation>Endast rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2031" />
@@ -14864,13 +14877,13 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/devices.py" line="2566" />
         <location filename="../artisanlib/devices.py" line="2429" />
         <source>Scale Name</source>
-        <translation>Skalnamn</translation>
+        <translation>Vågens namn</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2566" />
         <location filename="../artisanlib/devices.py" line="2429" />
         <source>Set scale name</source>
-        <translation>Ange skalnamn</translation>
+        <translation>Ange namn på vågen</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="177" />
@@ -14880,32 +14893,32 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2106" />
         <source>Preheat Measured</source>
-        <translation>Förvärm uppmätt</translation>
+        <translation>Uppmätt förvärmning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2107" />
         <source>Preheat %</source>
-        <translation>Förvärm%</translation>
+        <translation>Förvärmning %</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2108" />
         <source>BBP Measured</source>
-        <translation>BBP uppmätt</translation>
+        <translation>Uppmätt BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2109" />
         <source>BBP %</source>
-        <translation>BBP%</translation>
+        <translation>BBP %</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2110" />
         <source>Cooling Measured</source>
-        <translation>Mätning av kylning</translation>
+        <translation>Uppmätt kylning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2111" />
         <source>Cooling %</source>
-        <translation>Kylning%</translation>
+        <translation>Kylning %</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2112" />
@@ -14915,52 +14928,52 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2113" />
         <source>Roast Event</source>
-        <translation>Stekt händelse</translation>
+        <translation>Rostningshändelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2114" />
         <source>Meter Batch</source>
-        <translation>Mätarbatch</translation>
+        <translation>Mätare för satsen</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2115" />
         <source>PID Duty %</source>
-        <translation>PID-driftsprocent</translation>
+        <translation>PID-styrsignal %</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2116" />
         <source>Meter Preheat</source>
-        <translation>Förvärmning av mätaren</translation>
+        <translation>Mätare för förvärmning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2117" />
         <source>Meter BBP</source>
-        <translation>Mätare BBP</translation>
+        <translation>Mätare för BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2118" />
         <source>Meter Roast</source>
-        <translation type="unfinished" />
+        <translation>Mätare för rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2119" />
         <source>Meter Cooling</source>
-        <translation>Mätarkylning</translation>
+        <translation>Mätare för kylning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2120" />
         <source>PID Duty % BBP</source>
-        <translation>PID-drift % BBP</translation>
+        <translation>PID-styrsignal % vid BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2121" />
         <source>PID Duty % Roast</source>
-        <translation>PID-driftsprocent Rostning</translation>
+        <translation>PID-styrsignal % vid rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2122" />
         <source>PID Duty % Cooling</source>
-        <translation>PID-drift % kylning</translation>
+        <translation>PID-styrsignal % vid kylning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2123" />
@@ -14970,7 +14983,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2124" />
         <source>BBP Event</source>
-        <translation>BBP-evenemang</translation>
+        <translation>BBP-händelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2125" />
@@ -14980,7 +14993,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2126" />
         <source>PID Duty % Preheat</source>
-        <translation>PID-drift % förvärmning</translation>
+        <translation>PID-styrsignal % vid förvärmning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="2127" />
@@ -15005,7 +15018,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="2131" />
         <source>Event Batch</source>
-        <translation>Händelsegrupp</translation>
+        <translation>Satshändelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="3964" />
@@ -15016,7 +15029,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="3974" />
         <source>COOL</source>
-        <translation>HÄFTIGT</translation>
+        <translation>COOL</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="9496" />
@@ -15078,7 +15091,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="11110" />
         <source>AUCguide</source>
-        <translation type="unfinished" />
+        <translation>AUC-guide</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="103" />
@@ -15097,18 +15110,18 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/canvas.py" line="15924" />
         <location filename="../artisanlib/canvas.py" line="15915" />
         <source>CM</source>
-        <translation>CENTIMETER</translation>
+        <translation>CM</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15926" />
         <location filename="../artisanlib/canvas.py" line="15917" />
         <source>FC</source>
-        <translation type="unfinished" />
+        <translation>FC</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18108" />
         <source>Designer</source>
-        <translation type="unfinished" />
+        <translation>Profildesigner</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18942" />
@@ -15133,7 +15146,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="76" />
         <source>Form</source>
-        <translation type="unfinished" />
+        <translation>Formulär</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="160" />
@@ -15235,7 +15248,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/events.py" line="438" />
         <source>Pentagon</source>
-        <translation type="unfinished" />
+        <translation>Femhörning</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="439" />
@@ -15250,22 +15263,22 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/events.py" line="441" />
         <source>Hexagon 1</source>
-        <translation type="unfinished" />
+        <translation>Sexhörning 1</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="442" />
         <source>Hexagon 2</source>
-        <translation type="unfinished" />
+        <translation>Sexhörning 2</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="443" />
         <source>+</source>
-        <translation type="unfinished" />
+        <translation>+</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="444" />
         <source>x</source>
-        <translation type="unfinished" />
+        <translation>x</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="445" />
@@ -15278,7 +15291,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="2660" />
         <location filename="../plus/schedule.py" line="2530" />
         <source>Schedule</source>
-        <translation>Planen</translation>
+        <translation>Schema</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="4082" />
@@ -15291,7 +15304,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="2329" />
         <location filename="../artisanlib/dashboard.py" line="314" />
         <source>Roast</source>
-        <translation>Rosta</translation>
+        <translation>Rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2587" />
@@ -15303,43 +15316,43 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="2592" />
         <location filename="../artisanlib/dashboard.py" line="364" />
         <source>Designer</source>
-        <translation type="unfinished" />
+        <translation>Profildesigner</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2667" />
         <location filename="../artisanlib/large_lcds.py" line="393" />
         <source>Main LCDs</source>
-        <translation>Huvudsakliga LCD-skärmar</translation>
+        <translation>Huvuddisplayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2673" />
         <location filename="../artisanlib/large_lcds.py" line="560" />
         <source>Delta LCDs</source>
-        <translation>Delta LCD-skärmar</translation>
+        <translation>Deltadisplayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2678" />
         <location filename="../artisanlib/large_lcds.py" line="614" />
         <source>PID LCDs</source>
-        <translation>PID-LCD-skärmar</translation>
+        <translation>PID-displayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2683" />
         <location filename="../artisanlib/large_lcds.py" line="662" />
         <source>Extra LCDs</source>
-        <translation>Extra LCD-skärmar</translation>
+        <translation>Extradisplayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2688" />
         <location filename="../artisanlib/large_lcds.py" line="784" />
         <source>Phases LCDs</source>
-        <translation>Faser LCD-skärmar</translation>
+        <translation>Fasdisplayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2693" />
         <location filename="../artisanlib/large_lcds.py" line="890" />
         <source>Scale LCDs</source>
-        <translation>Skala LCD-skärmar</translation>
+        <translation>Vågdisplayer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="5451" />
@@ -15391,13 +15404,13 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="2261" />
         <location filename="../artisanlib/main.py" line="2221" />
         <source>artisan CSV...</source>
-        <translation>hantverkare CSV...</translation>
+        <translation>Artisan CSV...</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2265" />
         <location filename="../artisanlib/main.py" line="2225" />
         <source>artisan JSON...</source>
-        <translation>hantverkare JSON...</translation>
+        <translation>Artisan JSON...</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2366" />
@@ -15450,7 +15463,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2307" />
         <source>Roast Report PDF...</source>
-        <translation>Stekrapport PDF...</translation>
+        <translation>Rostningsrapport i PDF-format...</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2311" />
@@ -15460,7 +15473,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2328" />
         <source>Report</source>
-        <translation>Rapportera</translation>
+        <translation>Rapport</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2360" />
@@ -15472,7 +15485,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2340" />
         <source>Batches</source>
-        <translation>Partier</translation>
+        <translation>Satser</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2363" />
@@ -15493,7 +15506,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2394" />
         <source>Cut</source>
-        <translation>Skära</translation>
+        <translation>Klipp ut</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2397" />
@@ -15503,7 +15516,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2400" />
         <source>Paste</source>
-        <translation>Klistra</translation>
+        <translation>Klistra in</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2405" />
@@ -15533,7 +15546,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2427" />
         <source>Machine</source>
-        <translation type="unfinished">Maskin</translation>
+        <translation>Maskin</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2432" />
@@ -15543,17 +15556,17 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2435" />
         <source>Device...</source>
-        <translation>Apparat...</translation>
+        <translation>Enhet...</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2439" />
         <source>Port...</source>
-        <translation />
+        <translation>Port...</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2442" />
         <source>Sampling...</source>
-        <translation>Provtagning ...</translation>
+        <translation>Sampling...</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2445" />
@@ -15603,7 +15616,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2483" />
         <source>Batch...</source>
-        <translation>Omgång...</translation>
+        <translation>Sats...</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2486" />
@@ -15629,7 +15642,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="4272" />
         <location filename="../artisanlib/main.py" line="2540" />
         <source>Mode</source>
-        <translation type="unfinished">Läge</translation>
+        <translation>Läge</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="4266" />
@@ -15641,13 +15654,13 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="4270" />
         <location filename="../artisanlib/main.py" line="2547" />
         <source>Standard</source>
-        <translation type="unfinished" />
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="4268" />
         <location filename="../artisanlib/main.py" line="2553" />
         <source>Expert</source>
-        <translation type="unfinished" />
+        <translation>Expert</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2562" />
@@ -15664,22 +15677,22 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../artisanlib/main.py" line="2571" />
         <location filename="../artisanlib/main.py" line="2568" />
         <source>Fit BT to</source>
-        <translation>Montera BT till</translation>
+        <translation>Anpassa BT till</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2578" />
         <source>Fit BT to Bkgnd</source>
-        <translation>Montera BT till Bkgnd</translation>
+        <translation>Anpassa BT till bakgrund</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2582" />
         <source>Clear results</source>
-        <translation>Tydliga resultat</translation>
+        <translation>Rensa resultat</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2597" />
         <source>Simulator</source>
-        <translation type="unfinished" />
+        <translation>Simulator</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2602" />
@@ -15724,12 +15737,12 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2642" />
         <source>Events Editor</source>
-        <translation>Evenemangsredaktör</translation>
+        <translation>Händelseredigerare</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2648" />
         <source>Buttons</source>
-        <translation type="unfinished">Knappar</translation>
+        <translation>Knappar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2654" />
@@ -15739,7 +15752,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2698" />
         <source>Full Screen</source>
-        <translation>Fullskärm</translation>
+        <translation>Helskärm</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2717" />
@@ -15754,7 +15767,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2727" />
         <source>Keyboard Shortcuts</source>
-        <translation>Tangentbordsgenvägar</translation>
+        <translation>Kortkommandon</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2730" />
@@ -15774,7 +15787,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2740" />
         <source>Serial</source>
-        <translation>Serie</translation>
+        <translation>Serieport</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2744" />
@@ -15819,7 +15832,7 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
     <message>
         <location filename="../artisanlib/main.py" line="4139" />
         <source>View</source>
-        <translation>Se</translation>
+        <translation>Visa</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="4174" />
@@ -15872,12 +15885,13 @@ Färre noder: enklare kurva men kan förlora detaljer</translation>
         <location filename="../plus/schedule.py" line="1563" />
         <source>Register the currently loaded roast profile in the selected entry.
 This will overwrite some roast properties.</source>
-        <translation>Registrera den aktuellt laddade rostprofilen i den valda posten. Detta kommer att skriva över vissa rostegenskaper.</translation>
+        <translation>Registrera den inlästa rostningsprofilen i den valda posten.
+Vissa rostningsegenskaper kommer att skrivas över.</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="1564" />
         <source>Register Roast</source>
-        <translation>Registrera Roast</translation>
+        <translation>Registrera rostning</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="2587" />
@@ -15887,7 +15901,7 @@ This will overwrite some roast properties.</source>
     <message>
         <location filename="../plus/schedule.py" line="2957" />
         <source>Roasts will not adjust the schedule while the schedule window is closed</source>
-        <translation>Roasts justerar inte schemat medan schemafönstret är stängt</translation>
+        <translation>Rostningar påverkar inte schemat när schemafönstret är stängt</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="2958" />
@@ -15903,7 +15917,7 @@ This will overwrite some roast properties.</source>
         <location filename="../plus/schedule.py" line="3748" />
         <location filename="../plus/schedule.py" line="3327" />
         <source>Updating completed roast properties failed</source>
-        <translation>Det gick inte att uppdatera färdiga rostegenskaper</translation>
+        <translation>Det gick inte att uppdatera egenskaperna för den avslutade rostningen</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="3920" />
@@ -15917,17 +15931,17 @@ This will overwrite some roast properties.</source>
         <location filename="../plus/schedule.py" line="3454" />
         <location filename="../plus/schedule.py" line="3448" />
         <source>{} batches</source>
-        <translation>{} partier</translation>
+        <translation>{} satser</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="3814" />
         <source>Fetching completed roast properties failed</source>
-        <translation>Det gick inte att hämta färdiga stekegenskaper</translation>
+        <translation>Det gick inte att hämta egenskaperna för den avslutade rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="924" />
         <source>xlimit = ({2},{3}) ylimit = ({0},{1}) zlimit = ({4},{5})</source>
-        <translation type="unfinished" />
+        <translation>x-gränser = ({2},{3}) y-gränser = ({0},{1}) z-gränser = ({4},{5})</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="820" />
@@ -15937,13 +15951,13 @@ This will overwrite some roast properties.</source>
     <message>
         <location filename="../artisanlib/wheels.py" line="824" />
         <source>Wheel Graph saved</source>
-        <translation>Wheel Graph har sparats</translation>
+        <translation>Hjuldiagrammet har sparats</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="19084" />
         <location filename="../artisanlib/wheels.py" line="830" />
         <source>Open Wheel Graph</source>
-        <translation>Öppna Wheel Graph</translation>
+        <translation>Öppna hjuldiagram</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="13143" />
@@ -15991,17 +16005,17 @@ This will overwrite some roast properties.</source>
         <location filename="../artisanlib/main.py" line="13850" />
         <location filename="../artisanlib/comparator.py" line="2074" />
         <source>Invalid artisan format</source>
-        <translation>Ogiltigt hantverksformat</translation>
+        <translation>Ogiltigt Artisan-format</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1438" />
         <source>Load Ramp/Soak Table</source>
-        <translation>Lastramp/blötläggningsbord</translation>
+        <translation>Läs in tabell för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1547" />
         <source>Save Ramp/Soak Table</source>
-        <translation>Spara ramp/blötbord</translation>
+        <translation>Spara tabell för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4498" />
@@ -16150,12 +16164,12 @@ This will overwrite some roast properties.</source>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2572" />
         <source>The rampsoak-mode tells how to start and end the ramp/soak</source>
-        <translation>Rampsoak-läget talar om hur man startar och avslutar rampen/blötläggningen</translation>
+        <translation>Läget för ramp och hålltid styr hur förloppet börjar och slutar</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2573" />
         <source>Your rampsoak mode in this pid is:</source>
-        <translation>Ditt rampsoak-läge i denna pid är:</translation>
+        <translation>PID-regulatorns läge för ramp och hålltid:</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2574" />
@@ -16170,12 +16184,12 @@ This will overwrite some roast properties.</source>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2577" />
         <source>End output status at the end of ramp/soak: {0}</source>
-        <translation>Slututgångsstatus vid slutet av rampen/blötläggning: {0}</translation>
+        <translation>Utgångens tillstånd efter ramp och hålltid: {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2578" />
         <source>Output status while ramp/soak operation set to OFF: {0}</source>
-        <translation>Utgångsstatus när ramp/blötläggningsdrift är inställd på AV: {0}</translation>
+        <translation>Utgångens tillstånd när ramp och hålltid är avstängda: {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2579" />
@@ -16213,7 +16227,7 @@ Upprepa operationen i slutet: {0}</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="4527" />
         <location filename="../artisanlib/pid_dialogs.py" line="2592" />
         <source>Ramp Soak start-end mode</source>
-        <translation>Ramp Soak start-slut läge</translation>
+        <translation>Start- och slutläge för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3479" />
@@ -16540,23 +16554,23 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
     <message>
         <location filename="../artisanlib/background.py" line="694" />
         <source>Playback Events set ON</source>
-        <translation>Uppspelningshändelser inställd på PÅ</translation>
+        <translation>Uppspelning av händelser är aktiverad</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="757" />
         <source>Playback DROP set ON</source>
-        <translation>Uppspelning DROP inställd på ON</translation>
+        <translation>Uppspelning av DROP är aktiverad</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="778" />
         <source>Playback Aid set ON at {0} secs</source>
-        <translation>Uppspelningshjälp satt PÅ vid {0} sekunder</translation>
+        <translation>Uppspelningshjälpen är aktiverad vid {0} sekunder</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12616" />
         <location filename="../artisanlib/background.py" line="899" />
         <source>Load Background Roast Template</source>
-        <translation>Ladda bakgrundsstekmall</translation>
+        <translation>Läs in bakgrundsmall för rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="902" />
@@ -16625,7 +16639,7 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="5925" />
         <source>Roast properties updated but profile not saved to disk</source>
-        <translation>Grillegenskaper uppdaterade men profilen sparades inte på disken</translation>
+        <translation>Rostningsegenskaperna har uppdaterats men profilen har inte sparats på disk</translation>
     </message>
     <message>
         <location filename="../artisanlib/dialogs.py" line="1588" />
@@ -16641,7 +16655,7 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
     <message>
         <location filename="../artisanlib/dashboard.py" line="1503" />
         <source>Load roast template</source>
-        <translation>Ladda stekmall</translation>
+        <translation>Läs in rostningsmall</translation>
     </message>
     <message>
         <location filename="../artisanlib/modbusport.py" line="281" />
@@ -16759,7 +16773,7 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
     <message>
         <location filename="../artisanlib/pid_control.py" line="1734" />
         <source>Ramp/Soak pattern finished</source>
-        <translation>Ramp/Blötläggningsmönster färdigt</translation>
+        <translation>Mönstret för ramp och hålltid är klart</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="2023" />
@@ -16841,7 +16855,7 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
     <message>
         <location filename="../artisanlib/dialogs.py" line="677" />
         <source>Information</source>
-        <translation type="unfinished" />
+        <translation>Information</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="5804" />
@@ -16914,13 +16928,13 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
         <location filename="../artisanlib/main.py" line="11038" />
         <location filename="../artisanlib/main.py" line="1006" />
         <source>follow on</source>
-        <translation>Följ på</translation>
+        <translation>Följläge på</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="11041" />
         <location filename="../artisanlib/main.py" line="1008" />
         <source>follow off</source>
-        <translation>följa efter</translation>
+        <translation>Följläge av</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="22227" />
@@ -16962,7 +16976,7 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
     <message>
         <location filename="../artisanlib/main.py" line="3911" />
         <source>The artisan team</source>
-        <translation>Hantverkarteamet</translation>
+        <translation>Artisan-teamet</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3913" />
@@ -17153,7 +17167,7 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
         <location filename="../artisanlib/main.py" line="10244" />
         <location filename="../artisanlib/main.py" line="10233" />
         <source>PID mode Ramp/Soak</source>
-        <translation>PID-läge Ramp/Blötläggning</translation>
+        <translation>PID-läge för ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10247" />
@@ -17164,52 +17178,52 @@ OBS! Inspelad data kommer att raderas utan bekräftelse</translation>
     <message>
         <location filename="../artisanlib/main.py" line="10257" />
         <source>playback off</source>
-        <translation>uppspelning av</translation>
+        <translation>Uppspelning avstängd</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10261" />
         <source>playback by time</source>
-        <translation>uppspelning efter tid</translation>
+        <translation>Uppspelning efter tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10265" />
         <source>playback by BT</source>
-        <translation>uppspelning av BT</translation>
+        <translation>Uppspelning efter BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10269" />
         <source>playback by ET</source>
-        <translation>uppspelning av ET</translation>
+        <translation>Uppspelning efter ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10273" />
         <source>playback by time/BT</source>
-        <translation>uppspelning efter tid/BT</translation>
+        <translation>Uppspelning efter tid/BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10277" />
         <source>playback by time/ET</source>
-        <translation>uppspelning efter tid/ET</translation>
+        <translation>Uppspelning efter tid/ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10288" />
         <source>playback DROP off</source>
-        <translation>uppspelning DROP av</translation>
+        <translation>Uppspelning av DROP är avstängd</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10292" />
         <source>playback DROP by time</source>
-        <translation>uppspelning DROP-efter-tid</translation>
+        <translation>Uppspelning av DROP efter tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10296" />
         <source>playback DROP by BT</source>
-        <translation>uppspelning DROP av BT</translation>
+        <translation>Uppspelning av DROP efter BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10300" />
         <source>playback DROP by ET</source>
-        <translation>uppspelning DROP av ET</translation>
+        <translation>Uppspelning av DROP efter ET</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="10409" />
@@ -17267,7 +17281,8 @@ ArtisanViewer måste startas om!</translation>
         <location filename="../artisanlib/main.py" line="11739" />
         <source>Do you want to reset all settings?
 Artisan has to be restarted!</source>
-        <translation>Vill du återställa alla inställningar? Artisan måste startas om!</translation>
+        <translation>Vill du återställa alla inställningar?
+Artisan måste startas om!</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="11758" />
@@ -17297,28 +17312,28 @@ Artisan has to be restarted!</source>
     <message>
         <location filename="../artisanlib/main.py" line="12582" />
         <source>Auto Axis Graph Mode: Roast</source>
-        <translation>Auto Axis Graph-läge: Roaster</translation>
+        <translation>Automatiskt axelläge: Rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12584" />
         <source>Auto Axis Graph Mode: BBP+Roast</source>
-        <translation>Auto Axis Graph-läge: BBP+Rostning</translation>
+        <translation>Automatiskt axelläge: BBP+Rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12586" />
         <source>Auto Axis Graph Mode: BBP</source>
-        <translation>Automatiskt axelgrafläge: BBP</translation>
+        <translation>Automatiskt axelläge: BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12592" />
         <source>Auto Axis Graph Mode is off</source>
-        <translation>Autoaxelgrafläge är avstängt</translation>
+        <translation>Automatiskt axelläge är avstängt</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12652" />
         <location filename="../artisanlib/main.py" line="12636" />
         <source>PID Mode: Ramp/Soak</source>
-        <translation>PID-läge: Ramp/Blötläggning</translation>
+        <translation>PID-läge: Ramp/hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12654" />
@@ -17371,7 +17386,7 @@ Artisan has to be restarted!</source>
     <message>
         <location filename="../artisanlib/main.py" line="13476" />
         <source>Autosave path does not exist. Autosave failed.</source>
-        <translation>Autosave-sökvägen finns inte. Autospara misslyckades.</translation>
+        <translation>Sökvägen för automatiskt sparande finns inte. Filen kunde inte sparas automatiskt.</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13613" />
@@ -17387,12 +17402,12 @@ Artisan has to be restarted!</source>
         <location filename="../artisanlib/main.py" line="13718" />
         <location filename="../artisanlib/main.py" line="13706" />
         <source>Open</source>
-        <translation>Öppen</translation>
+        <translation>Öppna</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13720" />
         <source>URL</source>
-        <translation />
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13739" />
@@ -17402,27 +17417,27 @@ Artisan has to be restarted!</source>
     <message>
         <location filename="../artisanlib/main.py" line="13756" />
         <source>Select Directory</source>
-        <translation>Välj Katalog</translation>
+        <translation>Välj katalog</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13794" />
         <source>NEW ROAST canceled: incomplete profile lacking CHARGE and DROP found</source>
-        <translation>NEW ROAST avbruten: ofullständig profil saknar CHARGE och DROP hittades</translation>
+        <translation>Ny rostning avbröts. En ofullständig profil saknar CHARGE och DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13799" />
         <source>NEW ROAST canceled: incomplete profile lacking DROP found</source>
-        <translation>NEW ROAST avbruten: ofullständig profil som saknar DROP hittades</translation>
+        <translation>Ny rostning avbröts. En ofullständig profil saknar DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13815" />
         <source>New roast has started</source>
-        <translation>Ny stekning har börjat</translation>
+        <translation>En ny rostning har startat</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="13961" />
         <source>{0}  loaded </source>
-        <translation>{0} laddade</translation>
+        <translation>{0} har lästs in </translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="14227" />
@@ -17453,12 +17468,12 @@ Artisan has to be restarted!</source>
     <message>
         <location filename="../artisanlib/main.py" line="14724" />
         <source>Not a genuine artisan profile</source>
-        <translation>Inte en genuin hantverkarprofil</translation>
+        <translation>Ingen äkta Artisan-profil</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="14729" />
         <source>Modified artisan profile</source>
-        <translation>Modifierad hantverkarprofil</translation>
+        <translation>Ändrad Artisan-profil</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="14985" />
@@ -17481,18 +17496,18 @@ Artisan has to be restarted!</source>
     <message>
         <location filename="../artisanlib/main.py" line="15638" />
         <source>Not a genuine Artisan profile. Load it anyway?</source>
-        <translation>Inte en äkta hantverkarprofil. Ladda den ändå?</translation>
+        <translation>Det här är ingen äkta Artisan-profil. Vill du läsa in den ändå?</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="15659" />
         <location filename="../artisanlib/main.py" line="15639" />
         <source>Load Profile</source>
-        <translation>Lastprofil</translation>
+        <translation>Läs in profil</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="15658" />
         <source>Modified Artisan profile. Load it anyway?</source>
-        <translation>Ändrad hantverkarprofil. Ladda den ändå?</translation>
+        <translation>Artisan-profilen har ändrats. Vill du läsa in den ändå?</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="15718" />
@@ -17532,7 +17547,7 @@ Det är lämpligt att spara dina nuvarande inställningar i förväg via menyn H
         <location filename="../artisanlib/main.py" line="17382" />
         <location filename="../artisanlib/main.py" line="17380" />
         <source>Cancelled</source>
-        <translation>Inställt</translation>
+        <translation>Avbrutet</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="17396" />
@@ -17588,22 +17603,22 @@ Det är lämpligt att spara dina nuvarande inställningar i förväg via menyn H
     <message>
         <location filename="../artisanlib/main.py" line="18104" />
         <source>Your batch counter is currently turned off. Turn it on and set it to {} from the settings file to be imported?</source>
-        <translation>Din batchräknare är för närvarande avstängd. Slå på den och ställ in den på {} från inställningsfilen som ska importeras?</translation>
+        <translation>Satsräknaren är avstängd. Vill du aktivera den och ange värdet {} från inställningsfilen som ska importeras?</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="18106" />
         <source>Your batch counter is set to {}. Turn it off as in the settings file to be imported?</source>
-        <translation>Din batchräknare är inställd på {}. Vill du stänga av den som i inställningsfilen som ska importeras?</translation>
+        <translation>Satsräknaren står på {}. Vill du stänga av den som i inställningsfilen som ska importeras?</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="18108" />
         <source>Overwrite your current batch counter {} by {} from the settings file to be imported?</source>
-        <translation>Skriv över din nuvarande batchräknare {} med {} från inställningsfilen som ska importeras?</translation>
+        <translation>Vill du ersätta satsräknarens nuvarande värde {} med {} från inställningsfilen som ska importeras?</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="18112" />
         <source>Batch Counter</source>
-        <translation>Batchräknare</translation>
+        <translation>Satsräknare</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="18114" />
@@ -17634,7 +17649,7 @@ Det är lämpligt att spara dina nuvarande inställningar i förväg via menyn H
     <message>
         <location filename="../artisanlib/main.py" line="23434" />
         <source>Profile missing DRY event</source>
-        <translation>Profil saknas DRY-händelse</translation>
+        <translation>Profilen saknar händelsen DRY</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="23449" />
@@ -17675,7 +17690,7 @@ Det är lämpligt att spara dina nuvarande inställningar i förväg via menyn H
     <message>
         <location filename="../artisanlib/main.py" line="25348" />
         <source>artisan-settings</source>
-        <translation>hantverksmiljöer</translation>
+        <translation>artisan-inställningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="25349" />
@@ -17690,7 +17705,7 @@ Det är lämpligt att spara dina nuvarande inställningar i förväg via menyn H
     <message>
         <location filename="../artisanlib/main.py" line="25415" />
         <source>artisan-theme</source>
-        <translation>hantverkar-tema</translation>
+        <translation>artisan-tema</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="25416" />
@@ -17725,12 +17740,12 @@ Det är lämpligt att spara dina nuvarande inställningar i förväg via menyn H
     <message>
         <location filename="../artisanlib/main.py" line="25962" />
         <source>Save as background roast template?</source>
-        <translation>Spara som bakgrundsmall för stekning?</translation>
+        <translation>Spara som bakgrundsmall för rostning?</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="25971" />
         <source>Save Background Roast Template</source>
-        <translation>Spara bakgrundsstekmall</translation>
+        <translation>Spara bakgrundsmall för rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="26020" />
@@ -18095,27 +18110,27 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="5989" />
         <source>Alarm is calling: {0}</source>
-        <translation>Alarmet ringer: {0}</translation>
+        <translation>Larmet anropar programmet: {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="5991" />
         <source>Calling alarm failed on {0}</source>
-        <translation>Det gick inte att ringa alarmet på {0}</translation>
+        <translation>Larmet kunde inte anropa programmet {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="6006" />
         <source>Alarm trigger button error, description '{0}' not a number</source>
-        <translation>Fel vid larmutlösningsknapp, beskrivning '{0}' inte ett nummer</translation>
+        <translation>Larmet kunde inte aktivera knappen. Beskrivningen '{0}' är inte ett tal</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="6034" />
         <source>Alarm trigger slider error, description '{0}' not a valid number [0-100]</source>
-        <translation>Larmutlösarreglagefel, beskrivning '{0}' inte ett giltigt nummer [0-100]</translation>
+        <translation>Larmet kunde inte ställa in reglaget. Beskrivningen '{0}' är inte ett giltigt tal [0-100]</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="6116" />
         <source>Alarm trigger SV slider error, description '{0}' not a valid number</source>
-        <translation>Larmutlösare SV-reglagefel, beskrivning '{0}' är inte ett giltigt nummer</translation>
+        <translation>Larmet kunde inte ställa in SV-reglaget. Beskrivningen '{0}' är inte ett giltigt tal</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="6136" />
@@ -18135,7 +18150,7 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="8151" />
         <source>Scope has been reset</source>
-        <translation>Omfattning har återställts</translation>
+        <translation>Mätningen har återställts</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11499" />
@@ -18242,12 +18257,12 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="13172" />
         <source>Scope monitoring...</source>
-        <translation>Omfattningsövervakning...</translation>
+        <translation>Övervakar mätvärden...</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="13379" />
         <source>Scope stopped</source>
-        <translation>Omfattning stoppas</translation>
+        <translation>Övervakningen har stoppats</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="13687" />
@@ -18267,17 +18282,17 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="14020" />
         <source>Scope recording...</source>
-        <translation>Omfattningsinspelning...</translation>
+        <translation>Loggar mätvärden...</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14129" />
         <source>Scope recording stopped</source>
-        <translation>Scope-inspelning stoppad</translation>
+        <translation>Loggningen har stoppats</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14173" />
         <source>artisan platform needs to know the beans you are roasting</source>
-        <translation>Hantverksplattformen behöver veta vilka bönor du rostar</translation>
+        <translation>Artisan-plattformen behöver uppgifter om vilka bönor du rostar</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14277" />
@@ -18287,67 +18302,67 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="14337" />
         <source>CHARGE: Scope is not recording</source>
-        <translation>CHARGE: Scope spelar inte in</translation>
+        <translation>CHARGE: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14362" />
         <source>Roast time starts now 00:00 BT = {0}</source>
-        <translation>Grilltiden börjar nu 00:00 BT = {0}</translation>
+        <translation>Rostningstiden börjar nu 00:00 BT = {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14396" />
         <source>[TP] recorded at {0} BT = {1}</source>
-        <translation>[TP] inspelad vid {0} BT = {1}</translation>
+        <translation>[TP] registrerad vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14482" />
         <source>DRY END: Scope is not recording</source>
-        <translation>DRY END: Scope spelar inte in</translation>
+        <translation>DRY END: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14518" />
         <source>[DRY END] recorded at {0} BT = {1}</source>
-        <translation>[DRY END] inspelad vid {0} BT = {1}</translation>
+        <translation>[DRY END] registrerad vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14597" />
         <source>FC START: Scope is not recording</source>
-        <translation>FC START: Scope spelar inte in</translation>
+        <translation>FC START: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14635" />
         <source>[FC START] recorded at {0} BT = {1}</source>
-        <translation>[FC START] inspelad vid {0} BT = {1}</translation>
+        <translation>[FC START] registrerad vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14705" />
         <source>FC END: Scope is not recording</source>
-        <translation>FC END: Scope spelar inte in</translation>
+        <translation>FC END: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14747" />
         <source>[FC END] recorded at {0} BT = {1}</source>
-        <translation>[FC END] inspelad vid {0} BT = {1}</translation>
+        <translation>[FC END] registrerad vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14817" />
         <source>SC START: Scope is not recording</source>
-        <translation>SC START: Scope spelar inte in</translation>
+        <translation>SC START: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14865" />
         <source>[SC START] recorded at {0} BT = {1}</source>
-        <translation>[SC START] inspelad vid {0} BT = {1}</translation>
+        <translation>[SC START] registrerad vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14935" />
         <source>SC END: Scope is not recording</source>
-        <translation>SC END: Scope spelar inte in</translation>
+        <translation>SC END: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14982" />
         <source>[SC END] recorded at {0} BT = {1}</source>
-        <translation>[SC END] inspelad vid {0} BT = {1}</translation>
+        <translation>[SC END] registrerad vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14991" />
@@ -18362,28 +18377,28 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="15162" />
         <source>DROP: Scope is not recording</source>
-        <translation>DROP: Scope spelar inte in</translation>
+        <translation>DROP: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15215" />
         <source>Roast ended at {0} BT = {1}</source>
-        <translation>Stekningen slutade vid {0} BT = {1}</translation>
+        <translation>Rostningen avslutades vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15297" />
         <source>COOL: Scope is not recording</source>
-        <translation>COOL: Scope spelar inte in</translation>
+        <translation>COOL: Loggningen är inte igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15346" />
         <source>[COOL END] recorded at {0} BT = {1}</source>
-        <translation>[COOL END] inspelad vid {0} BT = {1}</translation>
+        <translation>[COOL END] registrerad vid {0} BT = {1}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15746" />
         <location filename="../artisanlib/canvas.py" line="15696" />
         <source>Event # {0} recorded at BT = {1}{2} Time = {3}</source>
-        <translation>Händelse # {0} inspelad vid BT = {1}{2} Tid = {3}</translation>
+        <translation>Händelse # {0} registrerad vid BT = {1}{2} Tid = {3}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15716" />
@@ -18403,17 +18418,17 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="17273" />
         <source>Polynomial coefficients (Horner form):</source>
-        <translation>Polynomkoefficienter (hornform):</translation>
+        <translation>Polynomkoefficienter (Horners form):</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17275" />
         <source>Knots:</source>
-        <translation>Knutar:</translation>
+        <translation>Knutpunkter:</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17277" />
         <source>Residual:</source>
-        <translation>Resterande:</translation>
+        <translation>Residual:</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17279" />
@@ -18428,34 +18443,34 @@ Korrigera detta på fliken Config&gt;Curves&gt;Analyze.</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="17780" />
         <source>Save Points</source>
-        <translation>Spara poäng</translation>
+        <translation>Spara punkter</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17789" />
         <source>Points saved</source>
-        <translation>Sparade poäng</translation>
+        <translation>Punkterna har sparats</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17799" />
         <source>Load Points</source>
-        <translation>Ladda poäng</translation>
+        <translation>Läs in punkter</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17812" />
         <source>Points loaded</source>
-        <translation>Poäng laddade</translation>
+        <translation>Punkterna har lästs in</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17895" />
         <source>Unable to start designer.
 Profile missing [CHARGE] or [DROP]</source>
-        <translation>Det gick inte att starta designer.
-Profil saknar [CHARGE] eller [DROP]</translation>
+        <translation>Det gick inte att starta profildesignern.
+Profilen saknar [CHARGE] eller [DROP]</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17896" />
         <source>Designer Init</source>
-        <translation type="unfinished" />
+        <translation>Start av profildesignern</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="18874" />
@@ -18465,22 +18480,22 @@ Profil saknar [CHARGE] eller [DROP]</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="19098" />
         <source> added to cupping notes</source>
-        <translation> läggs till koppningsnoter</translation>
+        <translation> har lagts till i koppningsanteckningarna</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="19109" />
         <source> added to roasting notes</source>
-        <translation> läggs till rostning noter</translation>
+        <translation> har lagts till i rostningsanteckningarna</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="19381" />
         <source>Mouse Cross ON: move mouse around</source>
-        <translation>Muskors PÅ: flytta runt musen</translation>
+        <translation>Hårkors PÅ: Flytta musen</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="19426" />
         <source>Mouse cross OFF</source>
-        <translation>Muskryss AV</translation>
+        <translation>Hårkors AV</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="1018" />
@@ -18902,22 +18917,22 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/queue.py" line="148" />
         <source>Roast successfully uploaded to the artisan platform</source>
-        <translation>Rosten har laddats upp till hantverksplattformen</translation>
+        <translation>Rostningen har laddats upp till Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../plus/queue.py" line="460" />
         <source>Queuing roast for upload to the artisan platform</source>
-        <translation>Köande stekning för uppladdning till hantverksplattformen</translation>
+        <translation>Rostningen köas för uppladdning till Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../plus/sync.py" line="747" />
         <source>Updated data received from artisan platform</source>
-        <translation>Uppdaterad data mottagen från hantverksplattformen</translation>
+        <translation>Uppdaterade data har tagits emot från Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../plus/controller.py" line="224" />
         <source>Keyring error: Ensure that gnome-keyring is installed.</source>
-        <translation>Nyckelring fel: Se till att gnome-nyckelring är installerad.</translation>
+        <translation>Nyckelringsfel: Se till att gnome-keyring är installerat.</translation>
     </message>
     <message>
         <location filename="../plus/controller.py" line="247" />
@@ -18932,7 +18947,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/controller.py" line="261" />
         <source>Connected to the artisan platform</source>
-        <translation>Ansluten till hantverkarplattformen</translation>
+        <translation>Ansluten till Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../plus/controller.py" line="391" />
@@ -18940,7 +18955,7 @@ Fortsätta?</translation>
         <location filename="../plus/controller.py" line="303" />
         <location filename="../plus/controller.py" line="279" />
         <source>artisan platform disconnected</source>
-        <translation>hantverkarplattformen frånkopplad</translation>
+        <translation>Frånkopplad från Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../plus/controller.py" line="286" />
@@ -18965,12 +18980,12 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/controller.py" line="425" />
         <source>artisan platform reconnected</source>
-        <translation>hantverksplattformen återansluten</translation>
+        <translation>Anslutningen till Artisan-plattformen har återställts</translation>
     </message>
     <message>
         <location filename="../plus/stock.py" line="487" />
         <source>bag</source>
-        <translation>väska</translation>
+        <translation>säck</translation>
     </message>
     <message>
         <location filename="../plus/stock.py" line="488" />
@@ -18985,7 +19000,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/stock.py" line="492" />
         <source>bags</source>
-        <translation>påsar</translation>
+        <translation>säckar</translation>
     </message>
     <message>
         <location filename="../plus/stock.py" line="493" />
@@ -18995,7 +19010,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/stock.py" line="494" />
         <source>barrels</source>
-        <translation>fat</translation>
+        <translation>tunnor</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="1358" />
@@ -19022,7 +19037,7 @@ Fortsätta?</translation>
         <location filename="../plus/schedule.py" line="1449" />
         <location filename="../plus/schedule.py" line="1448" />
         <source>by</source>
-        <translation>förbi</translation>
+        <translation>av</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="1451" />
@@ -19062,18 +19077,18 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/schedule.py" line="2015" />
         <source>Create roast schedule on the platform</source>
-        <translation>Skapa roastningsschema på plattformen</translation>
+        <translation>Skapa ett rostningsschema på plattformen</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="2307" />
         <source>No completed roasts</source>
-        <translation>Inga färdiga stekar</translation>
+        <translation>Inga avslutade rostningar</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="2355" />
         <source>Schedule Updated!</source>
         <translatorcomment>Stekschema uppdaterat!</translatorcomment>
-        <translation />
+        <translation>Schemat har uppdaterats!</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="5119" />
@@ -19081,7 +19096,7 @@ Fortsätta?</translation>
         <location filename="../plus/login.py" line="94" />
         <location filename="../plus/schedule.py" line="2484" />
         <source>Sign in to your artisan account</source>
-        <translation>Logga in på ditt hantverkarkonto</translation>
+        <translation>Logga in på ditt Artisan-konto</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="3506" />
@@ -19101,12 +19116,12 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/schedule.py" line="4260" />
         <source>nothing to weight</source>
-        <translation>inget att vikta</translation>
+        <translation>inget att väga</translation>
     </message>
     <message>
         <location filename="../plus/login.py" line="80" />
         <source>An artisan account unlocks more features.</source>
-        <translation>Ett hantverkskonto låser upp fler funktioner.</translation>
+        <translation>Ett Artisan-konto ger tillgång till fler funktioner.</translation>
     </message>
     <message>
         <location filename="../plus/login.py" line="80" />
@@ -19136,17 +19151,17 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/dashboard.py" line="337" />
         <source>Links to selected beans, blend and space on the platform</source>
-        <translation>Länkar till utvalda bönor, blandningar och utrymme på plattformen</translation>
+        <translation>Länkar till valda bönor, vald blandning och vald lagerplats på plattformen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="1157" />
         <source>debug logging ON</source>
-        <translation>felsökning loggning PÅ</translation>
+        <translation>Felsökningsloggning PÅ</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="1158" />
         <source>debug logging OFF</source>
-        <translation>felsökning loggning AV</translation>
+        <translation>Felsökningsloggning AV</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="1172" />
@@ -19161,12 +19176,12 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/main.py" line="1176" />
         <source>Paid until</source>
-        <translation>Betalas till</translation>
+        <translation>Betalt till och med</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="1204" />
         <source>Please visit our {0}shop{1} to extend your subscription</source>
-        <translation>Besök vår {0} butik {1} för att förlänga din prenumeration</translation>
+        <translation>Besök vår {0}butik{1} för att förlänga din prenumeration</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="1221" />
@@ -19256,22 +19271,22 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="133" />
         <source>Meter</source>
-        <translation type="unfinished" />
+        <translation>Mätare</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="134" />
         <source>PID</source>
-        <translation type="unfinished" />
+        <translation>PID</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="135" />
         <source>TC4</source>
-        <translation type="unfinished" />
+        <translation>TC4</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="136" />
         <source>Prog</source>
-        <translation type="unfinished" />
+        <translation>Prog</translation>
     </message>
 </context><context>
     <name>Scope Annotation</name>
@@ -19280,42 +19295,42 @@ Fortsätta?</translation>
         <location filename="../artisanlib/canvas.py" line="8336" />
         <location filename="../artisanlib/canvas.py" line="8324" />
         <source>TP {0}</source>
-        <translation type="unfinished" />
+        <translation>TP {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14466" />
         <location filename="../artisanlib/canvas.py" line="14432" />
         <location filename="../artisanlib/canvas.py" line="8350" />
         <source>DE {0}</source>
-        <translation type="unfinished" />
+        <translation>DE {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14583" />
         <location filename="../artisanlib/canvas.py" line="14549" />
         <location filename="../artisanlib/canvas.py" line="8365" />
         <source>FCs {0}</source>
-        <translation>FC {0}</translation>
+        <translation>FCs {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14693" />
         <location filename="../artisanlib/canvas.py" line="14662" />
         <location filename="../artisanlib/canvas.py" line="8379" />
         <source>FCe {0}</source>
-        <translation type="unfinished" />
+        <translation>FCe {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14805" />
         <location filename="../artisanlib/canvas.py" line="14775" />
         <location filename="../artisanlib/canvas.py" line="8401" />
         <source>SCs {0}</source>
-        <translation>SC: er {0}</translation>
+        <translation>SCs {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="14923" />
         <location filename="../artisanlib/canvas.py" line="14893" />
         <location filename="../artisanlib/canvas.py" line="8415" />
         <source>SCe {0}</source>
-        <translation type="unfinished" />
+        <translation>SCe {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15102" />
@@ -19323,13 +19338,13 @@ Fortsätta?</translation>
         <location filename="../artisanlib/canvas.py" line="11894" />
         <location filename="../artisanlib/canvas.py" line="8449" />
         <source>DROP {0}</source>
-        <translation type="unfinished" />
+        <translation>DROP {0}</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15285" />
         <location filename="../artisanlib/canvas.py" line="15253" />
         <source>CE {0}</source>
-        <translation type="unfinished" />
+        <translation>CE {0}</translation>
     </message>
     <message>
         <source>CHARGE</source>
@@ -19357,7 +19372,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/roastpath.py" line="58" />
         <location filename="../plus/schedule.py" line="3125" />
         <source>Roaster Scope</source>
-        <translation type="unfinished" />
+        <translation>Rostningsprofil</translation>
     </message>
 </context><context>
     <name>StatusBar</name>
@@ -19442,7 +19457,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="4547" />
         <location filename="../artisanlib/pid_dialogs.py" line="2610" />
         <source>Ramp/Soak operation cancelled</source>
-        <translation>Ramp / Blöt operation avbruten</translation>
+        <translation>Inställningen av ramp och hålltid avbröts</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4550" />
@@ -19480,7 +19495,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="4590" />
         <location filename="../artisanlib/pid_dialogs.py" line="2653" />
         <source>RampSoak could not be changed</source>
-        <translation>RampSoak kunde inte ändras</translation>
+        <translation>Det gick inte att ändra ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4593" />
@@ -19492,35 +19507,35 @@ Fortsätta?</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="4652" />
         <location filename="../artisanlib/pid_dialogs.py" line="2667" />
         <source>Reading Ramp/Soak {0} ...</source>
-        <translation>Läser ramp / blötläggning {0} ...</translation>
+        <translation>Läser ramp och hålltid {0} ...</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4657" />
         <location filename="../artisanlib/pid_dialogs.py" line="2672" />
         <source>problem reading Ramp/Soak</source>
-        <translation>problem med att läsa Ramp / Soak</translation>
+        <translation>Det gick inte att läsa ramp och hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4660" />
         <location filename="../artisanlib/pid_dialogs.py" line="2675" />
         <source>Finished reading Ramp/Soak val.</source>
-        <translation>Avslutad läsning Ramp / Soak val.</translation>
+        <translation>Värden för ramp och hålltid har lästs in</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2724" />
         <source>Finished reading pid values</source>
-        <translation>Färdiga läsning av pidvärden</translation>
+        <translation>PID-värdena har lästs in</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4864" />
         <location filename="../artisanlib/pid_dialogs.py" line="2831" />
         <source>Ramp/Soak successfully written</source>
-        <translation>Ramp / Blöt framgångsrikt skrivet</translation>
+        <translation>Ramp och hålltid har skrivits</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3627" />
         <source>Time Units successfully set to MM:SS</source>
-        <translation>Tidsenheter framgångsrikt inställda på MM: SS</translation>
+        <translation>Tidsformatet har ställts in på MM:SS</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3630" />
@@ -19550,7 +19565,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3826" />
         <source>setNsv(): bad response</source>
-        <translation>setNsv (): dåligt svar</translation>
+        <translation>setNsv(): ogiltigt svar</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3883" />
@@ -19560,7 +19575,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3886" />
         <source>setNpid(): bad confirmation</source>
-        <translation>setNpid (): dålig bekräftelse</translation>
+        <translation>setNpid(): ogiltig bekräftelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3891" />
@@ -19575,7 +19590,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3919" />
         <source>setNpid(): Unable to set pid {0} </source>
-        <translation>setNpid (): Det går inte att ställa in pid {0}</translation>
+        <translation>setNpid(): Det gick inte att ställa in pid {0} </translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4040" />
@@ -19591,7 +19606,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4049" />
         <source>setsv(): Unable to set SV</source>
-        <translation>setsv (): Det går inte att ställa in SV</translation>
+        <translation>setsv(): Det gick inte att ställa in SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="374" />
@@ -19621,7 +19636,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4295" />
         <source>getallpid(): Unable to read pid values</source>
-        <translation>getallpid (): Det går inte att läsa pid-värden</translation>
+        <translation>getallpid(): Det gick inte att läsa PID-värdena</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4323" />
@@ -19631,7 +19646,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4326" />
         <source>getallpid(): Unable to read current sv</source>
-        <translation>getallpid (): Det går inte att läsa aktuellt sv</translation>
+        <translation>getallpid(): Det gick inte att läsa aktuellt SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4404" />
@@ -19671,17 +19686,17 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4777" />
         <source>SV</source>
-        <translation type="unfinished" />
+        <translation>SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4778" />
         <source>Ramp (MM:SS)</source>
-        <translation>Ramp (MM: SS)</translation>
+        <translation>Ramp (MM:SS)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4779" />
         <source>Soak (MM:SS)</source>
-        <translation>Blötlägg (MM: SS)</translation>
+        <translation>Hålltid (MM:SS)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4881" />
@@ -19691,32 +19706,32 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4918" />
         <source>SV =</source>
-        <translation type="unfinished" />
+        <translation>SV =</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="697" />
         <source>Playback Events set OFF</source>
-        <translation>Uppspelningshändelser inaktiverade</translation>
+        <translation>Uppspelning av händelser är avstängd</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="760" />
         <source>Playback DROP set OFF</source>
-        <translation>Uppspelning DROP inställd AV</translation>
+        <translation>Uppspelning av DROP är avstängd</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="781" />
         <source>Playback Aid set OFF</source>
-        <translation>Uppspelningshjälp avstängt</translation>
+        <translation>Uppspelningshjälpen är avstängd</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="470" />
         <source>{0} successfully sent to pid</source>
-        <translation type="unfinished" />
+        <translation>{0} har skickats till PID-regulatorn</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_control.py" line="479" />
         <source>setpid(): There was a problem setting {0}</source>
-        <translation>setpid (): Det gick inte att ställa in {0}</translation>
+        <translation>setpid(): Det gick inte att ställa in {0}</translation>
     </message>
     <message>
         <source>Autotune cancelled</source>
@@ -19736,32 +19751,32 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/schedule.py" line="2424" />
         <source>Completed</source>
-        <translation>Avslutad</translation>
+        <translation>Slutförda</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3429" />
         <location filename="../artisanlib/pid_dialogs.py" line="2276" />
         <location filename="../artisanlib/pid_dialogs.py" line="1023" />
         <source>PID</source>
-        <translation type="unfinished" />
+        <translation>PID</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1026" />
         <source>Ramp/Soak</source>
-        <translation type="unfinished">Rampa / blötlägg</translation>
+        <translation>Ramp/hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3423" />
         <location filename="../artisanlib/pid_dialogs.py" line="2262" />
         <location filename="../artisanlib/pid_dialogs.py" line="1141" />
         <source>RS</source>
-        <translation type="unfinished" />
+        <translation>RS</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3426" />
         <location filename="../artisanlib/pid_dialogs.py" line="2265" />
         <source>SV</source>
-        <translation type="unfinished" />
+        <translation>SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="3432" />
@@ -19774,23 +19789,23 @@ Fortsätta?</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="3435" />
         <location filename="../artisanlib/pid_dialogs.py" line="2282" />
         <source>Extra</source>
-        <translation type="unfinished" />
+        <translation>Extra</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="4899" />
         <source>General</source>
-        <translation>Allmän</translation>
+        <translation>Allmänt</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="593" />
         <location filename="../artisanlib/events.py" line="1944" />
         <source>Config</source>
-        <translation type="unfinished">Konfigurera</translation>
+        <translation>Inställningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1951" />
         <source>Buttons</source>
-        <translation type="unfinished">Knappar</translation>
+        <translation>Knappar</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1957" />
@@ -19810,7 +19825,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/events.py" line="1978" />
         <source>Style</source>
-        <translation type="unfinished">Stil</translation>
+        <translation>Stil</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1982" />
@@ -19821,24 +19836,24 @@ Fortsätta?</translation>
         <location filename="../artisanlib/devices.py" line="2143" />
         <location filename="../artisanlib/ports.py" line="1839" />
         <source>ET/BT</source>
-        <translation>ET / BT</translation>
+        <translation>ET/BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1743" />
         <location filename="../artisanlib/background.py" line="597" />
         <source>Events</source>
-        <translation type="unfinished">evenemang</translation>
+        <translation>Händelser</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1747" />
         <location filename="../artisanlib/background.py" line="601" />
         <source>Data</source>
-        <translation type="unfinished" />
+        <translation>Data</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1736" />
         <source>Roast</source>
-        <translation type="unfinished">Rosta</translation>
+        <translation>Rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1739" />
@@ -19853,7 +19868,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1753" />
         <source>Setup</source>
-        <translation>Uppstart</translation>
+        <translation>Inställningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3012" />
@@ -19863,7 +19878,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3013" />
         <source>Loads</source>
-        <translation>Massor</translation>
+        <translation>Laster</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3014" />
@@ -19879,7 +19894,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="1532" />
         <source>RoR</source>
-        <translation type="unfinished" />
+        <translation>RoR</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1538" />
@@ -19889,7 +19904,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/curves.py" line="1544" />
         <source>Plotter</source>
-        <translation type="unfinished" />
+        <translation>Plotter</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="1550" />
@@ -19909,7 +19924,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/statistics.py" line="610" />
         <source>Statistics</source>
-        <translation type="unfinished">Statistik</translation>
+        <translation>Statistik</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="280" />
@@ -19919,13 +19934,13 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/alarms.py" line="289" />
         <source>Alarm Sets</source>
-        <translation type="unfinished">Larmuppsättningar</translation>
+        <translation>Larmuppsättningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="4308" />
         <location filename="../artisanlib/main.py" line="4301" />
         <source>Scale</source>
-        <translation>Skala</translation>
+        <translation>Våg</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2146" />
@@ -19940,7 +19955,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="2158" />
         <source>Ambient</source>
-        <translation>Omgivande</translation>
+        <translation>Omgivning</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2161" />
@@ -19950,7 +19965,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="2167" />
         <source>Batch Manager</source>
-        <translation>Batchhanterare</translation>
+        <translation>Satshanterare</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="577" />
@@ -19973,29 +19988,29 @@ Fortsätta?</translation>
         <location filename="../artisanlib/events.py" line="2957" />
         <location filename="../artisanlib/wheels.py" line="336" />
         <source>Label</source>
-        <translation type="unfinished">Märka</translation>
+        <translation>Etikett</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="337" />
         <source>Parent</source>
-        <translation>Förälder</translation>
+        <translation>Överordnad</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="338" />
         <source>Width</source>
-        <translation type="unfinished">Bredd</translation>
+        <translation>Bredd</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="2964" />
         <location filename="../artisanlib/wheels.py" line="575" />
         <location filename="../artisanlib/wheels.py" line="339" />
         <source>Color</source>
-        <translation type="unfinished">Färg</translation>
+        <translation>Färg</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="340" />
         <source>Opaqueness</source>
-        <translation type="unfinished">Ogenomskinlighet</translation>
+        <translation>Ogenomskinlighet</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="569" />
@@ -20020,7 +20035,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/wheels.py" line="573" />
         <source>Projection</source>
-        <translation>Utsprång</translation>
+        <translation>Projektion</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="279" />
@@ -20031,26 +20046,26 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/wheels.py" line="576" />
         <source>Color Pattern</source>
-        <translation type="unfinished">Färgmönster</translation>
+        <translation>Färgmönster</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2747" />
         <location filename="../artisanlib/pid_dialogs.py" line="1047" />
         <location filename="../artisanlib/pid_dialogs.py" line="876" />
         <source>SV</source>
-        <translation type="unfinished" />
+        <translation>SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1048" />
         <location filename="../artisanlib/pid_dialogs.py" line="877" />
         <source>Ramp</source>
-        <translation type="unfinished" />
+        <translation>Ramp</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="1049" />
         <location filename="../artisanlib/pid_dialogs.py" line="878" />
         <source>Soak</source>
-        <translation>Blöta</translation>
+        <translation>Hålltid</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1115" />
@@ -20058,7 +20073,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/pid_dialogs.py" line="1050" />
         <location filename="../artisanlib/pid_dialogs.py" line="879" />
         <source>Action</source>
-        <translation type="unfinished">Handling</translation>
+        <translation>Åtgärd</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1116" />
@@ -20081,12 +20096,12 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2748" />
         <source>Ramp HH:MM</source>
-        <translation>Ramp HH: MM</translation>
+        <translation>Ramp HH:MM</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="2749" />
         <source>Soak HH:MM</source>
-        <translation>Blötlägg HH: MM</translation>
+        <translation>Hålltid HH:MM</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4733" />
@@ -20094,7 +20109,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/events.py" line="4194" />
         <location filename="../artisanlib/events.py" line="2959" />
         <source>Type</source>
-        <translation type="unfinished">Typ</translation>
+        <translation>Typ</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="277" />
@@ -20109,7 +20124,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/events.py" line="2962" />
         <source>Documentation</source>
-        <translation type="unfinished">Dokumentation</translation>
+        <translation>Dokumentation</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="2963" />
@@ -20119,13 +20134,13 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/events.py" line="2965" />
         <source>Text Color</source>
-        <translation type="unfinished">Text färg</translation>
+        <translation>Textfärg</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2962" />
         <location filename="../artisanlib/ports.py" line="1938" />
         <source>Device</source>
-        <translation type="unfinished">Enhet</translation>
+        <translation>Enhet</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1939" />
@@ -20135,17 +20150,17 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="1940" />
         <source>Baud Rate</source>
-        <translation type="unfinished">Överföringshastighet</translation>
+        <translation>Överföringshastighet</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1941" />
         <source>Byte Size</source>
-        <translation type="unfinished">Byte storlek</translation>
+        <translation>Bytestorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1942" />
         <source>Parity</source>
-        <translation type="unfinished">Paritet</translation>
+        <translation>Paritet</translation>
     </message>
     <message>
         <location filename="../artisanlib/ports.py" line="1943" />
@@ -20155,7 +20170,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/ports.py" line="1944" />
         <source>Timeout</source>
-        <translation type="unfinished">Paus</translation>
+        <translation>Tidsgräns</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="223" />
@@ -20166,94 +20181,94 @@ Fortsätta?</translation>
         <location filename="../artisanlib/background.py" line="1029" />
         <location filename="../artisanlib/background.py" line="941" />
         <source>Time</source>
-        <translation type="unfinished">Tid</translation>
+        <translation>Tid</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="4632" />
         <location filename="../artisanlib/background.py" line="1124" />
         <source>#{0} {1}{2}</source>
-        <translation># {0} {1} {2}</translation>
+        <translation>#{0} {1}{2}</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3027" />
         <source>Power</source>
-        <translation type="unfinished">Kraft</translation>
+        <translation>Effekt</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3030" />
         <source>Duration</source>
-        <translation type="unfinished">Varaktighet</translation>
+        <translation>Varaktighet</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3036" />
         <source>CO2</source>
-        <translation type="unfinished" />
+        <translation>CO2</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3039" />
         <source>Load</source>
-        <translation type="unfinished">Ladda</translation>
+        <translation>Last</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1112" />
         <location filename="../artisanlib/roast_properties.py" line="3042" />
         <source>Source</source>
-        <translation type="unfinished">Källa</translation>
+        <translation>Källa</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3045" />
         <source>Kind</source>
-        <translation>Snäll</translation>
+        <translation>Slag</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="149" />
         <source>t</source>
-        <translation type="unfinished" />
+        <translation>t</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="151" />
         <source>P1</source>
-        <translation type="unfinished" />
+        <translation>P1</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="152" />
         <source>P2</source>
-        <translation type="unfinished" />
+        <translation>P2</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="153" />
         <source>P3</source>
-        <translation type="unfinished" />
+        <translation>P3</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="154" />
         <source>P4</source>
-        <translation type="unfinished" />
+        <translation>P4</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="155" />
         <source>P5</source>
-        <translation type="unfinished" />
+        <translation>P5</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="156" />
         <source>P6</source>
-        <translation type="unfinished" />
+        <translation>P6</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="157" />
         <source>P7</source>
-        <translation type="unfinished" />
+        <translation>P7</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="158" />
         <source>P8</source>
-        <translation type="unfinished" />
+        <translation>P8</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="159" />
         <source>P9</source>
-        <translation type="unfinished" />
+        <translation>P9</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="221" />
@@ -20266,22 +20281,22 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/dialogs.py" line="1381" />
         <source>Name</source>
-        <translation>namn</translation>
+        <translation>Namn</translation>
     </message>
     <message>
         <location filename="../artisanlib/dialogs.py" line="1382" />
         <source>Weight</source>
-        <translation type="unfinished">Vikt</translation>
+        <translation>Vikt</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1106" />
         <source>Nr</source>
-        <translation type="unfinished" />
+        <translation>Nr</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1107" />
         <source>Status</source>
-        <translation type="unfinished" />
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1108" />
@@ -20296,12 +20311,12 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/alarms.py" line="1110" />
         <source>From</source>
-        <translation type="unfinished">Från</translation>
+        <translation>Från</translation>
     </message>
     <message>
         <location filename="../artisanlib/alarms.py" line="1113" />
         <source>Condition</source>
-        <translation>Tillstånd</translation>
+        <translation>Villkor</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2963" />
@@ -20326,12 +20341,12 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="2967" />
         <source>y1(x)</source>
-        <translation>y1 (x)</translation>
+        <translation>y1(x)</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2968" />
         <source>y2(x)</source>
-        <translation>y2 (x)</translation>
+        <translation>y2(x)</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2969" />
@@ -20366,7 +20381,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/transposer.py" line="225" />
         <source>BT</source>
-        <translation type="unfinished" />
+        <translation>BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="1259" />
@@ -20380,7 +20395,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/transposer.py" line="1185" />
         <location filename="../artisanlib/transposer.py" line="1076" />
         <source>Target</source>
-        <translation type="unfinished">Mål</translation>
+        <translation>Mål</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="1261" />
@@ -20443,7 +20458,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/canvas.py" line="455" />
         <location filename="../artisanlib/canvas.py" line="439" />
         <source>Acidity</source>
-        <translation>Aciditet</translation>
+        <translation>Syra</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="535" />
@@ -20551,7 +20566,7 @@ Fortsätta?</translation>
         <location filename="../artisanlib/canvas.py" line="473" />
         <location filename="../artisanlib/canvas.py" line="461" />
         <source>Overall</source>
-        <translation>Övergripande</translation>
+        <translation>Helhetsintryck</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="467" />
@@ -20577,12 +20592,12 @@ Fortsätta?</translation>
         <location filename="../artisanlib/canvas.py" line="519" />
         <location filename="../artisanlib/canvas.py" line="487" />
         <source>Finish</source>
-        <translation>Avsluta</translation>
+        <translation>Avslutning</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="490" />
         <source>Brightness</source>
-        <translation>Ljusstyrka</translation>
+        <translation>Friskhet</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="491" />
@@ -20613,27 +20628,27 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="521" />
         <source>Roast Color</source>
-        <translation>Stekt färg</translation>
+        <translation>Rostningsfärg</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="522" />
         <source>Crema Texture</source>
-        <translation>Crema-struktur</translation>
+        <translation>Cremans struktur</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="523" />
         <source>Crema Volume</source>
-        <translation>Crema Volym</translation>
+        <translation>Cremans volym</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="527" />
         <source>Bitterness</source>
-        <translation>Bitterhet</translation>
+        <translation>Beska</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="528" />
         <source>Defects</source>
-        <translation>Fel</translation>
+        <translation>Defekter</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="529" />
@@ -20675,13 +20690,13 @@ Fortsätta?</translation>
         <location filename="../artisanlib/main.py" line="760" />
         <location filename="../artisanlib/main.py" line="720" />
         <source>Zoom</source>
-        <translation type="unfinished" />
+        <translation>Zoom</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="908" />
         <location filename="../artisanlib/main.py" line="794" />
         <source>Lines</source>
-        <translation>Rader</translation>
+        <translation>Linjer</translation>
     </message>
 </context><context>
     <name>Tooltip</name>
@@ -20698,12 +20713,12 @@ Fortsätta?</translation>
     <message>
         <location filename="../plus/schedule.py" line="2323" />
         <source>Open scale task display green</source>
-        <translation>Öppen skala uppgiftsdisplay grön</translation>
+        <translation>Öppna vågens uppgiftsvisning för råkaffe</translation>
     </message>
     <message>
         <location filename="../plus/schedule.py" line="2326" />
         <source>Open scale task display roasted</source>
-        <translation>Öppen skala uppgiftsvisning rostad</translation>
+        <translation>Öppna vågens uppgiftsvisning för rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="95" />
@@ -20728,7 +20743,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/axis.py" line="194" />
         <source>Do not set time axis min and max from profile on load</source>
-        <translation>Ställ inte in tidaxeln min och max från profil vid belastning</translation>
+        <translation>Hämta inte tidsaxelns gränser från profilen vid inläsning</translation>
     </message>
     <message>
         <location filename="../artisanlib/axis.py" line="199" />
@@ -20783,7 +20798,7 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/wheels.py" line="104" />
         <source>Aspect Ratio</source>
-        <translation type="unfinished">Bildförhållande</translation>
+        <translation>Bildförhållande</translation>
     </message>
     <message>
         <location filename="../artisanlib/wheels.py" line="115" />
@@ -20895,95 +20910,95 @@ Fortsätta?</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="354" />
         <source>Slider to be set by the positive PID duty signal</source>
-        <translation>Skjutreglaget ska ställas in av den positiva PID-driftsignalen</translation>
+        <translation>Skjutreglage som styrs av PID-regulatorns positiva styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="362" />
         <source>Slider to be set by the negative PID duty signal</source>
-        <translation>Skjutreglaget ska ställas in av den negativa PID-driftsignalen</translation>
+        <translation>Skjutreglage som styrs av PID-regulatorns negativa styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="372" />
         <source>Activate range limit for positive PID output slider</source>
-        <translation>Aktivera intervallgräns för positiv PID-utgångsreglage</translation>
+        <translation>Begränsa reglagets intervall för den positiva PID-utgången</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="377" />
         <source>Activate range limit for negative PID output slider</source>
-        <translation>Aktivera intervallgräns för negativ PID-utgångsreglage</translation>
+        <translation>Begränsa reglagets intervall för den negativa PID-utgången</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="385" />
         <source>Positive output slider value at 0% duty</source>
-        <translation>Positivt utmatningsreglagevärde vid 0 % belastning</translation>
+        <translation>Reglagevärde för positiv utgång vid 0 % styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="393" />
         <source>Positive output slider value at 100% duty</source>
-        <translation>Positivt utmatningsreglagevärde vid 100 % drift</translation>
+        <translation>Reglagevärde för positiv utgång vid 100 % styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="405" />
         <source>Negative output slider value at 0% duty</source>
-        <translation>Negativt utmatningsreglagevärde vid 0 % drift</translation>
+        <translation>Reglagevärde för negativ utgång vid 0 % styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="413" />
         <source>Negative output slider value at -100% duty</source>
-        <translation>Negativt utmatningsreglagevärde vid -100 % drift</translation>
+        <translation>Reglagevärde för negativ utgång vid −100 % styrsignal</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="438" />
         <source>If active, positive duties set negative outputs and negative ones the positive outputs</source>
-        <translation>Om aktiva ställer positiva uppgifter negativa utgångar och negativa de positiva utgångarna</translation>
+        <translation>När rutan är markerad styr positiva signaler de negativa utgångarna och negativa signaler de positiva utgångarna</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="470" />
         <source>Manual set value (SV)</source>
-        <translation>Manuellt inställt värde (SV)</translation>
+        <translation>Manuellt börvärde (SV)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="480" />
         <source>In background follow mode the set value (SV) is taken
 from the selected source signal with a positive time offset
 specified by the lookahead</source>
-        <translation>I bakgrundsföljningsläget tas det inställda värdet (SV).
+        <translation>När bakgrundsprofilen följs hämtas börvärdet (SV)
 från den valda källsignalen med en positiv tidsförskjutning
-specificeras av framtidsutsikten</translation>
+som bestäms av inställningen för framförhållning</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="499" />
         <source>PID mode, taking the target value from the manual set value (SV),
 the specified Ramp/Soak pattern
 or the selected source signal of the background profiles</source>
-        <translation>PID-läge, tar målvärdet från det manuella inställda värdet (SV),
-det angivna Ramp/Soak-mönstret
-eller den valda källsignalen för bakgrundsprofilerna</translation>
+        <translation>PID-läge där målvärdet hämtas från det manuella börvärdet (SV),
+det angivna mönstret för ramp och hålltid
+eller den valda källsignalen i bakgrundsprofilen</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="504" />
         <source>Show the set value (SV) buttons for manual input of the PID target</source>
-        <translation>Visa knapparna för inställt värde (SV) för manuell inmatning av PID-målet</translation>
+        <translation>Visa knappar för manuell inställning av PID-regulatorns börvärde (SV)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="508" />
         <source>Show the set value (SV) slider for manual input of the PID target</source>
-        <translation>Visa skjutreglaget för inställt värde (SV) för manuell inmatning av PID-målet</translation>
+        <translation>Visa skjutreglage för manuell inställning av PID-regulatorns börvärde (SV)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="516" />
         <source>Lower limit of the set value (SV) slider</source>
-        <translation>Nedre gräns för skjutreglaget för inställt värde (SV).</translation>
+        <translation>Nedre gräns för börvärdesreglaget (SV)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="526" />
         <source>Upper limit of the set value (SV) slider</source>
-        <translation>Övre gräns för skjutreglaget för inställt värde (SV).</translation>
+        <translation>Övre gräns för börvärdesreglaget (SV)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="600" />
         <source>Filter on SV in background follow mode</source>
-        <translation>Filtrera på SV i bakgrundsföljningsläge</translation>
+        <translation>Filtrera börvärdet när bakgrundsprofilen följs</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="622" />
@@ -20993,7 +21008,7 @@ eller den valda källsignalen för bakgrundsprofilerna</translation>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="637" />
         <source>Duty signal step size</source>
-        <translation>Duty signal stegstorlek</translation>
+        <translation>Styrsignalens steglängd</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="648" />
@@ -21001,10 +21016,10 @@ eller den valda källsignalen för bakgrundsprofilerna</translation>
 With just a negative output it ranges from -100% to 0%.
 With both outputs active the range is -100% to 100%.
 This range can be clamped by setting tighter minimum and maximum  limits.</source>
-        <translation>Med bara en positiv utgång aktiv sträcker sig PID-driften från 0 % till 100 %.
-Med bara en negativ effekt varierar den från -100 % till 0 %.
-Med båda utgångarna aktiva är intervallet -100% till 100%.
-Detta område kan spännas fast genom att sätta hårdare minimi- och maxgränser.</translation>
+        <translation>Med enbart positiv utgång aktiv går PID-regulatorns styrsignal från 0 % till 100 %.
+Med enbart negativ utgång aktiv går den från −100 % till 0 %.
+När båda utgångarna är aktiva är intervallet −100 % till 100 %.
+Du kan begränsa intervallet genom att ange snävare minimi- och maximigränser.</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="673" />
@@ -21019,27 +21034,27 @@ Detta område kan spännas fast genom att sätta hårdare minimi- och maxgränse
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="698" />
         <source>Derivative filter size; changes effective after restart of the PID</source>
-        <translation>Derivatfilterstorlek; ändringar gäller efter omstart av PID</translation>
+        <translation>Derivatafiltrets storlek. Ändringar träder i kraft när PID-regulatorn startas om</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="708" />
         <source>Proportional on Error</source>
-        <translation>Proportionell vid fel</translation>
+        <translation>Proportionell verkan på reglerfelet</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="710" />
         <source>Proportional on Measurement</source>
-        <translation>Proportionell vid mätning</translation>
+        <translation>Proportionell verkan på mätvärdet</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="713" />
         <source>Derivative on Error</source>
-        <translation>Derivata vid fel</translation>
+        <translation>Deriverande verkan på reglerfelet</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="715" />
         <source>Derivative on Measurement (preventing the derivative kick)</source>
-        <translation>Derivata vid mätning (förhindrar derivatsparken)</translation>
+        <translation>Deriverande verkan på mätvärdet (undviker derivataspikar)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="755" />
@@ -21055,34 +21070,34 @@ Detta område kan spännas fast genom att sätta hårdare minimi- och maxgränse
         <location filename="../artisanlib/pid_dialogs.py" line="787" />
         <location filename="../artisanlib/pid_dialogs.py" line="777" />
         <source>Integral reset on target (SP) changes exceeding the limit</source>
-        <translation>Integralåterställning vid måländringar (SP) som överskrider gränsen</translation>
+        <translation>Återställ integraldelen när ändringen av börvärdet (SP) överskrider gränsen</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="784" />
         <source>Integral Windup Prevention</source>
-        <translation>Integrerad förebyggande av uppvindning</translation>
+        <translation>Skydd mot integratoruppvridning (windup)</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="816" />
         <source>Automatically turn the PID ON on CHARGE</source>
-        <translation>Slå PID automatiskt på CHARGE</translation>
+        <translation>Starta PID-regulatorn automatiskt vid CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="820" />
         <source>Automatically turn the PID OFF on DROP</source>
-        <translation>Stäng automatiskt av PID vid DROP</translation>
+        <translation>Stäng av PID-regulatorn automatiskt vid DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="825" />
         <source>Generated an event mark on each output slider change
 initiated by the PID</source>
-        <translation>Genererade ett händelsemärke på varje utmatningsreglageändring
-initierad av PID</translation>
+        <translation>Skapa en händelsemarkering varje gång PID-regulatorn
+ändrar ett utgångsreglage</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="830" />
         <source>Load kp, ki, kd, PID Input, P on Error/Input and Lookahead settings from template profile</source>
-        <translation>Ladda kp, ki, kd, PID-ingång, P vid fel/ingång och Lookahead-inställningar från mallprofilen</translation>
+        <translation>Läs in kp, ki, kd, PID-ingång, P-verkan på fel eller ingång samt framförhållning från mallprofilen</translation>
     </message>
     <message>
         <location filename="../artisanlib/pid_dialogs.py" line="997" />
@@ -21117,12 +21132,12 @@ initierad av PID</translation>
     <message>
         <location filename="../artisanlib/autosave.py" line="109" />
         <source>Sets the directory to store batch profiles when using the letter [a]</source>
-        <translation>Ställer in katalogen för att lagra batchprofiler när bokstaven [a] används</translation>
+        <translation>Välj katalog för lagring av satsprofiler när du trycker på [a]</translation>
     </message>
     <message>
         <location filename="../artisanlib/autosave.py" line="119" />
         <source>Sets the directory to store the save also files</source>
-        <translation>Ställer in katalogen för att lagra även spara filer</translation>
+        <translation>Välj katalog för filer som sparas med alternativet Spara också</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="235" />
@@ -21135,13 +21150,13 @@ initierad av PID</translation>
     <message>
         <location filename="../artisanlib/events.py" line="308" />
         <source>Display a button that registers events during the roast</source>
-        <translation>Visa en knapp som registrerar händelser under stekningen</translation>
+        <translation>Visa en knapp som registrerar händelser under rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="313" />
         <source>Display roast events time and temperature on {} curve</source>
         <comment>Display roast events time and temperature on BT curve</comment>
-        <translation>Visa tid och temperatur för stekhändelser på kurvan {}</translation>
+        <translation>Visa tid och temperatur för rostningshändelser på kurvan {}</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="318" />
@@ -21232,7 +21247,7 @@ initierad av PID</translation>
     <message>
         <location filename="../artisanlib/events.py" line="661" />
         <source>During roast display a vertical line at the current time</source>
-        <translation>Visa en vertikal linje vid den aktuella tiden under stekning</translation>
+        <translation>Visa en lodrät linje vid den aktuella tidpunkten under rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="698" />
@@ -21293,7 +21308,7 @@ initierad av PID</translation>
     <message>
         <location filename="../artisanlib/events.py" line="845" />
         <source>No processing delay if source delivers the set value (SV) instead of the process value (PV)</source>
-        <translation>Ingen bearbetningsfördröjning om källan levererar det inställda värdet (SV) istället för processvärdet (PV)</translation>
+        <translation>Ingen bearbetningsfördröjning om källan ger börvärdet (SV) i stället för processvärdet (PV)</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="896" />
@@ -21310,12 +21325,11 @@ by applying the given factor and offset to the slider value
 assuming that the gas pressure and not the gas flow is controlled.
 To reduce heat (or gas flow) by 50% the gas pressure
 has to be reduced by 4 times.</source>
-        <translation>Tillämpar Bernoullis gaslag på de beräknade värdena
-genom att tillämpa den givna faktorn och offseten på skjutreglagevärdet
-förutsatt att gastrycket och inte gasflödet kontrolleras.
-
-För att minska värmen (eller gasflödet) med 50 % måste gastrycket
-minskas med 4 gånger.</translation>
+        <translation>Tillämpar Bernoullis princip på de värden som beräknas
+med skjutreglagets faktor och förskjutning.
+Förutsättningen är att det är gastrycket som regleras.
+För att minska värmen (eller gasflödet) med 50 %
+måste gastrycket sänkas till en fjärdedel.</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1193" />
@@ -21332,7 +21346,7 @@ minskas med 4 gånger.</translation>
     <message>
         <location filename="../artisanlib/events.py" line="1075" />
         <source>Slider values interpreted as temperatures</source>
-        <translation>Skjutvärden tolkas som temperaturer</translation>
+        <translation>Reglagevärdena tolkas som temperaturer</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1093" />
@@ -21355,7 +21369,7 @@ minskas med 4 gånger.</translation>
         <location filename="../artisanlib/events.py" line="1206" />
         <location filename="../artisanlib/events.py" line="1201" />
         <source>fire slider action</source>
-        <translation>brandreglage</translation>
+        <translation>Utför skjutreglagets åtgärd</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1236" />
@@ -21363,7 +21377,7 @@ minskas med 4 gånger.</translation>
         <location filename="../artisanlib/events.py" line="1226" />
         <location filename="../artisanlib/events.py" line="1221" />
         <source>If source is a Set Value quantification gets never blocked</source>
-        <translation>Om källan är ett inställt värde blockeras aldrig kvantifieringen</translation>
+        <translation>Om källan är ett börvärde blockeras aldrig kvantifieringen</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1533" />
@@ -21375,7 +21389,7 @@ minskas med 4 gånger.</translation>
         <location filename="../artisanlib/events.py" line="1448" />
         <location filename="../artisanlib/events.py" line="1435" />
         <source>Display the button during roast</source>
-        <translation>Visa knappen under stekning</translation>
+        <translation>Visa knappen under rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1609" />
@@ -21412,7 +21426,7 @@ minskas med 4 gånger.</translation>
     <message>
         <location filename="../artisanlib/events.py" line="1570" />
         <source>Sampling action type</source>
-        <translation>Typ av provtagning</translation>
+        <translation>Typ av åtgärd vid sampling</translation>
     </message>
     <message>
         <location filename="../artisanlib/events.py" line="1582" />
@@ -21511,12 +21525,12 @@ Om inmatningsämnet anges och noden är tom tolkas den mottagna nyttolasten som 
     <message>
         <location filename="../artisanlib/background.py" line="296" />
         <source>Replays the selected templates events by time, BT, or ET (before TP always by time at least until 2min into the roast)</source>
-        <translation>Spelar upp de valda mallhändelserna efter tid, BT eller ET (före TP alltid efter tid åtminstone tills 2 minuter in i roastningen)</translation>
+        <translation>Spelar upp den valda mallens händelser utifrån tid, BT eller ET. Tiden används alltid före TP och åtminstone under rostningens första 2 minuter</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="301" />
         <source>Replays the templates DROP event by time, BT, or ET (but earlierst 4min into the roast)</source>
-        <translation>Spelar upp mallens DROP-händelse efter tid, BT eller ET (men tidigare än 4 minuter in i roastningen)</translation>
+        <translation>Spelar upp mallens DROP-händelse utifrån tid, BT eller ET, tidigast 4 minuter in i rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="314" />
@@ -21526,7 +21540,7 @@ Om inmatningsämnet anges och noden är tom tolkas den mottagna nyttolasten som 
     <message>
         <location filename="../artisanlib/background.py" line="319" />
         <source>Set batch size from template profile on load</source>
-        <translation>Ange batchstorlek från mallprofil vid laddning</translation>
+        <translation>Hämta satsstorleken från mallprofilen vid inläsning</translation>
     </message>
     <message>
         <location filename="../artisanlib/background.py" line="324" />
@@ -21537,7 +21551,8 @@ Om inmatningsämnet anges och noden är tom tolkas den mottagna nyttolasten som 
         <location filename="../artisanlib/background.py" line="491" />
         <source>On ramping the ramp value is taken with a positive time offset
 specified by the lookahead</source>
-        <translation>Vid rampning tas rampvärdet med en positiv tidsförskjutning som anges av lookahead-funktionen.</translation>
+        <translation>Vid rampning hämtas rampvärdet med en positiv tidsförskjutning
+som bestäms av inställningen för framförhållning.</translation>
     </message>
     <message>
         <location filename="../artisanlib/roest.py" line="486" />
@@ -21547,23 +21562,23 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="747" />
         <source>Open roast properties dialog on CHARGE</source>
-        <translation>Öppna dialogrutan för rostningsegenskaper på CHARGE</translation>
+        <translation>Öppna dialogrutan Rostningsegenskaper vid CHARGE</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="752" />
         <source>Open roast properties dialog on DROP</source>
-        <translation>Öppna dialogrutan för roastegenskaper på DROP</translation>
+        <translation>Öppna dialogrutan Rostningsegenskaper vid DROP</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="331" />
         <location filename="../artisanlib/roast_properties.py" line="838" />
         <source>Enter the roast title or set properties by choosing from a recent roast</source>
-        <translation>Ange titeln på roasten eller ange egenskaper genom att välja från en nyligen genomförd roastning</translation>
+        <translation>Ange rostningens rubrik eller hämta egenskaperna från en tidigare rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="849" />
         <source>Display the roast title while roasting</source>
-        <translation>Visa stektiteln under stekning</translation>
+        <translation>Visa rostningens rubrik under rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="880" />
@@ -21575,7 +21590,7 @@ specified by the lookahead</source>
         <location filename="../artisanlib/dashboard.py" line="347" />
         <location filename="../artisanlib/roast_properties.py" line="901" />
         <source>batch size</source>
-        <translation>batchstorlek</translation>
+        <translation>satsstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="912" />
@@ -21585,7 +21600,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="919" />
         <source>weight loss caused by roasting</source>
-        <translation>viktminskning orsakad av stekning</translation>
+        <translation>viktminskning vid rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="348" />
@@ -21616,7 +21631,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="974" />
         <source>batch volume</source>
-        <translation>batchvolym</translation>
+        <translation>satsvolym</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="981" />
@@ -21667,28 +21682,28 @@ specified by the lookahead</source>
         <location filename="../artisanlib/dashboard.py" line="332" />
         <location filename="../artisanlib/roast_properties.py" line="1063" />
         <source>Add roast properties to list of recent roasts</source>
-        <translation>Lägg till rostegenskaper till listan över de senaste stekarna</translation>
+        <translation>Lägg till rostningsegenskaper i listan över senaste rostningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="333" />
         <location filename="../artisanlib/roast_properties.py" line="1075" />
         <source>Remove roast properties from list of recent roasts</source>
-        <translation>Ta bort stekegenskaper från listan över de senaste stekningarna</translation>
+        <translation>Ta bort rostningsegenskaper från listan över senaste rostningar</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1085" />
         <source>smallest screen size</source>
-        <translation>minsta skärmstorlek</translation>
+        <translation>minsta siktstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1094" />
         <source>largest screen size</source>
-        <translation>största skärmstorlek</translation>
+        <translation>största siktstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1106" />
         <source>color measurement of whole roasted beans</source>
-        <translation>färgmätning av helrostade bönor</translation>
+        <translation>färgmätning av hela rostade bönor</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1114" />
@@ -21708,18 +21723,18 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1144" />
         <source>moisture unit</source>
-        <translation>fuktenhet</translation>
+        <translation>enhet för fukthalt</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1153" />
         <location filename="../artisanlib/roast_properties.py" line="1147" />
         <source>batch moisture</source>
-        <translation>batch fukt</translation>
+        <translation>satsens fukthalt</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1156" />
         <source>moisture of roasted coffee</source>
-        <translation>fukt i rostat kaffe</translation>
+        <translation>fukthalt i rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1162" />
@@ -21759,17 +21774,17 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1287" />
         <source>set scale weight as batch size</source>
-        <translation>ställ in vågens vikt som batchstorlek</translation>
+        <translation>använd vikten från vågen som satsstorlek</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1301" />
         <source>set scale weight as weight of roasted coffee</source>
-        <translation>ställ in vågens vikt som vikten av rostat kaffe</translation>
+        <translation>använd vikten från vågen som vikt för rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1316" />
         <source>set scale weight as weight of defects or yield</source>
-        <translation>ställ in vågens vikt som vikt av defekter eller avkastning</translation>
+        <translation>använd vikten från vågen som vikt för defekta bönor eller utbyte</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="1332" />
@@ -21818,17 +21833,17 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3064" />
         <source>Load label for reference. If left blank the row label, 'A', 'B', 'C' or 'D' will be used in its place.</source>
-        <translation>Ladda etikett för referens. Om fältet lämnas tomt kommer radetiketten 'A', 'B', 'C' eller 'D' att användas istället.</translation>
+        <translation>Etikett för lasten. Om fältet är tomt används radbeteckningen A, B, C eller D.</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3066" />
         <source>Power rating of the load</source>
-        <translation>Lastens effektklassificering</translation>
+        <translation>Lastens märkeffekt</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3068" />
         <source>Unit of the load matching the power rating</source>
-        <translation>Enhet för den last som matchar effekten</translation>
+        <translation>Enhet för lastens märkeffekt</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3070" />
@@ -21838,7 +21853,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3072" />
         <source>Data source for the load. Either a recorded event type or the internal PID duty signal.</source>
-        <translation>Datakälla för lasten. Antingen en registrerad händelsetyp eller den interna PID-driftsignalen.</translation>
+        <translation>Lastens datakälla. Välj en registrerad händelsetyp eller PID-regulatorns interna styrsignal.</translation>
     </message>
     <message>
         <location filename="../artisanlib/roast_properties.py" line="3074" />
@@ -21873,22 +21888,22 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/dashboard.py" line="327" />
         <source>Batch number</source>
-        <translation>Batchnummer</translation>
+        <translation>Satsnummer</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="328" />
         <source>Open roast on platform</source>
-        <translation>Öppen stek på plattformen</translation>
+        <translation>Öppna rostningen på plattformen</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="329" />
         <source>Open your roast schedule</source>
-        <translation>Öppna ditt stekschema</translation>
+        <translation>Öppna ditt rostningsschema</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="330" />
         <source>Upload this roast</source>
-        <translation>Ladda upp denna stek</translation>
+        <translation>Ladda upp den här rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="335" />
@@ -21913,12 +21928,12 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/dashboard.py" line="350" />
         <source>Open roast in {}</source>
-        <translation>Öppen stek i {}</translation>
+        <translation>Öppna rostningen i {}</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="358" />
         <source>Background roast template</source>
-        <translation>Bakgrundsstekmall</translation>
+        <translation>Bakgrundsmall för rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="359" />
@@ -21938,7 +21953,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/dashboard.py" line="362" />
         <source>Choose a recent roast and load as roast template</source>
-        <translation>Välj en nyligen genomförd stekning och ladda den som stekmall</translation>
+        <translation>Välj en tidigare rostning och läs in den som rostningsmall</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="363" />
@@ -21948,7 +21963,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/dashboard.py" line="364" />
         <source>Start the {} and create a background roast template</source>
-        <translation>Starta {} och skapa en bakgrundsstekmall</translation>
+        <translation>Starta {} och skapa en bakgrundsmall för rostning</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="374" />
@@ -21973,7 +21988,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/dashboard.py" line="378" />
         <source>Browse to the artisan platform</source>
-        <translation>Bläddra till hantverkarplattformen</translation>
+        <translation>Gå till Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="383" />
@@ -21988,7 +22003,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/dashboard.py" line="390" />
         <source>Help to keep artisan going</source>
-        <translation>Hjälp till att hålla hantverkaren igång</translation>
+        <translation>Bidra till Artisans fortsatta utveckling</translation>
     </message>
     <message>
         <location filename="../artisanlib/dashboard.py" line="391" />
@@ -22013,12 +22028,12 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/sampling.py" line="62" />
         <source>Open roasts in ArtisanViewer upon completion</source>
-        <translation>Öppna stekar i ArtisanViewer efter avslutad visning</translation>
+        <translation>Öppna rostningarna i ArtisanViewer när de är klara</translation>
     </message>
     <message>
         <location filename="../artisanlib/sampling.py" line="68" />
         <source>Upload completed roast profiles to the artisan platform</source>
-        <translation>Ladda upp färdiga rostprofiler till hantverksplattformen</translation>
+        <translation>Ladda upp avslutade rostningsprofiler till Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="367" />
@@ -22043,7 +22058,7 @@ specified by the lookahead</source>
     <message>
         <location filename="../artisanlib/curves.py" line="407" />
         <source>Minimal-delay low-pass filter eliminating tiny spikes, applied if not recording</source>
-        <translation>Minimalfördröjning lågpassfilter eliminerar små toppar, tillämpas vid inspelning</translation>
+        <translation>Lågpassfilter med minimal fördröjning som tar bort små spikar när loggningen inte är igång</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="413" />
@@ -22206,7 +22221,7 @@ Obs! Raderar alla befintliga bakgrundskurvor.</translation>
     <message>
         <location filename="../artisanlib/statistics.py" line="142" />
         <source>Set a target total AUC to display during roast</source>
-        <translation>Ställ in ett mål för total AUC som ska visas under stekning</translation>
+        <translation>Ange ett mål för total AUC som ska visas under rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="147" />
@@ -22216,12 +22231,12 @@ Obs! Raderar alla befintliga bakgrundskurvor.</translation>
     <message>
         <location filename="../artisanlib/statistics.py" line="152" />
         <source>Show AUC Target guideline during roast</source>
-        <translation>Visa AUC-målriktlinje under stekning</translation>
+        <translation>Visa en hjälplinje för AUC-målet under rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="155" />
         <source>Show AUC LCD during roast</source>
-        <translation>Visa AUC LCD under stekning</translation>
+        <translation>Visa AUC-displayen under rostningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="159" />
@@ -22275,7 +22290,7 @@ Avmarkerat: Anpassar en jämn spline för att bevara kurvans form.</translation>
     <message>
         <location filename="../artisanlib/dialogs.py" line="1442" />
         <source>Number of control points for spline fitting</source>
-        <translation>Antal kontrollpunkter för splinemontering</translation>
+        <translation>Antal kontrollpunkter för splineanpassning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="710" />
@@ -22305,12 +22320,12 @@ Avmarkerat: Anpassar en jämn spline för att bevara kurvans form.</translation>
     <message>
         <location filename="../artisanlib/main.py" line="717" />
         <source>Forward to next view</source>
-        <translation>Vidarebefordra till nästa vy</translation>
+        <translation>Gå till nästa vy</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="719" />
         <source>Pan axes with left mouse, zoom with right</source>
-        <translation>Panorera axlar med vänster mus, zooma med höger</translation>
+        <translation>Panorera med vänster musknapp och zooma med höger</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="720" />
@@ -22341,47 +22356,47 @@ Avmarkerat: Anpassar en jämn spline för att bevara kurvans form.</translation>
     <message>
         <location filename="../artisanlib/main.py" line="2882" />
         <source>Start recording</source>
-        <translation type="unfinished">Börja filma</translation>
+        <translation>Starta loggning</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2894" />
         <source>Reset</source>
-        <translation>Återställa</translation>
+        <translation>Återställ</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2931" />
         <source>Charge</source>
-        <translation>Avgift</translation>
+        <translation>Påfyllning av bönor (CHARGE)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2936" />
         <source>First Crack Start</source>
-        <translation>Första sprickstart</translation>
+        <translation>Första knäppningen börjar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2940" />
         <source>First Crack End</source>
-        <translation>Första Crack End</translation>
+        <translation>Första knäppningen slutar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2944" />
         <source>Second Crack Start</source>
-        <translation>Andra sprickstart</translation>
+        <translation>Andra knäppningen börjar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2948" />
         <source>Second Crack End</source>
-        <translation>Andra sprickänden</translation>
+        <translation>Andra knäppningen slutar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2953" />
         <source>Drop</source>
-        <translation>Släppa</translation>
+        <translation>Tömning av rosten (DROP)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2958" />
         <source>Event</source>
-        <translation type="unfinished">Händelse</translation>
+        <translation>Händelse</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="2965" />
@@ -22416,17 +22431,17 @@ Avmarkerat: Anpassar en jämn spline för att bevara kurvans form.</translation>
     <message>
         <location filename="../artisanlib/main.py" line="3015" />
         <source>Dry End</source>
-        <translation>Torr ände</translation>
+        <translation>Torkningen är klar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3020" />
         <source>Cool End</source>
-        <translation>Cool slut</translation>
+        <translation>Kylningen är klar</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3071" />
         <source>Timer</source>
-        <translation type="unfinished" />
+        <translation>Timer</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="3072" />
@@ -22492,12 +22507,12 @@ Avmarkerat: Anpassar en jämn spline för att bevara kurvans form.</translation>
         <location filename="../artisanlib/main.py" line="5116" />
         <location filename="../artisanlib/main.py" line="5110" />
         <source>Disconnect from the artisan platform</source>
-        <translation>Koppla bort dig från hantverksplattformen</translation>
+        <translation>Koppla från Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="5113" />
         <source>Upload to the artisan platform</source>
-        <translation>Ladda upp till hantverksplattformen</translation>
+        <translation>Ladda upp till Artisan-plattformen</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7903" />
@@ -22606,7 +22621,7 @@ För närvarande i TEMP-LÄGE</translation>
         <location filename="../artisanlib/devices.py" line="1284" />
         <location filename="../artisanlib/devices.py" line="1238" />
         <source>Receive {} event from machine</source>
-        <translation>Ta emot {} händelse från datorn</translation>
+        <translation>Ta emot händelsen {} från maskinen</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1280" />
@@ -22627,25 +22642,25 @@ För närvarande i TEMP-LÄGE</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1673" />
         <source>Reserve scale 1 for green beans</source>
-        <translation>Reservera skala 1 för gröna bönor</translation>
+        <translation>Reservera våg 1 för råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1761" />
         <location filename="../artisanlib/devices.py" line="1676" />
         <source>Choose your scale</source>
-        <translation>Välj din skala</translation>
+        <translation>Välj din våg</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1767" />
         <location filename="../artisanlib/devices.py" line="1682" />
         <source>Start scanning to discover your scale</source>
-        <translation>Börja skanna för att upptäcka din skala</translation>
+        <translation>Starta sökningen efter din våg</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1771" />
         <location filename="../artisanlib/devices.py" line="1686" />
         <source>Rename your scale</source>
-        <translation>Byt namn på din skala</translation>
+        <translation>Byt namn på din våg</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1783" />
@@ -22656,53 +22671,53 @@ För närvarande i TEMP-LÄGE</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="1758" />
         <source>Reserve scale 2 for roasted coffee</source>
-        <translation>Reservera skala 2 för rostat kaffe</translation>
+        <translation>Reservera våg 2 för rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1847" />
         <source>Start/stop the green coffee weighting task web display</source>
-        <translation>Starta/stoppa webbdisplayen för vägningsuppgiften för grönt kaffe</translation>
+        <translation>Starta eller stoppa webbvisningen för vägning av råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1854" />
         <source>IP port of the green coffee weighting task web display</source>
-        <translation>IP-porten på webbdisplayen för vägningsuppgiften för grönt kaffe</translation>
+        <translation>IP-port för webbvisningen för vägning av råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1902" />
         <source>Start/stop the roasted coffee weighting task web display</source>
-        <translation>Starta/stoppa webbdisplayen för vägningsuppgiften för rostat kaffe</translation>
+        <translation>Starta eller stoppa webbvisningen för vägning av rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1910" />
         <source>IP port of the roasted coffee weighting task web display</source>
-        <translation>IP-port på webbdisplayen för vägningsuppgiften för rostat kaffe</translation>
+        <translation>IP-port för webbvisningen för vägning av rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1961" />
         <source>Weight of your green coffee container</source>
-        <translation>Vikten på din gröna kaffebehållare</translation>
+        <translation>Vikten på behållaren för råkaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1963" />
         <source>Identify your green coffee container and its weight.
 If a container is selected only that container is recognized.
 If no container is selected, all defined containers are recognized.</source>
-        <translation>Identifiera din behållare för grönt kaffe och dess vikt.
-Om en behållare är vald identifieras endast den behållaren.
-Om ingen behållare är vald identifieras alla definierade behållare.</translation>
+        <translation>Ange behållaren för råkaffe och dess vikt.
+Om du väljer en behållare känns bara den behållaren igen.
+Utan ett val känns alla angivna behållare igen.</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2004" />
         <location filename="../artisanlib/devices.py" line="1979" />
         <source>The one-bucket mode assumes that the entire batch fits into a single bucket</source>
-        <translation>En-hink-läget förutsätter att hela batchen får plats i en enda hink</translation>
+        <translation>Läget med en hink förutsätter att hela satsen får plats i en enda hink</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2006" />
         <location filename="../artisanlib/devices.py" line="1987" />
         <source>The two-bucket mode allows splitting a batch into two buckets for easier lifting</source>
-        <translation>Tvåskopläget gör det möjligt att dela upp en sats i två hinkar för enklare lyftning</translation>
+        <translation>Läget med två hinkar gör att du kan dela upp en sats i två hinkar för att underlätta lyften</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2034" />
@@ -22714,17 +22729,16 @@ Om noll väljs inaktiveras kontrollen.</translation>
     <message>
         <location filename="../artisanlib/devices.py" line="2055" />
         <source>Weight of your roasted coffee container</source>
-        <translation>Vikten på din rostade kaffebehållare</translation>
+        <translation>Vikten på behållaren för rostat kaffe</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2057" />
         <source>Identify your roasted coffee container and its weight.
 If no roasted container is selected,
 the weighing of roasted batches is disabled.</source>
-        <translation>Identifiera din behållare för rostat kaffe och dess vikt.
-
-Om ingen rostad behållare är vald,
-avaktiveras vägningen av rostade satser.</translation>
+        <translation>Ange behållaren för rostat kaffe och dess vikt.
+Om du inte väljer en behållare för rostat kaffe
+inaktiveras vägning av rostade satser.</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="2069" />
@@ -22732,9 +22746,9 @@ avaktiveras vägningen av rostade satser.</translation>
         <source>Register the weight of a roasted batch automatically
 after the given time (if not set to zero) without removing the filled container,
 enabling the addition of more batches</source>
-        <translation>Registrera vikten av en rostad sats automatiskt
-efter den angivna tiden (om den inte är inställd på noll) utan att ta bort den fyllda behållaren,
-vilket möjliggör tillägg av fler satser</translation>
+        <translation>Registrera den rostade satsens vikt automatiskt
+efter den angivna tiden (om den är skild från noll) utan att ta bort den fyllda behållaren.
+Då kan du fylla på med fler satser</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3041" />
@@ -22754,7 +22768,7 @@ vilket möjliggör tillägg av fler satser</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="14027" />
         <source>Stop recording</source>
-        <translation>Stoppa inspelningen</translation>
+        <translation>Stoppa loggningen</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="125" />
