@@ -68,13 +68,13 @@
 </context><context>
     <name>AddlInfo</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11537" />
+        <location filename="../artisanlib/canvas.py" line="11539" />
         <location filename="../artisanlib/statistics.py" line="213" />
         <source>Roast of the Day</source>
         <translation>Torra do dia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11614" />
+        <location filename="../artisanlib/canvas.py" line="11616" />
         <location filename="../artisanlib/statistics.py" line="218" />
         <source>Screen Size</source>
         <translation>Tamanho da Peneira</translation>
@@ -90,85 +90,85 @@
         <translation>Umidade do café verde</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11632" />
+        <location filename="../artisanlib/canvas.py" line="11634" />
         <location filename="../artisanlib/statistics.py" line="221" />
         <source>Batch Size</source>
         <translation>Tamanho do lote</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11640" />
+        <location filename="../artisanlib/canvas.py" line="11642" />
         <location filename="../artisanlib/statistics.py" line="222" />
         <source>Density Roasted</source>
         <translation>Densidade dos grãos torrados</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11644" />
+        <location filename="../artisanlib/canvas.py" line="11646" />
         <location filename="../artisanlib/statistics.py" line="223" />
         <source>Moisture Roasted</source>
         <translation>Umidade dos grãos torrados</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11648" />
+        <location filename="../artisanlib/canvas.py" line="11650" />
         <location filename="../artisanlib/statistics.py" line="224" />
         <source>Ground Color</source>
         <translation>Cor do café moído</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11652" />
+        <location filename="../artisanlib/canvas.py" line="11654" />
         <location filename="../artisanlib/statistics.py" line="225" />
         <source>Energy</source>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11658" />
+        <location filename="../artisanlib/canvas.py" line="11660" />
         <location filename="../artisanlib/statistics.py" line="226" />
         <source>CO2</source>
         <translation>CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11690" />
+        <location filename="../artisanlib/canvas.py" line="11692" />
         <location filename="../artisanlib/statistics.py" line="232" />
         <source>Weight Roasted</source>
         <translation>Peso do café torrado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11694" />
+        <location filename="../artisanlib/canvas.py" line="11696" />
         <location filename="../artisanlib/statistics.py" line="233" />
         <source>Weight Loss</source>
         <translation>Perda de peso</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11577" />
+        <location filename="../artisanlib/canvas.py" line="11579" />
         <source>From</source>
         <translation>De</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11578" />
+        <location filename="../artisanlib/canvas.py" line="11580" />
         <source>Bottom</source>
         <translation>Fundo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11663" />
+        <location filename="../artisanlib/canvas.py" line="11665" />
         <source>AUC</source>
         <translation>ASC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11751" />
+        <location filename="../artisanlib/canvas.py" line="11753" />
         <source>Defects Weight</source>
         <translation>Peso dos Defeitos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11756" />
+        <location filename="../artisanlib/canvas.py" line="11758" />
         <source>Defects Loss</source>
         <translation>Perda de defeitos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11761" />
+        <location filename="../artisanlib/canvas.py" line="11763" />
         <source>Yield</source>
         <translation>Produção</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11767" />
+        <location filename="../artisanlib/canvas.py" line="11769" />
         <source>Total Loss</source>
         <translation>Perda total</translation>
     </message>
@@ -177,7 +177,7 @@
     <message>
         <location filename="../artisanlib/transposer.py" line="147" />
         <location filename="../artisanlib/designer.py" line="296" />
-        <location filename="../artisanlib/roast_properties.py" line="6110" />
+        <location filename="../artisanlib/roast_properties.py" line="6113" />
         <location filename="../artisanlib/events.py" line="4143" />
         <location filename="../artisanlib/events.py" line="1316" />
         <location filename="../plus/blend.py" line="147" />
@@ -229,10 +229,10 @@
         <location filename="../artisanlib/colors.py" line="594" />
         <location filename="../artisanlib/designer.py" line="304" />
         <location filename="../artisanlib/phases.py" line="138" />
-        <location filename="../artisanlib/roast_properties.py" line="4355" />
+        <location filename="../artisanlib/roast_properties.py" line="4358" />
+        <location filename="../artisanlib/roast_properties.py" line="3101" />
         <location filename="../artisanlib/roast_properties.py" line="3098" />
-        <location filename="../artisanlib/roast_properties.py" line="3095" />
-        <location filename="../artisanlib/roast_properties.py" line="3059" />
+        <location filename="../artisanlib/roast_properties.py" line="3062" />
         <location filename="../artisanlib/wheels.py" line="75" />
         <location filename="../artisanlib/axis.py" line="341" />
         <source>Restore Defaults</source>
@@ -570,7 +570,7 @@
         <location filename="../artisanlib/devices.py" line="169" />
         <location filename="../artisanlib/alarms.py" line="151" />
         <location filename="../artisanlib/curves.py" line="933" />
-        <location filename="../artisanlib/roast_properties.py" line="3008" />
+        <location filename="../artisanlib/roast_properties.py" line="3011" />
         <location filename="../artisanlib/ports.py" line="854" />
         <location filename="../artisanlib/events.py" line="1116" />
         <location filename="../artisanlib/events.py" line="759" />
@@ -590,7 +590,7 @@
         <location filename="../artisanlib/alarms.py" line="123" />
         <location filename="../artisanlib/statistics.py" line="329" />
         <location filename="../artisanlib/curves.py" line="91" />
-        <location filename="../artisanlib/roast_properties.py" line="3019" />
+        <location filename="../artisanlib/roast_properties.py" line="3022" />
         <location filename="../artisanlib/roast_properties.py" line="828" />
         <location filename="../artisanlib/roast_properties.py" line="806" />
         <location filename="../artisanlib/background.py" line="248" />
@@ -711,9 +711,9 @@
         <translation>Atualizar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4345" />
-        <location filename="../artisanlib/roast_properties.py" line="3093" />
-        <location filename="../artisanlib/roast_properties.py" line="3050" />
+        <location filename="../artisanlib/roast_properties.py" line="4348" />
+        <location filename="../artisanlib/roast_properties.py" line="3096" />
+        <location filename="../artisanlib/roast_properties.py" line="3053" />
         <source>Save Defaults</source>
         <translation>Salvar padrões</translation>
     </message>
@@ -851,12 +851,12 @@ Virtual Extra</translation>
         <translation>Tudo OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="228" />
+        <location filename="../artisanlib/alarms.py" line="231" />
         <source>Store Alarm Set</source>
         <translation>Armazenar Conjunto de Alarme</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="233" />
+        <location filename="../artisanlib/alarms.py" line="236" />
         <source>Activate Alarm Set</source>
         <translation>Ativar Conjunto de Alarme</translation>
     </message>
@@ -867,16 +867,16 @@ Virtual Extra</translation>
         <translation>Texto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13380" />
-        <location filename="../artisanlib/canvas.py" line="7851" />
+        <location filename="../artisanlib/canvas.py" line="13382" />
+        <location filename="../artisanlib/canvas.py" line="7852" />
         <location filename="../artisanlib/main.py" line="2869" />
         <source>ON</source>
         <translation>ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14130" />
-        <location filename="../artisanlib/canvas.py" line="11576" />
-        <location filename="../artisanlib/canvas.py" line="7857" />
+        <location filename="../artisanlib/canvas.py" line="14132" />
+        <location filename="../artisanlib/canvas.py" line="11578" />
+        <location filename="../artisanlib/canvas.py" line="7858" />
         <location filename="../artisanlib/main.py" line="2881" />
         <source>START</source>
         <translation>INICIAR</translation>
@@ -992,25 +992,25 @@ RESFRIADO</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="172" />
-        <location filename="../artisanlib/canvas.py" line="11720" />
+        <location filename="../artisanlib/canvas.py" line="11722" />
         <source>Finishing Phase</source>
         <translation>Fase de Finalização</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="167" />
-        <location filename="../artisanlib/canvas.py" line="11728" />
+        <location filename="../artisanlib/canvas.py" line="11730" />
         <source>Maillard Phase</source>
         <translation>Fase de Maillard</translation>
     </message>
     <message>
         <location filename="../artisanlib/colors.py" line="162" />
-        <location filename="../artisanlib/canvas.py" line="11735" />
+        <location filename="../artisanlib/canvas.py" line="11737" />
         <source>Drying Phase</source>
         <translation>Fase de Secagem</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14026" />
-        <location filename="../artisanlib/canvas.py" line="13189" />
+        <location filename="../artisanlib/canvas.py" line="14028" />
+        <location filename="../artisanlib/canvas.py" line="13191" />
         <source>OFF</source>
         <translation>OFF</translation>
     </message>
@@ -1303,7 +1303,7 @@ RESFRIADO</translation>
         <translation>TG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="169" />
+        <location filename="../artisanlib/alarms.py" line="170" />
         <location filename="../artisanlib/pid_dialogs.py" line="975" />
         <location filename="../artisanlib/axis.py" line="347" />
         <source>Load from profile</source>
@@ -1739,7 +1739,7 @@ RESFRIADO</translation>
         <translation>Use apenas pontos de referência</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="171" />
+        <location filename="../artisanlib/alarms.py" line="173" />
         <source>Load from background</source>
         <translation>Carregar do Modelo</translation>
     </message>
@@ -1980,13 +1980,13 @@ RESFRIADO</translation>
         <translation>Radial</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1006" />
+        <location filename="../artisanlib/alarms.py" line="1009" />
         <location filename="../artisanlib/pid_dialogs.py" line="883" />
         <source>Pop Up</source>
         <translation>Pop Up</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1007" />
+        <location filename="../artisanlib/alarms.py" line="1010" />
         <location filename="../artisanlib/events.py" line="1412" />
         <location filename="../artisanlib/events.py" line="854" />
         <location filename="../artisanlib/events.py" line="141" />
@@ -1995,17 +1995,17 @@ RESFRIADO</translation>
         <translation>Executa Programa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1008" />
+        <location filename="../artisanlib/alarms.py" line="1011" />
         <location filename="../artisanlib/events.py" line="307" />
         <location filename="../artisanlib/pid_dialogs.py" line="885" />
         <source>Event Button</source>
         <translation>Botão de Evento</translation>
     </message>
     <message>
+        <location filename="../artisanlib/alarms.py" line="1015" />
+        <location filename="../artisanlib/alarms.py" line="1014" />
+        <location filename="../artisanlib/alarms.py" line="1013" />
         <location filename="../artisanlib/alarms.py" line="1012" />
-        <location filename="../artisanlib/alarms.py" line="1011" />
-        <location filename="../artisanlib/alarms.py" line="1010" />
-        <location filename="../artisanlib/alarms.py" line="1009" />
         <location filename="../artisanlib/pid_dialogs.py" line="889" />
         <location filename="../artisanlib/pid_dialogs.py" line="888" />
         <location filename="../artisanlib/pid_dialogs.py" line="887" />
@@ -2014,18 +2014,18 @@ RESFRIADO</translation>
         <translation>Deslizante</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1013" />
-        <location filename="../artisanlib/alarms.py" line="951" />
+        <location filename="../artisanlib/alarms.py" line="1016" />
+        <location filename="../artisanlib/alarms.py" line="954" />
         <location filename="../artisanlib/pid_dialogs.py" line="890" />
         <source>START</source>
         <translation>INICIAR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18552" />
-        <location filename="../artisanlib/alarms.py" line="1020" />
-        <location filename="../artisanlib/alarms.py" line="960" />
+        <location filename="../artisanlib/canvas.py" line="18554" />
+        <location filename="../artisanlib/alarms.py" line="1023" />
+        <location filename="../artisanlib/alarms.py" line="963" />
         <location filename="../artisanlib/curves.py" line="2262" />
-        <location filename="../artisanlib/roast_properties.py" line="4679" />
+        <location filename="../artisanlib/roast_properties.py" line="4682" />
         <location filename="../artisanlib/roast_properties.py" line="726" />
         <location filename="../artisanlib/background.py" line="1120" />
         <location filename="../artisanlib/events.py" line="1531" />
@@ -2034,64 +2034,64 @@ RESFRIADO</translation>
         <translation>FIM RESFRIADO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1021" />
+        <location filename="../artisanlib/alarms.py" line="1024" />
         <location filename="../artisanlib/events.py" line="2985" />
         <location filename="../artisanlib/pid_dialogs.py" line="898" />
         <source>OFF</source>
         <translation>DESLIGAR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1023" />
+        <location filename="../artisanlib/alarms.py" line="1026" />
         <location filename="../artisanlib/pid_dialogs.py" line="900" />
         <source>RampSoak ON</source>
         <translation>RampSoak ON</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1024" />
+        <location filename="../artisanlib/alarms.py" line="1027" />
         <location filename="../artisanlib/pid_dialogs.py" line="901" />
         <source>RampSoak OFF</source>
         <translation>RampSoak OFF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1025" />
+        <location filename="../artisanlib/alarms.py" line="1028" />
         <location filename="../artisanlib/pid_dialogs.py" line="902" />
         <source>PID ON</source>
         <translation>LIGAR PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1026" />
+        <location filename="../artisanlib/alarms.py" line="1029" />
         <location filename="../artisanlib/pid_dialogs.py" line="903" />
         <source>PID OFF</source>
         <translation>DESLIGAR PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1027" />
+        <location filename="../artisanlib/alarms.py" line="1030" />
         <location filename="../artisanlib/pid_dialogs.py" line="904" />
         <source>SV</source>
         <translation>SV</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12483" />
-        <location filename="../artisanlib/alarms.py" line="1028" />
+        <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="905" />
         <source>Playback ON</source>
         <translation>Reprodução LIGADA</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12485" />
-        <location filename="../artisanlib/alarms.py" line="1029" />
+        <location filename="../artisanlib/alarms.py" line="1032" />
         <location filename="../artisanlib/pid_dialogs.py" line="906" />
         <source>Playback OFF</source>
         <translation>Reprodução DESL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1030" />
+        <location filename="../artisanlib/alarms.py" line="1033" />
         <location filename="../artisanlib/pid_dialogs.py" line="907" />
         <source>Set Canvas Color</source>
         <translation>Definir Cor da Tela</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1031" />
+        <location filename="../artisanlib/alarms.py" line="1034" />
         <location filename="../artisanlib/pid_dialogs.py" line="908" />
         <source>Reset Canvas Color</source>
         <translation>Redefinir Cor da Tela</translation>
@@ -2302,8 +2302,8 @@ RESFRIADO</translation>
         <translation>TG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="950" />
-        <location filename="../artisanlib/alarms.py" line="919" />
+        <location filename="../artisanlib/alarms.py" line="953" />
+        <location filename="../artisanlib/alarms.py" line="922" />
         <location filename="../artisanlib/events.py" line="2986" />
         <source>ON</source>
         <translation>LIGAR</translation>
@@ -2446,12 +2446,12 @@ RESFRIADO</translation>
         <translation>Peso Verde</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="953" />
+        <location filename="../artisanlib/alarms.py" line="956" />
         <source>TP</source>
         <translation>PV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="961" />
+        <location filename="../artisanlib/alarms.py" line="964" />
         <source>If Alarm</source>
         <translation>Se Alarme</translation>
     </message>
@@ -2609,53 +2609,53 @@ RESFRIADO</translation>
         <translation>Esconder</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18321" />
+        <location filename="../artisanlib/canvas.py" line="18323" />
         <source>Add point</source>
         <translation>Adicionar ponto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18325" />
+        <location filename="../artisanlib/canvas.py" line="18327" />
         <source>Remove point</source>
         <translation>Remover ponto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18331" />
+        <location filename="../artisanlib/canvas.py" line="18333" />
         <source>Load points</source>
         <translation>Carregar Pontos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18335" />
+        <location filename="../artisanlib/canvas.py" line="18337" />
         <source>Save points</source>
         <translation>Salvar pontos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18341" />
+        <location filename="../artisanlib/canvas.py" line="18343" />
         <source>Reset</source>
         <translation>Reinicializa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18345" />
+        <location filename="../artisanlib/canvas.py" line="18347" />
         <source>Config...</source>
         <translation>Configuração...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19159" />
-        <location filename="../artisanlib/canvas.py" line="18351" />
+        <location filename="../artisanlib/canvas.py" line="19161" />
+        <location filename="../artisanlib/canvas.py" line="18353" />
         <source>Exit</source>
         <translation>Saída</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19143" />
+        <location filename="../artisanlib/canvas.py" line="19145" />
         <source>Add to cupping notes</source>
         <translation>Adicionar em notas de prova</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19147" />
+        <location filename="../artisanlib/canvas.py" line="19149" />
         <source>Add to roasting notes</source>
         <translation>Adicionar em notas de torra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19153" />
+        <location filename="../artisanlib/canvas.py" line="19155" />
         <source>Edit</source>
         <translation>Editar</translation>
     </message>
@@ -4003,16 +4003,16 @@ RESFRIADO</translation>
 </context><context>
     <name>Error Message</name>
     <message>
-        <location filename="../artisanlib/main.py" line="27300" />
-        <location filename="../artisanlib/main.py" line="27263" />
-        <location filename="../artisanlib/main.py" line="27120" />
-        <location filename="../artisanlib/main.py" line="26768" />
-        <location filename="../artisanlib/main.py" line="26698" />
-        <location filename="../artisanlib/main.py" line="26647" />
-        <location filename="../artisanlib/main.py" line="26506" />
-        <location filename="../artisanlib/main.py" line="26350" />
-        <location filename="../artisanlib/main.py" line="26222" />
-        <location filename="../artisanlib/main.py" line="26142" />
+        <location filename="../artisanlib/main.py" line="27304" />
+        <location filename="../artisanlib/main.py" line="27267" />
+        <location filename="../artisanlib/main.py" line="27124" />
+        <location filename="../artisanlib/main.py" line="26772" />
+        <location filename="../artisanlib/main.py" line="26702" />
+        <location filename="../artisanlib/main.py" line="26651" />
+        <location filename="../artisanlib/main.py" line="26510" />
+        <location filename="../artisanlib/main.py" line="26354" />
+        <location filename="../artisanlib/main.py" line="26226" />
+        <location filename="../artisanlib/main.py" line="26146" />
         <location filename="../artisanlib/main.py" line="24128" />
         <location filename="../artisanlib/main.py" line="23553" />
         <location filename="../artisanlib/main.py" line="22172" />
@@ -4024,64 +4024,64 @@ RESFRIADO</translation>
         <translation>Erro de E/S:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19333" />
-        <location filename="../artisanlib/canvas.py" line="18883" />
-        <location filename="../artisanlib/canvas.py" line="18769" />
-        <location filename="../artisanlib/canvas.py" line="18727" />
-        <location filename="../artisanlib/canvas.py" line="18622" />
-        <location filename="../artisanlib/canvas.py" line="18604" />
-        <location filename="../artisanlib/canvas.py" line="17816" />
-        <location filename="../artisanlib/canvas.py" line="17793" />
-        <location filename="../artisanlib/canvas.py" line="17505" />
-        <location filename="../artisanlib/canvas.py" line="17479" />
-        <location filename="../artisanlib/canvas.py" line="17294" />
-        <location filename="../artisanlib/canvas.py" line="17131" />
-        <location filename="../artisanlib/canvas.py" line="17074" />
-        <location filename="../artisanlib/canvas.py" line="17044" />
-        <location filename="../artisanlib/canvas.py" line="16411" />
-        <location filename="../artisanlib/canvas.py" line="16371" />
-        <location filename="../artisanlib/canvas.py" line="16112" />
-        <location filename="../artisanlib/canvas.py" line="15814" />
-        <location filename="../artisanlib/canvas.py" line="15720" />
-        <location filename="../artisanlib/canvas.py" line="15491" />
-        <location filename="../artisanlib/canvas.py" line="15302" />
-        <location filename="../artisanlib/canvas.py" line="15167" />
-        <location filename="../artisanlib/canvas.py" line="14940" />
-        <location filename="../artisanlib/canvas.py" line="14822" />
-        <location filename="../artisanlib/canvas.py" line="14710" />
-        <location filename="../artisanlib/canvas.py" line="14602" />
-        <location filename="../artisanlib/canvas.py" line="14487" />
-        <location filename="../artisanlib/canvas.py" line="14402" />
-        <location filename="../artisanlib/canvas.py" line="14342" />
-        <location filename="../artisanlib/canvas.py" line="14145" />
-        <location filename="../artisanlib/canvas.py" line="14077" />
-        <location filename="../artisanlib/canvas.py" line="13507" />
-        <location filename="../artisanlib/canvas.py" line="13450" />
-        <location filename="../artisanlib/canvas.py" line="13220" />
-        <location filename="../artisanlib/canvas.py" line="13121" />
-        <location filename="../artisanlib/canvas.py" line="13108" />
-        <location filename="../artisanlib/canvas.py" line="12005" />
-        <location filename="../artisanlib/canvas.py" line="11769" />
-        <location filename="../artisanlib/canvas.py" line="11523" />
-        <location filename="../artisanlib/canvas.py" line="11482" />
-        <location filename="../artisanlib/canvas.py" line="11437" />
-        <location filename="../artisanlib/canvas.py" line="11182" />
-        <location filename="../artisanlib/canvas.py" line="11120" />
-        <location filename="../artisanlib/canvas.py" line="10876" />
-        <location filename="../artisanlib/canvas.py" line="10818" />
-        <location filename="../artisanlib/canvas.py" line="10437" />
-        <location filename="../artisanlib/canvas.py" line="10397" />
-        <location filename="../artisanlib/canvas.py" line="10357" />
-        <location filename="../artisanlib/canvas.py" line="10316" />
-        <location filename="../artisanlib/canvas.py" line="9865" />
-        <location filename="../artisanlib/canvas.py" line="9829" />
-        <location filename="../artisanlib/canvas.py" line="9793" />
-        <location filename="../artisanlib/canvas.py" line="9757" />
-        <location filename="../artisanlib/canvas.py" line="8977" />
-        <location filename="../artisanlib/canvas.py" line="8923" />
-        <location filename="../artisanlib/canvas.py" line="8579" />
-        <location filename="../artisanlib/canvas.py" line="8506" />
-        <location filename="../artisanlib/canvas.py" line="8091" />
+        <location filename="../artisanlib/canvas.py" line="19335" />
+        <location filename="../artisanlib/canvas.py" line="18885" />
+        <location filename="../artisanlib/canvas.py" line="18771" />
+        <location filename="../artisanlib/canvas.py" line="18729" />
+        <location filename="../artisanlib/canvas.py" line="18624" />
+        <location filename="../artisanlib/canvas.py" line="18606" />
+        <location filename="../artisanlib/canvas.py" line="17818" />
+        <location filename="../artisanlib/canvas.py" line="17795" />
+        <location filename="../artisanlib/canvas.py" line="17507" />
+        <location filename="../artisanlib/canvas.py" line="17481" />
+        <location filename="../artisanlib/canvas.py" line="17296" />
+        <location filename="../artisanlib/canvas.py" line="17133" />
+        <location filename="../artisanlib/canvas.py" line="17076" />
+        <location filename="../artisanlib/canvas.py" line="17046" />
+        <location filename="../artisanlib/canvas.py" line="16413" />
+        <location filename="../artisanlib/canvas.py" line="16373" />
+        <location filename="../artisanlib/canvas.py" line="16114" />
+        <location filename="../artisanlib/canvas.py" line="15816" />
+        <location filename="../artisanlib/canvas.py" line="15722" />
+        <location filename="../artisanlib/canvas.py" line="15493" />
+        <location filename="../artisanlib/canvas.py" line="15304" />
+        <location filename="../artisanlib/canvas.py" line="15169" />
+        <location filename="../artisanlib/canvas.py" line="14942" />
+        <location filename="../artisanlib/canvas.py" line="14824" />
+        <location filename="../artisanlib/canvas.py" line="14712" />
+        <location filename="../artisanlib/canvas.py" line="14604" />
+        <location filename="../artisanlib/canvas.py" line="14489" />
+        <location filename="../artisanlib/canvas.py" line="14404" />
+        <location filename="../artisanlib/canvas.py" line="14344" />
+        <location filename="../artisanlib/canvas.py" line="14147" />
+        <location filename="../artisanlib/canvas.py" line="14079" />
+        <location filename="../artisanlib/canvas.py" line="13509" />
+        <location filename="../artisanlib/canvas.py" line="13452" />
+        <location filename="../artisanlib/canvas.py" line="13222" />
+        <location filename="../artisanlib/canvas.py" line="13123" />
+        <location filename="../artisanlib/canvas.py" line="13110" />
+        <location filename="../artisanlib/canvas.py" line="12007" />
+        <location filename="../artisanlib/canvas.py" line="11771" />
+        <location filename="../artisanlib/canvas.py" line="11525" />
+        <location filename="../artisanlib/canvas.py" line="11484" />
+        <location filename="../artisanlib/canvas.py" line="11439" />
+        <location filename="../artisanlib/canvas.py" line="11184" />
+        <location filename="../artisanlib/canvas.py" line="11122" />
+        <location filename="../artisanlib/canvas.py" line="10878" />
+        <location filename="../artisanlib/canvas.py" line="10820" />
+        <location filename="../artisanlib/canvas.py" line="10439" />
+        <location filename="../artisanlib/canvas.py" line="10399" />
+        <location filename="../artisanlib/canvas.py" line="10359" />
+        <location filename="../artisanlib/canvas.py" line="10318" />
+        <location filename="../artisanlib/canvas.py" line="9867" />
+        <location filename="../artisanlib/canvas.py" line="9831" />
+        <location filename="../artisanlib/canvas.py" line="9795" />
+        <location filename="../artisanlib/canvas.py" line="9759" />
+        <location filename="../artisanlib/canvas.py" line="8979" />
+        <location filename="../artisanlib/canvas.py" line="8925" />
+        <location filename="../artisanlib/canvas.py" line="8581" />
+        <location filename="../artisanlib/canvas.py" line="8508" />
+        <location filename="../artisanlib/canvas.py" line="8093" />
         <location filename="../artisanlib/canvas.py" line="7743" />
         <location filename="../artisanlib/canvas.py" line="7491" />
         <location filename="../artisanlib/canvas.py" line="6672" />
@@ -4108,18 +4108,18 @@ RESFRIADO</translation>
         <location filename="../artisanlib/devices.py" line="3370" />
         <location filename="../artisanlib/devices.py" line="3355" />
         <location filename="../artisanlib/devices.py" line="3157" />
-        <location filename="../artisanlib/main.py" line="27844" />
-        <location filename="../artisanlib/main.py" line="27735" />
-        <location filename="../artisanlib/main.py" line="27559" />
-        <location filename="../artisanlib/main.py" line="27545" />
-        <location filename="../artisanlib/main.py" line="27305" />
-        <location filename="../artisanlib/main.py" line="27268" />
-        <location filename="../artisanlib/main.py" line="26778" />
-        <location filename="../artisanlib/main.py" line="26512" />
-        <location filename="../artisanlib/main.py" line="26356" />
-        <location filename="../artisanlib/main.py" line="26309" />
-        <location filename="../artisanlib/main.py" line="26228" />
-        <location filename="../artisanlib/main.py" line="26148" />
+        <location filename="../artisanlib/main.py" line="27848" />
+        <location filename="../artisanlib/main.py" line="27739" />
+        <location filename="../artisanlib/main.py" line="27563" />
+        <location filename="../artisanlib/main.py" line="27549" />
+        <location filename="../artisanlib/main.py" line="27309" />
+        <location filename="../artisanlib/main.py" line="27272" />
+        <location filename="../artisanlib/main.py" line="26782" />
+        <location filename="../artisanlib/main.py" line="26516" />
+        <location filename="../artisanlib/main.py" line="26360" />
+        <location filename="../artisanlib/main.py" line="26313" />
+        <location filename="../artisanlib/main.py" line="26232" />
+        <location filename="../artisanlib/main.py" line="26152" />
         <location filename="../artisanlib/main.py" line="25517" />
         <location filename="../artisanlib/main.py" line="25298" />
         <location filename="../artisanlib/main.py" line="24771" />
@@ -4180,10 +4180,10 @@ RESFRIADO</translation>
         <location filename="../artisanlib/main.py" line="5417" />
         <location filename="../artisanlib/main.py" line="5138" />
         <location filename="../artisanlib/main.py" line="1280" />
-        <location filename="../artisanlib/alarms.py" line="1167" />
-        <location filename="../artisanlib/alarms.py" line="898" />
-        <location filename="../artisanlib/alarms.py" line="798" />
-        <location filename="../artisanlib/alarms.py" line="768" />
+        <location filename="../artisanlib/alarms.py" line="1171" />
+        <location filename="../artisanlib/alarms.py" line="901" />
+        <location filename="../artisanlib/alarms.py" line="801" />
+        <location filename="../artisanlib/alarms.py" line="771" />
         <location filename="../artisanlib/statistics.py" line="808" />
         <location filename="../artisanlib/curves.py" line="2633" />
         <location filename="../artisanlib/curves.py" line="2573" />
@@ -4203,7 +4203,7 @@ RESFRIADO</translation>
         <location filename="../artisanlib/pid_control.py" line="793" />
         <location filename="../artisanlib/pid_control.py" line="725" />
         <location filename="../artisanlib/dashboard.py" line="1436" />
-        <location filename="../artisanlib/roast_properties.py" line="3800" />
+        <location filename="../artisanlib/roast_properties.py" line="3803" />
         <location filename="../artisanlib/roast_properties.py" line="2726" />
         <location filename="../artisanlib/ports.py" line="2051" />
         <location filename="../artisanlib/ports.py" line="2005" />
@@ -4405,16 +4405,16 @@ RESFRIADO</translation>
         <translation>Arduino não pode configurar filtros</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19327" />
-        <location filename="../artisanlib/canvas.py" line="18878" />
-        <location filename="../artisanlib/canvas.py" line="17500" />
-        <location filename="../artisanlib/canvas.py" line="17474" />
-        <location filename="../artisanlib/canvas.py" line="17288" />
-        <location filename="../artisanlib/main.py" line="26773" />
-        <location filename="../artisanlib/main.py" line="26508" />
-        <location filename="../artisanlib/main.py" line="26352" />
-        <location filename="../artisanlib/main.py" line="26224" />
-        <location filename="../artisanlib/main.py" line="26144" />
+        <location filename="../artisanlib/canvas.py" line="19329" />
+        <location filename="../artisanlib/canvas.py" line="18880" />
+        <location filename="../artisanlib/canvas.py" line="17502" />
+        <location filename="../artisanlib/canvas.py" line="17476" />
+        <location filename="../artisanlib/canvas.py" line="17290" />
+        <location filename="../artisanlib/main.py" line="26777" />
+        <location filename="../artisanlib/main.py" line="26512" />
+        <location filename="../artisanlib/main.py" line="26356" />
+        <location filename="../artisanlib/main.py" line="26228" />
+        <location filename="../artisanlib/main.py" line="26148" />
         <location filename="../artisanlib/main.py" line="14734" />
         <location filename="../artisanlib/main.py" line="13992" />
         <location filename="../artisanlib/comm.py" line="7546" />
@@ -4448,7 +4448,7 @@ RESFRIADO</translation>
         <translation>Erro de inscrição MQTT: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5571" />
+        <location filename="../artisanlib/roast_properties.py" line="5574" />
         <source>Unable to move CHARGE to a value that does not exist</source>
         <translation>Impossível mover CARREGAR para um valor que não existe</translation>
     </message>
@@ -4624,54 +4624,54 @@ RESFRIADO</translation>
         <translation>Exceção (provavelmente por causa de um perfil vazio):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27355" />
+        <location filename="../artisanlib/main.py" line="27359" />
         <source>Analyze: CHARGE event required, none found</source>
         <translation>Analisar: evento CARREGAR necessário, nenhum encontrado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27359" />
+        <location filename="../artisanlib/main.py" line="27363" />
         <source>Analyze: DROP event required, none found</source>
         <translation>Analisar: evento DROP necessário, nenhum encontrado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27450" />
+        <location filename="../artisanlib/main.py" line="27454" />
         <source>Analyze: no background profile data available</source>
         <translation>Análise: não há dados do perfil modelo disponíveis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27456" />
+        <location filename="../artisanlib/main.py" line="27460" />
         <source>Analyze: background profile requires CHARGE and DROP events</source>
         <translation>Análise: o perfil modelo precisa ter eventos de CARREGAR e DESCARGA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11770" />
+        <location filename="../artisanlib/canvas.py" line="11772" />
         <source>Unexpected value for n, got</source>
         <translation>Valor inesperado para n, obtido</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12941" />
+        <location filename="../artisanlib/canvas.py" line="12943" />
         <source>Exception: phidgetServer couldn't be added. Verify that the Phidget driver is correctly installed!</source>
         <translation>Exceção: phidgetServer não pôde ser adicionado. Verifique se o driver Phidget está instalado corretamente!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12949" />
+        <location filename="../artisanlib/canvas.py" line="12951" />
         <source>Exception: PhidgetManager couldn't be started. Verify that the Phidget driver is correctly installed!</source>
         <translation>Exceção: Controlador Phidget não pode ser iniciado. Verifique se o driver do Phidget está instalado corretamente!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13561" />
-        <location filename="../artisanlib/canvas.py" line="13535" />
+        <location filename="../artisanlib/canvas.py" line="13563" />
+        <location filename="../artisanlib/canvas.py" line="13537" />
         <source>Unstable meter data</source>
         <translation>Dados instáveis do medidor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17440" />
+        <location filename="../artisanlib/canvas.py" line="17442" />
         <source>Error in lnRegression:</source>
         <translation>Erro em lnRegression:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18250" />
-        <location filename="../artisanlib/canvas.py" line="18246" />
+        <location filename="../artisanlib/canvas.py" line="18252" />
+        <location filename="../artisanlib/canvas.py" line="18248" />
         <source>Exception: redrawdesigner() Roast events may be out of order. Resetting Designer.</source>
         <translation>Exceção: eventos redrawdesigner() Roast podem estar fora de ordem. Redefinindo o Designer.</translation>
     </message>
@@ -4848,12 +4848,12 @@ RESFRIADO</translation>
         <translation>Propriedades da Torra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4401" />
+        <location filename="../artisanlib/roast_properties.py" line="4404" />
         <source>Energy Help</source>
         <translation>Ajuda de energia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="6091" />
+        <location filename="../artisanlib/roast_properties.py" line="6094" />
         <source>Set Measure from Profile</source>
         <translation>Definir medida do perfil</translation>
     </message>
@@ -4931,7 +4931,7 @@ RESFRIADO</translation>
         <translation>Alarmes</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1275" />
+        <location filename="../artisanlib/alarms.py" line="1279" />
         <source>Alarms Help</source>
         <translation>Ajuda de alarmes</translation>
     </message>
@@ -5060,7 +5060,7 @@ RESFRIADO</translation>
         <translation>Amostragem</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="265" />
+        <location filename="../artisanlib/alarms.py" line="268" />
         <location filename="../artisanlib/events.py" line="1762" />
         <source>Management</source>
         <translation>Gerenciamento</translation>
@@ -5148,16 +5148,16 @@ RESFRIADO</translation>
         <translation>Reprodução</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16043" />
-        <location filename="../artisanlib/canvas.py" line="15977" />
-        <location filename="../artisanlib/roast_properties.py" line="3016" />
+        <location filename="../artisanlib/canvas.py" line="16045" />
+        <location filename="../artisanlib/canvas.py" line="15979" />
+        <location filename="../artisanlib/roast_properties.py" line="3019" />
         <source>Energy</source>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16044" />
-        <location filename="../artisanlib/canvas.py" line="15978" />
-        <location filename="../artisanlib/roast_properties.py" line="3017" />
+        <location filename="../artisanlib/canvas.py" line="16046" />
+        <location filename="../artisanlib/canvas.py" line="15980" />
+        <location filename="../artisanlib/roast_properties.py" line="3020" />
         <source>CO2</source>
         <translation>CO2</translation>
     </message>
@@ -5450,14 +5450,14 @@ RESFRIADO</translation>
 </context><context>
     <name>HTML Report Template</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11697" />
+        <location filename="../artisanlib/canvas.py" line="11699" />
         <location filename="../artisanlib/main.py" line="22699" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
         <translation>Tempo Total BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11700" />
+        <location filename="../artisanlib/canvas.py" line="11702" />
         <location filename="../artisanlib/main.py" line="22700" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
@@ -5474,7 +5474,7 @@ RESFRIADO</translation>
         <translation>Resumo BBP compacto</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11742" />
+        <location filename="../artisanlib/canvas.py" line="11744" />
         <location filename="../artisanlib/main.py" line="22597" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
@@ -6205,7 +6205,7 @@ RESFRIADO</translation>
         <translation>Organização:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11671" />
+        <location filename="../artisanlib/canvas.py" line="11673" />
         <location filename="../artisanlib/main.py" line="24039" />
         <source>Cupping:</source>
         <translation>Prova:</translation>
@@ -12089,7 +12089,7 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
 </context><context>
     <name>Label</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11679" />
+        <location filename="../artisanlib/canvas.py" line="11681" />
         <location filename="../artisanlib/roast_properties.py" line="894" />
         <location filename="../artisanlib/roast_properties.py" line="244" />
         <location filename="../artisanlib/roast_properties.py" line="164" />
@@ -12122,7 +12122,7 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Defeitos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/canvas.py" line="11625" />
         <location filename="../artisanlib/roast_properties.py" line="1008" />
         <location filename="../plus/schedule.py" line="2142" />
         <source>Density</source>
@@ -12136,7 +12136,7 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Cor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11628" />
+        <location filename="../artisanlib/canvas.py" line="11630" />
         <location filename="../artisanlib/roast_properties.py" line="1142" />
         <location filename="../plus/schedule.py" line="2164" />
         <source>Moisture</source>
@@ -12179,9 +12179,9 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Torrados</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11679" />
-        <location filename="../artisanlib/canvas.py" line="11628" />
-        <location filename="../artisanlib/canvas.py" line="11623" />
+        <location filename="../artisanlib/canvas.py" line="11681" />
+        <location filename="../artisanlib/canvas.py" line="11630" />
+        <location filename="../artisanlib/canvas.py" line="11625" />
         <location filename="../artisanlib/devices.py" line="2111" />
         <location filename="../artisanlib/roast_properties.py" line="892" />
         <location filename="../artisanlib/roast_properties.py" line="228" />
@@ -12282,10 +12282,10 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation> ângulo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18172" />
-        <location filename="../artisanlib/canvas.py" line="18162" />
-        <location filename="../artisanlib/canvas.py" line="8863" />
-        <location filename="../artisanlib/canvas.py" line="8807" />
+        <location filename="../artisanlib/canvas.py" line="18174" />
+        <location filename="../artisanlib/canvas.py" line="18164" />
+        <location filename="../artisanlib/canvas.py" line="8865" />
+        <location filename="../artisanlib/canvas.py" line="8809" />
         <location filename="../artisanlib/main.py" line="19031" />
         <location filename="../artisanlib/main.py" line="6066" />
         <location filename="../artisanlib/main.py" line="6060" />
@@ -12315,10 +12315,10 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>TG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18169" />
-        <location filename="../artisanlib/canvas.py" line="18158" />
-        <location filename="../artisanlib/canvas.py" line="8836" />
-        <location filename="../artisanlib/canvas.py" line="8785" />
+        <location filename="../artisanlib/canvas.py" line="18171" />
+        <location filename="../artisanlib/canvas.py" line="18160" />
+        <location filename="../artisanlib/canvas.py" line="8838" />
+        <location filename="../artisanlib/canvas.py" line="8787" />
         <location filename="../artisanlib/main.py" line="19024" />
         <location filename="../artisanlib/main.py" line="6063" />
         <location filename="../artisanlib/main.py" line="6057" />
@@ -12356,25 +12356,25 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Alinhar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18531" />
-        <location filename="../artisanlib/canvas.py" line="14305" />
-        <location filename="../artisanlib/canvas.py" line="14236" />
-        <location filename="../artisanlib/canvas.py" line="11896" />
-        <location filename="../artisanlib/canvas.py" line="11575" />
-        <location filename="../artisanlib/canvas.py" line="8312" />
-        <location filename="../artisanlib/canvas.py" line="8307" />
+        <location filename="../artisanlib/canvas.py" line="18533" />
+        <location filename="../artisanlib/canvas.py" line="14307" />
+        <location filename="../artisanlib/canvas.py" line="14238" />
+        <location filename="../artisanlib/canvas.py" line="11898" />
+        <location filename="../artisanlib/canvas.py" line="11577" />
+        <location filename="../artisanlib/canvas.py" line="8314" />
+        <location filename="../artisanlib/canvas.py" line="8309" />
         <location filename="../artisanlib/canvas.py" line="3967" />
         <location filename="../artisanlib/canvas.py" line="952" />
         <location filename="../artisanlib/transposer.py" line="1254" />
         <location filename="../artisanlib/devices.py" line="1226" />
-        <location filename="../artisanlib/alarms.py" line="1022" />
-        <location filename="../artisanlib/alarms.py" line="952" />
+        <location filename="../artisanlib/alarms.py" line="1025" />
+        <location filename="../artisanlib/alarms.py" line="955" />
         <location filename="../artisanlib/statistics.py" line="110" />
         <location filename="../artisanlib/curves.py" line="2254" />
         <location filename="../artisanlib/designer.py" line="713" />
         <location filename="../artisanlib/designer.py" line="420" />
         <location filename="../artisanlib/designer.py" line="59" />
-        <location filename="../artisanlib/roast_properties.py" line="4658" />
+        <location filename="../artisanlib/roast_properties.py" line="4661" />
         <location filename="../artisanlib/roast_properties.py" line="618" />
         <location filename="../artisanlib/background.py" line="1099" />
         <location filename="../artisanlib/background.py" line="117" />
@@ -12464,20 +12464,20 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>SCf</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18549" />
-        <location filename="../artisanlib/canvas.py" line="11576" />
+        <location filename="../artisanlib/canvas.py" line="18551" />
+        <location filename="../artisanlib/canvas.py" line="11578" />
         <location filename="../artisanlib/canvas.py" line="3973" />
         <location filename="../artisanlib/canvas.py" line="958" />
         <location filename="../artisanlib/transposer.py" line="1258" />
         <location filename="../artisanlib/transposer.py" line="1183" />
         <location filename="../artisanlib/devices.py" line="1232" />
-        <location filename="../artisanlib/alarms.py" line="1019" />
-        <location filename="../artisanlib/alarms.py" line="959" />
+        <location filename="../artisanlib/alarms.py" line="1022" />
+        <location filename="../artisanlib/alarms.py" line="962" />
         <location filename="../artisanlib/curves.py" line="2261" />
         <location filename="../artisanlib/designer.py" line="719" />
         <location filename="../artisanlib/designer.py" line="426" />
         <location filename="../artisanlib/designer.py" line="72" />
-        <location filename="../artisanlib/roast_properties.py" line="4676" />
+        <location filename="../artisanlib/roast_properties.py" line="4679" />
         <location filename="../artisanlib/roast_properties.py" line="710" />
         <location filename="../artisanlib/background.py" line="1117" />
         <location filename="../artisanlib/background.py" line="123" />
@@ -12498,9 +12498,9 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>/min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26833" />
-        <location filename="../artisanlib/main.py" line="26832" />
+        <location filename="../artisanlib/main.py" line="26838" />
+        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26836" />
         <location filename="../artisanlib/ports.py" line="1228" />
         <location filename="../artisanlib/ports.py" line="735" />
         <location filename="../artisanlib/events.py" line="1545" />
@@ -12696,22 +12696,22 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="843" />
-        <location filename="../artisanlib/alarms.py" line="183" />
-        <location filename="../artisanlib/roast_properties.py" line="3085" />
-        <location filename="../artisanlib/roast_properties.py" line="3084" />
-        <location filename="../artisanlib/roast_properties.py" line="3063" />
+        <location filename="../artisanlib/alarms.py" line="186" />
+        <location filename="../artisanlib/roast_properties.py" line="3088" />
+        <location filename="../artisanlib/roast_properties.py" line="3087" />
+        <location filename="../artisanlib/roast_properties.py" line="3066" />
         <location filename="../artisanlib/pid_dialogs.py" line="1059" />
         <location filename="../artisanlib/pid_dialogs.py" line="852" />
         <source>Label</source>
         <translation>Rótulo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18534" />
+        <location filename="../artisanlib/canvas.py" line="18536" />
         <location filename="../artisanlib/canvas.py" line="3968" />
         <location filename="../artisanlib/transposer.py" line="1255" />
         <location filename="../artisanlib/transposer.py" line="1180" />
-        <location filename="../artisanlib/alarms.py" line="1014" />
-        <location filename="../artisanlib/alarms.py" line="954" />
+        <location filename="../artisanlib/alarms.py" line="1017" />
+        <location filename="../artisanlib/alarms.py" line="957" />
         <location filename="../artisanlib/statistics.py" line="112" />
         <location filename="../artisanlib/curves.py" line="2256" />
         <location filename="../artisanlib/curves.py" line="1087" />
@@ -12719,7 +12719,7 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <location filename="../artisanlib/designer.py" line="714" />
         <location filename="../artisanlib/designer.py" line="421" />
         <location filename="../artisanlib/designer.py" line="62" />
-        <location filename="../artisanlib/roast_properties.py" line="4661" />
+        <location filename="../artisanlib/roast_properties.py" line="4664" />
         <location filename="../artisanlib/roast_properties.py" line="629" />
         <location filename="../artisanlib/background.py" line="1102" />
         <location filename="../artisanlib/events.py" line="1447" />
@@ -12728,18 +12728,18 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>FIM SECA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18537" />
+        <location filename="../artisanlib/canvas.py" line="18539" />
         <location filename="../artisanlib/canvas.py" line="3969" />
         <location filename="../artisanlib/transposer.py" line="1256" />
         <location filename="../artisanlib/transposer.py" line="1181" />
-        <location filename="../artisanlib/alarms.py" line="1015" />
-        <location filename="../artisanlib/alarms.py" line="955" />
+        <location filename="../artisanlib/alarms.py" line="1018" />
+        <location filename="../artisanlib/alarms.py" line="958" />
         <location filename="../artisanlib/statistics.py" line="113" />
         <location filename="../artisanlib/curves.py" line="2257" />
         <location filename="../artisanlib/designer.py" line="715" />
         <location filename="../artisanlib/designer.py" line="422" />
         <location filename="../artisanlib/designer.py" line="64" />
-        <location filename="../artisanlib/roast_properties.py" line="4664" />
+        <location filename="../artisanlib/roast_properties.py" line="4667" />
         <location filename="../artisanlib/roast_properties.py" line="645" />
         <location filename="../artisanlib/background.py" line="1105" />
         <location filename="../artisanlib/events.py" line="1461" />
@@ -12748,15 +12748,15 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>INÍCIO PC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18540" />
+        <location filename="../artisanlib/canvas.py" line="18542" />
         <location filename="../artisanlib/canvas.py" line="3970" />
-        <location filename="../artisanlib/alarms.py" line="1016" />
-        <location filename="../artisanlib/alarms.py" line="956" />
+        <location filename="../artisanlib/alarms.py" line="1019" />
+        <location filename="../artisanlib/alarms.py" line="959" />
         <location filename="../artisanlib/curves.py" line="2258" />
         <location filename="../artisanlib/designer.py" line="716" />
         <location filename="../artisanlib/designer.py" line="423" />
         <location filename="../artisanlib/designer.py" line="66" />
-        <location filename="../artisanlib/roast_properties.py" line="4667" />
+        <location filename="../artisanlib/roast_properties.py" line="4670" />
         <location filename="../artisanlib/roast_properties.py" line="662" />
         <location filename="../artisanlib/background.py" line="1108" />
         <location filename="../artisanlib/events.py" line="1475" />
@@ -12765,17 +12765,17 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>FINAL PC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18543" />
+        <location filename="../artisanlib/canvas.py" line="18545" />
         <location filename="../artisanlib/canvas.py" line="3971" />
         <location filename="../artisanlib/transposer.py" line="1257" />
         <location filename="../artisanlib/transposer.py" line="1182" />
-        <location filename="../artisanlib/alarms.py" line="1017" />
-        <location filename="../artisanlib/alarms.py" line="957" />
+        <location filename="../artisanlib/alarms.py" line="1020" />
+        <location filename="../artisanlib/alarms.py" line="960" />
         <location filename="../artisanlib/curves.py" line="2259" />
         <location filename="../artisanlib/designer.py" line="717" />
         <location filename="../artisanlib/designer.py" line="424" />
         <location filename="../artisanlib/designer.py" line="68" />
-        <location filename="../artisanlib/roast_properties.py" line="4670" />
+        <location filename="../artisanlib/roast_properties.py" line="4673" />
         <location filename="../artisanlib/roast_properties.py" line="678" />
         <location filename="../artisanlib/background.py" line="1111" />
         <location filename="../artisanlib/events.py" line="1489" />
@@ -12784,15 +12784,15 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>INÍCIO SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18546" />
+        <location filename="../artisanlib/canvas.py" line="18548" />
         <location filename="../artisanlib/canvas.py" line="3972" />
-        <location filename="../artisanlib/alarms.py" line="1018" />
-        <location filename="../artisanlib/alarms.py" line="958" />
+        <location filename="../artisanlib/alarms.py" line="1021" />
+        <location filename="../artisanlib/alarms.py" line="961" />
         <location filename="../artisanlib/curves.py" line="2260" />
         <location filename="../artisanlib/designer.py" line="718" />
         <location filename="../artisanlib/designer.py" line="425" />
         <location filename="../artisanlib/designer.py" line="70" />
-        <location filename="../artisanlib/roast_properties.py" line="4673" />
+        <location filename="../artisanlib/roast_properties.py" line="4676" />
         <location filename="../artisanlib/roast_properties.py" line="694" />
         <location filename="../artisanlib/background.py" line="1114" />
         <location filename="../artisanlib/events.py" line="1503" />
@@ -13025,9 +13025,9 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Tamanho</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26858" />
+        <location filename="../artisanlib/main.py" line="26862" />
+        <location filename="../artisanlib/main.py" line="26861" />
         <location filename="../artisanlib/main.py" line="26857" />
-        <location filename="../artisanlib/main.py" line="26853" />
         <location filename="../artisanlib/events.py" line="1607" />
         <location filename="../artisanlib/events.py" line="618" />
         <location filename="../artisanlib/events.py" line="606" />
@@ -13035,8 +13035,8 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>INICIAR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15921" />
-        <location filename="../artisanlib/canvas.py" line="15912" />
+        <location filename="../artisanlib/canvas.py" line="15923" />
+        <location filename="../artisanlib/canvas.py" line="15914" />
         <location filename="../artisanlib/events.py" line="652" />
         <source>MET</source>
         <translation>ETMáx</translation>
@@ -13065,7 +13065,7 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <location filename="../artisanlib/main.py" line="6124" />
         <location filename="../artisanlib/main.py" line="6118" />
         <location filename="../artisanlib/main.py" line="6115" />
-        <location filename="../artisanlib/roast_properties.py" line="3071" />
+        <location filename="../artisanlib/roast_properties.py" line="3074" />
         <location filename="../artisanlib/ports.py" line="1527" />
         <location filename="../artisanlib/events.py" line="1147" />
         <location filename="../artisanlib/events.py" line="821" />
@@ -13108,17 +13108,17 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Temperatura</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3087" />
-        <location filename="../artisanlib/roast_properties.py" line="3086" />
-        <location filename="../artisanlib/roast_properties.py" line="3067" />
+        <location filename="../artisanlib/roast_properties.py" line="3090" />
+        <location filename="../artisanlib/roast_properties.py" line="3089" />
+        <location filename="../artisanlib/roast_properties.py" line="3070" />
         <location filename="../artisanlib/roast_properties.py" line="128" />
         <location filename="../artisanlib/events.py" line="848" />
         <source>Unit</source>
         <translation>Unidade</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3091" />
-        <location filename="../artisanlib/roast_properties.py" line="3090" />
+        <location filename="../artisanlib/roast_properties.py" line="3094" />
+        <location filename="../artisanlib/roast_properties.py" line="3093" />
         <location filename="../artisanlib/events.py" line="1149" />
         <source>Source</source>
         <translation>Fonte</translation>
@@ -13129,9 +13129,9 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Grupo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26834" />
-        <location filename="../artisanlib/main.py" line="26833" />
-        <location filename="../artisanlib/main.py" line="26831" />
+        <location filename="../artisanlib/main.py" line="26838" />
+        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26835" />
         <location filename="../artisanlib/ports.py" line="1224" />
         <location filename="../artisanlib/ports.py" line="731" />
         <location filename="../artisanlib/events.py" line="1568" />
@@ -13272,9 +13272,9 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <location filename="../artisanlib/devices.py" line="760" />
         <location filename="../artisanlib/devices.py" line="435" />
         <location filename="../artisanlib/devices.py" line="200" />
-        <location filename="../artisanlib/roast_properties.py" line="3089" />
-        <location filename="../artisanlib/roast_properties.py" line="3088" />
-        <location filename="../artisanlib/roast_properties.py" line="3069" />
+        <location filename="../artisanlib/roast_properties.py" line="3092" />
+        <location filename="../artisanlib/roast_properties.py" line="3091" />
+        <location filename="../artisanlib/roast_properties.py" line="3072" />
         <location filename="../artisanlib/ports.py" line="1146" />
         <location filename="../artisanlib/ports.py" line="1047" />
         <location filename="../artisanlib/ports.py" line="613" />
@@ -13524,7 +13524,7 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>Data</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3341" />
+        <location filename="../artisanlib/roast_properties.py" line="3344" />
         <location filename="../artisanlib/roast_properties.py" line="857" />
         <source>Batch</source>
         <translation>Lote</translation>
@@ -13585,154 +13585,154 @@ Atalhos de teclado devem estar desabilitados (ENTER)</translation>
         <translation>editar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3015" />
+        <location filename="../artisanlib/roast_properties.py" line="3018" />
         <source>Results in</source>
         <translation>Resulta em</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3065" />
+        <location filename="../artisanlib/roast_properties.py" line="3068" />
         <source>Rating</source>
         <translation>Avaliação</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3073" />
+        <location filename="../artisanlib/roast_properties.py" line="3076" />
         <source>Pressure %</source>
         <translation>Pressão %</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3075" />
+        <location filename="../artisanlib/roast_properties.py" line="3078" />
         <source>Electric Energy Mix:</source>
         <translation>Mix de energia elétrica:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3081" />
-        <location filename="../artisanlib/roast_properties.py" line="3077" />
+        <location filename="../artisanlib/roast_properties.py" line="3084" />
+        <location filename="../artisanlib/roast_properties.py" line="3080" />
         <source>Gas Energy Mix:</source>
         <translation>Mix de energia do gás:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3080" />
-        <location filename="../artisanlib/roast_properties.py" line="3079" />
+        <location filename="../artisanlib/roast_properties.py" line="3083" />
+        <location filename="../artisanlib/roast_properties.py" line="3082" />
         <source>Renewable</source>
         <translation>Renovável</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3082" />
+        <location filename="../artisanlib/roast_properties.py" line="3085" />
         <source>Meter 1</source>
         <translation>Medidor 1</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3083" />
+        <location filename="../artisanlib/roast_properties.py" line="3086" />
         <source>Meter 2</source>
         <translation>Metro 2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5983" />
-        <location filename="../artisanlib/roast_properties.py" line="3101" />
+        <location filename="../artisanlib/roast_properties.py" line="5986" />
+        <location filename="../artisanlib/roast_properties.py" line="3104" />
         <source>Pre-Heating</source>
         <translation>Pré-aquecimento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5993" />
-        <location filename="../artisanlib/roast_properties.py" line="3102" />
+        <location filename="../artisanlib/roast_properties.py" line="5996" />
+        <location filename="../artisanlib/roast_properties.py" line="3105" />
         <source>Between Batches</source>
         <translation>Entre Lotes</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="6003" />
-        <location filename="../artisanlib/roast_properties.py" line="3103" />
+        <location filename="../artisanlib/roast_properties.py" line="6006" />
+        <location filename="../artisanlib/roast_properties.py" line="3106" />
         <source>Cooling</source>
         <translation>Resfriamento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3104" />
+        <location filename="../artisanlib/roast_properties.py" line="3107" />
         <source>Between Batches after Pre-Heating</source>
         <translation>Entre lotes após pré-aquecimento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3109" />
+        <location filename="../artisanlib/roast_properties.py" line="3112" />
         <source>(mm:ss)</source>
         <translation>(mm:ss)</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="7333" />
-        <location filename="../artisanlib/roast_properties.py" line="3114" />
+        <location filename="../artisanlib/roast_properties.py" line="3117" />
         <source>Duration</source>
         <translation>Duração</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3115" />
+        <location filename="../artisanlib/roast_properties.py" line="3118" />
         <source>Measured Energy or Output %</source>
         <translation>Energia medida ou % de saída</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3757" />
-        <location filename="../artisanlib/roast_properties.py" line="3728" />
+        <location filename="../artisanlib/roast_properties.py" line="3760" />
+        <location filename="../artisanlib/roast_properties.py" line="3731" />
         <source>Preheat</source>
         <translation>Pré-aqueça</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3759" />
-        <location filename="../artisanlib/roast_properties.py" line="3730" />
+        <location filename="../artisanlib/roast_properties.py" line="3762" />
+        <location filename="../artisanlib/roast_properties.py" line="3733" />
         <source>BBP</source>
         <translation>PEL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="16049" />
-        <location filename="../artisanlib/roast_properties.py" line="3766" />
-        <location filename="../artisanlib/roast_properties.py" line="3761" />
-        <location filename="../artisanlib/roast_properties.py" line="3737" />
-        <location filename="../artisanlib/roast_properties.py" line="3732" />
+        <location filename="../artisanlib/canvas.py" line="16051" />
+        <location filename="../artisanlib/roast_properties.py" line="3769" />
+        <location filename="../artisanlib/roast_properties.py" line="3764" />
+        <location filename="../artisanlib/roast_properties.py" line="3740" />
+        <location filename="../artisanlib/roast_properties.py" line="3735" />
         <source>Roast</source>
         <translation>Torra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3775" />
-        <location filename="../artisanlib/roast_properties.py" line="3746" />
+        <location filename="../artisanlib/roast_properties.py" line="3778" />
+        <location filename="../artisanlib/roast_properties.py" line="3749" />
         <source>per kg green coffee</source>
         <translation>por kg de café verde</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3806" />
+        <location filename="../artisanlib/roast_properties.py" line="3809" />
         <source>Load</source>
         <translation>Tamanho do Lote</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4335" />
+        <location filename="../artisanlib/roast_properties.py" line="4338" />
         <source>Organization</source>
         <translation>Organização</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4336" />
+        <location filename="../artisanlib/roast_properties.py" line="4339" />
         <source>Operator</source>
         <translation>Operador</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4337" />
+        <location filename="../artisanlib/roast_properties.py" line="4340" />
         <source>Machine</source>
         <translation>Máquina</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="1751" />
         <location filename="../artisanlib/devices.py" line="1666" />
-        <location filename="../artisanlib/roast_properties.py" line="4338" />
+        <location filename="../artisanlib/roast_properties.py" line="4341" />
         <source>Model</source>
         <translation>Modelo</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="5856" />
-        <location filename="../artisanlib/roast_properties.py" line="4339" />
+        <location filename="../artisanlib/roast_properties.py" line="4342" />
         <source>Heating</source>
         <translation>Aquecimento</translation>
     </message>
     <message>
         <location filename="../artisanlib/statistics.py" line="216" />
-        <location filename="../artisanlib/roast_properties.py" line="4340" />
+        <location filename="../artisanlib/roast_properties.py" line="4343" />
         <source>Drum Speed</source>
         <translation>Velocidade do Tambor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5400" />
+        <location filename="../artisanlib/roast_properties.py" line="5403" />
         <source>organic material</source>
         <translation>material orgânico</translation>
     </message>
@@ -14171,23 +14171,23 @@ Menos nós: curva mais simples, mas pode haver perda de detalhes</translation>
         <translation>Número de nós spline</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="181" />
+        <location filename="../artisanlib/alarms.py" line="184" />
         <source>Pop Up timeout</source>
         <translation>Tempo Limite de Pop Up</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="227" />
+        <location filename="../artisanlib/alarms.py" line="230" />
         <source>Alarm Sets</source>
         <translation>Conjuntos de Alarme</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="238" />
+        <location filename="../artisanlib/alarms.py" line="241" />
         <source>Current Alarm Set</source>
         <translation>Conjunto de Alarme Atual</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1052" />
-        <location filename="../artisanlib/alarms.py" line="544" />
+        <location filename="../artisanlib/alarms.py" line="1055" />
+        <location filename="../artisanlib/alarms.py" line="547" />
         <source>Enter description</source>
         <translation>Insira descrição</translation>
     </message>
@@ -14234,8 +14234,8 @@ Menos nós: curva mais simples, mas pode haver perda de detalhes</translation>
         <translation>Cor da borda (RGBA)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15922" />
-        <location filename="../artisanlib/canvas.py" line="15909" />
+        <location filename="../artisanlib/canvas.py" line="15924" />
+        <location filename="../artisanlib/canvas.py" line="15911" />
         <location filename="../artisanlib/main.py" line="7823" />
         <location filename="../artisanlib/main.py" line="6942" />
         <location filename="../artisanlib/main.py" line="6940" />
@@ -14407,23 +14407,23 @@ Menos nós: curva mais simples, mas pode haver perda de detalhes</translation>
         <translation>ASC PCi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17446" />
-        <location filename="../artisanlib/main.py" line="27536" />
+        <location filename="../artisanlib/canvas.py" line="17448" />
+        <location filename="../artisanlib/main.py" line="27540" />
         <location filename="../artisanlib/main.py" line="7310" />
         <source>ln()</source>
         <translation>ln()</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27534" />
-        <location filename="../artisanlib/main.py" line="27532" />
+        <location filename="../artisanlib/main.py" line="27538" />
+        <location filename="../artisanlib/main.py" line="27536" />
         <location filename="../artisanlib/main.py" line="7313" />
         <location filename="../artisanlib/main.py" line="7312" />
         <source>x</source>
         <translation>x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27530" />
-        <location filename="../artisanlib/main.py" line="27481" />
+        <location filename="../artisanlib/main.py" line="27534" />
+        <location filename="../artisanlib/main.py" line="27485" />
         <location filename="../artisanlib/main.py" line="7314" />
         <source>Bkgnd</source>
         <translation>Fundo</translation>
@@ -14577,115 +14577,115 @@ Menos nós: curva mais simples, mas pode haver perda de detalhes</translation>
         <translation>torrados</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26849" />
-        <location filename="../artisanlib/main.py" line="26836" />
-        <location filename="../artisanlib/main.py" line="26835" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/main.py" line="26840" />
+        <location filename="../artisanlib/main.py" line="26839" />
         <source>AUTO</source>
         <translation>AUTO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26849" />
-        <location filename="../artisanlib/main.py" line="26848" />
-        <location filename="../artisanlib/main.py" line="26836" />
+        <location filename="../artisanlib/main.py" line="26853" />
+        <location filename="../artisanlib/main.py" line="26852" />
+        <location filename="../artisanlib/main.py" line="26840" />
         <source>MANUAL</source>
         <translation>MANUAL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26837" />
+        <location filename="../artisanlib/main.py" line="26841" />
         <source>FLAP</source>
         <translation>ABA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26851" />
-        <location filename="../artisanlib/main.py" line="26839" />
-        <location filename="../artisanlib/main.py" line="26838" />
+        <location filename="../artisanlib/main.py" line="26855" />
+        <location filename="../artisanlib/main.py" line="26843" />
+        <location filename="../artisanlib/main.py" line="26842" />
         <source>CLOSE</source>
         <translation>FECHAR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26851" />
-        <location filename="../artisanlib/main.py" line="26850" />
-        <location filename="../artisanlib/main.py" line="26839" />
+        <location filename="../artisanlib/main.py" line="26855" />
+        <location filename="../artisanlib/main.py" line="26854" />
+        <location filename="../artisanlib/main.py" line="26843" />
         <source>OPEN</source>
         <translation>ABRIR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26840" />
+        <location filename="../artisanlib/main.py" line="26844" />
         <source>CONTROL</source>
         <translation>CONTROLE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26841" />
+        <location filename="../artisanlib/main.py" line="26845" />
         <source>DISCHARGE</source>
         <translation>DESCARGA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26843" />
+        <location filename="../artisanlib/main.py" line="26847" />
         <source>HEATING</source>
         <translation>AQUECIMENTO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26844" />
+        <location filename="../artisanlib/main.py" line="26848" />
         <source>STIRRER</source>
         <translation>AGITADOR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26845" />
+        <location filename="../artisanlib/main.py" line="26849" />
         <source>FILL</source>
         <translation>PREENCHER</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26847" />
+        <location filename="../artisanlib/main.py" line="26851" />
         <source>COOLING</source>
         <translation>RESFRIAMENTO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26858" />
-        <location filename="../artisanlib/main.py" line="26853" />
-        <location filename="../artisanlib/main.py" line="26852" />
+        <location filename="../artisanlib/main.py" line="26862" />
+        <location filename="../artisanlib/main.py" line="26857" />
+        <location filename="../artisanlib/main.py" line="26856" />
         <source>STOP</source>
         <translation>PARAR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26856" />
+        <location filename="../artisanlib/main.py" line="26860" />
         <source>RELEASE</source>
         <translation>LIBERAR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27523" />
+        <location filename="../artisanlib/main.py" line="27527" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
         <translation>Ajustar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27524" />
+        <location filename="../artisanlib/main.py" line="27528" />
         <source>RMSE BT</source>
         <translation>RMSE TG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27525" />
+        <location filename="../artisanlib/main.py" line="27529" />
         <source>MSE BT</source>
         <translation>MSE TG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15922" />
-        <location filename="../artisanlib/canvas.py" line="15911" />
-        <location filename="../artisanlib/main.py" line="27526" />
+        <location filename="../artisanlib/canvas.py" line="15924" />
+        <location filename="../artisanlib/canvas.py" line="15913" />
+        <location filename="../artisanlib/main.py" line="27530" />
         <source>RoR</source>
         <translation>Delta (RoR)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27526" />
+        <location filename="../artisanlib/main.py" line="27530" />
         <source>@FCs</source>
         <translation>@PCi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27527" />
+        <location filename="../artisanlib/main.py" line="27531" />
         <source>Max+/Max- RoR</source>
         <translation>Max+/Max- RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27537" />
+        <location filename="../artisanlib/main.py" line="27541" />
         <source>Curve Fit Analysis</source>
         <translation>Análise de ajuste de curva</translation>
     </message>
@@ -15049,104 +15049,104 @@ Menos nós: curva mais simples, mas pode haver perda de detalhes</translation>
         <translation>CAFÉ RESFRIADO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9496" />
+        <location filename="../artisanlib/canvas.py" line="9498" />
         <source>BackgroundXT</source>
         <translation>FundoXT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9555" />
+        <location filename="../artisanlib/canvas.py" line="9557" />
         <source>BackgroundYT</source>
         <translation>FundoYT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18137" />
-        <location filename="../artisanlib/canvas.py" line="9589" />
+        <location filename="../artisanlib/canvas.py" line="18139" />
+        <location filename="../artisanlib/canvas.py" line="9591" />
         <source>BackgroundET</source>
         <translation>FundoET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18141" />
-        <location filename="../artisanlib/canvas.py" line="9620" />
+        <location filename="../artisanlib/canvas.py" line="18143" />
+        <location filename="../artisanlib/canvas.py" line="9622" />
         <source>BackgroundBT</source>
         <translation>FundoBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9646" />
+        <location filename="../artisanlib/canvas.py" line="9648" />
         <source>BackgroundDeltaET</source>
         <translation>FundoDeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="9665" />
+        <location filename="../artisanlib/canvas.py" line="9667" />
         <source>BackgroundDeltaBT</source>
         <translation>FundoDeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11081" />
+        <location filename="../artisanlib/canvas.py" line="11083" />
         <source>ETprojection</source>
         <translation>Projeção de TE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11088" />
+        <location filename="../artisanlib/canvas.py" line="11090" />
         <source>DeltaETprojection</source>
         <translation>Projeção de DeltaET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11094" />
+        <location filename="../artisanlib/canvas.py" line="11096" />
         <source>BTprojection</source>
         <translation>Projeção de TG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11101" />
+        <location filename="../artisanlib/canvas.py" line="11103" />
         <source>DeltaBTprojection</source>
         <translation>Projeção de DeltaBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11105" />
+        <location filename="../artisanlib/canvas.py" line="11107" />
         <source>TIMEguide</source>
         <translation>Guia de TEMPO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11110" />
+        <location filename="../artisanlib/canvas.py" line="11112" />
         <source>AUCguide</source>
         <translation>Guia de ASC</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="103" />
-        <location filename="../artisanlib/canvas.py" line="12689" />
-        <location filename="../artisanlib/canvas.py" line="12521" />
-        <location filename="../artisanlib/canvas.py" line="11746" />
+        <location filename="../artisanlib/canvas.py" line="12691" />
+        <location filename="../artisanlib/canvas.py" line="12523" />
+        <location filename="../artisanlib/canvas.py" line="11748" />
         <source>Correction</source>
         <translation>Correção</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15699" />
+        <location filename="../artisanlib/canvas.py" line="15701" />
         <source>Event #&lt;b&gt;{0} &lt;/b&gt;</source>
         <translation>Evento #&lt;b&gt;{0} &lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15924" />
-        <location filename="../artisanlib/canvas.py" line="15915" />
+        <location filename="../artisanlib/canvas.py" line="15926" />
+        <location filename="../artisanlib/canvas.py" line="15917" />
         <source>CM</source>
         <translation>CM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15926" />
-        <location filename="../artisanlib/canvas.py" line="15917" />
+        <location filename="../artisanlib/canvas.py" line="15928" />
+        <location filename="../artisanlib/canvas.py" line="15919" />
         <source>FC</source>
         <translation>PC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18108" />
+        <location filename="../artisanlib/canvas.py" line="18110" />
         <source>Designer</source>
         <translation>Desenhista</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18942" />
+        <location filename="../artisanlib/canvas.py" line="18944" />
         <source>BT {0} {1}/min for {2}</source>
         <translation>TG {0} {1}/min por {2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18955" />
+        <location filename="../artisanlib/canvas.py" line="18957" />
         <source>ET {0} {1}/min for {2}</source>
         <translation>TE {0} {1}/min por {2}</translation>
     </message>
@@ -15999,21 +15999,21 @@ Isso substituirá algumas propriedades da torra.</translation>
         <translation>Gráfico Roda salvo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19084" />
+        <location filename="../artisanlib/canvas.py" line="19086" />
         <location filename="../artisanlib/wheels.py" line="830" />
         <source>Open Wheel Graph</source>
         <translation>Abrir gráfico roda</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13143" />
-        <location filename="../artisanlib/canvas.py" line="13126" />
-        <location filename="../artisanlib/canvas.py" line="13113" />
-        <location filename="../artisanlib/canvas.py" line="13100" />
-        <location filename="../artisanlib/canvas.py" line="13094" />
-        <location filename="../artisanlib/canvas.py" line="13073" />
-        <location filename="../artisanlib/canvas.py" line="13065" />
-        <location filename="../artisanlib/canvas.py" line="13050" />
-        <location filename="../artisanlib/canvas.py" line="13031" />
+        <location filename="../artisanlib/canvas.py" line="13145" />
+        <location filename="../artisanlib/canvas.py" line="13128" />
+        <location filename="../artisanlib/canvas.py" line="13115" />
+        <location filename="../artisanlib/canvas.py" line="13102" />
+        <location filename="../artisanlib/canvas.py" line="13096" />
+        <location filename="../artisanlib/canvas.py" line="13075" />
+        <location filename="../artisanlib/canvas.py" line="13067" />
+        <location filename="../artisanlib/canvas.py" line="13052" />
+        <location filename="../artisanlib/canvas.py" line="13033" />
         <location filename="../artisanlib/main.py" line="4302" />
         <location filename="../artisanlib/mqttport.py" line="101" />
         <location filename="../artisanlib/comm.py" line="1871" />
@@ -16023,15 +16023,15 @@ Isso substituirá algumas propriedades da torra.</translation>
         <translation>{} conectado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13144" />
-        <location filename="../artisanlib/canvas.py" line="13127" />
-        <location filename="../artisanlib/canvas.py" line="13114" />
-        <location filename="../artisanlib/canvas.py" line="13101" />
-        <location filename="../artisanlib/canvas.py" line="13095" />
-        <location filename="../artisanlib/canvas.py" line="13074" />
-        <location filename="../artisanlib/canvas.py" line="13066" />
-        <location filename="../artisanlib/canvas.py" line="13051" />
-        <location filename="../artisanlib/canvas.py" line="13032" />
+        <location filename="../artisanlib/canvas.py" line="13146" />
+        <location filename="../artisanlib/canvas.py" line="13129" />
+        <location filename="../artisanlib/canvas.py" line="13116" />
+        <location filename="../artisanlib/canvas.py" line="13103" />
+        <location filename="../artisanlib/canvas.py" line="13097" />
+        <location filename="../artisanlib/canvas.py" line="13076" />
+        <location filename="../artisanlib/canvas.py" line="13068" />
+        <location filename="../artisanlib/canvas.py" line="13053" />
+        <location filename="../artisanlib/canvas.py" line="13034" />
         <location filename="../artisanlib/main.py" line="4309" />
         <location filename="../artisanlib/mqttport.py" line="129" />
         <location filename="../artisanlib/comm.py" line="1872" />
@@ -16043,7 +16043,7 @@ Isso substituirá algumas propriedades da torra.</translation>
         <translation>{} desconectado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27964" />
+        <location filename="../artisanlib/main.py" line="27968" />
         <location filename="../artisanlib/main.py" line="15672" />
         <location filename="../artisanlib/main.py" line="14743" />
         <location filename="../artisanlib/main.py" line="14719" />
@@ -16588,8 +16588,8 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
     </message>
     <message>
         <location filename="../artisanlib/curves.py" line="304" />
-        <location filename="../artisanlib/roast_properties.py" line="4858" />
-        <location filename="../artisanlib/roast_properties.py" line="3915" />
+        <location filename="../artisanlib/roast_properties.py" line="4861" />
+        <location filename="../artisanlib/roast_properties.py" line="3918" />
         <location filename="../artisanlib/roast_properties.py" line="2831" />
         <location filename="../artisanlib/background.py" line="1172" />
         <location filename="../artisanlib/background.py" line="657" />
@@ -16623,7 +16623,7 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
         <translation>Lendo o perfil do modelo...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4916" />
+        <location filename="../artisanlib/roast_properties.py" line="4919" />
         <location filename="../artisanlib/background.py" line="1177" />
         <source>Event table copied to clipboard</source>
         <translation>Tabela de eventos copiada para a área de transferência</translation>
@@ -16645,44 +16645,44 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
         <translation>Erro: falha ao limpar a senha do MQTT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4057" />
+        <location filename="../artisanlib/roast_properties.py" line="4060" />
         <source>The 0% value must be less than the 100% value.</source>
         <translation>O valor de 0% deve ser menor que o valor de 100%.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4996" />
-        <location filename="../artisanlib/roast_properties.py" line="4992" />
+        <location filename="../artisanlib/roast_properties.py" line="4999" />
+        <location filename="../artisanlib/roast_properties.py" line="4995" />
         <source>Alarms from events #{0} created</source>
         <translation>Alarmes de eventos #{0} criados</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5073" />
-        <location filename="../artisanlib/roast_properties.py" line="4999" />
+        <location filename="../artisanlib/roast_properties.py" line="5076" />
+        <location filename="../artisanlib/roast_properties.py" line="5002" />
         <source>No events found</source>
         <translation>Não foram encontrados eventos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5039" />
+        <location filename="../artisanlib/roast_properties.py" line="5042" />
         <source>Event #{0} added</source>
         <translation>Evento #{0} adicionado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5042" />
+        <location filename="../artisanlib/roast_properties.py" line="5045" />
         <source>No profile found</source>
         <translation>Perfil não encontrado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5058" />
+        <location filename="../artisanlib/roast_properties.py" line="5061" />
         <source> Events #{0} deleted</source>
         <translation> Eventos #{0} excluídos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5061" />
+        <location filename="../artisanlib/roast_properties.py" line="5064" />
         <source> Event #{0} deleted</source>
         <translation> Evento #{0} removido</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="5925" />
+        <location filename="../artisanlib/roast_properties.py" line="5928" />
         <source>Roast properties updated but profile not saved to disk</source>
         <translation>Propriedades da torra atualizadas mas o perfil não foi gravado em disco</translation>
     </message>
@@ -16698,7 +16698,7 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
         <translation>Fases alteradas para {0} padrão: {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/dashboard.py" line="1503" />
+        <location filename="../artisanlib/dashboard.py" line="1504" />
         <source>Load roast template</source>
         <translation>Carregar modelo de assado</translation>
     </message>
@@ -16839,13 +16839,13 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
         <translation>Um intervalo de amostragem apertado pode levar à instabilidade em algumas máquinas. Sugerimos um mínimo de 1s.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27770" />
+        <location filename="../artisanlib/main.py" line="27774" />
         <location filename="../artisanlib/curves.py" line="1888" />
         <source>Incompatible variables found in {}</source>
         <translation>Variáveis incompatíveis encontradas em {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27771" />
+        <location filename="../artisanlib/main.py" line="27775" />
         <location filename="../artisanlib/curves.py" line="1889" />
         <source>Assignment problem</source>
         <translation>Problema de atribuição</translation>
@@ -16915,22 +16915,22 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="12621" />
-        <location filename="../artisanlib/alarms.py" line="699" />
+        <location filename="../artisanlib/alarms.py" line="702" />
         <source>Load Alarms</source>
         <translation>Carregar Alarmes</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="767" />
+        <location filename="../artisanlib/alarms.py" line="770" />
         <source>Error loading alarm file</source>
         <translation>Erro ao carregar arquivo de alarme</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="773" />
+        <location filename="../artisanlib/alarms.py" line="776" />
         <source>Save Alarms</source>
         <translation>Salvar Alarmes</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1267" />
+        <location filename="../artisanlib/alarms.py" line="1271" />
         <source>Alarm table copied to clipboard</source>
         <translation>Tabela de alarme copiada para a área de transferência</translation>
     </message>
@@ -16941,24 +16941,24 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
         <translation>Perfil aberto de URL: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26454" />
-        <location filename="../artisanlib/main.py" line="26447" />
-        <location filename="../artisanlib/main.py" line="26441" />
-        <location filename="../artisanlib/main.py" line="26435" />
-        <location filename="../artisanlib/main.py" line="26429" />
-        <location filename="../artisanlib/main.py" line="26423" />
-        <location filename="../artisanlib/main.py" line="26417" />
-        <location filename="../artisanlib/main.py" line="26411" />
-        <location filename="../artisanlib/main.py" line="26405" />
-        <location filename="../artisanlib/main.py" line="26399" />
-        <location filename="../artisanlib/main.py" line="26393" />
-        <location filename="../artisanlib/main.py" line="26387" />
-        <location filename="../artisanlib/main.py" line="26381" />
-        <location filename="../artisanlib/main.py" line="26375" />
-        <location filename="../artisanlib/main.py" line="26369" />
-        <location filename="../artisanlib/main.py" line="26363" />
-        <location filename="../artisanlib/main.py" line="26155" />
-        <location filename="../artisanlib/main.py" line="26089" />
+        <location filename="../artisanlib/main.py" line="26458" />
+        <location filename="../artisanlib/main.py" line="26451" />
+        <location filename="../artisanlib/main.py" line="26445" />
+        <location filename="../artisanlib/main.py" line="26439" />
+        <location filename="../artisanlib/main.py" line="26433" />
+        <location filename="../artisanlib/main.py" line="26427" />
+        <location filename="../artisanlib/main.py" line="26421" />
+        <location filename="../artisanlib/main.py" line="26415" />
+        <location filename="../artisanlib/main.py" line="26409" />
+        <location filename="../artisanlib/main.py" line="26403" />
+        <location filename="../artisanlib/main.py" line="26397" />
+        <location filename="../artisanlib/main.py" line="26391" />
+        <location filename="../artisanlib/main.py" line="26385" />
+        <location filename="../artisanlib/main.py" line="26379" />
+        <location filename="../artisanlib/main.py" line="26373" />
+        <location filename="../artisanlib/main.py" line="26367" />
+        <location filename="../artisanlib/main.py" line="26159" />
+        <location filename="../artisanlib/main.py" line="26093" />
         <location filename="../artisanlib/main.py" line="17915" />
         <location filename="../artisanlib/main.py" line="17910" />
         <location filename="../artisanlib/main.py" line="17903" />
@@ -17127,8 +17127,8 @@ ATENÇÃO: Os dados gravados serão apagados sem confirmação</translation>
         <translation>Detectou um par de cores que pode ser difícil de ver: </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27961" />
-        <location filename="../artisanlib/main.py" line="27901" />
+        <location filename="../artisanlib/main.py" line="27965" />
+        <location filename="../artisanlib/main.py" line="27905" />
         <location filename="../artisanlib/main.py" line="6914" />
         <source>Simulator started @{}x</source>
         <translation>Simulador iniciado @{}x</translation>
@@ -17393,7 +17393,7 @@ O artisan precisa ser reiniciado!</translation>
         <translation>Modo PID: Manual</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25931" />
+        <location filename="../artisanlib/main.py" line="25935" />
         <location filename="../artisanlib/main.py" line="12808" />
         <source>Exit Designer?</source>
         <translation>Sair do Construtor?</translation>
@@ -17773,170 +17773,170 @@ Substituir suas definições de dispositivo extras usando os valores do perfil?
         <translation>Tema carregado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25849" />
+        <location filename="../artisanlib/main.py" line="25853" />
         <source>Background profile removed</source>
         <translation>Perfil de fundo removido</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25933" />
+        <location filename="../artisanlib/main.py" line="25937" />
         <source>Exit Wheel Graph?</source>
         <translation>Sair do Gráfico Roda?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25962" />
+        <location filename="../artisanlib/main.py" line="25966" />
         <source>Save as background roast template?</source>
         <translation>Salvar como modelo de assado de fundo?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25971" />
+        <location filename="../artisanlib/main.py" line="25975" />
         <source>Save Background Roast Template</source>
         <translation>Salvar modelo de plano de fundo para Roast</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26020" />
+        <location filename="../artisanlib/main.py" line="26024" />
         <source>Alarm Config</source>
         <translation>Configuração de alarme</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26020" />
+        <location filename="../artisanlib/main.py" line="26024" />
         <source>Alarms are not available for device None</source>
         <translation>Não há disponibilidade de alarmes para o dispositivo Nenhum</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26044" />
+        <location filename="../artisanlib/main.py" line="26048" />
         <source>Switching the language needs a restart. Restart now?</source>
         <translation>Alternar idioma requer o reinício do aplicativo. Reiniciar agora?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26045" />
+        <location filename="../artisanlib/main.py" line="26049" />
         <source>Restart</source>
         <translation>Reiniciar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26139" />
+        <location filename="../artisanlib/main.py" line="26143" />
         <source>K202 file loaded successfully</source>
         <translation>Arquivo K202 carregado com sucesso</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26219" />
+        <location filename="../artisanlib/main.py" line="26223" />
         <source>K204 file loaded successfully</source>
         <translation>Arquivo K204 carregado com sucesso</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26346" />
-        <location filename="../artisanlib/main.py" line="26300" />
+        <location filename="../artisanlib/main.py" line="26350" />
+        <location filename="../artisanlib/main.py" line="26304" />
         <source>{0} imported</source>
         <translation>{0} importado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26303" />
+        <location filename="../artisanlib/main.py" line="26307" />
         <source>an error occurred on importing {0}</source>
         <translation>ocorreu um erro ao importar {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26503" />
+        <location filename="../artisanlib/main.py" line="26507" />
         <source>HH506RA file loaded successfully</source>
         <translation>Arquivo HH506RA importado com sucesso</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26583" />
+        <location filename="../artisanlib/main.py" line="26587" />
         <source>Save Graph as</source>
         <translation>Salvar gráfico como</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26644" />
+        <location filename="../artisanlib/main.py" line="26648" />
         <source>{0}  size({1},{2}) saved</source>
         <translation>{0}  tamanho({1}, {2}) gravado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26655" />
+        <location filename="../artisanlib/main.py" line="26659" />
         <source>Save Graph as PDF</source>
         <translation>Salvar Gráfico como PDF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26657" />
+        <location filename="../artisanlib/main.py" line="26661" />
         <source>Save Graph as SVG</source>
         <translation>Salvar Gráfico como SVG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26696" />
+        <location filename="../artisanlib/main.py" line="26700" />
         <source>{0} saved</source>
         <translation>{0} gravado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26757" />
+        <location filename="../artisanlib/main.py" line="26761" />
         <source>Wheel {0} loaded</source>
         <translation>Roda {0} carregada</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26760" />
+        <location filename="../artisanlib/main.py" line="26764" />
         <source>Invalid Wheel graph format</source>
         <translation>Formato de gráfico roda inválido</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27019" />
+        <location filename="../artisanlib/main.py" line="27023" />
         <source>Buttons copied to Palette #</source>
         <translation>Botões copiados para a Paleta #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27084" />
+        <location filename="../artisanlib/main.py" line="27088" />
         <source>Palette #%i restored</source>
         <translation>Paleta #%i restaurada</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27089" />
+        <location filename="../artisanlib/main.py" line="27093" />
         <source>Palette #%i empty</source>
         <translation>Paleta #%i vazia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27114" />
+        <location filename="../artisanlib/main.py" line="27118" />
         <source>Save Palettes</source>
         <translation>Salvar paletas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27118" />
+        <location filename="../artisanlib/main.py" line="27122" />
         <source>Palettes saved</source>
         <translation>Paletas gravadas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27255" />
+        <location filename="../artisanlib/main.py" line="27259" />
         <source>Palettes loaded</source>
         <translation>Paletas carregadas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27258" />
+        <location filename="../artisanlib/main.py" line="27262" />
         <source>Invalid palettes file format</source>
         <translation>Formato de arquivo de paletas inválido</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27296" />
+        <location filename="../artisanlib/main.py" line="27300" />
         <source>Alarms loaded</source>
         <translation>Alarmes carregados</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27374" />
+        <location filename="../artisanlib/main.py" line="27378" />
         <source>Fitting curves...</source>
         <translation>Curvas de ajuste ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27637" />
+        <location filename="../artisanlib/main.py" line="27641" />
         <source>Warning: The start of the analysis interval of interest is earlier than the start of curve fitting.
 Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Aviso: o início do intervalo de análise de interesse é anterior ao início do ajuste da curva.
 Corrija isso na guia Configurar&gt;Curvas&gt;Analisar.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27638" />
+        <location filename="../artisanlib/main.py" line="27642" />
         <source>Analysis earlier than Curve fit</source>
         <translation>Análise antes do ajuste de curva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27919" />
+        <location filename="../artisanlib/main.py" line="27923" />
         <source>Simulator stopped</source>
         <translation>Simulador parado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="28252" />
+        <location filename="../artisanlib/main.py" line="28256" />
         <source>debug logging ON</source>
         <translation>registro de depuração ATIVADO</translation>
     </message>
@@ -18193,352 +18193,352 @@ Corrija isso na guia Configurar&gt;Curvas&gt;Analisar.</translation>
         <translation>Perfil não foi Salvo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="8151" />
+        <location filename="../artisanlib/canvas.py" line="8153" />
         <source>Scope has been reset</source>
         <translation>Visor foi Zerado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11499" />
+        <location filename="../artisanlib/canvas.py" line="11501" />
         <source>Load Image File</source>
         <translation>Carregar arquivo de imagem</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11506" />
+        <location filename="../artisanlib/canvas.py" line="11508" />
         <source>Loaded watermark image {0}</source>
         <translation>Imagem de marca d'água carregada {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="11517" />
+        <location filename="../artisanlib/canvas.py" line="11519" />
         <source>Unable to load watermark image {0}</source>
         <translation>Não foi possível carregar a imagem da marca d'água {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12222" />
+        <location filename="../artisanlib/canvas.py" line="12224" />
         <source>Convert profile data to Fahrenheit?</source>
         <translation>Converter os dados do perfil para Fahrenheit?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12327" />
-        <location filename="../artisanlib/canvas.py" line="12277" />
-        <location filename="../artisanlib/canvas.py" line="12270" />
-        <location filename="../artisanlib/canvas.py" line="12223" />
+        <location filename="../artisanlib/canvas.py" line="12329" />
+        <location filename="../artisanlib/canvas.py" line="12279" />
+        <location filename="../artisanlib/canvas.py" line="12272" />
+        <location filename="../artisanlib/canvas.py" line="12225" />
         <source>Convert Profile Temperature</source>
         <translation>Converter Temperatura do Perfil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12265" />
+        <location filename="../artisanlib/canvas.py" line="12267" />
         <source>Profile changed to Fahrenheit</source>
         <translation>Perfil alterado para Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12269" />
+        <location filename="../artisanlib/canvas.py" line="12271" />
         <source>Unable to comply. You already are in Fahrenheit</source>
         <translation>Seu perfil já está em Fahrenheit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12328" />
-        <location filename="../artisanlib/canvas.py" line="12271" />
+        <location filename="../artisanlib/canvas.py" line="12330" />
+        <location filename="../artisanlib/canvas.py" line="12273" />
         <source>Profile not changed</source>
         <translation>Perfil não alterado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12276" />
+        <location filename="../artisanlib/canvas.py" line="12278" />
         <source>Convert profile data to Celsius?</source>
         <translation>Converter os dados do perfil para Celsius?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12322" />
+        <location filename="../artisanlib/canvas.py" line="12324" />
         <source>Profile changed to Celsius</source>
         <translation>Perfil alterado para Celsius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12326" />
+        <location filename="../artisanlib/canvas.py" line="12328" />
         <source>Unable to comply. You already are in Celsius</source>
         <translation>Não foi possível efetuar. Seu perfil já está em Celsius</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12338" />
+        <location filename="../artisanlib/canvas.py" line="12340" />
         <source>No profile data found</source>
         <translation>Não foram encontrados dados de perfil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12339" />
+        <location filename="../artisanlib/canvas.py" line="12341" />
         <source>Convert Profile Scale</source>
         <translation>Converter Escala do Perfil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12366" />
-        <location filename="../artisanlib/canvas.py" line="12350" />
+        <location filename="../artisanlib/canvas.py" line="12368" />
+        <location filename="../artisanlib/canvas.py" line="12352" />
         <source>Colors set to defaults</source>
         <translation>Conjunto de cores definidos para o padrão</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12354" />
+        <location filename="../artisanlib/canvas.py" line="12356" />
         <source>Colors set to Default Theme</source>
         <translation>Cores definidas para o tema padrão</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12369" />
+        <location filename="../artisanlib/canvas.py" line="12371" />
         <source>Colors set to grey</source>
         <translation>Conjunto de cores definidos para tons de cinza</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="316" />
-        <location filename="../artisanlib/canvas.py" line="12580" />
+        <location filename="../artisanlib/canvas.py" line="12582" />
         <source>Background does not match number of labels</source>
         <translation>Modelo não combina com número de rótulos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="12846" />
+        <location filename="../artisanlib/canvas.py" line="12848" />
         <source>Phidget service discovery started...</source>
         <translation>A descoberta do serviço Phidget começou ...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13117" />
-        <location filename="../artisanlib/canvas.py" line="13104" />
+        <location filename="../artisanlib/canvas.py" line="13119" />
+        <location filename="../artisanlib/canvas.py" line="13106" />
         <source>scanning for device</source>
         <translation>procurando por dispositivo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13172" />
+        <location filename="../artisanlib/canvas.py" line="13174" />
         <source>Scope monitoring...</source>
         <translation>Monitoramento do perfil em andamento...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13379" />
+        <location filename="../artisanlib/canvas.py" line="13381" />
         <source>Scope stopped</source>
         <translation>Monitoramento do perfil parado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13687" />
+        <location filename="../artisanlib/canvas.py" line="13689" />
         <source>Humidity: {}%</source>
         <translation>Umidade: {}%</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13695" />
+        <location filename="../artisanlib/canvas.py" line="13697" />
         <source>Temperature: {}{}</source>
         <translation>Temperatura: {}{}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13701" />
+        <location filename="../artisanlib/canvas.py" line="13703" />
         <source>Pressure: {}hPa</source>
         <translation>Pressão: {}hPa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14020" />
+        <location filename="../artisanlib/canvas.py" line="14022" />
         <source>Scope recording...</source>
         <translation>Gravação em curso...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14129" />
+        <location filename="../artisanlib/canvas.py" line="14131" />
         <source>Scope recording stopped</source>
         <translation>Gravação do perfil interrompida</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14173" />
+        <location filename="../artisanlib/canvas.py" line="14175" />
         <source>artisan platform needs to know the beans you are roasting</source>
         <translation>A plataforma artisan precisa saber quais grãos você está torrando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14277" />
+        <location filename="../artisanlib/canvas.py" line="14279" />
         <source>Not enough data collected yet. Try again in a few seconds</source>
         <translation>Ainda não foram coletados dados suficientes. Tente novamente em alguns segundos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14337" />
+        <location filename="../artisanlib/canvas.py" line="14339" />
         <source>CHARGE: Scope is not recording</source>
         <translation>CARREGAR: Scope não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14362" />
+        <location filename="../artisanlib/canvas.py" line="14364" />
         <source>Roast time starts now 00:00 BT = {0}</source>
         <translation>Tempo de torra começa agora 00:00 TG = {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14396" />
+        <location filename="../artisanlib/canvas.py" line="14398" />
         <source>[TP] recorded at {0} BT = {1}</source>
         <translation>[PV] gravado em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14482" />
+        <location filename="../artisanlib/canvas.py" line="14484" />
         <source>DRY END: Scope is not recording</source>
         <translation>FIM SECO: O escopo não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14518" />
+        <location filename="../artisanlib/canvas.py" line="14520" />
         <source>[DRY END] recorded at {0} BT = {1}</source>
         <translation>[FIM SECA] gravado em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14597" />
+        <location filename="../artisanlib/canvas.py" line="14599" />
         <source>FC START: Scope is not recording</source>
         <translation>FC START: o escopo não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14635" />
+        <location filename="../artisanlib/canvas.py" line="14637" />
         <source>[FC START] recorded at {0} BT = {1}</source>
         <translation>[INÍCIO PC] gravado em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14705" />
+        <location filename="../artisanlib/canvas.py" line="14707" />
         <source>FC END: Scope is not recording</source>
         <translation>FC END: O escopo não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14747" />
+        <location filename="../artisanlib/canvas.py" line="14749" />
         <source>[FC END] recorded at {0} BT = {1}</source>
         <translation>[FIM PC] gravado em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14817" />
+        <location filename="../artisanlib/canvas.py" line="14819" />
         <source>SC START: Scope is not recording</source>
         <translation>SC START: o escopo não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14865" />
+        <location filename="../artisanlib/canvas.py" line="14867" />
         <source>[SC START] recorded at {0} BT = {1}</source>
         <translation>[INÍCIO SC] gravado em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14935" />
+        <location filename="../artisanlib/canvas.py" line="14937" />
         <source>SC END: Scope is not recording</source>
         <translation>SC END: O escopo não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14982" />
+        <location filename="../artisanlib/canvas.py" line="14984" />
         <source>[SC END] recorded at {0} BT = {1}</source>
         <translation>[FIM SE] gravado em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14991" />
+        <location filename="../artisanlib/canvas.py" line="14993" />
         <source>Uploaded to {} platform</source>
         <translation>Carregado na plataforma {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14993" />
+        <location filename="../artisanlib/canvas.py" line="14995" />
         <source>Upload to {} platform failed</source>
         <translation>Falha ao enviar para a plataforma {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15162" />
+        <location filename="../artisanlib/canvas.py" line="15164" />
         <source>DROP: Scope is not recording</source>
         <translation>DROP: O escopo não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15215" />
+        <location filename="../artisanlib/canvas.py" line="15217" />
         <source>Roast ended at {0} BT = {1}</source>
         <translation>Torra terminada em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15297" />
+        <location filename="../artisanlib/canvas.py" line="15299" />
         <source>COOL: Scope is not recording</source>
         <translation>COOL: o escopo não está gravando</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15346" />
+        <location filename="../artisanlib/canvas.py" line="15348" />
         <source>[COOL END] recorded at {0} BT = {1}</source>
         <translation>[CAFÉ RESFRIADO] gravado em {0} TG = {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15746" />
-        <location filename="../artisanlib/canvas.py" line="15696" />
+        <location filename="../artisanlib/canvas.py" line="15748" />
+        <location filename="../artisanlib/canvas.py" line="15698" />
         <source>Event # {0} recorded at BT = {1}{2} Time = {3}</source>
         <translation>Evento # {0} gravado em TG = {1}{2} Tempo = {3}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15716" />
+        <location filename="../artisanlib/canvas.py" line="15718" />
         <source>Timer is OFF</source>
         <translation>Cronômetro está DESLIGADO</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17204" />
+        <location filename="../artisanlib/canvas.py" line="17206" />
         <source>Unable to move background</source>
         <translation>Impossível mover plano de fundo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17256" />
+        <location filename="../artisanlib/canvas.py" line="17258" />
         <source>No finished profile found</source>
         <translation>Não foi encontrado um perfil terminado</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17273" />
+        <location filename="../artisanlib/canvas.py" line="17275" />
         <source>Polynomial coefficients (Horner form):</source>
         <translation>Coeficientes polinomiais (Horner):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17275" />
+        <location filename="../artisanlib/canvas.py" line="17277" />
         <source>Knots:</source>
         <translation>Nós:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17277" />
+        <location filename="../artisanlib/canvas.py" line="17279" />
         <source>Residual:</source>
         <translation>Residual:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17279" />
+        <location filename="../artisanlib/canvas.py" line="17281" />
         <source>Roots:</source>
         <translation>Raízes:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17283" />
+        <location filename="../artisanlib/canvas.py" line="17285" />
         <source>Profile information</source>
         <translation>Informação do perfil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17780" />
+        <location filename="../artisanlib/canvas.py" line="17782" />
         <source>Save Points</source>
         <translation>Salvar pontos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17789" />
+        <location filename="../artisanlib/canvas.py" line="17791" />
         <source>Points saved</source>
         <translation>Pontos salvos</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17799" />
+        <location filename="../artisanlib/canvas.py" line="17801" />
         <source>Load Points</source>
         <translation>Pontos de carga</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17812" />
+        <location filename="../artisanlib/canvas.py" line="17814" />
         <source>Points loaded</source>
         <translation>Pontos carregados</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17895" />
+        <location filename="../artisanlib/canvas.py" line="17897" />
         <source>Unable to start designer.
 Profile missing [CHARGE] or [DROP]</source>
         <translation>Impossível iniciar desenhista. 
 Perfil não tem [CARREGAR] ou [DESCARREGAR]</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="17896" />
+        <location filename="../artisanlib/canvas.py" line="17898" />
         <source>Designer Init</source>
         <translation>Inicialização do Desenhista</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="18874" />
+        <location filename="../artisanlib/canvas.py" line="18876" />
         <source>New profile created</source>
         <translation>Foi criado um novo perfil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19098" />
+        <location filename="../artisanlib/canvas.py" line="19100" />
         <source> added to cupping notes</source>
         <translation> adicionado a notas de prova</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19109" />
+        <location filename="../artisanlib/canvas.py" line="19111" />
         <source> added to roasting notes</source>
         <translation> adicionado a notas de torra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19381" />
+        <location filename="../artisanlib/canvas.py" line="19383" />
         <source>Mouse Cross ON: move mouse around</source>
         <translation>Cruzamento do mouse LIGADO: mova o mouse</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="19426" />
+        <location filename="../artisanlib/canvas.py" line="19428" />
         <source>Mouse cross OFF</source>
         <translation>Cruzamento do mouse DESLIGADO</translation>
     </message>
@@ -19335,58 +19335,58 @@ Continuar?</translation>
 </context><context>
     <name>Scope Annotation</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14387" />
-        <location filename="../artisanlib/canvas.py" line="8336" />
-        <location filename="../artisanlib/canvas.py" line="8324" />
+        <location filename="../artisanlib/canvas.py" line="14389" />
+        <location filename="../artisanlib/canvas.py" line="8338" />
+        <location filename="../artisanlib/canvas.py" line="8326" />
         <source>TP {0}</source>
         <translation>PV {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14466" />
-        <location filename="../artisanlib/canvas.py" line="14432" />
-        <location filename="../artisanlib/canvas.py" line="8350" />
+        <location filename="../artisanlib/canvas.py" line="14468" />
+        <location filename="../artisanlib/canvas.py" line="14434" />
+        <location filename="../artisanlib/canvas.py" line="8352" />
         <source>DE {0}</source>
         <translation>SECAGEM {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14583" />
-        <location filename="../artisanlib/canvas.py" line="14549" />
-        <location filename="../artisanlib/canvas.py" line="8365" />
+        <location filename="../artisanlib/canvas.py" line="14585" />
+        <location filename="../artisanlib/canvas.py" line="14551" />
+        <location filename="../artisanlib/canvas.py" line="8367" />
         <source>FCs {0}</source>
         <translation>PCi {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14693" />
-        <location filename="../artisanlib/canvas.py" line="14662" />
-        <location filename="../artisanlib/canvas.py" line="8379" />
+        <location filename="../artisanlib/canvas.py" line="14695" />
+        <location filename="../artisanlib/canvas.py" line="14664" />
+        <location filename="../artisanlib/canvas.py" line="8381" />
         <source>FCe {0}</source>
         <translation>PCf {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14805" />
-        <location filename="../artisanlib/canvas.py" line="14775" />
-        <location filename="../artisanlib/canvas.py" line="8401" />
+        <location filename="../artisanlib/canvas.py" line="14807" />
+        <location filename="../artisanlib/canvas.py" line="14777" />
+        <location filename="../artisanlib/canvas.py" line="8403" />
         <source>SCs {0}</source>
         <translation>SCi {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14923" />
-        <location filename="../artisanlib/canvas.py" line="14893" />
-        <location filename="../artisanlib/canvas.py" line="8415" />
+        <location filename="../artisanlib/canvas.py" line="14925" />
+        <location filename="../artisanlib/canvas.py" line="14895" />
+        <location filename="../artisanlib/canvas.py" line="8417" />
         <source>SCe {0}</source>
         <translation>SCf {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15102" />
-        <location filename="../artisanlib/canvas.py" line="15058" />
-        <location filename="../artisanlib/canvas.py" line="11894" />
-        <location filename="../artisanlib/canvas.py" line="8449" />
+        <location filename="../artisanlib/canvas.py" line="15104" />
+        <location filename="../artisanlib/canvas.py" line="15060" />
+        <location filename="../artisanlib/canvas.py" line="11896" />
+        <location filename="../artisanlib/canvas.py" line="8451" />
         <source>DROP {0}</source>
         <translation>DESCARGA {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="15285" />
-        <location filename="../artisanlib/canvas.py" line="15253" />
+        <location filename="../artisanlib/canvas.py" line="15287" />
+        <location filename="../artisanlib/canvas.py" line="15255" />
         <source>CE {0}</source>
         <translation>RESFRIADO {0}</translation>
     </message>
@@ -19397,8 +19397,8 @@ Continuar?</translation>
 </context><context>
     <name>Scope Title</name>
     <message>
-        <location filename="../artisanlib/canvas.py" line="8696" />
-        <location filename="../artisanlib/canvas.py" line="7884" />
+        <location filename="../artisanlib/canvas.py" line="8698" />
+        <location filename="../artisanlib/canvas.py" line="7886" />
         <location filename="../artisanlib/canvas.py" line="989" />
         <location filename="../artisanlib/main.py" line="15929" />
         <location filename="../artisanlib/main.py" line="14615" />
@@ -19915,17 +19915,17 @@ Continuar?</translation>
         <translation>Configurar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3012" />
+        <location filename="../artisanlib/roast_properties.py" line="3015" />
         <source>Details</source>
         <translation>Detalhes</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3013" />
+        <location filename="../artisanlib/roast_properties.py" line="3016" />
         <source>Loads</source>
         <translation>Cargas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3014" />
+        <location filename="../artisanlib/roast_properties.py" line="3017" />
         <source>Protocol</source>
         <translation>Protocolo</translation>
     </message>
@@ -19971,12 +19971,12 @@ Continuar?</translation>
         <translation>Estatísticas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="280" />
+        <location filename="../artisanlib/alarms.py" line="283" />
         <source>Alarm Table</source>
         <translation>Tabela de Alarme</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="289" />
+        <location filename="../artisanlib/alarms.py" line="292" />
         <source>Alarm Sets</source>
         <translation>Conjuntos de Alarme</translation>
     </message>
@@ -20120,7 +20120,7 @@ Continuar?</translation>
         <translation>Patamar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1115" />
+        <location filename="../artisanlib/alarms.py" line="1118" />
         <location filename="../artisanlib/events.py" line="2961" />
         <location filename="../artisanlib/pid_dialogs.py" line="1050" />
         <location filename="../artisanlib/pid_dialogs.py" line="879" />
@@ -20128,15 +20128,15 @@ Continuar?</translation>
         <translation>Ação</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1116" />
+        <location filename="../artisanlib/alarms.py" line="1119" />
         <location filename="../artisanlib/pid_dialogs.py" line="1051" />
         <location filename="../artisanlib/pid_dialogs.py" line="880" />
         <source>Beep</source>
         <translation>Bip</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1117" />
-        <location filename="../artisanlib/roast_properties.py" line="4732" />
+        <location filename="../artisanlib/alarms.py" line="1120" />
+        <location filename="../artisanlib/roast_properties.py" line="4735" />
         <location filename="../artisanlib/background.py" line="944" />
         <location filename="../artisanlib/events.py" line="4191" />
         <location filename="../artisanlib/events.py" line="2958" />
@@ -20156,7 +20156,7 @@ Continuar?</translation>
         <translation>Patamar HH:MM</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4733" />
+        <location filename="../artisanlib/roast_properties.py" line="4736" />
         <location filename="../artisanlib/background.py" line="945" />
         <location filename="../artisanlib/events.py" line="4194" />
         <location filename="../artisanlib/events.py" line="2959" />
@@ -20165,8 +20165,8 @@ Continuar?</translation>
     </message>
     <message>
         <location filename="../artisanlib/cup_profile.py" line="277" />
-        <location filename="../artisanlib/alarms.py" line="1114" />
-        <location filename="../artisanlib/roast_properties.py" line="4734" />
+        <location filename="../artisanlib/alarms.py" line="1117" />
+        <location filename="../artisanlib/roast_properties.py" line="4737" />
         <location filename="../artisanlib/background.py" line="946" />
         <location filename="../artisanlib/events.py" line="4200" />
         <location filename="../artisanlib/events.py" line="2960" />
@@ -20226,49 +20226,49 @@ Continuar?</translation>
     </message>
     <message>
         <location filename="../artisanlib/transposer.py" line="223" />
-        <location filename="../artisanlib/alarms.py" line="1111" />
+        <location filename="../artisanlib/alarms.py" line="1114" />
         <location filename="../artisanlib/curves.py" line="150" />
-        <location filename="../artisanlib/roast_properties.py" line="4729" />
-        <location filename="../artisanlib/roast_properties.py" line="4570" />
+        <location filename="../artisanlib/roast_properties.py" line="4732" />
+        <location filename="../artisanlib/roast_properties.py" line="4573" />
         <location filename="../artisanlib/background.py" line="1029" />
         <location filename="../artisanlib/background.py" line="941" />
         <source>Time</source>
         <translation>Tempo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4632" />
+        <location filename="../artisanlib/roast_properties.py" line="4635" />
         <location filename="../artisanlib/background.py" line="1124" />
         <source>#{0} {1}{2}</source>
         <translation>#{0} {1}{2}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3027" />
+        <location filename="../artisanlib/roast_properties.py" line="3030" />
         <source>Power</source>
         <translation>Potência</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3030" />
+        <location filename="../artisanlib/roast_properties.py" line="3033" />
         <source>Duration</source>
         <translation>Duração</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3036" />
+        <location filename="../artisanlib/roast_properties.py" line="3039" />
         <source>CO2</source>
         <translation>CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3039" />
+        <location filename="../artisanlib/roast_properties.py" line="3042" />
         <source>Load</source>
         <translation>Tamanho do Lote</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1112" />
-        <location filename="../artisanlib/roast_properties.py" line="3042" />
+        <location filename="../artisanlib/alarms.py" line="1115" />
+        <location filename="../artisanlib/roast_properties.py" line="3045" />
         <source>Source</source>
         <translation>Fonte</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3045" />
+        <location filename="../artisanlib/roast_properties.py" line="3048" />
         <source>Kind</source>
         <translation>Gentil</translation>
     </message>
@@ -20341,32 +20341,32 @@ Continuar?</translation>
         <translation>Peso</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1106" />
+        <location filename="../artisanlib/alarms.py" line="1109" />
         <source>Nr</source>
         <translation>Nº</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1107" />
+        <location filename="../artisanlib/alarms.py" line="1110" />
         <source>Status</source>
         <translation>Situação</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1108" />
+        <location filename="../artisanlib/alarms.py" line="1111" />
         <source>If Alarm</source>
         <translation>Se Alarme</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1109" />
+        <location filename="../artisanlib/alarms.py" line="1112" />
         <source>But Not</source>
         <translation>Mas Não</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1110" />
+        <location filename="../artisanlib/alarms.py" line="1113" />
         <source>From</source>
         <translation>A Partir</translation>
     </message>
     <message>
-        <location filename="../artisanlib/alarms.py" line="1113" />
+        <location filename="../artisanlib/alarms.py" line="1116" />
         <source>Condition</source>
         <translation>Condição</translation>
     </message>
@@ -21316,7 +21316,7 @@ iniciado pelo PID</translation>
         <location filename="../artisanlib/alarms.py" line="127" />
         <location filename="../artisanlib/statistics.py" line="333" />
         <location filename="../artisanlib/curves.py" line="95" />
-        <location filename="../artisanlib/roast_properties.py" line="3024" />
+        <location filename="../artisanlib/roast_properties.py" line="3027" />
         <location filename="../artisanlib/roast_properties.py" line="832" />
         <location filename="../artisanlib/roast_properties.py" line="810" />
         <location filename="../artisanlib/background.py" line="252" />
@@ -21883,47 +21883,47 @@ especificado pelo lookahead</translation>
         <translation>Os feijões são listados como 'origem, nome' se marcada, caso contrário como 'nome, origem'</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3064" />
+        <location filename="../artisanlib/roast_properties.py" line="3067" />
         <source>Load label for reference. If left blank the row label, 'A', 'B', 'C' or 'D' will be used in its place.</source>
         <translation>Carregar etiqueta para referência. Se deixada em branco, a etiqueta da linha, 'A', 'B', 'C' ou 'D', será usada em seu lugar.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3066" />
+        <location filename="../artisanlib/roast_properties.py" line="3069" />
         <source>Power rating of the load</source>
         <translation>Potência nominal da carga</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3068" />
+        <location filename="../artisanlib/roast_properties.py" line="3071" />
         <source>Unit of the load matching the power rating</source>
         <translation>Unidade de carga correspondente à potência nominal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3070" />
+        <location filename="../artisanlib/roast_properties.py" line="3073" />
         <source>Energy source of the load</source>
         <translation>Fonte de energia da carga</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3072" />
+        <location filename="../artisanlib/roast_properties.py" line="3075" />
         <source>Data source for the load. Either a recorded event type or the internal PID duty signal.</source>
         <translation>Fonte de dados para a carga. Pode ser um tipo de evento registrado ou o sinal de ciclo de trabalho PID interno.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3074" />
+        <location filename="../artisanlib/roast_properties.py" line="3077" />
         <source>Ticked if readings are taken from a pressure gauge. Unticked for electric roasters and regular burner power output.</source>
         <translation>Marcado se as leituras forem feitas a partir de um manômetro. Desmarcado para torrefadores elétricos e queimadores convencionais.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3076" />
+        <location filename="../artisanlib/roast_properties.py" line="3079" />
         <source>Electric Energy Mix approximates the percentage of electricity that comes from renewable sources</source>
         <translation>A matriz energética elétrica representa aproximadamente a porcentagem de eletricidade proveniente de fontes renováveis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="3078" />
+        <location filename="../artisanlib/roast_properties.py" line="3081" />
         <source>Gas Energy Mix approximates the percentage of gas that comes from renewable sources</source>
         <translation>A matriz energética do gás representa aproximadamente a porcentagem de gás proveniente de fontes renováveis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/roast_properties.py" line="4334" />
+        <location filename="../artisanlib/roast_properties.py" line="4337" />
         <source>The maximum nominal batch size of the machine in kg</source>
         <translation>O tamanho máximo do lote nominal da máquina em kg</translation>
     </message>
@@ -22401,7 +22401,7 @@ Desmarcado: Ajusta uma curva suave para preservar o formato da curva.</translati
         <translation>Ver painel</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13378" />
+        <location filename="../artisanlib/canvas.py" line="13380" />
         <location filename="../artisanlib/main.py" line="2870" />
         <source>Start monitoring</source>
         <translation>Iniciar monitoramento</translation>
@@ -22596,42 +22596,42 @@ Currently in TEMP MODE</source>
 Atualmente em TEMP MODE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25762" />
+        <location filename="../artisanlib/main.py" line="25766" />
         <source>Set background image</source>
         <translation>Definir imagem de fundo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25763" />
+        <location filename="../artisanlib/main.py" line="25767" />
         <source>Remove background image</source>
         <translation>Remover imagem de fundo</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26978" />
+        <location filename="../artisanlib/main.py" line="26982" />
         <source>&lt;b&gt;Label&lt;/b&gt;= </source>
         <translation>&lt;b&gt;Rótulo&lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26979" />
+        <location filename="../artisanlib/main.py" line="26983" />
         <source>&lt;b&gt;Description &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Descrição &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26980" />
+        <location filename="../artisanlib/main.py" line="26984" />
         <source>&lt;b&gt;Type &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Tipo &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26982" />
+        <location filename="../artisanlib/main.py" line="26986" />
         <source>&lt;b&gt;Value &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Valor &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26984" />
+        <location filename="../artisanlib/main.py" line="26988" />
         <source>&lt;b&gt;Documentation &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Documentação &lt;/b&gt;= </translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26985" />
+        <location filename="../artisanlib/main.py" line="26989" />
         <source>&lt;b&gt;Button# &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Botão# &lt;/b&gt;= </translation>
     </message>
@@ -22815,12 +22815,12 @@ o que permite adicionar mais lotes</translation>
         <translation>Exemplo: 100 + x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="13190" />
+        <location filename="../artisanlib/canvas.py" line="13192" />
         <source>Stop monitoring</source>
         <translation>Parar monitoramento</translation>
     </message>
     <message>
-        <location filename="../artisanlib/canvas.py" line="14027" />
+        <location filename="../artisanlib/canvas.py" line="14029" />
         <source>Stop recording</source>
         <translation>Parar gravação</translation>
     </message>

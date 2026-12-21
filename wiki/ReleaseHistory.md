@@ -12,6 +12,7 @@ v5.0.2
 * CHANGES
   - Revise Slovak translations ([PR #2255](../../../pull/2255)) contributed by [Patrik Cevela](https://github.com/pcevela))
   - Revise Spanish translations ([PR #2286](../../../pull/2286)) contributed by [fmsuban](https://github.com/fmsuban))
+  - Revise Swedish translations ([PR #2292](../../../pull/2292)) contributed by [Jonatan Nyberg](https://github.com/NickWick13))
   - improved framer protocol implementation for Acaia, Hottop, Santoker, Orbiter, and Lebrew
   - libusb updated to v1.0.30 on macOS and Linux and v1.0.30.1 on Windows
 

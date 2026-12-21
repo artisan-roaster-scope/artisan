@@ -17,7 +17,7 @@
 
 types-docutils>=0.23.2.20261219
 types-jmespath>=1.1.0.20260724
-types-openpyxl>=3.1.5.20261216
+types-openpyxl>=3.1.5.20261220
 types-Pillow>=10.2.0.20240822
 types-protobuf>=7.37.0.20261218
 types-psutil>=7.2.2.20261217
@@ -33,7 +33,7 @@ lxml-stubs>=0.5.1
 mypy==2.5.0
 pyright==1.1.414
 ruff>=0.17.8
-pylint==4.2.0
+pylint==4.2.1
 pre-commit>=4.7.0
 pytest==9.2.0
 pytest-cov==7.1.0
@@ -48,4 +48,4 @@ codespell==2.4.3
 async_timeout==5.0.1
 cycler==0.12.1
 scipy-stubs==1.18.1.1
-prek==0.6.1
+prek==0.6.2

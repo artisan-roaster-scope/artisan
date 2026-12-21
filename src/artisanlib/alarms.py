@@ -1146,9 +1146,10 @@ class AlarmDlg(ArtisanResizeablDialog):
                 self.alarmtable.setColumnWidth(2, 50)
                 self.alarmtable.setColumnWidth(3, 50)
                 self.alarmtable.setColumnWidth(4, 95)
+                self.alarmtable.setColumnWidth(5, 80)
                 self.alarmtable.setColumnWidth(6, 100)
-                self.alarmtable.setColumnWidth(8, 51)
-                self.alarmtable.setColumnWidth(9, 103)
+                self.alarmtable.setColumnWidth(8, 50)
+                self.alarmtable.setColumnWidth(9, 100)
             else:
                 # remember the columnwidth
                 for i, _ in enumerate(self.aw.qmc.alarmtablecolumnwidths):
