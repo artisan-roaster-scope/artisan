@@ -785,7 +785,7 @@ def saveOrbiter(filename:str, outfile:IO[bytes], profile:ProfileData) -> bool:
         if 'computed' in profile:
             computed = profile['computed']
             TP_idx = computed.get('TP_idx', None)
-        # sort and filter events by droping those before CHARGE (CHARGE_idx)
+        # sort and filter events by dropping those before CHARGE (CHARGE_idx)
         specialevents, specialeventstype, specialeventsvalue = order_and_filter_events(
             CHARGE_idx, profile.get('specialevents', []), profile.get('specialeventstype', []), profile.get('specialeventsvalue', []))
         #
