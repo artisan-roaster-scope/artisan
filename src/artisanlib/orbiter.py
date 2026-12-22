@@ -659,6 +659,69 @@ def saveOrbiterROP(filename:str, profile:ProfileData) -> bool:
             zip_file.writestr(root, buffer.getvalue())
     return res
 
+# orders the events by time and removes events before CHARGE_idx
+def order_and_filter_events(CHARGE_idx:int, specialevents:list[int], specialeventstype:list[int], specialeventsvalue:list[float]) -> \
+        tuple[list[int],list[int],list[float]]:
+    if len(specialevents) == len(specialeventstype) == len(specialeventsvalue):
+        nevents = len(specialevents)
+        packed_events:list[tuple[int,int,float]] = []
+        # pack
+        for i in range(nevents):
+            packed_events.append(
+                (specialevents[i],
+                 specialeventstype[i],
+                 specialeventsvalue[i]))
+        # sort
+        packed_events_sorted = sorted(packed_events, key=lambda tup: tup[0])
+        # filter (remember last event value per type before CHARGE to be set at CHARGE if not overwritten at that point)
+        first_damper: float|None = None
+        first_drum: float|None = None
+        first_heater: float|None = None
+        processed_specialevents:list[int] = []
+        processed_specialeventstypes:list[int] = []
+        processed_specialeventsvalues:list[float] = []
+        for (specialevent, specialeventtype, specialeventvalue) in packed_events_sorted:
+            if specialevent < CHARGE_idx:
+                if specialeventtype == 0:
+                    first_damper = specialeventvalue
+                elif specialeventtype == 1:
+                    first_drum = specialeventvalue
+                elif specialeventtype == 3:
+                    first_heater = specialeventvalue
+            elif specialevent == CHARGE_idx:
+                # clear collected first event data if overwritten at CHARGE_idx
+                if specialeventtype == 0:
+                    first_damper = None
+                elif specialeventtype == 1:
+                    first_drum = None
+                elif specialeventtype == 3:
+                    first_heater = None
+            elif specialevent > CHARGE_idx:
+                # append last first event data collected, if any
+                if first_damper is not None:
+                    processed_specialevents.append(CHARGE_idx)
+                    processed_specialeventstypes.append(0)
+                    processed_specialeventsvalues.append(first_damper)
+                    first_damper = None
+                if first_drum is not None:
+                    processed_specialevents.append(CHARGE_idx)
+                    processed_specialeventstypes.append(1)
+                    processed_specialeventsvalues.append(first_drum)
+                    first_drum = None
+                if first_heater is not None:
+                    processed_specialevents.append(CHARGE_idx)
+                    processed_specialeventstypes.append(3)
+                    processed_specialeventsvalues.append(first_heater)
+                    first_heater = None
+            # at or after CHARGE we append the value
+            if specialevent >= CHARGE_idx:
+                processed_specialevents.append(specialevent)
+                processed_specialeventstypes.append(specialeventtype)
+                processed_specialeventsvalues.append(specialeventvalue)
+        # return results
+        return (processed_specialevents, processed_specialeventstypes, processed_specialeventsvalues)
+    return (specialevents, specialeventstype, specialeventsvalue)
+
 # store given profile in Orbiter format to outfile
 def saveOrbiter(filename:str, outfile:IO[bytes], profile:ProfileData) -> bool:
 
@@ -703,12 +766,6 @@ def saveOrbiter(filename:str, outfile:IO[bytes], profile:ProfileData) -> bool:
                 extratemp1[i] = [fromFtoCstrict(temp) for temp in extratemp1[i]]
                 extratemp2[i] = [fromFtoCstrict(temp) for temp in extratemp2[i]]
         #
-        # we assume that the specialevents are order
-        specialevents = profile.get('specialevents', [])
-        specialeventstype = profile.get('specialeventstype', [])
-        specialeventsvalue = profile.get('specialeventsvalue', [])
-        #
-        #
         time:int = -1
         time_offset:float = 0
         heater:int = 0
@@ -728,9 +785,13 @@ def saveOrbiter(filename:str, outfile:IO[bytes], profile:ProfileData) -> bool:
         if 'computed' in profile:
             computed = profile['computed']
             TP_idx = computed.get('TP_idx', None)
+        # sort and filter events by droping those before CHARGE (CHARGE_idx)
+        specialevents, specialeventstype, specialeventsvalue = order_and_filter_events(
+            CHARGE_idx, profile.get('specialevents', []), profile.get('specialeventstype', []), profile.get('specialeventsvalue', []))
+        #
         for idx,tx in enumerate(timex):
             if not (DROP or (timeindex[0] > -1 and tx < timex[timeindex[0]])): # ignore all readings before CHARGE and after DROP
-                if len(specialevents)>0 and idx >= specialevents[0]:
+                while len(specialevents)>0 and idx >= specialevents[0]:
                     # we passed the next special event
                     if specialeventstype[0] == 0:
                         damper = round(events_internal_to_external_value(specialeventsvalue[0])/10)
