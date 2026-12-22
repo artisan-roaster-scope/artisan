@@ -45,8 +45,11 @@ jobs:
             libxkbcommon-dev \
             libxkbcommon-x11-dev \
             libatspi2.0-dev \
-            '^libxcb.*-dev' \
-            'libgl1'
+            '^libxcb.*-dev'
+
+      - name: Install dependencies # libEgl.so.1
+        run: |
+          sudo apt update && sudo apt install -y libegl1-mesa-dev
 
 # actions/setup-python@v4 commes with an automatic pip cache
 #      - name: Get pip cache dir
