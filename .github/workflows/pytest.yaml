@@ -10,8 +10,8 @@ on:
 
 jobs:
   pytest:
-    #runs-on: macos-latest # on ubunut the Qt libs are missing: ImportError: libEGL.so.1: cannot open shared object file: No such file or directory
-    runs-on: runs-on: ubuntu-26.04
+    runs-on: ubuntu-26.04
+#    runs-on: macos-latest # on ubuntu the Qt libs are missing: ImportError: libEGL.so.1: cannot open shared object file: No such file or directory
     permissions:
       contents: read
     name: runner / pytest
