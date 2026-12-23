@@ -1213,6 +1213,28 @@ class TestFit2str:
         assert result == 'x'  # Only the non-zero x term
         # Zero coefficients should be skipped
 
+    def test_fit2str_constant_with_trailing_zeros(self) -> None:
+        """Test fit2str keeps the zeros of an integer constant term (100 must not become 1)."""
+        # Arrange - coefficients for y = 2.5x + 100
+        fit = np.array([2.5, 100.0])
+
+        # Act
+        result = ApplicationWindow.fit2str(fit)
+
+        # Assert
+        assert result == '2.5000*x + 100'
+
+    def test_fit2str_quadratic_with_trailing_zeros(self) -> None:
+        """Test fit2str keeps the zeros of the constant term of a quadratic fit."""
+        # Arrange - coefficients for y = x^2 + 2x + 100
+        fit = np.array([1.0, 2.0, 100.0])
+
+        # Act
+        result = ApplicationWindow.fit2str(fit)
+
+        # Assert
+        assert result == 'x^2 + 2.0000*x + 100'
+
 
 class TestFindWidgetsMethods:
     """Test findWidgetsRow and findWidgetsColumn static methods."""
