@@ -1235,6 +1235,17 @@ class TestFit2str:
         # Assert
         assert result == 'x^2 + 2.0000*x + 100'
 
+    def test_fit2str_keeps_the_zeros_of_a_degree_ten_term(self) -> None:
+        """Test fit2str does not trim the zeros of a term without a constant (x^10 must not become x^1)."""
+        # Arrange - coefficients for y = 3.5x^10
+        fit = np.array([3.5] + [0.0] * 10)
+
+        # Act
+        result = ApplicationWindow.fit2str(fit)
+
+        # Assert
+        assert result == '3.5000*x^10'
+
 
 class TestFindWidgetsMethods:
     """Test findWidgetsRow and findWidgetsColumn static methods."""
