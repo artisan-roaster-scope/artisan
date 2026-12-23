@@ -649,7 +649,7 @@ def saveOrbiterROP(filename:str, profile:ProfileData) -> bool:
     with ZipFile(filename, 'w') as zip_file:
         buffer = io.BytesIO()
         with buffer as file:
-            res = saveOrbiter(Path(filename).name.rstrip('.zip').rstrip('.rop'), file, profile)
+            res = saveOrbiter(Path(filename).name.removesuffix('.zip').removesuffix('.rop'), file, profile)
             filename = os.path.basename(filename)
             root, ext = os.path.splitext(filename)
             if ext != '.zip':
