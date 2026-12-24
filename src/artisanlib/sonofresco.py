@@ -336,7 +336,7 @@ class Sonofresco(AsyncComm):
         await super().connect(max(connect_timeout, self.OPEN_TIMEOUT))
 
     @override
-    async def open_serial_connection(self, url: str, **kwargs: int | float | str) -> tuple[asyncio.StreamReader, asyncio.StreamWriter]: # type: ignore[override]
+    async def open_serial_connection(self, url: str, **kwargs: int | float | str) -> tuple[asyncio.StreamReader, asyncio.StreamWriter]: # type: ignore[override] # pylint: disable=arguments-differ
         self._helper = None
         name = bluetooth_name(url)
         helper = find_helper()

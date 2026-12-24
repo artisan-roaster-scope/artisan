@@ -5,6 +5,7 @@ simultaneous roast, 2026-12-14) through the parser and tracker. No hardware is n
 Each line of the data files is `<epoch seconds> <I|O> <payload>`: I = roaster to host, O = host to roaster.
 """
 
+from collections.abc import Callable
 from pathlib import Path
 
 import asyncio
@@ -93,7 +94,7 @@ def make_device(events: list[str], clock: FakeClock) -> tuple[Sonofresco, list[b
                      drop_handler=lambda: events.append('drop'),
                      off_handler=lambda: events.append('off'), clock=clock)
     written: list[bytes] = []
-    dev.send = written.append  # type: ignore[method-assign]
+    dev.send = written.append  # type: ignore[method-assign,assignment]
     return dev, written
 
 
@@ -281,20 +282,20 @@ def test_off_stops_recording() -> None:
 
 # --- CHARGE lifecycle on the canvas (bound to one recording) and saved extra-device assignments ---
 
-def _fake_canvas():
+def _fake_canvas() -> tuple[Any, Any, list[int]]:
     from types import SimpleNamespace
     from artisanlib import canvas as cv
-    marks = []
+    marks: list[int] = []
     fake = SimpleNamespace(flagstart=True, recordingGeneration=1, timeindex=[-1, 0, 0, 0, 0, 0, 0, 0],
                            timex=[], markCharge=lambda: marks.append(1))
-    fake.sonofrescoMarkCharge = lambda gen: cv.tgraphcanvas.sonofrescoMarkCharge(fake, gen)
+    fake.sonofrescoMarkCharge = lambda gen: cv.tgraphcanvas.sonofrescoMarkCharge(fake, gen)  # type: ignore[arg-type]
     return cv, fake, marks
 
 
-def test_pending_charge_waits_without_cap_until_first_sample(monkeypatch):
+def test_pending_charge_waits_without_cap_until_first_sample(monkeypatch: pytest.MonkeyPatch) -> None:
     cv, fake, marks = _fake_canvas()
-    timers = []
-    monkeypatch.setattr(cv.QTimer, 'singleShot', lambda ms, fn: timers.append(fn))
+    timers: list[Callable[[], None]] = []
+    monkeypatch.setattr(cv.QTimer, 'singleShot', lambda _ms, fn: timers.append(fn))
     cv.tgraphcanvas.sonofrescoMarkCharge(fake, 1)
     for _ in range(100):  # far beyond the old 20 s cap
         assert len(timers) == 1
@@ -305,10 +306,10 @@ def test_pending_charge_waits_without_cap_until_first_sample(monkeypatch):
     assert marks == [1]
 
 
-def test_pending_charge_dropped_when_recording_replaced(monkeypatch):
+def test_pending_charge_dropped_when_recording_replaced(monkeypatch: pytest.MonkeyPatch) -> None:
     cv, fake, marks = _fake_canvas()
-    timers = []
-    monkeypatch.setattr(cv.QTimer, 'singleShot', lambda ms, fn: timers.append(fn))
+    timers: list[Callable[[], None]] = []
+    monkeypatch.setattr(cv.QTimer, 'singleShot', lambda _ms, fn: timers.append(fn))
     cv.tgraphcanvas.sonofrescoMarkCharge(fake, 1)
     fake.recordingGeneration = 3  # stopped and restarted
     fake.timex.append(0.5)
@@ -316,7 +317,7 @@ def test_pending_charge_dropped_when_recording_replaced(monkeypatch):
     assert not marks and not timers
 
 
-def test_saved_sonofresco_extra_device_becomes_virtual():
+def test_saved_sonofresco_extra_device_becomes_virtual() -> None:
     from artisanlib.device_registry import DEVICE_ID_VIRTUAL, get_device_id
     sono = get_device_id('Sonofresco BT')
     src = (Path(__file__).parents[3] / "artisanlib" / 'main.py').read_text(encoding='utf-8')
