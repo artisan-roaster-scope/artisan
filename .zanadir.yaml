@@ -1,0 +1,9 @@
+# A desktop application: no service to load-test and no container image to check for end of life.
+excluded-categories: [Performance Testing, End Of Life]
+rules:
+  # verify-lockfile.yaml checks every action pin against actions.lock.
+  - id: artisan-actions-lock
+    name: gh actions-lock
+    applyOn: [Job.Run]
+    categories: [Workflow Security]
+    regex: '\bgh actions-lock\b.*--verify'

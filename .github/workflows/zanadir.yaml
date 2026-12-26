@@ -1,0 +1,25 @@
+name: Zanadir
+
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+    branches:
+      - master
+
+jobs:
+  zanadir:
+    # Report only: lists which kinds of checks the workflows run and whether each can fail the build.
+    # Add fail-on-weakened: true under with: to make it a gate.
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: MustacheCase/zanadir-action@v1.45
+        with:
+          dir: .
+          config: .zanadir.yaml
