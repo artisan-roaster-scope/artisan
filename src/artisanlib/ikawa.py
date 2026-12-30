@@ -96,7 +96,7 @@ def extractProfileIkawaURL(url:QUrl,
                     extra5.append(-1.0)
                     extra6.append(-1.0)
                     specialeventsvalue.append(eventsExternal2InternalValue(int(round(fan))))
-                    specialevents.append(idx)
+                    specialevents.append(len(timex)-1)
                     specialeventstype.append(0)
                     specialeventsStrings.append(f'{int(fan)}' + '%')
                     fan_points = fan_points[1:]
@@ -114,7 +114,7 @@ def extractProfileIkawaURL(url:QUrl,
             fan = round(fan_points[0].power / 2.55)
             extra4.append(fan)
             specialeventsvalue.append(eventsExternal2InternalValue(fan))
-            specialevents.append(idx)
+            specialevents.append(len(timex)-1)
             specialeventstype.append(0)
             specialeventsStrings.append(f'{int(fan)}' + '%')
             # and remove the fan point from the list of fan points to be processed
