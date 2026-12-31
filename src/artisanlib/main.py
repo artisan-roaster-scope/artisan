@@ -4927,7 +4927,7 @@ class ApplicationWindow(QMainWindow):
                     v = float(abs(fiti))
                     if round(v,3) != 0.0:
                         if i == 0:
-                            s = f'{v:.4f}'
+                            s = f'{v:.4f}'.rstrip('0').rstrip('.') # the constant term is the only one to be trimmed
                         elif i == 1:
                             if s != '':
                                 s = f' {sign} {s}'
@@ -4936,8 +4936,6 @@ class ApplicationWindow(QMainWindow):
                             if s != '':
                                 s = f' {sign} {s}'
                             s = f'x^{i}{s}' if v == 1 else f'{v:.4f}*x^{i}{s}'
-                        if '.' in s:
-                            s = s.rstrip('0').rstrip('.')
                         sign = '-' if float(fiti) < 0 else '+'
                 if sign == '-':
                     s = sign + s
