@@ -46,7 +46,7 @@
 setuptools==84.2.1
 wheel==0.48.0
 pyserial==3.5
-pymodbus==3.16.3
+pymodbus==3.17.0
 python-snap7==3.8.0
 Phidget22==1.27.20261112
 Unidecode==1.4.0
