@@ -33,7 +33,7 @@ from typing import Final
 
 from PyQt6.QtWidgets import QApplication
 
-from artisanlib.util import weight_units, fromCtoFstrict #encodeLocal
+from artisanlib.util import weight_units, fromFtoCstrict #encodeLocal
 from artisanlib.atypes import ProfileData
 
 
@@ -81,7 +81,7 @@ def extractProfileRoastPath(file:str,
                                 seconds = pt.get('SecondsAfterStart')
                                 val = pt.get('StandardValue')
                                 if val != -1 and uom != 2:
-                                    val = fromCtoFstrict(val) # convert to C
+                                    val = fromFtoCstrict(val) # convert to C
                                 time_map[seconds][reading_type] = val
                             except Exception:  # pylint: disable=broad-except
                                 pass
