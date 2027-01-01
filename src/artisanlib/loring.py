@@ -254,6 +254,7 @@ def extractProfileLoringCSV(file:str,
             i = i + 1
 
     res['samplinginterval'] = round(sampling_interval)
+    res['mode'] = 'C' # Fahrenheit readings are converted to Celsius above
 
     res['timex'] = timex
     res['temp1'] = replace_duplicates(temp1)
@@ -270,6 +271,10 @@ def extractProfileLoringCSV(file:str,
     res['extraname2'] = ['Inlet','RoR']
     res['extratemp2'] = [replace_duplicates(extra2), replace_duplicates(extra4)]
     res['extramathexpression2'] = ['','']
+
+    # burner percentage and RoR are no temperatures and must not be converted to the users temperature unit
+    res['extraNoneTempHint1'] = [True, False]
+    res['extraNoneTempHint2'] = [False, True]
 
     if len(specialevents) > 0:
         res['specialevents'] = specialevents
