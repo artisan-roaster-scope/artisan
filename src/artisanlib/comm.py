@@ -260,6 +260,11 @@ class nonedevDlg(QDialog):
 ##################### SERIAL PORT #########################################################
 ###########################################################################################
 
+def roaster_owns_port(aw:'ApplicationWindow', comport:str) -> bool:
+    """True if comport is the port of a Sonofresco: only the Sonofresco device (read-only) may use it."""
+    return aw.qmc.device == 212 and comport == aw.ser.comport
+
+
 class serialport:
     """ this class handles the communications with all the devices"""
 
@@ -614,6 +619,7 @@ class serialport:
                                    self.SR900,                       #209
                                    self.SR900_HeaterFan,             #210
                                    self.SR900_State,                 #211
+                                   self.Sonofresco_BT,               #212
                                    ]
         #string with the name of the program for device #27
         self.externalprogram:str = 'test.py'
@@ -2117,6 +2123,14 @@ class serialport:
         v2,v1 = self.YOCTOtemperatures(2)
         return tx,v2,v1
 
+    def Sonofresco_BT(self) -> tuple[float,float,float]:
+        tx = self.aw.qmc.timeclock.elapsedMilli()
+        sonofresco = self.aw.sonofresco
+        t2 = sonofresco.getBT() if sonofresco is not None else -1
+        if t2 != -1 and self.aw.qmc.mode == 'F':
+            t2 = fromCtoFstrict(t2)
+        return tx,-1,t2 # time, ET (chan2), BT (chan1)
+
     def SantokerR_BTET(self) -> tuple[float,float,float]:
         tx = self.aw.qmc.timeclock.elapsedMilli()
         if self.aw.santokerR is not None:
@@ -2827,6 +2841,8 @@ class serialport:
 
 ############################################################################
     def openport(self) -> None:
+        if roaster_owns_port(self.aw, self.comport):
+            return
         try:
             #open port
             if not self.SP.is_open:
@@ -7570,6 +7586,9 @@ class serialport:
 
     #sends a command to the ET/BT device. (used by eventaction to send serial command to e.g. Arduino)
     def sendTXcommand(self, command:bytes|str) -> None:
+        if self.aw.qmc.device == 212: # Sonofresco is read-only: nothing but its own polling may reach the roaster
+            self.aw.qmc.adderror(QApplication.translate('Error Message','Serial Command is not available for Sonofresco BT (read-only)'))
+            return
         try:
             #### lock shared resources #####
             self.aw.qmc.samplingSemaphore.acquire(1)
@@ -7634,6 +7653,8 @@ class extraserialport:
                 self.SP.exclusive = True
 
     def openport(self) -> None:
+        if roaster_owns_port(self.aw, self.comport):
+            return
         try:
             self.confport()
             #open port

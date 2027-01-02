@@ -159,6 +159,10 @@ BINARIES.extend([(os.path.join(get_package_paths('Phidget22')[1], '.libs/libphid
 
 # brew installed libusb is added automatically by pyinstaller
 
+# Sonofresco Bluetooth helper, built by tools/sonofresco/build.sh
+if os.path.exists('../tools/sonofresco/sfbluetooth'):
+    BINARIES.append(('../tools/sonofresco/sfbluetooth', '.'))
+
 a = Analysis(['artisan.py'],
              binaries=BINARIES,
              datas=DATA_FILES,

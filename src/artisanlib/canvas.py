@@ -228,6 +228,11 @@ class tgraphcanvas(QObject):
     onMonitorSignal = pyqtSignal()
     toggleMonitorSignal = pyqtSignal()
     toggleRecorderSignal = pyqtSignal()
+    stopRecorderSignal = pyqtSignal()
+    sonofrescoStartSignal = pyqtSignal()
+    sonofrescoChargeSignal = pyqtSignal()
+    sonofrescoDropSignal = pyqtSignal()
+    sonofrescoOffSignal = pyqtSignal()
     processAlarmSignal = pyqtSignal(int, bool, int, str)
     alarmsetSignal = pyqtSignal(int)
     moveBackgroundSignal = pyqtSignal(str, int)
@@ -933,6 +938,7 @@ class tgraphcanvas(QObject):
         #read and plot on/off flag
         self.flagon:bool = False  # Artisan turned on (sampling)
         self.flagstart:bool = False # Artisan logging/recording
+        self.recordingGeneration:int = 0 # incremented on every recorder START and STOP; binds pending Sonofresco CHARGE to one recording
         self.flagKeepON:bool = False # turn Artisan ON again after pressing OFF during recording
         self.flagOpenCompleted:bool = False # after completing a recording with OFF, send the saved profile to be opened in the ArtisanViewer
         self.flagsampling:bool = False # if True, Artisan is still in the sampling phase and one has to wait for its end to turn OFF
@@ -2237,6 +2243,11 @@ class tgraphcanvas(QObject):
         self.onMonitorSignal.connect(self.OnMonitor, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg]
         self.toggleMonitorSignal.connect(self.toggleMonitorTigger)
         self.toggleRecorderSignal.connect(self.toggleRecorderTigger)
+        self.stopRecorderSignal.connect(self.stopRecorderIfRecording)
+        self.sonofrescoStartSignal.connect(self.sonofrescoStart)
+        self.sonofrescoChargeSignal.connect(self.sonofrescoCharge)
+        self.sonofrescoDropSignal.connect(self.sonofrescoDrop)
+        self.sonofrescoOffSignal.connect(self.sonofrescoOff)
         self.processAlarmSignal.connect(self.processAlarm, type=Qt.ConnectionType.QueuedConnection) # Xtype: ignore[call-arg] # queued to avoid deadlock between RampSoak processing and EventRecordAction, both accessing the same critical section protected by profileDataSemaphore
         self.alarmsetSignal.connect(self.selectAlarmSet)
         self.moveBackgroundSignal.connect(self.moveBackgroundAndRedraw)
@@ -4932,7 +4943,7 @@ class tgraphcanvas(QObject):
 
                         # autodetect DROP event
                         # only if 7min into roast and BT>160C/320F
-                        if self.autoDropIdx == 0 and self.autoDropFlag and self.autoDROPenabled and self.timeindex[0] > -1 and self.timeindex[6] == 0 and \
+                        if self.autoDropIdx == 0 and self.autoDropDetection() and self.timeindex[0] > -1 and self.timeindex[6] == 0 and \
                             length_of_qmc_timex >= 5 and ((self.mode == 'C' and sample_temp2[-1] > 160) or (self.mode == 'F' and sample_temp2[-1] > 320)) and\
                             ((sample_timex[-1] - sample_timex[self.timeindex[0]]) > 7*60):
                             b = self.aw.BTbreak(length_of_qmc_timex - 1,event='DROP') # call BTbreak with last index
@@ -13154,6 +13165,10 @@ class tgraphcanvas(QObject):
                     except Exception as e:  # pylint: disable=broad-except
                         _log.error(e)
 
+                # connect Sonofresco: one roaster per Artisan window, main device only
+                if self.device == 212:
+                    self.connectSonofresco()
+
             self.aw.initializedMonitoringExtraDeviceStructures()
 
             # reset LCD int/float cache
@@ -13338,6 +13353,11 @@ class tgraphcanvas(QObject):
                 # disconnect MQTT
                 if not bool(self.aw.simulator) and self.device == 201:
                     self.aw.mqtt.stop()
+
+                # disconnect Sonofresco
+                if self.aw.sonofresco is not None:
+                    self.aw.sonofresco.stop()
+                    self.aw.sonofresco = None
 
                 # at OFF we stop the follow-background on FujiPIDs and set the SV to 0
                 if self.device == 0 and self.aw.fujipid.followBackground and self.aw.fujipid.sv and self.aw.fujipid.sv > 0:
@@ -13993,6 +14013,7 @@ class tgraphcanvas(QObject):
             self.resetTimer() #reset time, otherwise the recorded timestamps append to the time on START after ON!
 
             self.flagstart = True
+            self.recordingGeneration += 1
 
 
 
@@ -14082,7 +14103,7 @@ class tgraphcanvas(QObject):
         _log.info('MODE: STOP RECORDING')
         try:
             # mark DROP if not yet set (and DROP not undone), at least 5min roast time and CHARGE is set and either autoDROP is active or DROP button is hidden
-            if self.timeindex[6] == 0 and self.timeindex[0] != -1 and self.autoDROPenabled and (self.autoDropFlag or not self.buttonvisibility[6]):
+            if self.timeindex[6] == 0 and self.timeindex[0] != -1 and self.autoDROPenabled and (self.autoDropFlag or not self.buttonvisibility[6]) and not self.roasterMarksDrop():
                 start = self.timex[self.timeindex[0]]
                 if (len(self.timex)>0 and self.timex[-1] - start) > 5*60: # only after 5min into the roast
                     self.markDrop()
@@ -14094,6 +14115,7 @@ class tgraphcanvas(QObject):
             self.aw.enableSaveActions()
             self.aw.resetCurveVisibilities()
             self.flagstart = False
+            self.recordingGeneration += 1
             self.aw.buttonSTARTSTOP.setStyleSheet(push_button_style(bool(self.aw.simulator), 'STOP',
                 min_height=self.aw.main_button_min_height,
                 min_width=self.aw.main_button_min_width,
@@ -14151,6 +14173,81 @@ class tgraphcanvas(QObject):
         if self.flagstart:
             self.ToggleMonitor()
         else:
+            self.ToggleRecorder()
+
+    # True if the device reports DROP itself (Sonofresco BT end-roast frame): Artisan must not guess one
+    def roasterMarksDrop(self) -> bool:
+        return self.device == 212
+
+    def autoDropDetection(self) -> bool:
+        return self.autoDropFlag and self.autoDROPenabled and not self.roasterMarksDrop()
+
+    def connectSonofresco(self) -> None:
+        from artisanlib.sonofresco import Sonofresco
+        if self.aw.sonofresco is not None:
+            return
+        ser = self.aw.ser
+        ser.closeport() # a port left open by another device would let its commands reach the roaster
+        serial_settings:SerialSettings = SerialSettings(
+            port = ser.comport,
+            baudrate = ser.baudrate,
+            bytesize = ser.bytesize,
+            stopbits = ser.stopbits,
+            parity = ser.parity,
+            timeout = ser.timeout,
+            clear_HUPCL = False)
+        comport = ser.comport
+        self.aw.sonofresco = Sonofresco(
+            serial_settings,
+            connected_handler=lambda: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} connected').format(f'Sonofresco {comport}'),True,None),
+            disconnected_handler=lambda: self.aw.sendmessageSignal.emit(QApplication.translate('Message', '{} disconnected').format(f'Sonofresco {comport}'),True,None),
+            start_handler=self.sonofrescoStartSignal.emit,
+            charge_handler=self.sonofrescoChargeSignal.emit,
+            drop_handler=self.sonofrescoDropSignal.emit,
+            off_handler=self.sonofrescoOffSignal.emit)
+        self.aw.sonofresco.setLogging(self.device_logging)
+        self.aw.sonofresco.start()
+
+    # Sonofresco BT rise: start recording. Runs on the GUI thread, so the state checked here is the state at start time.
+    @pyqtSlot()
+    def sonofrescoStart(self) -> None:
+        if self.flagon and not self.flagstart and self.aw.sonofresco is not None:
+            self.ToggleRecorder()
+
+    # Sonofresco roaster timer reset: start recording if needed, then mark CHARGE as soon as the first sample exists.
+    # Runs on the GUI thread, so it sees the profile state after any queued START was handled.
+    @pyqtSlot()
+    def sonofrescoCharge(self) -> None:
+        if not self.flagstart and self.flagon:
+            self.ToggleRecorder()
+        if self.flagstart:
+            gen = self.recordingGeneration
+            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(gen))
+
+    # retries until the recording that received the CHARGE holds a sample (markCharge needs one).
+    # It ends when that recording stops or is replaced (generation changes), so it never marks a later recording.
+    def sonofrescoMarkCharge(self, gen:int) -> None:
+        if not self.flagstart or gen != self.recordingGeneration or self.timeindex[0] != -1:
+            return
+        if len(self.timex) > 0:
+            self.markCharge()
+        else:
+            QTimer.singleShot(500, lambda: self.sonofrescoMarkCharge(gen))
+
+    @pyqtSlot()
+    def sonofrescoDrop(self) -> None:
+        if self.flagstart and self.timeindex[0] > -1 and self.timeindex[6] == 0:
+            self.markDrop()
+
+    # the Sonofresco finished its roast (timer stopped or link lost): stop the recording
+    @pyqtSlot()
+    def sonofrescoOff(self) -> None:
+        self.stopRecorderIfRecording()
+
+    # stops the recording (monitoring stays ON) if it is running; used by devices that signal the end of a roast
+    @pyqtSlot()
+    def stopRecorderIfRecording(self) -> None:
+        if self.flagstart:
             self.ToggleRecorder()
 
     #Turns START/STOP flag self.flagon to read and plot. Called from push buttonSTARTSTOP.
