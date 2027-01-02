@@ -60,7 +60,6 @@ from unittest.mock import Mock
 import numpy  # noqa: F401 # explicitly import numpy here to prevent duplicate imports after the sys.modules hack below
 import pytest
 from pymodbus.exceptions import ModbusException
-from pymodbus.pdu import ExceptionResponse
 
 # ============================================================================
 # CRITICAL: Module-Level Isolation Setup
@@ -982,18 +981,6 @@ class TestInvalidResultHandling:
         assert is_invalid is True
         assert is_exception is False
 
-    def test_invalid_result_exception_response(self, client: Any) -> None:
-        """Test invalidResult with ExceptionResponse."""
-        # Arrange
-        mock_response = Mock(spec=ExceptionResponse)
-
-        # Act
-        is_invalid, is_exception = client.invalidResult(mock_response, 1)
-
-        # Assert
-        assert is_invalid is True
-        assert is_exception is False  # ExceptionResponse returns (True, False)
-
     def test_invalid_result_with_error(self, client: Any) -> None:
         """Test invalidResult with response that has isError() True."""
         # Arrange
@@ -1006,20 +993,6 @@ class TestInvalidResultHandling:
         # Assert
         assert is_invalid is True
         assert is_exception is True  # Error responses return (True, True)
-
-    def test_invalid_result_none_registers(self, client: Any) -> None:
-        """Test invalidResult with response having None registers."""
-        # Arrange
-        mock_response = Mock()
-        mock_response.isError.return_value = False
-        mock_response.registers = None
-
-        # Act
-        is_invalid, is_exception = client.invalidResult(mock_response, 1)
-
-        # Assert
-        assert is_invalid is True
-        assert is_exception is False
 
     def test_invalid_result_wrong_register_count(self, client: Any) -> None:
         """Test invalidResult with wrong number of registers."""

@@ -359,8 +359,14 @@ class KaleidoPort:
 #---- Serial transport
 
     @staticmethod
-    async def open_serial_connection(url:str, *, loop:asyncio.AbstractEventLoop|None = None,
-            limit:int|None = None, **kwargs:int|float|str) -> tuple[asyncio.StreamReader, asyncio.StreamWriter]:
+    async def open_serial_connection(url:str,
+            baudrate: int | None = None,
+            bytesize: int | None = None,
+            parity: str | None = None,
+            stopbits: int | None = None,
+            timeout: float | None = None,
+            *, loop:asyncio.AbstractEventLoop|None = None,
+            limit:int|None = None) -> tuple[asyncio.StreamReader, asyncio.StreamWriter]:
         """A wrapper for create_serial_connection() returning a (reader,
         writer) pair.
 
@@ -381,11 +387,9 @@ class KaleidoPort:
         reader = asyncio.StreamReader(limit=limit, loop=loop)
         protocol = asyncio.StreamReaderProtocol(reader, loop=loop)
         transport, _ = await create_serial_connection(
-            loop, lambda: protocol, url, **kwargs
-        )
+            loop, lambda: protocol, url, baudrate, bytesize, parity, stopbits, timeout)
         writer = asyncio.StreamWriter(transport, protocol, reader, loop)
         return reader, writer
-
 
     async def serial_handle_reads(self, reader: asyncio.StreamReader) -> None:
         while self._running:

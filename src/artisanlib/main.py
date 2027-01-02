@@ -674,7 +674,7 @@ from artisanlib.dialogs import (HelpDlg, ArtisanInputDialog, ArtisanComboBoxDial
     ArtisanIntegerDialog, ArtisanFloatDialog, artisan_confirmation_dialog, about_dialog, artisan_information,
     artisan_warning, artisan_question, artisan_yes_no_cancel_dialog)
 from artisanlib.comm import serialport
-from artisanlib.widgets import (MyQLCDNumber, EventPushButton, MajorEventPushButton,
+from artisanlib.widgets import (MyQLCDNumber, EventPushButton, MajorEventPushButton, SliderDockHandle,
     AnimatedMajorEventPushButton, MinorEventPushButton, AuxEventPushButton, ClickableLCDFrame, Splitter, SliderUnclickable)
 
 from artisanlib.notifications import Notification, NotificationManager, NotificationType
@@ -3827,6 +3827,10 @@ class ApplicationWindow(QMainWindow):
         self.sliderDock = QDockWidget()
         self.sliderDock.setObjectName('sliderDock') # object is needed to have saveState() working
 #        self.sliderDock.setWindowTitle(QApplication.translate('Tab','Sliders'))
+        handle = SliderDockHandle()
+        handle.setCursor(Qt.CursorShape.SizeAllCursor)
+        handle.setToolTip(QApplication.translate('Tooltip', 'Drag to move sliders or double-click to dock or undock'))
+        self.sliderDock.setTitleBarWidget(handle)
         self.sliderDock.setWidget(self.sliderFrame)
         self.sliderFrame.setSizePolicy(QSizePolicy.Policy.Fixed,QSizePolicy.Policy.Ignored)
         self.sliderDock.setAllowedAreas(Qt.DockWidgetArea.LeftDockWidgetArea|Qt.DockWidgetArea.RightDockWidgetArea)
@@ -6390,6 +6394,10 @@ class ApplicationWindow(QMainWindow):
             rgba_colorname2argb_colorname(title_color),
             rgba_colorname2argb_colorname(canvas_color)))
 
+        handle = self.sliderDock.titleBarWidget()
+        if handle is not None:
+            handle.setStyleSheet(f'color: {rgba_colorname2argb_colorname(line_edit_color)}; background-color: {rgba_colorname2argb_colorname(canvas_color)}; border: none;')
+
         # ensure x/y coordinates are readable
         self.ntb.locLabel.setStyleSheet('QWidget {background-color:' + rgba_colorname2argb_colorname(canvas_color) + ';'
                                     + 'color: ' + rgba_colorname2argb_colorname(title_color) + ';'
@@ -6418,7 +6426,6 @@ class ApplicationWindow(QMainWindow):
                     titleB = self.qmc.roastbatchprefixB + str(self.qmc.roastbatchnrB) + ' ' + self.qmc.titleB
                 self.qmc.setProfileBackgroundTitle(titleB)
             self.qmc.setProfileTitle(self.qmc.title,updatebackground=True)
-
 
 
         self.level1layout.insertWidget(0,self.ntb)

@@ -46,8 +46,8 @@
 setuptools==84.2.1
 wheel==0.48.0
 pyserial==3.5
-pymodbus==3.16.3
-python-snap7==3.8.0
+pymodbus==3.17.0
+python-snap7==3.9.1
 Phidget22==1.27.20261112
 Unidecode==1.4.0
 qrcode==8.3.1
@@ -60,7 +60,7 @@ xlrd==2.0.2
 websockets==17.4
 psutil==7.2.2
 protobuf==7.37.1
-numpy==2.5.5
+numpy==2.6.0
 scipy==1.18.1
 wquantiles==0.6
 openpyxl==3.1.5
@@ -75,7 +75,7 @@ pillow==13.0.0
 pydantic==2.14.4
 babel==2.19.0
 bleak==3.1.0
-python-statemachine==3.2.2
+python-statemachine==3.2.3
 yoctopuce==2.1.17561
 PyQt6==6.12.2
 paho-mqtt==2.2.0
@@ -83,7 +83,7 @@ jmespath==1.1.0
 cryptography==48.0.1; sys_platform=='darwin' # last version with macOS Intel binaries: 48.0.1
 cryptography==51.0.1; sys_platform=='Linux' or platform_system=='Windows'
 aiohttp-retry==2.9.1
-pyfulgur==0.45.0
+pyfulgur==0.48.0
 #
 #
 ######

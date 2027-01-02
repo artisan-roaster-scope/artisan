@@ -104,7 +104,7 @@ class TestSantokerModuleImport:
         # Arrange & Act & Assert
         with patch('artisanlib.async_comm.AsyncComm'), patch(
             'artisanlib.ble_port.ClientBLE'
-        ), patch('pymodbus.framer.rtu.FramerRTU'), patch('logging.getLogger'):
+        ), patch('pymodbus.framer.FramerRTU'), patch('logging.getLogger'):
 
             from artisanlib.santoker import Santoker, SantokerCube_BLE
 

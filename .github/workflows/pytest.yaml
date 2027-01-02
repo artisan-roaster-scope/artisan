@@ -11,7 +11,6 @@ on:
 jobs:
   pytest:
     runs-on: ubuntu-26.04
-#    runs-on: macos-latest # on ubuntu the Qt libs are missing: ImportError: libEGL.so.1: cannot open shared object file: No such file or directory
     permissions:
       contents: read
     name: runner / pytest
@@ -24,7 +23,6 @@ jobs:
         with:
           python-version: '3.15'
           cache: 'pip' # caching pip dependencies
-
       - name: Install Linux Qt system dependencies
         if: runner.os == 'Linux'
         run: |
@@ -46,25 +44,9 @@ jobs:
             libxkbcommon-x11-dev \
             libatspi2.0-dev \
             '^libxcb.*-dev'
-
-      - name: Install dependencies # libEgl.so.1
+      - name: Install dependencies # adds libEgl.so.1 to prevent the ImportError: libEGL.so.1: cannot open shared object file error
         run: |
           sudo apt update && sudo apt install -y libegl1-mesa-dev
-
-# actions/setup-python@v4 commes with an automatic pip cache
-#      - name: Get pip cache dir
-#        id: pip-cache
-#        run: |
-#          echo "::set-output name=dir::$(pip cache dir)"
-#      - uses: actions/cache@v3
-#        id: cache
-#        with:
-##          path: ~/.cache/pip # ubuntu
-##          path: ~/Library/Caches/pip # macos
-#          path: ${{ steps.pip-cache.outputs.dir }} # generic
-#          key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.*') }}
-#          restore-keys: |
-#            ${{ runner.os }}-pip-
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip

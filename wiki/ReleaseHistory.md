@@ -7,7 +7,7 @@ v5.0.2
 
 * ADDITIONS
   - adds `SRM auto`setup with autoCHARGE/autoDROP estimation for [Sivetz](https://docs.artisan.tools/desktop/machines/sivetz/) machines
-  - adds support for newer [Santoker](https://docs.artisan.tools/desktop/machines/santoker/) models incl. X3 pre-heat support
+  - adds support for newer [Santoker](https://docs.artisan.tools/desktop/machines/santoker/) models incl. X3 pre-heat support ([Issue #1956](../../../issues/1956))
 
 * CHANGES
   - Revise Slovak translations ([PR #2255](../../../pull/2255)) contributed by [Patrik Cevela](https://github.com/pcevela))
@@ -28,6 +28,11 @@ v5.0.2
   - prevents double click in Comparator from occasionally sending profile as background when the Alt key is not held down on Windows
   - fixes regression introduced in v5.0 which applied reordering twice for right-to-left text ([PR #2285](../../../pull/2285) contributed by [Mohammad Essam](https://github.com/DrEssam97) to resolve [Issue #2284](../../../issues/2284))
   - fixes an issue that prevented the application of Event dialog changes if not in Expert mode ([Issue #2287](../../../issues/2287))
+  - fixes a chart redraw issue in combination with the zoom-follow feature ([Issue #2252](../../../issues/2252))
+  - fixes fit2str truncating constant terms ending in zeros ([PR #2294](../../../pull/2294))
+  - fixes fan event times of profiles imported via IKAWA URL ([PR #2297](../../../pull/2297))
+  - fixes Loring CSV import in Fahrenheit mode: temperatures were not converted ([PR #2308](../../../pull/2308))
+  - fixes RoastPath Fahrenheit import ([PR #2309](../../../pull/2309))
   - many minor fixes to issues revealed by an external audit
 
 ----

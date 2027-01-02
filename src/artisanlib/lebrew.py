@@ -32,7 +32,7 @@ import time
 import asyncio
 import logging
 import struct
-from pymodbus.framer.rtu import FramerRTU
+from pymodbus.framer import FramerRTU # pyright:ignore[reportPrivateImportUsage]
 from collections.abc import Callable
 from typing import override, Final, TYPE_CHECKING
 

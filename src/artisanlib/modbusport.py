@@ -33,18 +33,17 @@ import time
 import asyncio
 import logging
 
-from pymodbus.pdu import ExceptionResponse
 from pymodbus.client import AsyncModbusSerialClient, AsyncModbusUdpClient, AsyncModbusTcpClient
 from pymodbus.client.mixin import ModbusClientMixin
-from pymodbus.framer import FramerType
+from pymodbus.framer import FramerType # pyright:ignore[reportPrivateImportUsage]
 
 from collections.abc import Sequence
-from typing import Final, Literal, Any, TYPE_CHECKING
+from typing import Final, Literal, TYPE_CHECKING
 
 if TYPE_CHECKING:
     from artisanlib.main import ApplicationWindow # pylint: disable=unused-import
     from pymodbus.client import ModbusBaseClient # pylint: disable=unused-import
-    from pymodbus.pdu.pdu import ModbusPDU # pylint: disable=unused-import
+    from pymodbus.pdu.pdu import ModbusPdu # pylint: disable=unused-import
 
 from PyQt6.QtCore import QSemaphore
 from PyQt6.QtWidgets import QApplication
@@ -432,19 +431,13 @@ class modbusport:
     # first result signals an error
     # second result signals a server error which requires a disconnect/reconnect
     @staticmethod
-    def invalidResult(res:Any, count:int) -> tuple[bool, bool]:
+    def invalidResult(res:'ModbusPdu | None', count:int) -> tuple[bool, bool]:
         if res is None:
             _log.info('invalidResult(%d) => None', count)
-            return True, False
-        if isinstance(res, ExceptionResponse):
-            _log.info('invalidResult(%d) => received exception from device', count)
             return True, False
         if res.isError():
             _log.info('invalidResult(%d) => pymodbus error: %s', count, res)
             return True, True
-        if res.registers is None:
-            _log.info('invalidResult(%d) => res.registers is None', count)
-            return True,False
         # if count==0 no res.registers is expected as for MODBUS function 1 and 2
         if count>0 and len(res.registers) != count:
             _log.info('invalidResult(%d) => len(res.registers)=%d', count, len(res.registers))
@@ -485,7 +478,7 @@ class modbusport:
                         register:int = seq[0]
                         count:int = seq[1]-seq[0] + 1
                         if 0 < count <= self.maxCount:
-                            res:ModbusPDU|None = None
+                            res:ModbusPdu|None = None
                             tx:float = time.time()
                             while True:
                                 _log.debug('readActive(%d,%d,%d,%d)', device_id, code, register, count)
@@ -772,10 +765,10 @@ class modbusport:
 
 #####
 
-    async def read_async(self, device_id:int, register:int, count:int, code:int) -> 'tuple[ModbusPDU|None, bool]':
+    async def read_async(self, device_id:int, register:int, count:int, code:int) -> 'tuple[ModbusPdu|None, bool]':
         retry:int = self.readRetries
         error_disconnect:bool = False # set to True if a serious error requiring a disconnect was detected
-        res: ModbusPDU|None = None
+        res: ModbusPdu|None = None
         assert self._client is not None
         while True:
             try:
@@ -927,7 +920,7 @@ class modbusport:
         _log.debug('peekSingleRegister(%d,%d,%d)', device_id, register, code)
         if device_id == 0:
             return None
-        res:ModbusPDU|None = None
+        res:ModbusPdu|None = None
         try:
             self.connect()
             if self._asyncLoopThread is not None and self.isConnected():

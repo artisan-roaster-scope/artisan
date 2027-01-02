@@ -318,7 +318,7 @@ class ArtisanSerialTransport(SerialTransport):
         self.sync_serial = pyserial.serial_for_url(url, exclusive=True,
             baudrate=baudrate, bytesize=bytesize, parity=parity, stopbits=stopbits, timeout=timeout,
             do_not_open=do_not_open)
-        self.intern_write_buffer: list[bytes] = []
+        self.intern_write_buffer: list[bytes | bytearray | memoryview[int]] = []
         self.poll_task: asyncio.Task[Any] | None = None
         self._poll_wait_time = 0.0005
         self.sync_serial.timeout = 0
@@ -445,8 +445,15 @@ class AsyncComm:
     # asyncio loop
 
     @staticmethod
-    async def open_serial_connection(url:str, *, loop:asyncio.AbstractEventLoop|None = None,
-            limit:int|None = None, **kwargs:int|float|str) -> tuple[asyncio.StreamReader, asyncio.StreamWriter]:
+    async def open_serial_connection(url:str,
+            baudrate:int,
+            bytesize:int,
+            parity:str,
+            stopbits:float,
+            timeout:float,
+            clear_HUPCL:bool,
+            *, loop:asyncio.AbstractEventLoop|None = None,
+            limit:int|None = None) -> tuple[asyncio.StreamReader, asyncio.StreamWriter]:
         """A wrapper for create_serial_connection() returning a (reader,
         writer) pair.
 
@@ -467,8 +474,7 @@ class AsyncComm:
         reader = asyncio.StreamReader(limit=limit, loop=loop)
         protocol = asyncio.StreamReaderProtocol(reader, loop=loop)
         transport, _ = await create_serial_connection(
-            loop, lambda: protocol, url, **kwargs # type: ignore[arg-type]
-        )
+            loop, lambda: protocol, url, baudrate, bytesize, parity, stopbits, timeout, clear_HUPCL)
         writer = asyncio.StreamWriter(transport, protocol, reader, loop)
         return reader, writer
 

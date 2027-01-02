@@ -406,6 +406,16 @@ class MyTableWidgetItemQComboBox(QTableWidgetItem):
     def __lt__(self, other:'MyTableWidgetItemQComboBox') -> bool: # type: ignore[override]
         return self.sortKey.currentText() < other.sortKey.currentText()
 
+class SliderDockHandle(QFrame):
+    """Leave a draggable margin above the sliders without a native title strip."""
+
+    @override
+    def sizeHint(self) -> QSize: # pylint:disable="no-self-use"
+        return QSize(16, 16)
+
+    @override
+    def minimumSizeHint(self) -> QSize:
+        return self.sizeHint()
 
 # Slider which does not move if slider widget is clicked, only if slider bar is clicked
 class SliderUnclickable(QSlider):

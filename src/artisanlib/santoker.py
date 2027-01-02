@@ -30,7 +30,7 @@ __lazy_modules__ = { 'asyncio', 'pymodbus.framer.rtu' }
 import asyncio
 import logging
 
-from pymodbus.framer.rtu import FramerRTU
+from pymodbus.framer import FramerRTU # pyright:ignore[reportPrivateImportUsage]
 from collections.abc import Callable
 from typing import override, Final, TYPE_CHECKING
 
