@@ -16,8 +16,8 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 types-docutils>=0.23.2.20261229
-types-jmespath>=1.1.0.20261230
-types-openpyxl>=3.1.5.20261230
+types-jmespath>=1.1.0.20270101
+types-openpyxl>=3.1.5.20270101
 types-Pillow>=10.2.0.20240822
 types-protobuf>=7.37.0.20261227
 types-psutil>=7.2.2.20261223

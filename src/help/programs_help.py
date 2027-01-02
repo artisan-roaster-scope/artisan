@@ -2,7 +2,7 @@
 # Edit the source file in artisan/doc/help_dialogs/Input_files
 # then execute artisan/doc/help_dialogs/Script/xlsx_to_artisan_help.py
 
-# COPYRIGHT (C) 2010-2026 The artisan team represented by
+# COPYRIGHT (C) 2010-2027 The artisan team represented by
 #   Marko Luther <marko.luther@gmx.net> (maintainer) and all contributors
 #
 # LICENSE

@@ -86,6 +86,10 @@ class platformDlg(ArtisanDialog):
         platformdic['System'] = platform.system()
         platformdic['Version'] = platform.version()
         platformdic['Python version'] = platform.python_version()
+        import sys
+        if hasattr(sys, '_jit'):
+            platformdic['Python JIT available'] = str(sys._jit.is_available())
+            platformdic['Python JIT enabled'] = str(sys._jit.is_enabled())
         platformdic['============'] = ''
         from PyQt6.QtCore import qVersion
         platformdic['Qt'] = (qVersion() or '??')

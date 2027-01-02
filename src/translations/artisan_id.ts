@@ -14,42 +14,42 @@
         <translation>Lisensi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24740" />
+        <location filename="../artisanlib/main.py" line="24748" />
         <source>There was a problem retrieving the latest version information.  Please check your Internet connection, try again later, or check manually.</source>
         <translation>Ada masalah saat mengambil informasi versi terbaru. Harap periksa sambungan Internet Anda, coba lagi nanti, atau periksa secara manual.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24752" />
+        <location filename="../artisanlib/main.py" line="24760" />
         <source>A new release is available.</source>
         <translation>Rilis baru tersedia.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24754" />
+        <location filename="../artisanlib/main.py" line="24762" />
         <source>Show Change list</source>
         <translation>Tampilkan daftar Ubah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24756" />
+        <location filename="../artisanlib/main.py" line="24764" />
         <source>Download Release</source>
         <translation>Download Rilis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24758" />
+        <location filename="../artisanlib/main.py" line="24766" />
         <source>You are using the latest release.</source>
         <translation>Anda menggunakan rilis terbaru.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24760" />
+        <location filename="../artisanlib/main.py" line="24768" />
         <source>You are using a beta continuous build.</source>
         <translation>Anda menggunakan versi beta berkelanjutan.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24760" />
+        <location filename="../artisanlib/main.py" line="24768" />
         <source>You will see a notice here once a new official release is available.</source>
         <translation>Anda akan melihat pemberitahuan di sini setelah rilis resmi baru tersedia.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24773" />
+        <location filename="../artisanlib/main.py" line="24781" />
         <source>Update status</source>
         <translation>Memperbaharui status</translation>
     </message>
@@ -1513,61 +1513,61 @@ END</source>
         <translation type="unfinished">Tampilkan Selalu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24145" />
+        <location filename="../artisanlib/main.py" line="24153" />
         <location filename="../artisanlib/roast_properties.py" line="1235" />
         <source>Heavy FC</source>
         <translation>FC Berat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24147" />
+        <location filename="../artisanlib/main.py" line="24155" />
         <location filename="../artisanlib/roast_properties.py" line="1238" />
         <source>Low FC</source>
         <translation>FC Rendah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24149" />
+        <location filename="../artisanlib/main.py" line="24157" />
         <location filename="../artisanlib/roast_properties.py" line="1241" />
         <source>Light Cut</source>
         <translation>Potong tipis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24151" />
+        <location filename="../artisanlib/main.py" line="24159" />
         <location filename="../artisanlib/roast_properties.py" line="1244" />
         <source>Dark Cut</source>
         <translation>Potong Hitam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24153" />
+        <location filename="../artisanlib/main.py" line="24161" />
         <location filename="../artisanlib/roast_properties.py" line="1247" />
         <source>Drops</source>
         <translation>Drop</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24155" />
+        <location filename="../artisanlib/main.py" line="24163" />
         <location filename="../artisanlib/roast_properties.py" line="1250" />
         <source>Oily</source>
         <translation>Berminyak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24157" />
+        <location filename="../artisanlib/main.py" line="24165" />
         <location filename="../artisanlib/roast_properties.py" line="1253" />
         <source>Uneven</source>
         <translation>Tidak merata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24159" />
+        <location filename="../artisanlib/main.py" line="24167" />
         <location filename="../artisanlib/roast_properties.py" line="1255" />
         <source>Tipping</source>
         <translation>Pecah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24161" />
+        <location filename="../artisanlib/main.py" line="24169" />
         <location filename="../artisanlib/roast_properties.py" line="1257" />
         <source>Scorching</source>
         <translation>Gosong</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24163" />
+        <location filename="../artisanlib/main.py" line="24171" />
         <location filename="../artisanlib/roast_properties.py" line="1259" />
         <source>Divots</source>
         <translation>Divot</translation>
@@ -2066,14 +2066,14 @@ END</source>
         <translation type="unfinished">SV</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12483" />
+        <location filename="../artisanlib/main.py" line="12491" />
         <location filename="../artisanlib/alarms.py" line="1031" />
         <location filename="../artisanlib/pid_dialogs.py" line="905" />
         <source>Playback ON</source>
         <translation>Pemutaran AKTIF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12485" />
+        <location filename="../artisanlib/main.py" line="12493" />
         <location filename="../artisanlib/alarms.py" line="1032" />
         <location filename="../artisanlib/pid_dialogs.py" line="906" />
         <source>Playback OFF</source>
@@ -3998,22 +3998,22 @@ END</source>
 </context><context>
     <name>Error Message</name>
     <message>
-        <location filename="../artisanlib/main.py" line="27304" />
-        <location filename="../artisanlib/main.py" line="27267" />
-        <location filename="../artisanlib/main.py" line="27124" />
-        <location filename="../artisanlib/main.py" line="26772" />
-        <location filename="../artisanlib/main.py" line="26702" />
-        <location filename="../artisanlib/main.py" line="26651" />
-        <location filename="../artisanlib/main.py" line="26510" />
-        <location filename="../artisanlib/main.py" line="26354" />
-        <location filename="../artisanlib/main.py" line="26226" />
-        <location filename="../artisanlib/main.py" line="26146" />
-        <location filename="../artisanlib/main.py" line="24128" />
-        <location filename="../artisanlib/main.py" line="23553" />
-        <location filename="../artisanlib/main.py" line="22172" />
-        <location filename="../artisanlib/main.py" line="17401" />
-        <location filename="../artisanlib/main.py" line="14714" />
-        <location filename="../artisanlib/main.py" line="13978" />
+        <location filename="../artisanlib/main.py" line="27312" />
+        <location filename="../artisanlib/main.py" line="27275" />
+        <location filename="../artisanlib/main.py" line="27132" />
+        <location filename="../artisanlib/main.py" line="26780" />
+        <location filename="../artisanlib/main.py" line="26710" />
+        <location filename="../artisanlib/main.py" line="26659" />
+        <location filename="../artisanlib/main.py" line="26518" />
+        <location filename="../artisanlib/main.py" line="26362" />
+        <location filename="../artisanlib/main.py" line="26234" />
+        <location filename="../artisanlib/main.py" line="26154" />
+        <location filename="../artisanlib/main.py" line="24136" />
+        <location filename="../artisanlib/main.py" line="23561" />
+        <location filename="../artisanlib/main.py" line="22180" />
+        <location filename="../artisanlib/main.py" line="17409" />
+        <location filename="../artisanlib/main.py" line="14722" />
+        <location filename="../artisanlib/main.py" line="13986" />
         <location filename="../artisanlib/wheels.py" line="826" />
         <source>IO Error:</source>
         <translation>Kesalahan IO:</translation>
@@ -4103,77 +4103,77 @@ END</source>
         <location filename="../artisanlib/devices.py" line="3370" />
         <location filename="../artisanlib/devices.py" line="3355" />
         <location filename="../artisanlib/devices.py" line="3157" />
-        <location filename="../artisanlib/main.py" line="27848" />
-        <location filename="../artisanlib/main.py" line="27739" />
-        <location filename="../artisanlib/main.py" line="27563" />
-        <location filename="../artisanlib/main.py" line="27549" />
-        <location filename="../artisanlib/main.py" line="27309" />
-        <location filename="../artisanlib/main.py" line="27272" />
-        <location filename="../artisanlib/main.py" line="26782" />
-        <location filename="../artisanlib/main.py" line="26516" />
-        <location filename="../artisanlib/main.py" line="26360" />
-        <location filename="../artisanlib/main.py" line="26313" />
-        <location filename="../artisanlib/main.py" line="26232" />
-        <location filename="../artisanlib/main.py" line="26152" />
-        <location filename="../artisanlib/main.py" line="25517" />
-        <location filename="../artisanlib/main.py" line="25298" />
-        <location filename="../artisanlib/main.py" line="24771" />
-        <location filename="../artisanlib/main.py" line="24617" />
-        <location filename="../artisanlib/main.py" line="24139" />
-        <location filename="../artisanlib/main.py" line="23817" />
-        <location filename="../artisanlib/main.py" line="23812" />
-        <location filename="../artisanlib/main.py" line="23743" />
-        <location filename="../artisanlib/main.py" line="23727" />
-        <location filename="../artisanlib/main.py" line="23482" />
-        <location filename="../artisanlib/main.py" line="23326" />
-        <location filename="../artisanlib/main.py" line="23191" />
-        <location filename="../artisanlib/main.py" line="22815" />
-        <location filename="../artisanlib/main.py" line="22415" />
-        <location filename="../artisanlib/main.py" line="22237" />
-        <location filename="../artisanlib/main.py" line="22198" />
-        <location filename="../artisanlib/main.py" line="22179" />
-        <location filename="../artisanlib/main.py" line="20245" />
-        <location filename="../artisanlib/main.py" line="17879" />
-        <location filename="../artisanlib/main.py" line="17387" />
-        <location filename="../artisanlib/main.py" line="17307" />
-        <location filename="../artisanlib/main.py" line="17288" />
-        <location filename="../artisanlib/main.py" line="17273" />
-        <location filename="../artisanlib/main.py" line="16997" />
-        <location filename="../artisanlib/main.py" line="16984" />
-        <location filename="../artisanlib/main.py" line="16930" />
-        <location filename="../artisanlib/main.py" line="16914" />
-        <location filename="../artisanlib/main.py" line="16801" />
-        <location filename="../artisanlib/main.py" line="16777" />
-        <location filename="../artisanlib/main.py" line="16759" />
-        <location filename="../artisanlib/main.py" line="15179" />
-        <location filename="../artisanlib/main.py" line="14991" />
-        <location filename="../artisanlib/main.py" line="14978" />
-        <location filename="../artisanlib/main.py" line="14939" />
-        <location filename="../artisanlib/main.py" line="14917" />
-        <location filename="../artisanlib/main.py" line="14880" />
-        <location filename="../artisanlib/main.py" line="14867" />
-        <location filename="../artisanlib/main.py" line="14740" />
-        <location filename="../artisanlib/main.py" line="14312" />
-        <location filename="../artisanlib/main.py" line="14261" />
-        <location filename="../artisanlib/main.py" line="14220" />
-        <location filename="../artisanlib/main.py" line="13996" />
-        <location filename="../artisanlib/main.py" line="13829" />
-        <location filename="../artisanlib/main.py" line="13568" />
-        <location filename="../artisanlib/main.py" line="9632" />
-        <location filename="../artisanlib/main.py" line="8896" />
-        <location filename="../artisanlib/main.py" line="8595" />
-        <location filename="../artisanlib/main.py" line="8217" />
-        <location filename="../artisanlib/main.py" line="8156" />
-        <location filename="../artisanlib/main.py" line="7857" />
-        <location filename="../artisanlib/main.py" line="7509" />
-        <location filename="../artisanlib/main.py" line="7378" />
-        <location filename="../artisanlib/main.py" line="6615" />
-        <location filename="../artisanlib/main.py" line="6226" />
-        <location filename="../artisanlib/main.py" line="6206" />
-        <location filename="../artisanlib/main.py" line="6172" />
-        <location filename="../artisanlib/main.py" line="6136" />
-        <location filename="../artisanlib/main.py" line="5417" />
-        <location filename="../artisanlib/main.py" line="5138" />
+        <location filename="../artisanlib/main.py" line="27856" />
+        <location filename="../artisanlib/main.py" line="27747" />
+        <location filename="../artisanlib/main.py" line="27571" />
+        <location filename="../artisanlib/main.py" line="27557" />
+        <location filename="../artisanlib/main.py" line="27317" />
+        <location filename="../artisanlib/main.py" line="27280" />
+        <location filename="../artisanlib/main.py" line="26790" />
+        <location filename="../artisanlib/main.py" line="26524" />
+        <location filename="../artisanlib/main.py" line="26368" />
+        <location filename="../artisanlib/main.py" line="26321" />
+        <location filename="../artisanlib/main.py" line="26240" />
+        <location filename="../artisanlib/main.py" line="26160" />
+        <location filename="../artisanlib/main.py" line="25525" />
+        <location filename="../artisanlib/main.py" line="25306" />
+        <location filename="../artisanlib/main.py" line="24779" />
+        <location filename="../artisanlib/main.py" line="24625" />
+        <location filename="../artisanlib/main.py" line="24147" />
+        <location filename="../artisanlib/main.py" line="23825" />
+        <location filename="../artisanlib/main.py" line="23820" />
+        <location filename="../artisanlib/main.py" line="23751" />
+        <location filename="../artisanlib/main.py" line="23735" />
+        <location filename="../artisanlib/main.py" line="23490" />
+        <location filename="../artisanlib/main.py" line="23334" />
+        <location filename="../artisanlib/main.py" line="23199" />
+        <location filename="../artisanlib/main.py" line="22823" />
+        <location filename="../artisanlib/main.py" line="22423" />
+        <location filename="../artisanlib/main.py" line="22245" />
+        <location filename="../artisanlib/main.py" line="22206" />
+        <location filename="../artisanlib/main.py" line="22187" />
+        <location filename="../artisanlib/main.py" line="20253" />
+        <location filename="../artisanlib/main.py" line="17887" />
+        <location filename="../artisanlib/main.py" line="17395" />
+        <location filename="../artisanlib/main.py" line="17315" />
+        <location filename="../artisanlib/main.py" line="17296" />
+        <location filename="../artisanlib/main.py" line="17281" />
+        <location filename="../artisanlib/main.py" line="17005" />
+        <location filename="../artisanlib/main.py" line="16992" />
+        <location filename="../artisanlib/main.py" line="16938" />
+        <location filename="../artisanlib/main.py" line="16922" />
+        <location filename="../artisanlib/main.py" line="16809" />
+        <location filename="../artisanlib/main.py" line="16785" />
+        <location filename="../artisanlib/main.py" line="16767" />
+        <location filename="../artisanlib/main.py" line="15187" />
+        <location filename="../artisanlib/main.py" line="14999" />
+        <location filename="../artisanlib/main.py" line="14986" />
+        <location filename="../artisanlib/main.py" line="14947" />
+        <location filename="../artisanlib/main.py" line="14925" />
+        <location filename="../artisanlib/main.py" line="14888" />
+        <location filename="../artisanlib/main.py" line="14875" />
+        <location filename="../artisanlib/main.py" line="14748" />
+        <location filename="../artisanlib/main.py" line="14320" />
+        <location filename="../artisanlib/main.py" line="14269" />
+        <location filename="../artisanlib/main.py" line="14228" />
+        <location filename="../artisanlib/main.py" line="14004" />
+        <location filename="../artisanlib/main.py" line="13837" />
+        <location filename="../artisanlib/main.py" line="13576" />
+        <location filename="../artisanlib/main.py" line="9640" />
+        <location filename="../artisanlib/main.py" line="8904" />
+        <location filename="../artisanlib/main.py" line="8603" />
+        <location filename="../artisanlib/main.py" line="8225" />
+        <location filename="../artisanlib/main.py" line="8164" />
+        <location filename="../artisanlib/main.py" line="7865" />
+        <location filename="../artisanlib/main.py" line="7517" />
+        <location filename="../artisanlib/main.py" line="7386" />
+        <location filename="../artisanlib/main.py" line="6620" />
+        <location filename="../artisanlib/main.py" line="6228" />
+        <location filename="../artisanlib/main.py" line="6208" />
+        <location filename="../artisanlib/main.py" line="6174" />
+        <location filename="../artisanlib/main.py" line="6138" />
+        <location filename="../artisanlib/main.py" line="5419" />
+        <location filename="../artisanlib/main.py" line="5140" />
         <location filename="../artisanlib/main.py" line="1280" />
         <location filename="../artisanlib/alarms.py" line="1171" />
         <location filename="../artisanlib/alarms.py" line="901" />
@@ -4405,13 +4405,13 @@ END</source>
         <location filename="../artisanlib/canvas.py" line="17502" />
         <location filename="../artisanlib/canvas.py" line="17476" />
         <location filename="../artisanlib/canvas.py" line="17290" />
-        <location filename="../artisanlib/main.py" line="26777" />
-        <location filename="../artisanlib/main.py" line="26512" />
-        <location filename="../artisanlib/main.py" line="26356" />
-        <location filename="../artisanlib/main.py" line="26228" />
-        <location filename="../artisanlib/main.py" line="26148" />
-        <location filename="../artisanlib/main.py" line="14734" />
-        <location filename="../artisanlib/main.py" line="13992" />
+        <location filename="../artisanlib/main.py" line="26785" />
+        <location filename="../artisanlib/main.py" line="26520" />
+        <location filename="../artisanlib/main.py" line="26364" />
+        <location filename="../artisanlib/main.py" line="26236" />
+        <location filename="../artisanlib/main.py" line="26156" />
+        <location filename="../artisanlib/main.py" line="14742" />
+        <location filename="../artisanlib/main.py" line="14000" />
         <location filename="../artisanlib/comm.py" line="7546" />
         <location filename="../artisanlib/comm.py" line="7443" />
         <source>Value Error:</source>
@@ -4448,35 +4448,35 @@ END</source>
         <translation>Tidak dapat memindahkan CHARGE ke nilai yang tidak ada</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="290" />
+        <location filename="../artisanlib/modbusport.py" line="289" />
         <source>Modbus Communication Resumed</source>
         <translation>Komunikasi Modbus Dilanjutkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="381" />
+        <location filename="../artisanlib/modbusport.py" line="380" />
         <source>Modbus Error: failed to connect</source>
         <translation>Kesalahan Modbus: gagal terhubung</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="768" />
-        <location filename="../artisanlib/modbusport.py" line="742" />
-        <location filename="../artisanlib/modbusport.py" line="717" />
-        <location filename="../artisanlib/modbusport.py" line="690" />
-        <location filename="../artisanlib/modbusport.py" line="654" />
-        <location filename="../artisanlib/modbusport.py" line="623" />
-        <location filename="../artisanlib/modbusport.py" line="581" />
-        <location filename="../artisanlib/modbusport.py" line="557" />
-        <location filename="../artisanlib/modbusport.py" line="385" />
+        <location filename="../artisanlib/modbusport.py" line="761" />
+        <location filename="../artisanlib/modbusport.py" line="735" />
+        <location filename="../artisanlib/modbusport.py" line="710" />
+        <location filename="../artisanlib/modbusport.py" line="683" />
+        <location filename="../artisanlib/modbusport.py" line="647" />
+        <location filename="../artisanlib/modbusport.py" line="616" />
+        <location filename="../artisanlib/modbusport.py" line="574" />
+        <location filename="../artisanlib/modbusport.py" line="550" />
+        <location filename="../artisanlib/modbusport.py" line="384" />
         <source>Modbus Error:</source>
         <translation>Kesalahan modbus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="1086" />
-        <location filename="../artisanlib/modbusport.py" line="1042" />
-        <location filename="../artisanlib/modbusport.py" line="996" />
-        <location filename="../artisanlib/modbusport.py" line="910" />
-        <location filename="../artisanlib/modbusport.py" line="869" />
-        <location filename="../artisanlib/modbusport.py" line="532" />
+        <location filename="../artisanlib/modbusport.py" line="1079" />
+        <location filename="../artisanlib/modbusport.py" line="1035" />
+        <location filename="../artisanlib/modbusport.py" line="989" />
+        <location filename="../artisanlib/modbusport.py" line="903" />
+        <location filename="../artisanlib/modbusport.py" line="862" />
+        <location filename="../artisanlib/modbusport.py" line="525" />
         <source>Modbus Communication Error</source>
         <translation>Kesalahan Komunikasi Modbus</translation>
     </message>
@@ -4547,94 +4547,94 @@ END</source>
         <translation>Kesalahan Komunikasi S7</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="16684" />
-        <location filename="../artisanlib/main.py" line="16599" />
-        <location filename="../artisanlib/main.py" line="13498" />
-        <location filename="../artisanlib/main.py" line="13423" />
+        <location filename="../artisanlib/main.py" line="16692" />
+        <location filename="../artisanlib/main.py" line="16607" />
+        <location filename="../artisanlib/main.py" line="13506" />
+        <location filename="../artisanlib/main.py" line="13431" />
         <source>Error:</source>
         <translation>Kesalahan:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18065" />
+        <location filename="../artisanlib/main.py" line="18073" />
         <source>Exception: {} not a valid settings file</source>
         <translation>Pengecualian: {} bukan file setelan yang valid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18088" />
+        <location filename="../artisanlib/main.py" line="18096" />
         <source>Exception: {} not a Genuine Artisan settings file</source>
         <translation>Pengecualian: {} bukan file pengaturan Artisan asli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19833" />
+        <location filename="../artisanlib/main.py" line="19841" />
         <source>Failed to load settings</source>
         <translation>Gagal memuat pengaturan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21423" />
-        <location filename="../artisanlib/main.py" line="21412" />
-        <location filename="../artisanlib/main.py" line="19834" />
+        <location filename="../artisanlib/main.py" line="21431" />
+        <location filename="../artisanlib/main.py" line="21420" />
+        <location filename="../artisanlib/main.py" line="19842" />
         <source>Error</source>
         <translation>Kesalahan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19877" />
+        <location filename="../artisanlib/main.py" line="19885" />
         <source>Exception: WebLCDs not supported by this build</source>
         <translation>Pengecualian: WebLCD tidak didukung oleh build ini</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19883" />
+        <location filename="../artisanlib/main.py" line="19891" />
         <source>Could not start WebLCDs. Selected port might be busy.</source>
         <translation>Tidak dapat memulai WebLCD. Port yang dipilih mungkin sibuk.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19928" />
+        <location filename="../artisanlib/main.py" line="19936" />
         <source>Exception: Task Green remote display not supported by this build</source>
         <translation>Pengecualian: Tampilan jarak jauh Tugas Hijau tidak didukung oleh versi ini</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19934" />
+        <location filename="../artisanlib/main.py" line="19942" />
         <source>Could not start Task Green remote display. Selected port might be busy.</source>
         <translation>Tidak dapat memulai tampilan jarak jauh Task Green. Port yang dipilih mungkin sedang sibuk.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19979" />
+        <location filename="../artisanlib/main.py" line="19987" />
         <source>Exception: Task Roasted remote display not supported by this build</source>
         <translation>Pengecualian: Tugas Tampilan jarak jauh yang dipanggang tidak didukung oleh versi ini</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19985" />
+        <location filename="../artisanlib/main.py" line="19993" />
         <source>Could not start Task Roasted remote display. Selected port might be busy.</source>
         <translation>Tidak dapat memulai tampilan jarak jauh Task Roasted. Port yang dipilih mungkin sedang sibuk.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="21423" />
-        <location filename="../artisanlib/main.py" line="21412" />
+        <location filename="../artisanlib/main.py" line="21431" />
+        <location filename="../artisanlib/main.py" line="21420" />
         <source>Failed to save settings</source>
         <translation>Gagal menyimpan setelan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23407" />
-        <location filename="../artisanlib/main.py" line="23019" />
+        <location filename="../artisanlib/main.py" line="23415" />
+        <location filename="../artisanlib/main.py" line="23027" />
         <source>Exception (probably due to an empty profile):</source>
         <translation>Pengecualian (mungkin karena profil kosong):</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27359" />
+        <location filename="../artisanlib/main.py" line="27367" />
         <source>Analyze: CHARGE event required, none found</source>
         <translation>Analisis: Diperlukan acara CHARGE, tidak ada yang ditemukan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27363" />
+        <location filename="../artisanlib/main.py" line="27371" />
         <source>Analyze: DROP event required, none found</source>
         <translation>Analisis: Diperlukan acara DROP, tidak ada yang ditemukan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27454" />
+        <location filename="../artisanlib/main.py" line="27462" />
         <source>Analyze: no background profile data available</source>
         <translation>Analisis: tidak ada data profil latar belakang yang tersedia</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27460" />
+        <location filename="../artisanlib/main.py" line="27468" />
         <source>Analyze: background profile requires CHARGE and DROP events</source>
         <translation>Analisis: profil latar belakang memerlukan peristiwa CHARGE dan DROP</translation>
     </message>
@@ -4789,7 +4789,7 @@ END</source>
         <translation>Bantuan Anotasi Acara</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13536" />
+        <location filename="../artisanlib/main.py" line="13544" />
         <location filename="../artisanlib/main.py" line="3178" />
         <location filename="../artisanlib/calculator.py" line="71" />
         <location filename="../artisanlib/calculator.py" line="69" />
@@ -4931,7 +4931,7 @@ END</source>
         <translation>Bantuan Alarm</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13508" />
+        <location filename="../artisanlib/main.py" line="13516" />
         <source>Keyboard Shortcuts Help</source>
         <translation>Bantuan Pintasan Keyboard</translation>
     </message>
@@ -5318,12 +5318,12 @@ END</source>
         <translation>Skala {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19908" />
+        <location filename="../artisanlib/main.py" line="19916" />
         <source>Task Green</source>
         <translation>Tugas Hijau</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="19959" />
+        <location filename="../artisanlib/main.py" line="19967" />
         <source>Task Roasted</source>
         <translation>Tugas Dipanggang</translation>
     </message>
@@ -5446,14 +5446,14 @@ END</source>
     <name>HTML Report Template</name>
     <message>
         <location filename="../artisanlib/canvas.py" line="11699" />
-        <location filename="../artisanlib/main.py" line="22699" />
+        <location filename="../artisanlib/main.py" line="22707" />
         <location filename="../artisanlib/statistics.py" line="234" />
         <source>BBP Total Time</source>
         <translation>Total Waktu BBP</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11702" />
-        <location filename="../artisanlib/main.py" line="22700" />
+        <location filename="../artisanlib/main.py" line="22708" />
         <location filename="../artisanlib/statistics.py" line="235" />
         <source>BBP Bottom Temp</source>
         <translation>Suhu Bawah BBP</translation>
@@ -5470,873 +5470,873 @@ END</source>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11744" />
-        <location filename="../artisanlib/main.py" line="22597" />
+        <location filename="../artisanlib/main.py" line="22605" />
         <location filename="../artisanlib/statistics.py" line="242" />
         <source>Whole Color</source>
         <translation type="unfinished">Warna Keseluruhan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22578" />
-        <location filename="../artisanlib/main.py" line="22330" />
-        <location filename="../artisanlib/main.py" line="15056" />
+        <location filename="../artisanlib/main.py" line="22586" />
+        <location filename="../artisanlib/main.py" line="22338" />
+        <location filename="../artisanlib/main.py" line="15064" />
         <source>Profile</source>
         <translation type="unfinished">Profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22124" />
+        <location filename="../artisanlib/main.py" line="22132" />
         <source>Roast Batches</source>
         <translation>Batch Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22576" />
-        <location filename="../artisanlib/main.py" line="22325" />
-        <location filename="../artisanlib/main.py" line="22132" />
+        <location filename="../artisanlib/main.py" line="22584" />
+        <location filename="../artisanlib/main.py" line="22333" />
+        <location filename="../artisanlib/main.py" line="22140" />
         <source>Batch</source>
         <translation type="unfinished">Batch</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23502" />
-        <location filename="../artisanlib/main.py" line="22133" />
+        <location filename="../artisanlib/main.py" line="23510" />
+        <location filename="../artisanlib/main.py" line="22141" />
         <source>Date</source>
         <translation type="unfinished">Tanggal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22666" />
-        <location filename="../artisanlib/main.py" line="22333" />
-        <location filename="../artisanlib/main.py" line="22135" />
+        <location filename="../artisanlib/main.py" line="22674" />
+        <location filename="../artisanlib/main.py" line="22341" />
+        <location filename="../artisanlib/main.py" line="22143" />
         <source>Beans</source>
         <translation type="unfinished">Biji</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23504" />
-        <location filename="../artisanlib/main.py" line="22336" />
-        <location filename="../artisanlib/main.py" line="22136" />
+        <location filename="../artisanlib/main.py" line="23512" />
+        <location filename="../artisanlib/main.py" line="22344" />
+        <location filename="../artisanlib/main.py" line="22144" />
         <source>In</source>
         <translation>Di dalam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22338" />
-        <location filename="../artisanlib/main.py" line="22137" />
+        <location filename="../artisanlib/main.py" line="22346" />
+        <location filename="../artisanlib/main.py" line="22145" />
         <source>Out</source>
         <translation>Keluar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23505" />
-        <location filename="../artisanlib/main.py" line="22340" />
-        <location filename="../artisanlib/main.py" line="22138" />
+        <location filename="../artisanlib/main.py" line="23513" />
+        <location filename="../artisanlib/main.py" line="22348" />
+        <location filename="../artisanlib/main.py" line="22146" />
         <source>Loss</source>
         <translation>Kehilangan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22391" />
-        <location filename="../artisanlib/main.py" line="22141" />
+        <location filename="../artisanlib/main.py" line="22399" />
+        <location filename="../artisanlib/main.py" line="22149" />
         <source>SUM</source>
         <translation>JUMLAH</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22319" />
-        <location filename="../artisanlib/main.py" line="22153" />
+        <location filename="../artisanlib/main.py" line="22327" />
+        <location filename="../artisanlib/main.py" line="22161" />
         <source>Production Report</source>
         <translation>Laporan Produksi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22577" />
-        <location filename="../artisanlib/main.py" line="22327" />
+        <location filename="../artisanlib/main.py" line="22585" />
+        <location filename="../artisanlib/main.py" line="22335" />
         <source>Time</source>
         <translation type="unfinished">Waktu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22342" />
+        <location filename="../artisanlib/main.py" line="22350" />
         <source>Defects</source>
         <translation type="unfinished">Defect</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22344" />
+        <location filename="../artisanlib/main.py" line="22352" />
         <source>Defects Loss</source>
         <translation>Cacat Kerugian</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22649" />
-        <location filename="../artisanlib/main.py" line="22579" />
+        <location filename="../artisanlib/main.py" line="22657" />
+        <location filename="../artisanlib/main.py" line="22587" />
         <source>Weight In</source>
         <translation>Berat Masuk</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22604" />
-        <location filename="../artisanlib/main.py" line="22580" />
+        <location filename="../artisanlib/main.py" line="22612" />
+        <location filename="../artisanlib/main.py" line="22588" />
         <source>CHARGE BT</source>
         <translation>BIAYA BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22611" />
-        <location filename="../artisanlib/main.py" line="22581" />
+        <location filename="../artisanlib/main.py" line="22619" />
+        <location filename="../artisanlib/main.py" line="22589" />
         <source>FCs Time</source>
         <translation>Waktu FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22613" />
-        <location filename="../artisanlib/main.py" line="22582" />
+        <location filename="../artisanlib/main.py" line="22621" />
+        <location filename="../artisanlib/main.py" line="22590" />
         <source>FCs BT</source>
         <translation>FC BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22623" />
-        <location filename="../artisanlib/main.py" line="22583" />
+        <location filename="../artisanlib/main.py" line="22631" />
+        <location filename="../artisanlib/main.py" line="22591" />
         <source>DROP Time</source>
         <translation>Waktu DROP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22625" />
-        <location filename="../artisanlib/main.py" line="22584" />
+        <location filename="../artisanlib/main.py" line="22633" />
+        <location filename="../artisanlib/main.py" line="22592" />
         <source>DROP BT</source>
         <translation>JATUHKAN BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22585" />
+        <location filename="../artisanlib/main.py" line="22593" />
         <source>Dry Percent</source>
         <translation>Persen Kering</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22586" />
+        <location filename="../artisanlib/main.py" line="22594" />
         <source>MAI Percent</source>
         <translation>Persen MAI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22587" />
+        <location filename="../artisanlib/main.py" line="22595" />
         <source>Dev Percent</source>
         <translation>Persen Pengembangan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22643" />
-        <location filename="../artisanlib/main.py" line="22588" />
+        <location filename="../artisanlib/main.py" line="22651" />
+        <location filename="../artisanlib/main.py" line="22596" />
         <source>AUC</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22651" />
-        <location filename="../artisanlib/main.py" line="22589" />
+        <location filename="../artisanlib/main.py" line="22659" />
+        <location filename="../artisanlib/main.py" line="22597" />
         <source>Weight Loss</source>
         <translation type="unfinished">Bobot Susut</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23506" />
-        <location filename="../artisanlib/main.py" line="22590" />
+        <location filename="../artisanlib/main.py" line="23514" />
+        <location filename="../artisanlib/main.py" line="22598" />
         <source>Color</source>
         <translation type="unfinished">Warna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22591" />
+        <location filename="../artisanlib/main.py" line="22599" />
         <source>Cupping</source>
         <translation>bekam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22592" />
+        <location filename="../artisanlib/main.py" line="22600" />
         <source>Roaster</source>
         <translation>pemanggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22593" />
+        <location filename="../artisanlib/main.py" line="22601" />
         <source>Capacity</source>
         <translation>Kapasitas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22594" />
+        <location filename="../artisanlib/main.py" line="22602" />
         <source>Operator</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22595" />
+        <location filename="../artisanlib/main.py" line="22603" />
         <source>Organization</source>
         <translation type="unfinished">Organisasi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22596" />
+        <location filename="../artisanlib/main.py" line="22604" />
         <source>Drum Speed</source>
         <translation type="unfinished">Kecepatan Drum</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22598" />
+        <location filename="../artisanlib/main.py" line="22606" />
         <source>Ground Color</source>
         <translation type="unfinished">Warna bubuk</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22599" />
+        <location filename="../artisanlib/main.py" line="22607" />
         <source>Color System</source>
         <translation>Sistem Warna</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22600" />
+        <location filename="../artisanlib/main.py" line="22608" />
         <source>Screen Min</source>
         <translation>Layar Min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22601" />
+        <location filename="../artisanlib/main.py" line="22609" />
         <source>Screen Max</source>
         <translation>Layar Maks</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22602" />
+        <location filename="../artisanlib/main.py" line="22610" />
         <source>Bean Temp</source>
         <translation type="unfinished">Temperatur biji</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22603" />
+        <location filename="../artisanlib/main.py" line="22611" />
         <source>CHARGE ET</source>
         <translation>BIAYA ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22605" />
+        <location filename="../artisanlib/main.py" line="22613" />
         <source>TP Time</source>
         <translation>Waktu TP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22606" />
+        <location filename="../artisanlib/main.py" line="22614" />
         <source>TP ET</source>
         <translation>TP dan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22607" />
+        <location filename="../artisanlib/main.py" line="22615" />
         <source>TP BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22608" />
+        <location filename="../artisanlib/main.py" line="22616" />
         <source>DRY Time</source>
         <translation>Waktu KERING</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22609" />
+        <location filename="../artisanlib/main.py" line="22617" />
         <source>DRY ET</source>
         <translation>KERING ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22610" />
+        <location filename="../artisanlib/main.py" line="22618" />
         <source>DRY BT</source>
         <translation>BT KERING</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22612" />
+        <location filename="../artisanlib/main.py" line="22620" />
         <source>FCs ET</source>
         <translation>FC ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22614" />
+        <location filename="../artisanlib/main.py" line="22622" />
         <source>FCe Time</source>
         <translation>Waktu FCe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22615" />
+        <location filename="../artisanlib/main.py" line="22623" />
         <source>FCe ET</source>
         <translation>FCE ET (Persatuan Bangsa-Bangsa)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22616" />
+        <location filename="../artisanlib/main.py" line="22624" />
         <source>FCe BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22617" />
+        <location filename="../artisanlib/main.py" line="22625" />
         <source>SCs Time</source>
         <translation>Waktu SC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22618" />
+        <location filename="../artisanlib/main.py" line="22626" />
         <source>SCs ET</source>
         <translation>SC ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22619" />
+        <location filename="../artisanlib/main.py" line="22627" />
         <source>SCs BT</source>
         <translation>SC BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22620" />
+        <location filename="../artisanlib/main.py" line="22628" />
         <source>SCe Time</source>
         <translation>Waktu SCe</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22621" />
+        <location filename="../artisanlib/main.py" line="22629" />
         <source>SCe ET</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22622" />
+        <location filename="../artisanlib/main.py" line="22630" />
         <source>SCe BT</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22624" />
+        <location filename="../artisanlib/main.py" line="22632" />
         <source>DROP ET</source>
         <translation>JATUHKAN ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22626" />
+        <location filename="../artisanlib/main.py" line="22634" />
         <source>COOL Time</source>
         <translation>Waktu menyenangkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22627" />
+        <location filename="../artisanlib/main.py" line="22635" />
         <source>COOL ET</source>
         <translation>KEREN ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22628" />
+        <location filename="../artisanlib/main.py" line="22636" />
         <source>COOL BT</source>
         <translation>BT KEREN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22629" />
+        <location filename="../artisanlib/main.py" line="22637" />
         <source>Total Time</source>
         <translation>Jumlah Waktu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22630" />
+        <location filename="../artisanlib/main.py" line="22638" />
         <source>Dry Phase Time</source>
         <translation>Waktu Fase Kering</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22631" />
+        <location filename="../artisanlib/main.py" line="22639" />
         <source>Mid Phase Time</source>
         <translation>Waktu Fase Pertengahan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22632" />
+        <location filename="../artisanlib/main.py" line="22640" />
         <source>Finish Phase Time</source>
         <translation>Selesaikan Waktu Fase</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22633" />
+        <location filename="../artisanlib/main.py" line="22641" />
         <source>Dry Phase RoR</source>
         <translation>RoR Fase Kering</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22634" />
+        <location filename="../artisanlib/main.py" line="22642" />
         <source>Mid Phase RoR</source>
         <translation>RoR Fase Tengah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22635" />
+        <location filename="../artisanlib/main.py" line="22643" />
         <source>Finish Phase RoR</source>
         <translation>Selesaikan Fase RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22636" />
+        <location filename="../artisanlib/main.py" line="22644" />
         <source>Dry Phase Delta BT</source>
         <translation>Delta Fase Kering BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22637" />
+        <location filename="../artisanlib/main.py" line="22645" />
         <source>Mid Phase Delta BT</source>
         <translation>Delta BT Fase Tengah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22638" />
+        <location filename="../artisanlib/main.py" line="22646" />
         <source>Finish Phase Delta BT</source>
         <translation>Selesaikan Fase Delta BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22639" />
+        <location filename="../artisanlib/main.py" line="22647" />
         <source>Finish Phase Rise</source>
         <translation>Selesaikan Fase Kenaikan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22640" />
+        <location filename="../artisanlib/main.py" line="22648" />
         <source>Total RoR</source>
         <translation>Jumlah RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22641" />
+        <location filename="../artisanlib/main.py" line="22649" />
         <source>FCs RoR</source>
         <translation>RoR FC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22642" />
+        <location filename="../artisanlib/main.py" line="22650" />
         <source>MET</source>
         <translation>BERTEMU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22644" />
+        <location filename="../artisanlib/main.py" line="22652" />
         <source>AUC Begin</source>
         <translation>AUC Dimulai</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22645" />
+        <location filename="../artisanlib/main.py" line="22653" />
         <source>AUC Base</source>
         <translation>Pangkalan AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22646" />
+        <location filename="../artisanlib/main.py" line="22654" />
         <source>Dry Phase AUC</source>
         <translation>AUC Fase Kering</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22647" />
+        <location filename="../artisanlib/main.py" line="22655" />
         <source>Mid Phase AUC</source>
         <translation>AUC Fase Pertengahan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22648" />
+        <location filename="../artisanlib/main.py" line="22656" />
         <source>Finish Phase AUC</source>
         <translation>Tahap Akhir AUC</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22650" />
+        <location filename="../artisanlib/main.py" line="22658" />
         <source>Weight Out</source>
         <translation>Berat Badan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22652" />
+        <location filename="../artisanlib/main.py" line="22660" />
         <source>Defects Weight</source>
         <translation>Cacat Berat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22653" />
+        <location filename="../artisanlib/main.py" line="22661" />
         <source>Defect Loss</source>
         <translation>Kerugian Cacat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22654" />
+        <location filename="../artisanlib/main.py" line="22662" />
         <source>Volume In</source>
         <translation>Volume Masuk</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22655" />
+        <location filename="../artisanlib/main.py" line="22663" />
         <source>Volume Out</source>
         <translation>Volume Keluar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22656" />
+        <location filename="../artisanlib/main.py" line="22664" />
         <source>Volume Gain</source>
         <translation type="unfinished">Gain Volume</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22657" />
+        <location filename="../artisanlib/main.py" line="22665" />
         <source>Green Density</source>
         <translation>Kepadatan Hijau</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22658" />
+        <location filename="../artisanlib/main.py" line="22666" />
         <source>Roasted Density</source>
         <translation>Kepadatan Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22659" />
+        <location filename="../artisanlib/main.py" line="22667" />
         <source>Moisture Greens</source>
         <translation>Hijau Kelembapan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22660" />
+        <location filename="../artisanlib/main.py" line="22668" />
         <source>Moisture Roasted</source>
         <translation type="unfinished">Kelembaban matang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22661" />
+        <location filename="../artisanlib/main.py" line="22669" />
         <source>Moisture Loss</source>
         <translation>Hilangnya Kelembapan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22662" />
+        <location filename="../artisanlib/main.py" line="22670" />
         <source>Organic Loss</source>
         <translation>Kerugian Organik</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22663" />
+        <location filename="../artisanlib/main.py" line="22671" />
         <source>Ambient Humidity</source>
         <translation>Kelembaban Sekitar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22664" />
+        <location filename="../artisanlib/main.py" line="22672" />
         <source>Ambient Pressure</source>
         <translation>Tekanan Sekitar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22665" />
+        <location filename="../artisanlib/main.py" line="22673" />
         <source>Ambient Temperature</source>
         <translation>Suhu Sekitar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24094" />
-        <location filename="../artisanlib/main.py" line="22667" />
+        <location filename="../artisanlib/main.py" line="24102" />
+        <location filename="../artisanlib/main.py" line="22675" />
         <source>Roasting Notes</source>
         <translation type="unfinished">Catatan Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24103" />
-        <location filename="../artisanlib/main.py" line="22668" />
+        <location filename="../artisanlib/main.py" line="24111" />
+        <location filename="../artisanlib/main.py" line="22676" />
         <source>Cupping Notes</source>
         <translation type="unfinished">Catatan Bekam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22669" />
+        <location filename="../artisanlib/main.py" line="22677" />
         <source>Heavy FC</source>
         <translation type="unfinished">FC Berat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22670" />
+        <location filename="../artisanlib/main.py" line="22678" />
         <source>Low FC</source>
         <translation type="unfinished">FC Rendah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22671" />
+        <location filename="../artisanlib/main.py" line="22679" />
         <source>Light Cut</source>
         <translation type="unfinished">Potong tipis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22672" />
+        <location filename="../artisanlib/main.py" line="22680" />
         <source>Dark Cut</source>
         <translation type="unfinished">Potong Hitam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22673" />
+        <location filename="../artisanlib/main.py" line="22681" />
         <source>Drops</source>
         <translation type="unfinished">Drop</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22674" />
+        <location filename="../artisanlib/main.py" line="22682" />
         <source>Oily</source>
         <translation type="unfinished">Berminyak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22675" />
+        <location filename="../artisanlib/main.py" line="22683" />
         <source>Uneven</source>
         <translation type="unfinished">Tidak merata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22676" />
+        <location filename="../artisanlib/main.py" line="22684" />
         <source>Tipping</source>
         <translation type="unfinished">Pecah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22677" />
+        <location filename="../artisanlib/main.py" line="22685" />
         <source>Scorching</source>
         <translation type="unfinished">Gosong</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22678" />
+        <location filename="../artisanlib/main.py" line="22686" />
         <source>Divots</source>
         <translation type="unfinished">Divot</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22679" />
+        <location filename="../artisanlib/main.py" line="22687" />
         <source>Mode</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22680" />
+        <location filename="../artisanlib/main.py" line="22688" />
         <source>BTU Batch</source>
         <translation>Batch BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22681" />
+        <location filename="../artisanlib/main.py" line="22689" />
         <source>BTU Batch per green kg</source>
         <translation>BTU Batch per kg hijau</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22682" />
+        <location filename="../artisanlib/main.py" line="22690" />
         <source>CO2 Batch</source>
         <translation>Kelompok CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22683" />
+        <location filename="../artisanlib/main.py" line="22691" />
         <source>BTU Preheat</source>
         <translation>BTU Panaskan terlebih dahulu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22684" />
+        <location filename="../artisanlib/main.py" line="22692" />
         <source>CO2 Preheat</source>
         <translation>CO2 Panaskan terlebih dahulu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22685" />
+        <location filename="../artisanlib/main.py" line="22693" />
         <source>BTU BBP</source>
         <translation>BTU (Base-Base Rate)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22686" />
+        <location filename="../artisanlib/main.py" line="22694" />
         <source>CO2 BBP</source>
         <translation>BBP CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22687" />
+        <location filename="../artisanlib/main.py" line="22695" />
         <source>BTU Cooling</source>
         <translation>Pendinginan BTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22688" />
+        <location filename="../artisanlib/main.py" line="22696" />
         <source>CO2 Cooling</source>
         <translation>Pendinginan CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22689" />
+        <location filename="../artisanlib/main.py" line="22697" />
         <source>BTU Roast</source>
         <translation>BTU Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22690" />
+        <location filename="../artisanlib/main.py" line="22698" />
         <source>BTU Roast per green kg</source>
         <translation>BTU Panggang per kg hijau</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22691" />
+        <location filename="../artisanlib/main.py" line="22699" />
         <source>CO2 Roast</source>
         <translation>Panggang CO2</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22692" />
+        <location filename="../artisanlib/main.py" line="22700" />
         <source>CO2 Batch per green kg</source>
         <translation>Batch CO2 per kg hijau</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22693" />
+        <location filename="../artisanlib/main.py" line="22701" />
         <source>BTU LPG</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22694" />
+        <location filename="../artisanlib/main.py" line="22702" />
         <source>BTU NG</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22695" />
+        <location filename="../artisanlib/main.py" line="22703" />
         <source>BTU ELEC</source>
         <translation>BTU ELEKTRIK</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22696" />
+        <location filename="../artisanlib/main.py" line="22704" />
         <source>Efficiency Batch</source>
         <translation>Kelompok Efisiensi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22697" />
+        <location filename="../artisanlib/main.py" line="22705" />
         <source>Efficiency Roast</source>
         <translation>Efisiensi Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22698" />
+        <location filename="../artisanlib/main.py" line="22706" />
         <source>BBP Begin</source>
         <translation>BBP Mulai</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22701" />
+        <location filename="../artisanlib/main.py" line="22709" />
         <source>BBP Begin to Bottom Time</source>
         <translation>BBP Mulai ke Waktu Terbawah</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22702" />
+        <location filename="../artisanlib/main.py" line="22710" />
         <source>BBP Bottom to CHARGE Time</source>
         <translation>BBP Bawah untuk MENGISI Waktu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22703" />
+        <location filename="../artisanlib/main.py" line="22711" />
         <source>BBP Begin to Bottom RoR</source>
         <translation>BBP Mulai ke Bawah RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22704" />
+        <location filename="../artisanlib/main.py" line="22712" />
         <source>BBP Bottom to CHARGE RoR</source>
         <translation>BBP Bawah untuk MENGISI RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22706" />
+        <location filename="../artisanlib/main.py" line="22714" />
         <source>File Name</source>
         <translation>Nama file</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23587" />
-        <location filename="../artisanlib/main.py" line="23535" />
-        <location filename="../artisanlib/main.py" line="23218" />
+        <location filename="../artisanlib/main.py" line="23595" />
+        <location filename="../artisanlib/main.py" line="23543" />
+        <location filename="../artisanlib/main.py" line="23226" />
         <source>Ranking Report</source>
         <translation type="unfinished">Laporan Peringkat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23501" />
+        <location filename="../artisanlib/main.py" line="23509" />
         <source>Roast Ranking</source>
         <translation>Peringkat Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23755" />
+        <location filename="../artisanlib/main.py" line="23763" />
         <source>AVG</source>
         <translation>Rata-rata</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24109" />
-        <location filename="../artisanlib/main.py" line="24022" />
+        <location filename="../artisanlib/main.py" line="24117" />
+        <location filename="../artisanlib/main.py" line="24030" />
         <source>Roasting Report</source>
         <translation>Laporan Pemanggangan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24023" />
+        <location filename="../artisanlib/main.py" line="24031" />
         <source>Date:</source>
         <translation>Tanggal:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24025" />
+        <location filename="../artisanlib/main.py" line="24033" />
         <source>Beans:</source>
         <translation>Kacang polong:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24027" />
+        <location filename="../artisanlib/main.py" line="24035" />
         <source>Weight:</source>
         <translation>Berat:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24031" />
+        <location filename="../artisanlib/main.py" line="24039" />
         <source>Volume:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24033" />
+        <location filename="../artisanlib/main.py" line="24041" />
         <source>Roaster:</source>
         <translation>pemanggang:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24035" />
+        <location filename="../artisanlib/main.py" line="24043" />
         <source>Operator:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24037" />
+        <location filename="../artisanlib/main.py" line="24045" />
         <source>Organization:</source>
         <translation>Organisasi:</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="11673" />
-        <location filename="../artisanlib/main.py" line="24039" />
+        <location filename="../artisanlib/main.py" line="24047" />
         <source>Cupping:</source>
         <translation>bekam:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24041" />
+        <location filename="../artisanlib/main.py" line="24049" />
         <source>Color:</source>
         <translation>Warna:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24043" />
+        <location filename="../artisanlib/main.py" line="24051" />
         <source>Energy:</source>
         <translation>Energi:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24045" />
+        <location filename="../artisanlib/main.py" line="24053" />
         <source>CO2:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24047" />
+        <location filename="../artisanlib/main.py" line="24055" />
         <source>CHARGE:</source>
         <translation>MENGENAKAN BIAYA:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24049" />
+        <location filename="../artisanlib/main.py" line="24057" />
         <source>Size:</source>
         <translation>Ukuran:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24052" />
+        <location filename="../artisanlib/main.py" line="24060" />
         <source>Density:</source>
         <translation>Kepadatan:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24054" />
+        <location filename="../artisanlib/main.py" line="24062" />
         <source>Moisture:</source>
         <translation>kelembaban:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24056" />
+        <location filename="../artisanlib/main.py" line="24064" />
         <source>Ambient:</source>
         <translation>Sekelilingnya:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24058" />
+        <location filename="../artisanlib/main.py" line="24066" />
         <source>TP:</source>
         <translation>dll:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24060" />
+        <location filename="../artisanlib/main.py" line="24068" />
         <source>DRY:</source>
         <translation>KERING:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24062" />
+        <location filename="../artisanlib/main.py" line="24070" />
         <source>FCs:</source>
         <translation>FC:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24064" />
+        <location filename="../artisanlib/main.py" line="24072" />
         <source>FCe:</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24066" />
+        <location filename="../artisanlib/main.py" line="24074" />
         <source>SCs:</source>
         <translation>SC:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24068" />
+        <location filename="../artisanlib/main.py" line="24076" />
         <source>SCe:</source>
         <translation>SC:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24070" />
+        <location filename="../artisanlib/main.py" line="24078" />
         <source>DROP:</source>
         <translation>MENJATUHKAN:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24072" />
+        <location filename="../artisanlib/main.py" line="24080" />
         <source>COOL:</source>
         <translation>DINGIN:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24074" />
+        <location filename="../artisanlib/main.py" line="24082" />
         <source>MET:</source>
         <translation>BERTEMU:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24076" />
+        <location filename="../artisanlib/main.py" line="24084" />
         <source>CM:</source>
         <translation>cm:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24078" />
+        <location filename="../artisanlib/main.py" line="24086" />
         <source>Drying:</source>
         <translation>Pengeringan:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24080" />
+        <location filename="../artisanlib/main.py" line="24088" />
         <source>Maillard:</source>
         <translation>surat:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24082" />
+        <location filename="../artisanlib/main.py" line="24090" />
         <source>Finishing:</source>
         <translation>Penyelesaian:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24084" />
+        <location filename="../artisanlib/main.py" line="24092" />
         <source>Cooling:</source>
         <translation>Pendinginan:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24086" />
+        <location filename="../artisanlib/main.py" line="24094" />
         <source>Background:</source>
         <translation>Latar belakang:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24088" />
+        <location filename="../artisanlib/main.py" line="24096" />
         <source>Alarms:</source>
         <translation>Alarm:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24090" />
+        <location filename="../artisanlib/main.py" line="24098" />
         <source>RoR:</source>
         <translation>RoRnya:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24092" />
+        <location filename="../artisanlib/main.py" line="24100" />
         <source>AUC:</source>
         <translation>AUK:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24100" />
+        <location filename="../artisanlib/main.py" line="24108" />
         <source>Events</source>
         <translation type="unfinished">Kejadian</translation>
     </message>
@@ -12111,7 +12111,7 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>Menghasilkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24029" />
+        <location filename="../artisanlib/main.py" line="24037" />
         <location filename="../artisanlib/roast_properties.py" line="1816" />
         <location filename="../plus/schedule.py" line="2131" />
         <source>Defects</source>
@@ -12282,12 +12282,12 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <location filename="../artisanlib/canvas.py" line="18164" />
         <location filename="../artisanlib/canvas.py" line="8865" />
         <location filename="../artisanlib/canvas.py" line="8809" />
-        <location filename="../artisanlib/main.py" line="19031" />
-        <location filename="../artisanlib/main.py" line="6066" />
-        <location filename="../artisanlib/main.py" line="6060" />
-        <location filename="../artisanlib/main.py" line="6036" />
-        <location filename="../artisanlib/main.py" line="6012" />
-        <location filename="../artisanlib/main.py" line="6006" />
+        <location filename="../artisanlib/main.py" line="19039" />
+        <location filename="../artisanlib/main.py" line="6068" />
+        <location filename="../artisanlib/main.py" line="6062" />
+        <location filename="../artisanlib/main.py" line="6038" />
+        <location filename="../artisanlib/main.py" line="6014" />
+        <location filename="../artisanlib/main.py" line="6008" />
         <location filename="../artisanlib/main.py" line="3347" />
         <location filename="../artisanlib/main.py" line="3101" />
         <location filename="../artisanlib/main.py" line="3091" />
@@ -12315,12 +12315,12 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <location filename="../artisanlib/canvas.py" line="18160" />
         <location filename="../artisanlib/canvas.py" line="8838" />
         <location filename="../artisanlib/canvas.py" line="8787" />
-        <location filename="../artisanlib/main.py" line="19024" />
-        <location filename="../artisanlib/main.py" line="6063" />
-        <location filename="../artisanlib/main.py" line="6057" />
-        <location filename="../artisanlib/main.py" line="6033" />
-        <location filename="../artisanlib/main.py" line="6015" />
-        <location filename="../artisanlib/main.py" line="6009" />
+        <location filename="../artisanlib/main.py" line="19032" />
+        <location filename="../artisanlib/main.py" line="6065" />
+        <location filename="../artisanlib/main.py" line="6059" />
+        <location filename="../artisanlib/main.py" line="6035" />
+        <location filename="../artisanlib/main.py" line="6017" />
+        <location filename="../artisanlib/main.py" line="6011" />
         <location filename="../artisanlib/main.py" line="3346" />
         <location filename="../artisanlib/main.py" line="3096" />
         <location filename="../artisanlib/main.py" line="3086" />
@@ -12387,10 +12387,10 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>ISI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8146" />
-        <location filename="../artisanlib/main.py" line="8140" />
-        <location filename="../artisanlib/main.py" line="7973" />
-        <location filename="../artisanlib/main.py" line="7941" />
+        <location filename="../artisanlib/main.py" line="8154" />
+        <location filename="../artisanlib/main.py" line="8148" />
+        <location filename="../artisanlib/main.py" line="7981" />
+        <location filename="../artisanlib/main.py" line="7949" />
         <location filename="../artisanlib/main.py" line="3474" />
         <location filename="../artisanlib/statistics.py" line="111" />
         <location filename="../artisanlib/events.py" line="656" />
@@ -12402,11 +12402,11 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="953" />
         <location filename="../artisanlib/devices.py" line="1227" />
-        <location filename="../artisanlib/main.py" line="8147" />
-        <location filename="../artisanlib/main.py" line="8033" />
-        <location filename="../artisanlib/main.py" line="8031" />
-        <location filename="../artisanlib/main.py" line="8019" />
-        <location filename="../artisanlib/main.py" line="7998" />
+        <location filename="../artisanlib/main.py" line="8155" />
+        <location filename="../artisanlib/main.py" line="8041" />
+        <location filename="../artisanlib/main.py" line="8039" />
+        <location filename="../artisanlib/main.py" line="8027" />
+        <location filename="../artisanlib/main.py" line="8006" />
         <location filename="../artisanlib/main.py" line="3492" />
         <location filename="../artisanlib/background.py" line="118" />
         <location filename="../artisanlib/ports.py" line="1532" />
@@ -12417,14 +12417,14 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
     <message>
         <location filename="../artisanlib/canvas.py" line="954" />
         <location filename="../artisanlib/devices.py" line="1228" />
-        <location filename="../artisanlib/main.py" line="8148" />
+        <location filename="../artisanlib/main.py" line="8156" />
+        <location filename="../artisanlib/main.py" line="8119" />
+        <location filename="../artisanlib/main.py" line="8115" />
         <location filename="../artisanlib/main.py" line="8111" />
-        <location filename="../artisanlib/main.py" line="8107" />
-        <location filename="../artisanlib/main.py" line="8103" />
-        <location filename="../artisanlib/main.py" line="8084" />
-        <location filename="../artisanlib/main.py" line="8068" />
-        <location filename="../artisanlib/main.py" line="7918" />
-        <location filename="../artisanlib/main.py" line="7909" />
+        <location filename="../artisanlib/main.py" line="8092" />
+        <location filename="../artisanlib/main.py" line="8076" />
+        <location filename="../artisanlib/main.py" line="7926" />
+        <location filename="../artisanlib/main.py" line="7917" />
         <location filename="../artisanlib/main.py" line="3510" />
         <location filename="../artisanlib/background.py" line="119" />
         <location filename="../artisanlib/ports.py" line="1534" />
@@ -12494,9 +12494,9 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>/min</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/main.py" line="26837" />
-        <location filename="../artisanlib/main.py" line="26836" />
+        <location filename="../artisanlib/main.py" line="26846" />
+        <location filename="../artisanlib/main.py" line="26845" />
+        <location filename="../artisanlib/main.py" line="26844" />
         <location filename="../artisanlib/ports.py" line="1228" />
         <location filename="../artisanlib/ports.py" line="735" />
         <location filename="../artisanlib/events.py" line="1545" />
@@ -12505,9 +12505,9 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation type="unfinished">HIDUP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23503" />
-        <location filename="../artisanlib/main.py" line="22134" />
-        <location filename="../artisanlib/main.py" line="6048" />
+        <location filename="../artisanlib/main.py" line="23511" />
+        <location filename="../artisanlib/main.py" line="22142" />
+        <location filename="../artisanlib/main.py" line="6050" />
         <location filename="../artisanlib/statistics.py" line="211" />
         <location filename="../artisanlib/dashboard.py" line="315" />
         <location filename="../artisanlib/roast_properties.py" line="836" />
@@ -12526,7 +12526,7 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>Fotovoltaik</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8372" />
+        <location filename="../artisanlib/main.py" line="8380" />
         <location filename="../artisanlib/main.py" line="3790" />
         <location filename="../artisanlib/ports.py" line="1137" />
         <location filename="../artisanlib/ports.py" line="645" />
@@ -12565,7 +12565,7 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation type="unfinished">Negatif</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6121" />
+        <location filename="../artisanlib/main.py" line="6123" />
         <location filename="../artisanlib/pid_dialogs.py" line="505" />
         <location filename="../artisanlib/pid_dialogs.py" line="364" />
         <source>Slider</source>
@@ -12986,7 +12986,7 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>Anotasi Tumpang-tindih yang Diizinkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6018" />
+        <location filename="../artisanlib/main.py" line="6020" />
         <location filename="../artisanlib/events.py" line="345" />
         <source>Markers</source>
         <translation type="unfinished">Penanda</translation>
@@ -13021,9 +13021,9 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation type="unfinished">Ukuran</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26862" />
-        <location filename="../artisanlib/main.py" line="26861" />
-        <location filename="../artisanlib/main.py" line="26857" />
+        <location filename="../artisanlib/main.py" line="26870" />
+        <location filename="../artisanlib/main.py" line="26869" />
+        <location filename="../artisanlib/main.py" line="26865" />
         <location filename="../artisanlib/events.py" line="1607" />
         <location filename="../artisanlib/events.py" line="618" />
         <location filename="../artisanlib/events.py" line="606" />
@@ -13058,9 +13058,9 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>arus:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6124" />
-        <location filename="../artisanlib/main.py" line="6118" />
-        <location filename="../artisanlib/main.py" line="6115" />
+        <location filename="../artisanlib/main.py" line="6126" />
+        <location filename="../artisanlib/main.py" line="6120" />
+        <location filename="../artisanlib/main.py" line="6117" />
         <location filename="../artisanlib/roast_properties.py" line="3074" />
         <location filename="../artisanlib/ports.py" line="1527" />
         <location filename="../artisanlib/events.py" line="1147" />
@@ -13125,9 +13125,9 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation type="unfinished">Gugus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26838" />
-        <location filename="../artisanlib/main.py" line="26837" />
-        <location filename="../artisanlib/main.py" line="26835" />
+        <location filename="../artisanlib/main.py" line="26846" />
+        <location filename="../artisanlib/main.py" line="26845" />
+        <location filename="../artisanlib/main.py" line="26843" />
         <location filename="../artisanlib/ports.py" line="1224" />
         <location filename="../artisanlib/ports.py" line="731" />
         <location filename="../artisanlib/events.py" line="1568" />
@@ -13140,16 +13140,16 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation type="unfinished">RESET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12949" />
-        <location filename="../artisanlib/main.py" line="12512" />
-        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/main.py" line="12957" />
+        <location filename="../artisanlib/main.py" line="12520" />
+        <location filename="../artisanlib/main.py" line="6132" />
         <location filename="../artisanlib/events.py" line="3374" />
         <location filename="../artisanlib/events.py" line="3355" />
         <source>Event button</source>
         <translation>Tombol acara</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6130" />
+        <location filename="../artisanlib/main.py" line="6132" />
         <location filename="../artisanlib/events.py" line="3374" />
         <location filename="../artisanlib/events.py" line="3355" />
         <source>its text</source>
@@ -13193,7 +13193,7 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>DB #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7332" />
+        <location filename="../artisanlib/main.py" line="7340" />
         <location filename="../artisanlib/curves.py" line="1134" />
         <location filename="../artisanlib/ports.py" line="1046" />
         <location filename="../artisanlib/ports.py" line="271" />
@@ -13651,7 +13651,7 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation>(mm: dd)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7333" />
+        <location filename="../artisanlib/main.py" line="7341" />
         <location filename="../artisanlib/roast_properties.py" line="3117" />
         <source>Duration</source>
         <translation>Durasi</translation>
@@ -13716,7 +13716,7 @@ Pintasan Keyboard harus dinonaktifkan (ENTER)</translation>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5856" />
+        <location filename="../artisanlib/main.py" line="5858" />
         <location filename="../artisanlib/roast_properties.py" line="4342" />
         <source>Heating</source>
         <translation>Pemanasan</translation>
@@ -14232,9 +14232,9 @@ Lebih sedikit node: kurva lebih sederhana tetapi mungkin kehilangan detail</tran
     <message>
         <location filename="../artisanlib/canvas.py" line="15924" />
         <location filename="../artisanlib/canvas.py" line="15911" />
-        <location filename="../artisanlib/main.py" line="7823" />
-        <location filename="../artisanlib/main.py" line="6942" />
-        <location filename="../artisanlib/main.py" line="6940" />
+        <location filename="../artisanlib/main.py" line="7831" />
+        <location filename="../artisanlib/main.py" line="6947" />
+        <location filename="../artisanlib/main.py" line="6945" />
         <location filename="../artisanlib/main.py" line="3519" />
         <source>AUC</source>
         <translation />
@@ -14244,444 +14244,444 @@ Lebih sedikit node: kurva lebih sederhana tetapi mungkin kehilangan detail</tran
         <location filename="../artisanlib/canvas.py" line="2421" />
         <location filename="../artisanlib/devices.py" line="3659" />
         <location filename="../artisanlib/devices.py" line="3645" />
-        <location filename="../artisanlib/main.py" line="6121" />
-        <location filename="../artisanlib/main.py" line="6115" />
-        <location filename="../artisanlib/main.py" line="6106" />
-        <location filename="../artisanlib/main.py" line="6099" />
-        <location filename="../artisanlib/main.py" line="6073" />
-        <location filename="../artisanlib/main.py" line="6040" />
-        <location filename="../artisanlib/main.py" line="6037" />
+        <location filename="../artisanlib/main.py" line="6123" />
+        <location filename="../artisanlib/main.py" line="6117" />
+        <location filename="../artisanlib/main.py" line="6108" />
+        <location filename="../artisanlib/main.py" line="6101" />
+        <location filename="../artisanlib/main.py" line="6075" />
+        <location filename="../artisanlib/main.py" line="6042" />
+        <location filename="../artisanlib/main.py" line="6039" />
+        <location filename="../artisanlib/main.py" line="6038" />
         <location filename="../artisanlib/main.py" line="6036" />
-        <location filename="../artisanlib/main.py" line="6034" />
+        <location filename="../artisanlib/main.py" line="6035" />
         <location filename="../artisanlib/main.py" line="6033" />
-        <location filename="../artisanlib/main.py" line="6031" />
-        <location filename="../artisanlib/main.py" line="6028" />
-        <location filename="../artisanlib/main.py" line="6025" />
-        <location filename="../artisanlib/main.py" line="6022" />
-        <location filename="../artisanlib/main.py" line="6019" />
-        <location filename="../artisanlib/main.py" line="6016" />
-        <location filename="../artisanlib/main.py" line="6013" />
-        <location filename="../artisanlib/main.py" line="6010" />
-        <location filename="../artisanlib/main.py" line="6007" />
+        <location filename="../artisanlib/main.py" line="6030" />
+        <location filename="../artisanlib/main.py" line="6027" />
+        <location filename="../artisanlib/main.py" line="6024" />
+        <location filename="../artisanlib/main.py" line="6021" />
+        <location filename="../artisanlib/main.py" line="6018" />
+        <location filename="../artisanlib/main.py" line="6015" />
+        <location filename="../artisanlib/main.py" line="6012" />
+        <location filename="../artisanlib/main.py" line="6009" />
         <source>Background</source>
         <translation>Latar belakang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6124" />
-        <location filename="../artisanlib/main.py" line="6021" />
+        <location filename="../artisanlib/main.py" line="6126" />
+        <location filename="../artisanlib/main.py" line="6023" />
         <source>Text</source>
         <translation type="unfinished">Teks</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6024" />
+        <location filename="../artisanlib/main.py" line="6026" />
         <source>Time Guide</source>
         <translation type="unfinished">Pandu Waktu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6027" />
+        <location filename="../artisanlib/main.py" line="6029" />
         <source>Background ET</source>
         <translation>Latar belakang ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6030" />
+        <location filename="../artisanlib/main.py" line="6032" />
         <source>Background BT</source>
         <translation>Latar Belakang BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6039" />
+        <location filename="../artisanlib/main.py" line="6041" />
         <source>Background Extra</source>
         <translation>Latar Belakang Ekstra</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6042" />
+        <location filename="../artisanlib/main.py" line="6044" />
         <source>X Label</source>
         <translation type="unfinished">Label X</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6049" />
-        <location filename="../artisanlib/main.py" line="6046" />
-        <location filename="../artisanlib/main.py" line="6043" />
+        <location filename="../artisanlib/main.py" line="6051" />
+        <location filename="../artisanlib/main.py" line="6048" />
+        <location filename="../artisanlib/main.py" line="6045" />
         <source>Canvas</source>
         <translation type="unfinished">Kanvas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6045" />
+        <location filename="../artisanlib/main.py" line="6047" />
         <source>Y Label</source>
         <translation type="unfinished">Label Y</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6051" />
+        <location filename="../artisanlib/main.py" line="6053" />
         <source>SpecialEventText</source>
         <translation>TeksAcara Khusus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6052" />
+        <location filename="../artisanlib/main.py" line="6054" />
         <source>SpecialEventBox</source>
         <translation>Kotak Acara Khusus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6054" />
+        <location filename="../artisanlib/main.py" line="6056" />
         <source>Bg SpecialEventText</source>
         <translation>TeksAcara Khusus Bg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6055" />
+        <location filename="../artisanlib/main.py" line="6057" />
         <source>Bg SpecialEventBox</source>
         <translation>Bg Kotak Acara Khusus</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="3660" />
         <location filename="../artisanlib/devices.py" line="3646" />
-        <location filename="../artisanlib/main.py" line="6118" />
-        <location filename="../artisanlib/main.py" line="6109" />
-        <location filename="../artisanlib/main.py" line="6102" />
-        <location filename="../artisanlib/main.py" line="6067" />
-        <location filename="../artisanlib/main.py" line="6064" />
-        <location filename="../artisanlib/main.py" line="6061" />
-        <location filename="../artisanlib/main.py" line="6058" />
+        <location filename="../artisanlib/main.py" line="6120" />
+        <location filename="../artisanlib/main.py" line="6111" />
+        <location filename="../artisanlib/main.py" line="6104" />
+        <location filename="../artisanlib/main.py" line="6069" />
+        <location filename="../artisanlib/main.py" line="6066" />
+        <location filename="../artisanlib/main.py" line="6063" />
+        <location filename="../artisanlib/main.py" line="6060" />
         <source>Legend bkgnd</source>
         <translation type="unfinished">Latar Legend</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6069" />
+        <location filename="../artisanlib/main.py" line="6071" />
         <source>MET Text</source>
         <translation type="unfinished">Teks MET</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="6074" />
         <location filename="../artisanlib/main.py" line="6072" />
-        <location filename="../artisanlib/main.py" line="6070" />
         <source>MET Box</source>
         <translation type="unfinished">Kotak MET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6076" />
+        <location filename="../artisanlib/main.py" line="6078" />
         <source>Timer LCD Digits</source>
         <translation>Digit LCD Pengatur Waktu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6077" />
+        <location filename="../artisanlib/main.py" line="6079" />
         <source>Timer LCD Background</source>
         <translation>Latar Belakang LCD Timer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6085" />
-        <location filename="../artisanlib/main.py" line="6079" />
+        <location filename="../artisanlib/main.py" line="6087" />
+        <location filename="../artisanlib/main.py" line="6081" />
         <source>ET LCD Digits</source>
         <translation>Digit LCD ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6086" />
-        <location filename="../artisanlib/main.py" line="6080" />
+        <location filename="../artisanlib/main.py" line="6088" />
+        <location filename="../artisanlib/main.py" line="6082" />
         <source>ET LCD Background</source>
         <translation>Latar Belakang LCD ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6088" />
-        <location filename="../artisanlib/main.py" line="6082" />
+        <location filename="../artisanlib/main.py" line="6090" />
+        <location filename="../artisanlib/main.py" line="6084" />
         <source>BT LCD Digits</source>
         <translation>Digit LCD BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6089" />
-        <location filename="../artisanlib/main.py" line="6083" />
+        <location filename="../artisanlib/main.py" line="6091" />
+        <location filename="../artisanlib/main.py" line="6085" />
         <source>BT LCD Background</source>
         <translation>Latar Belakang LCD BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6091" />
+        <location filename="../artisanlib/main.py" line="6093" />
         <source>Extra/PID LCD Digits</source>
         <translation>Digit LCD Ekstra / PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6092" />
+        <location filename="../artisanlib/main.py" line="6094" />
         <source>Extra/PID LCD Background</source>
         <translation>Latar Belakang LCD Ekstra / PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6944" />
+        <location filename="../artisanlib/main.py" line="6949" />
         <source>AUC FCs</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="17448" />
-        <location filename="../artisanlib/main.py" line="27540" />
-        <location filename="../artisanlib/main.py" line="7310" />
+        <location filename="../artisanlib/main.py" line="27548" />
+        <location filename="../artisanlib/main.py" line="7318" />
         <source>ln()</source>
         <translation>ln ()</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27538" />
-        <location filename="../artisanlib/main.py" line="27536" />
-        <location filename="../artisanlib/main.py" line="7313" />
-        <location filename="../artisanlib/main.py" line="7312" />
+        <location filename="../artisanlib/main.py" line="27546" />
+        <location filename="../artisanlib/main.py" line="27544" />
+        <location filename="../artisanlib/main.py" line="7321" />
+        <location filename="../artisanlib/main.py" line="7320" />
         <source>x</source>
         <translation type="unfinished">x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27534" />
-        <location filename="../artisanlib/main.py" line="27485" />
-        <location filename="../artisanlib/main.py" line="7314" />
+        <location filename="../artisanlib/main.py" line="27542" />
+        <location filename="../artisanlib/main.py" line="27493" />
+        <location filename="../artisanlib/main.py" line="7322" />
         <source>Bkgnd</source>
         <translation>Kembali ke atas</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="7333" />
+        <location filename="../artisanlib/main.py" line="7329" />
         <location filename="../artisanlib/main.py" line="7325" />
-        <location filename="../artisanlib/main.py" line="7321" />
-        <location filename="../artisanlib/main.py" line="7317" />
         <source>On</source>
         <translation>Pada</translation>
     </message>
     <message>
+        <location filename="../artisanlib/main.py" line="7335" />
+        <location filename="../artisanlib/main.py" line="7331" />
         <location filename="../artisanlib/main.py" line="7327" />
-        <location filename="../artisanlib/main.py" line="7323" />
-        <location filename="../artisanlib/main.py" line="7319" />
         <source>Off</source>
         <translation>Mati</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7334" />
+        <location filename="../artisanlib/main.py" line="7342" />
         <source>Max Delta</source>
         <translation>Delta Maks</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7335" />
+        <location filename="../artisanlib/main.py" line="7343" />
         <source>Swing</source>
         <translation>Ayunan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7336" />
+        <location filename="../artisanlib/main.py" line="7344" />
         <source>ABC/secs</source>
         <translation>ABC / dtk</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7347" />
+        <location filename="../artisanlib/main.py" line="7355" />
         <source>Segment Analysis (rise, crash and flick)</source>
         <translation>Analisis Segmen (naik, turun, dan jentik)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7352" />
+        <location filename="../artisanlib/main.py" line="7360" />
         <source>Background Align</source>
         <translation>Perataan Latar Belakang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7366" />
+        <location filename="../artisanlib/main.py" line="7374" />
         <source>Curve Fit</source>
         <translation>Kesesuaian Kurva</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7367" />
+        <location filename="../artisanlib/main.py" line="7375" />
         <source>Samples Threshold</source>
         <translation>Ambang Sampel</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7367" />
+        <location filename="../artisanlib/main.py" line="7375" />
         <source>Delta Threshold</source>
         <translation>Ambang Delta</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7368" />
+        <location filename="../artisanlib/main.py" line="7376" />
         <source>Sample rate (secs)</source>
         <translation>Rasio sampel (detik)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7368" />
+        <location filename="../artisanlib/main.py" line="7376" />
         <source>Smooth Curves/Spikes</source>
         <translation>Kurva / Paku Halus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7369" />
+        <location filename="../artisanlib/main.py" line="7377" />
         <source>Delta Span/Smoothing</source>
         <translation>Rentang Delta / Penghalusan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7369" />
+        <location filename="../artisanlib/main.py" line="7377" />
         <source>Polyfit/Optimal Smoothing</source>
         <translation>Polifit/Perataan Optimal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7370" />
+        <location filename="../artisanlib/main.py" line="7378" />
         <source>Fit RoRoR (C/min/min)</source>
         <translation>Cocok RoRoR (C / mnt / mnt)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7370" />
+        <location filename="../artisanlib/main.py" line="7378" />
         <source>Actual RoR at FCs</source>
         <translation>RoR aktual di FCs</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7908" />
+        <location filename="../artisanlib/main.py" line="7916" />
         <source>ALL FINISHING MODE</source>
         <translation>SEMUA MODE PENYELESAIAN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8073" />
-        <location filename="../artisanlib/main.py" line="7927" />
+        <location filename="../artisanlib/main.py" line="8081" />
+        <location filename="../artisanlib/main.py" line="7935" />
         <source>DEV%</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="8143" />
-        <location filename="../artisanlib/main.py" line="7959" />
+        <location filename="../artisanlib/main.py" line="8151" />
+        <location filename="../artisanlib/main.py" line="7967" />
         <source>DRY%</source>
-        <translation />
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="8102" />
-        <location filename="../artisanlib/main.py" line="8101" />
-        <location filename="../artisanlib/main.py" line="8067" />
-        <location filename="../artisanlib/main.py" line="8066" />
-        <location filename="../artisanlib/main.py" line="7997" />
-        <source>TIME MODE</source>
-        <translation>MODE WAKTU</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="8106" />
-        <location filename="../artisanlib/main.py" line="8105" />
-        <location filename="../artisanlib/main.py" line="8072" />
-        <location filename="../artisanlib/main.py" line="8071" />
-        <location filename="../artisanlib/main.py" line="8001" />
-        <source>PERCENTAGE MODE</source>
-        <translation>MODE PERSENTASE</translation>
-    </message>
-    <message>
-        <location filename="../artisanlib/main.py" line="8010" />
-        <source>RAMP%</source>
         <translation />
     </message>
     <message>
         <location filename="../artisanlib/main.py" line="8110" />
         <location filename="../artisanlib/main.py" line="8109" />
-        <location filename="../artisanlib/main.py" line="8083" />
-        <location filename="../artisanlib/main.py" line="8082" />
-        <location filename="../artisanlib/main.py" line="8013" />
+        <location filename="../artisanlib/main.py" line="8075" />
+        <location filename="../artisanlib/main.py" line="8074" />
+        <location filename="../artisanlib/main.py" line="8005" />
+        <source>TIME MODE</source>
+        <translation>MODE WAKTU</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="8114" />
+        <location filename="../artisanlib/main.py" line="8113" />
+        <location filename="../artisanlib/main.py" line="8080" />
+        <location filename="../artisanlib/main.py" line="8079" />
+        <location filename="../artisanlib/main.py" line="8009" />
+        <source>PERCENTAGE MODE</source>
+        <translation>MODE PERSENTASE</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="8018" />
+        <source>RAMP%</source>
+        <translation />
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="8118" />
+        <location filename="../artisanlib/main.py" line="8117" />
+        <location filename="../artisanlib/main.py" line="8091" />
+        <location filename="../artisanlib/main.py" line="8090" />
+        <location filename="../artisanlib/main.py" line="8021" />
         <source>TEMP MODE</source>
         <translation>MODE TEMP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23921" />
+        <location filename="../artisanlib/main.py" line="23929" />
         <source>/m</source>
         <translation>/M</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23937" />
+        <location filename="../artisanlib/main.py" line="23945" />
         <source>greens</source>
         <translation>Hijau</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23941" />
+        <location filename="../artisanlib/main.py" line="23949" />
         <source>roasted</source>
         <translation>matang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26853" />
-        <location filename="../artisanlib/main.py" line="26840" />
-        <location filename="../artisanlib/main.py" line="26839" />
+        <location filename="../artisanlib/main.py" line="26861" />
+        <location filename="../artisanlib/main.py" line="26848" />
+        <location filename="../artisanlib/main.py" line="26847" />
         <source>AUTO</source>
         <translation>OTOMATIS</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26853" />
-        <location filename="../artisanlib/main.py" line="26852" />
-        <location filename="../artisanlib/main.py" line="26840" />
+        <location filename="../artisanlib/main.py" line="26861" />
+        <location filename="../artisanlib/main.py" line="26860" />
+        <location filename="../artisanlib/main.py" line="26848" />
         <source>MANUAL</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26841" />
+        <location filename="../artisanlib/main.py" line="26849" />
         <source>FLAP</source>
         <translation>TUTUP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26855" />
-        <location filename="../artisanlib/main.py" line="26843" />
-        <location filename="../artisanlib/main.py" line="26842" />
+        <location filename="../artisanlib/main.py" line="26863" />
+        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26850" />
         <source>CLOSE</source>
         <translation>MENUTUP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26855" />
-        <location filename="../artisanlib/main.py" line="26854" />
-        <location filename="../artisanlib/main.py" line="26843" />
+        <location filename="../artisanlib/main.py" line="26863" />
+        <location filename="../artisanlib/main.py" line="26862" />
+        <location filename="../artisanlib/main.py" line="26851" />
         <source>OPEN</source>
         <translation>MEMBUKA</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26844" />
+        <location filename="../artisanlib/main.py" line="26852" />
         <source>CONTROL</source>
         <translation type="unfinished">KONTROL</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26845" />
+        <location filename="../artisanlib/main.py" line="26853" />
         <source>DISCHARGE</source>
         <translation>MEMULANGKAN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26847" />
+        <location filename="../artisanlib/main.py" line="26855" />
         <source>HEATING</source>
         <translation>PEMANASAN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26848" />
+        <location filename="../artisanlib/main.py" line="26856" />
         <source>STIRRER</source>
         <translation>PENGADU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26849" />
+        <location filename="../artisanlib/main.py" line="26857" />
         <source>FILL</source>
         <translation>MENGISI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26851" />
+        <location filename="../artisanlib/main.py" line="26859" />
         <source>COOLING</source>
         <translation>PENDINGINAN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26862" />
-        <location filename="../artisanlib/main.py" line="26857" />
-        <location filename="../artisanlib/main.py" line="26856" />
+        <location filename="../artisanlib/main.py" line="26870" />
+        <location filename="../artisanlib/main.py" line="26865" />
+        <location filename="../artisanlib/main.py" line="26864" />
         <source>STOP</source>
         <translation>BERHENTI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26860" />
+        <location filename="../artisanlib/main.py" line="26868" />
         <source>RELEASE</source>
         <translation>MELEPASKAN</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27527" />
+        <location filename="../artisanlib/main.py" line="27535" />
         <source>Fit</source>
         <comment>Curve Fit Type</comment>
         <translation>Bugar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27528" />
+        <location filename="../artisanlib/main.py" line="27536" />
         <source>RMSE BT</source>
         <translation>RMSEBT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27529" />
+        <location filename="../artisanlib/main.py" line="27537" />
         <source>MSE BT</source>
         <translation>UMK BT</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="15924" />
         <location filename="../artisanlib/canvas.py" line="15913" />
-        <location filename="../artisanlib/main.py" line="27530" />
+        <location filename="../artisanlib/main.py" line="27538" />
         <source>RoR</source>
         <translation />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27530" />
+        <location filename="../artisanlib/main.py" line="27538" />
         <source>@FCs</source>
         <translation>@Fc</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27531" />
+        <location filename="../artisanlib/main.py" line="27539" />
         <source>Max+/Max- RoR</source>
         <translation>Max + / Max- RoR</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27541" />
+        <location filename="../artisanlib/main.py" line="27549" />
         <source>Curve Fit Analysis</source>
         <translation>Analisis Kesesuaian Kurva</translation>
     </message>
@@ -15303,13 +15303,13 @@ Lebih sedikit node: kurva lebih sederhana tetapi mungkin kehilangan detail</tran
         <translation>Rencana</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4082" />
+        <location filename="../artisanlib/main.py" line="4086" />
         <location filename="../artisanlib/pid_dialogs.py" line="807" />
         <source>Config</source>
         <translation>Konfig</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4070" />
+        <location filename="../artisanlib/main.py" line="4074" />
         <location filename="../artisanlib/main.py" line="2329" />
         <location filename="../artisanlib/dashboard.py" line="314" />
         <source>Roast</source>
@@ -15364,7 +15364,7 @@ Lebih sedikit node: kurva lebih sederhana tetapi mungkin kehilangan detail</tran
         <translation>LCD Skala</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5451" />
+        <location filename="../artisanlib/main.py" line="5453" />
         <location filename="../artisanlib/main.py" line="2040" />
         <source>New</source>
         <translation>Baru</translation>
@@ -15648,25 +15648,25 @@ Lebih sedikit node: kurva lebih sederhana tetapi mungkin kehilangan detail</tran
         <translation>Bahasa</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4272" />
+        <location filename="../artisanlib/main.py" line="4276" />
         <location filename="../artisanlib/main.py" line="2540" />
         <source>Mode</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4266" />
+        <location filename="../artisanlib/main.py" line="4270" />
         <location filename="../artisanlib/main.py" line="2541" />
         <source>Production</source>
         <translation>Produksi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4270" />
+        <location filename="../artisanlib/main.py" line="4274" />
         <location filename="../artisanlib/main.py" line="2547" />
         <source>Standard</source>
         <translation type="unfinished">Standar</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4268" />
+        <location filename="../artisanlib/main.py" line="4272" />
         <location filename="../artisanlib/main.py" line="2553" />
         <source>Expert</source>
         <translation>Pakar</translation>
@@ -15824,43 +15824,43 @@ Lebih sedikit node: kurva lebih sederhana tetapi mungkin kehilangan detail</tran
         <translation>Setelan pabrik</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4034" />
+        <location filename="../artisanlib/main.py" line="4038" />
         <source>File</source>
         <translation>Berkas</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4063" />
+        <location filename="../artisanlib/main.py" line="4067" />
         <source>Edit</source>
         <translation>Sunting</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4120" />
+        <location filename="../artisanlib/main.py" line="4124" />
         <source>Tools</source>
         <translation>Perlengkapan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4139" />
+        <location filename="../artisanlib/main.py" line="4143" />
         <source>View</source>
         <translation>Tampilan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4174" />
+        <location filename="../artisanlib/main.py" line="4178" />
         <source>Help</source>
         <translation>Bantuan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5956" />
+        <location filename="../artisanlib/main.py" line="5958" />
         <source>Load Theme...</source>
         <translation>Isi Tema...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5960" />
+        <location filename="../artisanlib/main.py" line="5962" />
         <source>Save Theme...</source>
         <translation>Simpan Tema...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="24807" />
-        <location filename="../artisanlib/main.py" line="24806" />
+        <location filename="../artisanlib/main.py" line="24815" />
+        <location filename="../artisanlib/main.py" line="24814" />
         <source>Machine Name</source>
         <translation>Nama Mesin</translation>
     </message>
@@ -15979,7 +15979,7 @@ Ini akan menimpa beberapa properti pemanggangan.</translation>
         <location filename="../artisanlib/canvas.py" line="13067" />
         <location filename="../artisanlib/canvas.py" line="13052" />
         <location filename="../artisanlib/canvas.py" line="13033" />
-        <location filename="../artisanlib/main.py" line="4302" />
+        <location filename="../artisanlib/main.py" line="4306" />
         <location filename="../artisanlib/mqttport.py" line="101" />
         <location filename="../artisanlib/comm.py" line="1871" />
         <location filename="../artisanlib/comm.py" line="1126" />
@@ -15997,7 +15997,7 @@ Ini akan menimpa beberapa properti pemanggangan.</translation>
         <location filename="../artisanlib/canvas.py" line="13068" />
         <location filename="../artisanlib/canvas.py" line="13053" />
         <location filename="../artisanlib/canvas.py" line="13034" />
-        <location filename="../artisanlib/main.py" line="4309" />
+        <location filename="../artisanlib/main.py" line="4313" />
         <location filename="../artisanlib/mqttport.py" line="129" />
         <location filename="../artisanlib/comm.py" line="1872" />
         <location filename="../artisanlib/comm.py" line="1127" />
@@ -16008,11 +16008,11 @@ Ini akan menimpa beberapa properti pemanggangan.</translation>
         <translation>{} terputus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27968" />
-        <location filename="../artisanlib/main.py" line="15672" />
-        <location filename="../artisanlib/main.py" line="14743" />
-        <location filename="../artisanlib/main.py" line="14719" />
-        <location filename="../artisanlib/main.py" line="13850" />
+        <location filename="../artisanlib/main.py" line="27976" />
+        <location filename="../artisanlib/main.py" line="15680" />
+        <location filename="../artisanlib/main.py" line="14751" />
+        <location filename="../artisanlib/main.py" line="14727" />
+        <location filename="../artisanlib/main.py" line="13858" />
         <location filename="../artisanlib/comparator.py" line="2074" />
         <source>Invalid artisan format</source>
         <translation>Format tukang tidak valid</translation>
@@ -16577,7 +16577,7 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Bantuan Pemutaran disetel AKTIF pada {0} detik</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12616" />
+        <location filename="../artisanlib/main.py" line="12624" />
         <location filename="../artisanlib/background.py" line="899" />
         <source>Load Background Roast Template</source>
         <translation>Muat Latar Belakang Templat Panggang</translation>
@@ -16653,7 +16653,7 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
     </message>
     <message>
         <location filename="../artisanlib/dialogs.py" line="1588" />
-        <location filename="../artisanlib/platformdlg.py" line="114" />
+        <location filename="../artisanlib/platformdlg.py" line="118" />
         <source>unoffical build</source>
         <translation>build tidak resmi</translation>
     </message>
@@ -16668,12 +16668,12 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Muat templat pemanggangan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="281" />
+        <location filename="../artisanlib/modbusport.py" line="280" />
         <source>MODBUS disconnected</source>
         <translation>MODBUS terputus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/modbusport.py" line="379" />
+        <location filename="../artisanlib/modbusport.py" line="378" />
         <source>Connected via MODBUS</source>
         <translation>Terhubung melalui MODBUS</translation>
     </message>
@@ -16804,13 +16804,13 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Interval pengambilan sampel yang ketat dapat menyebabkan ketidakstabilan pada beberapa mesin. Kami menyarankan minimal 1s.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27774" />
+        <location filename="../artisanlib/main.py" line="27782" />
         <location filename="../artisanlib/curves.py" line="1888" />
         <source>Incompatible variables found in {}</source>
         <translation>Variabel yang tidak kompatibel ditemukan di {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27775" />
+        <location filename="../artisanlib/main.py" line="27783" />
         <location filename="../artisanlib/curves.py" line="1889" />
         <source>Assignment problem</source>
         <translation>Masalah penugasan</translation>
@@ -16856,8 +16856,8 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Koneksi S7 gagal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5827" />
-        <location filename="../artisanlib/main.py" line="5632" />
+        <location filename="../artisanlib/main.py" line="5829" />
+        <location filename="../artisanlib/main.py" line="5634" />
         <location filename="../artisanlib/dialogs.py" line="671" />
         <source>Warning</source>
         <translation>Peringatan</translation>
@@ -16868,7 +16868,7 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Informasi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5804" />
+        <location filename="../artisanlib/main.py" line="5806" />
         <location filename="../artisanlib/dialogs.py" line="1136" />
         <source>Port Configuration</source>
         <translation>Konfigurasi Pelabuhan</translation>
@@ -16879,7 +16879,7 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Pelabuhan Umum</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12621" />
+        <location filename="../artisanlib/main.py" line="12629" />
         <location filename="../artisanlib/alarms.py" line="702" />
         <source>Load Alarms</source>
         <translation>Muat Alarm</translation>
@@ -16906,27 +16906,27 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Profil buka URL: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26458" />
-        <location filename="../artisanlib/main.py" line="26451" />
-        <location filename="../artisanlib/main.py" line="26445" />
-        <location filename="../artisanlib/main.py" line="26439" />
-        <location filename="../artisanlib/main.py" line="26433" />
-        <location filename="../artisanlib/main.py" line="26427" />
-        <location filename="../artisanlib/main.py" line="26421" />
-        <location filename="../artisanlib/main.py" line="26415" />
-        <location filename="../artisanlib/main.py" line="26409" />
-        <location filename="../artisanlib/main.py" line="26403" />
-        <location filename="../artisanlib/main.py" line="26397" />
-        <location filename="../artisanlib/main.py" line="26391" />
-        <location filename="../artisanlib/main.py" line="26385" />
-        <location filename="../artisanlib/main.py" line="26379" />
-        <location filename="../artisanlib/main.py" line="26373" />
-        <location filename="../artisanlib/main.py" line="26367" />
-        <location filename="../artisanlib/main.py" line="26159" />
-        <location filename="../artisanlib/main.py" line="26093" />
-        <location filename="../artisanlib/main.py" line="17915" />
-        <location filename="../artisanlib/main.py" line="17910" />
-        <location filename="../artisanlib/main.py" line="17903" />
+        <location filename="../artisanlib/main.py" line="26466" />
+        <location filename="../artisanlib/main.py" line="26459" />
+        <location filename="../artisanlib/main.py" line="26453" />
+        <location filename="../artisanlib/main.py" line="26447" />
+        <location filename="../artisanlib/main.py" line="26441" />
+        <location filename="../artisanlib/main.py" line="26435" />
+        <location filename="../artisanlib/main.py" line="26429" />
+        <location filename="../artisanlib/main.py" line="26423" />
+        <location filename="../artisanlib/main.py" line="26417" />
+        <location filename="../artisanlib/main.py" line="26411" />
+        <location filename="../artisanlib/main.py" line="26405" />
+        <location filename="../artisanlib/main.py" line="26399" />
+        <location filename="../artisanlib/main.py" line="26393" />
+        <location filename="../artisanlib/main.py" line="26387" />
+        <location filename="../artisanlib/main.py" line="26381" />
+        <location filename="../artisanlib/main.py" line="26375" />
+        <location filename="../artisanlib/main.py" line="26167" />
+        <location filename="../artisanlib/main.py" line="26101" />
+        <location filename="../artisanlib/main.py" line="17923" />
+        <location filename="../artisanlib/main.py" line="17918" />
+        <location filename="../artisanlib/main.py" line="17911" />
         <location filename="../artisanlib/main.py" line="432" />
         <location filename="../artisanlib/main.py" line="427" />
         <location filename="../artisanlib/main.py" line="422" />
@@ -16935,592 +16935,592 @@ PERHATIAN: Data yang direkam akan dihapus tanpa konfirmasi.</translation>
         <translation>Impor {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11038" />
+        <location filename="../artisanlib/main.py" line="11046" />
         <location filename="../artisanlib/main.py" line="1006" />
         <source>follow on</source>
         <translation>ikuti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11041" />
+        <location filename="../artisanlib/main.py" line="11049" />
         <location filename="../artisanlib/main.py" line="1008" />
         <source>follow off</source>
         <translation>ikuti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22227" />
-        <location filename="../artisanlib/main.py" line="22188" />
+        <location filename="../artisanlib/main.py" line="22235" />
+        <location filename="../artisanlib/main.py" line="22196" />
         <location filename="../artisanlib/main.py" line="2370" />
         <source>Save Statistics</source>
         <translation>Simpan Statistik</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3905" />
+        <location filename="../artisanlib/main.py" line="3909" />
         <source>Welcome to the artisanViewer!</source>
         <translation>Selamat datang di artisanViewer!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3906" />
+        <location filename="../artisanlib/main.py" line="3910" />
         <source>This is a one time message to introduce you to the artisanViewer.</source>
         <translation>Ini adalah pesan sekali kirim untuk memperkenalkan Anda kepada artisanViewer.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3907" />
+        <location filename="../artisanlib/main.py" line="3911" />
         <source>The artisanViewer opens whenever a copy of artisan is already running.</source>
         <translation>artisanViewer akan terbuka setiap kali aplikasi artisan sudah berjalan.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3908" />
+        <location filename="../artisanlib/main.py" line="3912" />
         <source>artisanViewer will preserve all your configuration settings when you exit so they will automatically be available the next time you start artisanViewer.</source>
         <translation>artisanViewer akan menyimpan semua pengaturan konfigurasi Anda saat Anda keluar sehingga pengaturan tersebut akan otomatis tersedia saat Anda memulai artisanViewer lagi.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3909" />
+        <location filename="../artisanlib/main.py" line="3913" />
         <source>Caution, the only way to share settings between artisan and artisanViewer is to explicitly save and load them using 'Help&gt;Save Settings' and 'Help&gt;Load Settings'.</source>
         <translation>Perhatian, satu-satunya cara untuk berbagi pengaturan antara artisan dan artisanViewer adalah dengan menyimpan dan memuatnya secara eksplisit menggunakan 'Bantuan &gt; Simpan Pengaturan' dan 'Bantuan &gt; Muat Pengaturan'.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3910" />
+        <location filename="../artisanlib/main.py" line="3914" />
         <source>Enjoy using artisanViewer,</source>
         <translation>Selamat menikmati penggunaan artisanViewer,</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3911" />
+        <location filename="../artisanlib/main.py" line="3915" />
         <source>The artisan team</source>
         <translation>Tim pengrajin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="3913" />
+        <location filename="../artisanlib/main.py" line="3917" />
         <source>One time message about artisanViewer</source>
         <translation>Pesan sekali waktu tentang artisanViewer</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4010" />
+        <location filename="../artisanlib/main.py" line="4014" />
         <source>Load background image</source>
         <translation>Muat gambar latar belakang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5564" />
+        <location filename="../artisanlib/main.py" line="5566" />
         <source>Configure for {0}?</source>
         <translation>Konfigurasi untuk {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5565" />
+        <location filename="../artisanlib/main.py" line="5567" />
         <source>Adjust Settings</source>
         <translation>Sesuaikan Pengaturan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5604" />
+        <location filename="../artisanlib/main.py" line="5606" />
         <source>Ambient</source>
         <translation>Sekelilingnya</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5605" />
+        <location filename="../artisanlib/main.py" line="5607" />
         <source>Elevation (MASL)</source>
         <translation>Ketinggian (MASL)</translation>
     </message>
     <message>
         <location filename="../artisanlib/canvas.py" line="7674" />
-        <location filename="../artisanlib/main.py" line="5937" />
-        <location filename="../artisanlib/main.py" line="5669" />
-        <location filename="../artisanlib/main.py" line="5619" />
+        <location filename="../artisanlib/main.py" line="5939" />
+        <location filename="../artisanlib/main.py" line="5671" />
+        <location filename="../artisanlib/main.py" line="5621" />
         <source>Action canceled</source>
         <translation>Tindakan dibatalkan</translation>
     </message>
     <message>
         <location filename="../artisanlib/devices.py" line="4812" />
         <location filename="../artisanlib/devices.py" line="4549" />
-        <location filename="../artisanlib/main.py" line="5824" />
-        <location filename="../artisanlib/main.py" line="5629" />
+        <location filename="../artisanlib/main.py" line="5826" />
+        <location filename="../artisanlib/main.py" line="5631" />
         <source>Bluetootooth access denied</source>
         <translation>Akses Bluetooth ditolak</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5855" />
-        <location filename="../artisanlib/main.py" line="5832" />
-        <location filename="../artisanlib/main.py" line="5786" />
-        <location filename="../artisanlib/main.py" line="5762" />
-        <location filename="../artisanlib/main.py" line="5738" />
-        <location filename="../artisanlib/main.py" line="5713" />
-        <location filename="../artisanlib/main.py" line="5688" />
+        <location filename="../artisanlib/main.py" line="5857" />
+        <location filename="../artisanlib/main.py" line="5834" />
+        <location filename="../artisanlib/main.py" line="5788" />
+        <location filename="../artisanlib/main.py" line="5764" />
+        <location filename="../artisanlib/main.py" line="5740" />
+        <location filename="../artisanlib/main.py" line="5715" />
+        <location filename="../artisanlib/main.py" line="5690" />
         <source>Machine</source>
         <translation>Mesin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5787" />
-        <location filename="../artisanlib/main.py" line="5763" />
-        <location filename="../artisanlib/main.py" line="5739" />
-        <location filename="../artisanlib/main.py" line="5714" />
-        <location filename="../artisanlib/main.py" line="5689" />
+        <location filename="../artisanlib/main.py" line="5789" />
+        <location filename="../artisanlib/main.py" line="5765" />
+        <location filename="../artisanlib/main.py" line="5741" />
+        <location filename="../artisanlib/main.py" line="5716" />
+        <location filename="../artisanlib/main.py" line="5691" />
         <source>Network name or IP address</source>
         <translation>Nama jaringan atau alamat IP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5833" />
+        <location filename="../artisanlib/main.py" line="5835" />
         <source>Machine Capacity (kg)</source>
         <translation>Kapasitas Mesin (kg)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5911" />
+        <location filename="../artisanlib/main.py" line="5913" />
         <source>Energy loads configured for {0} {1}kg</source>
         <translation>Beban energi dikonfigurasi untuk {0} {1}kg</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5912" />
+        <location filename="../artisanlib/main.py" line="5914" />
         <source>artisan configured for {0}</source>
         <translation>pengrajin dikonfigurasi untuk {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5917" />
+        <location filename="../artisanlib/main.py" line="5919" />
         <source>Configured</source>
         <translation>Terkonfigurasi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25455" />
-        <location filename="../artisanlib/main.py" line="5988" />
+        <location filename="../artisanlib/main.py" line="25463" />
+        <location filename="../artisanlib/main.py" line="5990" />
         <source>Load theme {0}?</source>
         <translation>Muat tema {0}?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25462" />
-        <location filename="../artisanlib/main.py" line="5999" />
+        <location filename="../artisanlib/main.py" line="25470" />
+        <location filename="../artisanlib/main.py" line="6001" />
         <source>Loaded theme {0}</source>
         <translation>Tema dimuat {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6199" />
+        <location filename="../artisanlib/main.py" line="6201" />
         <source>Detected a color pair that may be hard to see: </source>
         <translation>Mendeteksi pasangan warna yang mungkin sulit dilihat:</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27965" />
-        <location filename="../artisanlib/main.py" line="27905" />
-        <location filename="../artisanlib/main.py" line="6914" />
+        <location filename="../artisanlib/main.py" line="27973" />
+        <location filename="../artisanlib/main.py" line="27913" />
+        <location filename="../artisanlib/main.py" line="6919" />
         <source>Simulator started @{}x</source>
         <translation>Simulator dimulai @{}x</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6925" />
+        <location filename="../artisanlib/main.py" line="6930" />
         <source>super on</source>
         <translation>sangat aktif</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="6928" />
+        <location filename="../artisanlib/main.py" line="6933" />
         <source>super off</source>
         <translation>sangat mati</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9306" />
+        <location filename="../artisanlib/main.py" line="9314" />
         <source>Failed to toggle ({})</source>
         <translation>Gagal mengaktifkan ({})</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9327" />
+        <location filename="../artisanlib/main.py" line="9335" />
         <source>Pulse out of range (%d)</source>
         <translation>Pulsa di luar jangkauan (%d)</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="9620" />
+        <location filename="../artisanlib/main.py" line="9628" />
         <source>IO Command {}] unknown</source>
         <translation>Perintah IO {}] tidak diketahui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10141" />
+        <location filename="../artisanlib/main.py" line="10149" />
         <source>Alarms on</source>
         <translation>Alarm aktif</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10144" />
+        <location filename="../artisanlib/main.py" line="10152" />
         <source>Alarms off</source>
         <translation>Alarm mati</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10153" />
+        <location filename="../artisanlib/main.py" line="10161" />
         <source>autoCHARGE on</source>
         <translation>BIAYA otomatis aktif</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10156" />
+        <location filename="../artisanlib/main.py" line="10164" />
         <source>autoCHARGE off</source>
         <translation>BIAYA otomatis mati</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10165" />
+        <location filename="../artisanlib/main.py" line="10173" />
         <source>autoDROP on</source>
         <translation>autoDROP aktif</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10168" />
+        <location filename="../artisanlib/main.py" line="10176" />
         <source>autoDROP off</source>
         <translation>matikan otomatis</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25143" />
-        <location filename="../artisanlib/main.py" line="10216" />
-        <location filename="../artisanlib/main.py" line="10194" />
+        <location filename="../artisanlib/main.py" line="25151" />
+        <location filename="../artisanlib/main.py" line="10224" />
+        <location filename="../artisanlib/main.py" line="10202" />
         <source>PID set to OFF</source>
         <translation>PID MATI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25147" />
-        <location filename="../artisanlib/main.py" line="10213" />
-        <location filename="../artisanlib/main.py" line="10203" />
+        <location filename="../artisanlib/main.py" line="25155" />
+        <location filename="../artisanlib/main.py" line="10221" />
+        <location filename="../artisanlib/main.py" line="10211" />
         <source>PID set to ON</source>
         <translation>PID HIDUP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10241" />
-        <location filename="../artisanlib/main.py" line="10229" />
+        <location filename="../artisanlib/main.py" line="10249" />
+        <location filename="../artisanlib/main.py" line="10237" />
         <source>PID mode manual</source>
         <translation>manual mode PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10244" />
-        <location filename="../artisanlib/main.py" line="10233" />
+        <location filename="../artisanlib/main.py" line="10252" />
+        <location filename="../artisanlib/main.py" line="10241" />
         <source>PID mode Ramp/Soak</source>
         <translation>Mode PID Ramp/Rendam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10247" />
-        <location filename="../artisanlib/main.py" line="10237" />
+        <location filename="../artisanlib/main.py" line="10255" />
+        <location filename="../artisanlib/main.py" line="10245" />
         <source>PID mode background</source>
         <translation>latar belakang mode PID</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10257" />
+        <location filename="../artisanlib/main.py" line="10265" />
         <source>playback off</source>
         <translation>pemutaran mati</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10261" />
+        <location filename="../artisanlib/main.py" line="10269" />
         <source>playback by time</source>
         <translation>pemutaran berdasarkan waktu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10265" />
+        <location filename="../artisanlib/main.py" line="10273" />
         <source>playback by BT</source>
         <translation>pemutaran oleh BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10269" />
+        <location filename="../artisanlib/main.py" line="10277" />
         <source>playback by ET</source>
         <translation>pemutaran oleh ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10273" />
+        <location filename="../artisanlib/main.py" line="10281" />
         <source>playback by time/BT</source>
         <translation>pemutaran berdasarkan waktu/BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10277" />
+        <location filename="../artisanlib/main.py" line="10285" />
         <source>playback by time/ET</source>
         <translation>pemutaran berdasarkan waktu/ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10288" />
+        <location filename="../artisanlib/main.py" line="10296" />
         <source>playback DROP off</source>
         <translation>pemutaran DROP off</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10292" />
+        <location filename="../artisanlib/main.py" line="10300" />
         <source>playback DROP by time</source>
         <translation>pemutaran DROP berdasarkan waktu</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10296" />
+        <location filename="../artisanlib/main.py" line="10304" />
         <source>playback DROP by BT</source>
         <translation>putar ulang DROP oleh BT</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10300" />
+        <location filename="../artisanlib/main.py" line="10308" />
         <source>playback DROP by ET</source>
         <translation>putar ulang DROP oleh ET</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10409" />
+        <location filename="../artisanlib/main.py" line="10417" />
         <source>Notifications on</source>
         <translation>Notifikasi aktif</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10412" />
+        <location filename="../artisanlib/main.py" line="10420" />
         <source>Notifications off</source>
         <translation>Notifikasi nonaktif</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10512" />
+        <location filename="../artisanlib/main.py" line="10520" />
         <source>PID SV buttons on</source>
         <translation>Tombol PID SV pada</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10516" />
+        <location filename="../artisanlib/main.py" line="10524" />
         <source>PID SV buttons off</source>
         <translation>Tombol PID SV mati</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12688" />
-        <location filename="../artisanlib/main.py" line="12685" />
-        <location filename="../artisanlib/main.py" line="12671" />
-        <location filename="../artisanlib/main.py" line="12668" />
-        <location filename="../artisanlib/main.py" line="10850" />
-        <location filename="../artisanlib/main.py" line="10847" />
+        <location filename="../artisanlib/main.py" line="12696" />
+        <location filename="../artisanlib/main.py" line="12693" />
+        <location filename="../artisanlib/main.py" line="12679" />
+        <location filename="../artisanlib/main.py" line="12676" />
+        <location filename="../artisanlib/main.py" line="10858" />
+        <location filename="../artisanlib/main.py" line="10855" />
         <source>PID Lookahead: {0}</source>
         <translation>Pemantauan PID: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10858" />
+        <location filename="../artisanlib/main.py" line="10866" />
         <source>Replay Lookahead: {0}</source>
         <translation>Putar Ulang Tampilan Depan: {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10906" />
+        <location filename="../artisanlib/main.py" line="10914" />
         <source>Keep ON enabled</source>
         <translation>Tetap aktifkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="10909" />
+        <location filename="../artisanlib/main.py" line="10917" />
         <source>Keep ON disable</source>
         <translation>Tetap ON nonaktifkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11737" />
+        <location filename="../artisanlib/main.py" line="11745" />
         <source>Do you want to reset all settings?
 ArtisanViewer has to be restarted!</source>
         <translation>Apakah Anda ingin mengatur ulang semua pengaturan?
 ArtisanViewer harus dihidupkan ulang!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11739" />
+        <location filename="../artisanlib/main.py" line="11747" />
         <source>Do you want to reset all settings?
 Artisan has to be restarted!</source>
         <translation>Apakah Anda ingin mengatur ulang semua pengaturan?
 Artisan harus dihidupkan ulang!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="11758" />
+        <location filename="../artisanlib/main.py" line="11766" />
         <source>Factory Reset</source>
         <translation>Setelan pabrik</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12445" />
+        <location filename="../artisanlib/main.py" line="12453" />
         <source>Show full foreground curve ON</source>
         <translation>Tampilkan kurva latar depan penuh AKTIF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12447" />
+        <location filename="../artisanlib/main.py" line="12455" />
         <source>Show full foreground curve OFF</source>
         <translation>Tampilkan kurva latar depan penuh MATI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12459" />
+        <location filename="../artisanlib/main.py" line="12467" />
         <source>Show full background curve ON</source>
         <translation>Tampilkan kurva latar belakang penuh AKTIF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12461" />
+        <location filename="../artisanlib/main.py" line="12469" />
         <source>Show full background curve OFF</source>
         <translation>Tampilkan kurva latar belakang penuh MATI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12582" />
+        <location filename="../artisanlib/main.py" line="12590" />
         <source>Auto Axis Graph Mode: Roast</source>
         <translation>Mode Grafik Sumbu Otomatis: Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12584" />
+        <location filename="../artisanlib/main.py" line="12592" />
         <source>Auto Axis Graph Mode: BBP+Roast</source>
         <translation>Mode Grafik Sumbu Otomatis: BBP+Roast</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12586" />
+        <location filename="../artisanlib/main.py" line="12594" />
         <source>Auto Axis Graph Mode: BBP</source>
         <translation>Mode Grafik Sumbu Otomatis: BBP</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12592" />
+        <location filename="../artisanlib/main.py" line="12600" />
         <source>Auto Axis Graph Mode is off</source>
         <translation>Mode Grafik Sumbu Otomatis mati</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12652" />
-        <location filename="../artisanlib/main.py" line="12636" />
+        <location filename="../artisanlib/main.py" line="12660" />
+        <location filename="../artisanlib/main.py" line="12644" />
         <source>PID Mode: Ramp/Soak</source>
         <translation>Mode PID: Ramp/Rendam</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12654" />
-        <location filename="../artisanlib/main.py" line="12641" />
+        <location filename="../artisanlib/main.py" line="12662" />
+        <location filename="../artisanlib/main.py" line="12649" />
         <source>PID Mode: Background</source>
         <translation>Mode PID: Latar Belakang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12650" />
-        <location filename="../artisanlib/main.py" line="12645" />
+        <location filename="../artisanlib/main.py" line="12658" />
+        <location filename="../artisanlib/main.py" line="12653" />
         <source>PID Mode: Manual</source>
         <translation>Mode PID: Manual</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25935" />
-        <location filename="../artisanlib/main.py" line="12808" />
+        <location filename="../artisanlib/main.py" line="25943" />
+        <location filename="../artisanlib/main.py" line="12816" />
         <source>Exit Designer?</source>
         <translation>Keluar dari Desainer?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12892" />
+        <location filename="../artisanlib/main.py" line="12900" />
         <source>LCD cursor on profile data</source>
         <translation>Kursor LCD pada data profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12895" />
+        <location filename="../artisanlib/main.py" line="12903" />
         <source>LCD cursor on template data</source>
         <translation>Kursor LCD pada data template</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="12898" />
+        <location filename="../artisanlib/main.py" line="12906" />
         <source>LCD cursor OFF</source>
         <translation>Kursor LCD MATI</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13120" />
+        <location filename="../artisanlib/main.py" line="13128" />
         <source>Keyboard moves turned ON</source>
         <translation>Gerakan keyboard AKTIF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13128" />
+        <location filename="../artisanlib/main.py" line="13136" />
         <source>Keyboard moves turned OFF</source>
         <translation>Gerakan keyboard dimatikan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13472" />
+        <location filename="../artisanlib/main.py" line="13480" />
         <source>Profile {0} saved in: {1}</source>
         <translation>Profil {0} disimpan di: {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13476" />
+        <location filename="../artisanlib/main.py" line="13484" />
         <source>Autosave path does not exist. Autosave failed.</source>
         <translation>Jalur penyimpanan otomatis tidak ada. Penyimpanan otomatis gagal.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13613" />
+        <location filename="../artisanlib/main.py" line="13621" />
         <source>Event #{0}:  {1} has been updated</source>
         <translation>Acara #{0}: {1} telah diperbarui</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13691" />
+        <location filename="../artisanlib/main.py" line="13699" />
         <source>Select</source>
         <translation>Pilih</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13718" />
-        <location filename="../artisanlib/main.py" line="13706" />
+        <location filename="../artisanlib/main.py" line="13726" />
+        <location filename="../artisanlib/main.py" line="13714" />
         <source>Open</source>
         <translation>Buka</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13720" />
+        <location filename="../artisanlib/main.py" line="13728" />
         <source>URL</source>
         <translation>Alamat URL-nya</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13739" />
+        <location filename="../artisanlib/main.py" line="13747" />
         <source>Save</source>
         <translation>Simpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13756" />
+        <location filename="../artisanlib/main.py" line="13764" />
         <source>Select Directory</source>
         <translation>Pilih Direktori</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13794" />
+        <location filename="../artisanlib/main.py" line="13802" />
         <source>NEW ROAST canceled: incomplete profile lacking CHARGE and DROP found</source>
         <translation>ROAST BARU dibatalkan: profil tidak lengkap kekurangan CHARGE dan DROP ditemukan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13799" />
+        <location filename="../artisanlib/main.py" line="13807" />
         <source>NEW ROAST canceled: incomplete profile lacking DROP found</source>
         <translation>ROAST BARU dibatalkan: profil tidak lengkap kekurangan DROP ditemukan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13815" />
+        <location filename="../artisanlib/main.py" line="13823" />
         <source>New roast has started</source>
         <translation>Proses pemanggangan baru telah dimulai.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="13961" />
+        <location filename="../artisanlib/main.py" line="13969" />
         <source>{0}  loaded </source>
         <translation>{0} dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14227" />
+        <location filename="../artisanlib/main.py" line="14235" />
         <source>No profile data.  ET/BT not recalculated</source>
         <translation>Tidak ada data profil. ET/BT tidak dihitung ulang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14230" />
+        <location filename="../artisanlib/main.py" line="14238" />
         <source>Problem with the profile data.  ET/BT not recalculated</source>
         <translation>Masalah dengan data profil. ET/BT tidak dihitung ulang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14356" />
-        <location filename="../artisanlib/main.py" line="14352" />
+        <location filename="../artisanlib/main.py" line="14364" />
+        <location filename="../artisanlib/main.py" line="14360" />
         <source>Loading background template failed</source>
         <translation>Gagal memuat templat latar belakang.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14379" />
+        <location filename="../artisanlib/main.py" line="14387" />
         <source>Reading background profile...</source>
         <translation>Membaca profil latar belakang...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14704" />
+        <location filename="../artisanlib/main.py" line="14712" />
         <source>Background {0} loaded successfully {1}</source>
         <translation>Latar belakang {0} berhasil dimuat {1}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14724" />
+        <location filename="../artisanlib/main.py" line="14732" />
         <source>Not a genuine artisan profile</source>
         <translation>Bukan profil pengrajin asli</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14729" />
+        <location filename="../artisanlib/main.py" line="14737" />
         <source>Modified artisan profile</source>
         <translation>Profil pengrajin yang dimodifikasi</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14985" />
-        <location filename="../artisanlib/main.py" line="14875" />
-        <location filename="../artisanlib/main.py" line="14862" />
+        <location filename="../artisanlib/main.py" line="14993" />
+        <location filename="../artisanlib/main.py" line="14883" />
+        <location filename="../artisanlib/main.py" line="14870" />
         <source>{} file saved successfully</source>
         <translation>File {} berhasil disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14934" />
-        <location filename="../artisanlib/main.py" line="14912" />
+        <location filename="../artisanlib/main.py" line="14942" />
+        <location filename="../artisanlib/main.py" line="14920" />
         <source>artisan JSON file loaded successfully</source>
         <translation>File JSON artisan berhasil dimuat.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="14987" />
+        <location filename="../artisanlib/main.py" line="14995" />
         <source>Empty {} file not saved</source>
         <translation>File kosong {} tidak tersimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15638" />
+        <location filename="../artisanlib/main.py" line="15646" />
         <source>Not a genuine Artisan profile. Load it anyway?</source>
         <translation>Ini bukan profil Artisan asli. Tetap diunggah?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15659" />
-        <location filename="../artisanlib/main.py" line="15639" />
+        <location filename="../artisanlib/main.py" line="15667" />
+        <location filename="../artisanlib/main.py" line="15647" />
         <source>Load Profile</source>
         <translation>Profil Beban</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15658" />
+        <location filename="../artisanlib/main.py" line="15666" />
         <source>Modified Artisan profile. Load it anyway?</source>
         <translation>Profil Artisan telah dimodifikasi. Tetap dimuat?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15718" />
+        <location filename="../artisanlib/main.py" line="15726" />
         <source>To fully load this profile the extra device configuration needs to be modified.
 
 Overwrite your extra device definitions using the values from the profile?
@@ -17533,375 +17533,375 @@ Timpa definisi perangkat tambahan Anda menggunakan nilai dari profil?
 Disarankan untuk menyimpan pengaturan Anda saat ini terlebih dahulu melalui menu Bantuan &gt;&gt; Simpan Pengaturan.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="15724" />
+        <location filename="../artisanlib/main.py" line="15732" />
         <source>Found a different set of extra devices</source>
         <translation>Menemukan serangkaian perangkat tambahan yang berbeda</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17344" />
+        <location filename="../artisanlib/main.py" line="17352" />
         <source>Save Profile</source>
         <translation>Simpan Profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17354" />
+        <location filename="../artisanlib/main.py" line="17362" />
         <source>Profile saved</source>
         <translation>Profil disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25513" />
-        <location filename="../artisanlib/main.py" line="25436" />
-        <location filename="../artisanlib/main.py" line="25368" />
-        <location filename="../artisanlib/main.py" line="25294" />
-        <location filename="../artisanlib/main.py" line="17875" />
-        <location filename="../artisanlib/main.py" line="17398" />
-        <location filename="../artisanlib/main.py" line="17382" />
-        <location filename="../artisanlib/main.py" line="17380" />
+        <location filename="../artisanlib/main.py" line="25521" />
+        <location filename="../artisanlib/main.py" line="25444" />
+        <location filename="../artisanlib/main.py" line="25376" />
+        <location filename="../artisanlib/main.py" line="25302" />
+        <location filename="../artisanlib/main.py" line="17883" />
+        <location filename="../artisanlib/main.py" line="17406" />
+        <location filename="../artisanlib/main.py" line="17390" />
+        <location filename="../artisanlib/main.py" line="17388" />
         <source>Cancelled</source>
         <translation>Dibatalkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17396" />
+        <location filename="../artisanlib/main.py" line="17404" />
         <source>Readings exported</source>
         <translation>Bacaan diekspor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23823" />
-        <location filename="../artisanlib/main.py" line="23574" />
-        <location filename="../artisanlib/main.py" line="23563" />
-        <location filename="../artisanlib/main.py" line="23532" />
-        <location filename="../artisanlib/main.py" line="22308" />
-        <location filename="../artisanlib/main.py" line="22247" />
-        <location filename="../artisanlib/main.py" line="22150" />
-        <location filename="../artisanlib/main.py" line="17421" />
-        <location filename="../artisanlib/main.py" line="17416" />
-        <location filename="../artisanlib/main.py" line="17411" />
-        <location filename="../artisanlib/main.py" line="17406" />
+        <location filename="../artisanlib/main.py" line="23831" />
+        <location filename="../artisanlib/main.py" line="23582" />
+        <location filename="../artisanlib/main.py" line="23571" />
+        <location filename="../artisanlib/main.py" line="23540" />
+        <location filename="../artisanlib/main.py" line="22316" />
+        <location filename="../artisanlib/main.py" line="22255" />
+        <location filename="../artisanlib/main.py" line="22158" />
+        <location filename="../artisanlib/main.py" line="17429" />
+        <location filename="../artisanlib/main.py" line="17424" />
+        <location filename="../artisanlib/main.py" line="17419" />
+        <location filename="../artisanlib/main.py" line="17414" />
         <source>Export {}</source>
         <translation>Ekspor {}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17828" />
-        <location filename="../artisanlib/main.py" line="17775" />
-        <location filename="../artisanlib/main.py" line="17734" />
-        <location filename="../artisanlib/main.py" line="17671" />
-        <location filename="../artisanlib/main.py" line="17586" />
-        <location filename="../artisanlib/main.py" line="17529" />
+        <location filename="../artisanlib/main.py" line="17836" />
+        <location filename="../artisanlib/main.py" line="17783" />
+        <location filename="../artisanlib/main.py" line="17742" />
+        <location filename="../artisanlib/main.py" line="17679" />
+        <location filename="../artisanlib/main.py" line="17594" />
+        <location filename="../artisanlib/main.py" line="17537" />
         <source>Converting...</source>
         <translation>Mengonversi...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17850" />
-        <location filename="../artisanlib/main.py" line="17797" />
-        <location filename="../artisanlib/main.py" line="17756" />
-        <location filename="../artisanlib/main.py" line="17703" />
-        <location filename="../artisanlib/main.py" line="17608" />
-        <location filename="../artisanlib/main.py" line="17565" />
-        <location filename="../artisanlib/main.py" line="17563" />
+        <location filename="../artisanlib/main.py" line="17858" />
+        <location filename="../artisanlib/main.py" line="17805" />
+        <location filename="../artisanlib/main.py" line="17764" />
+        <location filename="../artisanlib/main.py" line="17711" />
+        <location filename="../artisanlib/main.py" line="17616" />
+        <location filename="../artisanlib/main.py" line="17573" />
+        <location filename="../artisanlib/main.py" line="17571" />
         <source>Target file {0} exists. {1} not converted.</source>
         <translation>Berkas target {0} ada. {1} tidak dikonversi.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17871" />
+        <location filename="../artisanlib/main.py" line="17879" />
         <source>Readings imported</source>
         <translation>Bacaan diimpor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="17873" />
+        <location filename="../artisanlib/main.py" line="17881" />
         <source>Import failed</source>
         <translation>Impor gagal</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18104" />
+        <location filename="../artisanlib/main.py" line="18112" />
         <source>Your batch counter is currently turned off. Turn it on and set it to {} from the settings file to be imported?</source>
         <translation>Penghitung batch Anda saat ini dinonaktifkan. Aktifkan dan atur ke {} dari berkas pengaturan yang akan diimpor?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18106" />
+        <location filename="../artisanlib/main.py" line="18114" />
         <source>Your batch counter is set to {}. Turn it off as in the settings file to be imported?</source>
         <translation>Penghitung batch Anda diatur ke {}. Matikan seperti pada berkas pengaturan yang akan diimpor?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18108" />
+        <location filename="../artisanlib/main.py" line="18116" />
         <source>Overwrite your current batch counter {} by {} from the settings file to be imported?</source>
         <translation>Timpa penghitung batch Anda saat ini {} dengan {} dari file pengaturan yang akan diimpor?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18112" />
+        <location filename="../artisanlib/main.py" line="18120" />
         <source>Batch Counter</source>
         <translation>Penghitung Batch</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="18114" />
+        <location filename="../artisanlib/main.py" line="18122" />
         <source>Load Settings canceled</source>
         <translation>Muat Pengaturan dibatalkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22232" />
-        <location filename="../artisanlib/main.py" line="22193" />
+        <location filename="../artisanlib/main.py" line="22240" />
+        <location filename="../artisanlib/main.py" line="22201" />
         <source>Statistics Saved</source>
         <translation>Statistik Disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22215" />
+        <location filename="../artisanlib/main.py" line="22223" />
         <source>No statistics found</source>
         <translation>Tidak ada statistik yang ditemukan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="22411" />
+        <location filename="../artisanlib/main.py" line="22419" />
         <source>Excel Production Report exported to {0}</source>
         <translation>Laporan Produksi Excel diekspor ke {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23217" />
+        <location filename="../artisanlib/main.py" line="23225" />
         <source>Ranking graphs are only generated up to {0} profiles</source>
         <translation>Grafik peringkat hanya dibuat hingga {0} profil</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23434" />
+        <location filename="../artisanlib/main.py" line="23442" />
         <source>Profile missing DRY event</source>
         <translation>Profil tidak ada acara KERING</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23449" />
+        <location filename="../artisanlib/main.py" line="23457" />
         <source>Profile missing phase events</source>
         <translation>Profil peristiwa fase yang hilang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23741" />
+        <location filename="../artisanlib/main.py" line="23749" />
         <source>CSV Ranking Report exported to {0}</source>
         <translation>Laporan Peringkat CSV diekspor ke {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="23809" />
+        <location filename="../artisanlib/main.py" line="23817" />
         <source>Excel Ranking Report exported to {0}</source>
         <translation>Laporan Peringkat Excel diekspor ke {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25094" />
+        <location filename="../artisanlib/main.py" line="25102" />
         <source>Hottop control turned off</source>
         <translation>Kontrol hottop dimatikan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25121" />
+        <location filename="../artisanlib/main.py" line="25129" />
         <source>Hottop control turned on</source>
         <translation>Kontrol hottop diaktifkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25128" />
+        <location filename="../artisanlib/main.py" line="25136" />
         <source>To control a Hottop you need to activate the super user mode via a right click on the timer LCD first!</source>
         <translation>Untuk mengontrol Hottop Anda perlu mengaktifkan mode pengguna super melalui klik kanan pada LCD pengatur waktu terlebih dahulu!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25408" />
-        <location filename="../artisanlib/main.py" line="25338" />
+        <location filename="../artisanlib/main.py" line="25416" />
+        <location filename="../artisanlib/main.py" line="25346" />
         <source>Settings not found</source>
         <translation>Setelan tidak ditemukan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25348" />
+        <location filename="../artisanlib/main.py" line="25356" />
         <source>artisan-settings</source>
         <translation>pengaturan tukang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25349" />
+        <location filename="../artisanlib/main.py" line="25357" />
         <source>Save Settings</source>
         <translation>Simpan Pengaturan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25353" />
+        <location filename="../artisanlib/main.py" line="25361" />
         <source>Settings saved</source>
         <translation>Setelan disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25415" />
+        <location filename="../artisanlib/main.py" line="25423" />
         <source>artisan-theme</source>
         <translation>tema artisan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25416" />
+        <location filename="../artisanlib/main.py" line="25424" />
         <source>Save Theme</source>
         <translation>Simpan Tema</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25419" />
+        <location filename="../artisanlib/main.py" line="25427" />
         <source>Theme saved</source>
         <translation>Tema disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25447" />
+        <location filename="../artisanlib/main.py" line="25455" />
         <source>Load Theme</source>
         <translation>Muat Tema</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25479" />
+        <location filename="../artisanlib/main.py" line="25487" />
         <source>Theme loaded</source>
         <translation>Tema dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25853" />
+        <location filename="../artisanlib/main.py" line="25861" />
         <source>Background profile removed</source>
         <translation>Profil latar belakang dihapus</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25937" />
+        <location filename="../artisanlib/main.py" line="25945" />
         <source>Exit Wheel Graph?</source>
         <translation>Grafik Roda Keluar?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25966" />
+        <location filename="../artisanlib/main.py" line="25974" />
         <source>Save as background roast template?</source>
         <translation>Simpan sebagai templat latar belakang panggang?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25975" />
+        <location filename="../artisanlib/main.py" line="25983" />
         <source>Save Background Roast Template</source>
         <translation>Simpan Latar Belakang Templat Panggang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26024" />
+        <location filename="../artisanlib/main.py" line="26032" />
         <source>Alarm Config</source>
         <translation>Konfigurasi Alarm</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26024" />
+        <location filename="../artisanlib/main.py" line="26032" />
         <source>Alarms are not available for device None</source>
         <translation>Alarm tidak tersedia untuk perangkat Tidak ada</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26048" />
+        <location filename="../artisanlib/main.py" line="26056" />
         <source>Switching the language needs a restart. Restart now?</source>
         <translation>Mengganti bahasa membutuhkan restart. Restart sekarang?</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26049" />
+        <location filename="../artisanlib/main.py" line="26057" />
         <source>Restart</source>
         <translation>Mengulang kembali</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26143" />
+        <location filename="../artisanlib/main.py" line="26151" />
         <source>K202 file loaded successfully</source>
         <translation>File K202 berhasil dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26223" />
+        <location filename="../artisanlib/main.py" line="26231" />
         <source>K204 file loaded successfully</source>
         <translation>File K204 berhasil dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26350" />
-        <location filename="../artisanlib/main.py" line="26304" />
+        <location filename="../artisanlib/main.py" line="26358" />
+        <location filename="../artisanlib/main.py" line="26312" />
         <source>{0} imported</source>
         <translation>{0} diimpor</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26307" />
+        <location filename="../artisanlib/main.py" line="26315" />
         <source>an error occurred on importing {0}</source>
         <translation>terjadi kesalahan saat mengimpor {0}</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26507" />
+        <location filename="../artisanlib/main.py" line="26515" />
         <source>HH506RA file loaded successfully</source>
         <translation>File HH506RA berhasil dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26587" />
+        <location filename="../artisanlib/main.py" line="26595" />
         <source>Save Graph as</source>
         <translation>Simpan Grafik sebagai</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26648" />
+        <location filename="../artisanlib/main.py" line="26656" />
         <source>{0}  size({1},{2}) saved</source>
         <translation>{0} ukuran({1},{2}) disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26659" />
+        <location filename="../artisanlib/main.py" line="26667" />
         <source>Save Graph as PDF</source>
         <translation>Simpan Grafik sebagai PDF</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26661" />
+        <location filename="../artisanlib/main.py" line="26669" />
         <source>Save Graph as SVG</source>
         <translation>Simpan Grafik sebagai SVG</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26700" />
+        <location filename="../artisanlib/main.py" line="26708" />
         <source>{0} saved</source>
         <translation>{0} disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26761" />
+        <location filename="../artisanlib/main.py" line="26769" />
         <source>Wheel {0} loaded</source>
         <translation>Roda {0} dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26764" />
+        <location filename="../artisanlib/main.py" line="26772" />
         <source>Invalid Wheel graph format</source>
         <translation>Format grafik Roda tidak valid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27023" />
+        <location filename="../artisanlib/main.py" line="27031" />
         <source>Buttons copied to Palette #</source>
         <translation>Tombol disalin ke Palet #</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27088" />
+        <location filename="../artisanlib/main.py" line="27096" />
         <source>Palette #%i restored</source>
         <translation>Palet #%i dipulihkan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27093" />
+        <location filename="../artisanlib/main.py" line="27101" />
         <source>Palette #%i empty</source>
         <translation>Palet #%i kosong</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27118" />
+        <location filename="../artisanlib/main.py" line="27126" />
         <source>Save Palettes</source>
         <translation>Simpan Palet</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27122" />
+        <location filename="../artisanlib/main.py" line="27130" />
         <source>Palettes saved</source>
         <translation>Palet disimpan</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27259" />
+        <location filename="../artisanlib/main.py" line="27267" />
         <source>Palettes loaded</source>
         <translation>Palet dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27262" />
+        <location filename="../artisanlib/main.py" line="27270" />
         <source>Invalid palettes file format</source>
         <translation>Format file palet tidak valid</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27300" />
+        <location filename="../artisanlib/main.py" line="27308" />
         <source>Alarms loaded</source>
         <translation>Alarm dimuat</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27378" />
+        <location filename="../artisanlib/main.py" line="27386" />
         <source>Fitting curves...</source>
         <translation>Menyesuaikan kurva...</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27641" />
+        <location filename="../artisanlib/main.py" line="27649" />
         <source>Warning: The start of the analysis interval of interest is earlier than the start of curve fitting.
 Correct this on the Config&gt;Curves&gt;Analyze tab.</source>
         <translation>Peringatan: Awal interval analisis bunga lebih awal dari awal pemasangan kurva.
 Perbaiki ini pada tab Config&gt;Curves&gt;Analyze.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27642" />
+        <location filename="../artisanlib/main.py" line="27650" />
         <source>Analysis earlier than Curve fit</source>
         <translation>Analisis lebih awal dari Curve fit</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="27923" />
+        <location filename="../artisanlib/main.py" line="27931" />
         <source>Simulator stopped</source>
         <translation>Simulator berhenti</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="28256" />
+        <location filename="../artisanlib/main.py" line="28264" />
         <source>debug logging ON</source>
         <translation>debug masuk ON</translation>
     </message>
@@ -19100,7 +19100,7 @@ Melanjutkan?</translation>
         <translation>Jadwal pemanggangan diperbarui!</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5119" />
+        <location filename="../artisanlib/main.py" line="5121" />
         <location filename="../artisanlib/dashboard.py" line="336" />
         <location filename="../plus/login.py" line="94" />
         <location filename="../plus/schedule.py" line="2484" />
@@ -19365,9 +19365,9 @@ Melanjutkan?</translation>
         <location filename="../artisanlib/canvas.py" line="8698" />
         <location filename="../artisanlib/canvas.py" line="7886" />
         <location filename="../artisanlib/canvas.py" line="989" />
-        <location filename="../artisanlib/main.py" line="15929" />
-        <location filename="../artisanlib/main.py" line="14615" />
-        <location filename="../artisanlib/main.py" line="13176" />
+        <location filename="../artisanlib/main.py" line="15937" />
+        <location filename="../artisanlib/main.py" line="14623" />
+        <location filename="../artisanlib/main.py" line="13184" />
         <location filename="../artisanlib/dashboard.py" line="1391" />
         <location filename="../artisanlib/dashboard.py" line="1303" />
         <location filename="../artisanlib/dashboard.py" line="798" />
@@ -19376,7 +19376,7 @@ Melanjutkan?</translation>
         <location filename="../artisanlib/roast_properties.py" line="2618" />
         <location filename="../artisanlib/roast_properties.py" line="2273" />
         <location filename="../artisanlib/roast_properties.py" line="2260" />
-        <location filename="../artisanlib/orbiter.py" line="674" />
+        <location filename="../artisanlib/orbiter.py" line="737" />
         <location filename="../artisanlib/hibean.py" line="75" />
         <location filename="../artisanlib/roastpath.py" line="58" />
         <location filename="../plus/schedule.py" line="3125" />
@@ -19946,8 +19946,8 @@ Melanjutkan?</translation>
         <translation>Set Alarm</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="4308" />
-        <location filename="../artisanlib/main.py" line="4301" />
+        <location filename="../artisanlib/main.py" line="4312" />
+        <location filename="../artisanlib/main.py" line="4305" />
         <source>Scale</source>
         <translation type="unfinished">Skala</translation>
     </message>
@@ -22521,86 +22521,91 @@ Tidak dicentang: Menyesuaikan spline halus untuk mempertahankan bentuk kurva.</t
         <translation>Fase LCD: klik kanan untuk menelusuri WAKTU, PERSENTASE, dan MODE SUHU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5107" />
+        <location filename="../artisanlib/main.py" line="3832" />
+        <source>Drag to move sliders or double-click to dock or undock</source>
+        <translation>Seret untuk memindahkan slider atau klik dua kali untuk menempelkan atau melepaskan slider.</translation>
+    </message>
+    <message>
+        <location filename="../artisanlib/main.py" line="5109" />
         <source>Syncing with the artisan platform</source>
         <translation>Sinkronisasi dengan platform pengrajin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5116" />
-        <location filename="../artisanlib/main.py" line="5110" />
+        <location filename="../artisanlib/main.py" line="5118" />
+        <location filename="../artisanlib/main.py" line="5112" />
         <source>Disconnect from the artisan platform</source>
         <translation>Putuskan hubungan dengan platform pengrajin.</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="5113" />
+        <location filename="../artisanlib/main.py" line="5115" />
         <source>Upload to the artisan platform</source>
         <translation>Unggah ke platform pengrajin</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7903" />
+        <location filename="../artisanlib/main.py" line="7911" />
         <source>Phase LCDs
 Currently in ALL FINISHING MODE</source>
         <translation>LCD fase
 Saat ini dalam SEMUA MODE FINISHING</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7940" />
+        <location filename="../artisanlib/main.py" line="7948" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TIME MODE</source>
         <translation>Fase LCD: klik kanan untuk menelusuri WAKTU, PERSENTASE, dan MODE SUHU
 Saat ini dalam MODE WAKTU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7958" />
+        <location filename="../artisanlib/main.py" line="7966" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in PERCENTAGE MODE</source>
         <translation>Fase LCD: klik kanan untuk menelusuri WAKTU, PERSENTASE, dan MODE SUHU
 Saat ini dalam MODE PERSENTASE</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="7972" />
+        <location filename="../artisanlib/main.py" line="7980" />
         <source>Phase LCDs: right-click to cycle through TIME, PERCENTAGE and TEMP MODE
 Currently in TEMP MODE</source>
         <translation>Fase LCD: klik kanan untuk menelusuri WAKTU, PERSENTASE, dan MODE SUHU
 Saat ini dalam MODE SUHU</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25766" />
+        <location filename="../artisanlib/main.py" line="25774" />
         <source>Set background image</source>
         <translation>Atur gambar latar belakang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="25767" />
+        <location filename="../artisanlib/main.py" line="25775" />
         <source>Remove background image</source>
         <translation>Hapus gambar latar belakang</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26982" />
+        <location filename="../artisanlib/main.py" line="26990" />
         <source>&lt;b&gt;Label&lt;/b&gt;= </source>
         <translation>&lt;b&gt;Label&lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26983" />
+        <location filename="../artisanlib/main.py" line="26991" />
         <source>&lt;b&gt;Description &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Deskripsi &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26984" />
+        <location filename="../artisanlib/main.py" line="26992" />
         <source>&lt;b&gt;Type &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Ketik &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26986" />
+        <location filename="../artisanlib/main.py" line="26994" />
         <source>&lt;b&gt;Value &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Nilai &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26988" />
+        <location filename="../artisanlib/main.py" line="26996" />
         <source>&lt;b&gt;Documentation &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Dokumentasi &lt;/b&gt;=</translation>
     </message>
     <message>
-        <location filename="../artisanlib/main.py" line="26989" />
+        <location filename="../artisanlib/main.py" line="26997" />
         <source>&lt;b&gt;Button# &lt;/b&gt;= </source>
         <translation>&lt;b&gt;Tombol# &lt;/b&gt;=</translation>
     </message>

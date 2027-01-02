@@ -33,6 +33,7 @@ v5.0.2
   - fixes fan event times of profiles imported via IKAWA URL ([PR #2297](../../../pull/2297))
   - fixes Loring CSV import in Fahrenheit mode: temperatures were not converted ([PR #2308](../../../pull/2308))
   - fixes RoastPath Fahrenheit import ([PR #2309](../../../pull/2309))
+  - fixes typo in symbolic formula of Dutch Master Roaster setups
   - many minor fixes to issues revealed by an external audit
 
 ----
