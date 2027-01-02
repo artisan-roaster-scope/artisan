@@ -250,6 +250,7 @@ DEVICES: Final[list[str]] = [
     'SR900 BT/ET',                #209
     '+SR900 Heater/Fan',          #210
     '+SR900 State/Time',          #211
+    'Shinko ACS-13A (CMA)'        #212
 ]
 
 
