@@ -23,8 +23,8 @@ environment:
   # Set the default Appveyor Python version here. Can be overridden in platform environment.
   PYTHON_V: 3.14
   # Upgrade to specific version (for platforms supporting upgrade). Upgrade skipped if env var is missing or blank.
-  PYUPGRADE_WIN_VER: 3.15.2   #
-  PYUPGRADE_MACOS_V: 3.15.2   # when upgrading see the notes in the deploy phase
+  PYUPGRADE_WIN_VER: 3.15.3   #
+  PYUPGRADE_MACOS_V: 3.15.3   # when upgrading see the notes in the deploy phase
   PYUPGRADE_LINUX_V: 3.15     # Upgrade to the latest maintenance release of this version
 
   ARTISAN_KEY:
